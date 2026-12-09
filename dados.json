@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T16:17:00-03:00",
+ "atualizado": "2026-12-09T16:27:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,66 @@
  ],
  "nacional": [
   {
+   "t": "IBGE divulga dados sobre nascimento, casamento, divórcio e óbitos em Sergipe; veja números por cidade",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/09/ibge-nascimento-casamento-divorcio-obitos-sergipe.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:24:00-03:00"
+  },
+  {
+   "t": "PF entrega ao STF novo relatório sobre menções ao ministro André Mendonça no celular de Vorcaro",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/09/pf-entrega-ao-stf-novo-relatorio-sobre-mencoes-ao-ministro-andre-mendonca-no-celular-de-vorcaro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:22:00-03:00"
+  },
+  {
+   "t": "Acidente entre caminhão e carreta interdita Fernão Dias e causa 14 quilômetros de lentidão em Bragança Paulista",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/09/acidente-entre-caminhao-e-carreta-interdita-fernao-dias-e-causa-14-quilometros-de-lentidao-em-braganca-paulista.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:22:00-03:00"
+  },
+  {
+   "t": "STF decide que é constitucional convenção que exige consulta prévia a indígenas sobre obras em seus territórios",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/09/stf-decide-que-e-constitucional-convencao-que-exige-consulta-previa-a-indigenas-sobre-obras-em-seus-territorios.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:21:00-03:00"
+  },
+  {
+   "t": "Com alta nos casos de Covid, cidade no ES cancela eventos de Natal e ensaio de escola de samba",
+   "u": "https://g1.globo.com/es/espirito-santo/norte-noroeste-es/noticia/2026/12/09/com-alta-nos-casos-de-covid-cidade-no-es-cancela-eventos-de-natal-e-ensaio-de-escola-de-samba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:21:00-03:00"
+  },
+  {
+   "t": "PRF participa de operação contra incêndios florestais e crimes ambientais em Santarém",
+   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/09/prf-participa-de-operacao-contra-incendios-florestais-e-crimes-ambientais-em-santarem.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:20:00-03:00"
+  },
+  {
+   "t": "Wagner Tiso reanima 'Coração de estudante' em clima familiar em single, clipe e mini doc com o sobrinho Tutuca",
+   "u": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/09/wagner-tiso-reanima-coracao-de-estudante-em-clima-familiar-em-single-clipe-e-mini-doc-com-o-sobrinho-tutuca.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:18:00-03:00"
+  },
+  {
+   "t": "Adotar um pet? ‘Meu Amigão’ promove adoção responsável no Centro de Caruaru",
+   "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/09/adotar-um-pet-meu-amigao-promove-adocao-responsavel-no-centro-de-caruaru.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:18:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: MG1 de quarta-feira, 9 de dezembro de 2026",
+   "u": "https://g1.globo.com/mg/minas-gerais/videos-mg1/playlist/videos-mg1-de-quarta-feira-9-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:17:00-03:00"
+  },
+  {
+   "t": "Ex-policiais civis do Paraná condenados à prisão por desvio de mercadorias do Paraguai apreendidas estão foragidos",
+   "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/09/ex-policiais-civis-do-parana-foragidos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:16:00-03:00"
+  },
+  {
    "t": "VÍDEO: Lobo-guará, ameaçado de extinção, é flagrado em meio à neblina em cânion no RS",
    "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/09/video-lobo-guara-ameacado-de-extincao-e-flagrado-em-meio-a-neblina-em-canion-no-rs.ghtml",
    "f": "g1",
@@ -880,6 +940,12 @@
    "dt": "2026-12-09T15:59:00-03:00"
   },
   {
+   "t": "EUA planejam testar armas espaciais em 2027, diz secretário da Força Aérea",
+   "u": "https://www.cnnbrasil.com.br/internacional/eua-planejam-testar-armas-espaciais-em-2027-diz-secretario-da-forca-aerea/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T15:58:00-03:00"
+  },
+  {
    "t": "Prazo prorrogado para CNH vencida acaba hoje; veja se sua renovação pode ser grátis",
    "u": "https://g1.globo.com/carros/noticia/2026/12/09/cnh-prazo.ghtml",
    "f": "g1",
@@ -890,72 +956,6 @@
    "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/09/policia-prende-mulher-suspeita-de-maus-tratos-contra-pit-bull-em-piraju-animal-foi-resgatado.ghtml",
    "f": "g1",
    "dt": "2026-12-09T15:57:00-03:00"
-  },
-  {
-   "t": "Mercado de carros cresceu no Brasil ‘destruindo valor da cadeia produtiva’, diz presidente da Anfavea",
-   "u": "https://g1.globo.com/carros/noticia/2026/12/09/anfavea-analise.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:57:00-03:00"
-  },
-  {
-   "t": "CNH anuncia Álvaro Pacini como novo presidente para a América Latina",
-   "u": "https://www.cnnbrasil.com.br/agro/cnh-anuncia-alvaro-pacini-como-novo-presidente-para-a-america-latina/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T15:57:00-03:00"
-  },
-  {
-   "t": "“Tudo Pode Ser Visto”: bastidores da cena do jantar com Seyfried e Fielder",
-   "u": "https://www.cnnbrasil.com.br/pop/cinema/tudo-pode-ser-visto-bastidores-da-cena-do-jantar-com-seyfried-e-fielder/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T15:57:00-03:00"
-  },
-  {
-   "t": "Mudança na jornada de trabalho pode encarecer produção de frango em até 7%",
-   "u": "https://www.cnnbrasil.com.br/agro/mudanca-na-jornada-de-trabalho-pode-encarecer-producao-de-frango-em-ate-7/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T15:55:00-03:00"
-  },
-  {
-   "t": "Funcionária terceirizada do Detran-AM é alvo de operação contra esquema de sonegação fiscal e pagamento de propina",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/09/funcionaria-terceirizada-do-detran-am-e-alvo-de-operacao-contra-esquema-de-sonegacao-fiscal-e-pagamento-de-propina.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:54:00-03:00"
-  },
-  {
-   "t": "Câmara de Belém aprova orçamento municipal de R$ 1,49 bilhão para 2027",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/09/camara-de-belem-aprova-orcamento-municipal-de-r-149-bilhao-para-2027.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:54:00-03:00"
-  },
-  {
-   "t": "31 toneladas de trilhos furtados da Transnordestina no Ceará são achados a quase 4 mil km, no RS",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/09/31-toneladas-de-trilhos-furtados-da-transnordestina-no-ceara-sao-achados-a-quase-4-mil-km-no-rs.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:54:00-03:00"
-  },
-  {
-   "t": "Sosa decide, Palmeiras vence Toluca e segue vivo no sonho do título mundial",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/sosa-decide-palmeiras-vence-toluca-e-segue-vivo-no-sonho-do-titulo-mundial/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T15:53:00-03:00"
-  },
-  {
-   "t": "Rubio rebate Zelensky e diz que fala sobre governo Trump é “ingrata”",
-   "u": "https://www.cnnbrasil.com.br/internacional/rubio-rebate-zelensky-e-diz-que-fala-sobre-governo-trump-e-ingrata/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T15:51:00-03:00"
-  },
-  {
-   "t": "Abono salarial PIS/Pasep 2027: veja calendário de pagamentos, quem tem direito e as regras para receber",
-   "u": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/09/abono-salarial-pispasep-2027-calendario-de-pagamentos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:50:00-03:00"
-  },
-  {
-   "t": "Quase um mês após crime, suspeito de matar homem com barra de ferro dentro de academia no Paraná é preso",
-   "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/09/quase-um-mes-apos-crime-suspeito-de-matar-homem-na-academia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:46:00-03:00"
   }
  ]
 }
