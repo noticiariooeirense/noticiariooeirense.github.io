@@ -159,6 +159,44 @@ def leve(d):
     return "\n".join(L) + "\n"
 
 
+EMO = {"Polícia": "🚨", "Política": "🏛️", "Cidade": "🏠", "Educação": "🎓", "Saúde": "🏥", "Esporte": "⚽",
+       "Cultura": "🎭", "Economia": "💰", "Região": "📍"}
+
+
+def post_whatsapp(d):
+    """Post pronto para o canal do WhatsApp, feito de graça pelo robô."""
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    agora = datetime.now(ZoneInfo("America/Fortaleza"))
+    h = agora.hour
+    oi = "Bom dia!" if h < 12 else ("Boa tarde!" if h < 18 else "Boa noite!")
+    N = list(d.get("noticias", []))
+    chave = lambda n: (n.get("d", ""), n.get("h", "") or "")
+    N.sort(key=chave, reverse=True)
+    loc = [n for n in N if str(n.get("lo")) == "1"]
+    esc_ = (loc[:2] + [n for n in N if n not in loc[:2]])[:2]
+    L = [f"📰 *NOTICIÁRIO OEIRENSE* · {oi}", ""]
+    for n in esc_:
+        L += [f"{EMO.get(n.get('c'), '📰')} *{str(n.get('c', '')).upper()}*", n.get("t", ""), f"👉 {SITE}{n.get('p', '')}", ""]
+    urg = [u for u in (d.get("urgente") or []) if u.get("dt", "") >= agora.strftime("%Y-%m-%dT") + "%02d" % max(h - 6, 0)]
+    if urg:
+        u = urg[0]
+        L += [f"🚨 *URGENTE* · {u.get('t', '')} ({u.get('f', '')})", u.get("u", ""), ""]
+    L.append("📲 Mande sua notícia: (89) 99409-7086")
+    txt = "\n".join(L)
+    pagina_ = f"""<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Post do canal · Noticiário Oeirense</title>
+<style>body{{margin:0;background:#e6ecf4;font:16px/1.5 Verdana,sans-serif;color:#111}}.hd{{background:linear-gradient(#3a7be0,#0a2463);color:#fff;padding:14px 16px;font:bold 1.15rem "Trebuchet MS",Verdana}}.hd b{{color:#f5c542}}
+.w{{max-width:560px;margin:0 auto;padding:14px}}pre{{white-space:pre-wrap;word-wrap:break-word;background:#fff;border:1px solid #c9d3de;border-radius:8px;padding:14px;font:15px/1.5 Verdana,sans-serif;margin:0 0 12px}}
+button,a.bt{{display:block;width:100%;box-sizing:border-box;text-align:center;padding:14px;margin:0 0 10px;border-radius:8px;border:1px solid #1b6e14;background:linear-gradient(#5fd34a,#2f9a22);color:#fff;font:bold 1rem Verdana;text-decoration:none}}
+a.bt.az{{border-color:#0a2463;background:linear-gradient(#5b9cf2,#1d4fb8)}}small{{color:#5b6878}}</style></head><body>
+<div class="hd">Post do canal · <b>Noticiário Oeirense</b></div><div class="w"><pre id="t">{e(txt)}</pre>
+<button id="c" type="button">Copiar post</button><a class="bt az" href="https://whatsapp.com/channel/0029VbEqi3Y84OmAfFalbF0l">Abrir o canal no WhatsApp</a>
+<small>Atualizado às {agora.strftime('%Hh%M')}. Copie, abra o canal e cole.</small></div>
+<script>document.getElementById("c").onclick=function(){{var t=document.getElementById("t").textContent,b=this;function ok(){{b.textContent="Copiado! Agora cole no canal"}}if(navigator.clipboard)navigator.clipboard.writeText(t).then(ok,function(){{}});else{{var a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();document.execCommand("copy");a.remove();ok()}}}}</script></body></html>"""
+    return pagina_
+
+
 def gerar(d):
     pasta = os.path.join(RAIZ, "n")
     os.makedirs(pasta, exist_ok=True)
@@ -181,6 +219,7 @@ def gerar(d):
         open(os.path.join(RAIZ, n["p"]), "w", encoding="utf-8").write(txt)
     try:
         open(os.path.join(RAIZ, "leve.html"), "w", encoding="utf-8").write(leve(d))
+        open(os.path.join(RAIZ, "post.html"), "w", encoding="utf-8").write(post_whatsapp(d))
     except Exception as ex:
         print("versão leve falhou:", ex)
     # mapa do site com todas as páginas

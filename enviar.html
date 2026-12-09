@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mande sua notícia · Noticiário Oeirense</title><meta name="description" content="Envie sua notícia, foto ou denúncia para o Noticiário Oeirense.">
+<link rel="icon" href="icone.png"><link rel="apple-touch-icon" href="icone.png">
+<style>
+body{margin:0;background:#e6ecf4;font:16px/1.5 Verdana,sans-serif;color:#111}
+.hd{background:linear-gradient(#5b9cf2,#1d4fb8 50%,#0f3a99 51%,#0a2463);border-bottom:2px solid #061a4a;color:#fff;padding:14px 16px}
+.hd a{color:#fff;text-decoration:none;font:bold 1.2rem "Trebuchet MS",Verdana}.hd b{color:#f5c542}
+.w{max-width:560px;margin:0 auto;padding:16px}
+h1{font:bold 1.4rem Georgia,serif;color:#0a2463;margin:4px 0 6px}
+p.i{margin:0 0 14px;color:#3d4a5c;font-size:.9rem}
+.bx{background:#fff;border:1px solid #c9d3de;border-radius:8px;padding:14px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+label{display:block;font-weight:bold;font-size:.85rem;margin:12px 0 4px;color:#0a2463}label:first-child{margin-top:0}
+input,select,textarea{width:100%;box-sizing:border-box;font:16px Verdana,sans-serif;padding:11px;border:1px solid #9fb0c6;border-radius:6px;background:#fbfcfe}
+textarea{min-height:150px;resize:vertical}
+.ck{display:flex;gap:8px;align-items:flex-start;font-size:.8rem;color:#3d4a5c;margin-top:12px}.ck input{width:auto;margin-top:3px}
+button{display:block;width:100%;margin-top:16px;padding:15px;border-radius:8px;border:1px solid #1b6e14;background:linear-gradient(#6fe05a,#34a826 50%,#2b9620 51%,#2f9a22);color:#fff;font:bold 1.05rem Verdana;text-shadow:0 -1px 0 rgba(0,0,0,.3);cursor:pointer}
+.nt{font-size:.78rem;color:#5b6878;margin-top:14px}
+.er{color:#b51f14;font-size:.85rem;margin-top:8px;display:none}
+</style></head><body>
+<div class="hd"><a href="./">Noticiário <b>Oeirense</b></a></div>
+<div class="w"><h1>Mande sua notícia</h1>
+<p class="i">Viu algo acontecendo? Conte pra gente. Sua mensagem vai direto para a redação pelo WhatsApp, e lá você pode juntar fotos e vídeos.</p>
+<form class="bx" id="f">
+<label for="tp">Tipo</label><select id="tp"><option>Notícia</option><option>Denúncia / reclamação do bairro</option><option>Evento</option><option>Foto ou vídeo</option><option>Correção de matéria</option></select>
+<label for="ond">Onde aconteceu? (bairro, rua, localidade)</label><input id="ond" maxlength="120" placeholder="Ex.: Bairro Rodagem, perto da praça">
+<label for="qd">Quando?</label><input id="qd" maxlength="60" placeholder="Ex.: hoje às 10h">
+<label for="txt">O que aconteceu?</label><textarea id="txt" maxlength="2000" placeholder="Conte com suas palavras. Só o que você viu ou confirmou."></textarea>
+<label for="nm">Seu nome (opcional)</label><input id="nm" maxlength="60" placeholder="Se quiser, publicamos sem o seu nome">
+<div class="ck"><input type="checkbox" id="an" checked><label for="an" style="margin:0;font-weight:normal;color:#3d4a5c">Quero ficar anônimo na matéria</label></div>
+<div class="ck"><input type="checkbox" id="ok"><label for="ok" style="margin:0;font-weight:normal;color:#3d4a5c">Confirmo que é verdade, que as fotos são minhas e que posso compartilhá-las.</label></div>
+<div class="er" id="er">Conte o que aconteceu e marque a confirmação.</div>
+<button type="submit">Enviar pelo WhatsApp</button>
+<p class="nt">A redação confere tudo antes de publicar. Não publicamos acusações sem prova nem nomes de vítimas. Seus dados não ficam salvos neste site.</p>
+</form></div>
+<script>
+document.getElementById("f").onsubmit=function(e){e.preventDefault();var g=function(i){return document.getElementById(i).value.trim()};
+if(!g("txt")||!document.getElementById("ok").checked){document.getElementById("er").style.display="block";return}
+var m="📰 *Notícia para o Noticiário Oeirense*\n*Tipo:* "+g("tp")+(g("ond")?"\n*Onde:* "+g("ond"):"")+(g("qd")?"\n*Quando:* "+g("qd"):"")+"\n\n"+g("txt")+"\n\n*Nome:* "+(g("nm")||"não informado")+(document.getElementById("an").checked?" (quer ficar anônimo)":"")+"\n\n(Vou mandar as fotos em seguida)";
+location.href="https://wa.me/5589994097086?text="+encodeURIComponent(m)};
+</script></body></html>

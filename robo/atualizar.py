@@ -260,12 +260,17 @@ URG_CHAVES = ["urgente", "tiroteio", "operacao policial", "massacre", "chacina",
               "bombardeio", "estado de sitio", "estado de calamidade", "calamidade publica", "refens", "evacuac",
               "incendio de grandes proporcoes", "renuncia", "e eleito", "golpe de estado"]
 URG_FORA = ["quem era", "veja ", "video:", "assista", "se despedem", "despedida", "sepultad", "velorio", "enterro", "receita",
-            "horoscopo", "bbb", "novela", "jogo de hoje", "onde assistir", "melhores momentos"]
+            "horoscopo", "bbb", "novela", "jogo de hoje", "onde assistir", "melhores momentos",
+            "se inspira", "relata", "drama", "como ", "historia", "relembra", "depoimento", "superar", "apos enchente",
+            "apos as enchentes", "desconhecido", "foram alvo", "entenda", "o que se sabe", "anos depois", "anos apos",
+            "um ano", "homenage", "lembra ", "conta como", "diz que", "opina", "analise"]
 NUM = r"(\d{1,4}|tres|quatro|cinco|seis|sete|oito|nove|dez|dezenas|centenas)"
 
 
 def e_urgente(txt):
     t = " " + txt + " "
+    if "'" in txt or '"' in txt or "\u201c" in txt:
+        return False  # titulo com citacao costuma ser reportagem, nao alerta
     if any(x in t for x in URG_FORA):
         return False
     if any(c in t for c in URG_CHAVES):
@@ -310,7 +315,7 @@ def atualizar_urgente(d):
             novos.append({"t": it["t"], "s": resumo(it.get("s") or "", 180), "u": it["u"], "f": nome,
                           "dt": it["dt"].strftime("%Y-%m-%dT%H:%M:00-03:00")})
     lim = (AGORA - timedelta(hours=24)).strftime("%Y-%m-%dT%H:%M")
-    L = [u for u in novos + antigos if u.get("dt", "") >= lim]
+    L = [u for u in novos + antigos if u.get("dt", "") >= lim and e_urgente(sem_acento(u["t"]))]
     L.sort(key=lambda u: u["dt"], reverse=True)
     d["urgente"] = L[:8]
     NL = [u for u in nac + nac_ant if u.get("dt", "") >= lim]
