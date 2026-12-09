@@ -116,6 +116,49 @@ def pagina(n, outras):
 <footer><p class="nota" style="margin:0 0 10px">{'Para reproduzir esta notícia, cite: <b>Fonte: Noticiário Oeirense</b> e o link desta página.' if n.get('ex') else 'Conteúdo original de <b>' + e(n.get('f')) + '</b>. Para reproduzir, cite o veículo original.'} <a href="https://wa.me/5589994097086?text=Ol%C3%A1%21%20Gostaria%20de%20pedir%20a%20remo%C3%A7%C3%A3o%20ou%20corre%C3%A7%C3%A3o%20de%20um%20conte%C3%BAdo%20do%20Notici%C3%A1rio%20Oeirense.%20Link%3A%20">Pedir remoção ou correção</a></p>© Noticiário Oeirense · <a href="../">Página inicial</a> · <a href="https://www.instagram.com/noticiariooeirense/">Instagram</a></footer><script>document.addEventListener("copy",function(e){{try{{var s=String(window.getSelection()||"");if(s.trim().length<40||!e.clipboardData)return;var u=location.href.split("#")[0];e.clipboardData.setData("text/plain",s+"\\n\\n{'Fonte: Noticiário Oeirense' if n.get('ex') else 'Fonte: ' + e(n.get('f')) + ' (via Noticiário Oeirense)'} - "+u);e.preventDefault()}}catch(x){{}}}});</script></body></html>"""
 
 
+def leve(d):
+    """Versão leve: HTML antigo, sem CSS moderno nem JavaScript.
+    Abre em navegador antigo (Windows XP, celulares velhos, Opera Mini)."""
+    at = str(d.get("atualizado", ""))
+    hora = at[11:16].replace(":", "h") if len(at) > 15 else ""
+    L = ['<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">',
+         '<html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8">',
+         '<meta name="viewport" content="width=device-width, initial-scale=1">',
+         '<title>Noticiário Oeirense - versão leve</title></head>',
+         '<body bgcolor="#ffffff" text="#111111" link="#0a2463" vlink="#4a3a8a">',
+         '<table width="100%" cellpadding="8" cellspacing="0" border="0"><tr><td bgcolor="#0a2463">'
+         '<font face="Verdana, Arial" size="5" color="#ffffff"><b>Noticiário <font color="#f5c542">Oeirense</font></b></font><br>'
+         f'<font face="Verdana, Arial" size="2" color="#dde6ff">Versão leve · atualizado às {e(hora)}</font></td></tr></table>',
+         '<font face="Verdana, Arial" size="2"><p><a href="index.html">Abrir versão completa</a></p>']
+    urg = d.get("urgente") or []
+    if urg:
+        L.append('<table width="100%" cellpadding="6" cellspacing="0" border="0"><tr><td bgcolor="#c62828"><font color="#ffffff"><b>URGENTE</b></font></td></tr></table><ul>')
+        for u in urg[:3]:
+            L.append(f'<li><a href="{e(u.get("u",""))}">{e(u.get("t",""))}</a> ({e(u.get("f",""))})</li>')
+        L.append('</ul>')
+    L.append('<table width="100%" cellpadding="6" cellspacing="0" border="0"><tr><td bgcolor="#3a7be0"><font color="#ffffff"><b>NOTÍCIAS</b></font></td></tr></table>')
+    for n in d.get("noticias", []):
+        selo = '<font color="#b07a00"><b>EXCLUSIVO</b></font> · ' if n.get("ex") else ""
+        L.append(f'<p><font size="1" color="#666666">{selo}{e(str(n.get("c","")).upper())} · {e(data_br(n))}</font><br>'
+                 f'<b><a href="{e(n.get("p",""))}">{e(n.get("t",""))}</a></b><br>{e(n.get("s",""))}<br>'
+                 f'<font size="1" color="#666666">Fonte: {e(n.get("f",""))}</font></p><hr size="1" noshade>')
+    tempo = d.get("tempo") or []
+    if isinstance(tempo, dict):
+        tempo = tempo.get("dias") or []
+    if tempo:
+        L.append('<p><b>Tempo</b><br>')
+        for t in tempo[:3]:
+            try:
+                L.append(f'{e(t[0][8:10])}/{e(t[0][5:7])}: {e(t[1])}° a {e(t[2])}°, {e(t[3])}<br>')
+            except Exception:
+                pass
+        L.append('</p>')
+    L.append('<p>Mande sua notícia: (89) 99409-7086<br>Instagram: @noticiariooeirense</p>'
+             '<p><font size="1" color="#666666">© Noticiário Oeirense. Resumos com crédito e link para a matéria original.</font></p>'
+             '</font></body></html>')
+    return "\n".join(L) + "\n"
+
+
 def gerar(d):
     pasta = os.path.join(RAIZ, "n")
     os.makedirs(pasta, exist_ok=True)
@@ -136,6 +179,10 @@ def gerar(d):
         if n["pi"] == "capa.jpg":
             txt = txt.replace('src="capa.jpg"', 'src="../capa.jpg"')
         open(os.path.join(RAIZ, n["p"]), "w", encoding="utf-8").write(txt)
+    try:
+        open(os.path.join(RAIZ, "leve.html"), "w", encoding="utf-8").write(leve(d))
+    except Exception as ex:
+        print("versão leve falhou:", ex)
     # mapa do site com todas as páginas
     itens = [f' <url><loc>{SITE}</loc><changefreq>hourly</changefreq><priority>1.0</priority></url>']
     for n in N:
