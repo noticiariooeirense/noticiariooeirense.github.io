@@ -130,10 +130,10 @@ def leve(d):
          '<font face="Verdana, Arial" size="5" color="#ffffff"><b>Noticiário <font color="#f5c542">Oeirense</font></b></font><br>'
          f'<font face="Verdana, Arial" size="2" color="#dde6ff">Versão leve · atualizado às {e(hora)}</font></td></tr></table>',
          '<font face="Verdana, Arial" size="2"><p><a href="index.html">Abrir versão completa</a></p>']
-    urg = d.get("urgente") or []
+    urg = d.get("nacional") or d.get("urgente") or []
     if urg:
-        L.append('<table width="100%" cellpadding="6" cellspacing="0" border="0"><tr><td bgcolor="#c62828"><font color="#ffffff"><b>URGENTE</b></font></td></tr></table><ul>')
-        for u in urg[:3]:
+        L.append('<table width="100%" cellpadding="6" cellspacing="0" border="0"><tr><td bgcolor="#0a8a3a"><font color="#ffffff"><b>NACIONAL</b></font></td></tr></table><ul>')
+        for u in urg[:8]:
             L.append(f'<li><a href="{e(u.get("u",""))}">{e(u.get("t",""))}</a> ({e(u.get("f",""))})</li>')
         L.append('</ul>')
     L.append('<table width="100%" cellpadding="6" cellspacing="0" border="0"><tr><td bgcolor="#3a7be0"><font color="#ffffff"><b>NOTÍCIAS</b></font></td></tr></table>')

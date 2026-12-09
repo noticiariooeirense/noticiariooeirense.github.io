@@ -62,6 +62,7 @@ p,li{line-height:1.5}
 #topo .pills{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));flex:none!important;width:100%}
 #topo .pill{width:auto;justify-content:flex-start}
 }
+.nacL{list-style:none;margin:0;padding:0}.nacL li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:8px;padding:12px 4px;border-bottom:1px dotted #c9d3e0}.nacL time{font:bold .78rem Verdana,sans-serif;color:#0a8a3a;padding-top:2px}.nacL a{font:bold .95rem/1.4 Verdana,sans-serif;color:#0a2463;text-decoration:none}.nacL a:hover{text-decoration:underline}.nacL span{display:block;margin-top:3px;font:.75rem Verdana,sans-serif;color:#5b6878}
 </style>
 <script>try{if(!window.JSON||!document.querySelector||!window.addEventListener||!("classList" in document.documentElement)||!window.Promise){location.replace("leve.html")}}catch(e){location.replace("leve.html")}</script>
 <noscript><meta http-equiv="refresh" content="0; url=leve.html"></noscript>
@@ -705,7 +706,7 @@ mark{background:#ffe1cf;color:inherit;border-radius:3px;padding:0 2px}
       <li><a href="#servicos" data-close><span data-icn="sun"></span>Tempo, ônibus e farmácias</a></li>
       <li><a href="#festa" data-close><span data-icn="cal"></span>Agenda e aniversário</a></li>
       <li><a href="#envie" data-close><span data-icn="chat"></span>Envie sua notícia</a></li>
-      <li><a href="#urg" data-close><span data-icn="eye"></span>🚨 Urgente</a></li><li><a href="#aovivo" data-close><span data-icn="eye"></span>🔴 Ao vivo</a></li><li><a href="#baixar" data-close><span data-icn="eye"></span>Baixar o app</a></li><li><a href="https://www.instagram.com/noticiariooeirense/" target="_blank" rel="noopener"><span data-icn="eye"></span>Instagram</a></li><li><a href="https://whatsapp.com/channel/0029VbEqi3Y84OmAfFalbF0l" target="_blank" rel="noopener"><span data-icn="eye"></span>Canal no WhatsApp</a></li><li><a href="#sobre" data-close><span data-icn="eye"></span>Quem somos</a></li>
+      <li><a href="#nacional" data-close><span data-icn="eye"></span>🇧🇷 Nacional</a></li><li><a href="#aovivo" data-close><span data-icn="eye"></span>🔴 Ao vivo</a></li><li><a href="#baixar" data-close><span data-icn="eye"></span>Baixar o app</a></li><li><a href="https://www.instagram.com/noticiariooeirense/" target="_blank" rel="noopener"><span data-icn="eye"></span>Instagram</a></li><li><a href="https://whatsapp.com/channel/0029VbEqi3Y84OmAfFalbF0l" target="_blank" rel="noopener"><span data-icn="eye"></span>Canal no WhatsApp</a></li><li><a href="#sobre" data-close><span data-icn="eye"></span>Quem somos</a></li>
     </ul>
     <h4>Tamanho do texto</h4>
     <div class="fsz"><button type="button" data-fs="0" aria-pressed="true">A normal</button><button type="button" data-fs="1" aria-pressed="false" style="font-size:1.1rem">A maior</button></div>
@@ -966,7 +967,7 @@ const ago=n=>{const x=dd(n);if(isNaN(x))return"";return x<=0?(n.h?`Hoje, ${n.h}`
 const sAgo=n=>{const x=dd(n);return x<=0?(n.h||"Hoje"):x===1?"Ontem":ddmm(n.d)};
 const byNew=(a,b)=>String(b.d).localeCompare(String(a.d))||tmin(b.h)-tmin(a.h)||(+a.id||0)-(+b.id||0);
 const N=(Array.isArray(D.noticias)?D.noticias:[]).filter(n=>n&&n.t&&n.d).sort(byNew);
-const U=(Array.isArray(D.urgente)?D.urgente:[]).filter(u=>u&&u.t&&okU(u.u)&&Date.now()-Date.parse(u.dt)<864e5);
+const U=(Array.isArray(D.nacional)&&D.nacional.length?D.nacional:Array.isArray(D.urgente)?D.urgente:[]).filter(u=>u&&u.t&&okU(u.u)&&Date.now()-Date.parse(u.dt)<1296e5);
 N.forEach((n,i)=>{if(n.id==null)n.id="x"+i});
 const AG=(Array.isArray(D.agenda)?D.agenda:[]).filter(a=>Array.isArray(a)&&a.length>=3);
 const MES=["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"];
@@ -1145,13 +1146,14 @@ function renderPills(){const o=[];
 /* editorias */
 let sec="Tudo";
 function renderChips(){const cnt=s=>s==="Tudo"?N.length:N.filter(x=>x.c===s).length;const list=SECS.filter(s=>s==="Tudo"||cnt(s));
- $("#chips").innerHTML=(U.length?'<a class="chip urgc" href="#urg">🚨 Urgente</a>':"")+list.map(s=>`<button class="chip" type="button" data-s="${esc(s)}" aria-pressed="${s===sec}" style="--c:${s==="Tudo"?"#14161a":cc(s)}">${s==="Tudo"?"":"<i></i>"}${esc(s)}</button>`).join("");
+ const nac=U.length?`<button class="chip" type="button" data-s="Nacional" aria-pressed="${sec==="Nacional"}" style="--c:#0a8a3a"><i></i>Nacional</button>`:"";$("#chips").innerHTML=list.map(s=>`<button class="chip" type="button" data-s="${esc(s)}" aria-pressed="${s===sec}" style="--c:${s==="Tudo"?"#14161a":cc(s)}">${s==="Tudo"?"":"<i></i>"}${esc(s)}</button>`).join("").replace("</button>","</button>"+nac);
  $("#mSecs").innerHTML=list.map(s=>`<li><button type="button" data-s="${esc(s)}" data-close style="--c:${s==="Tudo"?"#14161a":cc(s)}"><i></i>${s==="Tudo"?"Todas as notícias":esc(s)}<span class="n">${cnt(s)}</span></button></li>`).join("");
  $("#fSecs").innerHTML=list.filter(s=>s!=="Tudo").map(s=>`<li><a href="#${slug(s)}">${esc(s)}</a></li>`).join("")}
-function setSec(s,scroll){sec=SECS.includes(s)&&(s==="Tudo"||N.some(n=>n.c===s))?s:"Tudo";$$("#chips .chip").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.s===sec)));const f=sec!=="Tudo";document.body.classList.toggle("filt",f);
- if(f){const L=N.filter(n=>n.c===sec);$("#lT").style.setProperty("--c",cc(sec));$("#lT span").textContent=sec;$("#lN").textContent=`${L.length} ${L.length===1?"notícia":"notícias"}`;$("#lC").innerHTML=L.map(n=>card(n)).join("")||`<p class="empty">Nenhuma notícia de ${esc(sec)} nesta edição.</p>`;reveal();const c=$(`#chips [data-s="${sec}"]`);if(c)c.scrollIntoView({block:"nearest",inline:"center"});if(scroll)$("#lista").scrollIntoView({behavior:"smooth",block:"start"})}
+function setSec(s,scroll){sec=s==="Nacional"&&U.length?"Nacional":SECS.includes(s)&&(s==="Tudo"||N.some(n=>n.c===s))?s:"Tudo";$$("#chips .chip").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.s===sec)));const f=sec!=="Tudo";document.body.classList.toggle("filt",f);
+ if(f&&sec==="Nacional"){const hh=x=>{const d=new Date(x);return String(d.getHours()).padStart(2,"0")+"h"+String(d.getMinutes()).padStart(2,"0")};$("#lT").style.setProperty("--c","#0a8a3a");$("#lT span").textContent="Nacional · Brasil";$("#lN").textContent=`${U.length} ${U.length===1?"notícia":"notícias"}`;$("#lC").innerHTML=`<ul class="nacL">${U.map(u=>`<li><time>${hh(u.dt)}</time><div><a href="${esc(u.u)}" target="_blank" rel="noopener">${esc(u.t)}</a><span>${esc(u.f)}</span></div></li>`).join("")}</ul>`;const c=$('#chips [data-s="Nacional"]');if(c)c.scrollIntoView({block:"nearest",inline:"center"});if(scroll)$("#lista").scrollIntoView({behavior:"smooth",block:"start"})}
+ else if(f){const L=N.filter(n=>n.c===sec);$("#lT").style.setProperty("--c",cc(sec));$("#lT span").textContent=sec;$("#lN").textContent=`${L.length} ${L.length===1?"notícia":"notícias"}`;$("#lC").innerHTML=L.map(n=>card(n)).join("")||`<p class="empty">Nenhuma notícia de ${esc(sec)} nesta edição.</p>`;reveal();const c=$(`#chips [data-s="${sec}"]`);if(c)c.scrollIntoView({block:"nearest",inline:"center"});if(scroll)$("#lista").scrollIntoView({behavior:"smooth",block:"start"})}
  try{history.replaceState(null,"",f?"#"+slug(sec):location.pathname+location.search)}catch(e){}}
-function fromHash(sc){let h="";try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}const s=SECS.find(x=>x!=="Tudo"&&slug(x)===h);if(s)setSec(s,sc)}
+function fromHash(sc){let h="";try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}if(h==="nacional"){setSec("Nacional",sc);return}const s=SECS.find(x=>x!=="Tudo"&&slug(x)===h);if(s)setSec(s,sc)}
 
 /* notícias */
 let feedAll=false;
@@ -1254,7 +1256,7 @@ if(!INFRAME&&!standalone&&!store.get("no-inst",0)&&/Mobi|iPhone|Android/.test(na
 if(U.length){const hh=x=>{const d=new Date(x);return String(d.getHours()).padStart(2,"0")+"h"+String(d.getMinutes()).padStart(2,"0")};
  const li=u=>`<li><time>${hh(u.dt)}</time><a href="${esc(u.u)}" target="_blank" rel="noopener">${esc(u.t)}</a><span>${esc(u.f)}</span></li>`;
  $("#urgL").innerHTML=li(U[0])+(U.length>1?`<li class="mais"><button type="button" id="urgMais">+ ${U.length-1} ${U.length>2?"alertas":"alerta"} nas últimas 24h</button></li>`+U.slice(1,6).map(li).join("").replace(/<li>/g,'<li class="ex" hidden>'):"");
- $("#urgQ").textContent="";$("#urg").hidden=false;
+ $("#urgQ").textContent="";
  const bm=$("#urgMais");if(bm)bm.onclick=()=>{document.querySelectorAll("#urgL .ex").forEach(x=>x.hidden=false);bm.parentNode.remove()}}
 
 /* baixar app */

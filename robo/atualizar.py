@@ -282,6 +282,10 @@ def atualizar_urgente(d):
     vistos = {chave_url(u["u"]) for u in antigos}
     tit = [palavras(u["t"]) for u in antigos]
     novos = []
+    nac_ant = d.get("nacional", [])
+    nac_vis = {chave_url(u["u"]) for u in nac_ant}
+    nac_tit = [palavras(u["t"]) for u in nac_ant]
+    nac = []
     for url, nome in FEEDS_URG:
         try:
             itens = fonte_feed(url, nome)
@@ -293,6 +297,10 @@ def atualizar_urgente(d):
                 continue
             k = chave_url(it["u"])
             txt = sem_acento(it["t"] + " " + (it.get("s") or ""))
+            if k not in nac_vis and not parecida(it["t"], nac_tit) and not any(x in txt for x in ANUNCIO):
+                nac_vis.add(k)
+                nac_tit.append(palavras(it["t"]))
+                nac.append({"t": it["t"], "u": it["u"], "f": nome, "dt": it["dt"].strftime("%Y-%m-%dT%H:%M:00-03:00")})
             if k in vistos or parecida(it["t"], tit) or not e_urgente(sem_acento(it["t"])):
                 continue
             if any(x in txt for x in ANUNCIO):
@@ -305,6 +313,9 @@ def atualizar_urgente(d):
     L = [u for u in novos + antigos if u.get("dt", "") >= lim]
     L.sort(key=lambda u: u["dt"], reverse=True)
     d["urgente"] = L[:8]
+    NL = [u for u in nac + nac_ant if u.get("dt", "") >= lim]
+    NL.sort(key=lambda u: u["dt"], reverse=True)
+    d["nacional"] = NL[:30]
     print(f"{len(novos)} urgente(s) nova(s)")
     return len(novos)
 
