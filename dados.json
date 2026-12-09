@@ -1,6 +1,20 @@
 {
- "atualizado": "2026-12-09T11:42:00-03:00",
+ "atualizado": "2026-12-09T11:46:00-03:00",
  "noticias": [
+  {
+   "c": "Cultura",
+   "lo": 0,
+   "d": "2026-12-09",
+   "h": "11h41",
+   "t": "Zé da Pisadinha, Marcelo & Rayane e Caviar com Rapadura vão animar os 31 anos de Wall Ferraz",
+   "s": "Festa terá oito atrações nos dias 11 e 12 de dezembro, com shows a partir das 22h",
+   "f": "O Oeirense",
+   "u": "https://ooeirense.com.br/cidades/ze-da-pisadinha-marcelo-rayane-e-caviar-com-rapadura-vao-animar-os-31-anos-de-wall-ferraz",
+   "k": "stage",
+   "id": 51,
+   "p": "n/51-ze-da-pisadinha-marcelo-rayane-e-caviar-com-rapadura-vao-animar-os-31.html",
+   "pi": "n/51.jpg"
+  },
   {
    "c": "Polícia",
    "lo": 0,
@@ -14,6 +28,20 @@
    "id": 46,
    "p": "n/46-acidente-entre-floriano-e-jerumenha-deixa-um-homem-morto.html",
    "pi": "n/46.jpg"
+  },
+  {
+   "c": "Polícia",
+   "lo": 1,
+   "d": "2026-12-09",
+   "h": "09h04",
+   "t": "World Viagens e Consultoria celebra um ano de sede física em Oeiras com crescimento e pacotes quase esgotados",
+   "s": "Empresa comemorou a data neste domingo (6), reunindo familiares e clientes para celebrar os resultados e agradecer a confiança do público",
+   "f": "Mural da Vila",
+   "u": "https://www.muraldavila.com.br/noticias/world-viagens-e-consultoria-celebra-um-ano-de-sede-fisica-em-oeiras-com-crescimento-e-pacotes-quase-esgotados-89262.html",
+   "k": "police",
+   "id": 52,
+   "p": "n/52-world-viagens-e-consultoria-celebra-um-ano-de-sede-fisica-em-oeiras-co.html",
+   "pi": "n/52.jpg"
   },
   {
    "c": "Cidade",
@@ -42,6 +70,36 @@
    "id": 47,
    "p": "n/47-policia-prende-homem-pela-segunda-vez-em-uma-semana-em-pio-ix.html",
    "pi": "n/47.jpg"
+  },
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-09",
+   "h": "08h32",
+   "t": "Ouro duplo na modalidade Xadrez",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "MUNICÍPIO de Jardinópolis",
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sOGhHRlNZOWlmdVB0cTMyYzBDUlpNNW80NnN4YVV4ZC1LUjFjYnpTMUw3N1UyYTlyd2x4TzZjNjNLS0hRV2VRTTlid0VsU3F5WkE5azVfNEdVX293Uk9qOWw3MnIzNEl2YW5aaEx0N3M?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 54,
+   "p": "n/54-ouro-duplo-na-modalidade-xadrez.html",
+   "pi": "n/54.jpg"
+  },
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-09",
+   "h": "08h31",
+   "t": "Dedo de Prosa: xadrez nas escolas",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "Senado Federal",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNblE3T1MwMzZZWWVqSTBZS3owb0t1aUFfNUZ1UGVBZFVQeER6R0dQX3IxQVBDSTdSa0liVm1LRi1iS2c1RzNOSzR1dDlETVJoQWl4SGo1cDh1dS1OaURscEdZeDNMLUltbXgtT1FxZ0xhMlN1ZnJFLVdOaVp2VzNVR1c3VzdsT3VsaFM1T21xLVpJRXhVZUJORDJn?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 53,
+   "p": "n/53-dedo-de-prosa-xadrez-nas-escolas.html",
+   "pi": "n/53.jpg"
   },
   {
    "c": "Cidade",
@@ -628,8 +686,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612091142",
- "voz_t": "e4a0396ebd",
+ "voz": "202612091146",
+ "voz_t": "0328ce23bb",
  "urgente": [
   {
    "t": "ChatGPT ajudou autora de massacre em escola no Canadá a evitar ser descoberta enquanto planejava ataque, diz processo",
@@ -689,6 +747,84 @@
   }
  ],
  "nacional": [
+  {
+   "t": "Resgate animal: bombeiros salvam tucano ferido e cachorro que passou a noite preso em bueiro em MG; veja vídeo",
+   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/09/resgate-animal-bombeiros-salvam-tucano-ferido-e-cachorro-que-passou-a-noite-preso-em-bueiro-em-mg-veja-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T11:44:00-03:00"
+  },
+  {
+   "t": "CCJ do Senado aprova projeto que aumenta penas para crimes contra crianças e adolescentes",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/09/ccj-do-senado-aprova-projeto-que-aumenta-penas-para-crimes-contra-criancas-e-adolescentes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T11:43:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: BDP de quarta-feira, 9 de dezembro de 2026",
+   "u": "https://g1.globo.com/pa/para/edicao/2026/12/09/videos-bdp-de-quarta-feira-9-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T11:41:00-03:00"
+  },
+  {
+   "t": "Idoso sequestrado contou à polícia que ficou quatro dias dentro de carro; 'Estava muito debilitado', diz policial",
+   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/09/sequestro-idoso-itapeva.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T11:40:00-03:00"
+  },
+  {
+   "t": "Inova Norte - Summit 2026 reúne 400 pessoas e debate soberania digital na região",
+   "u": "https://g1.globo.com/ro/rondonia/especial-publicitario/nbs-telecom/noticia/2026/12/09/inova-norte-summit-2026-reune-400-pessoas-e-debate-soberania-digital-na-regiao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T11:40:00-03:00"
+  },
+  {
+   "t": "Ponte desaba e deixa moradores da zona rural de Piracicaba ilhados após chuvas; entenda",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/09/ponte-desaba-e-deixa-moradores-da-zona-rural-de-piracicaba-ilhados-apos-chuvas-entenda.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T11:40:00-03:00"
+  },
+  {
+   "t": "Projeto que acaba com prescrição para crime de estupro avança no Senado",
+   "u": "https://www.cnnbrasil.com.br/politica/projeto-que-acaba-com-prescricao-para-crime-de-estupro-avanca-no-senado/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T11:40:00-03:00"
+  },
+  {
+   "t": "Anthropic vai impedir usuários de desenvolver métodos novos ou aprimorados para quebrar criptografia",
+   "u": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/09/anthropic-vai-impedir-usuarios-de-desenvolver-metodos-novos-ou-aprimorados-para-quebrar-criptografia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T11:39:00-03:00"
+  },
+  {
+   "t": "Mais de 230 kg de maconha e folhas de coca são apreendidos em MT e GO",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/09/mais-de-230-kg-de-maconha-e-folhas-de-coca-sao-apreendidos-em-mt-e-go.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T11:39:00-03:00"
+  },
+  {
+   "t": "Eisenkot fecha acordo com ultraortodoxos para tirar Netanyahu",
+   "u": "https://www.cnnbrasil.com.br/internacional/eisenkot-fecha-acordo-com-ultraortodoxos-para-tirar-netanyahu/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T11:39:00-03:00"
+  },
+  {
+   "t": "Operação mira esquema de lavagem do jogo do bicho em três estados",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/operacao-mira-esquema-de-lavagem-do-jogo-do-bicho-em-tres-estados/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T11:38:00-03:00"
+  },
+  {
+   "t": "Insistir em “plano Moretti” vai gerar problemas pela frente, diz Meirelles",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/insistir-em-plano-moretti-vai-gerar-problemas-pela-frente-diz-meirelles/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T11:37:00-03:00"
+  },
+  {
+   "t": "Protecionismo e barreiras comerciais desafiam agro brasileiro em 2027",
+   "u": "https://www.cnnbrasil.com.br/agro/protecionismo-e-barreiras-comerciais-desafiam-agro-brasileiro-em-2027/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T11:36:00-03:00"
+  },
   {
    "t": "Fazenda onde as abelhas têm lugar: cafés polinizados viram selo de qualidade",
    "u": "https://g1.globo.com/mg/sul-de-minas/especial-publicitario/fazenda-caxambu-e-aracacu-cafeicultura-natural-cafe-terra-e-futuro/noticia/2026/12/09/fazenda-onde-as-abelhas-tem-lugar-cafes-polinizados-viram-selo-de-qualidade.ghtml",
@@ -790,84 +926,6 @@
    "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-gazeta-meio-dia-edicao-regional.ghtml",
    "f": "g1",
    "dt": "2026-12-09T11:29:00-03:00"
-  },
-  {
-   "t": "Criança de 8 anos é resgatada acorrentada a cadeira dentro de casa em Manaus; VÍDEO",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/09/crianca-de-8-anos-e-resgatada-acorrentada-a-cadeira-dentro-de-casa-em-manaus-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T11:28:00-03:00"
-  },
-  {
-   "t": "Forte temporal causa mortes e destruição no Paraguai",
-   "u": "https://www.cnnbrasil.com.br/internacional/forte-temporal-causa-mortes-e-destruicao-no-paraguai/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T11:28:00-03:00"
-  },
-  {
-   "t": "Bebê de 45 dias é resgatado por guardas municipais após ficar trancado em carro em Fortaleza",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/09/bebe-de-45-dias-e-resgatado-por-guardas-municipais-apos-ficar-trancado-em-carro-em-fortaleza.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T11:27:00-03:00"
-  },
-  {
-   "t": "EPTV 1 Piracicaba ao vivo",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/ao-vivo/eptv-1-piracicaba-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T11:27:00-03:00"
-  },
-  {
-   "t": "AO VIVO: Assista ao JAC1 com Quésia Melo",
-   "u": "https://g1.globo.com/ac/acre/ao-vivo/ao-vivo-assista-ao-jac1-com-quesia-melo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T11:26:00-03:00"
-  },
-  {
-   "t": "Incêndio destrói maquinário e parte de fábrica de calçados em Campina Grande",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/09/incendio-destroi-maquinario-e-parte-de-fabrica-de-calcados-em-campina-grande.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T11:25:00-03:00"
-  },
-  {
-   "t": "Égua abandonada após dar à luz morre horas depois de ser resgatada em Uberlândia",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/09/egua-abandonada-apos-dar-a-luz-morre-horas-depois-de-ser-resgatada-em-uberlandia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T11:24:00-03:00"
-  },
-  {
-   "t": "Futurofobia: especialistas explicam por que jovens buscam conselhos em IA e quais são os riscos",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/planeta-atlantida/noticia/2026/12/09/futurofobia-especialistas-explicam-jovens-buscam-conselhos-ia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T11:22:00-03:00"
-  },
-  {
-   "t": "Integração intermodal supera desafios e mantém operações regionais no Norte",
-   "u": "https://g1.globo.com/am/amazonas/especial-publicitario/yamalog/noticia/2026/12/09/integracao-intermodal-supera-desafios-e-mantem-operacoes-regionais-no-norte.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T11:22:00-03:00"
-  },
-  {
-   "t": "Pequenas mudanças podem transformar a casa sem exigir uma grande reforma",
-   "u": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/vilarejo/vilarejo-solucao-em-casa/noticia/2026/12/09/pequenas-mudancas-podem-transformar-a-casa-sem-exigir-uma-grande-reforma.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T11:22:00-03:00"
-  },
-  {
-   "t": "Do café ao celular: os portos estão na rotina de milhões de brasileiros",
-   "u": "https://g1.globo.com/sp/santos-regiao/especial-publicitario/jornal-a-tribuna/noticia/2026/12/09/do-cafe-ao-celular-os-portos-estao-na-rotina-de-milhoes-de-brasileiros.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T11:22:00-03:00"
-  },
-  {
-   "t": "Macaé reduz letalidade violenta em 84% e apresenta modelo de segurança",
-   "u": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/prefeitura-de-macae/capital-de-energia-e-do-orgulho-de-ser-macaense/noticia/2026/12/09/macae-reduz-letalidade-violenta-em-84percent-e-apresenta-modelo-de-seguranca.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T11:22:00-03:00"
-  },
-  {
-   "t": "Sergio Moro anuncia 8 novos secretários que assumirão pastas no Paraná em 2027; veja quem são",
-   "u": "https://g1.globo.com/pr/parana/noticia/2026/12/09/sergio-moro-anuncia-novos-secretarios-que-assumirao-pastas-no-parana-em-2027-veja-quem-sao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T11:22:00-03:00"
   }
  ]
 }
