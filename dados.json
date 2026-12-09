@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T20:11:00-03:00",
+ "atualizado": "2026-12-09T20:12:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -832,6 +832,18 @@
    "dt": "2026-12-09T19:57:00-03:00"
   },
   {
+   "t": "Crocodilos são encontrados em “centro de tortura” de facção no Equador",
+   "u": "https://www.cnnbrasil.com.br/internacional/crocodilos-sao-encontrados-em-centro-de-tortura-de-faccao-no-equador/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T19:55:00-03:00"
+  },
+  {
+   "t": "Fifa anuncia nova venda de ingressos para Copa do Mundo Feminina",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-mundo/fifa-anuncia-nova-venda-de-ingressos-para-copa-do-mundo-feminina/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T19:52:00-03:00"
+  },
+  {
    "t": "Resultados das Loterias Caixa",
    "u": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
    "f": "g1",
@@ -944,18 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/abrainc-propoe-usar-fundo-do-pre-sal-para-criar-faixa-5-do-mcmv/",
    "f": "CNN Brasil",
    "dt": "2026-12-09T19:32:00-03:00"
-  },
-  {
-   "t": "Troca de pneus vira caso de polícia após cliente receber cobrança de R$ 21,5 mil por serviços que diz não ter autorizado",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/09/troca-de-pneus-vira-caso-de-policia-apos-cliente-receber-cobranca-de-r-215-mil-por-servicos-que-diz-nao-ter-autorizado.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T19:32:00-03:00"
-  },
-  {
-   "t": "No mundo, 35 jornalistas foram mortos por exercer a profissão",
-   "u": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/no-mundo-35-jornalistas-foram-mortos-por-exercer-profissao",
-   "f": "Agência Brasil",
-   "dt": "2026-12-09T19:31:00-03:00"
   }
  ]
 }
