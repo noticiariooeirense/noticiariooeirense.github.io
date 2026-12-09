@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T18:45:00-03:00",
+ "atualizado": "2026-12-09T18:50:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -720,6 +720,13 @@
  "voz_t": "4de8ec9c9b",
  "urgente": [
   {
+   "t": "Jovem entra em área alagada e salva cachorro durante enchente em Lençóis Paulista; VÍDEO",
+   "s": "Jovem entra em área alagada e salva cachorro durante enchente em Lençóis Paulista O vídeo de um jovem entrando em uma área alagada para resgatar um cachorro...",
+   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/09/jovem-entra-em-area-alagada-e-salva-cachorro-durante-enchente-em-lencois-paulista-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:45:00-03:00"
+  },
+  {
    "t": "Quem é Abelardo de la Espriella, presidente da Colômbia que diz ter sido alvo de atentado",
    "s": "O presidente da Colômbia, Abelardo de la Espriella, fala durante uma entrevista coletiva na sede da Procuradoria-Geral, em Bogotá, em 18 de novembro de 2026.",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/09/quem-e-abelardo-de-la-espriella-presidente-da-colombia-que-diz-ter-sido-alvo-de-atentado.ghtml",
@@ -767,16 +774,57 @@
    "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/09/capotamento-deixa-feridos-e-provoca-congestionamento-na-castello-branco-em-sao-roque.ghtml",
    "f": "g1",
    "dt": "2026-12-09T16:12:00-03:00"
-  },
-  {
-   "t": "Bombardeio militar mata 10 suspeitos de integrar grupo criminoso na Colômbia",
-   "s": "Pelo menos 10 suspeitos de integrar o grupo armado Clã do Golfo, da Colômbia, morreram em um bombardeio realizado pelas Forças Armadas no departamento de...",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/09/bombardeio-militar-mata-10-suspeitos-de-integrar-grupo-criminoso-na-colombia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:18:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Três propriedades no Paraná recebem quase R$ 2 milhões em multas por construções irregulares e desmatamento em área de preservação",
+   "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/09/propriedades-no-parana-recebem-quase-r-2-milhoes-em-multas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:48:00-03:00"
+  },
+  {
+   "t": "Polícia pede internação de adolescente suspeito de matar amigo a tiros em Cuiabá",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/09/policia-pede-internacao-de-adolescente-suspeito-de-matar-amigo-a-tiros-em-cuiaba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:48:00-03:00"
+  },
+  {
+   "t": "Parcães: cidade de SP tem 246 parques para cachorros; número de pets nos lares da capital quase dobrou em dez anos",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/09/parcaes-cidade-de-sp-tem-246-parques-para-cachorros-numero-de-pets-nos-lares-da-capital-quase-dobrou-em-dez-anos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:47:00-03:00"
+  },
+  {
+   "t": "Justiça determina que homem que se masturbou em academia de condomínio na BA pague R$ 25 mil de indenização",
+   "u": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/09/justica-determina-indenizacao-para-vitima-de-homem-que-se-masturbou-em-academia-de-feira-de-santana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:45:00-03:00"
+  },
+  {
+   "t": "Jovem entra em área alagada e salva cachorro durante enchente em Lençóis Paulista; VÍDEO",
+   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/09/jovem-entra-em-area-alagada-e-salva-cachorro-durante-enchente-em-lencois-paulista-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:45:00-03:00"
+  },
+  {
+   "t": "Câmara deve votar projeto que aumenta impostos de big techs e bancos",
+   "u": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:45:00-03:00"
+  },
+  {
+   "t": "De pedido para trocar roupa de bebê a câmera estragada: veja detalhes do sequestro de recém-nascido em hospital de Goiânia há quase 30 anos que nunca foi desvendado",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/09/de-pedido-para-trocar-roupa-de-bebe-a-camera-estragada-veja-detalhes-do-sequestro-de-recem-nascido-em-hospital-de-goiania-ha-quase-30-anos-que-nunca-foi-desvendado.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:44:00-03:00"
+  },
+  {
+   "t": "Freio a pautas-bomba deve ser ajuda do STF a Lula 4",
+   "u": "https://www.cnnbrasil.com.br/politica/freio-a-pautas-bomba-deve-ser-ajuda-do-stf-a-lula-4/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T18:43:00-03:00"
+  },
   {
    "t": "EPTV 2 Campinas ao vivo",
    "u": "https://g1.globo.com/sp/campinas-regiao/ao-vivo/veja-o-eptv-2-campinas-ao-vivo.ghtml",
@@ -802,10 +850,22 @@
    "dt": "2026-12-09T18:42:00-03:00"
   },
   {
+   "t": "PEC do ajuste fiscal precisa chegar “redonda” para votação, diz relator",
+   "u": "https://www.cnnbrasil.com.br/politica/pec-do-ajuste-fiscal-precisa-chegar-redonda-para-votacao-diz-relator/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T18:41:00-03:00"
+  },
+  {
    "t": "Círio de N. Sra. da Conceição 2027 terá como tema ‘Maria Imaculada, Mãe que nos busca e leva a Jesus’",
    "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/09/cirio-de-n-sra-da-conceicao-2027-tera-como-tema-maria-imaculada-mae-que-nos-busca-e-leva-a-jesus.ghtml",
    "f": "g1",
    "dt": "2026-12-09T18:40:00-03:00"
+  },
+  {
+   "t": "Rio de Janeiro registra alta de casos de Covid-19 em novembro",
+   "u": "https://www.cnnbrasil.com.br/saude/rio-de-janeiro-registra-alta-de-casos-de-covid-19-em-novembro/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T18:37:00-03:00"
   },
   {
    "t": "Assista ao BATV da TV Subaé",
@@ -880,82 +940,22 @@
    "dt": "2026-12-09T18:24:00-03:00"
   },
   {
+   "t": "PL do ajuste: relator inclui “imposto do pecado” e tira tributação do agro",
+   "u": "https://www.cnnbrasil.com.br/politica/pl-do-ajuste-relator-inclui-imposto-do-pecado-e-tira-tributacao-do-agro/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T18:23:00-03:00"
+  },
+  {
+   "t": "Presidente da Colômbia diz que foi alvo de ataque de drone que matou mulher",
+   "u": "https://www.cnnbrasil.com.br/internacional/presidente-da-colombia-diz-que-foi-alvo-de-ataque-de-drone-letal/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T18:23:00-03:00"
+  },
+  {
    "t": "Câmara de Campinas convoca sessões extraordinárias para votar reforma da Previdência em definitivo nesta quinta",
    "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/09/camara-de-campinas-convoca-sessoes-extraordinarias-para-votar-reforma-da-previdencia-em-definitivo-nesta-quinta.ghtml",
    "f": "g1",
    "dt": "2026-12-09T18:22:00-03:00"
-  },
-  {
-   "t": "Suspeita de sarna humana em cidades do interior de SP: veja sintomas, tratamento e prevenção",
-   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/09/suspeita-de-sarna-humana-em-cidades-do-interior-de-sp-veja-sintomas-tratamento-e-prevencao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T18:20:00-03:00"
-  },
-  {
-   "t": "'Rei do brega-funk e influenciador': quem é Anderson Neiff, alvo de ação indenizatória de R$ 12 milhões por propaganda ilegal de bets",
-   "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/09/rei-do-brega-funk-e-influenciador-quem-e-anderson-neiff-alvo-de-acao-agu.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T18:20:00-03:00"
-  },
-  {
-   "t": "Equador recupera crocodilos usados por grupo para desaparecer com vítimas",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/09/equador-recupera-crocodilos-usados-por-grupo-para-desaparecer-com-vitimas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T18:19:00-03:00"
-  },
-  {
-   "t": "Defesa Civil emite alerta severo para chuva com raios, ventos e granizo em São José e Jacareí",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/09/defesa-civil-emite-alerta-severo-para-chuva-com-raios-ventos-e-granizo-em-sao-jose-e-jacarei.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T18:17:00-03:00"
-  },
-  {
-   "t": "Deputados aprovam aumento de 59% no salário da governadora; vice e secretários também têm remuneração reajustada",
-   "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/09/deputados-aprovam-aumento-de-59percent-no-salario-da-governadora-vice-e-secretarios-tambem-tem-remuneracao-reajustada.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T18:17:00-03:00"
-  },
-  {
-   "t": "Trânsito sofre mudanças para realização do Natal Encantado em Feira de Santana; veja alterações",
-   "u": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/09/mudancas-no-transito-em-feira-de-santana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T18:15:00-03:00"
-  },
-  {
-   "t": "Carnaval 2027: após ação do MP, gestão Nunes diz que vai contratar estudos de segurança para 10 circuitos de megablocos",
-   "u": "https://g1.globo.com/sp/sao-paulo/carnaval/2027/noticia/2026/12/09/carnaval-2027-apos-acao-do-mp-gestao-nunes-diz-que-vai-contratar-estudos-de-seguranca-para-10-circuitos-de-megablocos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T18:14:00-03:00"
-  },
-  {
-   "t": "Quem é Abelardo de la Espriella, presidente da Colômbia que diz ter sido alvo de atentado",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/09/quem-e-abelardo-de-la-espriella-presidente-da-colombia-que-diz-ter-sido-alvo-de-atentado.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T18:14:00-03:00"
-  },
-  {
-   "t": "Ajuste fiscal: relator de taxação das big techs legaliza cigarro eletrônico e retira IR sobre alta renda do agronegócio",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/09/ajuste-fiscal-relator-de-taxacao-das-big-techs-legaliza-cigarro-eletronico-e-retira-ir-sobre-alta-renda-do-agronegocio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T18:14:00-03:00"
-  },
-  {
-   "t": "Jovem morto a tiros em Cuiabá estava hospedado na casa de amigo havia três dias a trabalho, diz delegado",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/09/jovem-morto-a-tiros-em-cuiaba-estava-hospedado-na-casa-de-amigo-havia-tres-dias-a-trabalho-diz-delegado.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T18:11:00-03:00"
-  },
-  {
-   "t": "Martinópolis decreta situação de emergência após temporal causar diversos danos na cidade",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/09/martinopolis-decreta-situacao-de-emergencia-apos-temporal-causar-diversos-danos-na-cidade.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T18:10:00-03:00"
-  },
-  {
-   "t": "Justiça anula punição a professora de Instituto Federal do ES que produz conteúdo adulto na internet",
-   "u": "https://g1.globo.com/es/espirito-santo/sul-es/noticia/2026/12/09/justica-anula-punicao-a-professora-de-instituto-federal-do-es-que-produz-conteudo-adulto-na-internet.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T18:08:00-03:00"
   }
  ]
 }
