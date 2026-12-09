@@ -31,12 +31,12 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           fim=$(( $(date +%s) + 3300 ))
           while :; do
-            git pull -q --rebase origin main || true
+            git pull -q --rebase --autostash origin main || true
             python robo/atualizar.py || echo "falhou nesta rodada"
-            git add dados.json manchetes.mp3 sitemap.xml n
+            git add dados.json manchetes.mp3 sitemap.xml n leve.html post.html
             if ! git diff --cached --quiet; then
               git commit -q -m "Atualização automática $(TZ=America/Fortaleza date '+%d/%m %H:%M')"
-              git pull -q --rebase origin main && git push -q || echo "push falhou"
+              git pull -q --rebase --autostash origin main && git push -q || echo "push falhou"
             fi
             h=$(TZ=America/Fortaleza date +%H)
             if [ "$h" = "12" ] || [ "$h" = "18" ]; then espera=290; else espera=590; fi
