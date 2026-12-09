@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T18:19:00-03:00",
+ "atualizado": "2026-12-09T18:24:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -748,6 +748,13 @@
    "dt": "2026-12-09T16:37:00-03:00"
   },
   {
+   "t": "Queda de torre de energia deixa seis mortos em Minas Gerais",
+   "s": "Acidente ocorreu na zona rural de Engenheiro Navarro e mobilizou bombeiros e aeronave de resgate",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/queda-de-torre-de-energia-deixa-seis-mortos-em-minas-gerais/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T16:17:00-03:00"
+  },
+  {
    "t": "Tempestade no Paraguai desaloja 3 mil famílias e deixa pelo menos 11 mortos",
    "s": "Temporal de mais de 100 km/h tirou a energia de 80% da população da região metropolitana da capital e 25% no resto do país;",
    "u": "https://www.cnnbrasil.com.br/internacional/tempestade-no-paraguai-desaloja-familias-e-deixa-mortos/",
@@ -767,16 +774,33 @@
    "u": "https://g1.globo.com/mundo/noticia/2026/12/09/bombardeio-militar-mata-10-suspeitos-de-integrar-grupo-criminoso-na-colombia.ghtml",
    "f": "g1",
    "dt": "2026-12-09T15:18:00-03:00"
-  },
-  {
-   "t": "Região Leste de Minas registra nove mortes por Covid-19 entre novembro e início de dezembro",
-   "s": "Região Leste de Minas registra nove mortes por Covid-19 entre novembro e início de dezembro Adobe Stock Nove pessoas morreram por Covid-19 na região Leste de...",
-   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/09/regiao-leste-de-minas-registra-nove-mortes-por-covid-19-entre-novembro-e-inicio-de-dezembro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:09:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Câmara de Campinas convoca sessões extraordinárias para votar reforma da Previdência em definitivo nesta quinta",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/09/camara-de-campinas-convoca-sessoes-extraordinarias-para-votar-reforma-da-previdencia-em-definitivo-nesta-quinta.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:22:00-03:00"
+  },
+  {
+   "t": "Suspeita de sarna humana em cidades do interior de SP: veja sintomas, tratamento e prevenção",
+   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/09/suspeita-de-sarna-humana-em-cidades-do-interior-de-sp-veja-sintomas-tratamento-e-prevencao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:20:00-03:00"
+  },
+  {
+   "t": "'Rei do brega-funk e influenciador': quem é Anderson Neiff, alvo de ação indenizatória de R$ 12 milhões por propaganda ilegal de bets",
+   "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/09/rei-do-brega-funk-e-influenciador-quem-e-anderson-neiff-alvo-de-acao-agu.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:20:00-03:00"
+  },
+  {
+   "t": "Equador recupera crocodilos usados por grupo para desaparecer com vítimas",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/09/equador-recupera-crocodilos-usados-por-grupo-para-desaparecer-com-vitimas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:19:00-03:00"
+  },
   {
    "t": "Defesa Civil emite alerta severo para chuva com raios, ventos e granizo em São José e Jacareí",
    "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/09/defesa-civil-emite-alerta-severo-para-chuva-com-raios-ventos-e-granizo-em-sao-jose-e-jacarei.ghtml",
@@ -932,30 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/politica/tabata-a-cnn-apoiamos-ajuste-fiscal-mas-nao-com-corte-na-educacao/",
    "f": "CNN Brasil",
    "dt": "2026-12-09T17:49:00-03:00"
-  },
-  {
-   "t": "Brasil tem 208 municípios com mais divórcios que casamentos",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/09/brasil-municipios-mais-divorcios-que-casamentos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:49:00-03:00"
-  },
-  {
-   "t": "Montes Claros está em situação de alto risco para dengue; 10 em cada 100 imóveis tinham criadouros do mosquito",
-   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/09/montes-claros-esta-em-situacao-de-alto-risco-para-dengue-10-em-cada-100-imoveis-tinham-criadouros-do-mosquito.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:48:00-03:00"
-  },
-  {
-   "t": "CrediSIS viabiliza R$ 30 milhões do Fundo Clima para projeto sustentável",
-   "u": "https://g1.globo.com/ro/rondonia/especial-publicitario/credisis/credisis-nos-somos-cooperativa/noticia/2026/12/09/credisis-viabiliza-r-30-milhoes-do-fundo-clima-para-projeto-sustentavel.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:48:00-03:00"
-  },
-  {
-   "t": "Emenda para retirar educação de ajuste fiscal já tem apoio de 42 senadores",
-   "u": "https://www.cnnbrasil.com.br/politica/emenda-para-retirar-educacao-de-ajuste-fiscal-ja-tem-apoio-de-42-senadores/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T17:47:00-03:00"
   }
  ]
 }
