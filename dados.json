@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T13:23:00-03:00",
+ "atualizado": "2026-12-09T13:24:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -778,10 +778,40 @@
  ],
  "nacional": [
   {
+   "t": "Homem suspeito de esfaquear mulher durante discussão é preso em Ribeirão Branco",
+   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/09/homem-suspeito-de-esfaquear-mulher-durante-discussao-e-preso-em-ribeirao-branco.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T13:17:00-03:00"
+  },
+  {
+   "t": "Residencial Jequitibá apresenta decorado e convida público a conhecer projeto",
+   "u": "https://g1.globo.com/sp/santos-regiao/especial-publicitario/construtora-arco-iris-mar/noticia/2026/12/09/residencial-jequitiba-apresenta-decorado-e-convida-publico-a-conhecer-projeto.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T13:17:00-03:00"
+  },
+  {
+   "t": "Palco Gospel do réveillon terá Maria Marçal, Samuel Eleotério e outros artistas no Leme; público esperado é de 100 mil pessoas",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/09/palco-gospel-do-reveillon-no-leme-line-up.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T13:17:00-03:00"
+  },
+  {
+   "t": "União é condenada a pagar R$ 300 mil à família de indígena morto em disputa por terras há 13 anos em MS",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/09/uniao-e-condenada-a-pagar-r-300-mil-a-familia-de-indigena-morto-em-disputa-por-terras-ha-13-anos-em-ms.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T13:16:00-03:00"
+  },
+  {
    "t": "Hidroavião que matou dois homens em represa de Bragança tombou após tocar a água em posição inadequada, aponta Cenipa",
    "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/09/hidroaviao-que-matou-dois-homens-em-represa-de-braganca-tombou-apos-tocar-a-agua-em-posicao-inadequada-aponta-cenipa.ghtml",
    "f": "g1",
    "dt": "2026-12-09T13:14:00-03:00"
+  },
+  {
+   "t": "Ataque de Israel mata criança de oito anos e homem em Gaza, dizem médicos",
+   "u": "https://www.cnnbrasil.com.br/internacional/ataque-de-israel-mata-crianca-de-oito-anos-e-homem-em-gaza-dizem-medicos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T13:11:00-03:00"
   },
   {
    "t": "Frente fria e ciclone extratropical: entenda o que provocou chuva que alagou cidades da região de Campinas",
@@ -826,16 +856,34 @@
    "dt": "2026-12-09T13:06:00-03:00"
   },
   {
+   "t": "Lenda da Seleção Brasileira, Cristiane desperta interesse do Cruzeiro",
+   "u": "https://www.cnnbrasil.com.br/esportes/brasileirao/lenda-da-selecao-brasileira-cristiane-desperta-interesse-do-cruzeiro/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T13:02:00-03:00"
+  },
+  {
    "t": "De aldeias de Dourados ao Prêmio Multishow, Brô MC's vai dividir palco com Anitta",
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/09/de-aldeias-de-dourados-ao-premio-multishow-bro-mcs-vai-dividir-palco-com-anitta.ghtml",
    "f": "g1",
    "dt": "2026-12-09T13:02:00-03:00"
   },
   {
+   "t": "Jorge Oliveira assume presidência do TCU e se emociona ao citar Bolsonaro",
+   "u": "https://www.cnnbrasil.com.br/politica/jorge-oliveira-assume-presidencia-do-tcu-e-se-emociona-ao-citar-bolsonaro/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T13:01:00-03:00"
+  },
+  {
    "t": "Italva, Miracema e Porciúncula terão decoração e atrações gratuitas de Natal",
    "u": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/09/italva-miracema-e-porciuncula-terao-decoracao-e-atracoes-gratuitas-de-natal.ghtml",
    "f": "g1",
    "dt": "2026-12-09T13:01:00-03:00"
+  },
+  {
+   "t": "Meta perde recurso contra proibição de anúncios direcionados na UE",
+   "u": "https://www.cnnbrasil.com.br/economia/money/tecnologia/meta-perde-recurso-contra-proibicao-de-anuncios-direcionados-na-ue/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T13:00:00-03:00"
   },
   {
    "t": "Lotofácil: aposta de Goiás acerta 15 números e ganha mais de R$ 700 mil",
@@ -908,54 +956,6 @@
    "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/09/onibus-sem-ar-condicionado-devem-circular-com-cobrador-entenda-exigencia-dos-rodoviarios-em-greve-no-es.ghtml",
    "f": "g1",
    "dt": "2026-12-09T12:50:00-03:00"
-  },
-  {
-   "t": "Juiz de Fora registra 11 ocorrências após chuvas; bairro Filgueiras é o mais afetado",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/09/juiz-de-fora-registra-11-ocorrencias-apos-chuvas-bairro-filgueiras-e-o-mais-afetado.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T12:49:00-03:00"
-  },
-  {
-   "t": "Para FecomercioSP, faturamento do varejo paulista deve cair 6,8% em 2026",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/para-fecomerciosp-faturamento-do-varejo-paulista-deve-cair-68-em-2026/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T12:48:00-03:00"
-  },
-  {
-   "t": "Afeganistão e Paquistão afirmam ter realizado troca de ataques",
-   "u": "https://www.cnnbrasil.com.br/internacional/afeganistao-e-paquistao-afirmam-ter-realizado-troca-de-ataques/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T12:48:00-03:00"
-  },
-  {
-   "t": "Médicos fazem greve e suspendem atendimentos na UPA de Campos",
-   "u": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/09/medicos-fazem-greve-e-suspendem-atendimentos-na-upa-de-campos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T12:48:00-03:00"
-  },
-  {
-   "t": "CNN Brasil e Itatiaia são premiadas no 3º Prêmio ABDE de Jornalismo",
-   "u": "https://www.cnnbrasil.com.br/agro/cnn-brasil-e-itatiaia-sao-premiadas-no-3o-premio-abde-de-jornalismo/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T12:47:00-03:00"
-  },
-  {
-   "t": "Caminhão carregado com miúdos tomba e interdita parte de rodovia em Artur Nogueira",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/09/caminhao-carregado-com-miudos-tomba-e-interdita-parte-de-rodovia-em-artur-nogueira.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T12:47:00-03:00"
-  },
-  {
-   "t": "Morador em situação de rua fica ferido ao ser esfaqueado cinco vezes por homem em Caraguatatuba; suspeito é preso",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/09/morador-em-situacao-de-rua-fica-ferido-ao-ser-esfaqueado-cinco-vezes-por-homem-em-caraguatatuba-suspeito-e-preso.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T12:44:00-03:00"
-  },
-  {
-   "t": "Palmeiras x Toluca: escalações e onde assistir à Copa Intercontinental",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/palmeiras-x-toluca-escalacoes-e-onde-assistir-a-copa-intercontinental/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T12:42:00-03:00"
   }
  ]
 }
