@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T18:35:00-03:00",
+ "atualizado": "2026-12-09T18:40:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,6 +778,12 @@
  ],
  "nacional": [
   {
+   "t": "Voo que saiu do Brasil tem todos os 268 passageiros fiscalizados em operação antidrogas na França",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/09/voo-que-saiu-do-brasil-tem-todos-os-268-passageiros-fiscalizados-em-operacao-antidrogas-na-franca.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:35:00-03:00"
+  },
+  {
    "t": "Professor preso por abuso usou material de aula para abordar aluna de 9 anos, diz MP",
    "u": "https://g1.globo.com/ac/acre/noticia/2026/12/09/professor-preso-por-abuso-usou-material-de-aula-para-abordar-aluna-de-9-anos-diz-mp.ghtml",
    "f": "g1",
@@ -950,12 +956,6 @@
    "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/09/resultado-preliminar-do-concurso-da-saude-to-e-republicado-com-divisao-por-municipio-veja-como-consultar.ghtml",
    "f": "g1",
    "dt": "2026-12-09T18:01:00-03:00"
-  },
-  {
-   "t": "Câmara de SP aprova em 1º turno projeto que cria penduricalhos para procuradores municipais",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/09/camara-de-sp-aprova-em-1o-turno-projeto-que-cria-penduricalhos-para-procuradores-municipais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:59:00-03:00"
   }
  ]
 }
