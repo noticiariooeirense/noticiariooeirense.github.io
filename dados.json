@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T15:57:00-03:00",
+ "atualizado": "2026-12-09T16:07:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -778,6 +778,96 @@
  ],
  "nacional": [
   {
+   "t": "Vereador de Cuiabá é nomeado novo secretário de Educação de MT",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/09/vereador-de-cuiaba-e-nomeado-novo-secretario-de-educacao-de-mt.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:01:00-03:00"
+  },
+  {
+   "t": "Fed eleva juros dos EUA para a faixa de 4% a 4,25% ao ano",
+   "u": "https://g1.globo.com/economia/noticia/2026/12/09/decisao-fed-dezembro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:00:00-03:00"
+  },
+  {
+   "t": "EUA: Câmara vota para evitar shutdown, mas impasse no Senado continua",
+   "u": "https://www.cnnbrasil.com.br/internacional/eua-camara-vota-para-evitar-shutdown-mas-impasse-no-senado-continua/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T16:00:00-03:00"
+  },
+  {
+   "t": "Motociclista é preso suspeito de ameaçar mulher e provocar queda durante tentativa de roubo em Presidente Prudente",
+   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/09/motociclista-e-preso-suspeito-de-ameacar-mulher-e-provocar-queda-durante-tentativa-de-roubo-em-presidente-prudente.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:59:00-03:00"
+  },
+  {
+   "t": "Prazo prorrogado para CNH vencida acaba hoje; veja se sua renovação pode ser grátis",
+   "u": "https://g1.globo.com/carros/noticia/2026/12/09/cnh-prazo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:57:00-03:00"
+  },
+  {
+   "t": "Polícia prende mulher suspeita de maus-tratos contra pit bull em Piraju; animal foi resgatado",
+   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/09/policia-prende-mulher-suspeita-de-maus-tratos-contra-pit-bull-em-piraju-animal-foi-resgatado.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:57:00-03:00"
+  },
+  {
+   "t": "Mercado de carros cresceu no Brasil ‘destruindo valor da cadeia produtiva’, diz presidente da Anfavea",
+   "u": "https://g1.globo.com/carros/noticia/2026/12/09/anfavea-analise.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:57:00-03:00"
+  },
+  {
+   "t": "CNH anuncia Álvaro Pacini como novo presidente para a América Latina",
+   "u": "https://www.cnnbrasil.com.br/agro/cnh-anuncia-alvaro-pacini-como-novo-presidente-para-a-america-latina/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T15:57:00-03:00"
+  },
+  {
+   "t": "“Tudo Pode Ser Visto”: bastidores da cena do jantar com Seyfried e Fielder",
+   "u": "https://www.cnnbrasil.com.br/pop/cinema/tudo-pode-ser-visto-bastidores-da-cena-do-jantar-com-seyfried-e-fielder/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T15:57:00-03:00"
+  },
+  {
+   "t": "Mudança na jornada de trabalho pode encarecer produção de frango em até 7%",
+   "u": "https://www.cnnbrasil.com.br/agro/mudanca-na-jornada-de-trabalho-pode-encarecer-producao-de-frango-em-ate-7/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T15:55:00-03:00"
+  },
+  {
+   "t": "Funcionária terceirizada do Detran-AM é alvo de operação contra esquema de sonegação fiscal e pagamento de propina",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/09/funcionaria-terceirizada-do-detran-am-e-alvo-de-operacao-contra-esquema-de-sonegacao-fiscal-e-pagamento-de-propina.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:54:00-03:00"
+  },
+  {
+   "t": "Câmara de Belém aprova orçamento municipal de R$ 1,49 bilhão para 2027",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/09/camara-de-belem-aprova-orcamento-municipal-de-r-149-bilhao-para-2027.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:54:00-03:00"
+  },
+  {
+   "t": "31 toneladas de trilhos furtados da Transnordestina no Ceará são achados a quase 4 mil km, no RS",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/09/31-toneladas-de-trilhos-furtados-da-transnordestina-no-ceara-sao-achados-a-quase-4-mil-km-no-rs.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:54:00-03:00"
+  },
+  {
+   "t": "Sosa decide, Palmeiras vence Toluca e segue vivo no sonho do título mundial",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/sosa-decide-palmeiras-vence-toluca-e-segue-vivo-no-sonho-do-titulo-mundial/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T15:53:00-03:00"
+  },
+  {
+   "t": "Rubio rebate Zelensky e diz que fala sobre governo Trump é “ingrata”",
+   "u": "https://www.cnnbrasil.com.br/internacional/rubio-rebate-zelensky-e-diz-que-fala-sobre-governo-trump-e-ingrata/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T15:51:00-03:00"
+  },
+  {
    "t": "Abono salarial PIS/Pasep 2027: veja calendário de pagamentos, quem tem direito e as regras para receber",
    "u": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/09/abono-salarial-pispasep-2027-calendario-de-pagamentos.ghtml",
    "f": "g1",
@@ -866,96 +956,6 @@
    "u": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
    "f": "g1",
    "dt": "2026-12-09T15:35:00-03:00"
-  },
-  {
-   "t": "Homem morre após acidente entre carro e moto em João Pessoa",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/09/homem-morre-apos-acidente-entre-carro-e-moto-em-joao-pessoa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:34:00-03:00"
-  },
-  {
-   "t": "Indígenas Xikrin e Kayapó sofrem impactos de incêndio florestal em Porto de Moz, no Pará",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/09/indigenas-xikrin-e-kayapo-sofrem-impactos-de-incendio-florestal-em-porto-de-moz-no-para.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:33:00-03:00"
-  },
-  {
-   "t": "Celulares de Vinicius Drumond são entregues à polícia após desaparecimento no local do crime",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/09/celulares-de-vinicius-drumond-sao-entregues-a-policia-apos-desaparecimento-no-local-do-crime.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:33:00-03:00"
-  },
-  {
-   "t": "Após adiar decisão, UE propõe novas exigências para avicultura",
-   "u": "https://www.cnnbrasil.com.br/agro/apos-adiar-decisao-ue-propoe-novas-exigencias-para-avicultura/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T15:32:00-03:00"
-  },
-  {
-   "t": "Câmara deve votar projeto que aumenta impostos de big techs, bancos e produtores rurais de alta renda",
-   "u": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:32:00-03:00"
-  },
-  {
-   "t": "'Quando desmatamento cai, queimadas aumentam': por que o fogo avança na Amazônia sob Lula",
-   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/09/quando-desmatamento-cai-queimadas-aumentam-por-que-o-fogo-avanca-na-amazonia-sob-lula.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:32:00-03:00"
-  },
-  {
-   "t": "Morando sozinho pela primeira vez? Aprenda a limpar a casa sem complicação",
-   "u": "https://www.cnnbrasil.com.br/comportamento/casa-e-decoracao/morando-sozinho-pela-primeira-vez-aprenda-a-limpar-a-casa-sem-complicacao/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T15:30:00-03:00"
-  },
-  {
-   "t": "Orla de São Vicente terá nova área de lazer no lugar de quiosques",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/09/orla-de-sao-vicente-tera-nova-area-de-lazer-no-lugar-de-quiosques.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:29:00-03:00"
-  },
-  {
-   "t": "Barato da Cozinha: aprenda a fazer copa lombo assado com farofa crocante de bacon e frutas em calda para a ceia de Natal",
-   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/09/barato-da-cozinha-aprenda-a-fazer-copa-lombo-assado-com-farofa-crocante-de-bacon-e-frutas-em-calda-para-a-ceia-de-natal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:28:00-03:00"
-  },
-  {
-   "t": "Suspeito de ameaçar a mãe e danificar casa é conduzido à delegacia após perseguição no PI",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/09/suspeito-ameacar-mae-esperantina.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:28:00-03:00"
-  },
-  {
-   "t": "Novos vídeos mostram 40 homens arrebentando portão e agredindo mulheres em ocupação de SP; polícia identifica autor de tiros",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/09/novos-videos-mostram-40-homens-arrebentando-portao-e-agredindo-mulheres-em-ocupacao-de-sp-policia-identifica-autor-de-tiros.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:26:00-03:00"
-  },
-  {
-   "t": "Jornalista recém-formada morre aos 22 anos em Campo Grande",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/09/jornalista-recem-formada-morre-aos-22-anos-em-campo-grande.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:26:00-03:00"
-  },
-  {
-   "t": "TCE-SP suspende licitação de R$ 12,77 milhões para compra de ovos para merenda escolar em Suzano",
-   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/09/tce-sp-suspende-licitacao-de-r-1277-milhoes-para-compra-de-ovos-para-merenda-escolar-em-suzano.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:26:00-03:00"
-  },
-  {
-   "t": "Capitão veterano da 2ª Guerra Mundial morre aos 104 anos em Juiz de Fora",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/09/capitao-veterano-da-2a-guerra-mundial-morre-aos-104-anos-em-juiz-de-fora.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:26:00-03:00"
-  },
-  {
-   "t": "Relator atende ao governo e inclui MP do 'imposto do pecado' em projeto sobre big techs",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/09/relator-atende-ao-governo-e-inclui-mp-do-imposto-do-pecado-em-projeto-sobre-big-techs.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:24:00-03:00"
   }
  ]
 }
