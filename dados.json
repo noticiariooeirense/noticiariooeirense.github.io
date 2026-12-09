@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T19:31:00-03:00",
+ "atualizado": "2026-12-09T19:41:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -720,6 +720,13 @@
  "voz_t": "05dbb89d37",
  "urgente": [
   {
+   "t": "Microexplosão provoca queda de árvores, atinge veículos e causa transtornos no interior de SP",
+   "s": "Microexplosão provoca queda de árvores, atinge veículos e causa transtornos em Araraquara Uma microexplosão atmosférica causou transtornos na tarde desta...",
+   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/09/microexplosao-provoca-queda-de-arvores-atinge-veiculos-e-causa-transtornos-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T19:37:00-03:00"
+  },
+  {
    "t": "Jovem entra em área alagada e salva cachorro durante enchente em Lençóis Paulista; VÍDEO",
    "s": "Jovem entra em área alagada e salva cachorro durante enchente em Lençóis Paulista O vídeo de um jovem entrando em uma área alagada para resgatar um cachorro...",
    "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/09/jovem-entra-em-area-alagada-e-salva-cachorro-durante-enchente-em-lencois-paulista-video.ghtml",
@@ -767,16 +774,51 @@
    "u": "https://www.cnnbrasil.com.br/internacional/tempestade-no-paraguai-desaloja-familias-e-deixa-mortos/",
    "f": "CNN Brasil",
    "dt": "2026-12-09T16:16:00-03:00"
-  },
-  {
-   "t": "Capotamento deixa três feridos e provoca congestionamento na Castello Branco em São Roque",
-   "s": "Utilitário capotou na rodovia Castello Branco, em São Roque (SP), deixou três ocupantes feridos e provocou congestionamento de cerca de três quilômetros Portal...",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/09/capotamento-deixa-feridos-e-provoca-congestionamento-na-castello-branco-em-sao-roque.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T16:12:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Homem faz PIX de R$ 9 mil por engano e vai até a polícia pedir ajuda",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/09/homem-faz-pix-de-r-9-mil-por-engano-e-vai-ate-a-policia-pedir-ajuda.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T19:39:00-03:00"
+  },
+  {
+   "t": "Microexplosão provoca queda de árvores, atinge veículos e causa transtornos no interior de SP",
+   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/09/microexplosao-provoca-queda-de-arvores-atinge-veiculos-e-causa-transtornos-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T19:37:00-03:00"
+  },
+  {
+   "t": "Assista aos telejornais da TV Bahia",
+   "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T19:36:00-03:00"
+  },
+  {
+   "t": "Papai Noel dos Correios 2026: Mais de 50 cartinhas ainda aguardam adoção no AC",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/09/papai-noel-dos-correios-2026-mais-de-50-cartinhas-ainda-aguardam-adocao-no-ac.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T19:35:00-03:00"
+  },
+  {
+   "t": "Câmara de Mogi das Cruzes elege novo presidente até 2028",
+   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/09/camara-de-mogi-das-cruzes-elege-novo-presidente-ate-2028.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T19:33:00-03:00"
+  },
+  {
+   "t": "Troca de pneus vira caso de polícia após cliente receber cobrança de R$ 21,5 mil por serviços que diz não ter autorizado",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/09/troca-de-pneus-vira-caso-de-policia-apos-cliente-receber-cobranca-de-r-215-mil-por-servicos-que-diz-nao-ter-autorizado.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T19:32:00-03:00"
+  },
+  {
+   "t": "Polícia investiga como adolescente de 12 anos que morreu ao dirigir carro em SC teve acesso a veículo",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/09/policia-investiga-adolescente-12-anos-morreu-dirigir-carro-sc.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T19:30:00-03:00"
+  },
   {
    "t": "Tribunal de Contas rejeita renovação automática e manda DF fazer nova licitação no Pontão do Lago Sul",
    "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/09/tribunal-de-contas-rejeita-renovacao-automatica-e-manda-df-fazer-nova-licitacao-no-pontao-do-lago-sul.ghtml",
@@ -914,48 +956,6 @@
    "u": "https://g1.globo.com/ro/rondonia/ao-vivo/assista-ao-jro2-desta-quarta-feira-09.ghtml",
    "f": "g1",
    "dt": "2026-12-09T19:05:00-03:00"
-  },
-  {
-   "t": "Escolta policial e animais sedados: como será a transferência de ursos do zoo de Sorocaba para santuário",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/09/escolta-policial-e-animais-sedados-como-sera-a-transferencia-de-ursos-do-zoo-de-sorocaba-para-santuario.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T19:05:00-03:00"
-  },
-  {
-   "t": "Comandante dos EUA conta detalhes da missão contra Maduro e alega traição",
-   "u": "https://www.cnnbrasil.com.br/internacional/comandante-dos-eua-conta-detalhes-da-missao-contra-maduro-e-alega-traicao/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T19:04:00-03:00"
-  },
-  {
-   "t": "DPE-PA abre 100 vagas de estágio em direito com inscrições até 8 de janeiro; saiba como se inscrever",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/09/dpe-pa-abre-100-vagas-de-estagio-em-direito-com-inscricoes-ate-8-de-janeiro-saiba-como-se-inscrever.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T19:04:00-03:00"
-  },
-  {
-   "t": "Estudantes de escola pública do AP unem marabaixo e robótica e vencem prêmio nacional",
-   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/09/estudantes-de-escola-publica-do-ap-unem-marabaixo-e-robotica-e-vencem-premio-nacional.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T19:03:00-03:00"
-  },
-  {
-   "t": "Adolescente que estava desaparecido é encontrado carbonizado em antiga pista de kart em RO",
-   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/09/adolescente-que-estava-desaparecido-e-encontrado-carbonizado-em-antiga-pista-de-kart-em-ro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T19:03:00-03:00"
-  },
-  {
-   "t": "AO VIVO: Assista ao JAC2 com Quésia Melo",
-   "u": "https://g1.globo.com/ac/acre/ao-vivo/ao-vivo-assista-ao-jac2-com-quesia-melo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T19:03:00-03:00"
-  },
-  {
-   "t": "Assista ao Boa Noite Espírito Santo",
-   "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-boa-noite-espirito-santo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T19:02:00-03:00"
   }
  ]
 }
