@@ -1,6 +1,20 @@
 {
- "atualizado": "2026-12-09T18:24:00-03:00",
+ "atualizado": "2026-12-09T18:29:00-03:00",
  "noticias": [
+  {
+   "c": "Cidade",
+   "lo": 1,
+   "d": "2026-12-09",
+   "h": "18h21",
+   "t": "Prefeitura de Oeiras premia escritórios de contabilidade que se destacaram na Campanha Leão Amigo 2026",
+   "s": "Cerimônia também marcou o lançamento de editais de fomento para 2027 e a apresentação dos resultados do Projeto Semeando Dignidade",
+   "f": "Mural da Vila",
+   "u": "https://www.muraldavila.com.br/noticias/prefeitura-de-oeiras-premia-escritorios-de-contabilidade-que-se-destacaram-na-campanha-leao-amigo-2026-89263.html",
+   "k": "build",
+   "id": 66,
+   "p": "n/66-prefeitura-de-oeiras-premia-escritorios-de-contabilidade-que-se-destac.html",
+   "pi": "n/66.jpg"
+  },
   {
    "c": "Esporte",
    "lo": 0,
@@ -551,20 +565,6 @@
    "id": 10,
    "p": "n/10-agroindustria-do-piaui-preve-r-5-3-bilhoes-em-investimentos-e-9-4-mil.html",
    "pi": "n/10.jpg"
-  },
-  {
-   "c": "Cultura",
-   "lo": 1,
-   "d": "2026-12-04",
-   "h": "18h31",
-   "t": "Prefeitura de Oeiras paga premiações e bolsas de formação da PNAB",
-   "s": "Pagamentos fazem parte da Política Nacional Aldir Blanc de fomento à cultura.",
-   "f": "Mural da Vila",
-   "u": "https://www.muraldavila.com.br/noticias/prefeitura-de-oeiras-realiza-pagamento-de-premiacoes-e-bolsas-de-formacao-da-pnab-89250.html",
-   "k": "heritage",
-   "id": 15,
-   "p": "n/15-prefeitura-de-oeiras-paga-premiacoes-e-bolsas-de-formacao-da-pnab.html",
-   "pi": "n/15.jpg"
   }
  ],
  "agenda": [
@@ -716,8 +716,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612091708",
- "voz_t": "e7d0180f2c",
+ "voz": "202612091829",
+ "voz_t": "4de8ec9c9b",
  "urgente": [
   {
    "t": "Quem é Abelardo de la Espriella, presidente da Colômbia que diz ter sido alvo de atentado",
@@ -952,9 +952,9 @@
    "dt": "2026-12-09T17:51:00-03:00"
   },
   {
-   "t": "Tabata à CNN: Apoiamos ajuste fiscal, mas não com corte na educação",
-   "u": "https://www.cnnbrasil.com.br/politica/tabata-a-cnn-apoiamos-ajuste-fiscal-mas-nao-com-corte-na-educacao/",
-   "f": "CNN Brasil",
+   "t": "Brasil tem 208 municípios com mais divórcios que casamentos",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/09/brasil-municipios-mais-divorcios-que-casamentos.ghtml",
+   "f": "g1",
    "dt": "2026-12-09T17:49:00-03:00"
   }
  ]
