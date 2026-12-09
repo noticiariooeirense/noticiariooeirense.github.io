@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T15:16:00-03:00",
+ "atualizado": "2026-12-09T15:26:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -720,6 +720,13 @@
  "voz_t": "a62631603d",
  "urgente": [
   {
+   "t": "Bombardeio militar mata 10 suspeitos de integrar grupo criminoso na Colômbia",
+   "s": "Pelo menos 10 suspeitos de integrar o grupo armado Clã do Golfo, da Colômbia, morreram em um bombardeio realizado pelas Forças Armadas no departamento de...",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/09/bombardeio-militar-mata-10-suspeitos-de-integrar-grupo-criminoso-na-colombia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:18:00-03:00"
+  },
+  {
    "t": "Região Leste de Minas registra nove mortes por Covid-19 entre novembro e início de dezembro",
    "s": "Região Leste de Minas registra nove mortes por Covid-19 entre novembro e início de dezembro Adobe Stock Nove pessoas morreram por Covid-19 na região Leste de...",
    "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/09/regiao-leste-de-minas-registra-nove-mortes-por-covid-19-entre-novembro-e-inicio-de-dezembro.ghtml",
@@ -767,16 +774,69 @@
    "u": "https://www.cnnbrasil.com.br/internacional/oito-pessoas-morrem-no-paraguai-apos-forte-tempestade/",
    "f": "CNN Brasil",
    "dt": "2026-12-09T10:17:00-03:00"
-  },
-  {
-   "t": "Sumaré decreta situação de emergência e aprova auxílios para famílias atingidas por enchentes",
-   "s": "Nova Odessa, Sumaré e Americana iniciam trabalhos de rescaldo após enchentes A Prefeitura de Sumaré (SP) decretou situação de emergência nas áreas atingidas...",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/09/sumare-decreta-situacao-de-emergencia-e-aprova-auxilios-para-familias-atingidas-por-enchentes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T07:25:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Três homens são denunciados por tentativa de latrocínio contra casal em Volta Redonda",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/09/tres-homens-sao-denunciados-por-tentativa-de-latrocinio-contra-casal-em-volta-redonda.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:23:00-03:00"
+  },
+  {
+   "t": "Menino de 11 anos corre 3 km até delegacia para denunciar que padrasto agredia a mãe no Ceará",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/09/menino-de-11-anos-corre-3-km-ate-delegacia-para-denunciar-que-padrasto-agredia-a-mae-no-ceara.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:22:00-03:00"
+  },
+  {
+   "t": "Família de adolescente assassinada retira processo contra cantor D4vd, acusado do crime",
+   "u": "https://g1.globo.com/pop-arte/noticia/2026/12/09/familia-de-adolescente-assassinada-retira-processo-contra-cantor-d4vd-acusado-do-crime.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:21:00-03:00"
+  },
+  {
+   "t": "VÍDEO: Viatura da GCM atropela morador de rua e vai embora sem prestar socorro no Centro de SP",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/09/video-viatura-da-gcm-atropela-morador-de-rua-e-vai-embora-sem-prestar-socorro-no-centro-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:20:00-03:00"
+  },
+  {
+   "t": "Bombardeio militar mata 10 suspeitos de integrar grupo criminoso na Colômbia",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/09/bombardeio-militar-mata-10-suspeitos-de-integrar-grupo-criminoso-na-colombia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:18:00-03:00"
+  },
+  {
+   "t": "Passeios de buggy são retomados após protesto contra projeto de lei no RN",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/09/passeios-de-buggy-sao-retomados-apos-protesto-contra-projeto-de-lei-no-rn.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:18:00-03:00"
+  },
+  {
+   "t": "Casamentos duram menos em MS, que tem 3º menor tempo até o divórcio no Brasil, aponta IBGE",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/09/casamentos-duram-menos-em-ms-que-tem-3o-menor-tempo-ate-o-divorcio-no-brasil-aponta-ibge.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:17:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: Jornal do Amazonas 1ª edição - 9 de dezembro de 2026",
+   "u": "https://g1.globo.com/am/amazonas/playlist/videos-jornal-do-amazonas-1-edicao-9-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:17:00-03:00"
+  },
+  {
+   "t": "Motorista morre prensado por caminhão contra parede em empresa de Jaú",
+   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/09/motorista-morre-prensado-por-caminhao-contra-parede-em-empresa-de-jau.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:16:00-03:00"
+  },
+  {
+   "t": "Homem que ofendeu juiz que não conhecia prato típico do RS é denunciado por injúria motivada por xenofobia",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/09/mprs-denuncia-homem-xenofobia-juiz-sergipano.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:15:00-03:00"
+  },
   {
    "t": "Empresário é suspeito de mandar matar ex-esposa em Rorainópolis",
    "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/09/empresario-e-suspeito-de-mandar-matar-ex-esposa-em-rorainopolis.ghtml",
@@ -896,66 +956,6 @@
    "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/09/taxa-de-mortes-por-violencia-e-acidentes-no-amapa-e-quase-o-dobro-da-media-nacional-diz-ibge.ghtml",
    "f": "g1",
    "dt": "2026-12-09T14:54:00-03:00"
-  },
-  {
-   "t": "FOTOS: Megaoperação iça piscinas a até 74 metros de altura em arranha-céu de luxo em Balneário Camboriú",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/09/fotos-megaoperacao-ica-piscinas-74-metros-altura-arranha-ceu-luxo-balneario-camboriu.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T14:52:00-03:00"
-  },
-  {
-   "t": "Juliette revela maior gafe cometida com Gilberto Gil durante casamento",
-   "u": "https://www.cnnbrasil.com.br/pop/celebridades/juliette-revela-maior-gafe-cometida-com-gilberto-gil-durante-casamento/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T14:52:00-03:00"
-  },
-  {
-   "t": "Como a falta de reconhecimento no fim de ano impacta o engajamento das equipes",
-   "u": "https://g1.globo.com/sp/campinas-regiao/especial-publicitario/cba-cestas-muito-alem-da-tradicao-cba-cestas/noticia/2026/12/09/como-a-falta-de-reconhecimento-no-fim-de-ano-impacta-o-engajamento-das-equipes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T14:50:00-03:00"
-  },
-  {
-   "t": "Acusado de matar vereador em AL é preso com documentos falsos em SP após 9 anos foragido",
-   "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/09/acusado-de-matar-vereador-em-al-e-preso-com-documentos-falsos-em-sp-apos-9-anos-foragido.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T14:49:00-03:00"
-  },
-  {
-   "t": "Grupo é alvo da PF por contrabandear medicamentos do Paraguai e reenvazá-los em MT e RO",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/09/grupo-e-alvo-da-pf-por-contrabandear-medicamentos-do-paraguai-e-reenvaza-los-em-mt-e-ro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T14:46:00-03:00"
-  },
-  {
-   "t": "Guaíra, SP, investiga primeiro caso suspeito de mpox; paciente está em observação",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/09/guaira-sp-investiga-primeiro-caso-suspeito-de-mpox-paciente-esta-em-observacao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T14:45:00-03:00"
-  },
-  {
-   "t": "Número de divórcios na Paraíba cresce 12,9% em 2025 e atinge maior patamar desde 2010, aponta IBGE",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/09/numero-de-divorcios-na-paraiba-cresce-129percent-em-2025-e-atinge-maior-patamar-desde-2010-aponta-ibge.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T14:45:00-03:00"
-  },
-  {
-   "t": "Em meio a desafios no agro, Agrominas é bicampeã em prêmio nacional",
-   "u": "https://g1.globo.com/to/tocantins/especial-publicitario/agrominas/noticia/2026/12/09/em-meio-a-desafios-no-agro-agrominas-e-bicampea-em-premio-nacional.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T14:45:00-03:00"
-  },
-  {
-   "t": "Prefeitura de São Cristóvão inicia matrículas da rede municipal para ano letivo de 2027",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/09/prefeitura-de-sao-cristovao-inicia-matriculas-da-rede-municipal-para-ano-letivo-de-2027.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T14:43:00-03:00"
-  },
-  {
-   "t": "Operação contra garimpo ilegal em Serra Pelada tem confronto, cinco presos e R$ 3 milhões em prejuízo aos invasores",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/09/operacao-contra-garimpo-ilegal-em-serra-pelada-tem-confronto-cinco-presos-e-r-3-milhoes-em-prejuizo-aos-invasores.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T14:42:00-03:00"
   }
  ]
 }
