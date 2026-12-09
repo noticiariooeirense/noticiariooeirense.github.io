@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T18:29:00-03:00",
+ "atualizado": "2026-12-09T18:30:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,6 +778,24 @@
  ],
  "nacional": [
   {
+   "t": "Homem morto em operação da PM teria apontado arma contra policial em Volta Redonda",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/09/homem-morto-em-operacao-da-pm-teria-apontado-arma-contra-policial-em-volta-redonda.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:26:00-03:00"
+  },
+  {
+   "t": "Justiça determina consulta a comunidades tradicionais afetadas pelo Rodoanel de BH e fixa prazos",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/09/justica-de-mg-determina-consulta-a-comunidades-tradicionais-afetadas-pelo-rodoanel-e-estabelece-prazos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:25:00-03:00"
+  },
+  {
+   "t": "Rio das Ostras é a 4ª cidade com mais trabalhadores do setor de petróleo e gás, aponta pesquisa inédita",
+   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/09/rio-das-ostras-e-a-4a-cidade-com-mais-trabalhadores-do-setor-de-petroleo-e-gas-aponta-pesquisa-inedita.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:24:00-03:00"
+  },
+  {
    "t": "Câmara de Campinas convoca sessões extraordinárias para votar reforma da Previdência em definitivo nesta quinta",
    "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/09/camara-de-campinas-convoca-sessoes-extraordinarias-para-votar-reforma-da-previdencia-em-definitivo-nesta-quinta.ghtml",
    "f": "g1",
@@ -868,6 +886,18 @@
    "dt": "2026-12-09T18:07:00-03:00"
   },
   {
+   "t": "USDA abre investigação contra JBS e National Beef, diz jornal",
+   "u": "https://www.cnnbrasil.com.br/infra/usda-abre-investigacao-contra-jbs-e-national-beef-diz-jornal/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T18:04:00-03:00"
+  },
+  {
+   "t": "Lula chama Trump, Xi, Putin, Zelensky e Delcy para posse e avalia Israel",
+   "u": "https://www.cnnbrasil.com.br/politica/lula-chama-trump-xi-putin-zelensky-e-delcy-para-posse-e-avalia-israel/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T18:03:00-03:00"
+  },
+  {
    "t": "Rede de supermercados abre 1,8 mil vagas de emprego na Bahia; saiba como participar de seleção",
    "u": "https://g1.globo.com/ba/bahia/blogdoemprego/noticia/2026/12/09/vagas-rede-de-supermercado.ghtml",
    "f": "g1",
@@ -926,36 +956,6 @@
    "u": "https://g1.globo.com/mundo/noticia/2026/12/09/helicoptero-de-presidente-da-colombia-e-alvo-de-atentado-uma-pessoa-morreu.ghtml",
    "f": "g1",
    "dt": "2026-12-09T17:55:00-03:00"
-  },
-  {
-   "t": "Criadora de Assassin’s Creed acerta investimento de 448 milhões de euros",
-   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/criadora-de-assassins-creed-acerta-investimento-de-448-milhoes-de-euros/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T17:53:00-03:00"
-  },
-  {
-   "t": "Suspeito de receptar notebooks da MRS avaliados em R$ 250 mil é preso em Juiz de Fora",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/09/suspeito-de-receptar-notebooks-da-mrs-avaliados-em-r-250-mil-e-preso-em-juiz-de-fora.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:53:00-03:00"
-  },
-  {
-   "t": "AGU pede que influenciadores paguem R$ 29,5 milhões por propaganda ilegal de bets",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/09/agu-pede-que-influenciadores-paguem-r-295-milhoes-por-propaganda-ilegal-de-bets.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:51:00-03:00"
-  },
-  {
-   "t": "Homem é preso suspeito de estuprar amiga de 11 anos da filha após marcar encontros pelas redes sociais no Paraná",
-   "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/09/homem-e-preso-suspeito-de-estuprar-amiga-da-filha.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:51:00-03:00"
-  },
-  {
-   "t": "Brasil tem 208 municípios com mais divórcios que casamentos",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/09/brasil-municipios-mais-divorcios-que-casamentos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:49:00-03:00"
   }
  ]
 }
