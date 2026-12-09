@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T18:55:00-03:00",
+ "atualizado": "2026-12-09T19:01:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,6 +778,24 @@
  ],
  "nacional": [
   {
+   "t": "Copom mantém taxa básica de juros da economia em 13,75% ao ano",
+   "u": "https://g1.globo.com/economia/noticia/2026/12/09/copom-mantem-taxa-basica-de-juros-da-economia-em-1375percent-ao-ano.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:54:00-03:00"
+  },
+  {
+   "t": "Sobe para 5 o número de mortos no acidente de ônibus na BR-040, em Juiz de Fora",
+   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/09/sobe-para-5-o-numero-de-mortos-no-acidente-de-onibus-na-br-040-em-juiz-de-fora.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:54:00-03:00"
+  },
+  {
+   "t": "Assista ao Boa Noite Espírito Santo",
+   "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-boa-noite-espirito-santo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:53:00-03:00"
+  },
+  {
    "t": "Brasil reage à decisão da UE de manter restrição à carne de frango e ao mel brasileiros e ameaça tomar medidas",
    "u": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/09/brasil-reage-a-decisao-da-ue-de-manter-restricao-a-carne-de-frango-e-ao-mel-brasileiros-e-ameaca-tomar-medidas.ghtml",
    "f": "g1",
@@ -938,24 +956,6 @@
    "u": "https://g1.globo.com/saude/noticia/2026/12/09/cigarro-eletronico-vape-saude.ghtml",
    "f": "g1",
    "dt": "2026-12-09T18:28:00-03:00"
-  },
-  {
-   "t": "Temporal volta a atingir região de Piracicaba e causa alagamentos, destelhamento e quedas de árvores",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/09/temporal-volta-a-atingir-regiao-de-piracicaba-e-causa-alagamentos-destelhamento-e-quedas-de-arvores.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T18:28:00-03:00"
-  },
-  {
-   "t": "Homem morto em operação da PM teria apontado arma contra policial em Volta Redonda",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/09/homem-morto-em-operacao-da-pm-teria-apontado-arma-contra-policial-em-volta-redonda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T18:26:00-03:00"
-  },
-  {
-   "t": "Justiça determina consulta a comunidades tradicionais afetadas pelo Rodoanel de BH e fixa prazos",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/09/justica-de-mg-determina-consulta-a-comunidades-tradicionais-afetadas-pelo-rodoanel-e-estabelece-prazos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T18:25:00-03:00"
   }
  ]
 }
