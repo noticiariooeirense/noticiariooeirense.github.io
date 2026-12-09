@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T20:22:00-03:00",
+ "atualizado": "2026-12-09T20:32:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,6 +778,42 @@
  ],
  "nacional": [
   {
+   "t": "Senado discute PEC que prevê corte de emendas parlamentares e redução de gastos públicos",
+   "u": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T20:27:00-03:00"
+  },
+  {
+   "t": "Suspeitos de participar de invasão armada a hospital na Bolívia para tentar resgatar 'Pablo Escobar de Goiás' são presos",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/09/suspeitos-de-participar-de-invasao-armada-a-hospital-na-bolivia-para-tentar-resgatar-pablo-escobar-de-goias-sao-presos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T20:23:00-03:00"
+  },
+  {
+   "t": "Porto Piauí diz que segue operando mesmo com embargo do ICMBio sobre minério de ferro",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/09/porto-embargo-icmbio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T20:20:00-03:00"
+  },
+  {
+   "t": "Empresários articulam criação de CDL em Rorainópolis para fortalecer comércio",
+   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/09/empresarios-articulam-criacao-de-cdl-em-rorainopolis-para-fortalecer-comercio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T20:19:00-03:00"
+  },
+  {
+   "t": "Senado aprova regulação do streaming com cota de conteúdo nacional e contribuição de até 3% das plataformas",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/09/senado-aprova-regulacao-do-streaming-com-cota-de-conteudo-nacional-e-contribuicao-de-ate-3percent-das-plataformas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T20:19:00-03:00"
+  },
+  {
+   "t": "Alagamento interdita trecho da SP-127 em Tatuí e provoca congestionamento",
+   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/09/alagamento-interdita-trecho-da-rodovia-sp-127-em-tatui-e-provoca-congestionamento.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T20:16:00-03:00"
+  },
+  {
    "t": "Gilberto Gil recebe na USP o 14º título de doutor honoris causa da carreira",
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/09/gilberto-gil-recebe-na-usp-o-14o-titulo-de-doutor-honoris-causa-da-carreira.ghtml",
    "f": "g1",
@@ -920,42 +956,6 @@
    "u": "https://g1.globo.com/go/goias/noticia/2026/12/09/homem-faz-pix-de-r-9-mil-por-engano-e-vai-ate-a-policia-pedir-ajuda.ghtml",
    "f": "g1",
    "dt": "2026-12-09T19:39:00-03:00"
-  },
-  {
-   "t": "Assista ao Boa Noite Espírito Santo",
-   "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-boa-noite-espirito-santo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T19:37:00-03:00"
-  },
-  {
-   "t": "Microexplosão provoca queda de árvores, atinge veículos e causa transtornos no interior de SP",
-   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/09/microexplosao-provoca-queda-de-arvores-atinge-veiculos-e-causa-transtornos-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T19:37:00-03:00"
-  },
-  {
-   "t": "Siga o EPTV 2 Ribeirão e Franca",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T19:36:00-03:00"
-  },
-  {
-   "t": "Ucrânia planeja aumentar produção de drones de ataque de longo alcance",
-   "u": "https://www.cnnbrasil.com.br/internacional/ucrania-planeja-aumentar-producao-de-drones-de-ataque-de-longo-alcance/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T19:36:00-03:00"
-  },
-  {
-   "t": "Assista aos telejornais da TV Bahia",
-   "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T19:36:00-03:00"
-  },
-  {
-   "t": "Papai Noel dos Correios 2026: Mais de 50 cartinhas ainda aguardam adoção no AC",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/09/papai-noel-dos-correios-2026-mais-de-50-cartinhas-ainda-aguardam-adocao-no-ac.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T19:35:00-03:00"
   }
  ]
 }
