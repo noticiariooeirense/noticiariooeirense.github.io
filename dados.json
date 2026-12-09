@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T17:39:00-03:00",
+ "atualizado": "2026-12-09T17:49:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,12 @@
  ],
  "nacional": [
   {
+   "t": "Justiça revoga prisão de presidente da Câmara de cidade do extremo sul da Bahia suspeito de beneficiar organização criminosa",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/09/justica-revoga-prisao-de-vereador-da-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T17:40:00-03:00"
+  },
+  {
    "t": "Entidades do setor de tecnologia pedem adiamento da votação da Cide-Digital",
    "u": "https://www.cnnbrasil.com.br/economia/money/tecnologia/entidades-do-setor-de-tecnologia-pedem-adiamento-da-votacao-da-cide-digital/",
    "f": "CNN Brasil",
@@ -950,12 +956,6 @@
    "u": "https://g1.globo.com/ac/acre/noticia/2026/12/09/coronel-aposentado-da-pm-morre-de-infarto-no-acre.ghtml",
    "f": "g1",
    "dt": "2026-12-09T17:16:00-03:00"
-  },
-  {
-   "t": "Passageira é presa com mala de drogas em ônibus interestadual na BR-116",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/09/passageira-e-presa-com-mala-de-drogas-em-onibus-interestadual-na-br-116.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:15:00-03:00"
   }
  ]
 }
