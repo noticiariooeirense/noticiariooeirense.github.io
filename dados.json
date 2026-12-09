@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T13:13:00-03:00",
+ "atualizado": "2026-12-09T13:23:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -778,6 +778,24 @@
  ],
  "nacional": [
   {
+   "t": "Hidroavião que matou dois homens em represa de Bragança tombou após tocar a água em posição inadequada, aponta Cenipa",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/09/hidroaviao-que-matou-dois-homens-em-represa-de-braganca-tombou-apos-tocar-a-agua-em-posicao-inadequada-aponta-cenipa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T13:14:00-03:00"
+  },
+  {
+   "t": "Frente fria e ciclone extratropical: entenda o que provocou chuva que alagou cidades da região de Campinas",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/09/frente-fria-e-ciclone-extratropical-entenda-o-que-provocou-chuva-que-alagou-cidades-da-regiao-de-campinas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T13:11:00-03:00"
+  },
+  {
+   "t": "Senado diz ao STF que Flávio Bolsonaro não pediu autorização para deixar o país e confirma suspensão de R$ 79 milhões em emendas",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/09/senado-diz-ao-stf-que-flavio-bolsonaro-nao-pediu-autorizacao-para-deixar-o-pais-e-confirma-suspensao-de-emendas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T13:11:00-03:00"
+  },
+  {
    "t": "VÍDEO: Dupla é presa com carga de droga escondida em caminhão boiadeiro no Acre",
    "u": "https://g1.globo.com/ac/acre/noticia/2026/12/09/video-dupla-e-presa-com-carga-de-droga-escondida-em-caminhao-boiadeiro-no-acre.ghtml",
    "f": "g1",
@@ -794,6 +812,12 @@
    "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/09/trabalhador-morre-apos-cair-de-altura-de-10-metros-em-granja-de-bastos.ghtml",
    "f": "g1",
    "dt": "2026-12-09T13:09:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: Bom Dia Amazônia de quarta-feira, 9 de dezembro de 2026",
+   "u": "https://g1.globo.com/am/amazonas/playlist/videos-bom-dia-amazonia-de-quarta-feira-9-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T13:08:00-03:00"
   },
   {
    "t": "Câmera registra barulho de disparos e fuga de pai e filho após morte de amigo em MT",
@@ -932,30 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/palmeiras-x-toluca-escalacoes-e-onde-assistir-a-copa-intercontinental/",
    "f": "CNN Brasil",
    "dt": "2026-12-09T12:42:00-03:00"
-  },
-  {
-   "t": "Colisão entre caminhão e dois carros deixa uma pessoa gravemente ferida na D. Pedro I, em Campinas",
-   "u": "https://g1.globo.com/sp/campinas-regiao/transito/noticia/2026/12/09/colisao-entre-caminhao-e-dois-carros-deixa-uma-pessoa-gravemente-ferida-na-d-pedro-i-em-campinas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T12:42:00-03:00"
-  },
-  {
-   "t": "Em meio a crise no PL, esposa de Eduardo questiona intenções de Nikolas",
-   "u": "https://www.cnnbrasil.com.br/politica/em-meio-a-crise-no-pl-esposa-de-eduardo-questiona-intencoes-de-nikolas/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T12:41:00-03:00"
-  },
-  {
-   "t": "Nutrien encerra operações de varejo no Brasil após revisão de negócios",
-   "u": "https://www.cnnbrasil.com.br/agro/nutrien-encerra-operacoes-de-varejo-no-brasil-apos-revisao-de-negocios/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T12:37:00-03:00"
-  },
-  {
-   "t": "Chefe de direitos humanos da ONU pede regulamentação da IA em meio a riscos",
-   "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/chefe-de-direitos-humanos-da-onu-pede-regulamentacao-da-ia-em-meio-a-riscos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T12:36:00-03:00"
   }
  ]
 }
