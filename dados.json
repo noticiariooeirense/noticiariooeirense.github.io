@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T15:26:00-03:00",
+ "atualizado": "2026-12-09T15:36:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,6 +778,72 @@
  ],
  "nacional": [
   {
+   "t": "Celulares de Vinicius Drumond são entregues à polícia após desaparecimento no local do crime",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/09/celulares-de-vinicius-drumond-sao-entregues-a-policia-apos-desaparecimento-no-local-do-crime.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:33:00-03:00"
+  },
+  {
+   "t": "Câmara deve votar projeto que aumenta impostos de big techs, bancos e produtores rurais de alta renda",
+   "u": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:32:00-03:00"
+  },
+  {
+   "t": "'Quando desmatamento cai, queimadas aumentam': por que o fogo avança na Amazônia sob Lula",
+   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/09/quando-desmatamento-cai-queimadas-aumentam-por-que-o-fogo-avanca-na-amazonia-sob-lula.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:32:00-03:00"
+  },
+  {
+   "t": "Orla de São Vicente terá nova área de lazer no lugar de quiosques",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/09/orla-de-sao-vicente-tera-nova-area-de-lazer-no-lugar-de-quiosques.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:29:00-03:00"
+  },
+  {
+   "t": "Barato da Cozinha: aprenda a fazer copa lombo assado com farofa crocante de bacon e frutas em calda para a ceia de Natal",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/09/barato-da-cozinha-aprenda-a-fazer-copa-lombo-assado-com-farofa-crocante-de-bacon-e-frutas-em-calda-para-a-ceia-de-natal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:28:00-03:00"
+  },
+  {
+   "t": "Suspeito de ameaçar a mãe e danificar casa é conduzido à delegacia após perseguição no PI",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/09/suspeito-ameacar-mae-esperantina.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:28:00-03:00"
+  },
+  {
+   "t": "Novos vídeos mostram 40 homens arrebentando portão e agredindo mulheres em ocupação de SP; polícia identifica autor de tiros",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/09/novos-videos-mostram-40-homens-arrebentando-portao-e-agredindo-mulheres-em-ocupacao-de-sp-policia-identifica-autor-de-tiros.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:26:00-03:00"
+  },
+  {
+   "t": "Jornalista recém-formada morre aos 22 anos em Campo Grande",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/09/jornalista-recem-formada-morre-aos-22-anos-em-campo-grande.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:26:00-03:00"
+  },
+  {
+   "t": "TCE-SP suspende licitação de R$ 12,77 milhões para compra de ovos para merenda escolar em Suzano",
+   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/09/tce-sp-suspende-licitacao-de-r-1277-milhoes-para-compra-de-ovos-para-merenda-escolar-em-suzano.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:26:00-03:00"
+  },
+  {
+   "t": "Capitão veterano da 2ª Guerra Mundial morre aos 104 anos em Juiz de Fora",
+   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/09/capitao-veterano-da-2a-guerra-mundial-morre-aos-104-anos-em-juiz-de-fora.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:26:00-03:00"
+  },
+  {
+   "t": "Relator atende ao governo e inclui MP do 'imposto do pecado' em projeto sobre big techs",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/09/relator-atende-ao-governo-e-inclui-mp-do-imposto-do-pecado-em-projeto-sobre-big-techs.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:24:00-03:00"
+  },
+  {
    "t": "Três homens são denunciados por tentativa de latrocínio contra casal em Volta Redonda",
    "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/09/tres-homens-sao-denunciados-por-tentativa-de-latrocinio-contra-casal-em-volta-redonda.ghtml",
    "f": "g1",
@@ -890,72 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/ciencia/um-novo-estudo-sugere-que-o-colapso-das-correntes-oceanicas-nao-mergulhara-partes-do-planeta-em-um-congelamento-profundo-pelo-menos-nao-ainda/",
    "f": "CNN Brasil",
    "dt": "2026-12-09T15:02:00-03:00"
-  },
-  {
-   "t": "Detran-PB passa a aceitar pagamento do licenciamento de veículos via Pix",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/09/detran-pb-passa-a-aceitar-pagamento-do-licenciamento-de-veiculos-via-pix.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:01:00-03:00"
-  },
-  {
-   "t": "Portos de SC ampliam participação nas exportações de carne bovina congelada",
-   "u": "https://www.cnnbrasil.com.br/agro/portos-de-sc-ampliam-participacao-nas-exportacoes-de-carne-bovina-congelada/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T15:00:00-03:00"
-  },
-  {
-   "t": "Atleta de futebol amador morre em acidente entre moto e trator na zona rural do TO",
-   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/09/atleta-de-futebol-amador-morre-em-acidente-entre-moto-e-trator-na-zona-rural-do-to.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T14:59:00-03:00"
-  },
-  {
-   "t": "Idea medicina inaugura centro médico e amplia formação prática em São Luís",
-   "u": "https://g1.globo.com/ma/maranhao/especial-publicitario/idea-medicina/noticia/2026/12/09/idea-medicina-inaugura-centro-medico-e-amplia-formacao-pratica-em-sao-luis.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T14:58:00-03:00"
-  },
-  {
-   "t": "Congresso articula cortar emendas de bancada em 70%; mudança reduz economia proposta pelo governo",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/09/congresso-articula-cortar-emendas-de-bancada-em-70percent-mudanca-reduz-economia-proposta-pelo-governo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T14:57:00-03:00"
-  },
-  {
-   "t": "Artesp identifica falhas em quatro estações concedidas à iniciativa privada",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/artesp-identifica-falhas-em-quatro-estacoes-concedidas-a-iniciativa-privada/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T14:57:00-03:00"
-  },
-  {
-   "t": "Dois homens são presos por violência doméstica contra ex-companheiras em Coelho Neto",
-   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/09/dois-homens-sao-presos-por-violencia-domestica-contra-ex-companheiras-em-coelho-neto-no-ma.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T14:56:00-03:00"
-  },
-  {
-   "t": "Tereos capta US$ 139 milhões em financiamento verde",
-   "u": "https://www.cnnbrasil.com.br/agro/tereos-capta-us-139-milhoes-em-financiamento-verde/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T14:56:00-03:00"
-  },
-  {
-   "t": "Comerciários de SP fecham acordo para implementar 5×2 a partir deste mês",
-   "u": "https://www.cnnbrasil.com.br/economia/seu-bolso/empreendedorismo-e-trabalho/comerciarios-de-sp-fecham-acordo-para-implementar-5x2-a-partir-deste-mes/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T14:56:00-03:00"
-  },
-  {
-   "t": "Anta é resgatada após tentar atravessar rodovia e ser atingida de raspão por caminhão no interior de SP",
-   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/09/anta-e-resgatada-apos-tentar-atravessar-rodovia-e-ser-atingida-de-raspao-por-caminhao-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T14:55:00-03:00"
-  },
-  {
-   "t": "Taxa de mortes por violência e acidentes no Amapá é quase o dobro da média nacional, diz IBGE",
-   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/09/taxa-de-mortes-por-violencia-e-acidentes-no-amapa-e-quase-o-dobro-da-media-nacional-diz-ibge.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T14:54:00-03:00"
   }
  ]
 }
