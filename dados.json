@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T17:49:00-03:00",
+ "atualizado": "2026-12-09T17:59:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -720,6 +720,13 @@
  "voz_t": "e7d0180f2c",
  "urgente": [
   {
+   "t": "Helicóptero de presidente da Colômbia é alvo de atentado; uma pessoa morreu",
+   "s": "Abelardo De La Espriella Charlie Cordero/Reuters O helicóptero utilizado pelo presidente da Colômbia, Abelardo de la Espriella, foi alvo de um atentado...",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/09/helicoptero-de-presidente-da-colombia-e-alvo-de-atentado-uma-pessoa-morreu.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T17:55:00-03:00"
+  },
+  {
    "t": "Bombardeios militares matam 10 supostos integrantes de gangues na Colômbia",
    "s": "Duas fontes informaram à Reuters que disparos realizados pelas Forças Armadas no departamento de Antioquia mataram possíveis integrantes do grupo Clan del Golfo",
    "u": "https://www.cnnbrasil.com.br/internacional/bombardeios-militares-matam-supostos-integrantes-de-gangues-na-colombia/",
@@ -767,16 +774,75 @@
    "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/09/queda-de-torre-de-energia-deixa-mortos-e-feridos-em-engenheiro-navarro-mg.ghtml",
    "f": "g1",
    "dt": "2026-12-09T14:26:00-03:00"
-  },
-  {
-   "t": "Cinco vítimas de queda de roda-gigante em AL seguem internadas em estado grave, informa HEA",
-   "s": "Cinco pessoas permanecem internadas em estado grave após roda-gigante desabar em Igaci, AL Cinco pessoas que estavam na roda-gigante que desabou na noite de...",
-   "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/09/cinco-vitimas-de-queda-de-roda-gigante-em-al-seguem-internadas-em-estado-grave-informa-hea.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T11:46:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Procura por serviços de beleza cresce em Fortaleza e aumenta demanda por cursos de formação na área",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/09/procura-por-servicos-de-beleza-cresce-em-fortaleza-e-aumenta-demanda-por-cursos-de-formacao-na-area.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T17:57:00-03:00"
+  },
+  {
+   "t": "Rompimento em estação reduz abastecimento de água em mais de 50 bairros de Rio Branco",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/09/rompimento-em-estacao-reduz-abastecimento-de-agua-em-mais-de-50-bairros-de-rio-branco.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T17:56:00-03:00"
+  },
+  {
+   "t": "Ataque hacker expõe dados de quase 20 mil pessoas cadastradas em plataforma",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/09/ataque-hacker-expoe-dados-de-quase-20-mil-pessoas-cadastradas-em-plataforma.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T17:55:00-03:00"
+  },
+  {
+   "t": "Helicóptero de presidente da Colômbia é alvo de atentado; uma pessoa morreu",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/09/helicoptero-de-presidente-da-colombia-e-alvo-de-atentado-uma-pessoa-morreu.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T17:55:00-03:00"
+  },
+  {
+   "t": "Suspeito de receptar notebooks da MRS avaliados em R$ 250 mil é preso em Juiz de Fora",
+   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/09/suspeito-de-receptar-notebooks-da-mrs-avaliados-em-r-250-mil-e-preso-em-juiz-de-fora.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T17:53:00-03:00"
+  },
+  {
+   "t": "AGU pede que influenciadores paguem R$ 29,5 milhões por propaganda ilegal de bets",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/09/agu-pede-que-influenciadores-paguem-r-295-milhoes-por-propaganda-ilegal-de-bets.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T17:51:00-03:00"
+  },
+  {
+   "t": "Homem é preso suspeito de estuprar amiga de 11 anos da filha após marcar encontros pelas redes sociais no Paraná",
+   "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/09/homem-e-preso-suspeito-de-estuprar-amiga-da-filha.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T17:51:00-03:00"
+  },
+  {
+   "t": "Brasil tem 208 municípios com mais divórcios que casamentos",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/09/brasil-municipios-mais-divorcios-que-casamentos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T17:49:00-03:00"
+  },
+  {
+   "t": "Montes Claros está em situação de alto risco para dengue; 10 em cada 100 imóveis tinham criadouros do mosquito",
+   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/09/montes-claros-esta-em-situacao-de-alto-risco-para-dengue-10-em-cada-100-imoveis-tinham-criadouros-do-mosquito.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T17:48:00-03:00"
+  },
+  {
+   "t": "CrediSIS viabiliza R$ 30 milhões do Fundo Clima para projeto sustentável",
+   "u": "https://g1.globo.com/ro/rondonia/especial-publicitario/credisis/credisis-nos-somos-cooperativa/noticia/2026/12/09/credisis-viabiliza-r-30-milhoes-do-fundo-clima-para-projeto-sustentavel.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T17:48:00-03:00"
+  },
+  {
+   "t": "JBS e National Beef são alvo de investigação nos Estados Unidos, diz jornal",
+   "u": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/09/jbs-eua.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T17:47:00-03:00"
+  },
   {
    "t": "Justiça revoga prisão de presidente da Câmara de cidade do extremo sul da Bahia suspeito de beneficiar organização criminosa",
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/09/justica-revoga-prisao-de-vereador-da-bahia.ghtml",
@@ -880,82 +946,16 @@
    "dt": "2026-12-09T17:25:00-03:00"
   },
   {
+   "t": "Quadrinista argentino Liniers expõe obras originais em São Paulo",
+   "u": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/quadrinista-argentino-liniers-expoe-obras-originais-em-sao-paulo",
+   "f": "Agência Brasil",
+   "dt": "2026-12-09T17:23:00-03:00"
+  },
+  {
    "t": "PM do DF não descarta fechar Esplanada para diplomação de Lula",
    "u": "https://www.cnnbrasil.com.br/politica/pm-do-df-nao-descarta-fechar-esplanada-para-diplomacao-de-lula/",
    "f": "CNN Brasil",
    "dt": "2026-12-09T17:23:00-03:00"
-  },
-  {
-   "t": "Inscrições para o concurso da Prefeitura de Parari, na PB, terminam nesta quarta (9); salários chegam a R$ 10 mil",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/09/inscricoes-para-o-concurso-da-prefeitura-de-parari-na-pb-terminam-nesta-quarta-9-salarios-chegam-a-r-10-mil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:23:00-03:00"
-  },
-  {
-   "t": "Relator de taxação das big techs deve retirar empresas de varejo do projeto",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/09/relator-de-taxacao-das-big-techs-deve-retirar-empresas-de-varejo-do-projeto.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:23:00-03:00"
-  },
-  {
-   "t": "Sobrinha diz que tia estava delirando e volta atrás em denúncia de violência sexual em hospital de Campos; Polícia Civil mantém investigação",
-   "u": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/09/sobrinha-diz-que-tia-estava-delirando-e-volta-atras-em-denuncia-de-violencia-sexual-em-hospital-de-campos-policia-civil-mantem-investigacao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:22:00-03:00"
-  },
-  {
-   "t": "Cosan vende fatia da Rumo a gigante chinesa por R$ 3,42 bilhões; entenda o negócio",
-   "u": "https://g1.globo.com/economia/noticia/2026/12/09/cosan-vende-fatia-da-rumo-a-gigante-chinesa-por-r-342-bilhoes-entenda-o-negocio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:21:00-03:00"
-  },
-  {
-   "t": "Homens que morreram após queda de torre em MG trabalhavam acima de 30 metros de altura",
-   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/09/homens-que-morreram-apos-queda-de-torre-em-mg-trabalhavam-acima-de-30-metros-de-altura.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:21:00-03:00"
-  },
-  {
-   "t": "Falha global em sistema de reservas cancela mais de 100 voos no Japão e afeta aeroportos da Ásia",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/09/falha-global-em-sistema-de-reservas-cancela-mais-de-100-voos-no-japao-e-afeta-aeroportos-da-asia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:21:00-03:00"
-  },
-  {
-   "t": "Polícia descarta morte em massa de gatos na Zona Sul de Natal após investigação",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/09/policia-descarta-morte-em-massa-de-gatos-na-zona-sul-de-natal-apos-investigacao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:19:00-03:00"
-  },
-  {
-   "t": "Motorista é denunciado por homicídio doloso após acidente que matou motociclista em Porto Velho",
-   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/09/motorista-e-denunciado-por-homicidio-doloso-apos-acidente-que-matou-motociclista-em-porto-velho.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:18:00-03:00"
-  },
-  {
-   "t": "Suspeito de matar companheira com tiro rompe tornozeleira e é procurado pelas polícias do PI e CE",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/09/suspeito-de-matar-companheira-procurado-pi-e-ce.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:17:00-03:00"
-  },
-  {
-   "t": "Alerta de vendaval: 84 municípios de Pernambuco estão sob alerta do Inmet",
-   "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/09/alerta-de-vendaval-84-municipios-de-pernambuco-estao-sob-alerta-do-inmet.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:16:00-03:00"
-  },
-  {
-   "t": "Santa Casa de Passos reinaugura setor de AVC e amplia estrutura para atendimento",
-   "u": "https://g1.globo.com/mg/sul-de-minas/especial-publicitario/santa-casa-passos-conexao-saude-sul-de-minas/noticia/2026/12/09/santa-casa-de-passos-reinaugura-setor-de-avc-e-amplia-estrutura-para-atendimento.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:16:00-03:00"
-  },
-  {
-   "t": "Coronel aposentado da PM morre ao sofrer infarto no Acre",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/09/coronel-aposentado-da-pm-morre-de-infarto-no-acre.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:16:00-03:00"
   }
  ]
 }
