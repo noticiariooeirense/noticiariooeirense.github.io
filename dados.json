@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T20:12:00-03:00",
+ "atualizado": "2026-12-09T20:22:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,6 +778,12 @@
  ],
  "nacional": [
   {
+   "t": "Gilberto Gil recebe na USP o 14º título de doutor honoris causa da carreira",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/09/gilberto-gil-recebe-na-usp-o-14o-titulo-de-doutor-honoris-causa-da-carreira.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T20:14:00-03:00"
+  },
+  {
    "t": "Estudante conquista maior nota do PI no ITA após estudar até 10 horas por dia; vídeo mostra reação",
    "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/09/estudante-aprovado-no-ita-video.ghtml",
    "f": "g1",
@@ -862,6 +868,12 @@
    "dt": "2026-12-09T19:50:00-03:00"
   },
   {
+   "t": "Relator exclui taxação de alta renda do agro de pacote fiscal",
+   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/relator-exclui-taxacao-de-alta-renda-do-agro-de-pacote-fiscal",
+   "f": "Agência Brasil",
+   "dt": "2026-12-09T19:49:00-03:00"
+  },
+  {
    "t": "Defesa de Flávio negocia acordo com PGR sobre calúnia contra Lula e pede que senador seja notificado em Miami",
    "u": "https://g1.globo.com/politica/noticia/2026/12/09/defesa-de-flavio-negocia-acordo-com-pgr-sobre-calunia-contra-lula-e-pede-que-senador-seja-notificado-em-miami.ghtml",
    "f": "g1",
@@ -944,18 +956,6 @@
    "u": "https://g1.globo.com/ac/acre/noticia/2026/12/09/papai-noel-dos-correios-2026-mais-de-50-cartinhas-ainda-aguardam-adocao-no-ac.ghtml",
    "f": "g1",
    "dt": "2026-12-09T19:35:00-03:00"
-  },
-  {
-   "t": "Câmara de Mogi das Cruzes elege novo presidente até 2028",
-   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/09/camara-de-mogi-das-cruzes-elege-novo-presidente-ate-2028.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T19:33:00-03:00"
-  },
-  {
-   "t": "Abrainc propõe usar fundo do pré-sal para criar Faixa 5 do MCMV",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/abrainc-propoe-usar-fundo-do-pre-sal-para-criar-faixa-5-do-mcmv/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T19:32:00-03:00"
   }
  ]
 }
