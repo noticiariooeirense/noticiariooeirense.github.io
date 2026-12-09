@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T15:46:00-03:00",
+ "atualizado": "2026-12-09T15:56:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -594,36 +594,36 @@
    [
     "2026-12-09",
     27,
-    37,
+    38,
     "Garoa",
     20
    ],
    [
     "2026-12-10",
-    26,
+    24,
     37,
-    "Garoa",
+    "Sol e pancadas de chuva",
     29
    ],
    [
     "2026-12-11",
-    24,
-    38,
+    26,
+    37,
     "Garoa",
     43
    ],
    [
     "2026-12-12",
-    23,
-    36,
-    "Sol, pancadas de chuva",
+    24,
+    37,
+    "Sol e pancadas de chuva",
     44
    ],
    [
     "2026-12-13",
     26,
-    37,
-    "Sol com algumas nuvens",
+    38,
+    "Garoa",
     30
    ]
   ]
@@ -778,6 +778,36 @@
  ],
  "nacional": [
   {
+   "t": "Abono salarial PIS/Pasep 2027: veja calendário de pagamentos, quem tem direito e as regras para receber",
+   "u": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/09/abono-salarial-pispasep-2027-calendario-de-pagamentos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:50:00-03:00"
+  },
+  {
+   "t": "Quase um mês após crime, suspeito de matar homem com barra de ferro dentro de academia no Paraná é preso",
+   "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/09/quase-um-mes-apos-crime-suspeito-de-matar-homem-na-academia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:46:00-03:00"
+  },
+  {
+   "t": "Famílias do AP recebem assistência humanitária após seca severa isolar comunidades e afetar pesca",
+   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/09/familias-do-ap-recebem-assistencia-humanitaria-apos-seca-severa-isolar-comunidades-e-afetar-pesca.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:45:00-03:00"
+  },
+  {
+   "t": "'Minha decisão final dependerá do encontro que devo ter com o presidente Lula', diz Erika Hilton sobre saída do PSOL para o PT",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/09/minha-decisao-final-dependera-do-encontro-que-devo-ter-com-o-presidente-lula-diz-erika-hilton-sobre-saida-do-psol-para-o-pt.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:45:00-03:00"
+  },
+  {
+   "t": "VÍDEO: Ônibus fica destruído após pegar fogo na Grande BH",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/09/video-onibus-fica-destruido-apos-pegar-fogo-na-grande-bh.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:44:00-03:00"
+  },
+  {
    "t": "Defesa Civil emite alerta severo para ventos fortes, raios e granizo nas zonas Oeste, Sul e Central de SP",
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/09/defesa-civil-emite-alerta-severo-para-ventos-fortes-raios-e-granizo-nas-zonas-oeste-sul-e-central-de-sp.ghtml",
    "f": "g1",
@@ -926,36 +956,6 @@
    "u": "https://g1.globo.com/politica/noticia/2026/12/09/relator-atende-ao-governo-e-inclui-mp-do-imposto-do-pecado-em-projeto-sobre-big-techs.ghtml",
    "f": "g1",
    "dt": "2026-12-09T15:24:00-03:00"
-  },
-  {
-   "t": "Exportações de carne bovina aos EUA crescem 98,2% até novembro",
-   "u": "https://www.cnnbrasil.com.br/agro/exportacoes-de-carne-bovina-aos-eua-crescem-982-ate-novembro/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T15:23:00-03:00"
-  },
-  {
-   "t": "Três homens são denunciados por tentativa de latrocínio contra casal em Volta Redonda",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/09/tres-homens-sao-denunciados-por-tentativa-de-latrocinio-contra-casal-em-volta-redonda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:23:00-03:00"
-  },
-  {
-   "t": "Menino de 11 anos corre 3 km até delegacia para denunciar que padrasto agredia a mãe no Ceará",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/09/menino-de-11-anos-corre-3-km-ate-delegacia-para-denunciar-que-padrasto-agredia-a-mae-no-ceara.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:22:00-03:00"
-  },
-  {
-   "t": "Família de adolescente assassinada retira processo contra cantor D4vd, acusado do crime",
-   "u": "https://g1.globo.com/pop-arte/noticia/2026/12/09/familia-de-adolescente-assassinada-retira-processo-contra-cantor-d4vd-acusado-do-crime.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:21:00-03:00"
-  },
-  {
-   "t": "VÍDEO: Viatura da GCM atropela morador de rua e vai embora sem prestar socorro no Centro de SP",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/09/video-viatura-da-gcm-atropela-morador-de-rua-e-vai-embora-sem-prestar-socorro-no-centro-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:20:00-03:00"
   }
  ]
 }
