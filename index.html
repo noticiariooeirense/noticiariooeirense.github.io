@@ -1173,7 +1173,7 @@ function renderHome(){const rest=HOME.slice(1),loc=rest.filter(n=>+n.lo===1),reg
  $("#subs").innerHTML=loc.slice(0,3).map(n=>card(n)).join("");$("#subs").hidden=!loc.length;
  $("#oe").innerHTML=loc.slice(3).map(n=>card(n)).join("");$("#oeSec").hidden=loc.length<=3;
  $("#reg").innerHTML=reg.map(n=>card(n,false)).join("");$("#regSec").hidden=!reg.length;
- const tk=HOME.slice(0,12),dup=[...tk,...tk];$("#tk").innerHTML=dup.map((n,i)=>`<a href="${hrefN(n)}" style="--c:${cc(n.c)}"${i>=tk.length?' tabindex="-1" aria-hidden="true"':""}>${esc(n.t)}</a>`).join("");$("#tk").style.setProperty("--tkd",Math.max(40,tk.length*9)+"s");
+ const tk=HOME.slice(0,12),dup=[...tk,...tk];$("#tk").innerHTML=dup.map((n,i)=>`<a href="${hrefN(n)}" style="--c:${cc(n.c)}"${i>=tk.length?' tabindex="-1" aria-hidden="true"':""}>${esc(n.t)}</a>`).join("");$("#tk").style.setProperty("--tkd",Math.max(18,tk.length*4)+"s");
  renderFeed()}
 
 /* histórias */
