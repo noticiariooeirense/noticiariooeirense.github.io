@@ -1,6 +1,20 @@
 {
- "atualizado": "2026-12-09T14:14:00-03:00",
+ "atualizado": "2026-12-09T14:25:00-03:00",
  "noticias": [
+  {
+   "c": "Cidade",
+   "lo": 1,
+   "d": "2026-12-09",
+   "h": "14h20",
+   "t": "Premiação do Leão Amigo destaca solidariedade em Oeiras",
+   "s": "A Prefeitura de Oeiras realizou, na manhã desta quarta-feira (9), a cerimônia de premiação da Campanha Leão Amigo, com o reconhecimento dos escritórios de",
+   "f": "Portal Integração",
+   "u": "https://portalintegracao.com.br/premiacao-do-leao-amigo-destaca-solidariedade-em-oeiras/",
+   "k": "build",
+   "id": 62,
+   "p": "n/62-premiacao-do-leao-amigo-destaca-solidariedade-em-oeiras.html",
+   "pi": "n/62.jpg"
+  },
   {
    "c": "Esporte",
    "lo": 0,
@@ -551,20 +565,6 @@
    "id": 43,
    "p": "n/43-labem-divulga-programacao-de-atendimentos-para-dezembro-com-consultas.html",
    "pi": "n/43.jpg"
-  },
-  {
-   "c": "Educação",
-   "lo": 0,
-   "d": "2026-12-03",
-   "h": "17h14",
-   "t": "Estudantes do CETI Rocha Neto participam de intercâmbio científico no Rio de Janeiro pelo programa Do Piauí Para o Mundo",
-   "s": "Projeto BIOINOVA PIAUÍ levou alunos a uma semana de aprendizado, experiências acadêmicas e culturais no IMPA Tech",
-   "f": "Mural da Vila",
-   "u": "https://www.muraldavila.com.br/noticias/estudantes-do-ceti-rocha-neto-participam-de-intercambio-cientifico-no-rio-de-janeiro-pelo-programa-do-piaui-para-o-mundo-89246.html",
-   "k": "school",
-   "id": 42,
-   "p": "n/42-estudantes-do-ceti-rocha-neto-participam-de-intercambio-cientifico-no.html",
-   "pi": "n/42.jpg"
   }
  ],
  "agenda": [
@@ -716,8 +716,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612091354",
- "voz_t": "01e7f4d0a3",
+ "voz": "202612091425",
+ "voz_t": "a62631603d",
  "urgente": [
   {
    "t": "Cinco vítimas de queda de roda-gigante em AL seguem internadas em estado grave, informa HEA",
@@ -778,10 +778,52 @@
  ],
  "nacional": [
   {
+   "t": "Pai suspeito de manter filha acorrentada em Manaus a obrigou a engolir dente após agressão",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/09/pai-suspeito-de-manter-filha-acorrentada-em-manaus-a-obrigou-a-engolir-dente-apos-agressao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T14:20:00-03:00"
+  },
+  {
+   "t": "Instituto abre inscrições para intercâmbio de voluntários de saúde e educação no Marajó, no Pará",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/09/instituto-abre-inscricoes-para-intercambio-de-voluntarios-de-saude-e-educacao-no-marajo-no-para.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T14:18:00-03:00"
+  },
+  {
+   "t": "'Deu uns estrondos': morador relata susto após muro cair sobre casa durante chuva em Ipuiúna, MG",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/09/deu-uns-estrondos-morador-relata-susto-apos-muro-cair-sobre-casa-durante-chuva-em-ipuiuna-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T14:16:00-03:00"
+  },
+  {
+   "t": "Músicas gospel são maioria entre as que mais cresceram nas buscas do Google em 2026",
+   "u": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/09/musicas-gospel-sao-maioria-entre-as-que-mais-cresceram-nas-buscas-do-google-em-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T14:14:00-03:00"
+  },
+  {
+   "t": "Policial investigado por assédio contra cozinheira de presídio é afastado por 60 dias em Araranguá",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/09/policial-investigado-assedio-cozinheira-presidio-afastado-60-dias-ararangua.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T14:13:00-03:00"
+  },
+  {
    "t": "Produção de açúcar na Índia deve superar estimativas do setor",
    "u": "https://www.cnnbrasil.com.br/agro/governo-da-india-espera/",
    "f": "CNN Brasil",
    "dt": "2026-12-09T14:13:00-03:00"
+  },
+  {
+   "t": "Sertãozinho chega aos 130 anos como destaque na nossa região",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/especial-publicitario/prefeitura-de-sertaozinho/noticia/2026/12/09/sertaozinho-chega-aos-130-anos-como-destaque-na-nossa-regiao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T14:12:00-03:00"
+  },
+  {
+   "t": "Estudante vence concurso de miss no TO com vestido feito de palha de coco babaçu",
+   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/09/estudante-vence-concurso-de-miss-no-to-com-vestido-feito-de-palha-de-coco-babacu.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T14:11:00-03:00"
   },
   {
    "t": "Alerta severo de chuva é enviado para Goiânia",
@@ -914,48 +956,6 @@
    "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/09/paroquia-suspende-missa-e-confissoes-apos-desaparecimento-de-padre-em-vila-velha.ghtml",
    "f": "g1",
    "dt": "2026-12-09T13:51:00-03:00"
-  },
-  {
-   "t": "Pessoas com variantes do gene neandertal podem ter um risco menor de desenvolver esquizofrenia",
-   "u": "https://www.cnnbrasil.com.br/ciencia/pessoas-com-variantes-do-gene-neandertal-podem-ter-um-risco-menor-de-desenvolver-esquizofrenia/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T13:50:00-03:00"
-  },
-  {
-   "t": "Suspeito de matar companheira a tiros em Ipatinga é preso escondido dentro de cama box em SP",
-   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/09/suspeito-de-matar-companheira-a-tiros-em-ipatinga-e-preso-escondido-dentro-de-cama-box-em-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T13:50:00-03:00"
-  },
-  {
-   "t": "Brasileiros são presos em Portugal por plano de transportar 3 toneladas de cocaína em ambulâncias",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/09/brasileiros-sao-presos-em-portugal-por-plano-de-transportar-3-toneladas-de-cocaina-em-ambulancias.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T13:47:00-03:00"
-  },
-  {
-   "t": "Volkswagen oferece bônus de até € 50 mil para funcionários que aceitarem pedir demissão",
-   "u": "https://g1.globo.com/carros/noticia/2026/12/09/volkswagen-oferece-bonus-de-ate-euro-50-mil-para-funcionarios-que-aceitarem-pedir-demissao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T13:47:00-03:00"
-  },
-  {
-   "t": "Nasa e Itália firmam acordo para construir primeira 'casa' na Lua",
-   "u": "https://g1.globo.com/ciencia/noticia/2026/12/09/nasa-italia-acordo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T13:44:00-03:00"
-  },
-  {
-   "t": "Engavetamento entre quatro carretas deixa uma pessoa morta na Fernão Dias, em Extrema, MG",
-   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/09/engavetamento-entre-quatro-carretas-deixa-uma-pessoa-morta-na-fernao-dias-em-extrema-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T13:43:00-03:00"
-  },
-  {
-   "t": "Deputados aprovam aumento do ICMS para 19% em Mato Grosso do Sul; veja o que muda",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/09/deputados-aprovam-aumento-do-icms-para-19percent-em-mato-grosso-do-sul-veja-o-que-muda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T13:42:00-03:00"
   }
  ]
 }
