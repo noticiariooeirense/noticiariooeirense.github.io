@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T12:53:00-03:00",
+ "atualizado": "2026-12-09T12:58:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -778,6 +778,24 @@
  ],
  "nacional": [
   {
+   "t": "Juiz de Fora registra 11 ocorrências após chuvas; bairro Filgueiras é o mais afetado",
+   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/09/juiz-de-fora-registra-11-ocorrencias-apos-chuvas-bairro-filgueiras-e-o-mais-afetado.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T12:49:00-03:00"
+  },
+  {
+   "t": "Médicos fazem greve e suspendem atendimentos na UPA de Campos",
+   "u": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/09/medicos-fazem-greve-e-suspendem-atendimentos-na-upa-de-campos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T12:48:00-03:00"
+  },
+  {
+   "t": "Caminhão carregado com miúdos tomba e interdita parte de rodovia em Artur Nogueira",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/09/caminhao-carregado-com-miudos-tomba-e-interdita-parte-de-rodovia-em-artur-nogueira.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T12:47:00-03:00"
+  },
+  {
    "t": "Morador em situação de rua fica ferido ao ser esfaqueado cinco vezes por homem em Caraguatatuba; suspeito é preso",
    "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/09/morador-em-situacao-de-rua-fica-ferido-ao-ser-esfaqueado-cinco-vezes-por-homem-em-caraguatatuba-suspeito-e-preso.ghtml",
    "f": "g1",
@@ -938,24 +956,6 @@
    "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/09/casamentos-piaui-duradouros-homens-se-divorciam-mais-tarde-ibge.ghtml",
    "f": "g1",
    "dt": "2026-12-09T12:15:00-03:00"
-  },
-  {
-   "t": "Medalhista em olimpíadas e devoto de Carlo Acutis: quem é o cearense que ficou em 1º lugar no ITA",
-   "u": "https://g1.globo.com/ce/ceara/educacao/noticia/2026/12/09/quem-e-o-cearense-que-ficou-em-1o-lugar-no-ita.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T12:15:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: GR1 de quarta-feira, 9 de dezembro de 2026",
-   "u": "https://g1.globo.com/pe/petrolina-regiao/edicao/2026/12/09/videos-gr1-de-quarta-feira-9-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T12:12:00-03:00"
-  },
-  {
-   "t": "Morre João Batista de Lima, médico e ex-deputado de Rondônia",
-   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/09/morre-joao-batista-de-lima-medico-e-ex-deputado-de-rondonia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T12:12:00-03:00"
   }
  ]
 }
