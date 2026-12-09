@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T12:58:00-03:00",
+ "atualizado": "2026-12-09T13:03:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -778,16 +778,100 @@
  ],
  "nacional": [
   {
+   "t": "Autoridades correm para conter a propagação do vírus Nipah no sul da Índia",
+   "u": "https://www.cnnbrasil.com.br/internacional/autoridades-correm-para-conter-a-propagacao-do-virus-nipah-no-sul-da-india/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T12:57:00-03:00"
+  },
+  {
+   "t": "Motorista perde controle de carro, invade garagem de casa e atropela morador em Franca, SP",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/09/motorista-perde-controle-de-carro-invade-garagem-de-casa-e-atropela-morador-em-franca-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T12:56:00-03:00"
+  },
+  {
+   "t": "Retatrutida tem mais efeitos adversos que tirzepatida, segundo estudo",
+   "u": "https://www.cnnbrasil.com.br/saude/retatrutida-tem-mais-efeitos-adversos-que-tirzepatida-segundo-estudo/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T12:56:00-03:00"
+  },
+  {
+   "t": "Trump pressiona Fed para corte de juros e afirma que “não há inflação”",
+   "u": "https://www.cnnbrasil.com.br/economia/trump-pressiona-fed-para-corte-de-juros-e-afirma-que-nao-ha-inflacao/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T12:55:00-03:00"
+  },
+  {
+   "t": "Após 6 anos, número de nascimentos volta a crescer no Vale do Paraíba e região, segundo IBGE",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/09/apos-6-anos-numero-de-nascimentos-volta-a-crescer-no-vale-do-paraiba-e-regiao-segundo-ibge.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T12:54:00-03:00"
+  },
+  {
+   "t": "Grávida desaparece e adolescente morre após fortes chuvas no Paraná derrubarem pontes e causarem enxurradas",
+   "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/09/chuvas-parana-quedas-pontes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T12:54:00-03:00"
+  },
+  {
+   "t": "Garimpo ilegal avança pelo Rio Paraopeba e ameaça comunidades tradicionais em MG",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/09/garimpo-ilegal-avanca-pelo-rio-paraopeba-e-ameaca-comunidades-tradicionais-em-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T12:53:00-03:00"
+  },
+  {
+   "t": "Motorista abandona caminhão com 1 tonelada de maconha e foge a pé durante abordagem no TO",
+   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/09/motorista-abandona-caminhao-com-1-tonelada-de-maconha-e-foge-a-pe-durante-abordagem-no-to.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T12:53:00-03:00"
+  },
+  {
+   "t": "Mais de 50 bairros de Mogi das Cruzes têm abastecimento de água afetado por manutenção nesta quarta-feira",
+   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/09/mais-de-50-bairros-de-mogi-das-cruzes-tem-abastecimento-de-agua-afetado-por-manutencao-nesta-quarta-feira.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T12:53:00-03:00"
+  },
+  {
+   "t": "Fonoaudiologia vai muito além da fala e pode transformar a qualidade de vida",
+   "u": "https://g1.globo.com/mt/mato-grosso/especial-publicitario/unimed-cuiaba-unimed-cuiaba-ha-50-anos-cuidando-de-geracoes/noticia/2026/12/09/fonoaudiologia-vai-muito-alem-da-fala-e-pode-transformar-a-qualidade-de-vida.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T12:51:00-03:00"
+  },
+  {
+   "t": "Ônibus sem ar-condicionado devem circular com cobrador? Entenda exigência dos rodoviários em greve no ES",
+   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/09/onibus-sem-ar-condicionado-devem-circular-com-cobrador-entenda-exigencia-dos-rodoviarios-em-greve-no-es.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T12:50:00-03:00"
+  },
+  {
    "t": "Juiz de Fora registra 11 ocorrências após chuvas; bairro Filgueiras é o mais afetado",
    "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/09/juiz-de-fora-registra-11-ocorrencias-apos-chuvas-bairro-filgueiras-e-o-mais-afetado.ghtml",
    "f": "g1",
    "dt": "2026-12-09T12:49:00-03:00"
   },
   {
+   "t": "Para FecomercioSP, faturamento do varejo paulista deve cair 6,8% em 2026",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/para-fecomerciosp-faturamento-do-varejo-paulista-deve-cair-68-em-2026/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T12:48:00-03:00"
+  },
+  {
+   "t": "Afeganistão e Paquistão afirmam ter realizado troca de ataques",
+   "u": "https://www.cnnbrasil.com.br/internacional/afeganistao-e-paquistao-afirmam-ter-realizado-troca-de-ataques/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T12:48:00-03:00"
+  },
+  {
    "t": "Médicos fazem greve e suspendem atendimentos na UPA de Campos",
    "u": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/09/medicos-fazem-greve-e-suspendem-atendimentos-na-upa-de-campos.ghtml",
    "f": "g1",
    "dt": "2026-12-09T12:48:00-03:00"
+  },
+  {
+   "t": "CNN Brasil e Itatiaia são premiadas no 3º Prêmio ABDE de Jornalismo",
+   "u": "https://www.cnnbrasil.com.br/agro/cnn-brasil-e-itatiaia-sao-premiadas-no-3o-premio-abde-de-jornalismo/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T12:47:00-03:00"
   },
   {
    "t": "Caminhão carregado com miúdos tomba e interdita parte de rodovia em Artur Nogueira",
@@ -802,10 +886,34 @@
    "dt": "2026-12-09T12:44:00-03:00"
   },
   {
+   "t": "Palmeiras x Toluca: escalações e onde assistir à Copa Intercontinental",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/palmeiras-x-toluca-escalacoes-e-onde-assistir-a-copa-intercontinental/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T12:42:00-03:00"
+  },
+  {
    "t": "Colisão entre caminhão e dois carros deixa uma pessoa gravemente ferida na D. Pedro I, em Campinas",
    "u": "https://g1.globo.com/sp/campinas-regiao/transito/noticia/2026/12/09/colisao-entre-caminhao-e-dois-carros-deixa-uma-pessoa-gravemente-ferida-na-d-pedro-i-em-campinas.ghtml",
    "f": "g1",
    "dt": "2026-12-09T12:42:00-03:00"
+  },
+  {
+   "t": "Em meio a crise no PL, esposa de Eduardo questiona intenções de Nikolas",
+   "u": "https://www.cnnbrasil.com.br/politica/em-meio-a-crise-no-pl-esposa-de-eduardo-questiona-intencoes-de-nikolas/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T12:41:00-03:00"
+  },
+  {
+   "t": "Nutrien encerra operações de varejo no Brasil após revisão de negócios",
+   "u": "https://www.cnnbrasil.com.br/agro/nutrien-encerra-operacoes-de-varejo-no-brasil-apos-revisao-de-negocios/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T12:37:00-03:00"
+  },
+  {
+   "t": "Chefe de direitos humanos da ONU pede regulamentação da IA em meio a riscos",
+   "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/chefe-de-direitos-humanos-da-onu-pede-regulamentacao-da-ia-em-meio-a-riscos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T12:36:00-03:00"
   },
   {
    "t": "Operação mira quadrilha que rendeu motorista de caminhão e roubou 46 mil litros de óleo diesel",
@@ -818,6 +926,12 @@
    "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/09/natal-nas-ruas-araraquara-tera-desfile-de-papais-noeis-musica-e-atracoes-gratuitas-confira.ghtml",
    "f": "g1",
    "dt": "2026-12-09T12:34:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: Jornal Anhanguera 1ª Edição desta quarta-feira, 9 de dezembro de 2026",
+   "u": "https://g1.globo.com/go/goias/edicao/2026/12/09/videos-jornal-anhanguera-1-edicao-desta-quarta-feira-9-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T12:32:00-03:00"
   },
   {
    "t": "Pastor executado em Balneário Camboriú foi morto por engano após atirador confundir instruções recebidas por mensagem",
@@ -842,120 +956,6 @@
    "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/09/apos-denuncia-homem-e-preso-com-barras-de-maconha-skunk-e-flores-da-droga-em-pedra-azul.ghtml",
    "f": "g1",
    "dt": "2026-12-09T12:28:00-03:00"
-  },
-  {
-   "t": "Novo sistema para solicitar alvará sanitário começa a funcionar nesta quarta em Betim e Contagem; veja como pedir",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/09/novo-sistema-para-solicitar-alvara-sanitario-comeca-a-funcionar-nesta-quarta-em-betim-e-contagem-veja-como-pedir.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T12:28:00-03:00"
-  },
-  {
-   "t": "Moradores denunciam lixo hospitalar em calçada de UPA em Ribeirão Preto, SP",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/09/moradores-denunciam-lixo-hospitalar-em-calcada-de-upa-em-ribeirao-preto-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T12:27:00-03:00"
-  },
-  {
-   "t": "Rio é a única capital do Brasil com mais mortes do que nascimentos, mostra IBGE",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/09/rio-nascimentos-e-mortes-ibge.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T12:26:00-03:00"
-  },
-  {
-   "t": "IBGE: Produção industrial recua em 9 dos 15 locais pesquisados em outubro",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/ibge-producao-industrial-recua-em-9-dos-15-locais-pesquisados-em-outubro/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T12:25:00-03:00"
-  },
-  {
-   "t": "Assista ao EPTV1",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv1.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T12:24:00-03:00"
-  },
-  {
-   "t": "Assista aos telejornais da TV Bahia",
-   "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T12:24:00-03:00"
-  },
-  {
-   "t": "Agricultor morre após ser atingido por boi enquanto alimentava animal em Monteiro, na PB",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/09/agricultor-morre-apos-ser-atingido-por-boi-enquanto-alimentava-animal-em-monteiro-na-pb.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T12:24:00-03:00"
-  },
-  {
-   "t": "Sarna humana: Sul de Minas registra mais de 4,1 mil casos em 50 municípios",
-   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/09/sarna-humana-no-sul-de-minas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T12:22:00-03:00"
-  },
-  {
-   "t": "Nascimentos crescem 4% na Paraíba em 2025; número é o maior desde 2021",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/09/nascimentos-crescem-4percent-na-paraiba-em-2025-numero-e-o-maior-desde-2021.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T12:20:00-03:00"
-  },
-  {
-   "t": "IBGE: Piauí tem 2º maior aumento de nascimentos do NE, mas mulheres têm filhos cada vez mais tarde",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/09/ibge-piaui-2o-maior-aumento-nascimentos-ne-mulheres-filhos-mais-tarde.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T12:20:00-03:00"
-  },
-  {
-   "t": "Assista ao Gazeta Meio Dia - edição regional",
-   "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-gazeta-meio-dia-edicao-regional.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T12:20:00-03:00"
-  },
-  {
-   "t": "Senado aprova projeto que acaba com prazo para punir crimes de estupro e feminicídio",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/09/senado-aprova-projeto-que-acaba-com-prazo-para-punir-crimes-de-estupro-e-feminicidio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T12:19:00-03:00"
-  },
-  {
-   "t": "Construtora falida com dívida de quase R$ 100 milhões: maioria dos credores é composta por quem optou por distrato de compras de apartamentos, diz advogado",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/09/construtora-falida-com-divida-de-quase-r-100-milhoes-maioria-dos-credores-e-composta-por-quem-optou-por-distrato-de-compras-de-apartamentos-diz-advogado.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T12:18:00-03:00"
-  },
-  {
-   "t": "Guarujá define novas regras para patinetes elétricos compartilhados; confira",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/09/guaruja-define-novas-regras-para-patinetes-eletricos-compartilhados-confira.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T12:18:00-03:00"
-  },
-  {
-   "t": "Valdemar diz que vai aos EUA para convencer Flávio a voltar ao Brasil",
-   "u": "https://www.cnnbrasil.com.br/politica/valdemar-diz-que-vai-aos-eua-para-convencer-flavio-a-voltar-ao-brasil/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T12:16:00-03:00"
-  },
-  {
-   "t": "Goleiro morre após acidente entre caminhões",
-   "u": "https://g1.globo.com/go/goias/transito/noticia/2026/12/09/goleiro-morre-apos-acidente-entre-caminhoes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T12:16:00-03:00"
-  },
-  {
-   "t": "De “A Empregada” a “Off Campus”: veja filmes e séries mais buscados em 2026",
-   "u": "https://www.cnnbrasil.com.br/pop/de-a-empregada-a-off-campus-veja-filmes-e-series-mais-buscados-em-2026/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T12:15:00-03:00"
-  },
-  {
-   "t": "Austrália aplica multa milionária ao TikTok por descumprir proibição",
-   "u": "https://www.cnnbrasil.com.br/economia/money/tecnologia/australia-aplica-multa-milionaria-ao-tiktok-por-proibicao-da-rede-social/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T12:15:00-03:00"
-  },
-  {
-   "t": "Casamentos no Piauí são os mais duradouros do país; homens se divorciam mais tarde, diz IBGE",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/09/casamentos-piaui-duradouros-homens-se-divorciam-mais-tarde-ibge.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T12:15:00-03:00"
   }
  ]
 }
