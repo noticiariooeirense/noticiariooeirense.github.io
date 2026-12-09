@@ -1,6 +1,21 @@
 {
- "atualizado": "2026-12-09T16:07:00-03:00",
+ "atualizado": "2026-12-09T16:17:00-03:00",
  "noticias": [
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-09",
+   "h": "16h11",
+   "t": "Osasquense é vice no Sul-Americano de Xadrez",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "Prefeitura de Osasco",
+   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSTXF3Qm8zZWZXdnhmODkwZ2dDNFpqYmNjeDIwM2xjV3hLcF9SYWgyQ25udkVRVmo2TmtacENqQ0dCdzhxUW5zRHdGUC1kZTdUSmNNeDV2d0hBeDRpaFlZWjhwd2RYOGI2QTdXSVpPT0I5WC1MUDh3ZjVn?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 64,
+   "p": "n/64-osasquense-e-vice-no-sul-americano-de-xadrez.html",
+   "pi": "n/64.jpg"
+  },
   {
    "c": "Polícia",
    "lo": 0,
@@ -171,21 +186,6 @@
    "id": 54,
    "p": "n/54-ouro-duplo-na-modalidade-xadrez.html",
    "pi": "n/54.jpg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-09",
-   "h": "08h31",
-   "t": "Dedo de Prosa: xadrez nas escolas",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "Senado Federal",
-   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNblE3T1MwMzZZWWVqSTBZS3owb0t1aUFfNUZ1UGVBZFVQeER6R0dQX3IxQVBDSTdSa0liVm1LRi1iS2c1RzNOSzR1dDlETVJoQWl4SGo1cDh1dS1OaURscEdZeDNMLUltbXgtT1FxZ0xhMlN1ZnJFLVdOaVp2VzNVR1c3VzdsT3VsaFM1T21xLVpJRXhVZUJORDJn?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 53,
-   "p": "n/53-dedo-de-prosa-xadrez-nas-escolas.html",
-   "pi": "n/53.jpg"
   },
   {
    "c": "Cidade",
@@ -716,9 +716,16 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612091546",
- "voz_t": "64c16394e9",
+ "voz": "202612091617",
+ "voz_t": "e742ab52cc",
  "urgente": [
+  {
+   "t": "Capotamento deixa três feridos e provoca congestionamento na Castello Branco em São Roque",
+   "s": "Utilitário capotou na rodovia Castello Branco, em São Roque (SP), deixou três ocupantes feridos e provocou congestionamento de cerca de três quilômetros Portal...",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/09/capotamento-deixa-feridos-e-provoca-congestionamento-na-castello-branco-em-sao-roque.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:12:00-03:00"
+  },
   {
    "t": "Bombardeio militar mata 10 suspeitos de integrar grupo criminoso na Colômbia",
    "s": "Pelo menos 10 suspeitos de integrar o grupo armado Clã do Golfo, da Colômbia, morreram em um bombardeio realizado pelas Forças Armadas no departamento de...",
@@ -767,16 +774,87 @@
    "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/09/capotamento-de-carro-deixa-um-morto-e-tres-feridos-em-guaratingueta.ghtml",
    "f": "g1",
    "dt": "2026-12-09T10:43:00-03:00"
-  },
-  {
-   "t": "Oito pessoas morrem no Paraguai após forte tempestade",
-   "s": "Chuva causou apagões em massa na capital, deixando cerca de 80% da população da região metropolitana sem energia elétrica",
-   "u": "https://www.cnnbrasil.com.br/internacional/oito-pessoas-morrem-no-paraguai-apos-forte-tempestade/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T10:17:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "VÍDEO: Lobo-guará, ameaçado de extinção, é flagrado em meio à neblina em cânion no RS",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/09/video-lobo-guara-ameacado-de-extincao-e-flagrado-em-meio-a-neblina-em-canion-no-rs.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:12:00-03:00"
+  },
+  {
+   "t": "Capotamento deixa três feridos e provoca congestionamento na Castello Branco em São Roque",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/09/capotamento-deixa-feridos-e-provoca-congestionamento-na-castello-branco-em-sao-roque.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:12:00-03:00"
+  },
+  {
+   "t": "Você busca o melhor médico para seu filho e o melhor contador para sua empresa?",
+   "u": "https://g1.globo.com/am/amazonas/especial-publicitario/charao-tributario/noticia/2026/12/09/voce-busca-o-melhor-medico-para-seu-filho-e-o-melhor-contador-para-sua-empresa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:11:00-03:00"
+  },
+  {
+   "t": "Parlamento de Israel derruba reforma judicial de Netanyahu",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/09/parlamento-de-israel-derruba-reforma-judicial-de-netanyahu.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:11:00-03:00"
+  },
+  {
+   "t": "Nascimentos, óbitos, casamentos e divórcios: VEJA balanço do Acre em 2025",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/09/nascimentos-obitos-casamentos-e-divorcios-veja-balanco-do-acre-em-2025.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:11:00-03:00"
+  },
+  {
+   "t": "Vigilantes contratados pela Secretária de Saúde do AM fazem protesto para cobrar salários atrasados em Manaus",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/09/vigilantes-protesto-salarios-atrasados-saude-manaus.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:10:00-03:00"
+  },
+  {
+   "t": "Homem morre e outro é detido durante operação da PM no Complexo Vila Brasília, em Volta Redonda",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/09/homem-morre-e-outro-e-detido-durante-operacao-da-pm-no-complexo-vila-brasilia-em-volta-redonda.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:09:00-03:00"
+  },
+  {
+   "t": "Polícia investiga se Prefeitura tinha licença para descartar lixo em área de secretaria municipal de Macapá",
+   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/09/policia-investiga-se-prefeitura-tinha-licenca-para-descartar-lixo-em-area-de-secretaria-municipal-de-macapa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:09:00-03:00"
+  },
+  {
+   "t": "Câmara do Rio aprova em 1ª discussão projeto que cria taxa de até R$ 20 por dia para turistas",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/09/camara-do-rio-aprova-em-1a-discussao-projeto-que-cria-taxa-de-ate-r-20-por-dia-para-turistas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:09:00-03:00"
+  },
+  {
+   "t": "Forte temporal atinge estrutura de evento em município gaúcho na fronteira com a Argentina",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/09/temporal-estragos-rs.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:08:00-03:00"
+  },
+  {
+   "t": "Comerciante morre após tentar defender cachorro de ataque; vídeo",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/09/comerciante-morre-apos-tentar-defender-cachorro-de-ataque-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:07:00-03:00"
+  },
+  {
+   "t": "Conta de luz fica mais cara em Rondônia a partir de dezembro; veja o aumento",
+   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/09/conta-de-luz-fica-mais-cara-em-rondonia-a-partir-de-dezembro-veja-o-aumento.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:05:00-03:00"
+  },
+  {
+   "t": "Morre estudante de 19 anos atropelado por motorista de caminhonete que fugiu em Taquaritinga, SP",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/09/morre-estudante-de-19-anos-atropelado-por-motorista-de-caminhonete-que-fugiu-em-taquaritinga-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:05:00-03:00"
+  },
   {
    "t": "Vereador de Cuiabá é nomeado novo secretário de Educação de MT",
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/09/vereador-de-cuiaba-e-nomeado-novo-secretario-de-educacao-de-mt.ghtml",
@@ -878,84 +956,6 @@
    "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/09/quase-um-mes-apos-crime-suspeito-de-matar-homem-na-academia.ghtml",
    "f": "g1",
    "dt": "2026-12-09T15:46:00-03:00"
-  },
-  {
-   "t": "Famílias do AP recebem assistência humanitária após seca severa isolar comunidades e afetar pesca",
-   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/09/familias-do-ap-recebem-assistencia-humanitaria-apos-seca-severa-isolar-comunidades-e-afetar-pesca.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:45:00-03:00"
-  },
-  {
-   "t": "'Minha decisão final dependerá do encontro que devo ter com o presidente Lula', diz Erika Hilton sobre saída do PSOL para o PT",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/09/minha-decisao-final-dependera-do-encontro-que-devo-ter-com-o-presidente-lula-diz-erika-hilton-sobre-saida-do-psol-para-o-pt.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:45:00-03:00"
-  },
-  {
-   "t": "VÍDEO: Ônibus fica destruído após pegar fogo na Grande BH",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/09/video-onibus-fica-destruido-apos-pegar-fogo-na-grande-bh.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:44:00-03:00"
-  },
-  {
-   "t": "Defesa Civil emite alerta severo para ventos fortes, raios e granizo nas zonas Oeste, Sul e Central de SP",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/09/defesa-civil-emite-alerta-severo-para-ventos-fortes-raios-e-granizo-nas-zonas-oeste-sul-e-central-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:42:00-03:00"
-  },
-  {
-   "t": "Câmara de Vereadores debate orçamento de R$ 4,93 bilhões para Aracaju em 2027",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/09/camara-aracaju-orcamento.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:40:00-03:00"
-  },
-  {
-   "t": "Gestão financeira: como empreendedores podem organizar as contas com a ajuda do ChatGPT",
-   "u": "https://g1.globo.com/empreendedorismo/pegn/especial-publicitario/chatgpt/noticia/2026/12/09/gestao-financeira-como-empreendedores-podem-organizar-as-contas-com-a-ajuda-do-chatgpt.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:39:00-03:00"
-  },
-  {
-   "t": "Cachorrinha é resgatada após ficar presa em bueiro e correr por tubulação em Porto Velho",
-   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/09/cachorrinha-e-resgatada-apos-ficar-presa-em-bueiro-e-correr-por-tubulacao-em-porto-velho.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:37:00-03:00"
-  },
-  {
-   "t": "Netanyahu pede que apoiadores 'se unam e lutem' contra rival; Eisenkot pode tirá-lo do cargo em Israel",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/09/israel-netanyahu-pede-que-apoiadores-se-unam-e-lutem-contra-o-governo-de-eisenkot.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:36:00-03:00"
-  },
-  {
-   "t": "Relator da LDO de 2027 propõe proibir congelamento de pagamento de emendas pelo governo",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/09/relator-da-ldo-de-2027-propoe-proibir-congelamento-de-pagamento-de-emendas-pelo-governo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:35:00-03:00"
-  },
-  {
-   "t": "O conhecimento por trás dos novos sabores da Kinino",
-   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/especial-publicitario/kinino/noticia/2026/12/09/o-conhecimento-por-tras-dos-novos-sabores-da-kinino.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:35:00-03:00"
-  },
-  {
-   "t": "Autorizações de viagem para menores crescem 37% e batem recorde no RN",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/09/autorizacoes-de-viagem-para-menores-crescem-37percent-e-batem-recorde-no-rn.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:35:00-03:00"
-  },
-  {
-   "t": "Idoso morre após ser baleado dentro de casa em Conceição da Barra, no Norte do ES",
-   "u": "https://g1.globo.com/es/espirito-santo/norte-noroeste-es/noticia/2026/12/09/idoso-morre-apos-ser-baleado-dentro-de-casa-em-conceicao-da-barra-no-norte-do-es.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:35:00-03:00"
-  },
-  {
-   "t": "Senado deve votar PEC que prevê corte de emendas parlamentares e redução de gastos públicos",
-   "u": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:35:00-03:00"
   }
  ]
 }
