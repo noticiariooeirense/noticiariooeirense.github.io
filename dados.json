@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T20:42:00-03:00",
+ "atualizado": "2026-12-09T20:52:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,10 +778,34 @@
  ],
  "nacional": [
   {
+   "t": "Homens arrombam pátio de veículos para furtar bicicletas elétricas e são detidos em Pirapora",
+   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/09/homens-arrombam-patio-de-veiculos-para-furtar-bicicletas-eletricas-e-sao-detidos-em-pirapora.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T20:44:00-03:00"
+  },
+  {
+   "t": "Jacaré-açu gigante é segurado por ribeirinhos dentro de rio no Amazonas: 'Vamos comer ele agora'",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/09/jacare-acu-gigante-e-segurado-por-ribeirinhos-dentro-de-rio-no-amazonas-vamos-comer-ele-agora.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T20:42:00-03:00"
+  },
+  {
+   "t": "CLDF aprova projeto que autoriza federalização do BRB",
+   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/09/cldf-aprova-projeto-que-autoriza-federalizacao-ou-privatizacao-do-brb.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T20:41:00-03:00"
+  },
+  {
    "t": "Nunes quer aval de Lula para ampliar Faixa Azul em São Paulo",
    "u": "https://www.cnnbrasil.com.br/politica/nunes-quer-aval-de-lula-para-ampliar-faixa-azul-em-sao-paulo/",
    "f": "CNN Brasil",
    "dt": "2026-12-09T20:41:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: Jornal do Acre 2ª Edição desta quarta-feira, 9 de dezembro de 2026",
+   "u": "https://g1.globo.com/ac/acre/playlist/videos-jornal-do-acre-2-edicao-desta-quarta-feira-9-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T20:38:00-03:00"
   },
   {
    "t": "CP que investiga concessão do lixo em Bauru aprova relatório e recomenda cassação de Suéllen Rosim",
@@ -932,30 +956,6 @@
    "u": "https://g1.globo.com/pa/para/ao-vivo/assista-aos-telejornais-da-tv-liberal.ghtml",
    "f": "g1",
    "dt": "2026-12-09T20:00:00-03:00"
-  },
-  {
-   "t": "Homem acusado de matar esposa espancada e comprar cerveja após crime vai a júri em Sumaré",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/09/homem-acusado-matar-esposa-espancada-comprar-cerveja-crime-vai-juri-sumare.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T19:59:00-03:00"
-  },
-  {
-   "t": "Mais de 60% dos eleitores que faltaram ao 1º turno em SC não justificaram ausência",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/09/mais-60percent-eleitores-faltaram-1o-turno-sc-nao-justificaram-ausencia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T19:59:00-03:00"
-  },
-  {
-   "t": "Dólar cai 0,70% e fecha abaixo de R$ 5,70 em dia de Copom",
-   "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-070-e-fecha-abaixo-de-r-570-em-dia-de-copom",
-   "f": "Agência Brasil",
-   "dt": "2026-12-09T19:58:00-03:00"
-  },
-  {
-   "t": "Coral Comunitário do Claudio Santoro estreia no Teatro Gebes Medeiros com repertório natalino, em programação gratuita",
-   "u": "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/12/09/coral-comunitario-do-claudio-santoro-estreia-no-teatro-gebes-medeiros-com-repertorio-natalino-em-programacao-gratuita.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T19:57:00-03:00"
   }
  ]
 }
