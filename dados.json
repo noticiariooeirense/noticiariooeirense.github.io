@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T16:48:00-03:00",
+ "atualizado": "2026-12-09T16:58:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,54 @@
  ],
  "nacional": [
   {
+   "t": "Três PMs são presos na Baixada Fluminense",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/09/pms-sao-presos-baixada-fluminense.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:52:00-03:00"
+  },
+  {
+   "t": "Alepe reinaugura prédio histórico do Palácio Joaquim Nabuco; plenário vai voltar ao local",
+   "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/09/alepe-reinaugura-predio-historico-do-palacio-joaquim-nabuco-plenario-deve-voltar-ao-local.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:50:00-03:00"
+  },
+  {
+   "t": "Bertioga lidera ranking ambiental paulista entre municípios com até 100 mil habitantes",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/09/bertioga-lidera-ranking-ambiental-paulista-entre-municipios-com-ate-100-mil-habitantes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:49:00-03:00"
+  },
+  {
+   "t": "Casamentos entre pessoas do mesmo sexo crescem 8,6% na Paraíba, aponta IBGE",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/09/casamentos-entre-pessoas-do-mesmo-sexo-crescem-na-paraiba-aponta-ibge.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:48:00-03:00"
+  },
+  {
+   "t": "Homens encapuzados e armados intimidam moradores de ocupação no Gapara, em São Luís",
+   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/09/homens-encapuzados-e-armados-intimidam-moradores-de-ocupacao-no-gapara-em-sao-luis.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:48:00-03:00"
+  },
+  {
+   "t": "Bombeira civil morre após colisão entre moto e caçamba no Litoral Norte de AL",
+   "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/09/bombeira-civil-morre-apos-colisao-entre-moto-e-cacamba-no-litoral-norte-de-al.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:48:00-03:00"
+  },
+  {
+   "t": "Colisões com caminhão e carro deixam dois motociclistas mortos no Sul de Minas",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/09/colisoes-com-caminhao-e-carro-deixam-dois-motociclistas-mortos-no-sul-de-minas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:46:00-03:00"
+  },
+  {
+   "t": "Batida de frente entre picapes na BR-116 mata uma pessoa e deixa feridos em Santa Rita de Minas",
+   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/09/batida-de-frente-entre-picapes-deixa-um-morto-e-feridos-na-br-116-em-santa-rita-de-minas-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:46:00-03:00"
+  },
+  {
    "t": "Músico de MS atravessa continente e leva viola de cocho para museu de instrumentos raros nos EUA",
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/09/musico-de-ms-atravessa-continente-e-leva-viola-de-cocho-para-museu-de-instrumentos-raros-nos-eua.ghtml",
    "f": "g1",
@@ -908,54 +956,6 @@
    "u": "https://g1.globo.com/politica/noticia/2026/12/09/stf-decide-que-e-constitucional-convencao-que-exige-consulta-previa-a-indigenas-sobre-obras-em-seus-territorios.ghtml",
    "f": "g1",
    "dt": "2026-12-09T16:21:00-03:00"
-  },
-  {
-   "t": "Com alta nos casos de Covid, cidade no ES cancela eventos de Natal e ensaio de escola de samba",
-   "u": "https://g1.globo.com/es/espirito-santo/norte-noroeste-es/noticia/2026/12/09/com-alta-nos-casos-de-covid-cidade-no-es-cancela-eventos-de-natal-e-ensaio-de-escola-de-samba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T16:21:00-03:00"
-  },
-  {
-   "t": "PRF participa de operação contra incêndios florestais e crimes ambientais em Santarém",
-   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/09/prf-participa-de-operacao-contra-incendios-florestais-e-crimes-ambientais-em-santarem.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T16:20:00-03:00"
-  },
-  {
-   "t": "Wagner Tiso reanima 'Coração de estudante' em clima familiar em single, clipe e mini doc com o sobrinho Tutuca",
-   "u": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/09/wagner-tiso-reanima-coracao-de-estudante-em-clima-familiar-em-single-clipe-e-mini-doc-com-o-sobrinho-tutuca.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T16:18:00-03:00"
-  },
-  {
-   "t": "Adotar um pet? ‘Meu Amigão’ promove adoção responsável no Centro de Caruaru",
-   "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/09/adotar-um-pet-meu-amigao-promove-adocao-responsavel-no-centro-de-caruaru.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T16:18:00-03:00"
-  },
-  {
-   "t": "Queda de torre de energia deixa seis mortos em Minas Gerais",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/queda-de-torre-de-energia-deixa-seis-mortos-em-minas-gerais/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T16:17:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: MG1 de quarta-feira, 9 de dezembro de 2026",
-   "u": "https://g1.globo.com/mg/minas-gerais/videos-mg1/playlist/videos-mg1-de-quarta-feira-9-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T16:17:00-03:00"
-  },
-  {
-   "t": "Tempestade no Paraguai desaloja 3 mil famílias e deixa pelo menos 11 mortos",
-   "u": "https://www.cnnbrasil.com.br/internacional/tempestade-no-paraguai-desaloja-familias-e-deixa-mortos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T16:16:00-03:00"
-  },
-  {
-   "t": "Ex-policiais civis do Paraná condenados à prisão por desvio de mercadorias do Paraguai apreendidas estão foragidos",
-   "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/09/ex-policiais-civis-do-parana-foragidos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T16:16:00-03:00"
   }
  ]
 }
