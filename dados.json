@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T19:51:00-03:00",
+ "atualizado": "2026-12-09T20:01:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,6 +778,30 @@
  ],
  "nacional": [
   {
+   "t": "Homem acusado de matar esposa espancada e comprar cerveja após crime vai a júri em Sumaré",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/09/homem-acusado-matar-esposa-espancada-comprar-cerveja-crime-vai-juri-sumare.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T19:59:00-03:00"
+  },
+  {
+   "t": "Mais de 60% dos eleitores que faltaram ao 1º turno em SC não justificaram ausência",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/09/mais-60percent-eleitores-faltaram-1o-turno-sc-nao-justificaram-ausencia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T19:59:00-03:00"
+  },
+  {
+   "t": "Coral Comunitário do Claudio Santoro estreia no Teatro Gebes Medeiros com repertório natalino, em programação gratuita",
+   "u": "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/12/09/coral-comunitario-do-claudio-santoro-estreia-no-teatro-gebes-medeiros-com-repertorio-natalino-em-programacao-gratuita.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T19:57:00-03:00"
+  },
+  {
+   "t": "Resultados das Loterias Caixa",
+   "u": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T19:51:00-03:00"
+  },
+  {
    "t": "Câmara discute projeto que aumenta impostos de big techs e bancos",
    "u": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
    "f": "g1",
@@ -814,6 +838,12 @@
    "dt": "2026-12-09T19:44:00-03:00"
   },
   {
+   "t": "VÍDEOS: Jornal Anhanguera 2ª Edição de quarta-feira, 9 de dezembro de 2026",
+   "u": "https://g1.globo.com/go/goias/edicao/2026/12/09/videos-jornal-anhanguera-2-edicao-de-quarta-feira-9-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T19:43:00-03:00"
+  },
+  {
    "t": "Justiça determina retorno imediato do BRT Metropolitano na Grande Belém e fixa multa de R$ 50 mil por hora",
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/09/justica-determina-retorno-imediato-do-brt-metropolitano-na-grande-belem-e-fixa-multa-de-r-50-mil-por-hora.ghtml",
    "f": "g1",
@@ -842,6 +872,12 @@
    "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/09/microexplosao-provoca-queda-de-arvores-atinge-veiculos-e-causa-transtornos-no-interior-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-09T19:37:00-03:00"
+  },
+  {
+   "t": "Siga o EPTV 2 Ribeirão e Franca",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T19:36:00-03:00"
   },
   {
    "t": "Ucrânia planeja aumentar produção de drones de ataque de longo alcance",
@@ -920,42 +956,6 @@
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/09/vinicius-drumond-trocou-mansao-por-apartamento-dispensou-escolta-e-passou-a-usar-carro-alugado-semanas-antes-de-ser-morto.ghtml",
    "f": "g1",
    "dt": "2026-12-09T19:21:00-03:00"
-  },
-  {
-   "t": "Ajuste fiscal: relator de taxação das big techs recua em legalizar cigarro eletrônico no Brasil, mas autoriza exportação",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/09/ajuste-fiscal-relator-de-taxacao-das-big-techs-recua-em-legalizar-cigarro-eletronico-no-brasil-mas-autoriza-exportacao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T19:21:00-03:00"
-  },
-  {
-   "t": "Homem baleado após vice-prefeito de Italva reagir à abordagem armada é encontrado morto em Campos",
-   "u": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/09/homem-baleado-apos-vice-prefeito-de-italva-reagir-a-abordagem-armada-e-encontrado-morto-em-campos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T19:19:00-03:00"
-  },
-  {
-   "t": "CAC é preso suspeito de matar sargento da PM após discussão em Cuiabá",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/09/cac-e-preso-suspeito-de-matar-sargento-da-pm-apos-discussao-em-cuiaba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T19:18:00-03:00"
-  },
-  {
-   "t": "Senado Federal aprova alíquota de 10,5% para novo tributo do governo sobre consumo em 2027",
-   "u": "https://g1.globo.com/economia/noticia/2026/12/09/senado-federal-aprova-aliquota-de-105percent-para-novo-tributo-do-governo-sobre-consumo-em-2027.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T19:17:00-03:00"
-  },
-  {
-   "t": "Carnaval 2027 de Belém: inscrições para desfiles oficiais terminam nesta quinta, 10",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/09/carnaval-2027-de-belem-inscricoes-para-desfiles-oficiais-terminam-nesta-quinta-10.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T19:16:00-03:00"
-  },
-  {
-   "t": "ATP vai cortar a premiação de duplas a partir de 2028; entenda cenário",
-   "u": "https://www.cnnbrasil.com.br/esportes/tenis/atp-vai-cortar-a-premiacao-de-duplas-a-partir-de-2028-entenda-cenario/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T19:15:00-03:00"
   }
  ]
 }
