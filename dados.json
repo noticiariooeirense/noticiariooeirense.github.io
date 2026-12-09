@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T12:37:00-03:00",
+ "atualizado": "2026-12-09T12:42:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -778,6 +778,24 @@
  ],
  "nacional": [
   {
+   "t": "Operação mira quadrilha que rendeu motorista de caminhão e roubou 46 mil litros de óleo diesel",
+   "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/09/operacao-mira-quadrilha-que-rendeu-motorista-de-caminhao-e-roubou-46-mil-litros-de-oleo-diesel.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T12:34:00-03:00"
+  },
+  {
+   "t": "Natal nas ruas: Araraquara terá desfile de Papais Noéis, música e atrações gratuitas; confira",
+   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/09/natal-nas-ruas-araraquara-tera-desfile-de-papais-noeis-musica-e-atracoes-gratuitas-confira.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T12:34:00-03:00"
+  },
+  {
+   "t": "Pastor executado em Balneário Camboriú foi morto por engano após atirador confundir instruções recebidas por mensagem",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/09/pastor-executado-balneario-camboriu-morto-por-engano-atirador-confunde-instrucoes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T12:31:00-03:00"
+  },
+  {
    "t": "Quatro ônibus são atravessados na Cidade de Deus e afetam 10 linhas durante ação policial",
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/09/acao-policial-pm-cidade-de-deus.ghtml",
    "f": "g1",
@@ -938,24 +956,6 @@
    "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/09/paraty-recebe-projeto-de-inovacao-tecnologica-para-fortalecer-o-turismo.ghtml",
    "f": "g1",
    "dt": "2026-12-09T12:11:00-03:00"
-  },
-  {
-   "t": "Público troca música de rock em inglês por hit da Calcinha Preta durante show em Roraima: 'Amor, eu sempre estive sozinha'",
-   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/09/publico-troca-musica-de-rock-em-ingles-por-hit-da-calcinha-preta-durante-show-em-roraima.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T12:10:00-03:00"
-  },
-  {
-   "t": "Feminicídio em Sumaré: casal estava separado havia dois dias, diz Polícia Civil",
-   "u": "https://g1.globo.com/sp/campinas-regiao/post/2026/12/09/feminicidio-em-sumare-casal-estava-separado-havia-dois-dias-diz-policia-civil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T12:10:00-03:00"
-  },
-  {
-   "t": "Triunfo Logística e CMA Terminals arrematam terminais em Itaqui e Fortaleza",
-   "u": "https://www.cnnbrasil.com.br/infra/triunfo-e-cma-terminals-arrematam-terminais-em-itaqui-e-fortaleza/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T12:10:00-03:00"
   }
  ]
 }
