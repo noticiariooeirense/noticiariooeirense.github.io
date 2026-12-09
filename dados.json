@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T12:17:00-03:00",
+ "atualizado": "2026-12-09T12:22:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -778,6 +778,12 @@
  ],
  "nacional": [
   {
+   "t": "Guarujá define novas regras para patinetes elétricos compartilhados; confira",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/09/guaruja-define-novas-regras-para-patinetes-eletricos-compartilhados-confira.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T12:18:00-03:00"
+  },
+  {
    "t": "Goleiro morre após acidente entre caminhões",
    "u": "https://g1.globo.com/go/goias/transito/noticia/2026/12/09/goleiro-morre-apos-acidente-entre-caminhoes.ghtml",
    "f": "g1",
@@ -794,6 +800,12 @@
    "u": "https://g1.globo.com/ce/ceara/educacao/noticia/2026/12/09/quem-e-o-cearense-que-ficou-em-1o-lugar-no-ita.ghtml",
    "f": "g1",
    "dt": "2026-12-09T12:15:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: GR1 de quarta-feira, 9 de dezembro de 2026",
+   "u": "https://g1.globo.com/pe/petrolina-regiao/edicao/2026/12/09/videos-gr1-de-quarta-feira-9-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T12:12:00-03:00"
   },
   {
    "t": "Morre João Batista de Lima, médico e ex-deputado de Rondônia",
@@ -944,18 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/agro/cna-aponta-el-nino-custos-e-credito-entre-preocupacoes-do-agro-para-2027/",
    "f": "CNN Brasil",
    "dt": "2026-12-09T11:49:00-03:00"
-  },
-  {
-   "t": "Justiça nega pedido de urgência do MPSE e mantém contrato de limpeza urbana de Aracaju",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/09/justica-limpeza-aracaju.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T11:48:00-03:00"
-  },
-  {
-   "t": "Vice-prefeito de Italva reage a abordagem e atinge dois suspeitos; VÍDEO",
-   "u": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/09/vice-prefeito-de-italva-reage-a-assalto-e-atinge-dois-suspeitos-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T11:48:00-03:00"
   }
  ]
 }
