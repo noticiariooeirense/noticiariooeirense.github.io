@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T12:32:00-03:00",
+ "atualizado": "2026-12-09T12:37:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -778,6 +778,36 @@
  ],
  "nacional": [
   {
+   "t": "Quatro ônibus são atravessados na Cidade de Deus e afetam 10 linhas durante ação policial",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/09/acao-policial-pm-cidade-de-deus.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T12:30:00-03:00"
+  },
+  {
+   "t": "Brasil tem 535 data centers em operação, revela estudo inédito",
+   "u": "https://g1.globo.com/tecnologia/noticia/2026/12/09/brasil-data-centers.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T12:30:00-03:00"
+  },
+  {
+   "t": "Após denúncia, homem é preso com barras de maconha, skunk e flores da droga em Pedra Azul",
+   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/09/apos-denuncia-homem-e-preso-com-barras-de-maconha-skunk-e-flores-da-droga-em-pedra-azul.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T12:28:00-03:00"
+  },
+  {
+   "t": "Novo sistema para solicitar alvará sanitário começa a funcionar nesta quarta em Betim e Contagem; veja como pedir",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/09/novo-sistema-para-solicitar-alvara-sanitario-comeca-a-funcionar-nesta-quarta-em-betim-e-contagem-veja-como-pedir.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T12:28:00-03:00"
+  },
+  {
+   "t": "Moradores denunciam lixo hospitalar em calçada de UPA em Ribeirão Preto, SP",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/09/moradores-denunciam-lixo-hospitalar-em-calcada-de-upa-em-ribeirao-preto-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T12:27:00-03:00"
+  },
+  {
    "t": "Rio é a única capital do Brasil com mais mortes do que nascimentos, mostra IBGE",
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/09/rio-nascimentos-e-mortes-ibge.ghtml",
    "f": "g1",
@@ -926,36 +956,6 @@
    "u": "https://g1.globo.com/rj/rio-de-janeiro/rj1/noticia/2026/12/09/receita-apreende-285-mil-perfumes-falsificados-no-porto-do-rj.ghtml",
    "f": "g1",
    "dt": "2026-12-09T12:06:00-03:00"
-  },
-  {
-   "t": "Mulher é presa após agredir funcionárias da UPA de Itatiba durante confusão no estacionamento",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/09/mulher-e-presa-apos-agredir-funcionarias-da-upa-de-itatiba-durante-confusao-no-estacionamento.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T12:05:00-03:00"
-  },
-  {
-   "t": "Irã decreta feriado nacional diante de crise energética e surto de gripe",
-   "u": "https://www.cnnbrasil.com.br/internacional/ira-decreta-feriado-nacional-diante-de-crise-energetica-e-surto-de-gripe/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T12:04:00-03:00"
-  },
-  {
-   "t": "Idosa é morta dentro de casa após assalto ao bar do marido em Cariacica; suspeitos fugiram",
-   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/09/idosa-e-morta-dentro-de-casa-apos-assalto-ao-bar-do-marido-em-cariacica.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T12:04:00-03:00"
-  },
-  {
-   "t": "Rio Juruá está a menos de 1 metro da cota de alerta no interior do Acre",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/09/rio-jurua-esta-a-menos-de-1-metro-da-cota-de-alerta-no-interior-do-acre.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T12:03:00-03:00"
-  },
-  {
-   "t": "'Melhor saída é a federalização', diz Celina Leão sobre BRB; presidente do banco está reunido com distritais para discutir projeto",
-   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/09/melhor-saida-e-a-federalizacao-diz-celina-leao-presidente-do-brb-reune-com-distritais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T12:00:00-03:00"
   }
  ]
 }
