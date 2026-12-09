@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T13:24:00-03:00",
+ "atualizado": "2026-12-09T13:34:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -778,6 +778,36 @@
  ],
  "nacional": [
   {
+   "t": "Queda de energia no centro afeta comércio na 13 de Maio em Campinas",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/09/queda-de-energia-no-centro-afeta-comercio-na-13-de-maio-em-campinas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T13:25:00-03:00"
+  },
+  {
+   "t": "Chuva forte deixa cidade de SP em estado de atenção para alagamentos nesta quarta",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/09/chuva-estado-de-atencao-alagamentos-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T13:25:00-03:00"
+  },
+  {
+   "t": "Carreta se envolve em dois acidentes na BR-116, na Rio-Teresópolis",
+   "u": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/09/carreta-se-envolve-em-dois-acidentes-na-br-116-na-rio-teresopolis.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T13:25:00-03:00"
+  },
+  {
+   "t": "Briga generalizada é filmada no Porto da Barra, em Salvador",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/09/briga-generalizada-no-porto-da-barra-em-salvador.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T13:24:00-03:00"
+  },
+  {
+   "t": "Comissão do Senado aprova alíquota de 10,5% para novo imposto do governo sobre consumo; texto vai ao plenário",
+   "u": "https://g1.globo.com/economia/noticia/2026/12/09/comissao-do-senado-aprova-aliquota-de-105percent-para-novo-imposto-do-governo-sobre-consumo-texto-vai-ao-plenario.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T13:20:00-03:00"
+  },
+  {
    "t": "Homem suspeito de esfaquear mulher durante discussão é preso em Ribeirão Branco",
    "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/09/homem-suspeito-de-esfaquear-mulher-durante-discussao-e-preso-em-ribeirao-branco.ghtml",
    "f": "g1",
@@ -926,36 +956,6 @@
    "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/09/chuvas-parana-quedas-pontes.ghtml",
    "f": "g1",
    "dt": "2026-12-09T12:54:00-03:00"
-  },
-  {
-   "t": "Garimpo ilegal avança pelo Rio Paraopeba e ameaça comunidades tradicionais em MG",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/09/garimpo-ilegal-avanca-pelo-rio-paraopeba-e-ameaca-comunidades-tradicionais-em-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T12:53:00-03:00"
-  },
-  {
-   "t": "Motorista abandona caminhão com 1 tonelada de maconha e foge a pé durante abordagem no TO",
-   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/09/motorista-abandona-caminhao-com-1-tonelada-de-maconha-e-foge-a-pe-durante-abordagem-no-to.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T12:53:00-03:00"
-  },
-  {
-   "t": "Mais de 50 bairros de Mogi das Cruzes têm abastecimento de água afetado por manutenção nesta quarta-feira",
-   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/09/mais-de-50-bairros-de-mogi-das-cruzes-tem-abastecimento-de-agua-afetado-por-manutencao-nesta-quarta-feira.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T12:53:00-03:00"
-  },
-  {
-   "t": "Fonoaudiologia vai muito além da fala e pode transformar a qualidade de vida",
-   "u": "https://g1.globo.com/mt/mato-grosso/especial-publicitario/unimed-cuiaba-unimed-cuiaba-ha-50-anos-cuidando-de-geracoes/noticia/2026/12/09/fonoaudiologia-vai-muito-alem-da-fala-e-pode-transformar-a-qualidade-de-vida.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T12:51:00-03:00"
-  },
-  {
-   "t": "Ônibus sem ar-condicionado devem circular com cobrador? Entenda exigência dos rodoviários em greve no ES",
-   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/09/onibus-sem-ar-condicionado-devem-circular-com-cobrador-entenda-exigencia-dos-rodoviarios-em-greve-no-es.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T12:50:00-03:00"
   }
  ]
 }
