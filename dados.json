@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T12:27:00-03:00",
+ "atualizado": "2026-12-09T12:32:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -778,6 +778,30 @@
  ],
  "nacional": [
   {
+   "t": "Rio é a única capital do Brasil com mais mortes do que nascimentos, mostra IBGE",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/09/rio-nascimentos-e-mortes-ibge.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T12:26:00-03:00"
+  },
+  {
+   "t": "Assista ao EPTV1",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv1.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T12:24:00-03:00"
+  },
+  {
+   "t": "Assista aos telejornais da TV Bahia",
+   "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T12:24:00-03:00"
+  },
+  {
+   "t": "Agricultor morre após ser atingido por boi enquanto alimentava animal em Monteiro, na PB",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/09/agricultor-morre-apos-ser-atingido-por-boi-enquanto-alimentava-animal-em-monteiro-na-pb.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T12:24:00-03:00"
+  },
+  {
    "t": "Sarna humana: Sul de Minas registra mais de 4,1 mil casos em 50 municípios",
    "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/09/sarna-humana-no-sul-de-minas.ghtml",
    "f": "g1",
@@ -932,30 +956,6 @@
    "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/09/melhor-saida-e-a-federalizacao-diz-celina-leao-presidente-do-brb-reune-com-distritais.ghtml",
    "f": "g1",
    "dt": "2026-12-09T12:00:00-03:00"
-  },
-  {
-   "t": "Boulos diz que mercado está “nervosinho” e “precisa tomar um Rivotril”",
-   "u": "https://www.cnnbrasil.com.br/politica/boulos-diz-que-mercado-esta-nervosinho-e-precisa-tomar-um-rivotril/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T11:57:00-03:00"
-  },
-  {
-   "t": "CNA projeta queda de 2,2% na produção de grãos em 2027",
-   "u": "https://www.cnnbrasil.com.br/agro/cna-projeta-queda-de-22-na-producao-de-graos-em-2027/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T11:57:00-03:00"
-  },
-  {
-   "t": "Neymar elogia Wallace, do Grêmio: “Vai ser grande”",
-   "u": "https://www.cnnbrasil.com.br/esportes/brasileirao/neymar-elogia-wallace-do-gremio-vai-ser-grande/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T11:57:00-03:00"
-  },
-  {
-   "t": "Setor de carne de frango vai pedir reciprocidade comercial para UE",
-   "u": "https://www.cnnbrasil.com.br/agro/setor-de-carne-de-frango-vai-pedir-reciprocidade-comercial-para-ue/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T11:56:00-03:00"
   }
  ]
 }
