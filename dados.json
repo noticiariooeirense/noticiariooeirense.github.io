@@ -1,6 +1,20 @@
 {
- "atualizado": "2026-12-09T18:50:00-03:00",
+ "atualizado": "2026-12-09T18:55:00-03:00",
  "noticias": [
+  {
+   "c": "Cidade",
+   "lo": 1,
+   "d": "2026-12-09",
+   "h": "18h49",
+   "t": "Município de Oeiras institui lei de prevenção e contenção de incêndios rurais",
+   "s": "Lei nº 2.092/2026 prevê mapear as áreas de maior risco, fazer campanhas nas comunidades e apoiar aceiros coletivos, inclusive com máquinas públicas",
+   "f": "O Oeirense",
+   "u": "https://ooeirense.com.br/gestao-municipal/oeiras-ganha-lei-para-prevenir-e-conter-incendios-rurais",
+   "k": "build",
+   "id": 67,
+   "p": "n/67-municipio-de-oeiras-institui-lei-de-prevencao-e-contencao-de-incendios.html",
+   "pi": "n/67.jpg"
+  },
   {
    "c": "Cidade",
    "lo": 1,
@@ -551,20 +565,6 @@
    "id": 9,
    "p": "n/9-temporal-com-granizo-e-rajadas-de-ate-77-km-h-causa-estragos-em-picos.html",
    "pi": "n/9.jpg"
-  },
-  {
-   "c": "Economia",
-   "lo": 0,
-   "d": "2026-12-05",
-   "h": "",
-   "t": "Agroindústria do Piauí prevê R$ 5,3 bilhões em investimentos e 9,4 mil empregos",
-   "s": "Levantamento soma projetos previstos no estado.",
-   "f": "O Oeirense",
-   "u": "https://ooeirense.com.br/economia-agro/agroindustria-do-piaui-soma-r-53-bilhoes-em-investimentos-previstos-e-projeta-94-mil-empregos",
-   "k": "agro",
-   "id": 10,
-   "p": "n/10-agroindustria-do-piaui-preve-r-5-3-bilhoes-em-investimentos-e-9-4-mil.html",
-   "pi": "n/10.jpg"
   }
  ],
  "agenda": [
@@ -716,8 +716,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612091829",
- "voz_t": "4de8ec9c9b",
+ "voz": "202612091855",
+ "voz_t": "05dbb89d37",
  "urgente": [
   {
    "t": "Jovem entra em área alagada e salva cachorro durante enchente em Lençóis Paulista; VÍDEO",
@@ -777,6 +777,30 @@
   }
  ],
  "nacional": [
+  {
+   "t": "Brasil reage à decisão da UE de manter restrição à carne de frango e ao mel brasileiros e ameaça tomar medidas",
+   "u": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/09/brasil-reage-a-decisao-da-ue-de-manter-restricao-a-carne-de-frango-e-ao-mel-brasileiros-e-ameaca-tomar-medidas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:52:00-03:00"
+  },
+  {
+   "t": "Adolescente morre após bater motocicleta contra carro em rodovia de Itapetininga",
+   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/09/adolescente-morre-apos-bater-motocicleta-contra-carro-em-rodovia-de-itapetininga.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:50:00-03:00"
+  },
+  {
+   "t": "Academia Mato-grossense de Letras realiza cortejo poético com tema natalino no Centro Histórico de Cuiabá",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/09/academia-mato-grossense-de-letras-realiza-cortejo-poetico-com-tema-natalino-no-centro-historico-de-cuiaba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:50:00-03:00"
+  },
+  {
+   "t": "Avião da Azul faz pouso de emergência em Viracopos após decolar para o Rio",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/09/aviao-da-azul-faz-pouso-de-emergencia-em-viracopos-apos-decolar-para-o-rio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:49:00-03:00"
+  },
   {
    "t": "Três propriedades no Paraná recebem quase R$ 2 milhões em multas por construções irregulares e desmatamento em área de preservação",
    "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/09/propriedades-no-parana-recebem-quase-r-2-milhoes-em-multas.ghtml",
@@ -932,30 +956,6 @@
    "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/09/justica-de-mg-determina-consulta-a-comunidades-tradicionais-afetadas-pelo-rodoanel-e-estabelece-prazos.ghtml",
    "f": "g1",
    "dt": "2026-12-09T18:25:00-03:00"
-  },
-  {
-   "t": "Rio das Ostras é a 4ª cidade com mais trabalhadores do setor de petróleo e gás, aponta pesquisa inédita",
-   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/09/rio-das-ostras-e-a-4a-cidade-com-mais-trabalhadores-do-setor-de-petroleo-e-gas-aponta-pesquisa-inedita.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T18:24:00-03:00"
-  },
-  {
-   "t": "PL do ajuste: relator inclui “imposto do pecado” e tira tributação do agro",
-   "u": "https://www.cnnbrasil.com.br/politica/pl-do-ajuste-relator-inclui-imposto-do-pecado-e-tira-tributacao-do-agro/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T18:23:00-03:00"
-  },
-  {
-   "t": "Presidente da Colômbia diz que foi alvo de ataque de drone que matou mulher",
-   "u": "https://www.cnnbrasil.com.br/internacional/presidente-da-colombia-diz-que-foi-alvo-de-ataque-de-drone-letal/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T18:23:00-03:00"
-  },
-  {
-   "t": "Câmara de Campinas convoca sessões extraordinárias para votar reforma da Previdência em definitivo nesta quinta",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/09/camara-de-campinas-convoca-sessoes-extraordinarias-para-votar-reforma-da-previdencia-em-definitivo-nesta-quinta.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T18:22:00-03:00"
   }
  ]
 }
