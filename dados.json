@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T14:45:00-03:00",
+ "atualizado": "2026-12-09T14:55:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -720,6 +720,13 @@
  "voz_t": "a62631603d",
  "urgente": [
   {
+   "t": "Queda de torre de energia deixa 6 mortos em Engenheiro Navarro, MG",
+   "s": "Torre caída na zona rural de MG Redes sociais A queda de uma torre de energia deixou seis mortos em São Norberto, na zona rural de Engenheiro Navarro, nesta...",
+   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/09/queda-de-torre-de-energia-deixa-mortos-e-feridos-em-engenheiro-navarro-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T14:26:00-03:00"
+  },
+  {
    "t": "Cinco vítimas de queda de roda-gigante em AL seguem internadas em estado grave, informa HEA",
    "s": "Cinco pessoas permanecem internadas em estado grave após roda-gigante desabar em Igaci, AL Cinco pessoas que estavam na roda-gigante que desabou na noite de...",
    "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/09/cinco-vitimas-de-queda-de-roda-gigante-em-al-seguem-internadas-em-estado-grave-informa-hea.ghtml",
@@ -767,16 +774,63 @@
    "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/09/temporais-novo-ciclone.ghtml",
    "f": "g1",
    "dt": "2026-12-09T00:02:00-03:00"
-  },
-  {
-   "t": "Presidente da Microsoft alerta que IA está saindo do controle e cobra medidas urgentes",
-   "s": "Presidente da Microsoft alerta que IA está saindo do controle e cobra medidas urgentes O presidente da Microsoft cobrou medidas urgentes e cooperação...",
-   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/08/presidente-da-microsoft-alerta-que-ia-esta-saindo-do-controle-e-cobra-medidas-urgentes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-08T21:43:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Como a falta de reconhecimento no fim de ano impacta o engajamento das equipes",
+   "u": "https://g1.globo.com/sp/campinas-regiao/especial-publicitario/cba-cestas-muito-alem-da-tradicao-cba-cestas/noticia/2026/12/09/como-a-falta-de-reconhecimento-no-fim-de-ano-impacta-o-engajamento-das-equipes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T14:50:00-03:00"
+  },
+  {
+   "t": "Acusado de matar vereador em AL é preso com documentos falsos em SP após 9 anos foragido",
+   "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/09/acusado-de-matar-vereador-em-al-e-preso-com-documentos-falsos-em-sp-apos-9-anos-foragido.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T14:49:00-03:00"
+  },
+  {
+   "t": "Grupo é alvo da PF por contrabandear medicamentos do Paraguai e reenvazá-los em MT e RO",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/09/grupo-e-alvo-da-pf-por-contrabandear-medicamentos-do-paraguai-e-reenvaza-los-em-mt-e-ro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T14:46:00-03:00"
+  },
+  {
+   "t": "Guaíra, SP, investiga primeiro caso suspeito de mpox; paciente está em observação",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/09/guaira-sp-investiga-primeiro-caso-suspeito-de-mpox-paciente-esta-em-observacao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T14:45:00-03:00"
+  },
+  {
+   "t": "Número de divórcios na Paraíba cresce 12,9% em 2025 e atinge maior patamar desde 2010, aponta IBGE",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/09/numero-de-divorcios-na-paraiba-cresce-129percent-em-2025-e-atinge-maior-patamar-desde-2010-aponta-ibge.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T14:45:00-03:00"
+  },
+  {
+   "t": "Em meio a desafios no agro, Agrominas é bicampeã em prêmio nacional",
+   "u": "https://g1.globo.com/to/tocantins/especial-publicitario/agrominas/noticia/2026/12/09/em-meio-a-desafios-no-agro-agrominas-e-bicampea-em-premio-nacional.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T14:45:00-03:00"
+  },
+  {
+   "t": "Prefeitura de São Cristóvão inicia matrículas da rede municipal para ano letivo de 2027",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/09/prefeitura-de-sao-cristovao-inicia-matriculas-da-rede-municipal-para-ano-letivo-de-2027.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T14:43:00-03:00"
+  },
+  {
+   "t": "Operação contra garimpo ilegal em Serra Pelada tem confronto, cinco presos e R$ 3 milhões em prejuízo aos invasores",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/09/operacao-contra-garimpo-ilegal-em-serra-pelada-tem-confronto-cinco-presos-e-r-3-milhoes-em-prejuizo-aos-invasores.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T14:42:00-03:00"
+  },
+  {
+   "t": "Quatro pessoas são assassinadas em menos de cinco horas em bairros vizinhos de BH",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/09/quatro-pessoas-sao-assassinadas-em-menos-de-cinco-horas-em-bairros-vizinhos-de-bh.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T14:42:00-03:00"
+  },
   {
    "t": "VÍDEOS: Jornal Anhanguera 1ª Edição Regiões desta quarta-feira, 9 de dezembro de 2026",
    "u": "https://g1.globo.com/go/goias/edicao/2026/12/09/videos-jornal-anhanguera-1-edicao-regioes-desta-quarta-feira-9-de-dezembro-de-2026.ghtml",
@@ -902,60 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/cnn-brasil-e-itatiaia-transmitem-bayer-leverkusen-x-besiktas-saiba-mais/",
    "f": "CNN Brasil",
    "dt": "2026-12-09T14:16:00-03:00"
-  },
-  {
-   "t": "'Deu uns estrondos': morador relata susto após muro cair sobre casa durante chuva em Ipuiúna, MG",
-   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/09/deu-uns-estrondos-morador-relata-susto-apos-muro-cair-sobre-casa-durante-chuva-em-ipuiuna-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T14:16:00-03:00"
-  },
-  {
-   "t": "Músicas gospel são maioria entre as que mais cresceram nas buscas do Google em 2026",
-   "u": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/09/musicas-gospel-sao-maioria-entre-as-que-mais-cresceram-nas-buscas-do-google-em-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T14:14:00-03:00"
-  },
-  {
-   "t": "Policial investigado por assédio contra cozinheira de presídio é afastado por 60 dias em Araranguá",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/09/policial-investigado-assedio-cozinheira-presidio-afastado-60-dias-ararangua.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T14:13:00-03:00"
-  },
-  {
-   "t": "Produção de açúcar na Índia deve superar estimativas do setor",
-   "u": "https://www.cnnbrasil.com.br/agro/governo-da-india-espera/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T14:13:00-03:00"
-  },
-  {
-   "t": "Sertãozinho chega aos 130 anos como destaque na nossa região",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/especial-publicitario/prefeitura-de-sertaozinho/noticia/2026/12/09/sertaozinho-chega-aos-130-anos-como-destaque-na-nossa-regiao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T14:12:00-03:00"
-  },
-  {
-   "t": "Estudante vence concurso de miss no TO com vestido feito de palha de coco babaçu",
-   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/09/estudante-vence-concurso-de-miss-no-to-com-vestido-feito-de-palha-de-coco-babacu.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T14:11:00-03:00"
-  },
-  {
-   "t": "Alerta severo de chuva é enviado para Goiânia",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/09/alerta-severo-de-chuva-e-enviado-para-goiania.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T14:09:00-03:00"
-  },
-  {
-   "t": "Enfraquecimento de corrente oceânica que regula o clima global dificilmente fará Europa esfriar, aponta estudo",
-   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/09/enfraquecimento-corrente-oceanica-europa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T14:08:00-03:00"
-  },
-  {
-   "t": "Governo formaliza acordo para desengavetar projeto trem-bala Rio-São Paulo",
-   "u": "https://www.cnnbrasil.com.br/economia/governo-formaliza-acordo-para-desengavetar-projeto-trem-bala-rio-sao-paulo/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T14:08:00-03:00"
   }
  ]
 }
