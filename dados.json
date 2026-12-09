@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T12:22:00-03:00",
+ "atualizado": "2026-12-09T12:27:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -778,6 +778,42 @@
  ],
  "nacional": [
   {
+   "t": "Sarna humana: Sul de Minas registra mais de 4,1 mil casos em 50 municípios",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/09/sarna-humana-no-sul-de-minas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T12:22:00-03:00"
+  },
+  {
+   "t": "Nascimentos crescem 4% na Paraíba em 2025; número é o maior desde 2021",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/09/nascimentos-crescem-4percent-na-paraiba-em-2025-numero-e-o-maior-desde-2021.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T12:20:00-03:00"
+  },
+  {
+   "t": "IBGE: Piauí tem 2º maior aumento de nascimentos do NE, mas mulheres têm filhos cada vez mais tarde",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/09/ibge-piaui-2o-maior-aumento-nascimentos-ne-mulheres-filhos-mais-tarde.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T12:20:00-03:00"
+  },
+  {
+   "t": "Assista ao Gazeta Meio Dia - edição regional",
+   "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-gazeta-meio-dia-edicao-regional.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T12:20:00-03:00"
+  },
+  {
+   "t": "Senado aprova projeto que acaba com prazo para punir crimes de estupro e feminicídio",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/09/senado-aprova-projeto-que-acaba-com-prazo-para-punir-crimes-de-estupro-e-feminicidio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T12:19:00-03:00"
+  },
+  {
+   "t": "Construtora falida com dívida de quase R$ 100 milhões: maioria dos credores é composta por quem optou por distrato de compras de apartamentos, diz advogado",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/09/construtora-falida-com-divida-de-quase-r-100-milhoes-maioria-dos-credores-e-composta-por-quem-optou-por-distrato-de-compras-de-apartamentos-diz-advogado.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T12:18:00-03:00"
+  },
+  {
    "t": "Guarujá define novas regras para patinetes elétricos compartilhados; confira",
    "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/09/guaruja-define-novas-regras-para-patinetes-eletricos-compartilhados-confira.ghtml",
    "f": "g1",
@@ -920,42 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/agro/setor-de-carne-de-frango-vai-pedir-reciprocidade-comercial-para-ue/",
    "f": "CNN Brasil",
    "dt": "2026-12-09T11:56:00-03:00"
-  },
-  {
-   "t": "Idoso celebra 115 anos com ritmo nos pés em festa com valsa no TO",
-   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/09/idoso-celebra-115-anos-com-ritmo-nos-pes-em-festa-com-valsa-no-to.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T11:56:00-03:00"
-  },
-  {
-   "t": "Número de nascimentos volta a crescer na Bahia após seis anos de queda, aponta IBGE",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/09/nascimentos-na-bahia-ibge.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T11:53:00-03:00"
-  },
-  {
-   "t": "Quem é a mulher em situação de rua que viralizou ao cantar em festa no RN",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/09/quem-e-a-mulher-em-situacao-de-rua-que-viralizou-ao-cantar-em-festa-no-rn.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T11:53:00-03:00"
-  },
-  {
-   "t": "Tatiane Alves é anunciada para assumir Controladoria-Geral do Pará a partir de 2027",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/09/tatiane-alves-e-anunciada-para-assumir-controladoria-geral-do-para-a-partir-de-2027.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T11:50:00-03:00"
-  },
-  {
-   "t": "Juros futuros recuam com dólar e Treasuries à espera de Fed e Copom",
-   "u": "https://www.cnnbrasil.com.br/economia/money/mercado/juros-futuros-9-dezembro-2026/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T11:49:00-03:00"
-  },
-  {
-   "t": "CNA aponta El Niño, custos e crédito entre preocupações do agro para 2027",
-   "u": "https://www.cnnbrasil.com.br/agro/cna-aponta-el-nino-custos-e-credito-entre-preocupacoes-do-agro-para-2027/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T11:49:00-03:00"
   }
  ]
 }
