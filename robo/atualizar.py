@@ -392,10 +392,52 @@ def gravar_voz(d):
         d.pop("voz_t", None)
 
 
+# ---------- xadrez (vai na editoria Esporte) ----------
+XADREZ_FEED = "https://news.google.com/rss/search?q=xadrez+when:3d&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+
+def atualizar_xadrez(d):
+    lista = d.get("noticias", [])
+    conhecidas = {chave_url(n["u"]) for n in lista}
+    titulos = [palavras(n["t"]) for n in lista]
+    prox = max([n.get("id", 0) for n in lista] + [0]) + 1
+    try:
+        itens = fonte_feed(XADREZ_FEED, "Google Notícias")
+    except Exception as e:
+        print("xadrez falhou:", e, file=sys.stderr)
+        return 0
+    novas = []
+    for it in itens:
+        t, f = it["t"], "Google Notícias"
+        if " - " in t:
+            t, f = t.rsplit(" - ", 1)
+        if "xadrez" not in sem_acento(t) or chave_url(it["u"]) in conhecidas or parecida(t, titulos):
+            continue
+        dt = it.get("dt") or AGORA
+        if dt < AGORA - timedelta(days=3) or any(x in sem_acento(t) for x in ANUNCIO):
+            continue
+        titulos.append(palavras(t))
+        novas.append({"c": "Esporte", "lo": 0, "d": dt.strftime("%Y-%m-%d"), "h": dt.strftime("%Hh%M"),
+                      "t": t.strip(), "s": "Notícia de xadrez. Leia a matéria completa na fonte.", "f": f.strip(),
+                      "u": it["u"], "k": "sport", "xz": 1, "id": prox})
+        prox += 1
+        if len(novas) >= 2:
+            break
+    if novas:
+        xz = sorted([n for n in novas + lista if n.get("xz")], key=lambda n: (n["d"], n.get("h", "")), reverse=True)[:4]
+        ids = {n["id"] for n in xz}
+        lista = [n for n in novas + lista if not n.get("xz") or n["id"] in ids]
+        lista.sort(key=lambda n: (n.get("d", ""), n.get("h") or "00h00"), reverse=True)
+        d["noticias"] = lista[:MAX_LISTA + 4]
+    print(f"{len(novas)} xadrez nova(s)")
+    return len(novas)
+
+
 def main():
     d = json.load(open(ARQ, encoding="utf-8"))
     novas = atualizar_noticias(d)
     novas += atualizar_urgente(d)
+    novas += atualizar_xadrez(d)
     ultima = data_de(d.get("atualizado", ""))
     if not novas and ultima and AGORA - ultima < timedelta(minutes=30):
         print("nada novo; sem publicar")  # economiza publicações do GitHub Pages
