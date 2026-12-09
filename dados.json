@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T18:14:00-03:00",
+ "atualizado": "2026-12-09T18:19:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -720,6 +720,13 @@
  "voz_t": "e7d0180f2c",
  "urgente": [
   {
+   "t": "Quem é Abelardo de la Espriella, presidente da Colômbia que diz ter sido alvo de atentado",
+   "s": "O presidente da Colômbia, Abelardo de la Espriella, fala durante uma entrevista coletiva na sede da Procuradoria-Geral, em Bogotá, em 18 de novembro de 2026.",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/09/quem-e-abelardo-de-la-espriella-presidente-da-colombia-que-diz-ter-sido-alvo-de-atentado.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:14:00-03:00"
+  },
+  {
    "t": "Helicóptero de presidente da Colômbia é alvo de atentado; uma pessoa morreu",
    "s": "Abelardo De La Espriella Charlie Cordero/Reuters O helicóptero utilizado pelo presidente da Colômbia, Abelardo de la Espriella, foi alvo de um atentado...",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/09/helicoptero-de-presidente-da-colombia-e-alvo-de-atentado-uma-pessoa-morreu.ghtml",
@@ -767,16 +774,45 @@
    "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/09/regiao-leste-de-minas-registra-nove-mortes-por-covid-19-entre-novembro-e-inicio-de-dezembro.ghtml",
    "f": "g1",
    "dt": "2026-12-09T15:09:00-03:00"
-  },
-  {
-   "t": "Queda de torre de energia deixa 6 mortos em Engenheiro Navarro, MG",
-   "s": "Torre caída na zona rural de MG Redes sociais A queda de uma torre de energia deixou seis mortos em São Norberto, na zona rural de Engenheiro Navarro, nesta...",
-   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/09/queda-de-torre-de-energia-deixa-mortos-e-feridos-em-engenheiro-navarro-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T14:26:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Defesa Civil emite alerta severo para chuva com raios, ventos e granizo em São José e Jacareí",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/09/defesa-civil-emite-alerta-severo-para-chuva-com-raios-ventos-e-granizo-em-sao-jose-e-jacarei.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:17:00-03:00"
+  },
+  {
+   "t": "Deputados aprovam aumento de 59% no salário da governadora; vice e secretários também têm remuneração reajustada",
+   "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/09/deputados-aprovam-aumento-de-59percent-no-salario-da-governadora-vice-e-secretarios-tambem-tem-remuneracao-reajustada.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:17:00-03:00"
+  },
+  {
+   "t": "Trânsito sofre mudanças para realização do Natal Encantado em Feira de Santana; veja alterações",
+   "u": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/09/mudancas-no-transito-em-feira-de-santana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:15:00-03:00"
+  },
+  {
+   "t": "Carnaval 2027: após ação do MP, gestão Nunes diz que vai contratar estudos de segurança para 10 circuitos de megablocos",
+   "u": "https://g1.globo.com/sp/sao-paulo/carnaval/2027/noticia/2026/12/09/carnaval-2027-apos-acao-do-mp-gestao-nunes-diz-que-vai-contratar-estudos-de-seguranca-para-10-circuitos-de-megablocos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:14:00-03:00"
+  },
+  {
+   "t": "Quem é Abelardo de la Espriella, presidente da Colômbia que diz ter sido alvo de atentado",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/09/quem-e-abelardo-de-la-espriella-presidente-da-colombia-que-diz-ter-sido-alvo-de-atentado.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:14:00-03:00"
+  },
+  {
+   "t": "Ajuste fiscal: relator de taxação das big techs legaliza cigarro eletrônico e retira IR sobre alta renda do agronegócio",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/09/ajuste-fiscal-relator-de-taxacao-das-big-techs-legaliza-cigarro-eletronico-e-retira-ir-sobre-alta-renda-do-agronegocio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:14:00-03:00"
+  },
   {
    "t": "Jovem morto a tiros em Cuiabá estava hospedado na casa de amigo havia três dias a trabalho, diz delegado",
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/09/jovem-morto-a-tiros-em-cuiaba-estava-hospedado-na-casa-de-amigo-havia-tres-dias-a-trabalho-diz-delegado.ghtml",
@@ -920,42 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/politica/emenda-para-retirar-educacao-de-ajuste-fiscal-ja-tem-apoio-de-42-senadores/",
    "f": "CNN Brasil",
    "dt": "2026-12-09T17:47:00-03:00"
-  },
-  {
-   "t": "Fachin nega prisão domiciliar e mantém pai de Vorcaro preso",
-   "u": "https://www.cnnbrasil.com.br/politica/fachin-nega-prisao-domiciliar-e-mantem-pai-de-vorcaro-preso/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T17:47:00-03:00"
-  },
-  {
-   "t": "JBS e National Beef são alvo de investigação nos Estados Unidos, diz jornal",
-   "u": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/09/jbs-eua.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:47:00-03:00"
-  },
-  {
-   "t": "Inmet alerta para vendaval em 170 cidades na Paraíba; veja municípios sob risco",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/09/inmet-alerta-para-vendaval-em-170-cidades-na-paraiba-veja-municipios-sob-risco.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:43:00-03:00"
-  },
-  {
-   "t": "Cleitinho abrirá festival com Alexandre Pires, Belo e Ferrugem em BH",
-   "u": "https://www.cnnbrasil.com.br/politica/cleitinho-abrira-festival-com-alexandre-pires-belo-e-ferrugem-em-bh/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T17:42:00-03:00"
-  },
-  {
-   "t": "Justiça revoga prisão de presidente da Câmara de cidade do extremo sul da Bahia suspeito de beneficiar organização criminosa",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/09/justica-revoga-prisao-de-vereador-da-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:40:00-03:00"
-  },
-  {
-   "t": "Entidades do setor de tecnologia pedem adiamento da votação da Cide-Digital",
-   "u": "https://www.cnnbrasil.com.br/economia/money/tecnologia/entidades-do-setor-de-tecnologia-pedem-adiamento-da-votacao-da-cide-digital/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T17:38:00-03:00"
   }
  ]
 }
