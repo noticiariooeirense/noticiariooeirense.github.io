@@ -1,6 +1,21 @@
 {
- "atualizado": "2026-12-09T13:44:00-03:00",
+ "atualizado": "2026-12-09T13:54:00-03:00",
  "noticias": [
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-09",
+   "h": "13h43",
+   "t": "Peças que contam o passado: pesquisa da Uesb relaciona xadrez e ensino de História",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "UESB",
+   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVmNrMXJWVlRndlZ3eUFfamZ1WUxhemFzNm1UT2RnbmE4elV1ZUJHLW94RUdWYmw2cGR1SFNlaWVwQ21GNjdpbGZhVlBnUGwyMk1XMXNaWk5sMDJESGxzLU05eGVfcEJxZnJCLWkzcmR5YW9VajU4QlZqTG5LS2o0Y21QMEtGT2l4UlAyMXVGeF80TGpGLURaZEFOTTJEMjV3dUR3Q1dlZldsLW5mSVRNUA?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 61,
+   "p": "n/61-pecas-que-contam-o-passado-pesquisa-da-uesb-relaciona-xadrez-e-ensino.html",
+   "pi": "n/61.jpg"
+  },
   {
    "c": "Educação",
    "lo": 1,
@@ -171,21 +186,6 @@
    "id": 48,
    "p": "n/48-colisao-entre-carretas-mobiliza-prf-em-dom-expedito-lopes.html",
    "pi": "n/48.jpg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-08",
-   "h": "18h59",
-   "t": "Modalidade de xadrez encerra a 33ª Olimpec em Canela",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "Onde ir",
-   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTjloeG9mOXM1TWlpSnpqam94NlRnZEZBTUxRODhxR2RuZWM0VHhjRUdWTDN5Qi1QeW9ybVNTMHRJX1J1NE5pV1ZSUEN4OVFpekRpTlZOODZpZHVURWZGb3BOb19JXzF0T0VoRTJIYUtwbHdfY3haRXZXQndaVDZES2RRUzBRTGR5c1h1Zw?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 60,
-   "p": "n/60-modalidade-de-xadrez-encerra-a-33-olimpec-em-canela.html",
-   "pi": "n/60.jpg"
   },
   {
    "c": "Educação",
@@ -716,8 +716,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612091207",
- "voz_t": "761b772be2",
+ "voz": "202612091354",
+ "voz_t": "01e7f4d0a3",
  "urgente": [
   {
    "t": "Cinco vítimas de queda de roda-gigante em AL seguem internadas em estado grave, informa HEA",
@@ -778,10 +778,70 @@
  ],
  "nacional": [
   {
+   "t": "VÍDEOS: Jornal da Manhã de quarta-feira, 9 de dezembro",
+   "u": "https://g1.globo.com/al/alagoas/edicao/2026/12/09/videos-jornal-da-manha-de-quarta-feira-9-de-dezembro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T13:52:00-03:00"
+  },
+  {
+   "t": "Paróquia suspende missa e confissões após desaparecimento de padre em Vila Velha",
+   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/09/paroquia-suspende-missa-e-confissoes-apos-desaparecimento-de-padre-em-vila-velha.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T13:51:00-03:00"
+  },
+  {
+   "t": "Suspeito de matar companheira a tiros em Ipatinga é preso escondido dentro de cama box em SP",
+   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/09/suspeito-de-matar-companheira-a-tiros-em-ipatinga-e-preso-escondido-dentro-de-cama-box-em-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T13:50:00-03:00"
+  },
+  {
+   "t": "Brasileiros são presos em Portugal por plano de transportar 3 toneladas de cocaína em ambulâncias",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/09/brasileiros-sao-presos-em-portugal-por-plano-de-transportar-3-toneladas-de-cocaina-em-ambulancias.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T13:47:00-03:00"
+  },
+  {
+   "t": "Volkswagen oferece bônus de até € 50 mil para funcionários que aceitarem pedir demissão",
+   "u": "https://g1.globo.com/carros/noticia/2026/12/09/volkswagen-oferece-bonus-de-ate-euro-50-mil-para-funcionarios-que-aceitarem-pedir-demissao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T13:47:00-03:00"
+  },
+  {
+   "t": "Nasa e Itália firmam acordo para construir primeira 'casa' na Lua",
+   "u": "https://g1.globo.com/ciencia/noticia/2026/12/09/nasa-italia-acordo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T13:44:00-03:00"
+  },
+  {
+   "t": "Engavetamento entre quatro carretas deixa uma pessoa morta na Fernão Dias, em Extrema, MG",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/09/engavetamento-entre-quatro-carretas-deixa-uma-pessoa-morta-na-fernao-dias-em-extrema-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T13:43:00-03:00"
+  },
+  {
+   "t": "Deputados aprovam aumento do ICMS para 19% em Mato Grosso do Sul; veja o que muda",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/09/deputados-aprovam-aumento-do-icms-para-19percent-em-mato-grosso-do-sul-veja-o-que-muda.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T13:42:00-03:00"
+  },
+  {
    "t": "André aciona Corinthians na Justiça, e clube tenta acordo para evitar saída",
    "u": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/andre-aciona-corinthians-na-justica-e-clube-tenta-acordo-para-evitar-saida/",
    "f": "CNN Brasil",
    "dt": "2026-12-09T13:42:00-03:00"
+  },
+  {
+   "t": "VÍDEO: homem é resgatado com hipotermia após ficar 5h à deriva em enchente sobre teto de carro no interior de SP",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/09/video-homem-e-resgatado-com-hipotermia-apos-ficar-5h-a-deriva-em-enchente-sobre-teto-de-carro-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T13:41:00-03:00"
+  },
+  {
+   "t": "Itaperuna intensifica vacinação contra a Covid-19 na Beira-Rio e nas UBS",
+   "u": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/09/itaperuna-intensifica-vacinacao-contra-a-covid-19-na-beira-rio-e-nas-ubs.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T13:40:00-03:00"
   },
   {
    "t": "Como simplificar a gestão de pequenas e médias empresas?",
@@ -896,66 +956,6 @@
    "u": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/09/carreta-se-envolve-em-dois-acidentes-na-br-116-na-rio-teresopolis.ghtml",
    "f": "g1",
    "dt": "2026-12-09T13:25:00-03:00"
-  },
-  {
-   "t": "Briga generalizada é filmada no Porto da Barra, em Salvador",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/09/briga-generalizada-no-porto-da-barra-em-salvador.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T13:24:00-03:00"
-  },
-  {
-   "t": "Estoques no atacado nos EUA sobem 1,0% em outubro ante setembro",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/estoques-no-atacado-nos-eua-sobem-10-em-outubro-ante-setembro/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T13:23:00-03:00"
-  },
-  {
-   "t": "“Vírus misterioso”? Entenda sintomas gripais com teste negativo de Covid",
-   "u": "https://www.cnnbrasil.com.br/saude/virus-misterioso-entenda-sintomas-gripais-com-teste-negativo-de-covid/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T13:22:00-03:00"
-  },
-  {
-   "t": "Comissão do Senado aprova alíquota de 10,5% para novo imposto do governo sobre consumo; texto vai ao plenário",
-   "u": "https://g1.globo.com/economia/noticia/2026/12/09/comissao-do-senado-aprova-aliquota-de-105percent-para-novo-imposto-do-governo-sobre-consumo-texto-vai-ao-plenario.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T13:20:00-03:00"
-  },
-  {
-   "t": "Homem suspeito de esfaquear mulher durante discussão é preso em Ribeirão Branco",
-   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/09/homem-suspeito-de-esfaquear-mulher-durante-discussao-e-preso-em-ribeirao-branco.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T13:17:00-03:00"
-  },
-  {
-   "t": "Residencial Jequitibá apresenta decorado e convida público a conhecer projeto",
-   "u": "https://g1.globo.com/sp/santos-regiao/especial-publicitario/construtora-arco-iris-mar/noticia/2026/12/09/residencial-jequitiba-apresenta-decorado-e-convida-publico-a-conhecer-projeto.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T13:17:00-03:00"
-  },
-  {
-   "t": "Palco Gospel do réveillon terá Maria Marçal, Samuel Eleotério e outros artistas no Leme; público esperado é de 100 mil pessoas",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/09/palco-gospel-do-reveillon-no-leme-line-up.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T13:17:00-03:00"
-  },
-  {
-   "t": "União é condenada a pagar R$ 300 mil à família de indígena morto em disputa por terras há 13 anos em MS",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/09/uniao-e-condenada-a-pagar-r-300-mil-a-familia-de-indigena-morto-em-disputa-por-terras-ha-13-anos-em-ms.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T13:16:00-03:00"
-  },
-  {
-   "t": "Hidroavião que matou dois homens em represa de Bragança tombou após tocar a água em posição inadequada, aponta Cenipa",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/09/hidroaviao-que-matou-dois-homens-em-represa-de-braganca-tombou-apos-tocar-a-agua-em-posicao-inadequada-aponta-cenipa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T13:14:00-03:00"
-  },
-  {
-   "t": "Ataque de Israel mata criança de oito anos e homem em Gaza, dizem médicos",
-   "u": "https://www.cnnbrasil.com.br/internacional/ataque-de-israel-mata-crianca-de-oito-anos-e-homem-em-gaza-dizem-medicos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T13:11:00-03:00"
   }
  ]
 }
