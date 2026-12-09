@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T14:25:00-03:00",
+ "atualizado": "2026-12-09T14:35:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,6 +778,78 @@
  ],
  "nacional": [
   {
+   "t": "Nunes pede audiência com Lula para destravar R$ 2 bilhões em empréstimos e acusa governo federal de 'boicote'",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/09/nunes-pede-audiencia-com-lula-para-destravar-r-2-bilhoes-em-emprestimos-e-acusa-governo-federal-de-boicote.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T14:29:00-03:00"
+  },
+  {
+   "t": "Temporal com ventos de até 60 km/h derruba estruturas e árvores no MA",
+   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/09/temporal-com-ventos-de-ate-60-kmh-derruba-estruturas-e-arvores-no-ma.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T14:29:00-03:00"
+  },
+  {
+   "t": "Queda de torre de energia deixa mortos e feridos em Engenheiro Navarro, MG",
+   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/09/queda-de-torre-de-energia-deixa-mortos-e-feridos-em-engenheiro-navarro-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T14:26:00-03:00"
+  },
+  {
+   "t": "EUA planejam testar arma espacial em 2027, diz secretário da Força Aérea",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/09/eua-planejam-testar-arma-espacial-em-2027-diz-secretario-da-forca-aerea.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T14:26:00-03:00"
+  },
+  {
+   "t": "Servidores da UPA e da Policlínica paralisam atividades por tempo indeterminado em Parauapebas, no PA",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/09/servidores-da-upa-e-da-policlinica-paralisam-atividades-por-tempo-indeterminado-em-parauapebas-no-pa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T14:26:00-03:00"
+  },
+  {
+   "t": "Queimadas no Amazonas aumentam em 166% em novembro de 2026",
+   "u": "https://www.cnnbrasil.com.br/nacional/norte/am/queimadas-no-amazonas-aumentam-em-166-em-novembro-de-2026/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T14:26:00-03:00"
+  },
+  {
+   "t": "Clima natalino no sofá: veja lista de filmes para maratonar antes do Natal",
+   "u": "https://g1.globo.com/sp/campinas-regiao/especial-publicitario/cba-cestas-muito-alem-da-tradicao-cba-cestas/noticia/2026/12/09/clima-natalino-no-sofa-veja-lista-de-filmes-para-maratonar-antes-do-natal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T14:25:00-03:00"
+  },
+  {
+   "t": "Montadora de veículos oferece 170 vagas exclusivas para pessoas com deficiência na Bahia",
+   "u": "https://g1.globo.com/ba/bahia/blogdoemprego/noticia/2026/12/09/montadora-de-veiculos-oferece-vagas-para-pessoas-com-deficiencia-na-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T14:23:00-03:00"
+  },
+  {
+   "t": "São Luís Shopping lança campanha de Natal com distribuição de panetone",
+   "u": "https://g1.globo.com/ma/maranhao/especial-publicitario/sao-luis-shopping/noticia/2026/12/09/sao-luis-shopping-lanca-campanha-de-natal-com-distribuicao-de-panetone.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T14:23:00-03:00"
+  },
+  {
+   "t": "Operação apreende cerca de 385 kg de maconha em residência em Santa Inês, no MA",
+   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/09/operacao-apreende-cerca-de-385-kg-de-maconha-em-residencia-em-santa-ines-no-ma.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T14:23:00-03:00"
+  },
+  {
+   "t": "Pacote de ajuste fiscal: entenda o que a Câmara e o Senado vão votar e como cada proposta tramita",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/09/pacote-de-ajuste-fiscal-entenda-discussao-na-camara-e-no-senado.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T14:23:00-03:00"
+  },
+  {
+   "t": "Estudantes de colégio de Caruaru participarão de olimpíada internacional",
+   "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/09/estudantes-de-colegio-de-caruaru-participarao-de-olimpiada-internacional.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T14:22:00-03:00"
+  },
+  {
    "t": "Pai suspeito de manter filha acorrentada em Manaus a obrigou a engolir dente após agressão",
    "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/09/pai-suspeito-de-manter-filha-acorrentada-em-manaus-a-obrigou-a-engolir-dente-apos-agressao.ghtml",
    "f": "g1",
@@ -788,6 +860,12 @@
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/09/instituto-abre-inscricoes-para-intercambio-de-voluntarios-de-saude-e-educacao-no-marajo-no-para.ghtml",
    "f": "g1",
    "dt": "2026-12-09T14:18:00-03:00"
+  },
+  {
+   "t": "CNN Brasil e Itatiaia transmitem Bayer Leverkusen x Besiktas; saiba mais",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/cnn-brasil-e-itatiaia-transmitem-bayer-leverkusen-x-besiktas-saiba-mais/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T14:16:00-03:00"
   },
   {
    "t": "'Deu uns estrondos': morador relata susto após muro cair sobre casa durante chuva em Ipuiúna, MG",
@@ -878,84 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/politica/lei-rodrigo-castanheira-senado-aprova-pl-sobre-violencia-contra-menores/",
    "f": "CNN Brasil",
    "dt": "2026-12-09T14:03:00-03:00"
-  },
-  {
-   "t": "Muro de contenção desaba e deixa entulho no Rio Paquequer, em Teresópolis",
-   "u": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/09/muro-de-contencao-desaba-e-deixa-entulho-no-rio-paquequer-em-teresopolis.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T14:01:00-03:00"
-  },
-  {
-   "t": "VÍDEO: Mulher se envolve em acidente na BR-116, desce para ajudar motociclistas, é atropelada e fica gravemente ferida",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/09/video-mulher-acidente-atropelamento-ferida-br-116.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T14:01:00-03:00"
-  },
-  {
-   "t": "Petiscos para a ceia: como montar uma mesa de entradas usando itens da cesta",
-   "u": "https://g1.globo.com/sp/campinas-regiao/especial-publicitario/cba-cestas-muito-alem-da-tradicao-cba-cestas/noticia/2026/12/09/petiscos-para-a-ceia-como-montar-uma-mesa-de-entradas-usando-itens-da-cesta.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T14:01:00-03:00"
-  },
-  {
-   "t": "Justiça bloqueia R$ 2,5 milhões de suspeitos de manter 28 trabalhadores em condições análogas à escravidão em Martinópolis",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/09/justica-bloqueia-r-25-milhoes-de-suspeitos-de-manter-28-trabalhadores-em-condicoes-analogas-a-escravidao-em-martinopolis.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T13:58:00-03:00"
-  },
-  {
-   "t": "Homem é decapitado uma semana após prima ser morta a tiros no Agreste da Paraíba",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/09/homem-e-decapitado-uma-semana-apos-prima-ser-morta-a-tiros-no-agreste-da-paraiba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T13:58:00-03:00"
-  },
-  {
-   "t": "Executor do crime contra terapeuta e motorista do veículo em que vítima foi levada são presos na Bahia",
-   "u": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/09/suspeitos-de-envolvimento-em-morte-de-terapeuta-sao-presos-na-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T13:55:00-03:00"
-  },
-  {
-   "t": "Entenda a crise no PL envolvendo Eduardo Bolsonaro, Nikolas e Valdemar",
-   "u": "https://www.cnnbrasil.com.br/politica/entenda-a-crise-no-pl-envolvendo-eduardo-bolsonaro-nikolas-e-valdemar/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T13:54:00-03:00"
-  },
-  {
-   "t": "Café de presente no Natal: como acertar no gosto de cada um",
-   "u": "https://g1.globo.com/sp/santos-regiao/especial-publicitario/rei-do-cafe/noticia/2026/12/09/cafe-de-presente-no-natal-como-acertar-no-gosto-de-cada-um.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T13:54:00-03:00"
-  },
-  {
-   "t": "Menino que se engasgou com milho de pipoca tem cirurgia adiada para tratar pneumonia no Acre",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/09/menino-que-engasgou-com-milho-de-pipoca-tem-cirurgia-adiada-para-tratar-pneumonia-no-acre.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T13:53:00-03:00"
-  },
-  {
-   "t": "Senado diz ao STF que Flávio não comunicou saída do país e bloqueia emendas",
-   "u": "https://www.cnnbrasil.com.br/politica/senado-diz-ao-stf-que-flavio-nao-comunicou-saida-do-pais-e-bloqueia-emendas/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T13:52:00-03:00"
-  },
-  {
-   "t": "Equipe do Corpo de Bombeiros de MS vai atuar no combate a queimadas no Pará",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/09/equipe-do-corpo-de-bombeiros-de-ms-vai-atuar-no-combate-a-queimadas-no-para.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T13:52:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: Jornal da Manhã de quarta-feira, 9 de dezembro",
-   "u": "https://g1.globo.com/al/alagoas/edicao/2026/12/09/videos-jornal-da-manha-de-quarta-feira-9-de-dezembro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T13:52:00-03:00"
-  },
-  {
-   "t": "Paróquia suspende missa e confissões após desaparecimento de padre em Vila Velha",
-   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/09/paroquia-suspende-missa-e-confissoes-apos-desaparecimento-de-padre-em-vila-velha.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T13:51:00-03:00"
   }
  ]
 }
