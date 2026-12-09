@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T23:57:00-03:00",
+ "atualizado": "2026-12-09T00:17:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -434,38 +434,38 @@
   "u": "https://open-meteo.com/",
   "dias": [
    [
-    "2026-12-08",
-    27,
-    38,
-    "Sol e pancadas de chuva",
-    53
-   ],
-   [
     "2026-12-09",
     26,
     37,
     "Garoa",
-    27
+    22
    ],
    [
     "2026-12-10",
     26,
     38,
     "Garoa",
-    33
+    29
    ],
    [
     "2026-12-11",
     24,
     37,
     "Sol, pancadas de chuva",
-    33
+    38
    ],
    [
     "2026-12-12",
     24,
     36,
     "Sol e pancadas de chuva",
+    48
+   ],
+   [
+    "2026-12-13",
+    26,
+    38,
+    "Garoa",
     43
    ]
   ]
@@ -562,6 +562,13 @@
  "voz_t": "7f1b69688e",
  "urgente": [
   {
+   "t": "Temporais devem atingir os três estados do Sul nesta quarta; novo ciclone pode se formar à noite",
+   "s": "Chuva forte enconbre Porto Alegre (RS) nesta última segunda-feira (7).",
+   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/09/temporais-novo-ciclone.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T00:02:00-03:00"
+  },
+  {
    "t": "Mãe se inspira em sorriso do filho bebê para superar prejuízos após enchentes em Piracicaba: 'Erguer a cabeça e lutar'",
    "s": "Solidariedade: doações ajudam famílias afetadas pelas enchentes em Piracicaba A autônoma Geovana Gonçalves perdeu tudo e teve a sua casa destruída durante as...",
    "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/08/mae-se-inspira-sorriso-filho-bebe-superar-prejuizos-enchentes-piracicaba.ghtml",
@@ -609,13 +616,6 @@
    "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/08/deslizamento-deixa-34-desalojados-e-interdita-rodovia-em-barra-mansa.ghtml",
    "f": "g1",
    "dt": "2026-12-08T17:50:00-03:00"
-  },
-  {
-   "t": "Única sobrevivente de acidente com 4 mortes em PE dá primeiros passos após cirurgias; VÍDEO",
-   "s": "Única sobrevivente de acidente com 4 mortes em PE dá primeiros passos após cirurgias A única sobrevivente do acidente que deixou quatro mortos em Ipojuca, no...",
-   "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/08/unica-sobrevivente-de-acidente-com-4-mortes-em-pe-da-primeiros-passos-apos-cirurgias-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-08T16:52:00-03:00"
   }
  ]
 }
