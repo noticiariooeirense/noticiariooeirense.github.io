@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T12:47:00-03:00",
+ "atualizado": "2026-12-09T12:53:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -778,6 +778,18 @@
  ],
  "nacional": [
   {
+   "t": "Morador em situação de rua fica ferido ao ser esfaqueado cinco vezes por homem em Caraguatatuba; suspeito é preso",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/09/morador-em-situacao-de-rua-fica-ferido-ao-ser-esfaqueado-cinco-vezes-por-homem-em-caraguatatuba-suspeito-e-preso.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T12:44:00-03:00"
+  },
+  {
+   "t": "Colisão entre caminhão e dois carros deixa uma pessoa gravemente ferida na D. Pedro I, em Campinas",
+   "u": "https://g1.globo.com/sp/campinas-regiao/transito/noticia/2026/12/09/colisao-entre-caminhao-e-dois-carros-deixa-uma-pessoa-gravemente-ferida-na-d-pedro-i-em-campinas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T12:42:00-03:00"
+  },
+  {
    "t": "Operação mira quadrilha que rendeu motorista de caminhão e roubou 46 mil litros de óleo diesel",
    "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/09/operacao-mira-quadrilha-que-rendeu-motorista-de-caminhao-e-roubou-46-mil-litros-de-oleo-diesel.ghtml",
    "f": "g1",
@@ -944,18 +956,6 @@
    "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/09/morre-joao-batista-de-lima-medico-e-ex-deputado-de-rondonia.ghtml",
    "f": "g1",
    "dt": "2026-12-09T12:12:00-03:00"
-  },
-  {
-   "t": "É hoje! Prêmio Multishow 2026 mistura ritmos com Anitta, Liniker e Jão",
-   "u": "https://www.cnnbrasil.com.br/pop/musica/e-hoje-premio-multishow-2026-mistura-ritmos-com-anitta-liniker-e-jao/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T12:12:00-03:00"
-  },
-  {
-   "t": "Paraty recebe projeto de inovação tecnológica para fortalecer o turismo",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/09/paraty-recebe-projeto-de-inovacao-tecnologica-para-fortalecer-o-turismo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T12:11:00-03:00"
   }
  ]
 }
