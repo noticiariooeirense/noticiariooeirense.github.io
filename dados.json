@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T18:09:00-03:00",
+ "atualizado": "2026-12-09T18:14:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,30 @@
  ],
  "nacional": [
   {
+   "t": "Jovem morto a tiros em Cuiabá estava hospedado na casa de amigo havia três dias a trabalho, diz delegado",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/09/jovem-morto-a-tiros-em-cuiaba-estava-hospedado-na-casa-de-amigo-havia-tres-dias-a-trabalho-diz-delegado.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:11:00-03:00"
+  },
+  {
+   "t": "Martinópolis decreta situação de emergência após temporal causar diversos danos na cidade",
+   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/09/martinopolis-decreta-situacao-de-emergencia-apos-temporal-causar-diversos-danos-na-cidade.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:10:00-03:00"
+  },
+  {
+   "t": "Justiça anula punição a professora de Instituto Federal do ES que produz conteúdo adulto na internet",
+   "u": "https://g1.globo.com/es/espirito-santo/sul-es/noticia/2026/12/09/justica-anula-punicao-a-professora-de-instituto-federal-do-es-que-produz-conteudo-adulto-na-internet.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:08:00-03:00"
+  },
+  {
+   "t": "ALMG aprova em 2º turno teto de gastos para o governo",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/09/almg-aprova-em-2o-turno-teto-de-gastos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:07:00-03:00"
+  },
+  {
    "t": "Marcelo Ramos recebe alta após procedimento no coração em São Paulo",
    "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/09/marcelo-ramos-recebe-alta-apos-procedimento-no-coracao-em-sao-paulo.ghtml",
    "f": "g1",
@@ -932,30 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/economia/money/tecnologia/entidades-do-setor-de-tecnologia-pedem-adiamento-da-votacao-da-cide-digital/",
    "f": "CNN Brasil",
    "dt": "2026-12-09T17:38:00-03:00"
-  },
-  {
-   "t": "Chuva provoca quedas de árvores, alagamentos e enxurradas na região de Campinas",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/09/chuva-provoca-quedas-de-arvores-alagamentos-e-enxurradas-na-regiao-de-campinas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:37:00-03:00"
-  },
-  {
-   "t": "Mãe retira filho de hospital e é presa por suspeita de maus-tratos contra crianças de 1 e 3 anos no PI",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/09/mae-suspeita-de-maus-tratos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:36:00-03:00"
-  },
-  {
-   "t": "VÍDEO mostra momento em que reitor do ITA liga para jovem e revela aprovação em 1º lugar: 'Parabéns'",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/09/video-mostra-momento-em-que-reitor-do-ita-liga-para-jovem-e-revela-aprovacao-em-1o-lugar-parabens.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:35:00-03:00"
-  },
-  {
-   "t": "Bild amplia atuação na Zona Sul com lançamento na Quinta da Primavera",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/especial-publicitario/bild-desenvolvimento-imobiliario/noticia/2026/12/09/bild-amplia-atuacao-na-zona-sul-com-lancamento-na-quinta-da-primavera.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:34:00-03:00"
   }
  ]
 }
