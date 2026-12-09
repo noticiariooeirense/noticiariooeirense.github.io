@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T17:18:00-03:00",
+ "atualizado": "2026-12-09T17:28:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,90 @@
  ],
  "nacional": [
   {
+   "t": "Mossoró confirma segundo caso de mpox; RN chega a 22 registros da doença",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/09/mossoro-confirma-segundo-caso-de-mpox-rn-chega-a-22-registros-da-doenca.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T17:25:00-03:00"
+  },
+  {
+   "t": "Inscrições para o concurso da Prefeitura de Parari, na PB, terminam nesta quarta (9); salários chegam a R$ 10 mil",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/09/inscricoes-para-o-concurso-da-prefeitura-de-parari-na-pb-terminam-nesta-quarta-9-salarios-chegam-a-r-10-mil.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T17:23:00-03:00"
+  },
+  {
+   "t": "Relator de taxação das big techs deve retirar empresas de varejo do projeto",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/09/relator-de-taxacao-das-big-techs-deve-retirar-empresas-de-varejo-do-projeto.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T17:23:00-03:00"
+  },
+  {
+   "t": "Sobrinha diz que tia estava delirando e volta atrás em denúncia de violência sexual em hospital de Campos; Polícia Civil mantém investigação",
+   "u": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/09/sobrinha-diz-que-tia-estava-delirando-e-volta-atras-em-denuncia-de-violencia-sexual-em-hospital-de-campos-policia-civil-mantem-investigacao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T17:22:00-03:00"
+  },
+  {
+   "t": "Cosan vende fatia da Rumo a gigante chinesa por R$ 3,42 bilhões; entenda o negócio",
+   "u": "https://g1.globo.com/economia/noticia/2026/12/09/cosan-vende-fatia-da-rumo-a-gigante-chinesa-por-r-342-bilhoes-entenda-o-negocio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T17:21:00-03:00"
+  },
+  {
+   "t": "Homens que morreram após queda de torre em MG trabalhavam acima de 30 metros de altura",
+   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/09/homens-que-morreram-apos-queda-de-torre-em-mg-trabalhavam-acima-de-30-metros-de-altura.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T17:21:00-03:00"
+  },
+  {
+   "t": "Falha global em sistema de reservas cancela mais de 100 voos no Japão e afeta aeroportos da Ásia",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/09/falha-global-em-sistema-de-reservas-cancela-mais-de-100-voos-no-japao-e-afeta-aeroportos-da-asia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T17:21:00-03:00"
+  },
+  {
+   "t": "Polícia descarta morte em massa de gatos na Zona Sul de Natal após investigação",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/09/policia-descarta-morte-em-massa-de-gatos-na-zona-sul-de-natal-apos-investigacao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T17:19:00-03:00"
+  },
+  {
+   "t": "Motorista é denunciado por homicídio doloso após acidente que matou motociclista em Porto Velho",
+   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/09/motorista-e-denunciado-por-homicidio-doloso-apos-acidente-que-matou-motociclista-em-porto-velho.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T17:18:00-03:00"
+  },
+  {
+   "t": "Suspeito de matar companheira com tiro rompe tornozeleira e é procurado pelas polícias do PI e CE",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/09/suspeito-de-matar-companheira-procurado-pi-e-ce.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T17:17:00-03:00"
+  },
+  {
+   "t": "Alerta de vendaval: 84 municípios de Pernambuco estão sob alerta do Inmet",
+   "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/09/alerta-de-vendaval-84-municipios-de-pernambuco-estao-sob-alerta-do-inmet.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T17:16:00-03:00"
+  },
+  {
+   "t": "Santa Casa de Passos reinaugura setor de AVC e amplia estrutura para atendimento",
+   "u": "https://g1.globo.com/mg/sul-de-minas/especial-publicitario/santa-casa-passos-conexao-saude-sul-de-minas/noticia/2026/12/09/santa-casa-de-passos-reinaugura-setor-de-avc-e-amplia-estrutura-para-atendimento.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T17:16:00-03:00"
+  },
+  {
+   "t": "Coronel aposentado da PM morre ao sofrer infarto no Acre",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/09/coronel-aposentado-da-pm-morre-de-infarto-no-acre.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T17:16:00-03:00"
+  },
+  {
+   "t": "Passageira é presa com mala de drogas em ônibus interestadual na BR-116",
+   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/09/passageira-e-presa-com-mala-de-drogas-em-onibus-interestadual-na-br-116.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T17:15:00-03:00"
+  },
+  {
    "t": "Relator recua e permite que governo contingencie emendas na LDO de 2027",
    "u": "https://g1.globo.com/politica/noticia/2026/12/09/relator-recua-e-permite-que-governo-contingencie-emendas-na-ldo-de-2027.ghtml",
    "f": "g1",
@@ -872,90 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/abel-ferreira-agradece-a-leila-por-aviao-e-dedica-vitoria-do-palmeiras/",
    "f": "CNN Brasil",
    "dt": "2026-12-09T17:00:00-03:00"
-  },
-  {
-   "t": "Padrão MRV: projeto, acabamento, áreas comuns e pós-entrega",
-   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/padrao-mrv-projeto-acabamento-areas-comuns-e-pos-entrega/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T17:00:00-03:00"
-  },
-  {
-   "t": "Inter Science aposta em inovação em IA, blockchain e computação quântica",
-   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/inter-science-aposta-em-inovacao-em-ia-blockchain-e-computacao-quantica/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T17:00:00-03:00"
-  },
-  {
-   "t": "Juros sobem nos EUA: entenda os impactos sobre o dólar, a inflação e a Selic no Brasil",
-   "u": "https://g1.globo.com/economia/noticia/2026/12/09/juros-sobem-nos-eua-entenda-os-impactos-sobre-o-dolar-a-inflacao-e-a-selic-no-brasil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:00:00-03:00"
-  },
-  {
-   "t": "Seis pessoas da mesma família morrem após acidente entre dois carros na Bahia; três crianças estão entre as vítimas",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/09/acidente-com-mortes-na-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:00:00-03:00"
-  },
-  {
-   "t": "Homem que estuprou e matou costureira em Porto Velho é condenado a 34 anos de prisão",
-   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/09/homem-que-estuprou-e-matou-costureira-em-porto-velho-e-condenado.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:00:00-03:00"
-  },
-  {
-   "t": "Furto de fios deixa atrações de Natal apagadas e leva prefeitura a propor recompensa em Cacoal, RO",
-   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/09/furto-de-fios-deixa-atracoes-de-natal-apagadas-e-leva-prefeitura-a-propor-recompensa-em-cacoal-ro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T16:59:00-03:00"
-  },
-  {
-   "t": "Homem é resgatado por vizinhos após ser arrastado por enxurrada durante temporal em Agudos; VÍDEO",
-   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/09/resgatado-apos-ser-arrastado-por-enxurrada-durante-temporal-em-agudos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T16:57:00-03:00"
-  },
-  {
-   "t": "Mulher é presa com 5,6 kg de pescado durante período proibitivo em MT",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/09/mulher-e-presa-com-56-kg-de-pescado-durante-periodo-proibitivo-em-mt.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T16:56:00-03:00"
-  },
-  {
-   "t": "Divórcios em cidade do Ceará são mais que o dobro dos casamentos, mostra IBGE",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/09/divorcios-em-cidade-do-ceara-sao-mais-que-o-dobro-dos-casamentos-mostra-ibge.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T16:55:00-03:00"
-  },
-  {
-   "t": "Cachorro morre após ser atropelado por ônibus em Araras; motorista é afastado por 90 dias",
-   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/09/cachorro-morre-apos-ser-atropelado-por-onibus-em-araras-motorista-e-afastado-por-90-dias.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T16:54:00-03:00"
-  },
-  {
-   "t": "Paraíba registra aumento de quase 2% no número de mortes em 2025, aponta IBGE",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/09/paraiba-registra-aumento-de-quase-2percent-no-numero-de-mortes-em-2025-aponta-ibge.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T16:54:00-03:00"
-  },
-  {
-   "t": "Funcionária de farmácia é presa suspeita de furtar dinheiro do caixa em Itaperuna",
-   "u": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/09/funcionaria-de-farmacia-e-presa-suspeita-de-furtar-dinheiro-do-caixa-em-itaperuna.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T16:54:00-03:00"
-  },
-  {
-   "t": "Bombardeios militares matam 10 supostos integrantes de gangues na Colômbia",
-   "u": "https://www.cnnbrasil.com.br/internacional/bombardeios-militares-matam-supostos-integrantes-de-gangues-na-colombia/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T16:53:00-03:00"
-  },
-  {
-   "t": "UE lança plano para reduzir dependências comerciais com China no radar",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/ue-lanca-plano-para-reduzir-dependencias-comerciais-com-china-no-radar/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T16:52:00-03:00"
   }
  ]
 }
