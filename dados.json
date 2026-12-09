@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T16:37:00-03:00",
+ "atualizado": "2026-12-09T16:47:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -720,6 +720,13 @@
  "voz_t": "e742ab52cc",
  "urgente": [
   {
+   "t": "Estação afetada por enchente em Salto será reativada após limpeza; 25 mil moradores ficaram sem água",
+   "s": "Abastecimento de água deve ser retomado a partir do meio-dia em 16 bairros de Salto A Estação de Tratamento de Água (ETA) João Jabour, em Salto (SP), deve ser...",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/09/reativa-estacao-salto.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:37:00-03:00"
+  },
+  {
    "t": "Tempestade no Paraguai desaloja 3 mil famílias e deixa pelo menos 11 mortos",
    "s": "Temporal de mais de 100 km/h tirou a energia de 80% da população da região metropolitana da capital e 25% no resto do país;",
    "u": "https://www.cnnbrasil.com.br/internacional/tempestade-no-paraguai-desaloja-familias-e-deixa-mortos/",
@@ -767,21 +774,62 @@
    "u": "https://g1.globo.com/mundo/noticia/2026/12/09/chatgpt-ajudou-autora-de-massacre-em-escola-no-canada-a-evitar-ser-descoberta-enquanto-planejava-ataque-diz-processo.ghtml",
    "f": "g1",
    "dt": "2026-12-09T11:35:00-03:00"
-  },
-  {
-   "t": "Enchentes: Capivari tem 83 pontos de interdições e aulas na rede municipal seguem suspensas",
-   "s": "Enchentes deixam 250 pessoas desalojadas em Capivari As aulas na Rede Municipal de Educação de Capivari (SP) seguirão suspensas até sexta-feira (11), segundo...",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/09/enchentes-capivari-tem-83-pontos-de-interdicoes-e-aulas-na-rede-municipal-seguem-suspensas-ate-sexta-entenda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T11:10:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Músico de MS atravessa continente e leva viola de cocho para museu de instrumentos raros nos EUA",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/09/musico-de-ms-atravessa-continente-e-leva-viola-de-cocho-para-museu-de-instrumentos-raros-nos-eua.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:45:00-03:00"
+  },
+  {
+   "t": "Jovem é morto a tiros dentro de oficina mecânica em Feira de Santana; suspeito é preso após ser agredido por população",
+   "u": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/09/jovem-e-morto-a-tiros-em-oficina-na-ba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:42:00-03:00"
+  },
+  {
+   "t": "Volta Redonda oferece curso superior gratuito para pessoas com deficiência; saiba como se inscrever",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/09/volta-redonda-oferece-curso-superior-gratuito-para-pessoas-com-deficiencia-saiba-como-se-inscrever.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:41:00-03:00"
+  },
+  {
+   "t": "Cantor que viralizou com rock em churrasco impressiona ao segurar nota por 30 segundos em 'Galopeira'",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/09/cantor-que-viralizou-com-rock-em-churrasco-impressiona-ao-segurar-nota-por-30-segundos-em-galopeira.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:40:00-03:00"
+  },
+  {
+   "t": "Polícia prende quarto suspeito de matar adolescente e esconder corpo em Natal",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/09/policia-prende-quarto-suspeito-de-matar-adolescente-e-esconder-corpo-em-natal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:39:00-03:00"
+  },
+  {
+   "t": "Estação afetada por enchente em Salto será reativada após limpeza; 25 mil moradores ficaram sem água",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/09/reativa-estacao-salto.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:37:00-03:00"
+  },
+  {
+   "t": "Sebrae investe mais de R$ 12 milhões no desenvolvimento do Cariri ao longo de 2026",
+   "u": "https://g1.globo.com/ce/ceara/especial-publicitario/especial-publicitario-sebrae-ceara/inovacao-e-negocios/noticia/2026/12/09/sebrae-investe-mais-de-r-12-milhoes-no-desenvolvimento-do-cariri-ao-longo-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:36:00-03:00"
+  },
   {
    "t": "Vendas de veículos batem recorde, mas produção cai em novembro, diz Anfavea",
    "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/vendas-de-veiculos-batem-recorde-mas-producao-cai-em-novembro-diz-anfavea/",
    "f": "CNN Brasil",
    "dt": "2026-12-09T16:33:00-03:00"
+  },
+  {
+   "t": "A pouco menos de um mês da posse, governo Lula já enviou 99% dos convites; Argentina fica de fora",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/09/a-pouco-menos-de-um-mes-da-posse-governo-lula-ja-enviou-99percent-dos-convites-argentina-fica-de-fora.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:32:00-03:00"
   },
   {
    "t": "Concurso da Saúde de Porto Velho: locais de prova já estão disponíveis; veja horários",
@@ -908,54 +956,6 @@
    "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/09/video-lobo-guara-ameacado-de-extincao-e-flagrado-em-meio-a-neblina-em-canion-no-rs.ghtml",
    "f": "g1",
    "dt": "2026-12-09T16:12:00-03:00"
-  },
-  {
-   "t": "Capotamento deixa três feridos e provoca congestionamento na Castello Branco em São Roque",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/09/capotamento-deixa-feridos-e-provoca-congestionamento-na-castello-branco-em-sao-roque.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T16:12:00-03:00"
-  },
-  {
-   "t": "Nunes pede reunião com Lula para destravar empréstimos para São Paulo",
-   "u": "https://www.cnnbrasil.com.br/politica/nunes-pede-reuniao-com-lula-para-destravar-emprestimos-para-sao-paulo/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T16:11:00-03:00"
-  },
-  {
-   "t": "Você busca o melhor médico para seu filho e o melhor contador para sua empresa?",
-   "u": "https://g1.globo.com/am/amazonas/especial-publicitario/charao-tributario/noticia/2026/12/09/voce-busca-o-melhor-medico-para-seu-filho-e-o-melhor-contador-para-sua-empresa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T16:11:00-03:00"
-  },
-  {
-   "t": "Parlamento de Israel derruba reforma judicial de Netanyahu",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/09/parlamento-de-israel-derruba-reforma-judicial-de-netanyahu.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T16:11:00-03:00"
-  },
-  {
-   "t": "Nascimentos, óbitos, casamentos e divórcios: VEJA balanço do Acre em 2025",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/09/nascimentos-obitos-casamentos-e-divorcios-veja-balanco-do-acre-em-2025.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T16:11:00-03:00"
-  },
-  {
-   "t": "Vigilantes contratados pela Secretária de Saúde do AM fazem protesto para cobrar salários atrasados em Manaus",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/09/vigilantes-protesto-salarios-atrasados-saude-manaus.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T16:10:00-03:00"
-  },
-  {
-   "t": "Homem morre e outro é detido durante operação da PM no Complexo Vila Brasília, em Volta Redonda",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/09/homem-morre-e-outro-e-detido-durante-operacao-da-pm-no-complexo-vila-brasilia-em-volta-redonda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T16:09:00-03:00"
-  },
-  {
-   "t": "Polícia investiga se Prefeitura tinha licença para descartar lixo em área de secretaria municipal de Macapá",
-   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/09/policia-investiga-se-prefeitura-tinha-licenca-para-descartar-lixo-em-area-de-secretaria-municipal-de-macapa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T16:09:00-03:00"
   }
  ]
 }
