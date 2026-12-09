@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T19:41:00-03:00",
+ "atualizado": "2026-12-09T19:51:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,16 +778,76 @@
  ],
  "nacional": [
   {
+   "t": "Câmara discute projeto que aumenta impostos de big techs e bancos",
+   "u": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T19:50:00-03:00"
+  },
+  {
+   "t": "Polícia Civil disponibiliza telefone para receber denúncias de incêndios florestais no oeste do Pará",
+   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/09/policia-civil-disponibiliza-telefone-para-receber-denuncias-de-incendios-florestais-no-oeste-do-para.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T19:50:00-03:00"
+  },
+  {
+   "t": "Defesa de Flávio negocia acordo com PGR sobre calúnia contra Lula e pede que senador seja notificado em Miami",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/09/defesa-de-flavio-negocia-acordo-com-pgr-sobre-calunia-contra-lula-e-pede-que-senador-seja-notificado-em-miami.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T19:49:00-03:00"
+  },
+  {
+   "t": "Câmara de Jarinu aprova aumento de salário para prefeito, vice e secretários a partir de 2029",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/09/camara-de-jarinu-aprova-aumento-de-salario-para-prefeito-vice-e-secretarios-a-partir-de-2029.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T19:45:00-03:00"
+  },
+  {
+   "t": "Homem é preso após oferecer R$ 100 mil a policiais durante operação contra o tráfico de drogas em MG",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/09/homem-e-preso-apos-oferecer-r-100-mil-a-policiais-durante-operacao-contra-o-trafico-de-drogas-em-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T19:45:00-03:00"
+  },
+  {
+   "t": "Unidade de rede fast food é interditada por irregularidades em shopping de João Pessoa",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/09/unidade-de-rede-fast-food-e-interditada-por-irregularidades-em-shopping-de-joao-pessoa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T19:44:00-03:00"
+  },
+  {
+   "t": "Justiça determina retorno imediato do BRT Metropolitano na Grande Belém e fixa multa de R$ 50 mil por hora",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/09/justica-determina-retorno-imediato-do-brt-metropolitano-na-grande-belem-e-fixa-multa-de-r-50-mil-por-hora.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T19:41:00-03:00"
+  },
+  {
+   "t": "Comissão da Câmara aprova permissão para que maiores de 16 anos dirijam",
+   "u": "https://www.cnnbrasil.com.br/politica/comissao-da-camara-aprova-permissao-para-que-maiores-de-16-anos-dirijam/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T19:40:00-03:00"
+  },
+  {
    "t": "Homem faz PIX de R$ 9 mil por engano e vai até a polícia pedir ajuda",
    "u": "https://g1.globo.com/go/goias/noticia/2026/12/09/homem-faz-pix-de-r-9-mil-por-engano-e-vai-ate-a-policia-pedir-ajuda.ghtml",
    "f": "g1",
    "dt": "2026-12-09T19:39:00-03:00"
   },
   {
+   "t": "Assista ao Boa Noite Espírito Santo",
+   "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-boa-noite-espirito-santo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T19:37:00-03:00"
+  },
+  {
    "t": "Microexplosão provoca queda de árvores, atinge veículos e causa transtornos no interior de SP",
    "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/09/microexplosao-provoca-queda-de-arvores-atinge-veiculos-e-causa-transtornos-no-interior-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-09T19:37:00-03:00"
+  },
+  {
+   "t": "Ucrânia planeja aumentar produção de drones de ataque de longo alcance",
+   "u": "https://www.cnnbrasil.com.br/internacional/ucrania-planeja-aumentar-producao-de-drones-de-ataque-de-longo-alcance/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T19:36:00-03:00"
   },
   {
    "t": "Assista aos telejornais da TV Bahia",
@@ -808,6 +868,12 @@
    "dt": "2026-12-09T19:33:00-03:00"
   },
   {
+   "t": "Abrainc propõe usar fundo do pré-sal para criar Faixa 5 do MCMV",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/abrainc-propoe-usar-fundo-do-pre-sal-para-criar-faixa-5-do-mcmv/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T19:32:00-03:00"
+  },
+  {
    "t": "Troca de pneus vira caso de polícia após cliente receber cobrança de R$ 21,5 mil por serviços que diz não ter autorizado",
    "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/09/troca-de-pneus-vira-caso-de-policia-apos-cliente-receber-cobranca-de-r-215-mil-por-servicos-que-diz-nao-ter-autorizado.ghtml",
    "f": "g1",
@@ -818,6 +884,12 @@
    "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/09/policia-investiga-adolescente-12-anos-morreu-dirigir-carro-sc.ghtml",
    "f": "g1",
    "dt": "2026-12-09T19:30:00-03:00"
+  },
+  {
+   "t": "“Indignação”: governo brasileiro reage à impasse de exportação para UE",
+   "u": "https://www.cnnbrasil.com.br/noticias/indignacao-governo-brasileiro-reage-a-impasse-de-exportacao-para-ue/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T19:29:00-03:00"
   },
   {
    "t": "Tribunal de Contas rejeita renovação automática e manda DF fazer nova licitação no Pontão do Lago Sul",
@@ -884,78 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/esportes/tenis/atp-vai-cortar-a-premiacao-de-duplas-a-partir-de-2028-entenda-cenario/",
    "f": "CNN Brasil",
    "dt": "2026-12-09T19:15:00-03:00"
-  },
-  {
-   "t": "Fisioterapeuta tem equipamentos de trabalho furtados de carro em Santos: 'Nunca havia passado por isso'",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/09/fisioterapeuta-tem-equipamentos-de-trabalho-furtados-de-carro-em-santos-nunca-havia-passado-por-isso.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T19:14:00-03:00"
-  },
-  {
-   "t": "Comerciantes da Artur Machado terão isenção de IPTU e empréstimo com juro zero",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/09/comerciantes-da-artur-machado-terao-isencao-de-iptu-e-emprestimo-com-juro-zero.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T19:14:00-03:00"
-  },
-  {
-   "t": "Árvore do MG1: saiba como doar brinquedos e alimentos no Centro-Oeste de MG",
-   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/09/arvore-do-mg1-saiba-como-doar-brinquedos-e-alimentos-no-centro-oeste-de-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T19:13:00-03:00"
-  },
-  {
-   "t": "Potiguar está entre os seis trabalhadores mortos após queda de torre de energia em MG, diz família",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/09/potiguar-esta-entre-os-seis-trabalhadores-mortos-apos-queda-de-torre-de-energia-em-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T19:13:00-03:00"
-  },
-  {
-   "t": "Homem é morto com mais de 10 tiros em condomínio na zona sul de João Pessoa",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/09/homem-e-morto-com-mais-de-10-tiros-em-condominio-na-zona-sul-de-joao-pessoa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T19:12:00-03:00"
-  },
-  {
-   "t": "Governo federal quer desengavetar projeto de trem-bala que liga São Paulo e Rio de Janeiro",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/09/governo-federal-quer-desengavetar-projeto-de-trem-bala-que-liga-sao-paulo-e-rio-de-janeiro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T19:10:00-03:00"
-  },
-  {
-   "t": "Mais de 50 caixas de chocolates e outros 450 produtos são recolhidos durante fiscalização em Juiz de Fora",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/09/mais-de-50-caixas-de-chocolates-e-outros-450-produtos-sao-recolhidos-durante-fiscalizacao-em-juiz-de-fora.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T19:09:00-03:00"
-  },
-  {
-   "t": "Júri absolve PM denunciado por atirar e matar ajudante de pedreiro que já estava rendido em SP",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/09/juri-absolve-pm-denunciado-por-atirar-e-matar-ajudante-de-pedreiro-que-ja-estava-rendido-em-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T19:09:00-03:00"
-  },
-  {
-   "t": "Siga o EPTV 2 Ribeirão e Franca",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T19:07:00-03:00"
-  },
-  {
-   "t": "Morre Bruno Quick, diretor técnico do Sebrae e referência na defesa dos pequenos negócios no Brasil",
-   "u": "https://g1.globo.com/empreendedorismo/noticia/2026/12/09/morre-bruno-quick-sebrae.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T19:06:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: NE1 de quarta-feira, 9 de dezembro de 2026",
-   "u": "https://g1.globo.com/pe/pernambuco/videos-ne1/playlist/videos-ne1-de-quarta-feira-9-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T19:05:00-03:00"
-  },
-  {
-   "t": "Assista ao JRO2 desta quarta-feira, 09",
-   "u": "https://g1.globo.com/ro/rondonia/ao-vivo/assista-ao-jro2-desta-quarta-feira-09.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T19:05:00-03:00"
   }
  ]
 }
