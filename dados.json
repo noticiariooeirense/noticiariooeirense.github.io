@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T01:50:00-03:00",
+ "atualizado": "2026-12-09T02:10:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -562,6 +562,13 @@
  "voz_t": "7f1b69688e",
  "urgente": [
   {
+   "t": "'Devastada': irmã relata drama após jovem com paralisia cerebral perder equipamentos de saúde em enchentes no interior de SP",
+   "s": "Irmã relata drama após jovem com paralisia cerebral perder itens de saúde em enchentes A vida da família de Ana Júlia Inácio de Carvalho virou de ponta-cabeça...",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/09/irma-relata-drama-jovem-paralisia-cerebral-perder-equipamentos-saude-enchentes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T02:00:00-03:00"
+  },
+  {
    "t": "Temporais devem atingir os três estados do Sul nesta quarta; novo ciclone pode se formar à noite",
    "s": "Chuva forte enconbre Porto Alegre (RS) nesta última segunda-feira (7).",
    "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/09/temporais-novo-ciclone.ghtml",
@@ -609,13 +616,6 @@
    "u": "https://www.cnnbrasil.com.br/internacional/turcos-sao-resgatados-apos-explosao-em-mina-deixar-60-pessoas-presas/",
    "f": "CNN Brasil",
    "dt": "2026-12-08T18:38:00-03:00"
-  },
-  {
-   "t": "Deslizamento deixa 34 desalojados e interdita rodovia em Barra Mansa",
-   "s": "Deslizamento deixa 34 desalojados e interdita rodovia em Barra Mansa FOTO Drone: Leandro Araújo Um deslizamento de terra deixou 34 pessoas desalojadas em Barra...",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/08/deslizamento-deixa-34-desalojados-e-interdita-rodovia-em-barra-mansa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-08T17:50:00-03:00"
   }
  ]
 }
