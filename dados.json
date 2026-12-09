@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T14:04:00-03:00",
+ "atualizado": "2026-12-09T14:14:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,66 @@
  ],
  "nacional": [
   {
+   "t": "Produção de açúcar na Índia deve superar estimativas do setor",
+   "u": "https://www.cnnbrasil.com.br/agro/governo-da-india-espera/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T14:13:00-03:00"
+  },
+  {
+   "t": "Governo formaliza acordo para desengavetar projeto trem-bala Rio-São Paulo",
+   "u": "https://www.cnnbrasil.com.br/economia/governo-formaliza-acordo-para-desengavetar-projeto-trem-bala-rio-sao-paulo/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T14:08:00-03:00"
+  },
+  {
+   "t": "Pai e filha com autismo ficam ilhados por 3 dias dentro de casa alagada após cheia de rio no interior de SP",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/09/pai-e-filha-com-autismo-ficam-ilhados-por-3-dias-dentro-de-casa-alagada-apos-cheia-de-rio-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T14:05:00-03:00"
+  },
+  {
+   "t": "Motociclista fica gravemente ferido após batida com carro na SP-261",
+   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/09/motociclista-fica-gravemente-ferido-apos-batida-com-carro-na-sp-261.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T14:05:00-03:00"
+  },
+  {
+   "t": "Ela ficou clinicamente “morta” por vários minutos. O que ela viu mudou sua vida: “Eu não tinha nenhuma preocupação no mundo”",
+   "u": "https://www.cnnbrasil.com.br/curiosidades/ela-ficou-clinicamente-morta-por-varios-minutos-o-que-ela-viu-mudou-sua-vida-eu-nao-tinha-nenhuma-preocupacao-no-mundo/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T14:05:00-03:00"
+  },
+  {
+   "t": "Paraguai declara estado de emergência de 30 dias após tempestade mortal",
+   "u": "https://www.cnnbrasil.com.br/internacional/paraguai-declara-estado-de-emergencia-de-30-dias-apos-tempestade-mortal/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T14:03:00-03:00"
+  },
+  {
+   "t": "Lei Rodrigo Castanheira: Senado aprova PL sobre violência contra menores",
+   "u": "https://www.cnnbrasil.com.br/politica/lei-rodrigo-castanheira-senado-aprova-pl-sobre-violencia-contra-menores/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T14:03:00-03:00"
+  },
+  {
+   "t": "Muro de contenção desaba e deixa entulho no Rio Paquequer, em Teresópolis",
+   "u": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/09/muro-de-contencao-desaba-e-deixa-entulho-no-rio-paquequer-em-teresopolis.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T14:01:00-03:00"
+  },
+  {
+   "t": "VÍDEO: Mulher se envolve em acidente na BR-116, desce para ajudar motociclistas, é atropelada e fica gravemente ferida",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/09/video-mulher-acidente-atropelamento-ferida-br-116.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T14:01:00-03:00"
+  },
+  {
+   "t": "Petiscos para a ceia: como montar uma mesa de entradas usando itens da cesta",
+   "u": "https://g1.globo.com/sp/campinas-regiao/especial-publicitario/cba-cestas-muito-alem-da-tradicao-cba-cestas/noticia/2026/12/09/petiscos-para-a-ceia-como-montar-uma-mesa-de-entradas-usando-itens-da-cesta.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T14:01:00-03:00"
+  },
+  {
    "t": "Justiça bloqueia R$ 2,5 milhões de suspeitos de manter 28 trabalhadores em condições análogas à escravidão em Martinópolis",
    "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/09/justica-bloqueia-r-25-milhoes-de-suspeitos-de-manter-28-trabalhadores-em-condicoes-analogas-a-escravidao-em-martinopolis.ghtml",
    "f": "g1",
@@ -796,6 +856,12 @@
    "dt": "2026-12-09T13:55:00-03:00"
   },
   {
+   "t": "Entenda a crise no PL envolvendo Eduardo Bolsonaro, Nikolas e Valdemar",
+   "u": "https://www.cnnbrasil.com.br/politica/entenda-a-crise-no-pl-envolvendo-eduardo-bolsonaro-nikolas-e-valdemar/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T13:54:00-03:00"
+  },
+  {
    "t": "Café de presente no Natal: como acertar no gosto de cada um",
    "u": "https://g1.globo.com/sp/santos-regiao/especial-publicitario/rei-do-cafe/noticia/2026/12/09/cafe-de-presente-no-natal-como-acertar-no-gosto-de-cada-um.ghtml",
    "f": "g1",
@@ -806,6 +872,12 @@
    "u": "https://g1.globo.com/ac/acre/noticia/2026/12/09/menino-que-engasgou-com-milho-de-pipoca-tem-cirurgia-adiada-para-tratar-pneumonia-no-acre.ghtml",
    "f": "g1",
    "dt": "2026-12-09T13:53:00-03:00"
+  },
+  {
+   "t": "Senado diz ao STF que Flávio não comunicou saída do país e bloqueia emendas",
+   "u": "https://www.cnnbrasil.com.br/politica/senado-diz-ao-stf-que-flavio-nao-comunicou-saida-do-pais-e-bloqueia-emendas/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T13:52:00-03:00"
   },
   {
    "t": "Equipe do Corpo de Bombeiros de MS vai atuar no combate a queimadas no Pará",
@@ -824,6 +896,12 @@
    "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/09/paroquia-suspende-missa-e-confissoes-apos-desaparecimento-de-padre-em-vila-velha.ghtml",
    "f": "g1",
    "dt": "2026-12-09T13:51:00-03:00"
+  },
+  {
+   "t": "Pessoas com variantes do gene neandertal podem ter um risco menor de desenvolver esquizofrenia",
+   "u": "https://www.cnnbrasil.com.br/ciencia/pessoas-com-variantes-do-gene-neandertal-podem-ter-um-risco-menor-de-desenvolver-esquizofrenia/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T13:50:00-03:00"
   },
   {
    "t": "Suspeito de matar companheira a tiros em Ipatinga é preso escondido dentro de cama box em SP",
@@ -878,84 +956,6 @@
    "u": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/09/itaperuna-intensifica-vacinacao-contra-a-covid-19-na-beira-rio-e-nas-ubs.ghtml",
    "f": "g1",
    "dt": "2026-12-09T13:40:00-03:00"
-  },
-  {
-   "t": "Como simplificar a gestão de pequenas e médias empresas?",
-   "u": "https://www.cnnbrasil.com.br/branded-content/nacional/como-simplificar-a-gestao-de-pequenas-e-medias-empresas/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T13:40:00-03:00"
-  },
-  {
-   "t": "Cidade de RN decreta 25 dias de ponto facultativo nesse final de ano",
-   "u": "https://www.cnnbrasil.com.br/nacional/nordeste/rn/cidade-de-rn-decreta-25-dias-de-ponto-facultativo-nesse-final-de-ano/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T13:39:00-03:00"
-  },
-  {
-   "t": "Cinco clientes levam Fiat Mobi 0 km em campanha da Rede Krill",
-   "u": "https://g1.globo.com/sp/santos-regiao/especial-publicitario/rede-krill/noticia/2026/12/09/cinco-clientes-levam-fiat-mobi-0-km-em-campanha-da-rede-krill.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T13:38:00-03:00"
-  },
-  {
-   "t": "Irã diz que vai controlar Estreito de Ormuz para sempre",
-   "u": "https://www.cnnbrasil.com.br/internacional/ira-diz-que-vai-controlar-estreito-de-ormuz-para-sempre/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T13:36:00-03:00"
-  },
-  {
-   "t": "PM apreende mais de 300 pinos de cocaína em Piraí",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/09/pm-apreende-mais-de-300-pinos-de-cocaina-em-pirai.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T13:35:00-03:00"
-  },
-  {
-   "t": "Secretária adjunta de Direitos Humanos e dois PMs são indiciados em caso de agressão a homem no RS; polícia descarta homofobia",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/09/pms-secretaria-adjunta-indiciados-agressao-porto-alegre.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T13:34:00-03:00"
-  },
-  {
-   "t": "Licitação do transporte público de Natal: quatro empresas são habilitadas após propostas",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/09/licitacao-transporte-publico-natal-empresas-habilitadas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T13:33:00-03:00"
-  },
-  {
-   "t": "Google vai instalar supercomputador quântico pela primeira vez no MIT",
-   "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/google-vai-implantar-supercomputador-quantico-pela-primeira-vez-no-mit/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T13:33:00-03:00"
-  },
-  {
-   "t": "Xuxa anuncia show da turnê 'O Último Voo da Nave' em Salvador",
-   "u": "https://g1.globo.com/ba/bahia/o-que-fazer-em-salvador/noticia/2026/12/09/xuxa-turne-o-ultimo-voo-da-nave-salvador.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T13:31:00-03:00"
-  },
-  {
-   "t": "André Rio, Otto e Carmen Pontes são homenageados do carnaval do Recife em 2027",
-   "u": "https://g1.globo.com/pe/pernambuco/carnaval/2027/noticia/2026/12/09/andre-rio-otto-e-carmen-pontes-sao-homenageados-do-carnaval-do-recife-em-2027.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T13:31:00-03:00"
-  },
-  {
-   "t": "'Vestido da vingança' de Lady Di é leiloado por R$ 33 milhões",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/09/vestido-da-vinganca-de-lady-di-leiloado-us-58-milhoes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T13:30:00-03:00"
-  },
-  {
-   "t": "Bancos encerraram 392 contas de pessoas politicamente expostas em 2025, aponta levantamento",
-   "u": "https://g1.globo.com/economia/noticia/2026/12/09/bancos-encerraram-392-contas-de-pessoas-politicamente-expostas-em-2025-aponta-levantamento.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T13:30:00-03:00"
-  },
-  {
-   "t": "Mulher foge com sobrinho de 9 anos após criminosos atirarem contra carro no litoral de SP; VÍDEO",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/09/mulher-foge-com-sobrinho-apos-tiros-contra-carro-em-sao-vicente.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T13:30:00-03:00"
   }
  ]
 }
