@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T18:30:00-03:00",
+ "atualizado": "2026-12-09T18:35:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,6 +778,42 @@
  ],
  "nacional": [
   {
+   "t": "Professor preso por abuso usou material de aula para abordar aluna de 9 anos, diz MP",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/09/professor-preso-por-abuso-usou-material-de-aula-para-abordar-aluna-de-9-anos-diz-mp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:32:00-03:00"
+  },
+  {
+   "t": "Homem é preso após agredir estudante com socos na mandíbula e roubar celular em universidade; vídeo",
+   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/09/homem-e-preso-apos-agredir-estudante-com-socos-na-mandibula-e-roubar-celular-em-universidade-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:31:00-03:00"
+  },
+  {
+   "t": "Ministério da Saúde destina R$ 1 milhão para ações emergenciais contra impactos da fumaça em Santarém",
+   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/09/ministerio-da-saude-destina-r-1-milhao-para-acoes-emergenciais-contra-impactos-da-fumaca-em-santarem.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:31:00-03:00"
+  },
+  {
+   "t": "Homem é preso suspeito de invadir e furtar secretaria municipal no litoral de SP",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/09/homem-e-preso-suspeito-de-invadir-e-furtar-secretaria-municipal-no-litoral-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:29:00-03:00"
+  },
+  {
+   "t": "Cigarro eletrônico: entenda os riscos do vape para a saúde",
+   "u": "https://g1.globo.com/saude/noticia/2026/12/09/cigarro-eletronico-vape-saude.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:28:00-03:00"
+  },
+  {
+   "t": "Temporal volta a atingir região de Piracicaba e causa alagamentos, destelhamento e quedas de árvores",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/09/temporal-volta-a-atingir-regiao-de-piracicaba-e-causa-alagamentos-destelhamento-e-quedas-de-arvores.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:28:00-03:00"
+  },
+  {
    "t": "Homem morto em operação da PM teria apontado arma contra policial em Volta Redonda",
    "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/09/homem-morto-em-operacao-da-pm-teria-apontado-arma-contra-policial-em-volta-redonda.ghtml",
    "f": "g1",
@@ -920,42 +956,6 @@
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/09/camara-de-sp-aprova-em-1o-turno-projeto-que-cria-penduricalhos-para-procuradores-municipais.ghtml",
    "f": "g1",
    "dt": "2026-12-09T17:59:00-03:00"
-  },
-  {
-   "t": "Nascimentos e casamentos crescem e divórcios caem em Divinópolis em 2025, segundo IBGE",
-   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/09/nascimentos-e-casamentos-crescem-e-divorcios-caem-em-divinopolis-em-2025-segundo-ibge.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:58:00-03:00"
-  },
-  {
-   "t": "Brasil reúne condições para crescer, Vale do Paraíba ganha destaque estratégico",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/bip-vale/noticia/2026/12/09/brasil-reune-condicoes-para-crescer-vale-do-paraiba-ganha-destaque-estrategico.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:58:00-03:00"
-  },
-  {
-   "t": "Procura por serviços de beleza cresce em Fortaleza e aumenta demanda por cursos de formação na área",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/09/procura-por-servicos-de-beleza-cresce-em-fortaleza-e-aumenta-demanda-por-cursos-de-formacao-na-area.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:57:00-03:00"
-  },
-  {
-   "t": "Rompimento em estação reduz abastecimento de água em mais de 50 bairros de Rio Branco",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/09/rompimento-em-estacao-reduz-abastecimento-de-agua-em-mais-de-50-bairros-de-rio-branco.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:56:00-03:00"
-  },
-  {
-   "t": "Ataque hacker expõe dados de quase 20 mil pessoas cadastradas em plataforma",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/09/ataque-hacker-expoe-dados-de-quase-20-mil-pessoas-cadastradas-em-plataforma.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:55:00-03:00"
-  },
-  {
-   "t": "Helicóptero de presidente da Colômbia é alvo de atentado; uma pessoa morreu",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/09/helicoptero-de-presidente-da-colombia-e-alvo-de-atentado-uma-pessoa-morreu.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:55:00-03:00"
   }
  ]
 }
