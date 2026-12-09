@@ -1,0 +1,621 @@
+{
+ "atualizado": "2026-12-08T21:56:00-03:00",
+ "noticias": [
+  {
+   "c": "Educação",
+   "lo": 1,
+   "d": "2026-12-08",
+   "h": "08h22",
+   "t": "Câmara aprova mudança e bolsa universitária de Oeiras passa a aceitar oeirenses nascidos em Teresina",
+   "s": "O projeto da prefeitura que altera a regra de naturalidade do programa foi aprovado por unanimidade na segunda-feira e agora aguarda a sanção do prefeito.",
+   "f": "O Oeirense",
+   "u": "https://ooeirense.com.br/educacao/bolsa-universitaria-de-oeiras-passa-a-incluir-oeirenses-nascidos-em-teresina",
+   "k": "school",
+   "id": 31,
+   "p": "n/31-camara-aprova-mudanca-e-bolsa-universitaria-de-oeiras-passa-a-aceitar.html",
+   "pi": "n/31.jpg"
+  },
+  {
+   "c": "Cidade",
+   "lo": 1,
+   "d": "2026-12-08",
+   "h": "07h54",
+   "t": "Oeiras recebe R$ 650 mil do Governo Federal para construir moradias",
+   "s": "O dinheiro vem do programa Moradia Digna, do Ministério das Cidades, e será liberado pela Caixa conforme a obra avança, com contrapartida da prefeitura.",
+   "f": "O Oeirense",
+   "u": "https://ooeirense.com.br/infraestrutura/prefeitura-de-oeiras-recebe-repasse-de-r-650-mil-do-governo-federal-para-construcao-de-casas",
+   "k": "build",
+   "id": 32,
+   "p": "n/32-oeiras-recebe-r-650-mil-do-governo-federal-para-construir-moradias.html",
+   "pi": "n/32.jpg"
+  },
+  {
+   "c": "Polícia",
+   "lo": 0,
+   "d": "2026-12-07",
+   "h": "15h06",
+   "t": "Motociclista suspeito de tráfico é levado à delegacia após abordagem em Francinópolis",
+   "s": "A PM encontrou com ele substâncias parecidas com maconha e crack, além de celular e dinheiro, depois de uma queda da moto durante a abordagem na PI-224, na...",
+   "f": "Portal Integração",
+   "u": "https://portalintegracao.com.br/motociclista-e-detido-com-suspeita-de-trafico-em-francinopolis/",
+   "k": "police",
+   "id": 26,
+   "p": "n/26-motociclista-suspeito-de-trafico-e-levado-a-delegacia-apos-abordagem-e.html",
+   "pi": "n/26.jpg"
+  },
+  {
+   "c": "Região",
+   "lo": 0,
+   "d": "2026-12-07",
+   "h": "14h28",
+   "t": "Teto de supermercado desaba em São José do Peixe e dono é retirado dos escombros",
+   "s": "O comerciante ficou preso após o desabamento, mas foi resgatado sem ferimentos; a causa ainda não foi informada.",
+   "f": "Portal Integração",
+   "u": "https://portalintegracao.com.br/dono-de-supermercado-e-resgatado-apos-desabamento-em-sao-jose-do-peixe/",
+   "k": "build",
+   "id": 27,
+   "p": "n/27-teto-de-supermercado-desaba-em-sao-jose-do-peixe-e-dono-e-retirado-dos.html",
+   "pi": "n/27.jpg"
+  },
+  {
+   "c": "Economia",
+   "lo": 1,
+   "d": "2026-12-07",
+   "h": "14h19",
+   "t": "Armazém Paraíba abre em horário especial nesta terça em Oeiras",
+   "s": "A loja atende das 8h ao meio-dia de 8 de dezembro para quem quer adiantar as compras de Natal.",
+   "f": "Portal Integração",
+   "u": "https://portalintegracao.com.br/armazem-paraiba-de-oeiras-funcionara-das-8h-as-12h-nesta-terca/",
+   "k": "procon",
+   "id": 28,
+   "p": "n/28-armazem-paraiba-abre-em-horario-especial-nesta-terca-em-oeiras.html",
+   "pi": "n/28.jpg"
+  },
+  {
+   "c": "Região",
+   "lo": 0,
+   "d": "2026-12-07",
+   "h": "13h21",
+   "t": "Iluminação de Natal muda o visual da Praça de Eventos de Colônia do Piauí",
+   "s": "A cidade vizinha ganhou decoração natalina na praça, que virou ponto de visita das famílias.",
+   "f": "Mural da Vila",
+   "u": "https://www.muraldavila.com.br/noticias/luzes-natalinas-transformam-praca-de-eventos-de-colonia-do-piaui-em-cenario-de-magia-e-emocao-89257.html",
+   "k": "christmas",
+   "id": 17,
+   "p": "n/17-iluminacao-de-natal-muda-o-visual-da-praca-de-eventos-de-colonia-do-pi.html",
+   "pi": "n/17.jpg"
+  },
+  {
+   "c": "Esporte",
+   "lo": 1,
+   "d": "2026-12-07",
+   "h": "11h13",
+   "t": "Oeirense Israel Júnior conquista dois ouros e um bronze nos Jogos Escolares Sul-Americanos, no Equador",
+   "s": "Atleta de Oeiras volta da competição com três medalhas.",
+   "f": "Mural da Vila",
+   "u": "https://www.muraldavila.com.br/noticias/oeirense-israel-junior-conquista-dois-ouros-e-um-bronze-nos-jogos-escolares-sul-americanos-no-equador-89256.html",
+   "k": "sport",
+   "id": 3,
+   "p": "n/3-oeirense-israel-junior-conquista-dois-ouros-e-um-bronze-nos-jogos-esco.html",
+   "pi": "n/3.jpg"
+  },
+  {
+   "c": "Polícia",
+   "lo": 0,
+   "d": "2026-12-07",
+   "h": "10h45",
+   "t": "Suspeito de fraudar concurso da PM do Piauí é preso na rodoviária de Teresina",
+   "s": "Segundo a polícia, ele teria feito a prova no lugar de outro candidato; a prisão faz parte da Operação Hexágono e a investigação continua.",
+   "f": "Portal Integração",
+   "u": "https://portalintegracao.com.br/homem-e-preso-apos-suposta-fraude-no-concurso-da-pm-do-pi/",
+   "k": "police",
+   "id": 29,
+   "p": "n/29-suspeito-de-fraudar-concurso-da-pm-do-piaui-e-preso-na-rodoviaria-de-t.html",
+   "pi": "n/29.jpg"
+  },
+  {
+   "c": "Economia",
+   "lo": 1,
+   "d": "2026-12-07",
+   "h": "10h45",
+   "t": "Óticas Canoa comemora cinco anos em Oeiras com sorteio de viagem a Canoa Quebrada",
+   "s": "A loja marcou o aniversário com um sorteio pelo Instagram no sábado, que deu uma viagem com acompanhante ao litoral do Ceará e uma camisa de time a clientes da...",
+   "f": "Portal Integração",
+   "u": "https://portalintegracao.com.br/oticas-canoa-celebra-cinco-anos-com-sorteio-de-premios-e-viagem-para-canoa-quebrada/",
+   "k": "money",
+   "id": 30,
+   "p": "n/30-oticas-canoa-comemora-cinco-anos-em-oeiras-com-sorteio-de-viagem-a-can.html",
+   "pi": "n/30.jpg"
+  },
+  {
+   "c": "Região",
+   "lo": 0,
+   "d": "2026-12-07",
+   "h": "10h35",
+   "t": "Motociclista morre ao bater em árvore caída na PI-379, entre Picos e Aroeiras do Itaim",
+   "s": "A árvore teria tombado com a chuva forte de domingo à noite, e o condutor não conseguiu desviar; o Samu chegou ao local, mas ele já estava sem vida.",
+   "f": "Portal Integração",
+   "u": "https://portalintegracao.com.br/acidente-fatal-e-registrado-entre-picos-e-aroeiras-do-itaim/",
+   "k": "road",
+   "id": 34,
+   "p": "n/34-motociclista-morre-ao-bater-em-arvore-caida-na-pi-379-entre-picos-e-ar.html",
+   "pi": "n/34.jpg"
+  },
+  {
+   "c": "Polícia",
+   "lo": 1,
+   "d": "2026-12-07",
+   "h": "09h41",
+   "t": "PM encontra mulher ferida e prende homem em Santana do Piauí",
+   "s": "Um pedido de socorro feito pelo WhatsApp mobilizou a Polícia Militar de Santana do Piauí durante a noite.",
+   "f": "Portal Integração",
+   "u": "https://portalintegracao.com.br/pm-encontra-mulher-ferida-e-prende-homem-em-santana-do-piaui/",
+   "k": "police",
+   "id": 38,
+   "p": "n/38-pm-encontra-mulher-ferida-e-prende-homem-em-santana-do-piaui.html",
+   "pi": "n/38.jpg"
+  },
+  {
+   "c": "Política",
+   "lo": 1,
+   "d": "2026-12-07",
+   "h": "",
+   "t": "MPF denuncia quatro pessoas por fraudes em licitações de informática da Prefeitura de Oeiras",
+   "s": "Denúncia da Operação Conectados aponta pregões direcionados entre 2020 e 2022, empresa de fachada e preços acima de 200% do mercado.",
+   "f": "O Oeirense",
+   "u": "https://ooeirense.com.br/politica/operacao-conectados-avanca-e-mpf-denuncia-quatro-por-fraudes-em-licitacoes-de-oeiras-entre-2020-e-2022-na-gestao-passada",
+   "k": "court",
+   "id": 1,
+   "dest": 1,
+   "p": "n/1-mpf-denuncia-quatro-pessoas-por-fraudes-em-licitacoes-de-informatica-d.html",
+   "pi": "n/1.jpg"
+  },
+  {
+   "c": "Cidade",
+   "lo": 1,
+   "d": "2026-12-07",
+   "h": "",
+   "t": "Paredes da nova creche ao lado do Morro do Leme sobem; obra do PAC vai ampliar vagas",
+   "s": "Prefeitura diz que a unidade vai ampliar o atendimento na educação infantil.",
+   "f": "Prefeitura de Oeiras",
+   "u": "https://oeiras.pi.gov.br/oeiras/portalnoticias/noticia/07-12-2026/prefeitura-de-oeiras-ergue-paredes-da-nova-creche-ao-lado-do-morro-do-leme",
+   "k": "build",
+   "id": 2,
+   "p": "n/2-paredes-da-nova-creche-ao-lado-do-morro-do-leme-sobem-obra-do-pac-vai.html",
+   "pi": "n/2.jpg"
+  },
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-06",
+   "h": "11h07",
+   "t": "Colônia do Piauí encerra mais uma edição do Campeonato Estudantil Maurício Tapeti",
+   "s": "Torneio entre estudantes chegou ao fim no município vizinho.",
+   "f": "Mural da Vila",
+   "u": "https://www.muraldavila.com.br/noticias/campeonato-estudantil-mauricio-tapeti-encerra-mais-uma-edicao-em-colonia-do-piaui-89255.html",
+   "k": "sport",
+   "id": 18,
+   "p": "n/18-colonia-do-piaui-encerra-mais-uma-edicao-do-campeonato-estudantil-maur.html",
+   "pi": "n/18.jpg"
+  },
+  {
+   "c": "Educação",
+   "lo": 1,
+   "d": "2026-12-06",
+   "h": "10h53",
+   "t": "Alunos de escola municipal conhecem o patrimônio histórico de Oeiras em passeio educativo",
+   "s": "Estudantes da Escola Municipal Inácio Vieira de Sá visitaram pontos históricos da cidade.",
+   "f": "Mural da Vila",
+   "u": "https://www.muraldavila.com.br/noticias/alunos-da-escola-municipal-inacio-vieira-de-sa-conhecem-patrimonio-historico-de-oeiras-durante-passeio-educativo-89254.html",
+   "k": "heritage",
+   "id": 13,
+   "p": "n/13-alunos-de-escola-municipal-conhecem-o-patrimonio-historico-de-oeiras-e.html",
+   "pi": "n/13.jpg"
+  },
+  {
+   "c": "Polícia",
+   "lo": 1,
+   "d": "2026-12-06",
+   "h": "10h04",
+   "t": "Homem de 70 anos morre após cair de moto em frente à Praça Assis Carvalho",
+   "s": "Acidente aconteceu no Centro da cidade.",
+   "f": "O Oeirense",
+   "u": "https://ooeirense.com.br/cidades/homem-de-70-anos-morre-apos-cair-de-moto-em-frente-a-praca-assis-carvalho-em-oeiras",
+   "k": "praca",
+   "id": 4,
+   "p": "n/4-homem-de-70-anos-morre-apos-cair-de-moto-em-frente-a-praca-assis-carva.html",
+   "pi": "n/4.jpg"
+  },
+  {
+   "c": "Cultura",
+   "lo": 1,
+   "d": "2026-12-06",
+   "h": "",
+   "t": "SEMEART 2026 leva música, teatro e literatura às escolas municipais",
+   "s": "Festival reuniu estudantes da zona urbana e da zona rural.",
+   "f": "Prefeitura de Oeiras",
+   "u": "https://oeiras.pi.gov.br/oeiras/portalnoticias/noticia/06-12-2026/semeart-2026-leva-musica-teatro-e-literatura-as-escolas-municipais-de-oeiras",
+   "k": "stage",
+   "id": 5,
+   "p": "n/5-semeart-2026-leva-musica-teatro-e-literatura-as-escolas-municipais.html",
+   "pi": "n/5.jpg"
+  },
+  {
+   "c": "Economia",
+   "lo": 0,
+   "d": "2026-12-05",
+   "h": "19h37",
+   "t": "Piauí tem R$ 5,3 bilhões em projetos de agroindústria previstos, com promessa de 9,4 mil empregos",
+   "s": "Levantamento da Investe Piauí lista 31 empreendimentos em 13 municípios, dos quais cerca de R$ 609 milhões já foram aplicados e 841 vagas diretas já estão...",
+   "f": "O Oeirense",
+   "u": "https://ooeirense.com.br/economia-agro/agroindustria-do-piaui-soma-r-53-bilhoes-em-investimentos-previstos-e-projeta-94-mil-empregos",
+   "k": "agro",
+   "id": 33,
+   "p": "n/33-piaui-tem-r-5-3-bilhoes-em-projetos-de-agroindustria-previstos-com-pro.html",
+   "pi": "n/33.jpg"
+  },
+  {
+   "c": "Cultura",
+   "lo": 1,
+   "d": "2026-12-05",
+   "h": "15h50",
+   "t": "Colégio Paulo Freire celebra 34 anos com o espetáculo (RE)VIVER na XXIX Mostra Cultural",
+   "s": "Escola comemorou o aniversário com apresentação dos alunos.",
+   "f": "Mural da Vila",
+   "u": "https://www.muraldavila.com.br/noticias/colegio-paulo-freire-celebra-34-anos-de-historia-com-espetaculo-reviver-na-xxix-mostra-cultural-89252.html",
+   "k": "stage",
+   "id": 14,
+   "p": "n/14-colegio-paulo-freire-celebra-34-anos-com-o-espetaculo-re-viver-na-xxix.html",
+   "pi": "n/14.jpg"
+  },
+  {
+   "c": "Região",
+   "lo": 0,
+   "d": "2026-12-05",
+   "h": "10h43",
+   "t": "Povoado Luís, em São Miguel do Fidalgo, recebe curso de doces, salgados, pães e bolos",
+   "s": "Moradores da zona rural tiveram aulas de produção de alimentos para gerar renda.",
+   "f": "Mural da Vila",
+   "u": "https://www.muraldavila.com.br/noticias/curso-de-producao-de-doces-salgados-paes-e-bolos-leva-qualificacao-profissional-ao-povoado-luis-em-sao-miguel-do-fidalgo-89251.html",
+   "k": "school",
+   "id": 19,
+   "p": "n/19-povoado-luis-em-sao-miguel-do-fidalgo-recebe-curso-de-doces-salgados-p.html",
+   "pi": "n/19.jpg"
+  },
+  {
+   "c": "Polícia",
+   "lo": 0,
+   "d": "2026-12-05",
+   "h": "09h58",
+   "t": "Suspeito de matar cadela a pauladas é levado à delegacia em Pio IX",
+   "s": "Após denúncia, a PM localizou o idoso na zona rural, que admitiu o ato; os policiais também recolheram uma espingarda artesanal e material para munição.",
+   "f": "O Oeirense",
+   "u": "https://ooeirense.com.br/seguranca/idoso-de-73-anos-confessa-ter-matado-cadela-a-pauladas-na-zona-rural-de-pio-ix",
+   "k": "police",
+   "id": 23,
+   "p": "n/23-suspeito-de-matar-cadela-a-pauladas-e-levado-a-delegacia-em-pio-ix.html",
+   "pi": "n/23.jpg"
+  },
+  {
+   "c": "Cidade",
+   "lo": 1,
+   "d": "2026-12-05",
+   "h": "",
+   "t": "Açude Municipal Tanque Velho, no Buriti do Rei, recebe melhorias",
+   "s": "Secretaria de Obras executa serviços na estrutura do açude.",
+   "f": "Prefeitura de Oeiras",
+   "u": "https://oeiras.pi.gov.br/oeiras/portalnoticias/noticia/05-12-2026/prefeitura-de-oeiras-executa-melhorias-no-acude-municipal-tanque-velho",
+   "k": "water",
+   "id": 6,
+   "p": "n/6-acude-municipal-tanque-velho-no-buriti-do-rei-recebe-melhorias.html",
+   "pi": "n/6.jpg"
+  },
+  {
+   "c": "Região",
+   "lo": 0,
+   "d": "2026-12-05",
+   "h": "",
+   "t": "Temporal com granizo e rajadas de até 77 km/h causa estragos em Picos",
+   "s": "Chuva forte atingiu a cidade vizinha.",
+   "f": "O Oeirense",
+   "u": "https://ooeirense.com.br/cidades/temporal-com-granizo-e-rajadas-de-ate-77-kmh-causa-estragos-em-picos",
+   "k": "storm",
+   "id": 9,
+   "p": "n/9-temporal-com-granizo-e-rajadas-de-ate-77-km-h-causa-estragos-em-picos.html",
+   "pi": "n/9.jpg"
+  },
+  {
+   "c": "Economia",
+   "lo": 0,
+   "d": "2026-12-05",
+   "h": "",
+   "t": "Agroindústria do Piauí prevê R$ 5,3 bilhões em investimentos e 9,4 mil empregos",
+   "s": "Levantamento soma projetos previstos no estado.",
+   "f": "O Oeirense",
+   "u": "https://ooeirense.com.br/economia-agro/agroindustria-do-piaui-soma-r-53-bilhoes-em-investimentos-previstos-e-projeta-94-mil-empregos",
+   "k": "agro",
+   "id": 10,
+   "p": "n/10-agroindustria-do-piaui-preve-r-5-3-bilhoes-em-investimentos-e-9-4-mil.html",
+   "pi": "n/10.jpg"
+  },
+  {
+   "c": "Cultura",
+   "lo": 1,
+   "d": "2026-12-04",
+   "h": "18h31",
+   "t": "Prefeitura de Oeiras paga premiações e bolsas de formação da PNAB",
+   "s": "Pagamentos fazem parte da Política Nacional Aldir Blanc de fomento à cultura.",
+   "f": "Mural da Vila",
+   "u": "https://www.muraldavila.com.br/noticias/prefeitura-de-oeiras-realiza-pagamento-de-premiacoes-e-bolsas-de-formacao-da-pnab-89250.html",
+   "k": "heritage",
+   "id": 15,
+   "p": "n/15-prefeitura-de-oeiras-paga-premiacoes-e-bolsas-de-formacao-da-pnab.html",
+   "pi": "n/15.jpg"
+  },
+  {
+   "c": "Saúde",
+   "lo": 1,
+   "d": "2026-12-04",
+   "h": "15h11",
+   "t": "Labem divulga programação de atendimentos para dezembro com consultas especializadas, exames e procedimentos em Oeiras",
+   "s": "Laboratório reúne profissionais de diferentes áreas da saúde, com atendimentos em datas específicas e serviços regulares",
+   "f": "Mural da Vila",
+   "u": "https://www.muraldavila.com.br/noticias/labem-divulga-programacao-de-atendimentos-para-dezembro-com-consultas-especializadas-exames-e-procedimentos-em-oeiras-89248.html",
+   "k": "health",
+   "id": 43,
+   "p": "n/43-labem-divulga-programacao-de-atendimentos-para-dezembro-com-consultas.html",
+   "pi": "n/43.jpg"
+  },
+  {
+   "c": "Educação",
+   "lo": 0,
+   "d": "2026-12-03",
+   "h": "17h14",
+   "t": "Estudantes do CETI Rocha Neto participam de intercâmbio científico no Rio de Janeiro pelo programa Do Piauí Para o Mundo",
+   "s": "Projeto BIOINOVA PIAUÍ levou alunos a uma semana de aprendizado, experiências acadêmicas e culturais no IMPA Tech",
+   "f": "Mural da Vila",
+   "u": "https://www.muraldavila.com.br/noticias/estudantes-do-ceti-rocha-neto-participam-de-intercambio-cientifico-no-rio-de-janeiro-pelo-programa-do-piaui-para-o-mundo-89246.html",
+   "k": "school",
+   "id": 42,
+   "p": "n/42-estudantes-do-ceti-rocha-neto-participam-de-intercambio-cientifico-no.html",
+   "pi": "n/42.jpg"
+  },
+  {
+   "c": "Cidade",
+   "lo": 1,
+   "d": "2026-12-03",
+   "h": "14h23",
+   "t": "Regularização fundiária avança em Oeiras e contempla imóveis de 12 bairros",
+   "s": "Comissão Municipal aprova continuidade dos processos de regularização, que seguem para novas etapas administrativas e jurídicas.",
+   "f": "Mural da Vila",
+   "u": "https://www.muraldavila.com.br/noticias/regularizacao-fundiaria-avanca-em-oeiras-e-contempla-imoveis-de-12-bairros-89245.html",
+   "k": "build",
+   "id": 45,
+   "p": "n/45-regularizacao-fundiaria-avanca-em-oeiras-e-contempla-imoveis-de-12-bai.html",
+   "pi": "n/45.jpg"
+  },
+  {
+   "c": "Educação",
+   "lo": 1,
+   "d": "2026-12-01",
+   "h": "05h56",
+   "t": "Alunos do CETI Desembargador Pedro Sá representam Oeiras em intercâmbio no Rio de Janeiro",
+   "s": "Acompanhados pela professora Francisca Moura, cinco estudantes participam do programa Do Piauí para o Mundo 2026",
+   "f": "Mural da Vila",
+   "u": "https://www.muraldavila.com.br/noticias/alunos-do-ceti-desembargador-pedro-sa-representam-oeiras-em-intercambio-no-rio-de-janeiro-89230.html",
+   "k": "school",
+   "id": 44,
+   "p": "n/44-alunos-do-ceti-desembargador-pedro-sa-representam-oeiras-em-intercambi.html",
+   "pi": "n/44.jpg"
+  }
+ ],
+ "agenda": [
+  [
+   "08",
+   "dez",
+   "Feriado municipal",
+   "Imaculada Conceição"
+  ],
+  [
+   "25",
+   "dez",
+   "Festividades de Natal",
+   "Show gospel de Davi Sacer, horário a confirmar"
+  ],
+  [
+   "26",
+   "dez",
+   "Aniversário de Oeiras",
+   "Feriado municipal. Inauguração do Centro Comercial Antônio Carlos Valentim e shows de Toca do Vale e Iguinho e Lulinha"
+  ]
+ ],
+ "tempo": {
+  "fonte": "Open-Meteo",
+  "u": "https://open-meteo.com/",
+  "dias": [
+   [
+    "2026-12-08",
+    27,
+    38,
+    "Sol e pancadas de chuva",
+    53
+   ],
+   [
+    "2026-12-09",
+    26,
+    37,
+    "Garoa",
+    27
+   ],
+   [
+    "2026-12-10",
+    26,
+    38,
+    "Garoa",
+    33
+   ],
+   [
+    "2026-12-11",
+    23,
+    37,
+    "Chuva fraca",
+    33
+   ],
+   [
+    "2026-12-12",
+    25,
+    36,
+    "Garoa",
+    43
+   ]
+  ]
+ },
+ "onibus": {
+  "nota": "Empresa Líder, cerca de 5h30 de viagem. Horários vistos em sites de venda de passagem; confirme na rodoviária.",
+  "ida": [
+   "07h00",
+   "13h00",
+   "23h40"
+  ],
+  "volta": [
+   "14h30",
+   "19h30"
+  ]
+ },
+ "farmacias": [
+  [
+   "Drogaria Sousa",
+   "Rua Miguel Oliveira",
+   "(89) 3462-2291"
+  ],
+  [
+   "Drogaria Cavalcante",
+   "Praça Rocha Neto, 428, Centro",
+   ""
+  ],
+  [
+   "Farmácia Santana",
+   "Praça Mafrense, 241, Centro",
+   ""
+  ],
+  [
+   "Farmácia Especializada do Estado (8ª Regional de Saúde)",
+   "Av. Totonio Freitas, s/n, Centro",
+   "(89) 3462-1436"
+  ]
+ ],
+ "concursos": {
+  "texto": "Nenhum edital com inscrições abertas para Oeiras foi confirmado nesta edição.",
+  "links": [
+   [
+    "Concursos em Oeiras no PCI Concursos",
+    "https://www.pciconcursos.com.br/concursos/pi/oeiras"
+   ],
+   [
+    "Concursos abertos no Piauí no Atlas Público",
+    "https://atlaspublico.com.br/concursos/pi"
+   ]
+  ]
+ },
+ "falecimentos": [
+  [
+   "Francisco Gomes Barbosa, o Chapolin",
+   "75 anos. Oeirense, faleceu em Santa Catarina.",
+   "2026-12-02",
+   "https://www.muraldavila.com.br/noticias/oeirense-francisco-gomes-barbosa-conhecido-como-chapolin-morre-aos-75-anos-em-santa-catarina-89236.html"
+  ],
+  [
+   "Paulo Roberto Rocha e Reis, o Paulim de Natércia",
+   "70 anos. Faleceu em Oeiras.",
+   "2026-11-27",
+   "https://www.muraldavila.com.br/noticias/morre-aos-70-anos-paulo-roberto-rocha-e-reis-conhecido-como-paulim-de-natercia-em-oeiras-89212.html"
+  ]
+ ],
+ "mural": [],
+ "fontes": [
+  [
+   "O Oeirense",
+   "https://ooeirense.com.br/"
+  ],
+  [
+   "Mural da Vila",
+   "https://www.muraldavila.com.br/"
+  ],
+  [
+   "Prefeitura de Oeiras",
+   "https://oeiras.pi.gov.br/oeiras/portalnoticias/noticias"
+  ],
+  [
+   "Portal Integração",
+   "https://portalintegracao.com.br/"
+  ],
+  [
+   "Climatempo",
+   "https://www.climatempo.com.br/previsao-do-tempo/15-dias/cidade/2669/oeiras-pi"
+  ],
+  [
+   "Festas do Nordeste",
+   "https://festasdonordeste.com.br/cidades/oeiras-pi/"
+  ]
+ ],
+ "voz": "202612081623",
+ "voz_t": "7f1b69688e",
+ "urgente": [
+  {
+   "t": "Mãe se inspira em sorriso do filho bebê para superar prejuízos após enchentes em Piracicaba: 'Erguer a cabeça e lutar'",
+   "s": "Solidariedade: doações ajudam famílias afetadas pelas enchentes em Piracicaba A autônoma Geovana Gonçalves perdeu tudo e teve a sua casa destruída durante as...",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/08/mae-se-inspira-sorriso-filho-bebe-superar-prejuizos-enchentes-piracicaba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-08T21:52:00-03:00"
+  },
+  {
+   "t": "Presidente da Microsoft alerta que IA está saindo do controle e cobra medidas urgentes",
+   "s": "Presidente da Microsoft alerta que IA está saindo do controle e cobra medidas urgentes O presidente da Microsoft cobrou medidas urgentes e cooperação...",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/08/presidente-da-microsoft-alerta-que-ia-esta-saindo-do-controle-e-cobra-medidas-urgentes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-08T21:43:00-03:00"
+  },
+  {
+   "t": "Arquiteta atingida por desabamento no Cosme Velho fala sobre recuperação da filha de 2 anos e cobra responsabilização",
+   "s": "Arquiteta atingida por desabamento no Cosme Velho celebra recuperação da filha de 2 anos e cobra responsabilização Quase três meses depois de ser atingida por...",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/08/atingida-por-desabamento-no-cosme-velho-recuperacao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-08T19:42:00-03:00"
+  },
+  {
+   "t": "Rios Piracicaba e Capivari: como inundações com mais de 1 mil pessoas afetadas ligam alerta para barragens no estado",
+   "s": "'Prioridade do Estado é atender as pessoas', diz Tarcísio em visita à região de Piracicaba As inundações causadas pelas cheias dos rios Piracicaba e Capivari,...",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/08/rios-piracicaba-e-capivari-como-inundacoes-com-mais-de-1-mil-pessoas-afetadas-ligam-alerta-para-barragens-no-estado.ghtml",
+   "f": "g1",
+   "dt": "2026-12-08T19:16:00-03:00"
+  },
+  {
+   "t": "Chuva forte provoca alagamentos, queda de árvores e desabamento em Ipuiúna, MG",
+   "s": "Chuva forte provoca alagamentos, queda de árvores e desabamento em Ipuiúna (MG) Uma forte chuva atingiu Ipuiúna (MG) na tarde desta terça-feira (8) e voltou a...",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/08/chuva-forte-provoca-alagamentos-queda-de-arvores-e-desabamento-em-ipuiuna-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-08T18:44:00-03:00"
+  },
+  {
+   "t": "Turcos são resgatados após explosão em mina deixar 60 pessoas presas",
+   "s": "Um dos mineiros faleceu posteriormente no hospital; imagens mostram trabalhadores saindo do local com as roupas cobertas de fuligem, sendo que alguns pareciam...",
+   "u": "https://www.cnnbrasil.com.br/internacional/turcos-sao-resgatados-apos-explosao-em-mina-deixar-60-pessoas-presas/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-08T18:38:00-03:00"
+  },
+  {
+   "t": "Deslizamento deixa 34 desalojados e interdita rodovia em Barra Mansa",
+   "s": "Deslizamento deixa 34 desalojados e interdita rodovia em Barra Mansa FOTO Drone: Leandro Araújo Um deslizamento de terra deixou 34 pessoas desalojadas em Barra...",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/08/deslizamento-deixa-34-desalojados-e-interdita-rodovia-em-barra-mansa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-08T17:50:00-03:00"
+  },
+  {
+   "t": "Única sobrevivente de acidente com 4 mortes em PE dá primeiros passos após cirurgias; VÍDEO",
+   "s": "Única sobrevivente de acidente com 4 mortes em PE dá primeiros passos após cirurgias A única sobrevivente do acidente que deixou quatro mortos em Ipojuca, no...",
+   "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/08/unica-sobrevivente-de-acidente-com-4-mortes-em-pe-da-primeiros-passos-apos-cirurgias-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-08T16:52:00-03:00"
+  }
+ ]
+}

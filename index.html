@@ -1,0 +1,1934 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Noticiário Oeirense | Notícias de Oeiras, Piauí</title>
+<meta name="claude:search" content="Portal de notícias local de Oeiras, Piauí, no estilo de um grande portal: cenário ilustrado da cidade que muda com a hora e com a previsão do tempo, histórias do dia em tela cheia, manchete, linha do tempo das últimas, editorias coloridas, busca, tempo, ônibus com contagem para a próxima saída, farmácias, agenda com contagem regressiva e formulário para o leitor enviar notícias. Cada matéria leva à fonte original.">
+<meta name="google-site-verification" content="iJagwTgVXLtp_YF_FjCBipVL6jM3oCk4RqjAR9ahzXU">
+<meta name="description" content="Noticiário Oeirense: notícias de Oeiras, Piauí, atualizadas ao longo do dia. Cidade, política, polícia, educação, cultura, esporte, previsão do tempo, ônibus, farmácias e agenda.">
+<meta property="og:title" content="Noticiário Oeirense: notícias de Oeiras (PI)">
+<meta property="og:description" content="O que acontece em Oeiras e na região, atualizado ao longo do dia.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://noticiariooeirense.github.io/">
+<meta property="og:image" content="https://noticiariooeirense.github.io/capa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#ffffff">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Noticiário">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="icon" type="image/png" href="https://noticiariooeirense.github.io/icone.png">
+<link rel="apple-touch-icon" href="https://noticiariooeirense.github.io/icone.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="canonical" href="https://noticiariooeirense.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,500;6..72,700;6..72,800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: portal de cidade rápido e confiável, com o calor de quem mora em Oeiras.
+   IDEA: a janela da cidade agora: um cenário de Oeiras que acompanha a hora do dia e a previsão do tempo.
+   PICTURE: Catedral de N. Sra. da Vitória, casario colorido, carnaúbas, sol ou lua, nuvens e chuva conforme o Climatempo.
+   COLOUR and TYPE: branco, tinta quase preta, laranja do sol do sertão #e8541c, uma cor por editoria; Newsreader + Inter.
+   LAYOUT: cabeçalho fixo, faixa Agora, cenário com saudação, histórias, manchete com linha do tempo, Oeiras, região, festa e agenda, serviços, envio do leitor, quem somos. */
+:root{color-scheme:light;--bg:#fff;--ink:#14161a;--ink2:#373c44;--mut:#666d78;--line:#eceef1;--soft:#f4f5f7;--brand:#e8541c;--red:#d7261e;--ok:#15803d;--gut:max(16px,4vw,env(safe-area-inset-left));--hh:112px}
+:root[data-theme]{color-scheme:light}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:calc(var(--hh) + 14px)}
+html.big{font-size:112.5%} html.lock{overflow:hidden}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none} button{font:inherit;color:inherit;cursor:pointer} svg{display:block}
+.w{max-width:1240px;margin:0 auto;padding-inline:var(--gut)}
+[hidden]{display:none!important}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+.tag{font:700 .75rem/1.2 Inter,sans-serif}
+.meta{font-size:.8125rem;color:var(--mut)}
+.tw{animation:tw 2.4s ease-in-out infinite alternate} .spin{transform-box:fill-box;transform-origin:center;animation:spin 18s linear infinite}
+.drop{animation:drop 1.1s linear infinite} .bolt{animation:bolt 3.6s infinite}
+@keyframes pulse{50%{opacity:.25}} @keyframes spin{to{transform:rotate(1turn)}} @keyframes fade{from{opacity:0}} @keyframes tw{from{opacity:.25}}
+@keyframes drop{from{transform:translateY(-3px);opacity:0}40%{opacity:1}to{transform:translateY(7px);opacity:0}} @keyframes bolt{0%,86%,100%{opacity:0}88%,93%{opacity:1}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<style>
+#intro{position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:24px;text-align:center;cursor:pointer;
+background:radial-gradient(ellipse at 50% 35%,#ffb347 0,#ff7a12 45%,#b23c00 100%);overflow:hidden;
+animation:inOut .5s ease 2.2s forwards}
+#intro::before{display:none;content:"";position:absolute;inset:-50%;background:repeating-conic-gradient(from 0deg,rgba(255,255,255,.10) 0 10deg,transparent 10deg 20deg);animation:rays 18s linear infinite}
+#intro::after{content:"";position:absolute;left:0;right:0;top:0;height:46%;background:linear-gradient(rgba(255,255,255,.35),rgba(255,255,255,.05));border-radius:0 0 50% 50%/0 0 18% 18%;pointer-events:none}
+#intro>*{position:relative;z-index:1}
+#intro .spi{width:min(38vw,170px);height:auto;filter:drop-shadow(0 12px 18px rgba(80,20,0,.5));animation:pop .9s cubic-bezier(.2,1.6,.4,1) .1s both}
+#intro .spr{width:min(38vw,170px);height:40px;margin-top:-14px;background:linear-gradient(rgba(255,255,255,.35),transparent);border-radius:30px;transform:scaleY(-1);opacity:.35;filter:blur(2px);animation:fadeIn .6s .7s both}
+#intro h1{margin:0;font:bold clamp(1.7rem,7.5vw,3.2rem)/1 "Trebuchet MS",Verdana,sans-serif;letter-spacing:-.04em;color:#fff;text-shadow:0 2px 0 #b84a03,0 4px 10px rgba(0,0,0,.35);animation:slide .7s cubic-bezier(.2,1.3,.4,1) .55s both}
+#intro h1 b{color:#fff3b0}
+#intro h1 sup{display:inline-block;font:bold 11px/1 Verdana,sans-serif;letter-spacing:.06em;color:#fff;text-shadow:0 -1px 0 rgba(0,0,0,.3);background:linear-gradient(#a6e05a,#64ad22);border:1px solid #4b8a14;border-radius:4px;padding:3px 6px;transform:rotate(-10deg) translateY(-14px);margin-left:6px;box-shadow:0 1px 3px rgba(0,0,0,.35);animation:pop .5s cubic-bezier(.2,1.8,.4,1) 1.2s both}
+#intro p{margin:0;font:bold .875rem Verdana,sans-serif;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.4);animation:fadeIn .5s 1s both}
+#intro .ldb{width:min(72vw,300px);height:20px;border-radius:10px;background:linear-gradient(#7a2a00,#a84303);box-shadow:inset 0 2px 4px rgba(0,0,0,.45),0 1px 0 rgba(255,255,255,.4);padding:3px;animation:fadeIn .4s 1s both}
+#intro .ldb i{display:block;height:100%;width:0;border-radius:8px;background:linear-gradient(rgba(255,255,255,.55),rgba(255,255,255,0) 55%),repeating-linear-gradient(-45deg,#7ed957 0 10px,#3fae2a 10px 20px);background-size:auto,28px 28px;box-shadow:inset 0 1px 0 rgba(255,255,255,.6);animation:load 1.2s ease-in-out .7s forwards,stripes .6s linear infinite}
+#intro small{font:.72rem Verdana,sans-serif;color:#ffe2c2;animation:fadeIn .5s 1.4s both}
+@keyframes pop{0%{transform:scale(.2) rotate(-20deg);opacity:0}100%{transform:none;opacity:1}}
+@keyframes slide{0%{transform:translateY(30px);opacity:0}100%{transform:none;opacity:1}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes load{0%{width:0}60%{width:70%}100%{width:100%}}
+@keyframes stripes{to{background-position:0 0,28px 0}}
+@keyframes rays{to{transform:rotate(360deg)}}
+@keyframes inOut{to{opacity:0;transform:scale(1.08);visibility:hidden}}
+#intro.out{animation:inOut .45s ease forwards!important}
+html.vi #intro{display:none}
+@media(prefers-reduced-motion:reduce){#intro,#intro *,#intro::before{animation-duration:.01s!important;animation-delay:0s!important}#intro{animation:inOut .3s ease 1.2s forwards}}
+</style>
+<div id="intro" role="presentation" aria-hidden="true">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="spi" aria-hidden="true"><defs>
+<linearGradient id="spbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a7be0"/><stop offset=".5" stop-color="#1747a6"/><stop offset="1" stop-color="#0a2463"/></linearGradient>
+<linearGradient id="spgd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6c8"/><stop offset=".35" stop-color="#ffd54a"/><stop offset=".55" stop-color="#e0a800"/><stop offset=".75" stop-color="#ffcf3a"/><stop offset="1" stop-color="#b07a00"/></linearGradient>
+<linearGradient id="spgl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity=".04"/></linearGradient>
+<filter id="spsh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="7" flood-color="#000" flood-opacity=".45"/></filter>
+<clipPath id="spcp"><rect width="512" height="512" rx="112"/></clipPath></defs>
+<g clip-path="url(#spcp)"><rect width="512" height="512" fill="url(#spbg)"/><g filter="url(#spsh)"><text x="256" y="338" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold" font-size="250" letter-spacing="-16" fill="url(#spgd)" stroke="#6b4a00" stroke-width="5" paint-order="stroke">NO</text></g><path d="M0 0H512V205Q256 285 0 205Z" fill="url(#spgl)" opacity=".55"/></g>
+</svg>
+<div class="spr"></div>
+<h1>Noticiário <b>Oeirense</b></h1>
+<p>Carregando as últimas notícias...</p>
+<div class="ldb"><i></i></div>
+<small>Toque para pular</small>
+</div>
+<script>(function(){var h=document.documentElement,el=document.getElementById("intro");
+function go(){if(!el||el.classList.contains("out"))return;el.classList.add("out");setTimeout(function(){h.classList.add("vi")},500)}
+el.addEventListener("click",go);setTimeout(function(){h.classList.add("vi")},2900)})();</script>
+<h1 class="sr">Noticiário Oeirense: notícias de Oeiras, Piauí</h1>
+
+<style>
+.util{font-size:.8125rem;color:var(--mut);padding-top:env(safe-area-inset-top);background:#fff}
+.util .w{display:flex;align-items:center;gap:4px 14px;min-height:36px}
+.util .r{margin-left:auto;display:flex;align-items:center;gap:16px;white-space:nowrap}
+.ld{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--red);margin-right:7px;animation:pulse 1.4s infinite;flex:none}
+.util .wx{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:var(--ink)}
+.util .wx svg{width:22px;height:22px}
+@media(max-width:640px){.util .lng,.util .wx{display:none}}
+@media(min-width:641px){.util .sht{display:none}}
+</style>
+<div class="util"><div class="w"><span class="lng" id="uDate">Oeiras, Piauí</span><span class="sht">Oeiras · Piauí</span><span class="r"><a class="wx" id="uWx" href="#tempo"></a><span><span class="ld"></span><span id="uUpd">Atualizado hoje</span></span></span></div></div>
+
+<style>
+.hd{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.9);-webkit-backdrop-filter:saturate(1.8) blur(16px);backdrop-filter:saturate(1.8) blur(16px);border-bottom:1px solid var(--line);transition:box-shadow .3s}
+body.sc .hd{box-shadow:0 8px 28px rgba(20,22,26,.07)}
+.bar{display:grid;grid-template-columns:48px minmax(0,1fr) 48px;align-items:center;height:58px}
+.ib{width:44px;height:44px;border:0;border-radius:12px;background:transparent;display:grid;place-items:center;transition:background .2s}
+.ib:hover{background:var(--soft)} .ib svg{width:24px;height:24px}
+.bar>.ib:last-child{justify-self:end}
+.brand{justify-self:center;max-width:100%;display:flex;align-items:center;gap:9px;font:800 min(1.45rem,5.4vw)/1 Newsreader,Georgia,serif;letter-spacing:-.02em;white-space:nowrap;overflow:hidden}
+.brand>span:last-child{overflow:hidden;text-overflow:ellipsis}
+.brand .lg{width:30px;height:30px;flex:none;transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.brand:hover .lg{transform:rotate(-8deg) scale(1.06)}
+.brand b{color:var(--brand);font-weight:800}
+@media(min-width:900px){.bar{height:78px}.brand{font-size:2.3rem;gap:14px}.brand .lg{width:42px;height:42px}}
+@media(max-width:360px){.brand{font-size:1.22rem}.brand .lg{width:26px;height:26px}}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:2px var(--gut) 10px;margin:0 auto;max-width:1240px}
+.chips::-webkit-scrollbar{display:none}
+@media(min-width:1100px){.chips{justify-content:center}}
+.chip{flex:none;height:40px;padding:0 15px;border-radius:20px;border:1px solid var(--line);background:#fff;font-weight:600;font-size:.875rem;display:inline-flex;align-items:center;gap:8px;transition:background .2s,color .2s,border-color .2s}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--c)}
+.chip:hover{border-color:#d3d7dd}
+.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip[aria-pressed=true] i{box-shadow:0 0 0 2px #fff}
+</style>
+<header class="hd" id="hd">
+  <div class="w bar">
+    <button class="ib" id="bMenu" type="button" aria-label="Abrir menu" aria-controls="menu"></button>
+    <a class="brand" href="#" id="brand" aria-label="Noticiário Oeirense, página inicial"><span class="lgw"></span><span>Noticiário <b>Oeirense</b></span></a>
+    <button class="ib" id="bSearch" type="button" aria-label="Buscar notícias" aria-controls="busca"></button>
+  </div>
+  <nav class="chips" id="chips" aria-label="Editorias"></nav>
+</header>
+
+<style>
+.tick{display:flex;align-items:center;height:42px;overflow:hidden;border-bottom:1px solid var(--line);background:#fff}
+.tick b{position:relative;z-index:1;flex:none;display:flex;align-items:center;gap:8px;height:100%;padding:0 12px 0 var(--gut);background:var(--red);color:#fff;font-size:.8125rem;font-weight:800}
+.tick b::after{content:"";position:absolute;left:100%;top:0;border-left:14px solid var(--red);border-top:21px solid transparent;border-bottom:21px solid transparent}
+.tick b i{width:8px;height:8px;border-radius:50%;background:#fff;animation:pulse 1.4s infinite}
+.tkv{overflow:hidden;flex:1;height:100%;display:flex;align-items:center}
+.tkt{display:flex;gap:44px;width:max-content;padding-left:34px;animation:run var(--tkd,90s) linear infinite}
+.tick:hover .tkt,.tick:focus-within .tkt{animation-play-state:paused}
+.tkt a{flex:none;display:inline-flex;align-items:center;gap:9px;font-size:.875rem;font-weight:500;white-space:nowrap}
+.tkt a:hover{color:var(--brand)}
+.tkt a::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--c)}
+@keyframes run{to{transform:translateX(-50%)}}
+</style>
+<div class="tick" aria-label="Últimas manchetes"><b><i></i>AGORA</b><div class="tkv"><div class="tkt" id="tk"></div></div></div>
+<style>.wach{display:block;background:linear-gradient(#7ed957,#3fae2a 50%,#2f9a1d 51%,#3aa827);border-bottom:1px solid #23780f;color:#fff;text-decoration:none;text-shadow:0 -1px 0 rgba(0,0,0,.3);box-shadow:inset 0 1px 0 rgba(255,255,255,.45)}.wach div{max-width:1180px;margin:0 auto;padding:9px 14px;display:flex;align-items:center;gap:10px;font:bold .8125rem/1.2 Verdana,sans-serif}.wach svg{width:22px;height:22px;flex:none}.wach span{margin-left:auto;flex:none;background:#fff;color:#2f9a1d;text-shadow:none;border-radius:6px;padding:5px 10px;font-size:.75rem;box-shadow:0 1px 2px rgba(0,0,0,.25)}</style>
+<a class="wach" href="https://whatsapp.com/channel/0029VbEqi3Y84OmAfFalbF0l" target="_blank" rel="noopener"><div><svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg>Receba as notícias no seu WhatsApp<span>Seguir canal</span></div></a>
+<style>
+.urg{max-width:1180px;margin:12px auto 0;padding:0 12px}
+.urg .uh{display:flex;align-items:center;gap:10px;background:linear-gradient(#f0574a,#c8281c 50%,#b51f14 51%,#c92c20);border:1px solid #8a1810;border-radius:8px 8px 0 0;padding:8px 12px;color:#fff;font:bold 1rem "Trebuchet MS",Verdana,sans-serif;text-shadow:0 -1px 0 rgba(0,0,0,.35);box-shadow:inset 0 1px 0 rgba(255,255,255,.4)}
+.urg .uh i{width:10px;height:10px;border-radius:50%;background:#fff;animation:pisca 1s infinite;flex:none}
+@media(max-width:520px){.urg .uh small{display:none}}.urg .uh{white-space:nowrap}.urg .uh small{margin-left:auto;font:.7rem Verdana,sans-serif;opacity:.9}
+.urg ul{list-style:none;margin:0;padding:4px 12px;background:#fff8f7;border:1px solid #e3a59f;border-top:0;border-radius:0 0 8px 8px}
+.urg li{display:grid;grid-template-columns:50px minmax(0,1fr);gap:4px 8px;padding:9px 0;border-bottom:1px dotted #e3a59f}
+.urg li:last-child{border:0}
+.urg time{font:bold .75rem Verdana,sans-serif;color:#b51f14;padding-top:2px}
+.urg a{font:bold .875rem/1.35 Verdana,sans-serif;color:#7a1109;text-decoration:none}
+.urg a:hover{text-decoration:underline}
+.urg li span{grid-column:2;font:.7rem Verdana,sans-serif;color:#7d5b57}
+.urg .nv{display:inline-block;background:#c8281c;color:#fff;font:bold 9px Verdana;letter-spacing:.05em;padding:2px 5px;border-radius:3px;margin-right:6px;vertical-align:2px}
+.chip.urgc{text-decoration:none;color:#fff;background:linear-gradient(#f0574a,#c8281c 50%,#b51f14 51%,#c92c20);border-color:#8a1810;text-shadow:0 -1px 0 rgba(0,0,0,.3);display:inline-flex;align-items:center}
+@keyframes pisca{50%{opacity:.2}}
+</style>
+<section class="urg" id="urg" hidden aria-label="Urgente"><div class="uh"><i></i>URGENTE · Brasil e mundo<small id="urgQ"></small></div><ul id="urgL"></ul></section>
+
+
+<style>
+.hoje{margin-top:18px;position:relative}
+.scene{position:relative;height:200px;border-radius:20px;overflow:hidden;background:#cfe6f7}
+.scene svg{position:absolute;inset:0;width:100%;height:100%}
+.scene .cl{animation:drift 46s ease-in-out infinite alternate}.scene .c2{animation-duration:62s;animation-delay:-20s}.scene .c3{animation-duration:54s;animation-delay:-9s}
+.scene .rn{animation:rain .9s linear infinite}
+@keyframes drift{from{transform:translateX(-90px)}to{transform:translateX(90px)}}
+@keyframes rain{from{transform:translateY(-8px);opacity:0}30%{opacity:1}to{transform:translateY(26px);opacity:0}}
+@media(min-width:900px){.scene{height:clamp(300px,25vw,340px);border-radius:24px}}
+.hc{position:relative;margin:-38px 12px 0;background:#fff;border-radius:20px;padding:18px 18px 16px;box-shadow:0 12px 36px rgba(20,22,26,.1)}
+@media(min-width:900px){.hc{position:absolute;left:calc(var(--gut) + 24px);top:24px;margin:0;width:min(540px,48%);background:rgba(255,255,255,.86);-webkit-backdrop-filter:blur(16px) saturate(1.4);backdrop-filter:blur(16px) saturate(1.4);box-shadow:0 16px 44px rgba(20,22,26,.12)}}
+.greet{font:800 clamp(1.75rem,3.2vw,2.5rem)/1.06 Newsreader,Georgia,serif;letter-spacing:-.015em;margin:0}
+.gsub{margin:6px 0 14px;color:var(--mut);font-size:.9375rem}
+.pills{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -18px;padding:0 18px 2px;scroll-snap-type:x proximity}
+.pills::-webkit-scrollbar{display:none}
+@media(min-width:900px){.pills{flex-wrap:wrap;overflow:visible;margin:0;padding:0}}
+.pill{flex:none;display:inline-flex;align-items:center;gap:9px;min-height:50px;padding:7px 14px 7px 10px;border:0;border-radius:14px;background:var(--soft);font-size:.8125rem;font-weight:700;line-height:1.2;text-align:left;scroll-snap-align:start;transition:transform .2s,background .2s}
+.pill:hover{transform:translateY(-2px);background:#eceef2}
+.pill>svg{width:28px;height:28px;flex:none}
+.pill small{display:block;font-weight:500;color:var(--mut);font-size:.75rem;margin-top:2px}
+.pill.hot{background:#fff1ea}.pill.hot>svg{color:var(--brand)}
+.pill.dark{background:var(--ink);color:#fff}.pill.dark small{color:#c7cbd2}
+.aio{margin-top:12px;background:var(--soft);border-radius:14px;padding:12px 14px;font-size:.9375rem;white-space:pre-wrap}
+</style>
+<section class="w hoje" id="topo" aria-label="Oeiras agora">
+  <div class="scene" id="scene" role="img" aria-label="Ilustração de Oeiras agora: Catedral, casario e o céu conforme a hora e a previsão do tempo"></div>
+  <div class="hc">
+    <p class="greet" id="greet">Olá, Oeiras</p>
+    <p class="gsub" id="gsub">Oeiras, Piauí</p>
+    <div class="pills" id="pills"></div>
+    <div class="aio" id="aio" hidden></div>
+  </div>
+</section>
+
+<style>
+.sts{margin-top:24px}
+.sth{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:10px}
+.sth h2{font:800 1.15rem/1.2 Newsreader,Georgia,serif;margin:0}
+.st{display:flex;gap:14px;overflow-x:auto;scrollbar-width:none;padding:4px var(--gut) 6px;margin:0 calc(-1*var(--gut));scroll-snap-type:x proximity}
+.st::-webkit-scrollbar{display:none}
+.sb{flex:none;width:78px;border:0;background:none;padding:0;display:grid;justify-items:center;gap:7px;scroll-snap-align:start}
+.ring{position:relative;width:74px;height:74px;border-radius:50%;padding:3px;display:block}
+.ring::before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(#ffc531,#e8541c,#d7261e,#db2777,#ffc531);animation:spin 7s linear infinite}
+.sb.seen .ring::before{background:#d9dce1;animation:none}
+.ring>span{position:relative;display:block;width:100%;height:100%;border-radius:50%;border:3px solid #fff;overflow:hidden;background:var(--soft)}
+.ring svg{position:absolute;inset:0;width:100%;height:100%;transition:transform .35s}
+.sb:hover .ring svg{transform:scale(1.1)}
+.sb em{font-style:normal;font-size:.75rem;font-weight:600;line-height:1.25;text-align:center;max-width:78px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.sb.seen em{color:var(--mut)}
+</style>
+<section class="w sts" id="historias" aria-label="Histórias do dia">
+  <div class="sth"><h2>Histórias do dia</h2><span class="meta">Toque para ver em tela cheia</span></div>
+  <div class="st" id="st"></div>
+</section>
+
+<style>
+.top{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:44px;margin-top:30px}
+@media(max-width:999px){.top{grid-template-columns:minmax(0,1fr);gap:34px}}
+.pic{position:relative;display:block;overflow:hidden;background:var(--soft);isolation:isolate}
+.pic svg{position:absolute;inset:0;width:100%;height:100%;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+a.pic:hover svg{transform:scale(1.05)}
+.pic small{position:absolute;right:8px;bottom:8px;background:rgba(20,22,26,.55);color:#fff;font:600 .6875rem/1 Inter,sans-serif;padding:4px 7px;border-radius:6px}
+.lead .pic{aspect-ratio:16/9;border-radius:20px}
+.lead .pic svg{animation:kb 20s ease-in-out infinite alternate}
+@keyframes kb{to{transform:scale(1.1) translate(-1.5%,-1%)}}
+.lead .ct{padding-top:16px}
+.lead h2{font:800 clamp(1.9rem,3.5vw,3.05rem)/1.05 Newsreader,Georgia,serif;letter-spacing:-.018em;margin:8px 0 10px;text-wrap:balance}
+.lead p{font-size:1.0625rem;color:var(--ink2);margin:0 0 14px;max-width:68ch}
+.ct h2 a:hover,.ct h3 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.mr{display:flex;align-items:center;gap:10px}
+.mr .meta{flex:1}
+.shb{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:6px;height:40px;padding:0 13px;border-radius:20px;background:var(--soft);font-size:.8125rem;font-weight:700;color:var(--ink2);transition:background .2s,color .2s}
+.shb:hover{background:#e6f7ec;color:#166534}
+.shb svg{width:17px;height:17px}
+@media(max-width:600px){.lead .pic{border-radius:0;margin-inline:calc(-1*var(--gut))}}
+.cg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 24px}
+@media(min-width:1100px){.cg.c4{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.card .pic{aspect-ratio:16/10;border-radius:14px}
+.card .ct{padding-top:12px}
+.card h3{font:700 1.22rem/1.2 Newsreader,Georgia,serif;margin:6px 0 6px;text-wrap:balance;letter-spacing:-.005em}
+.card .shb{padding:0;width:40px}.card .shb span{display:none}
+.card p{margin:0 0 10px;color:var(--ink2);font-size:.9375rem;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.subs{margin-top:30px;padding-top:26px;border-top:1px solid var(--line)}
+@media(max-width:760px){
+ .cg{grid-template-columns:minmax(0,1fr);gap:0}
+ .cg .card{display:grid;grid-template-columns:minmax(0,1fr) 108px;gap:14px;padding:16px 0;border-bottom:1px solid var(--line);align-items:start}
+ .cg .card:last-child{border-bottom:0}
+ .cg .card .pic{grid-column:2;grid-row:1;aspect-ratio:1;border-radius:14px}
+ .cg .card .ct{grid-column:1;grid-row:1;padding-top:0}
+ .cg .card p{display:none}
+ .cg .card h3{font-size:1.1rem;margin:5px 0 8px}
+ .subs{border-top:0;padding-top:0;margin-top:14px}
+}
+.side{align-self:start}
+@media(min-width:1000px){.side{position:sticky;top:calc(var(--hh) + 18px)}}
+.sh{display:flex;align-items:center;gap:12px;margin:0 0 16px}
+.sh h2{font:800 1.55rem/1.1 Newsreader,Georgia,serif;margin:0;display:flex;align-items:center;gap:9px;white-space:nowrap;letter-spacing:-.01em}
+.sh .ln{flex:1;height:1px;background:var(--line)}
+.sh .ld{margin:0}
+.tl{list-style:none;margin:0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:57px;top:10px;bottom:10px;width:2px;background:var(--line);border-radius:1px}
+.tl li{display:grid;grid-template-columns:48px 20px minmax(0,1fr);padding:9px 0}
+.tl time{font-weight:700;font-size:.8125rem;color:var(--mut);white-space:nowrap;padding-top:3px}
+.tl .d{position:relative;z-index:1;width:12px;height:12px;margin:5px 0 0 3px;border-radius:50%;background:var(--c);box-shadow:0 0 0 3px #fff}
+.tl li.nw .d::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px solid var(--c);animation:ping 1.8s ease-out infinite}
+@keyframes ping{from{transform:scale(.6);opacity:1}to{transform:scale(1.5);opacity:0}}
+.tl .tg{display:block;font-size:.72rem;font-weight:700;color:var(--c);margin-bottom:2px}
+.tl a{font-weight:600;font-size:.9375rem;line-height:1.35;display:block;transition:color .2s}
+.tl a:hover{color:var(--brand)}
+.more{margin-top:10px;width:100%;min-height:46px;border-radius:12px;border:1px solid var(--line);background:#fff;font-weight:700;font-size:.875rem;transition:background .2s}
+.more:hover{background:var(--soft)}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+.empty{padding:28px 0;color:var(--mut)}
+</style>
+<main id="main">
+<section class="w top" id="homeTop" aria-label="Manchetes">
+  <div>
+    <div id="lead"></div>
+    <div class="cg subs" id="subs"></div>
+  </div>
+  <aside class="side" id="ultimas" aria-label="Últimas notícias">
+    <div class="sh"><h2><span class="ld"></span>Últimas</h2><span class="ln"></span></div>
+    <ol class="tl" id="feed"></ol>
+    <button class="more" id="feedMore" type="button">Ver todas as notícias</button>
+    <div id="mlBox" hidden><div class="sh" style="margin-top:16px"><h2>🔥 Mais lidas</h2><span class="ln"></span></div><ol class="ml" id="ml"></ol></div>
+  </aside>
+</section>
+
+<style>
+#lista{display:none;margin-top:30px} body.filt #lista{display:block} body.filt #homeTop,body.filt #oeSec,body.filt #regSec{display:none}
+.lh{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap;margin-bottom:18px}
+.lh h2{font:800 clamp(1.8rem,3vw,2.4rem)/1.05 Newsreader,Georgia,serif;margin:0;display:flex;align-items:center;gap:12px}
+.lh h2 i{width:14px;height:14px;border-radius:50%;background:var(--c)}
+.lh .x{margin-left:auto;min-height:42px;padding:0 16px;border-radius:21px;border:1px solid var(--line);background:#fff;font-weight:700;font-size:.875rem}
+.blk{margin-top:56px}
+.cbs{display:flex;gap:8px}
+.cb{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:#fff;display:grid;place-items:center;transition:background .2s}
+.cb:hover{background:var(--soft)} .cb svg{width:20px;height:20px}
+@media(max-width:600px){.cbs{display:none}}
+.ctr{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(250px,292px);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:2px 2px 8px;scroll-behavior:smooth}
+.ctr::-webkit-scrollbar{display:none}
+.ctr>article{scroll-snap-align:start}
+.ctr .card p{-webkit-line-clamp:2}
+@media(max-width:600px){.ctr{grid-auto-columns:80%;margin:0 calc(-1*var(--gut));padding-inline:var(--gut);scroll-padding-inline:var(--gut)}}
+</style>
+<section class="w" id="lista" aria-live="polite">
+  <div class="lh"><h2 id="lT"><i></i><span></span></h2><span class="meta" id="lN"></span><button class="x" id="lX" type="button">Ver todas as editorias</button></div>
+  <div class="cg" id="lC"></div>
+</section>
+
+<section class="w blk" id="oeSec" aria-label="Notícias de Oeiras">
+  <div class="sh"><h2>Em Oeiras</h2><span class="ln"></span></div>
+  <div class="cg c4" id="oe"></div>
+</section>
+
+<section class="w blk" id="regSec" aria-label="Notícias da região e do Piauí">
+  <div class="sh"><h2>Região e Piauí</h2><span class="ln"></span><div class="cbs"><button class="cb" type="button" data-dir="-1" aria-label="Notícias anteriores"></button><button class="cb" type="button" data-dir="1" aria-label="Próximas notícias"></button></div></div>
+  <div class="ctr" id="reg" tabindex="0" aria-label="Notícias da região, deslize para o lado"></div>
+</section>
+</main>
+
+<style>
+.festa{margin-top:64px;background:linear-gradient(180deg,#fff5ef,#fffaf7);border-block:1px solid #fbe2d5;padding:50px 0}
+.fg{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:48px;align-items:start}
+@media(max-width:860px){.fg{grid-template-columns:minmax(0,1fr);gap:34px}}
+.kick{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:.8125rem;color:var(--brand);background:#fff;border-radius:20px;padding:7px 13px;box-shadow:0 4px 14px rgba(232,84,28,.09)}
+.kick svg{width:16px;height:16px}
+.fz h2{font:800 clamp(2rem,4vw,3rem)/1.04 Newsreader,Georgia,serif;margin:14px 0 8px;letter-spacing:-.02em;text-wrap:balance}
+.fz p{margin:0;color:var(--ink2);max-width:52ch}
+.cdn{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:24px 0 0;max-width:520px}
+.cdn div{background:#fff;border-radius:16px;padding:14px 4px 11px;text-align:center;box-shadow:0 8px 22px rgba(232,84,28,.1);overflow:hidden}
+.cdn b{display:block;font:800 clamp(2rem,6.4vw,3.1rem)/1 Newsreader,Georgia,serif;color:var(--brand);font-variant-numeric:tabular-nums}
+.cdn span{display:block;margin-top:6px;font-size:.75rem;font-weight:700;color:var(--mut)}
+.cdn b.fl{animation:fl .5s cubic-bezier(.2,.8,.2,1)}
+@keyframes fl{from{transform:translateY(-40%);opacity:0}}
+.agh{font:800 1.35rem/1.2 Newsreader,Georgia,serif;margin:0 0 6px}
+.ag{list-style:none;margin:0;padding:0}
+.ag li{display:grid;grid-template-columns:62px minmax(0,1fr);gap:14px;padding:13px 0;border-bottom:1px solid #f8dccd}
+.ag li:last-child{border-bottom:0}
+.ag .dt{background:#fff;border-radius:14px;text-align:center;padding:8px 0 7px;line-height:1;box-shadow:0 4px 12px rgba(232,84,28,.08);align-self:start}
+.ag .dt b{display:block;font:800 1.55rem Newsreader,Georgia,serif}
+.ag .dt span{display:block;margin-top:3px;font-size:.72rem;font-weight:700;color:var(--brand)}
+.ag strong{display:block;font-size:1rem}
+.ag .ms{font-size:.875rem;color:var(--ink2)}
+.ag .q{display:inline-block;margin-top:6px;font-size:.72rem;font-weight:800;color:#9a3412;background:#ffe7da;border-radius:6px;padding:3px 7px}
+.ag .q.hj{background:var(--brand);color:#fff}
+</style>
+<style>
+.aov{padding:26px 0}
+.aov .shv{margin-bottom:0;background:linear-gradient(#f0574a,#c8281c 50%,#b51f14 51%,#c92c20);border-color:#8a1810}
+.aov .shv h2:before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:#fff;margin-right:8px;animation:pisca 1.2s infinite}
+@keyframes pisca{50%{opacity:.2}}
+.tv{background:#111;border:1px solid #c9d3de;border-top:0;border-radius:0 0 8px 8px;overflow:hidden}
+.tv .fr{position:relative;aspect-ratio:16/9;background:#000 radial-gradient(circle,#2a2f38,#000)}
+.tv iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.tv .off{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:#cfd8e3;font:bold .9rem Verdana,sans-serif;text-align:center;padding:16px}
+.tv .off b{font:bold 1.2rem "Trebuchet MS",Verdana;color:#fff}
+.tv .bt2{display:flex;flex-wrap:wrap;gap:8px;padding:10px;background:#1c232c}
+</style>
+<section class="aov" id="aovivo" aria-label="Ao vivo"><div class="w">
+<div class="sh shv"><h2>Ao vivo</h2><span class="ln"></span></div>
+<div class="tv"><div class="fr" id="tvfr"><div class="off" id="tvoff"><b>📺 Sem transmissão agora</b>Quando o Noticiário entrar ao vivo, o vídeo aparece aqui sozinho.</div></div>
+<div class="bt2"><a class="btn p" href="https://www.youtube.com/channel/UCEK-Bz_Pp0AS3RuRUeEStVw/live" target="_blank" rel="noopener">Abrir no YouTube</a><a class="btn g" href="https://www.youtube.com/channel/UCEK-Bz_Pp0AS3RuRUeEStVw?sub_confirmation=1" target="_blank" rel="noopener">Inscrever-se no canal</a></div></div>
+</div></section>
+<script>(function(){var CID="UCEK-Bz_Pp0AS3RuRUeEStVw",fr=document.getElementById("tvfr"),off=document.getElementById("tvoff"),pl=null,t=null,started=false;
+function mk(){if(pl){try{pl.destroy()}catch(e){}}var d=document.createElement("div");d.id="tvpl";fr.appendChild(d);
+pl=new YT.Player("tvpl",{host:"https://www.youtube-nocookie.com",playerVars:{channel:CID,playsinline:1,rel:0,modestbranding:1},videoId:"live_stream",
+events:{onReady:function(){off.style.display="none"},onError:function(){off.style.display="flex";try{pl.destroy()}catch(e){};pl=null;clearTimeout(t);t=setTimeout(mk,60000)}}})}
+function load(){if(started)return;started=true;if(window.YT&&YT.Player){mk();return}window.onYouTubeIframeAPIReady=mk;var s=document.createElement("script");s.src="https://www.youtube.com/iframe_api";s.onerror=function(){};document.head.appendChild(s)}
+if(window.self!==window.top&&!/github\.io$/.test(location.hostname)){return}
+if("IntersectionObserver" in window){var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){io.disconnect();load()}},{rootMargin:"300px"});io.observe(fr)}else load()})();</script>
+
+<section class="festa" id="festa" aria-label="Festa e agenda">
+  <div class="w fg">
+    <div class="fz rv">
+      <span class="kick" id="fzK"></span>
+      <h2 id="fzT">Aniversário de Oeiras</h2>
+      <p id="fzP"></p>
+      <div class="cdn" id="cdn"></div>
+    </div>
+    <div class="rv"><h3 class="agh">Agenda de Oeiras</h3><ul class="ag" id="ag"></ul></div>
+  </div>
+</section>
+
+<style>
+.svc{padding:58px 0 10px}
+.sv2{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:18px}
+.bx{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px 20px 18px;transition:box-shadow .3s}
+.bx:hover{box-shadow:0 14px 34px rgba(20,22,26,.07)}
+.s7{grid-column:span 7}.s5{grid-column:span 5}.s4{grid-column:span 4}.s3{grid-column:span 3}
+@media(max-width:980px){.s7,.s5,.s4,.s3{grid-column:span 6}}
+@media(max-width:700px){.sv2>*{grid-column:1/-1!important}}
+.bx h3{font:800 1.25rem/1.2 Newsreader,Georgia,serif;margin:0 0 14px;display:flex;align-items:center;gap:10px}
+.ii{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:var(--soft);flex:none;color:var(--ink2)}
+.ii svg{width:20px;height:20px}
+.wn{display:flex;align-items:center;gap:14px}
+.wn>svg{width:92px;height:92px;flex:none}
+.wn .t{font:800 3.6rem/1 Newsreader,Georgia,serif;letter-spacing:-.03em}
+.wn .t small{font-size:1.3rem;color:var(--mut);font-weight:700;margin-left:8px;letter-spacing:0}
+.wn .c{font-weight:700;margin-top:6px}
+.wn .r{font-size:.875rem;color:var(--mut)}
+.wd{list-style:none;margin:16px 0 0;padding:0}
+.wd li{display:grid;grid-template-columns:62px 30px 40px 32px minmax(0,1fr) 32px;align-items:center;gap:8px;padding:9px 0;border-top:1px solid var(--line);font-size:.9375rem}
+.wd .dn{font-weight:700}
+.wd li>svg{width:28px;height:28px}
+.wd .ch{font-size:.75rem;font-weight:700;color:#2563eb}
+.wd .mn{color:var(--mut);text-align:right}.wd .mx{font-weight:800;text-align:right}
+.rb{position:relative;height:6px;border-radius:3px;background:var(--soft)}
+.rb i{position:absolute;top:0;bottom:0;border-radius:3px;background:linear-gradient(90deg,#60b5f2,#ffc531 55%,#e8541c)}
+.bus{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(max-width:380px){.bus{grid-template-columns:1fr}}
+.bt{background:var(--soft);border-radius:16px;padding:14px}
+.bt .rt{display:flex;align-items:center;gap:6px;font-size:.8125rem;font-weight:700;color:var(--mut)}
+.bt .rt svg{width:16px;height:16px}
+.bt .nx{font:800 2.1rem/1 Newsreader,Georgia,serif;margin:10px 0 4px}
+.bt .in{font-size:.8125rem;font-weight:800;color:var(--ok)}
+.tms{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tms span{font-size:.8125rem;font-weight:700;background:#fff;border-radius:8px;padding:4px 8px;white-space:nowrap}
+.tms span.ps{opacity:.45;text-decoration:line-through}
+.tms span.nx2{background:var(--ink);color:#fff}
+.ph{list-style:none;margin:0;padding:0}
+.ph li{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}
+.ph li:last-child{border-bottom:0}
+.ph li>div{flex:1}
+.ph strong{display:block;font-size:.9375rem;line-height:1.3}
+.call{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 13px;border-radius:20px;background:#e9f7ee;color:#166534;font-weight:800;font-size:.8125rem;white-space:nowrap}
+.call svg{width:16px;height:16px}
+.em{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px}
+.em a{display:block;text-align:center;padding:12px 4px;border-radius:14px;background:#fdecea;color:var(--red);font:800 1.5rem/1 Inter,sans-serif;transition:transform .2s}
+.em a:hover{transform:translateY(-2px)}
+.em small{display:block;margin-top:5px;font:700 .72rem/1 Inter,sans-serif;color:var(--ink2)}
+.nt{font-size:.8125rem;color:var(--mut);margin:12px 0 0}
+.lk{color:#1d4ed8;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+.ob a strong{text-decoration:underline;text-decoration-color:#cfd3d9;text-underline-offset:3px}
+</style>
+<section class="svc" id="servicos" aria-label="Serviços">
+  <div class="w">
+    <div class="sh"><h2>Serviços</h2><span class="ln"></span></div>
+    <div class="sv2">
+      <article class="bx s7 rv" id="tempo"><h3><span class="ii" data-ic="sun"></span>Tempo em Oeiras</h3><div id="wxB"></div><p class="nt">Previsão: <a class="lk" id="wxS" href="#">Climatempo</a></p></article>
+      <article class="bx s5 rv" id="onibus"><h3><span class="ii" data-ic="bus"></span>Ônibus Oeiras ↔ Teresina</h3><div class="bus" id="bus"></div><p class="nt" id="busN"></p></article>
+      <article class="bx s5 rv" id="farmacias"><h3><span class="ii" data-ic="cross"></span>Farmácias e emergência</h3><ul class="ph" id="farm"></ul><p class="nt">A escala de plantão não é publicada na internet. Ligue antes de sair de casa.</p><div class="em"><a href="tel:192">192<small>SAMU</small></a><a href="tel:193">193<small>Bombeiros</small></a><a href="tel:190">190<small>Polícia</small></a></div></article>
+      <article class="bx s3 rv" id="concursos"><h3><span class="ii" data-ic="brief"></span>Vagas e concursos</h3><p id="conc" style="margin:0 0 6px;font-size:.9375rem"></p><ul class="ph" id="concL"></ul></article>
+      <article class="bx s4 rv" id="falecimentos"><h3><span class="ii" data-ic="candle"></span>Notas de falecimento</h3><ul class="ph ob" id="obit"></ul><p class="nt">Para publicar uma nota, use o formulário abaixo.</p></article>
+    </div>
+  </div>
+</section>
+
+<style>
+.env{padding:60px 0}
+.eg{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:32px;align-items:start}
+@media(max-width:860px){.eg{grid-template-columns:minmax(0,1fr)}}
+.env h2{font:800 clamp(1.9rem,3.4vw,2.6rem)/1.06 Newsreader,Georgia,serif;margin:0 0 8px;letter-spacing:-.015em;text-wrap:balance}
+.lede{color:var(--mut);margin:0 0 20px;max-width:60ch}
+.frm{display:grid;gap:14px;background:#fff;border:1px solid var(--line);border-radius:22px;padding:20px;box-shadow:0 14px 40px rgba(20,22,26,.05)}
+.frm label{display:grid;gap:6px;font-weight:700;font-size:.875rem}
+.frm textarea,.frm input{font:16px Inter,sans-serif;width:100%;border:1px solid #dadde3;border-radius:12px;padding:12px 14px;background:#fff;color:var(--ink);transition:border-color .2s,box-shadow .2s}
+.frm textarea:focus,.frm input:focus{outline:0;border-color:var(--brand);box-shadow:0 0 0 4px rgba(232,84,28,.13)}
+.frm textarea{min-height:128px;resize:vertical}
+.tps{display:flex;flex-wrap:wrap;gap:6px}
+.tps button{min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:var(--soft);font-weight:700;font-size:.8125rem;transition:background .2s,color .2s}
+.tps button[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff}
+.pv{background:var(--soft);border-radius:12px;padding:12px 14px;font-size:.875rem;color:var(--ink2);white-space:pre-wrap}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+.btn{min-height:48px;padding:0 20px;border-radius:24px;border:0;font-weight:800;font-size:.9375rem;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:transform .2s}
+.btn:hover{transform:translateY(-1px)} .btn svg{width:18px;height:18px}
+.btn.p{background:var(--brand);color:#fff} .btn.g{background:#1fa855;color:#fff} .btn.o{background:var(--soft);color:var(--ink)}
+.btn[disabled]{opacity:.5;cursor:default;transform:none}
+.okm{min-height:20px;font-size:.875rem;font-weight:700;color:var(--ok)}
+.board{border-radius:22px;padding:20px;background:repeating-linear-gradient(0deg,#fbfbfc,#fbfbfc 28px,#f2f3f5 28px,#f2f3f5 29px);border:1px solid var(--line)}
+.board h3{font:800 1.35rem/1.2 Newsreader,Georgia,serif;margin:0 0 4px}
+.post{position:relative;background:#fff6c9;border-radius:4px 4px 14px 4px;padding:18px 16px 14px;margin-top:18px;box-shadow:0 10px 20px rgba(120,90,0,.12);transform:rotate(-1.2deg)}
+.post:nth-child(even){transform:rotate(1deg);background:#e4f4ff}
+.post::before{content:"";position:absolute;top:-8px;left:50%;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:var(--red);box-shadow:0 2px 4px rgba(0,0,0,.25)}
+.post b{display:block;font-size:1rem;margin-bottom:4px}
+</style>
+<section class="env" id="envie" aria-label="Envie sua notícia">
+  <div class="w eg">
+    <div class="rv">
+      <h2>Viu alguma coisa acontecendo em Oeiras? Mande pra gente.</h2>
+      <p class="lede">Notícia, foto, vídeo, anúncio, achado e perdido ou nota de falecimento. A redação confere tudo antes de publicar.</p>
+      <form class="frm" id="frm">
+        <div class="tps" id="tps" role="group" aria-label="Tipo de envio"></div>
+        <label>O que aconteceu<textarea id="ftx" required placeholder="Conte com suas palavras: o quê, onde e quando."></textarea></label>
+        <label>Bairro ou localidade<input id="fbr" placeholder="Ex.: Centro, Rodagem de Picos, zona rural"></label>
+        <label>Seu nome (opcional)<input id="fnm" autocomplete="name"></label>
+        <div class="pv" id="fpv">A mensagem pronta aparece aqui.</div>
+        <div class="btns"><button class="btn g" type="submit" id="fwa"></button><button class="btn o" type="button" id="fcp"></button></div>
+        <div class="okm" id="fok" aria-live="polite"></div>
+      </form>
+    </div>
+    <div class="board rv" id="mural">
+      <h3>Mural do leitor</h3>
+      <p class="meta" style="margin:0">Classificados e achados e perdidos enviados pelos leitores.</p>
+      <div id="muralL"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.sob{padding:54px 0;border-top:1px solid var(--line)}
+.sg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px;margin-top:8px}
+@media(max-width:900px){.sg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.sg{grid-template-columns:minmax(0,1fr)}}
+.sg .ii{width:46px;height:46px;border-radius:14px;background:#fff1ea;color:var(--brand);margin-bottom:12px}
+.sg .ii svg{width:22px;height:22px}
+.sg h3{font:800 1.15rem/1.2 Newsreader,Georgia,serif;margin:0 0 6px}
+.sg p{margin:0;color:var(--ink2);font-size:.9375rem}
+.sg a{text-decoration:underline;text-underline-offset:3px}
+</style>
+<style>
+.app{padding:34px 0;background:linear-gradient(#f4f7fa,#e6edf4);border-top:1px solid #c9d3de}
+.app .lede{max-width:60ch;margin:12px 0 18px;font-family:Verdana,sans-serif;font-size:.875rem;color:#3d4a5a}
+.ag3{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+@media(max-width:900px){.ag3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:430px){.ag3{grid-template-columns:minmax(0,1fr)}}
+.os{position:relative;background:#fff;border:1px solid #c9d3de;border-radius:8px;padding:16px;box-shadow:0 1px 3px rgba(0,0,0,.08);display:flex;flex-direction:column;gap:8px;text-align:center;align-items:center}
+.os.me{border-color:#2f74c4;box-shadow:0 0 0 2px #6aa8ea,0 2px 6px rgba(0,0,0,.12)}
+.os.me::before{content:"Seu sistema";position:absolute;top:-10px;left:50%;transform:translateX(-50%);font:bold 10px/1 Verdana,sans-serif;color:#fff;background:linear-gradient(#7ed957,#3fae2a);border:1px solid #23780f;border-radius:4px;padding:4px 7px;white-space:nowrap}
+.os svg{width:44px;height:44px}
+.os h3{margin:0;font:bold 1.05rem/1.2 "Trebuchet MS",Verdana,sans-serif;color:#1d4f8a}
+.os small{font:.72rem Verdana,sans-serif;color:#5b6878}
+.os .btn{width:100%;justify-content:center;margin-top:auto}
+.dlh{margin-top:16px;background:#fffbe6;border:1px solid #e8d27a;border-radius:8px;padding:14px 16px;font:.8125rem/1.6 Verdana,sans-serif;color:#3d3a20}
+.dlh b{color:#1d1a05}.dlh ol{margin:6px 0 0;padding-left:20px}
+.app .nt{margin-top:12px;font:.72rem Verdana,sans-serif;color:#5b6878}
+</style>
+<section class="app" id="baixar" aria-label="Baixar o app">
+  <div class="w">
+    <div class="sh"><h2>Baixe o app grátis</h2><span class="ln"></span></div>
+    <p class="lede">Instale o Noticiário Oeirense no computador ou no celular. Ele abre numa janela própria, ganha ícone no menu e se atualiza sozinho. Não ocupa quase nada e não pede cadastro.</p>
+    <div class="ag3">
+      <div class="os" data-os="win"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#0078d4" d="M4 9l16-2.2V23H4zm18-2.5L44 3.5V23H22zM4 25h16v16.2L4 39zm18 0h22v19.5L22 41.5z"/></svg><h3>Windows</h3><small>Windows 10 e 11 · Edge ou Chrome</small><button class="btn p" type="button" data-dl="win">Baixar para Windows</button></div>
+      <div class="os" data-os="mac"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#333" d="M32.6 25.4c0-4.6 3.8-6.8 4-6.9-2.2-3.2-5.6-3.6-6.8-3.7-2.9-.3-5.6 1.7-7.1 1.7s-3.7-1.7-6.1-1.6c-3.1 0-6 1.8-7.6 4.6-3.3 5.7-.8 14.1 2.4 18.7 1.6 2.3 3.4 4.8 5.8 4.7 2.3-.1 3.2-1.5 6-1.5s3.6 1.5 6.1 1.5c2.5 0 4.1-2.3 5.6-4.6 1.8-2.6 2.5-5.2 2.6-5.3-.1 0-4.9-1.9-4.9-7.6zM28 11.5c1.3-1.6 2.2-3.7 1.9-5.9-1.9.1-4.1 1.3-5.5 2.8-1.2 1.4-2.3 3.6-2 5.7 2.1.2 4.3-1.1 5.6-2.6z"/></svg><h3>macOS</h3><small>Safari, Chrome ou Edge</small><button class="btn p" type="button" data-dl="mac">Baixar para Mac</button></div>
+      <div class="os" data-os="linux"><svg viewBox="0 0 48 48" aria-hidden="true"><ellipse cx="24" cy="27" rx="12" ry="16" fill="#222"/><ellipse cx="24" cy="31" rx="8" ry="11" fill="#fff"/><circle cx="20" cy="16" r="2.6" fill="#fff"/><circle cx="28" cy="16" r="2.6" fill="#fff"/><circle cx="20.4" cy="16.4" r="1.2" fill="#222"/><circle cx="27.6" cy="16.4" r="1.2" fill="#222"/><path fill="#f6b221" d="M20 20.5h8l-4 4zM12 41c0-2.5 3-4 6-3l1 4c-2 2-7 2-7-1zm24 0c0-2.5-3-4-6-3l-1 4c2 2 7 2 7-1z"/></svg><h3>Linux</h3><small>Ubuntu, Mint, Fedora · Chrome, Chromium ou Edge</small><button class="btn p" type="button" data-dl="linux">Baixar para Linux</button></div>
+      <div class="os" data-os="cel"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="13" y="3" width="22" height="42" rx="4" fill="#2f74c4"/><rect x="16" y="8" width="16" height="30" rx="1" fill="#e6f0fb"/><circle cx="24" cy="41.5" r="1.6" fill="#fff"/></svg><h3>Celular</h3><small>iPhone e Android</small><button class="btn g" type="button" data-dl="cel">Instalar no celular</button></div>
+    </div>
+    <div class="dlh" id="dlh" hidden></div>
+    <p class="nt">Grátis e seguro: o app é instalado pelo próprio navegador, sem arquivo .exe para baixar e sem aviso de vírus.</p>
+  </div>
+</section>
+
+<section class="sob" id="sobre" aria-label="Quem somos">
+  <div class="w">
+    <div class="sh"><h2>Quem somos</h2><span class="ln"></span></div>
+    <p class="lede">O Noticiário Oeirense reúne num só lugar o que acontece em Oeiras e na região, atualizado ao longo do dia.</p>
+    <div class="sg">
+      <div class="rv"><span class="ii" data-ic="eye"></span><h3>Como trabalhamos</h3><p>Acompanhamos veículos locais, órgãos públicos e o envio dos leitores. Toda notícia de outro veículo aparece com o nome da fonte e o link para a matéria original.</p></div>
+      <div class="rv"><span class="ii" data-ic="check"></span><h3>O que conferimos</h3><p>Envio de leitor só é publicado depois de checado. Acusações aparecem como acusações, e quem é citado tem espaço para se manifestar.</p></div>
+      <div class="rv"><span class="ii" data-ic="edit"></span><h3>Política de correção</h3><p>Errou, corrige. A correção é feita na própria notícia, com aviso de que o texto foi alterado e o motivo.</p></div>
+      <div class="rv"><span class="ii" data-ic="check"></span><h3>Direitos autorais</h3><p>Notícias de outros veículos aparecem só com título, um trecho curto, o nome do veículo e o link para a matéria completa, que pertence a quem a escreveu. Não copiamos textos inteiros nem fotos de terceiros: as imagens do site são ilustrações próprias.</p></div>
+      <div class="rv"><span class="ii" data-ic="edit"></span><h3>Pedido de remoção</h3><p>É autor, veículo ou pessoa citada e quer remover ou corrigir algo? <a href="https://wa.me/5589994097086?text=Ol%C3%A1%21%20Gostaria%20de%20pedir%20a%20remo%C3%A7%C3%A3o%20ou%20corre%C3%A7%C3%A3o%20de%20um%20conte%C3%BAdo%20do%20Notici%C3%A1rio%20Oeirense.%20Link%3A%20" target="_blank" rel="noopener">Fale com a gente pelo WhatsApp</a>. Atendemos em até 24 horas.</p></div>
+      <div class="rv"><span class="ii" data-ic="eye"></span><h3>Privacidade</h3><p>O site não usa cadastro nem rastreamento. O que você envia pelo formulário vai direto para o WhatsApp da redação e é usado só para apurar a notícia. Não divulgamos dados de quem envia.</p></div>
+      <div class="rv"><span class="ii" data-ic="chat"></span><h3>Fale com a redação</h3><p>Use o formulário <a href="#envie">Envie sua notícia</a>, escolhendo "Correção" ou "Outro assunto".</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{background:var(--soft);border-top:1px solid var(--line);padding:46px 0 calc(30px + env(safe-area-inset-bottom));font-size:.875rem;color:var(--mut)}
+.fg2{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:28px}
+@media(max-width:800px){.fg2{grid-template-columns:repeat(2,minmax(0,1fr))}.fg2>:first-child{grid-column:1/-1}}
+footer h4{font:700 .875rem/1 Inter,sans-serif;color:var(--ink);margin:0 0 12px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+footer a:hover,.lkb:hover{color:var(--ink);text-decoration:underline}
+.lkb{border:0;background:none;padding:0;text-align:left;color:inherit;font:inherit}
+.fbrand{display:flex;align-items:center;gap:10px;font:800 1.6rem/1 Newsreader,Georgia,serif;color:var(--ink);letter-spacing:-.02em}
+.fbrand b{color:var(--brand)} .fbrand .lg{width:36px;height:36px}
+.fsrc{margin-top:28px;padding-top:18px;border-top:1px solid #e3e5e9;display:flex;flex-wrap:wrap;gap:6px 16px}
+.fsrc a{color:var(--ink2);text-decoration:underline;text-underline-offset:3px}
+</style>
+<footer>
+  <div class="w">
+    <div class="fg2">
+      <div><div class="fbrand"><span class="lgw"></span><span>Noticiário <b>Oeirense</b></span></div><p style="max-width:42ch;margin:12px 0 0">Notícias de Oeiras e da região reunidas ao longo do dia, sempre com crédito e link para a fonte original.</p></div>
+      <div><h4>Editorias</h4><ul id="fSecs"></ul></div>
+      <div><h4>Serviços</h4><ul><li><a href="#tempo">Tempo</a></li><li><a href="#onibus">Ônibus</a></li><li><a href="#farmacias">Farmácias</a></li><li><a href="#concursos">Concursos</a></li><li><a href="#festa">Agenda</a></li></ul></div>
+      <div><h4>Noticiário</h4><ul><li><a href="#sobre">Quem somos</a></li><li><a href="https://wa.me/5589994097086?text=Ol%C3%A1%21%20Gostaria%20de%20pedir%20a%20remo%C3%A7%C3%A3o%20ou%20corre%C3%A7%C3%A3o%20de%20um%20conte%C3%BAdo%20do%20Notici%C3%A1rio%20Oeirense.%20Link%3A%20" target="_blank" rel="noopener">Pedido de remoção</a></li><li><a href="#envie">Envie sua notícia</a></li><li><a href="#baixar">Baixar o app (Windows, Mac, Linux)</a></li><li><a href="https://wa.me/5589994097086" target="_blank" rel="noopener">WhatsApp da redação</a></li><li><a href="https://www.instagram.com/noticiariooeirense/" target="_blank" rel="noopener">Instagram @noticiariooeirense</a></li><li><a href="https://whatsapp.com/channel/0029VbEqi3Y84OmAfFalbF0l" target="_blank" rel="noopener">Canal no WhatsApp</a></li></ul></div>
+    </div>
+    <div class="fsrc" id="fontes"></div>
+    <p class="meta" id="ed" style="margin:14px 0 0"></p>
+  </div>
+</footer>
+
+<style>
+.ov{position:fixed;inset:0;z-index:80;visibility:hidden;transition:visibility 0s .4s}
+.ov.on{visibility:visible;transition:none}
+.ov .bk{position:absolute;inset:0;width:100%;border:0;background:rgba(15,17,22,.38);opacity:0;transition:opacity .3s}
+.ov.on .bk{opacity:1}
+.drp{position:absolute;left:0;top:0;bottom:0;width:min(88vw,380px);background:#fff;transform:translateX(-102%);transition:transform .38s cubic-bezier(.2,.8,.2,1);overflow-y:auto;padding:calc(12px + env(safe-area-inset-top)) 18px calc(24px + env(safe-area-inset-bottom));box-shadow:20px 0 50px rgba(0,0,0,.12)}
+.ov.on .drp{transform:none}
+.drh{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.drh .brand{font-size:1.3rem;justify-self:auto}
+.drp h4{font:700 .75rem/1 Inter,sans-serif;color:var(--mut);margin:22px 6px 8px}
+.dl{list-style:none;margin:0;padding:0}
+.dl button,.dl a{width:100%;display:flex;align-items:center;gap:12px;min-height:48px;border:0;background:none;padding:0 8px;border-radius:12px;font-weight:700;font-size:1rem;text-align:left}
+.dl button:hover,.dl a:hover{background:var(--soft)}
+.dl i{width:10px;height:10px;border-radius:50%;background:var(--c);flex:none}
+.dl .n{margin-left:auto;font-size:.8125rem;color:var(--mut);font-weight:600}
+.dl svg{width:20px;height:20px;color:var(--mut);flex:none}
+.fsz{display:flex;gap:8px;padding:0 6px}
+.fsz button{flex:1;min-height:46px;border-radius:12px;border:1px solid var(--line);background:#fff;font-weight:800}
+.fsz button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.srp{position:absolute;left:0;right:0;top:0;max-height:100%;background:#fff;transform:translateY(-104%);transition:transform .38s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;padding-top:env(safe-area-inset-top);border-radius:0 0 24px 24px;box-shadow:0 20px 50px rgba(0,0,0,.14)}
+.ov.on .srp{transform:none}
+.srh{display:flex;align-items:center;gap:8px;padding:12px var(--gut);border-bottom:1px solid var(--line)}
+.srh label{flex:1;display:flex;align-items:center;gap:10px;background:var(--soft);border-radius:14px;padding:0 14px;min-height:50px}
+.srh label svg{width:20px;height:20px;color:var(--mut);flex:none}
+.srh input{flex:1;border:0;background:transparent;font:16px Inter,sans-serif;color:var(--ink);outline:0;min-height:48px}
+.srb{overflow-y:auto;padding:10px var(--gut) 26px;width:100%;max-width:860px;margin:0 auto}
+.sug{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.sug button{min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:#fff;font-weight:600;font-size:.875rem}
+.res{list-style:none;margin:0;padding:0}
+.res a{display:block;padding:13px 4px;border-bottom:1px solid var(--line)}
+.res a:hover b{color:var(--brand)}
+.res b{display:block;font:700 1.08rem/1.3 Newsreader,Georgia,serif;margin:3px 0}
+mark{background:#ffe1cf;color:inherit;border-radius:3px;padding:0 2px}
+.svw{position:fixed;inset:0;z-index:95;background:rgba(10,12,16,.92);display:none}
+.svw.on{display:block;animation:fade .25s ease}
+.svb{position:absolute;inset:0;margin:0 auto;max-width:480px;background:#fff;display:flex;flex-direction:column;overflow:hidden}
+@media(min-width:600px){.svb{top:20px;bottom:20px;border-radius:22px}}
+.sva{position:relative;flex:1 1 auto;min-height:220px;overflow:hidden;background:var(--soft)}
+.sva>svg{position:absolute;inset:0;width:100%;height:100%;animation:kb 9s ease-out both}
+.svt{position:absolute;left:0;right:0;top:0;z-index:3;padding:calc(10px + env(safe-area-inset-top)) 12px 40px;background:linear-gradient(rgba(10,12,16,.5),rgba(10,12,16,0));color:#fff;pointer-events:none}
+.svbars{display:flex;gap:4px}
+.svbars i{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.45);overflow:hidden}
+.svbars b{display:block;height:100%;width:0;background:#fff}
+.svbars i.dn b{width:100%}
+.svbars i.cu b{animation:prog var(--dur,7s) linear forwards}
+.svw.ps .svbars i.cu b{animation-play-state:paused}
+@keyframes prog{to{width:100%}}
+.svh{display:flex;align-items:center;gap:10px;margin-top:12px;font-size:.8125rem;font-weight:700}
+.svcat{background:var(--c);color:#fff;border-radius:6px;padding:4px 8px}
+.svx{pointer-events:auto;margin-left:auto;width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.3);color:#fff;display:grid;place-items:center}
+.svx svg{width:22px;height:22px}
+.svz{position:absolute;inset:0;z-index:2;display:flex}
+.svz button{flex:1;border:0;background:transparent;-webkit-tap-highlight-color:transparent}
+.svz button:first-child{flex:0 0 32%}
+.svd{flex:0 0 auto;padding:18px 20px calc(18px + env(safe-area-inset-bottom))}
+.svdi{animation:up .4s cubic-bezier(.2,.8,.2,1)}
+@keyframes up{from{transform:translateY(14px);opacity:0}}
+.svd h3{font:800 1.55rem/1.12 Newsreader,Georgia,serif;margin:6px 0 8px;letter-spacing:-.01em;text-wrap:balance}
+.svd p{margin:0;color:var(--ink2)}
+.svd .meta{display:block;margin-top:8px}
+.sva2{display:flex;gap:8px;margin-top:16px}
+.sva2 .btn{flex:1}
+.inst{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:70;max-width:460px;margin:0 auto;background:#fff;border-radius:20px;padding:16px;box-shadow:0 18px 50px rgba(20,22,26,.22);display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;transform:translateY(140%);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.inst.on{transform:none}
+.inst .lg{width:52px;height:52px}
+.inst b{display:block;font-size:.95rem}
+.inst p{margin:4px 0 0;font-size:.8125rem;color:var(--ink2)}
+.inst p svg{display:inline;width:15px;height:15px;vertical-align:-2px}
+.inst .btns{grid-column:1/-1}
+.inst .btn{min-height:42px;flex:1}
+.toTop{position:fixed;right:calc(14px + env(safe-area-inset-right));bottom:calc(16px + env(safe-area-inset-bottom));z-index:60;width:48px;height:48px;border-radius:50%;border:0;background:var(--ink);color:#fff;display:grid;place-items:center;box-shadow:0 10px 24px rgba(20,22,26,.25);opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity .3s,transform .3s}
+.toTop.on{opacity:1;transform:none;pointer-events:auto}
+.toTop svg{width:22px;height:22px}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));z-index:99;transform:translate(-50%,30px);background:var(--ink);color:#fff;border-radius:14px;padding:12px 16px;font-size:.875rem;font-weight:600;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;max-width:calc(100% - 32px)}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+<div class="ov" id="menu" aria-hidden="true">
+  <button class="bk" type="button" aria-label="Fechar menu" data-close></button>
+  <nav class="drp" aria-label="Menu">
+    <div class="drh"><span class="brand"><span class="lgw"></span><span>Noticiário <b>Oeirense</b></span></span><button class="ib" type="button" data-close aria-label="Fechar menu" data-icn="close"></button></div>
+    <h4>Editorias</h4><ul class="dl" id="mSecs"></ul>
+    <h4>Atalhos</h4>
+    <ul class="dl">
+      <li><a href="#historias" data-close><span data-icn="play"></span>Histórias do dia</a></li>
+      <li><a href="#ultimas" data-close><span data-icn="clock"></span>Últimas notícias</a></li>
+      <li><a href="#servicos" data-close><span data-icn="sun"></span>Tempo, ônibus e farmácias</a></li>
+      <li><a href="#festa" data-close><span data-icn="cal"></span>Agenda e aniversário</a></li>
+      <li><a href="#envie" data-close><span data-icn="chat"></span>Envie sua notícia</a></li>
+      <li><a href="#urg" data-close><span data-icn="eye"></span>🚨 Urgente</a></li><li><a href="#aovivo" data-close><span data-icn="eye"></span>🔴 Ao vivo</a></li><li><a href="#baixar" data-close><span data-icn="eye"></span>Baixar o app</a></li><li><a href="https://www.instagram.com/noticiariooeirense/" target="_blank" rel="noopener"><span data-icn="eye"></span>Instagram</a></li><li><a href="https://whatsapp.com/channel/0029VbEqi3Y84OmAfFalbF0l" target="_blank" rel="noopener"><span data-icn="eye"></span>Canal no WhatsApp</a></li><li><a href="#sobre" data-close><span data-icn="eye"></span>Quem somos</a></li>
+    </ul>
+    <h4>Tamanho do texto</h4>
+    <div class="fsz"><button type="button" data-fs="0" aria-pressed="true">A normal</button><button type="button" data-fs="1" aria-pressed="false" style="font-size:1.1rem">A maior</button></div>
+    <h4>No celular</h4>
+    <ul class="dl"><li><button type="button" data-inst data-close><span data-icn="home"></span>Colocar na tela de início</button></li></ul>
+  </nav>
+</div>
+
+<div class="ov" id="busca" aria-hidden="true">
+  <button class="bk" type="button" aria-label="Fechar busca" data-close></button>
+  <div class="srp" role="dialog" aria-label="Buscar notícias">
+    <div class="srh"><label><span data-icn="search"></span><span class="sr">Buscar</span><input id="sIn" type="search" placeholder="Buscar em todas as notícias" autocomplete="off" enterkeyhint="search"></label><button class="ib" type="button" data-close aria-label="Fechar busca" data-icn="close"></button></div>
+    <div class="srb" id="sRes"></div>
+  </div>
+</div>
+
+<div class="svw" id="sv" role="dialog" aria-modal="true" aria-label="Histórias do dia" aria-hidden="true">
+  <div class="svb" id="svB">
+    <div class="sva" id="svA">
+      <div class="svt"><div class="svbars" id="svBars"></div><div class="svh"><span class="svcat" id="svC"></span><span id="svW"></span><button class="svx" id="svX" type="button" aria-label="Fechar histórias" data-icn="close"></button></div></div>
+      <div class="svz"><button type="button" id="svP" aria-label="História anterior"></button><button type="button" id="svN" aria-label="Próxima história"></button></div>
+    </div>
+    <div class="svd" id="svD"></div>
+  </div>
+</div>
+
+<div class="inst" id="inst" role="dialog" aria-label="Colocar o Noticiário Oeirense na tela de início"><span class="lgw"></span><div><b>Leve o Noticiário Oeirense na tela de início</b><p id="instT"></p></div><div class="btns"><button class="btn o" type="button" id="instX">Agora não</button></div></div>
+<button class="toTop" id="toTop" type="button" aria-label="Voltar ao topo" data-icn="up"></button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<style id="retro">
+html,body{overflow-x:hidden;overflow-x:clip}body{width:100%;max-width:100vw;position:relative;margin:0 auto}
+/* ESTILO 2007-2009: portal Web 2.0, degradês brilhantes, caixas com borda, abas e botões com brilho */
+:root{--r2b:#2b6cb3;--r2bd:#1d4f8a;--r2line:#c3cfdc}
+body{background:#e3e9f0 linear-gradient(#c9d6e4,#e3e9f0 300px) no-repeat;font-family:Verdana,Tahoma,"Trebuchet MS",Arial,sans-serif;font-size:.9375rem}
+.util{background:linear-gradient(#3e4a5b,#222a35);color:#c9d1db;border-bottom:1px solid #10151c}
+.util .wx{color:#fff}
+.hd{background:linear-gradient(#ffa24a 0,#ff8424 27px,#ef6a0a 29px,#e45c04 58px,#a84303 58px,#a84303 59px,#fbfcfd 59px,#dde5ee 100%);border-bottom:1px solid #9fb0c3;box-shadow:0 2px 6px rgba(0,0,0,.18);-webkit-backdrop-filter:none;backdrop-filter:none}
+body.sc .hd{box-shadow:0 3px 10px rgba(0,0,0,.28)}
+@media(min-width:900px){.hd{background:linear-gradient(#ffa24a 0,#ff8424 37px,#ef6a0a 39px,#e45c04 78px,#a84303 78px,#a84303 79px,#fbfcfd 79px,#dde5ee 100%)}}
+.bar{grid-template-columns:44px minmax(0,1fr) 44px;column-gap:6px}
+.brand{color:#fff;font-family:"Trebuchet MS",Verdana,Arial,sans-serif;font-weight:700;letter-spacing:-.04em;text-shadow:0 1px 1px rgba(0,0,0,.4);font-size:min(1.4rem,5.2vw);min-width:0}
+.brand b{color:#fff3b0;font-weight:700}
+.brand .lg{filter:drop-shadow(0 1px 2px rgba(0,0,0,.4));border-radius:8px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.5)}
+@media(min-width:900px){.brand{font-size:2.1rem}}
+@media(min-width:700px){.brand::after{content:"BETA";flex:none;font:bold 10px/1 Verdana,sans-serif;letter-spacing:.06em;color:#fff;text-shadow:0 -1px 0 rgba(0,0,0,.3);background:linear-gradient(#a6e05a,#64ad22);border:1px solid #4b8a14;border-radius:4px;padding:3px 5px;transform:rotate(-8deg);box-shadow:0 1px 2px rgba(0,0,0,.3)}}
+.ib{color:#fff;background:linear-gradient(rgba(255,255,255,.38),rgba(255,255,255,.06));border:1px solid rgba(120,40,0,.35);border-radius:8px;box-shadow:inset 0 1px 0 rgba(255,255,255,.55)}
+.ib:hover{background:linear-gradient(rgba(255,255,255,.55),rgba(255,255,255,.15))}
+.drp .ib,.srh .ib{color:#24415e;background:linear-gradient(#fff,#e3e9f0);border-color:#b6c3d1}
+.chips{padding-top:8px}
+.chip{height:36px;border:1px solid #aebdcd;border-radius:7px;background:linear-gradient(#ffffff,#e4eaf1);color:#24415e;box-shadow:inset 0 1px 0 #fff,0 1px 1px rgba(0,0,0,.07);font:bold .78rem/1 Verdana,Tahoma,sans-serif}
+.chip:hover{background:linear-gradient(#fff,#d6e2ef)}
+.chip[aria-pressed=true]{background:linear-gradient(#6aa8ea,#2f74c4 50%,#2463ad 51%,#2d74c6);border-color:#1d4f8a;color:#fff;text-shadow:0 -1px 0 rgba(0,0,0,.35);box-shadow:inset 0 1px 0 rgba(255,255,255,.45)}
+.tick{background:linear-gradient(#ffffff,#edf1f5);border-bottom:1px solid #c3cfdc}
+.tick b{background:linear-gradient(#f0574a,#c8281c 50%,#b51f14 51%,#c92c20);text-shadow:0 -1px 0 rgba(0,0,0,.3)}
+.tick b::after{border-left-color:#c22a1e}
+.tkt a{font-family:Verdana,sans-serif;font-size:.8125rem;color:#1a4f9c}
+.scene{border:1px solid #9fb2c6;border-radius:10px;box-shadow:inset 0 0 0 3px rgba(255,255,255,.7),0 2px 8px rgba(0,0,0,.15)}
+.hc{border:1px solid var(--r2line);border-radius:10px;background:linear-gradient(#ffffff,#f1f5f9);box-shadow:0 3px 10px rgba(0,0,0,.14)}
+@media(min-width:900px){.hc{background:linear-gradient(rgba(255,255,255,.95),rgba(241,245,249,.95));-webkit-backdrop-filter:none;backdrop-filter:none}}
+.greet{font-family:"Trebuchet MS",Verdana,sans-serif;font-weight:700;letter-spacing:-.03em;color:var(--r2bd);text-shadow:0 1px 0 #fff}
+.gsub{font-family:Verdana,sans-serif;font-size:.8125rem}
+.pill{border:1px solid var(--r2line);border-radius:8px;background:linear-gradient(#ffffff,#e7edf3);box-shadow:inset 0 1px 0 #fff,0 1px 1px rgba(0,0,0,.06);font-family:Verdana,sans-serif;font-size:.75rem}
+.pill:hover{background:linear-gradient(#fff,#d9e5f1)}
+.pill.hot{background:linear-gradient(#fff6e8,#ffdcae);border-color:#f0b46a}
+.pill.dark{background:linear-gradient(#6aa8ea,#2f74c4 50%,#2463ad 51%,#2d74c6);border-color:#1d4f8a}
+.sth h2{font:bold 1rem "Trebuchet MS",Verdana,sans-serif;color:var(--r2bd)}
+.sh{background:linear-gradient(#6aa8ea,#2f74c4 50%,#2463ad 51%,#2d74c6);border:1px solid #1d4f8a;border-radius:7px 7px 0 0;padding:7px 12px;box-shadow:inset 0 1px 0 rgba(255,255,255,.4)}
+.sh h2{color:#fff;font:bold 1.05rem/1.2 "Trebuchet MS",Verdana,sans-serif;letter-spacing:0;text-shadow:0 -1px 0 rgba(0,0,0,.35)}
+.sh .ln{background:transparent}
+.sh .ld{background:#ffde59}
+.cb{width:34px;height:34px;border-radius:6px;background:linear-gradient(#fff,#e3e9f0);border:1px solid #1d4f8a}
+.lead,.card{background:#fff;border:1px solid #c9d3de;border-radius:7px;box-shadow:0 1px 3px rgba(0,0,0,.08);overflow:hidden}
+.lead .pic,.card .pic{border-radius:0!important;margin-inline:0!important}
+.lead .ct,.card .ct{padding:12px 14px 14px}
+.lead h2,.card h3{font-family:Georgia,"Times New Roman",serif;font-weight:700;letter-spacing:-.01em}
+.lead h2 a,.card h3 a{color:#1a4f9c}
+.lead h2 a:hover,.card h3 a:hover{color:#e45c04}
+.lead p,.card p{font-family:Verdana,sans-serif;font-size:.8125rem;line-height:1.55}
+.tag{font-family:Verdana,sans-serif;font-size:.6875rem;text-transform:uppercase;letter-spacing:.03em}
+.meta{font-family:Verdana,sans-serif;font-size:.72rem}
+.shb{border-radius:6px;border:1px solid #b6c3d1;background:linear-gradient(#fff,#e3e9f0);box-shadow:inset 0 1px 0 #fff}
+.subs{border-top:0}
+@media(max-width:760px){
+ .cg{gap:10px}
+ .cg .card{padding:10px;border:1px solid #c9d3de;border-radius:7px}
+ .cg .card:last-child{border-bottom:1px solid #c9d3de}
+ .cg .card .pic{border-radius:5px!important}
+ .cg .card .ct{padding:0}
+ .cg .card h3{font-size:1.02rem}
+}
+.side{background:#fff;border:1px solid #c9d3de;border-radius:7px;padding:0 12px 12px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.side .sh{margin:-1px -13px 10px}
+.tl a{color:#1a4f9c;font-family:Verdana,sans-serif;font-size:.8125rem;font-weight:bold}
+.tl a:hover{color:#e45c04;text-decoration:underline}
+.tl time{font-family:Verdana,sans-serif;font-size:.72rem}
+.more,.lh .x{border-radius:7px;border:1px solid #b6c3d1;background:linear-gradient(#fff,#e3e9f0);box-shadow:inset 0 1px 0 #fff;font-family:Verdana,sans-serif;font-size:.8125rem;color:#24415e}
+.lh h2{font-family:"Trebuchet MS",Verdana,sans-serif;color:var(--r2bd)}
+.festa{background:linear-gradient(#fff7e6,#ffe6bf);border-block:1px solid #efc27c}
+.kick{border:1px solid #f0b46a;border-radius:6px;background:linear-gradient(#fff,#fff0d9);font-family:Verdana,sans-serif}
+.fz h2,.agh{font-family:"Trebuchet MS",Verdana,sans-serif;font-weight:700;letter-spacing:-.02em;color:#b84a03;text-shadow:0 1px 0 #fff}
+.fz p,.ag .ms{font-family:Verdana,sans-serif;font-size:.8125rem}
+.cdn div{border:1px solid #e3b576;border-radius:8px;background:linear-gradient(#ffffff,#ffeccc);box-shadow:inset 0 1px 0 #fff,0 2px 4px rgba(184,74,3,.15)}
+.cdn b{font-family:"Trebuchet MS",Verdana,sans-serif;color:#e45c04;text-shadow:0 1px 0 #fff}
+.ag .dt{border:1px solid #e3b576;border-radius:6px;background:linear-gradient(#fff,#ffeccc)}
+.ag .dt b{font-family:"Trebuchet MS",Verdana,sans-serif}
+.bx{border:1px solid #c9d3de;border-radius:7px;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.08);overflow:hidden}
+.bx h3{margin:-20px -20px 14px;padding:9px 14px;background:linear-gradient(#fbfcfd,#e2e9f1);border-bottom:1px solid #c9d3de;font:bold 1rem/1.2 "Trebuchet MS",Verdana,sans-serif;color:var(--r2bd);text-shadow:0 1px 0 #fff}
+.ii{border:1px solid #c9d3de;border-radius:6px;background:linear-gradient(#fff,#eef2f6)}
+.wn .t{font-family:"Trebuchet MS",Verdana,sans-serif;color:var(--r2bd)}
+.wd li{font-family:Verdana,sans-serif;font-size:.8125rem}
+.bt{border:1px solid #c9d3de;border-radius:7px;background:linear-gradient(#fbfcfd,#eaf0f6)}
+.bt .nx{font-family:"Trebuchet MS",Verdana,sans-serif;color:var(--r2bd)}
+.tms span{border:1px solid #c9d3de;border-radius:4px}
+.call{border-radius:6px;border:1px solid #5fa04a;background:linear-gradient(#eafbe2,#bfe8ab);color:#235c12;box-shadow:inset 0 1px 0 #fff}
+.em a{border:1px solid #d9877f;border-radius:8px;background:linear-gradient(#fff1ef,#ffd0c9);box-shadow:inset 0 1px 0 #fff}
+.ph strong,.ob a strong{font-family:Verdana,sans-serif;font-size:.8125rem}
+.lk{color:#1a4f9c}
+.env h2,.sob .lede{font-family:"Trebuchet MS",Verdana,sans-serif}
+.env h2{color:var(--r2bd);letter-spacing:-.02em}
+.frm{border:1px solid #c9d3de;border-radius:8px;background:linear-gradient(#fff,#f3f6f9)}
+.frm textarea,.frm input{border:1px solid #a9b7c6;border-radius:4px;box-shadow:inset 0 1px 3px rgba(0,0,0,.12);font-family:Verdana,sans-serif}
+.tps button{border-radius:6px;border:1px solid #b6c3d1;background:linear-gradient(#fff,#e3e9f0);font-family:Verdana,sans-serif;font-size:.72rem}
+.tps button[aria-pressed=true]{background:linear-gradient(#ffa24a,#ff8424 50%,#ef6a0a 51%,#f47a1f);border-color:#c45304;text-shadow:0 -1px 0 rgba(0,0,0,.25)}
+.btn{border-radius:8px;font-family:Verdana,sans-serif;font-size:.8125rem;text-shadow:0 -1px 0 rgba(0,0,0,.25);box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 1px 2px rgba(0,0,0,.2)}
+.btn.p{background:linear-gradient(#ffa24a,#ff8424 50%,#ef6a0a 51%,#f47a1f);border:1px solid #c45304}
+.btn.g{background:linear-gradient(#7ed957,#3fae2a 50%,#2f9a1d 51%,#3aa827);border:1px solid #23780f}
+.btn.o{background:linear-gradient(#fff,#e3e9f0);border:1px solid #b6c3d1;color:#24415e;text-shadow:0 1px 0 #fff}
+.board{background:#c9955a radial-gradient(rgba(255,255,255,.12) 1px,transparent 1.5px) 0 0/7px 7px;border:8px solid #8a5a2b;border-radius:6px;box-shadow:inset 0 2px 8px rgba(0,0,0,.35),0 2px 6px rgba(0,0,0,.2)}
+.board h3{color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.5);font-family:"Trebuchet MS",Verdana,sans-serif}
+.board>.meta{color:#fbe9d3}
+.post{font-family:"Comic Sans MS","Trebuchet MS",Verdana,sans-serif}
+.sob{background:#fff;border-top:1px solid #c9d3de}
+.sg h3{font-family:"Trebuchet MS",Verdana,sans-serif;color:var(--r2bd)}
+.sg p{font-family:Verdana,sans-serif;font-size:.8125rem}
+.sg .ii{background:linear-gradient(#fff6e8,#ffdcae);border-color:#f0b46a}
+footer{background:linear-gradient(#3e4a5b,#1c232c);color:#b9c3cf;border-top:3px solid #e45c04;font-family:Verdana,sans-serif;font-size:.8125rem}
+footer h4{color:#fff;font-family:"Trebuchet MS",Verdana,sans-serif}
+footer a,.lkb{color:#cfe0ff}
+footer a:hover,.lkb:hover{color:#fff}
+.fbrand{color:#fff;font-family:"Trebuchet MS",Verdana,sans-serif;font-weight:700;letter-spacing:-.04em}
+.fbrand b{color:#ffb15c}
+.fsrc{border-top-color:#4a5666}.fsrc a{color:#cfe0ff}
+footer .meta{color:#9aa6b4}
+.drp{font-family:Verdana,sans-serif}
+.drp .brand{color:#1d4f8a;text-shadow:none}.drp .brand b{color:#e45c04}.drp .brand::after{display:none}
+.dl button,.dl a{font-size:.875rem}
+.inst,.toast{font-family:Verdana,sans-serif}
+.toTop{background:linear-gradient(#6aa8ea,#2463ad);border:1px solid #1d4f8a}
+.svd h3{font-family:Georgia,serif}
+</style>
+<style id="fix-cel">
+@media(max-width:899px){
+ .pills{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,15.5em),1fr));overflow:visible;margin:0;padding:0;gap:8px}
+ .pill{display:flex;width:auto;min-width:0;transform:none!important}
+ .pill>span{flex:1 1 auto;min-width:0;overflow-wrap:anywhere;white-space:normal}
+ .pill svg{width:26px!important;height:26px!important;flex:none}
+ .hc{overflow:hidden}
+}
+.tl li{grid-template-columns:46px 28px minmax(0,1fr)}
+.tl .d{margin-left:6px}
+.wd li{grid-template-columns:minmax(3em,max-content) 1.7em max-content max-content minmax(0,1fr) max-content;gap:5px}.wd li>*{min-width:0}
+.inst:not(.on){visibility:hidden;transition:transform .45s,visibility 0s .45s}
+.ml{list-style:none;margin:0;padding:0;counter-reset:m}
+.ml li{counter-increment:m;display:grid;grid-template-columns:30px minmax(0,1fr);gap:8px;padding:9px 0;border-bottom:1px dotted #c9d3de}
+.ml li:last-child{border:0}
+.ml li::before{content:counter(m);font:bold 1.3rem/1 "Trebuchet MS",Verdana,sans-serif;color:#e45c04;text-align:center}
+.ml a{font:bold .8125rem/1.35 Verdana,sans-serif;color:#1a4f9c;text-decoration:none}
+</style>
+<style id="capa">
+.urg ul{padding:2px 12px}.urg li.mais{display:block;padding:6px 0}.urg li.mais button{background:none;border:0;padding:0;font:bold .75rem Verdana,sans-serif;color:#b51f14;cursor:pointer;text-decoration:underline}
+.urg li[hidden]{display:none}
+/* CAPA SIMPLES, estilo app de portal, com visual 2007 */
+#topo{margin-top:10px}
+#topo .scene{display:none}
+#topo .hc{position:static;margin:0;max-width:none;width:auto;transform:none;padding:8px 10px;border-radius:8px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;animation:none}
+#topo .greet{font-size:1rem;margin:0;white-space:nowrap}
+#topo .gsub{display:none}
+#topo .pills{display:flex!important;flex-wrap:wrap;overflow:visible;scrollbar-width:none;gap:6px;margin:0!important;padding:0!important;flex:1 1 220px;min-width:0}
+#topo .pills::-webkit-scrollbar{display:none}
+#topo .pill{flex:none!important;padding:5px 9px;gap:6px;border-radius:6px;min-height:0}
+#topo .pill svg{width:18px!important;height:18px!important}
+#topo .pill small{display:none}
+#topo .pill>span{white-space:nowrap;font-size:.75rem;font-weight:bold}
+#topo .pill>span b{font-size:.75rem}
+#historias{display:none}
+.top{margin-top:14px}
+@media(max-width:760px){
+ #subs.cg{display:block}
+ #subs .card{display:grid;grid-template-columns:minmax(0,1fr) 104px;gap:10px;align-items:start;padding:10px;margin-bottom:8px}
+ #subs .card .pic{order:2;width:104px;height:78px;aspect-ratio:auto;border-radius:5px!important;margin:0!important}
+ #subs .card .pic small{display:none}
+ #subs .card .ct{padding:0}
+ #subs .card h3{font-size:.95rem;line-height:1.3;margin:4px 0 0}
+ #subs .card p{display:none}
+ #subs .card .mr{margin-top:6px}
+}
+</style>
+<style id="tema-azul">
+/* TEMA AZUL E DOURADO (anos 2000) */
+:root{--brand:#1747a6;--ouro:#f5c542;--ourod:#b07a00}
+.hd{background:linear-gradient(#5a95ea 0,#2f6fd6 27px,#1d55c0 29px,#123f97 58px,#0a2463 58px,#0a2463 59px,#fbfcfd 59px,#dde5ee 100%)!important;border-bottom:1px solid #9fb0c3}
+@media(min-width:900px){.hd{background:linear-gradient(#5a95ea 0,#2f6fd6 37px,#1d55c0 39px,#123f97 78px,#0a2463 78px,#0a2463 79px,#fbfcfd 79px,#dde5ee 100%)!important}}
+.brand b{color:var(--ouro)!important;text-shadow:0 1px 0 #6b4a00,0 1px 2px rgba(0,0,0,.4)}
+.ib{border-color:rgba(0,20,70,.45)!important}
+.chip[aria-pressed=true]{background:linear-gradient(#fff3b0,#ffd54a 50%,#e8b923 51%,#f5c542)!important;border-color:#b07a00!important;color:#3b2a00!important;text-shadow:0 1px 0 rgba(255,255,255,.5)!important}
+.btn.p,.tps button[aria-pressed=true]{background:linear-gradient(#fff3b0,#ffd54a 50%,#e8b923 51%,#f5c542)!important;border-color:#b07a00!important;color:#3b2a00!important;text-shadow:0 1px 0 rgba(255,255,255,.5)!important}
+.sh .ld{background:var(--ouro)!important}
+footer{border-top-color:var(--ouro)!important}.fbrand b{color:var(--ouro)!important}
+.lead h2 a:hover,.card h3 a:hover,.tl a:hover{color:#b07a00!important}
+.cdn b{color:#1747a6!important}
+.fz h2,.agh{color:#123f97!important}
+.festa{background:linear-gradient(#fffbea,#fff0c2)!important;border-color:#e8c766!important}
+.cdn div,.ag .dt,.kick{border-color:#e8c766!important;background:linear-gradient(#fff,#fff4cf)!important}
+.pill.hot{background:linear-gradient(#fffbea,#ffe9a3)!important;border-color:#e8c766!important}
+.ml li::before{color:#1747a6!important}
+.drp .brand b{color:#b07a00!important}
+#intro{background:radial-gradient(ellipse at 50% 35%,#5a95ea 0,#1d55c0 45%,#0a2463 100%)!important}
+#intro h1{text-shadow:0 2px 0 #0a2463,0 4px 10px rgba(0,0,0,.35)!important}#intro h1 b{color:var(--ouro)!important}
+#intro .ldb{background:linear-gradient(#071a48,#0a2463)!important}
+#intro .ldb i{background:linear-gradient(rgba(255,255,255,.55),rgba(255,255,255,0) 55%),repeating-linear-gradient(-45deg,#ffd54a 0 10px,#e0a800 10px 20px)!important;background-size:auto,28px 28px!important}
+#intro small{color:#cfe0ff!important}
+.exc{display:inline-block;font:bold 10px/1 Verdana,sans-serif;letter-spacing:.05em;color:#3b2a00;background:linear-gradient(#fff3b0,#ffd54a 50%,#e8b923 51%,#f5c542);border:1px solid #b07a00;border-radius:4px;padding:3px 6px;vertical-align:1px}.byl{font:.6875rem Verdana,sans-serif;color:#5b6878}
+.ph li{flex-wrap:wrap;row-gap:8px}.ph li>div{flex:1 1 12em;min-width:0;overflow-wrap:anywhere}.ph .call{margin-left:auto;max-width:100%}
+</style>
+<!-- DADOS:INICIO -->
+<script id="dados" type="application/json">
+{
+"atualizado": "2026-12-08T21:56:00-03:00",
+"noticias": [
+{
+"c": "Educação",
+"lo": 1,
+"d": "2026-12-08",
+"h": "08h22",
+"t": "Câmara aprova mudança e bolsa universitária de Oeiras passa a aceitar oeirenses nascidos em Teresina",
+"s": "O projeto da prefeitura que altera a regra de naturalidade do programa foi aprovado por unanimidade na segunda-feira e agora aguarda a sanção do prefeito.",
+"f": "O Oeirense",
+"u": "https://ooeirense.com.br/educacao/bolsa-universitaria-de-oeiras-passa-a-incluir-oeirenses-nascidos-em-teresina",
+"k": "school",
+"id": 31,
+"p": "n/31-camara-aprova-mudanca-e-bolsa-universitaria-de-oeiras-passa-a-aceitar.html",
+"pi": "n/31.jpg"
+},
+{
+"c": "Cidade",
+"lo": 1,
+"d": "2026-12-08",
+"h": "07h54",
+"t": "Oeiras recebe R$ 650 mil do Governo Federal para construir moradias",
+"s": "O dinheiro vem do programa Moradia Digna, do Ministério das Cidades, e será liberado pela Caixa conforme a obra avança, com contrapartida da prefeitura.",
+"f": "O Oeirense",
+"u": "https://ooeirense.com.br/infraestrutura/prefeitura-de-oeiras-recebe-repasse-de-r-650-mil-do-governo-federal-para-construcao-de-casas",
+"k": "build",
+"id": 32,
+"p": "n/32-oeiras-recebe-r-650-mil-do-governo-federal-para-construir-moradias.html",
+"pi": "n/32.jpg"
+},
+{
+"c": "Polícia",
+"lo": 0,
+"d": "2026-12-07",
+"h": "15h06",
+"t": "Motociclista suspeito de tráfico é levado à delegacia após abordagem em Francinópolis",
+"s": "A PM encontrou com ele substâncias parecidas com maconha e crack, além de celular e dinheiro, depois de uma queda da moto durante a abordagem na PI-224, na...",
+"f": "Portal Integração",
+"u": "https://portalintegracao.com.br/motociclista-e-detido-com-suspeita-de-trafico-em-francinopolis/",
+"k": "police",
+"id": 26,
+"p": "n/26-motociclista-suspeito-de-trafico-e-levado-a-delegacia-apos-abordagem-e.html",
+"pi": "n/26.jpg"
+},
+{
+"c": "Região",
+"lo": 0,
+"d": "2026-12-07",
+"h": "14h28",
+"t": "Teto de supermercado desaba em São José do Peixe e dono é retirado dos escombros",
+"s": "O comerciante ficou preso após o desabamento, mas foi resgatado sem ferimentos; a causa ainda não foi informada.",
+"f": "Portal Integração",
+"u": "https://portalintegracao.com.br/dono-de-supermercado-e-resgatado-apos-desabamento-em-sao-jose-do-peixe/",
+"k": "build",
+"id": 27,
+"p": "n/27-teto-de-supermercado-desaba-em-sao-jose-do-peixe-e-dono-e-retirado-dos.html",
+"pi": "n/27.jpg"
+},
+{
+"c": "Economia",
+"lo": 1,
+"d": "2026-12-07",
+"h": "14h19",
+"t": "Armazém Paraíba abre em horário especial nesta terça em Oeiras",
+"s": "A loja atende das 8h ao meio-dia de 8 de dezembro para quem quer adiantar as compras de Natal.",
+"f": "Portal Integração",
+"u": "https://portalintegracao.com.br/armazem-paraiba-de-oeiras-funcionara-das-8h-as-12h-nesta-terca/",
+"k": "procon",
+"id": 28,
+"p": "n/28-armazem-paraiba-abre-em-horario-especial-nesta-terca-em-oeiras.html",
+"pi": "n/28.jpg"
+},
+{
+"c": "Região",
+"lo": 0,
+"d": "2026-12-07",
+"h": "13h21",
+"t": "Iluminação de Natal muda o visual da Praça de Eventos de Colônia do Piauí",
+"s": "A cidade vizinha ganhou decoração natalina na praça, que virou ponto de visita das famílias.",
+"f": "Mural da Vila",
+"u": "https://www.muraldavila.com.br/noticias/luzes-natalinas-transformam-praca-de-eventos-de-colonia-do-piaui-em-cenario-de-magia-e-emocao-89257.html",
+"k": "christmas",
+"id": 17,
+"p": "n/17-iluminacao-de-natal-muda-o-visual-da-praca-de-eventos-de-colonia-do-pi.html",
+"pi": "n/17.jpg"
+},
+{
+"c": "Esporte",
+"lo": 1,
+"d": "2026-12-07",
+"h": "11h13",
+"t": "Oeirense Israel Júnior conquista dois ouros e um bronze nos Jogos Escolares Sul-Americanos, no Equador",
+"s": "Atleta de Oeiras volta da competição com três medalhas.",
+"f": "Mural da Vila",
+"u": "https://www.muraldavila.com.br/noticias/oeirense-israel-junior-conquista-dois-ouros-e-um-bronze-nos-jogos-escolares-sul-americanos-no-equador-89256.html",
+"k": "sport",
+"id": 3,
+"p": "n/3-oeirense-israel-junior-conquista-dois-ouros-e-um-bronze-nos-jogos-esco.html",
+"pi": "n/3.jpg"
+},
+{
+"c": "Polícia",
+"lo": 0,
+"d": "2026-12-07",
+"h": "10h45",
+"t": "Suspeito de fraudar concurso da PM do Piauí é preso na rodoviária de Teresina",
+"s": "Segundo a polícia, ele teria feito a prova no lugar de outro candidato; a prisão faz parte da Operação Hexágono e a investigação continua.",
+"f": "Portal Integração",
+"u": "https://portalintegracao.com.br/homem-e-preso-apos-suposta-fraude-no-concurso-da-pm-do-pi/",
+"k": "police",
+"id": 29,
+"p": "n/29-suspeito-de-fraudar-concurso-da-pm-do-piaui-e-preso-na-rodoviaria-de-t.html",
+"pi": "n/29.jpg"
+},
+{
+"c": "Economia",
+"lo": 1,
+"d": "2026-12-07",
+"h": "10h45",
+"t": "Óticas Canoa comemora cinco anos em Oeiras com sorteio de viagem a Canoa Quebrada",
+"s": "A loja marcou o aniversário com um sorteio pelo Instagram no sábado, que deu uma viagem com acompanhante ao litoral do Ceará e uma camisa de time a clientes da...",
+"f": "Portal Integração",
+"u": "https://portalintegracao.com.br/oticas-canoa-celebra-cinco-anos-com-sorteio-de-premios-e-viagem-para-canoa-quebrada/",
+"k": "money",
+"id": 30,
+"p": "n/30-oticas-canoa-comemora-cinco-anos-em-oeiras-com-sorteio-de-viagem-a-can.html",
+"pi": "n/30.jpg"
+},
+{
+"c": "Região",
+"lo": 0,
+"d": "2026-12-07",
+"h": "10h35",
+"t": "Motociclista morre ao bater em árvore caída na PI-379, entre Picos e Aroeiras do Itaim",
+"s": "A árvore teria tombado com a chuva forte de domingo à noite, e o condutor não conseguiu desviar; o Samu chegou ao local, mas ele já estava sem vida.",
+"f": "Portal Integração",
+"u": "https://portalintegracao.com.br/acidente-fatal-e-registrado-entre-picos-e-aroeiras-do-itaim/",
+"k": "road",
+"id": 34,
+"p": "n/34-motociclista-morre-ao-bater-em-arvore-caida-na-pi-379-entre-picos-e-ar.html",
+"pi": "n/34.jpg"
+},
+{
+"c": "Polícia",
+"lo": 1,
+"d": "2026-12-07",
+"h": "09h41",
+"t": "PM encontra mulher ferida e prende homem em Santana do Piauí",
+"s": "Um pedido de socorro feito pelo WhatsApp mobilizou a Polícia Militar de Santana do Piauí durante a noite.",
+"f": "Portal Integração",
+"u": "https://portalintegracao.com.br/pm-encontra-mulher-ferida-e-prende-homem-em-santana-do-piaui/",
+"k": "police",
+"id": 38,
+"p": "n/38-pm-encontra-mulher-ferida-e-prende-homem-em-santana-do-piaui.html",
+"pi": "n/38.jpg"
+},
+{
+"c": "Política",
+"lo": 1,
+"d": "2026-12-07",
+"h": "",
+"t": "MPF denuncia quatro pessoas por fraudes em licitações de informática da Prefeitura de Oeiras",
+"s": "Denúncia da Operação Conectados aponta pregões direcionados entre 2020 e 2022, empresa de fachada e preços acima de 200% do mercado.",
+"f": "O Oeirense",
+"u": "https://ooeirense.com.br/politica/operacao-conectados-avanca-e-mpf-denuncia-quatro-por-fraudes-em-licitacoes-de-oeiras-entre-2020-e-2022-na-gestao-passada",
+"k": "court",
+"id": 1,
+"dest": 1,
+"p": "n/1-mpf-denuncia-quatro-pessoas-por-fraudes-em-licitacoes-de-informatica-d.html",
+"pi": "n/1.jpg"
+},
+{
+"c": "Cidade",
+"lo": 1,
+"d": "2026-12-07",
+"h": "",
+"t": "Paredes da nova creche ao lado do Morro do Leme sobem; obra do PAC vai ampliar vagas",
+"s": "Prefeitura diz que a unidade vai ampliar o atendimento na educação infantil.",
+"f": "Prefeitura de Oeiras",
+"u": "https://oeiras.pi.gov.br/oeiras/portalnoticias/noticia/07-12-2026/prefeitura-de-oeiras-ergue-paredes-da-nova-creche-ao-lado-do-morro-do-leme",
+"k": "build",
+"id": 2,
+"p": "n/2-paredes-da-nova-creche-ao-lado-do-morro-do-leme-sobem-obra-do-pac-vai.html",
+"pi": "n/2.jpg"
+},
+{
+"c": "Esporte",
+"lo": 0,
+"d": "2026-12-06",
+"h": "11h07",
+"t": "Colônia do Piauí encerra mais uma edição do Campeonato Estudantil Maurício Tapeti",
+"s": "Torneio entre estudantes chegou ao fim no município vizinho.",
+"f": "Mural da Vila",
+"u": "https://www.muraldavila.com.br/noticias/campeonato-estudantil-mauricio-tapeti-encerra-mais-uma-edicao-em-colonia-do-piaui-89255.html",
+"k": "sport",
+"id": 18,
+"p": "n/18-colonia-do-piaui-encerra-mais-uma-edicao-do-campeonato-estudantil-maur.html",
+"pi": "n/18.jpg"
+},
+{
+"c": "Educação",
+"lo": 1,
+"d": "2026-12-06",
+"h": "10h53",
+"t": "Alunos de escola municipal conhecem o patrimônio histórico de Oeiras em passeio educativo",
+"s": "Estudantes da Escola Municipal Inácio Vieira de Sá visitaram pontos históricos da cidade.",
+"f": "Mural da Vila",
+"u": "https://www.muraldavila.com.br/noticias/alunos-da-escola-municipal-inacio-vieira-de-sa-conhecem-patrimonio-historico-de-oeiras-durante-passeio-educativo-89254.html",
+"k": "heritage",
+"id": 13,
+"p": "n/13-alunos-de-escola-municipal-conhecem-o-patrimonio-historico-de-oeiras-e.html",
+"pi": "n/13.jpg"
+},
+{
+"c": "Polícia",
+"lo": 1,
+"d": "2026-12-06",
+"h": "10h04",
+"t": "Homem de 70 anos morre após cair de moto em frente à Praça Assis Carvalho",
+"s": "Acidente aconteceu no Centro da cidade.",
+"f": "O Oeirense",
+"u": "https://ooeirense.com.br/cidades/homem-de-70-anos-morre-apos-cair-de-moto-em-frente-a-praca-assis-carvalho-em-oeiras",
+"k": "praca",
+"id": 4,
+"p": "n/4-homem-de-70-anos-morre-apos-cair-de-moto-em-frente-a-praca-assis-carva.html",
+"pi": "n/4.jpg"
+},
+{
+"c": "Cultura",
+"lo": 1,
+"d": "2026-12-06",
+"h": "",
+"t": "SEMEART 2026 leva música, teatro e literatura às escolas municipais",
+"s": "Festival reuniu estudantes da zona urbana e da zona rural.",
+"f": "Prefeitura de Oeiras",
+"u": "https://oeiras.pi.gov.br/oeiras/portalnoticias/noticia/06-12-2026/semeart-2026-leva-musica-teatro-e-literatura-as-escolas-municipais-de-oeiras",
+"k": "stage",
+"id": 5,
+"p": "n/5-semeart-2026-leva-musica-teatro-e-literatura-as-escolas-municipais.html",
+"pi": "n/5.jpg"
+},
+{
+"c": "Economia",
+"lo": 0,
+"d": "2026-12-05",
+"h": "19h37",
+"t": "Piauí tem R$ 5,3 bilhões em projetos de agroindústria previstos, com promessa de 9,4 mil empregos",
+"s": "Levantamento da Investe Piauí lista 31 empreendimentos em 13 municípios, dos quais cerca de R$ 609 milhões já foram aplicados e 841 vagas diretas já estão...",
+"f": "O Oeirense",
+"u": "https://ooeirense.com.br/economia-agro/agroindustria-do-piaui-soma-r-53-bilhoes-em-investimentos-previstos-e-projeta-94-mil-empregos",
+"k": "agro",
+"id": 33,
+"p": "n/33-piaui-tem-r-5-3-bilhoes-em-projetos-de-agroindustria-previstos-com-pro.html",
+"pi": "n/33.jpg"
+},
+{
+"c": "Cultura",
+"lo": 1,
+"d": "2026-12-05",
+"h": "15h50",
+"t": "Colégio Paulo Freire celebra 34 anos com o espetáculo (RE)VIVER na XXIX Mostra Cultural",
+"s": "Escola comemorou o aniversário com apresentação dos alunos.",
+"f": "Mural da Vila",
+"u": "https://www.muraldavila.com.br/noticias/colegio-paulo-freire-celebra-34-anos-de-historia-com-espetaculo-reviver-na-xxix-mostra-cultural-89252.html",
+"k": "stage",
+"id": 14,
+"p": "n/14-colegio-paulo-freire-celebra-34-anos-com-o-espetaculo-re-viver-na-xxix.html",
+"pi": "n/14.jpg"
+},
+{
+"c": "Região",
+"lo": 0,
+"d": "2026-12-05",
+"h": "10h43",
+"t": "Povoado Luís, em São Miguel do Fidalgo, recebe curso de doces, salgados, pães e bolos",
+"s": "Moradores da zona rural tiveram aulas de produção de alimentos para gerar renda.",
+"f": "Mural da Vila",
+"u": "https://www.muraldavila.com.br/noticias/curso-de-producao-de-doces-salgados-paes-e-bolos-leva-qualificacao-profissional-ao-povoado-luis-em-sao-miguel-do-fidalgo-89251.html",
+"k": "school",
+"id": 19,
+"p": "n/19-povoado-luis-em-sao-miguel-do-fidalgo-recebe-curso-de-doces-salgados-p.html",
+"pi": "n/19.jpg"
+},
+{
+"c": "Polícia",
+"lo": 0,
+"d": "2026-12-05",
+"h": "09h58",
+"t": "Suspeito de matar cadela a pauladas é levado à delegacia em Pio IX",
+"s": "Após denúncia, a PM localizou o idoso na zona rural, que admitiu o ato; os policiais também recolheram uma espingarda artesanal e material para munição.",
+"f": "O Oeirense",
+"u": "https://ooeirense.com.br/seguranca/idoso-de-73-anos-confessa-ter-matado-cadela-a-pauladas-na-zona-rural-de-pio-ix",
+"k": "police",
+"id": 23,
+"p": "n/23-suspeito-de-matar-cadela-a-pauladas-e-levado-a-delegacia-em-pio-ix.html",
+"pi": "n/23.jpg"
+},
+{
+"c": "Cidade",
+"lo": 1,
+"d": "2026-12-05",
+"h": "",
+"t": "Açude Municipal Tanque Velho, no Buriti do Rei, recebe melhorias",
+"s": "Secretaria de Obras executa serviços na estrutura do açude.",
+"f": "Prefeitura de Oeiras",
+"u": "https://oeiras.pi.gov.br/oeiras/portalnoticias/noticia/05-12-2026/prefeitura-de-oeiras-executa-melhorias-no-acude-municipal-tanque-velho",
+"k": "water",
+"id": 6,
+"p": "n/6-acude-municipal-tanque-velho-no-buriti-do-rei-recebe-melhorias.html",
+"pi": "n/6.jpg"
+},
+{
+"c": "Região",
+"lo": 0,
+"d": "2026-12-05",
+"h": "",
+"t": "Temporal com granizo e rajadas de até 77 km/h causa estragos em Picos",
+"s": "Chuva forte atingiu a cidade vizinha.",
+"f": "O Oeirense",
+"u": "https://ooeirense.com.br/cidades/temporal-com-granizo-e-rajadas-de-ate-77-kmh-causa-estragos-em-picos",
+"k": "storm",
+"id": 9,
+"p": "n/9-temporal-com-granizo-e-rajadas-de-ate-77-km-h-causa-estragos-em-picos.html",
+"pi": "n/9.jpg"
+},
+{
+"c": "Economia",
+"lo": 0,
+"d": "2026-12-05",
+"h": "",
+"t": "Agroindústria do Piauí prevê R$ 5,3 bilhões em investimentos e 9,4 mil empregos",
+"s": "Levantamento soma projetos previstos no estado.",
+"f": "O Oeirense",
+"u": "https://ooeirense.com.br/economia-agro/agroindustria-do-piaui-soma-r-53-bilhoes-em-investimentos-previstos-e-projeta-94-mil-empregos",
+"k": "agro",
+"id": 10,
+"p": "n/10-agroindustria-do-piaui-preve-r-5-3-bilhoes-em-investimentos-e-9-4-mil.html",
+"pi": "n/10.jpg"
+},
+{
+"c": "Cultura",
+"lo": 1,
+"d": "2026-12-04",
+"h": "18h31",
+"t": "Prefeitura de Oeiras paga premiações e bolsas de formação da PNAB",
+"s": "Pagamentos fazem parte da Política Nacional Aldir Blanc de fomento à cultura.",
+"f": "Mural da Vila",
+"u": "https://www.muraldavila.com.br/noticias/prefeitura-de-oeiras-realiza-pagamento-de-premiacoes-e-bolsas-de-formacao-da-pnab-89250.html",
+"k": "heritage",
+"id": 15,
+"p": "n/15-prefeitura-de-oeiras-paga-premiacoes-e-bolsas-de-formacao-da-pnab.html",
+"pi": "n/15.jpg"
+},
+{
+"c": "Saúde",
+"lo": 1,
+"d": "2026-12-04",
+"h": "15h11",
+"t": "Labem divulga programação de atendimentos para dezembro com consultas especializadas, exames e procedimentos em Oeiras",
+"s": "Laboratório reúne profissionais de diferentes áreas da saúde, com atendimentos em datas específicas e serviços regulares",
+"f": "Mural da Vila",
+"u": "https://www.muraldavila.com.br/noticias/labem-divulga-programacao-de-atendimentos-para-dezembro-com-consultas-especializadas-exames-e-procedimentos-em-oeiras-89248.html",
+"k": "health",
+"id": 43,
+"p": "n/43-labem-divulga-programacao-de-atendimentos-para-dezembro-com-consultas.html",
+"pi": "n/43.jpg"
+},
+{
+"c": "Educação",
+"lo": 0,
+"d": "2026-12-03",
+"h": "17h14",
+"t": "Estudantes do CETI Rocha Neto participam de intercâmbio científico no Rio de Janeiro pelo programa Do Piauí Para o Mundo",
+"s": "Projeto BIOINOVA PIAUÍ levou alunos a uma semana de aprendizado, experiências acadêmicas e culturais no IMPA Tech",
+"f": "Mural da Vila",
+"u": "https://www.muraldavila.com.br/noticias/estudantes-do-ceti-rocha-neto-participam-de-intercambio-cientifico-no-rio-de-janeiro-pelo-programa-do-piaui-para-o-mundo-89246.html",
+"k": "school",
+"id": 42,
+"p": "n/42-estudantes-do-ceti-rocha-neto-participam-de-intercambio-cientifico-no.html",
+"pi": "n/42.jpg"
+},
+{
+"c": "Cidade",
+"lo": 1,
+"d": "2026-12-03",
+"h": "14h23",
+"t": "Regularização fundiária avança em Oeiras e contempla imóveis de 12 bairros",
+"s": "Comissão Municipal aprova continuidade dos processos de regularização, que seguem para novas etapas administrativas e jurídicas.",
+"f": "Mural da Vila",
+"u": "https://www.muraldavila.com.br/noticias/regularizacao-fundiaria-avanca-em-oeiras-e-contempla-imoveis-de-12-bairros-89245.html",
+"k": "build",
+"id": 45,
+"p": "n/45-regularizacao-fundiaria-avanca-em-oeiras-e-contempla-imoveis-de-12-bai.html",
+"pi": "n/45.jpg"
+},
+{
+"c": "Educação",
+"lo": 1,
+"d": "2026-12-01",
+"h": "05h56",
+"t": "Alunos do CETI Desembargador Pedro Sá representam Oeiras em intercâmbio no Rio de Janeiro",
+"s": "Acompanhados pela professora Francisca Moura, cinco estudantes participam do programa Do Piauí para o Mundo 2026",
+"f": "Mural da Vila",
+"u": "https://www.muraldavila.com.br/noticias/alunos-do-ceti-desembargador-pedro-sa-representam-oeiras-em-intercambio-no-rio-de-janeiro-89230.html",
+"k": "school",
+"id": 44,
+"p": "n/44-alunos-do-ceti-desembargador-pedro-sa-representam-oeiras-em-intercambi.html",
+"pi": "n/44.jpg"
+}
+],
+"agenda": [
+[
+"08",
+"dez",
+"Feriado municipal",
+"Imaculada Conceição"
+],
+[
+"25",
+"dez",
+"Festividades de Natal",
+"Show gospel de Davi Sacer, horário a confirmar"
+],
+[
+"26",
+"dez",
+"Aniversário de Oeiras",
+"Feriado municipal. Inauguração do Centro Comercial Antônio Carlos Valentim e shows de Toca do Vale e Iguinho e Lulinha"
+]
+],
+"tempo": {
+"fonte": "Open-Meteo",
+"u": "https://open-meteo.com/",
+"dias": [
+[
+"2026-12-08",
+27,
+38,
+"Sol e pancadas de chuva",
+53
+],
+[
+"2026-12-09",
+26,
+37,
+"Garoa",
+27
+],
+[
+"2026-12-10",
+26,
+38,
+"Garoa",
+33
+],
+[
+"2026-12-11",
+23,
+37,
+"Chuva fraca",
+33
+],
+[
+"2026-12-12",
+25,
+36,
+"Garoa",
+43
+]
+]
+},
+"onibus": {
+"nota": "Empresa Líder, cerca de 5h30 de viagem. Horários vistos em sites de venda de passagem; confirme na rodoviária.",
+"ida": [
+"07h00",
+"13h00",
+"23h40"
+],
+"volta": [
+"14h30",
+"19h30"
+]
+},
+"farmacias": [
+[
+"Drogaria Sousa",
+"Rua Miguel Oliveira",
+"(89) 3462-2291"
+],
+[
+"Drogaria Cavalcante",
+"Praça Rocha Neto, 428, Centro",
+""
+],
+[
+"Farmácia Santana",
+"Praça Mafrense, 241, Centro",
+""
+],
+[
+"Farmácia Especializada do Estado (8ª Regional de Saúde)",
+"Av. Totonio Freitas, s/n, Centro",
+"(89) 3462-1436"
+]
+],
+"concursos": {
+"texto": "Nenhum edital com inscrições abertas para Oeiras foi confirmado nesta edição.",
+"links": [
+[
+"Concursos em Oeiras no PCI Concursos",
+"https://www.pciconcursos.com.br/concursos/pi/oeiras"
+],
+[
+"Concursos abertos no Piauí no Atlas Público",
+"https://atlaspublico.com.br/concursos/pi"
+]
+]
+},
+"falecimentos": [
+[
+"Francisco Gomes Barbosa, o Chapolin",
+"75 anos. Oeirense, faleceu em Santa Catarina.",
+"2026-12-02",
+"https://www.muraldavila.com.br/noticias/oeirense-francisco-gomes-barbosa-conhecido-como-chapolin-morre-aos-75-anos-em-santa-catarina-89236.html"
+],
+[
+"Paulo Roberto Rocha e Reis, o Paulim de Natércia",
+"70 anos. Faleceu em Oeiras.",
+"2026-11-27",
+"https://www.muraldavila.com.br/noticias/morre-aos-70-anos-paulo-roberto-rocha-e-reis-conhecido-como-paulim-de-natercia-em-oeiras-89212.html"
+]
+],
+"mural": [],
+"fontes": [
+[
+"O Oeirense",
+"https://ooeirense.com.br/"
+],
+[
+"Mural da Vila",
+"https://www.muraldavila.com.br/"
+],
+[
+"Prefeitura de Oeiras",
+"https://oeiras.pi.gov.br/oeiras/portalnoticias/noticias"
+],
+[
+"Portal Integração",
+"https://portalintegracao.com.br/"
+],
+[
+"Climatempo",
+"https://www.climatempo.com.br/previsao-do-tempo/15-dias/cidade/2669/oeiras-pi"
+],
+[
+"Festas do Nordeste",
+"https://festasdonordeste.com.br/cidades/oeiras-pi/"
+]
+],
+"voz": "202612081623",
+"voz_t": "7f1b69688e",
+"urgente": [
+{
+"t": "Mãe se inspira em sorriso do filho bebê para superar prejuízos após enchentes em Piracicaba: 'Erguer a cabeça e lutar'",
+"s": "Solidariedade: doações ajudam famílias afetadas pelas enchentes em Piracicaba A autônoma Geovana Gonçalves perdeu tudo e teve a sua casa destruída durante as...",
+"u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/08/mae-se-inspira-sorriso-filho-bebe-superar-prejuizos-enchentes-piracicaba.ghtml",
+"f": "g1",
+"dt": "2026-12-08T21:52:00-03:00"
+},
+{
+"t": "Presidente da Microsoft alerta que IA está saindo do controle e cobra medidas urgentes",
+"s": "Presidente da Microsoft alerta que IA está saindo do controle e cobra medidas urgentes O presidente da Microsoft cobrou medidas urgentes e cooperação...",
+"u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/08/presidente-da-microsoft-alerta-que-ia-esta-saindo-do-controle-e-cobra-medidas-urgentes.ghtml",
+"f": "g1",
+"dt": "2026-12-08T21:43:00-03:00"
+},
+{
+"t": "Arquiteta atingida por desabamento no Cosme Velho fala sobre recuperação da filha de 2 anos e cobra responsabilização",
+"s": "Arquiteta atingida por desabamento no Cosme Velho celebra recuperação da filha de 2 anos e cobra responsabilização Quase três meses depois de ser atingida por...",
+"u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/08/atingida-por-desabamento-no-cosme-velho-recuperacao.ghtml",
+"f": "g1",
+"dt": "2026-12-08T19:42:00-03:00"
+},
+{
+"t": "Rios Piracicaba e Capivari: como inundações com mais de 1 mil pessoas afetadas ligam alerta para barragens no estado",
+"s": "'Prioridade do Estado é atender as pessoas', diz Tarcísio em visita à região de Piracicaba As inundações causadas pelas cheias dos rios Piracicaba e Capivari,...",
+"u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/08/rios-piracicaba-e-capivari-como-inundacoes-com-mais-de-1-mil-pessoas-afetadas-ligam-alerta-para-barragens-no-estado.ghtml",
+"f": "g1",
+"dt": "2026-12-08T19:16:00-03:00"
+},
+{
+"t": "Chuva forte provoca alagamentos, queda de árvores e desabamento em Ipuiúna, MG",
+"s": "Chuva forte provoca alagamentos, queda de árvores e desabamento em Ipuiúna (MG) Uma forte chuva atingiu Ipuiúna (MG) na tarde desta terça-feira (8) e voltou a...",
+"u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/08/chuva-forte-provoca-alagamentos-queda-de-arvores-e-desabamento-em-ipuiuna-mg.ghtml",
+"f": "g1",
+"dt": "2026-12-08T18:44:00-03:00"
+},
+{
+"t": "Turcos são resgatados após explosão em mina deixar 60 pessoas presas",
+"s": "Um dos mineiros faleceu posteriormente no hospital; imagens mostram trabalhadores saindo do local com as roupas cobertas de fuligem, sendo que alguns pareciam...",
+"u": "https://www.cnnbrasil.com.br/internacional/turcos-sao-resgatados-apos-explosao-em-mina-deixar-60-pessoas-presas/",
+"f": "CNN Brasil",
+"dt": "2026-12-08T18:38:00-03:00"
+},
+{
+"t": "Deslizamento deixa 34 desalojados e interdita rodovia em Barra Mansa",
+"s": "Deslizamento deixa 34 desalojados e interdita rodovia em Barra Mansa FOTO Drone: Leandro Araújo Um deslizamento de terra deixou 34 pessoas desalojadas em Barra...",
+"u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/08/deslizamento-deixa-34-desalojados-e-interdita-rodovia-em-barra-mansa.ghtml",
+"f": "g1",
+"dt": "2026-12-08T17:50:00-03:00"
+},
+{
+"t": "Única sobrevivente de acidente com 4 mortes em PE dá primeiros passos após cirurgias; VÍDEO",
+"s": "Única sobrevivente de acidente com 4 mortes em PE dá primeiros passos após cirurgias A única sobrevivente do acidente que deixou quatro mortos em Ipojuca, no...",
+"u": "https://g1.globo.com/al/alagoas/noticia/2026/12/08/unica-sobrevivente-de-acidente-com-4-mortes-em-pe-da-primeiros-passos-apos-cirurgias-video.ghtml",
+"f": "g1",
+"dt": "2026-12-08T16:52:00-03:00"
+}
+]
+}
+</script>
+<!-- DADOS:FIM -->
+<script>
+{
+const WHATS="5589994097086"; /* WhatsApp da redação: só números com 55 e DDD, ex.: 5589999999999 */
+const SITE="https://noticiariooeirense.github.io/";
+const INL=(()=>{try{return JSON.parse(document.getElementById("dados").textContent)||{}}catch(e){return {}}})();
+let DIP=null;addEventListener("beforeinstallprompt",e=>{e.preventDefault();DIP=e});
+const stamp=d=>{const t=new Date(d&&d.atualizado||0).getTime();return isNaN(t)?0:t};
+/* no GitHub o site lê dados.json, que a atualização automática renova; aqui no Claude usa os dados da própria página */
+const boot=D=>{if(boot.ok)return;boot.ok=true;start(D)};
+function start(D){
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+const okU=u=>/^https:\/\//i.test(String(u||""));
+const href=u=>okU(u)?esc(u):"#";
+const pgU=n=>n&&n.p?SITE+n.p:(okU(n&&n.u)?n.u:SITE);const hrefN=n=>esc(pgU(n));
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const INFRAME=(()=>{try{return window.self!==window.top}catch(e){return true}})();
+const norm=s=>String(s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+const slug=s=>norm(s).replace(/[^a-z0-9]+/g,"-");
+const OFF=108e5;
+const fz=()=>new Date(Date.now()-OFF);
+const todayN=()=>Math.floor((Date.now()-OFF)/864e5);
+const dayN=s=>{const p=String(s||"").split("-").map(Number);return p.length===3&&p.every(x=>!isNaN(x))?Math.floor(Date.UTC(p[0],p[1]-1,p[2])/864e5):NaN};
+const dd=n=>todayN()-dayN(n.d);
+const tmin=h=>{const m=/(\d{1,2})h(\d{2})?/.exec(String(h||""));return m?(+m[1])*60+(+(m[2]||0)):-1};
+const ddmm=s=>{const p=String(s||"").split("-");return p.length===3?`${p[2]}/${p[1]}`:""};
+const ago=n=>{const x=dd(n);if(isNaN(x))return"";return x<=0?(n.h?`Hoje, ${n.h}`:"Hoje"):x===1?(n.h?`Ontem, ${n.h}`:"Ontem"):x<7?`Há ${x} dias`:ddmm(n.d)};
+const sAgo=n=>{const x=dd(n);return x<=0?(n.h||"Hoje"):x===1?"Ontem":ddmm(n.d)};
+const byNew=(a,b)=>String(b.d).localeCompare(String(a.d))||tmin(b.h)-tmin(a.h)||(+a.id||0)-(+b.id||0);
+const N=(Array.isArray(D.noticias)?D.noticias:[]).filter(n=>n&&n.t&&n.d).sort(byNew);
+const U=(Array.isArray(D.urgente)?D.urgente:[]).filter(u=>u&&u.t&&okU(u.u)&&Date.now()-Date.parse(u.dt)<864e5);
+N.forEach((n,i)=>{if(n.id==null)n.id="x"+i});
+const AG=(Array.isArray(D.agenda)?D.agenda:[]).filter(a=>Array.isArray(a)&&a.length>=3);
+const MES=["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"];
+const MESL=["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
+const CAT={"Cidade":"#e8541c","Política":"#2563eb","Polícia":"#d7261e","Saúde":"#0d9488","Educação":"#16a34a","Cultura":"#9333ea","Esporte":"#db2777","Economia":"#b7791f","Região":"#0284c7"};
+const cc=c=>CAT[c]||"#e8541c";
+const SECS=["Tudo",...Object.keys(CAT)];
+
+const ic=p=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
+const IC={
+menu:ic('<path d="M4 7h16M4 12h16M4 17h10"/>'),
+search:ic('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>'),
+close:ic('<path d="M6 6l12 12M18 6 6 18"/>'),
+share:ic('<path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/>'),
+chat:ic('<path d="M4 20l1.4-4.2A8 8 0 1 1 8.6 19z"/>'),
+phone:ic('<path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 6 6L15 14l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/>'),
+bus:ic('<rect x="4" y="3" width="16" height="14" rx="3"/><path d="M4 11h16M8 21v-4M16 21v-4"/>'),
+cal:ic('<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/>'),
+party:ic('<path d="M4 20 9 6l9 9z"/><path d="M14 4c1 1 1 2 0 3M19 9c1-1 2-1 3 0M17 3v.01M21 6v.01"/>'),
+play:ic('<circle cx="12" cy="12" r="9"/><path d="m10 8 6 4-6 4z" fill="currentColor"/>'),
+spk:ic('<path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/>'),
+spark:ic('<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/>'),
+left:ic('<path d="m15 18-6-6 6-6"/>'),
+right:ic('<path d="m9 18 6-6-6-6"/>'),
+up:ic('<path d="M12 19V5M5 12l7-7 7 7"/>'),
+cross:ic('<path d="M10 3h4v7h7v4h-7v7h-4v-7H3v-4h7z"/>'),
+brief:ic('<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/>'),
+candle:ic('<path d="M12 3c1.5 2 2 3 2 4a2 2 0 0 1-4 0c0-1 .5-2 2-4z"/><rect x="9" y="11" width="6" height="10" rx="1"/>'),
+sun:ic('<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"/>'),
+eye:ic('<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>'),
+check:ic('<path d="M20 6 9 17l-5-5"/>'),
+edit:ic('<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/>'),
+home:ic('<path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>'),
+copy:ic('<rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/>'),
+clock:ic('<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>'),
+ext:ic('<path d="M14 4h6v6M20 4l-9 9"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/>'),
+plus:ic('<rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8v8M8 12h8"/>')
+};
+const LOGO=`<svg class="lg" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="lgA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a7be0"/><stop offset=".5" stop-color="#1747a6"/><stop offset="1" stop-color="#0a2463"/></linearGradient><linearGradient id="lgG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6c8"/><stop offset=".4" stop-color="#ffd54a"/><stop offset=".6" stop-color="#e0a800"/><stop offset="1" stop-color="#ffcf3a"/></linearGradient><linearGradient id="lgB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity=".04"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#lgA)"/><text x="32" y="43" text-anchor="middle" font-family="Verdana,DejaVu Sans,sans-serif" font-weight="bold" font-size="30" letter-spacing="-2" fill="url(#lgG)" stroke="#6b4a00" stroke-width=".8">NO</text><path d="M0 0H64V26Q32 36 0 26Z" fill="url(#lgB)" opacity=".55"/></svg>`;
+$$(".lgw").forEach(e=>e.outerHTML=LOGO);
+$$("[data-icn]").forEach(e=>{if(IC[e.dataset.icn])e.insertAdjacentHTML("afterbegin",IC[e.dataset.icn])});
+$$("[data-ic]").forEach(e=>{if(IC[e.dataset.ic])e.innerHTML=IC[e.dataset.ic]});
+$("#bMenu").innerHTML=IC.menu;$("#bSearch").innerHTML=IC.search;
+$$(".cb").forEach(b=>b.innerHTML=b.dataset.dir==="1"?IC.right:IC.left);
+
+/* ilustrações */
+const SKY='<linearGradient id="s$" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="A"/><stop offset="1" stop-color="B"/></linearGradient>';
+const bg=(i,a,b)=>`<defs>${SKY.replace("$",i).replace("A",a).replace("B",b)}</defs><rect width="320" height="180" fill="url(#s${i})"/>`;
+const sun=(x,y,r,c)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c||"#ffcf3f"}"/>`;
+const hills=(c1,c2)=>`<path d="M0 130 Q60 92 120 118 T240 108 T320 112 V180 H0Z" fill="${c1}"/><path d="M0 150 Q80 128 160 146 T320 138 V180 H0Z" fill="${c2}"/>`;
+const ART={
+court:i=>bg(i,"#bfe3f7","#eef8fe")+`<rect x="70" y="64" width="180" height="96" fill="#e9eef6"/><path d="M58 66 L160 24 L262 66Z" fill="#f6f8fb"/><rect x="58" y="62" width="204" height="8" fill="#c9d3e2"/>${[86,118,150,182,214].map(x=>`<rect x="${x}" y="74" width="16" height="78" fill="#cfd8e6"/><rect x="${x}" y="74" width="5" height="78" fill="#fff"/>`).join("")}<rect x="62" y="152" width="196" height="10" fill="#b9c5d8"/><rect x="0" y="162" width="320" height="18" fill="#cfd8e6"/><g transform="translate(232 104) rotate(-8)"><rect width="62" height="76" rx="3" fill="#fff"/><rect x="8" y="12" width="44" height="4" fill="#9aa6b6"/><rect x="8" y="22" width="38" height="4" fill="#9aa6b6"/><rect x="8" y="32" width="44" height="4" fill="#9aa6b6"/><circle cx="42" cy="56" r="12" fill="none" stroke="#d7261e" stroke-width="4"/></g>`,
+build:i=>bg(i,"#7cc0ea","#cfe9f7")+sun(270,40,18)+`<path d="M0 120 Q50 50 110 70 Q150 82 170 120Z" fill="#8a6b47"/><path d="M0 120 Q50 62 104 78 Q140 90 160 120Z" fill="#a88456"/>${hills("#c9a76b","#b48a52")}<g fill="#c4572e">${[0,1,2,3,4].map(r=>[0,1,2,3,4,5,6].map(c=>`<rect x="${150+c*16+(r%2)*8}" y="${134-r*11}" width="14" height="9"/>`).join("")).join("")}</g><rect x="248" y="30" width="6" height="120" fill="#f2a900"/><rect x="186" y="30" width="96" height="6" fill="#f2a900"/><path d="M200 36 V66" stroke="#333" stroke-width="2"/><rect x="194" y="66" width="14" height="10" fill="#555"/>`,
+praca:i=>bg(i,"#f6b26b","#fde3b8")+sun(250,70,24,"#fff3c4")+`<rect x="0" y="128" width="320" height="52" fill="#4a4f57"/><rect x="0" y="122" width="320" height="8" fill="#c9c9c9"/>${[20,70,120].map(x=>`<rect x="${x+16}" y="92" width="6" height="32" fill="#5b3b22"/><circle cx="${x+19}" cy="80" r="26" fill="#2f7d4a"/><circle cx="${x+12}" cy="74" r="12" fill="#3f9b5d"/>`).join("")}<rect x="218" y="60" width="4" height="64" fill="#26303e"/><rect x="210" y="56" width="20" height="6" rx="3" fill="#26303e"/>${[0,1,2,3,4,5].map(k=>`<rect x="${12+k*56}" y="152" width="30" height="4" fill="#f1f1f1"/>`).join("")}<path d="M280 128 l10 -28 l10 28Z" fill="#ff7a1a"/><rect x="284" y="112" width="12" height="4" fill="#fff"/>`,
+stage:i=>bg(i,"#1a1033","#3b1f5e")+`<path d="M0 0 H70 Q60 90 40 180 H0Z" fill="#b3142a"/><path d="M320 0 H250 Q260 90 280 180 H320Z" fill="#b3142a"/><rect x="0" y="0" width="320" height="18" fill="#8d0f20"/><path d="M110 18 L80 140 H140Z" fill="#fff3c4" opacity=".18"/><path d="M210 18 L180 140 H240Z" fill="#fff3c4" opacity=".18"/><rect x="40" y="140" width="240" height="40" fill="#6b4226"/><rect x="40" y="140" width="240" height="5" fill="#8b5a36"/><g fill="#ffcf3f"><circle cx="150" cy="78" r="7"/><rect x="155" y="44" width="3" height="34"/><circle cx="182" cy="66" r="7"/><rect x="187" y="36" width="3" height="30"/><rect x="155" y="36" width="35" height="6"/></g><g fill="#2a1a40"><circle cx="110" cy="112" r="9"/><rect x="102" y="120" width="16" height="22" rx="4"/><circle cx="214" cy="110" r="9"/><rect x="206" y="118" width="16" height="24" rx="4"/></g>`,
+water:i=>bg(i,"#8fd0f0","#e2f4fb")+sun(60,40,16)+`<path d="M0 96 Q80 70 160 92 T320 86 V120 H0Z" fill="#6aa06a"/><rect x="0" y="112" width="320" height="68" fill="#2c7fb8"/>${[0,1,2,3].map(r=>`<path d="M${r*20} ${126+r*12} q20 -6 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0" fill="none" stroke="#8fd0f0" stroke-width="2" opacity=".7"/>`).join("")}<path d="M210 104 H320 V180 H236Z" fill="#b9a27c"/><path d="M210 104 H320 V112 H214Z" fill="#d6c19a"/><rect x="250" y="80" width="8" height="26" fill="#f2a900"/><rect x="242" y="76" width="24" height="6" fill="#f2a900"/>`,
+procon:i=>bg(i,"#fff3ea","#ffe3cf")+`<rect x="0" y="150" width="320" height="30" fill="#f6c9a8"/><g stroke="#e8541c" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M40 60 H64 L84 126 H150 L166 76 H72"/></g><g fill="#e8541c"><circle cx="92" cy="142" r="8"/><circle cx="140" cy="142" r="8"/></g><g fill="#fff"><rect x="90" y="84" width="20" height="30" rx="3"/><rect x="114" y="92" width="18" height="22" rx="3" fill="#d7261e"/><rect x="136" y="88" width="14" height="26" rx="3" fill="#8fb6ea"/></g><g stroke="#5b6472" stroke-width="4" fill="none"><path d="M240 40 V140"/><path d="M200 60 H280"/><path d="M200 60 l-16 36 h32Z"/><path d="M280 60 l-16 36 h32Z"/></g><rect x="220" y="138" width="40" height="8" rx="2" fill="#5b6472"/>`,
+poem:i=>bg(i,"#fbe8c8","#f6d39a")+`<path d="M60 60 Q110 46 160 62 V150 Q110 136 60 150Z" fill="#fff"/><path d="M160 62 Q210 46 260 60 V150 Q210 136 160 150Z" fill="#f4f4f4"/><path d="M160 62 V150" stroke="#c9b48a" stroke-width="2"/>${[0,1,2,3,4].map(r=>`<rect x="76" y="${76+r*13}" width="${64-r%2*12}" height="3" fill="#b9b2a4"/><rect x="176" y="${76+r*13}" width="${58-r%3*10}" height="3" fill="#b9b2a4"/>`).join("")}<path d="M236 20 L248 66 L236 58 L224 66Z" fill="#d7261e"/><path d="M252 20 L264 66 L252 58 L240 66Z" fill="#0d2b52"/><circle cx="244" cy="76" r="20" fill="#c98a1a"/><circle cx="244" cy="76" r="14" fill="#e3a63b"/><text x="244" y="82" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="16" fill="#fff">3</text>`,
+storm:i=>bg(i,"#2b323d","#56606e")+`<g fill="#1c2129"><ellipse cx="90" cy="46" rx="70" ry="26"/><ellipse cx="160" cy="36" rx="60" ry="28"/><ellipse cx="240" cy="48" rx="80" ry="26"/></g><path class="bolt" d="M170 60 L150 100 H168 L152 140 L196 88 H176 L192 60Z" fill="#ffe066"/>${Array.from({length:40},(_,k)=>`<circle cx="${(k*53)%320}" cy="${70+(k*29)%70}" r="2.4" fill="#e8f1ff" opacity=".85"/>`).join("")}<g><path d="M0 140 L30 120 L60 140Z" fill="#7a3b2a"/><rect x="6" y="140" width="48" height="40" fill="#c9b79c"/><path d="M220 136 L260 110 L300 136Z" fill="#7a3b2a"/><rect x="228" y="136" width="64" height="44" fill="#d8c6a8"/><rect x="80" y="150" width="120" height="30" fill="#3a4250"/></g>`,
+agro:i=>bg(i,"#8fd0f0","#e8f6fc")+sun(60,40,18)+`<rect x="0" y="104" width="320" height="76" fill="#8cb33a"/>${[0,1,2,3,4,5].map(r=>`<path d="M${-40+r*10} ${180} L${120+r*28} 104" stroke="#6d9128" stroke-width="5"/>`).join("")}<rect x="200" y="62" width="90" height="56" fill="#e9eef6"/><path d="M200 62 l22 -14 v14 l22 -14 v14 l22 -14 v14 l24 -14 v14Z" fill="#c9d3e2"/><rect x="270" y="24" width="12" height="40" fill="#9aa6b6"/><circle cx="282" cy="18" r="8" fill="#fff" opacity=".7"/><rect x="214" y="78" width="14" height="14" fill="#2f6db3"/><rect x="238" y="78" width="14" height="14" fill="#2f6db3"/><rect x="262" y="96" width="16" height="22" fill="#5b6472"/><g fill="#f2a900"><rect x="140" y="88" width="10" height="20"/><rect x="156" y="82" width="10" height="26"/><rect x="172" y="92" width="10" height="16"/></g>`,
+energy:i=>bg(i,"#7cc0ea","#d9f0fb")+sun(64,38,18)+hills("#b48a52","#9c7440")+`<g transform="translate(250 30)"><rect x="-2" y="0" width="4" height="96" fill="#f4f6f9"/><g fill="#fff"><path d="M0 0 L-6 -32 L6 -32Z"/><path d="M0 0 L30 12 L24 22Z"/><path d="M0 0 L-28 18 L-22 26Z"/></g></g>${[0,1,2].map(k=>`<rect x="${40+k*62}" y="104" width="54" height="40" rx="3" fill="#e9eef6"/><rect x="${40+k*62}" y="104" width="54" height="8" fill="#2f6db3"/><rect x="${58+k*62}" y="120" width="18" height="12" rx="2" fill="#3fb36b"/><rect x="${76+k*62}" y="124" width="3" height="4" fill="#3fb36b"/>`).join("")}`,
+sport:i=>bg(i,"#e0f2fe","#bae6fd")+`<rect x="0" y="150" width="320" height="30" fill="#f2a900" opacity=".35"/><rect x="130" y="96" width="60" height="64" fill="#e8541c"/><rect x="70" y="116" width="60" height="44" fill="#94a3b8"/><rect x="190" y="126" width="60" height="34" fill="#b7791f"/><text x="160" y="140" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="26" fill="#fff">1</text><text x="100" y="146" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="22" fill="#fff">2</text><text x="220" y="150" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="20" fill="#fff">3</text>${[[136,"#d7261e"],[160,"#2563eb"],[184,"#d7261e"]].map(([x,c],k)=>`<path d="M${x-8} 22 L${x} 50 L${x+8} 22Z" fill="${c}"/><circle cx="${x}" cy="${60+k%2*4}" r="13" fill="${k==2?"#cd7f32":"#f2c230"}" stroke="#fff" stroke-width="2"/>`).join("")}`,
+heritage:i=>bg(i,"#fde7d3","#fbd0ae")+sun(262,40,18,"#ffcf3f")+`<rect x="0" y="152" width="320" height="28" fill="#e0b48c"/><g fill="#fff7ef" stroke="#e8b48c"><rect x="10" y="108" width="70" height="44"/><rect x="240" y="112" width="74" height="40"/></g><g fill="#e8541c" opacity=".8"><path d="M6 110 L45 92 L84 110Z"/><path d="M236 114 L277 96 L318 114Z"/></g><g fill="#f39a5e"><rect x="22" y="120" width="12" height="18"/><rect x="56" y="120" width="12" height="18"/><rect x="254" y="124" width="12" height="18"/><rect x="288" y="124" width="12" height="18"/></g><g fill="#fffaf5" stroke="#e8b48c"><rect x="112" y="70" width="28" height="82"/><rect x="180" y="70" width="28" height="82"/><rect x="140" y="88" width="40" height="64"/></g><g fill="#e8541c"><path d="M112 70 L126 46 L140 70Z"/><path d="M180 70 L194 46 L208 70Z"/><path d="M140 88 L160 72 L180 88Z"/></g><path d="M152 152 v-20 a8 8 0 0 1 16 0 v20Z" fill="#b45309"/>`,
+school:i=>bg(i,"#eaf7ef","#cdeed9")+sun(270,40,16,"#ffcf3f")+`<rect x="0" y="150" width="320" height="30" fill="#9bd3ae"/>${[["#d7261e",70],["#ffcf3f",84],["#3fb36b",98],["#8fb6ea",112]].map(([c,y])=>`<rect x="60" y="${y+38}" width="${150-y/3}" height="14" rx="2" fill="${c}"/>`).join("")}<path d="M110 60 L180 34 L250 60 L180 86Z" fill="#1f2937"/><path d="M142 72 V100 Q180 116 218 100 V72 L180 86Z" fill="#1f2937"/><path d="M240 64 V96" stroke="#ffcf3f" stroke-width="3"/><circle cx="240" cy="100" r="5" fill="#ffcf3f"/>`,
+police:i=>bg(i,"#cfe6f7","#eef7fd")+`<rect y="132" width="320" height="48" fill="#5b6270"/><rect y="128" width="320" height="6" fill="#c9ced6"/>${[0,1,2,3,4].map(k=>`<rect x="${10+k*66}" y="154" width="34" height="4" fill="#f4f4f4"/>`).join("")}<g transform="translate(60 62)"><circle class="tw" cx="100" cy="18" r="22" fill="#2563eb" opacity=".18"/><path d="M10 62 Q12 40 40 38 L70 22 H130 L160 38 Q186 40 188 62 Z" fill="#fff" stroke="#d7dbe2" stroke-width="2"/><rect x="10" y="50" width="178" height="12" fill="#1d4ed8"/><path d="M78 26 H124 L146 38 H64 Z" fill="#9cc7ea"/><rect x="88" y="12" width="14" height="8" rx="2" fill="#d7261e"/><rect x="102" y="12" width="14" height="8" rx="2" fill="#2563eb"/><circle cx="50" cy="64" r="14" fill="#1f2937"/><circle cx="50" cy="64" r="6" fill="#9ca3af"/><circle cx="150" cy="64" r="14" fill="#1f2937"/><circle cx="150" cy="64" r="6" fill="#9ca3af"/></g>`,
+health:i=>bg(i,"#e6f6f0","#c9eee0")+sun(276,36,14)+`<rect y="150" width="320" height="30" fill="#a7dcc4"/><rect x="70" y="62" width="180" height="92" rx="4" fill="#fff"/><rect x="70" y="62" width="180" height="12" fill="#e2ece8"/>${[0,1,2].map(r=>[0,1,2,3,4].map(c=>`<rect x="${84+c*32}" y="${84+r*20}" width="18" height="11" rx="2" fill="#bfe1f2"/>`).join("")).join("")}<rect x="138" y="128" width="44" height="26" fill="#9fd3bd"/><g transform="translate(160 38)"><circle r="22" fill="#fff" stroke="#d7261e" stroke-width="3"/><rect x="-5" y="-14" width="10" height="28" fill="#d7261e"/><rect x="-14" y="-5" width="28" height="10" fill="#d7261e"/></g>`,
+christmas:i=>bg(i,"#fff1ec","#ffd9cc")+`<path d="M0 30 Q80 60 160 30 T320 30" fill="none" stroke="#7a4b2a" stroke-width="2"/>${[...Array(9)].map((_,k)=>`<circle class="tw" cx="${18+k*36}" cy="${k%2?44:36}" r="5" fill="${["#ffc531","#d7261e","#16a34a","#2563eb"][k%4]}" style="animation-delay:${(k%4)*.4}s"/>`).join("")}<rect y="150" width="320" height="30" fill="#f6c4b4"/><path d="M160 46 L206 150 H114 Z" fill="#15803d"/><path d="M160 46 L196 112 H124 Z" fill="#16a34a"/><path d="M160 46 L186 80 H134 Z" fill="#22c55e"/><rect x="152" y="150" width="16" height="14" fill="#7a4b2a"/><path d="M160 34 l4 9 10 1 -7 7 2 10 -9 -5 -9 5 2 -10 -7 -7 10 -1Z" fill="#ffc531"/>${[[142,100,"#ffc531"],[176,118,"#d7261e"],[150,132,"#2563eb"],[170,90,"#fff"]].map(([x,y,c])=>`<circle cx="${x}" cy="${y}" r="5" fill="${c}"/>`).join("")}<rect x="216" y="128" width="34" height="30" fill="#d7261e"/><rect x="230" y="128" width="6" height="30" fill="#ffc531"/><rect x="64" y="134" width="28" height="24" fill="#2563eb"/><rect x="75" y="134" width="6" height="24" fill="#fff"/>`,
+road:i=>bg(i,"#bfe3f7","#f1f9fe")+sun(250,46,18)+hills("#d9b98a","#c9a46b")+`<path d="M120 180 L154 112 H166 L200 180Z" fill="#5b6270"/><path d="M160 118 v8 M160 136 v12 M160 158 v18" stroke="#fff" stroke-width="3"/><g transform="translate(240 92)"><rect x="-2" y="18" width="4" height="52" fill="#6b7280"/><path d="M-22 -6 h44 v22 q0 10 -22 14 q-22 -4 -22 -14Z" fill="#fff" stroke="#111827" stroke-width="2"/><text x="0" y="12" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-weight="800" font-size="12" fill="#111827">PI</text></g>`,
+money:i=>bg(i,"#fff7e6","#ffe9bf")+`<rect y="150" width="320" height="30" fill="#f6d79a"/>${[[60,110,40],[100,86,64],[140,64,86],[180,98,52]].map(([x,y,h])=>`<rect x="${x}" y="${y}" width="28" height="${h}" rx="3" fill="#e8541c" opacity=".85"/>`).join("")}<path d="M54 104 L114 80 L154 58 L196 92" fill="none" stroke="#111827" stroke-width="3"/>${[0,1,2,3].map(k=>`<ellipse cx="250" cy="${146-k*9}" rx="26" ry="8" fill="${k%2?"#f2c230":"#e3a63b"}" stroke="#b7791f"/>`).join("")}<g transform="rotate(-10 260 87)"><rect x="228" y="70" width="64" height="34" rx="4" fill="#16a34a"/><circle cx="260" cy="87" r="9" fill="#86efac"/></g>`
+};
+const KC={"Cidade":"build","Política":"court","Polícia":"police","Saúde":"health","Educação":"school","Cultura":"stage","Região":"road","Economia":"money","Esporte":"sport"};
+let uid=0;
+const art=n=>`<svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${(ART[n.k]||ART[KC[n.c]]||ART.build)(uid++)}</svg>`;
+const pic=(n,c="")=>`<a class="pic ${c}" href="${hrefN(n)}" tabindex="-1" aria-hidden="true">${n.img?`<img src="${esc(n.img)}" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block">`:art(n)}<small>${n.img?esc(n.cred?"Foto: "+n.cred:"Foto"):"Ilustração"}</small></a>`;
+const tagH=n=>`${n.ex?'<span class="exc">EXCLUSIVO NO</span> ':""}<span class="tag" style="color:${cc(n.c)}">${esc(n.c)}</span>${n.a?`<span class="byl"> · Por ${esc(n.a)}</span>`:""}`;
+const shareTxt=n=>`${n.t}\n${pgU(n)}`;
+const wa=n=>"https://wa.me/?text="+encodeURIComponent(shareTxt(n));
+const shb=n=>`<a class="shb" href="${esc(wa(n))}" target="_blank" rel="noopener" data-share="${esc(n.id)}" aria-label="Compartilhar: ${esc(n.t)}">${IC.share}<span>Compartilhar</span></a>`;
+const card=(n,rv=true)=>`<article class="card${rv?" rv":""}">${pic(n)}<div class="ct">${tagH(n)}<h3><a href="${hrefN(n)}">${esc(n.t)}</a></h3><p>${esc(n.s)}</p><div class="mr"><span class="meta">${esc(n.f)} · ${esc(ago(n))}</span>${shb(n)}</div></div></article>`;
+const leadH=n=>`<article class="lead rv">${pic(n)}<div class="ct">${tagH(n)}<h2><a href="${hrefN(n)}">${esc(n.t)}</a></h2><p>${esc(n.s)}</p><div class="mr"><span class="meta">${esc(n.f)} · ${esc(ago(n))}</span>${shb(n)}</div></div></article>`;
+
+/* manchete: destaque marcado ou a notícia mais forte do dia mais recente de Oeiras */
+const WT=["Política","Cidade","Polícia","Saúde","Educação","Economia","Cultura","Esporte","Região"];
+function pickLead(){const loc=N.filter(n=>+n.lo===1),pool=loc.length?loc:N;if(!pool.length)return null;const marked=pool.find(n=>+n.dest===1&&dd(n)<=1);if(marked)return marked;const top=pool.reduce((a,n)=>n.d>a?n.d:a,"");return pool.filter(n=>n.d===top).sort((a,b)=>((WT.indexOf(a.c)+1)||99)-((WT.indexOf(b.c)+1)||99)||byNew(a,b))[0]}
+const LEAD=pickLead();
+const HOME=LEAD?[LEAD,...N.filter(n=>n!==LEAD)]:N.slice();
+
+/* tempo */
+const T=D.tempo||{},DAYS=(Array.isArray(T.dias)?T.dias:[]).filter(d=>Array.isArray(d)&&d.length>=4);
+const tdS=fz().toISOString().slice(0,10);
+const TODAY=DAYS.find(d=>d[0]===tdS)||DAYS.find(d=>dayN(d[0])>=todayN())||null;
+function wkind(c){c=norm(c);const sol=/sol/.test(c);if(/trovo/.test(c))return sol?"sunstorm":"storm";if(/chuv|pancad|garoa/.test(c))return sol?"sunrain":"rain";if(/encoberto|nublado/.test(c)&&!sol)return"cloud";if(/nuve/.test(c))return"partly";return"sun"}
+const WL={sun:"Sol",partly:"Sol e nuvens",cloud:"Nublado",rain:"Chuva",sunrain:"Sol e pancadas",storm:"Trovoadas",sunstorm:"Sol e trovoadas"};
+const rays=(cx,cy,r1,r2,n,w)=>`<g class="spin" stroke="#f5a524" stroke-width="${w}" stroke-linecap="round">${[...Array(n)].map((_,k)=>`<path d="M${cx} ${cy-r1}v-${r2}" transform="rotate(${k*360/n} ${cx} ${cy})"/>`).join("")}</g>`;
+const CLD=(y,f,s)=>`<path d="M13 ${y}h22a8 8 0 0 0 0-16 11 11 0 0 0-21-2A9 9 0 0 0 13 ${y}Z" fill="${f}" stroke="${s}" stroke-width="2"/>`;
+const drops=(y,xs)=>xs.map((x,k)=>`<path class="drop" style="animation-delay:${k*.25}s" d="M${x} ${y}l-2 6" stroke="#3b82f6" stroke-width="2.6" stroke-linecap="round"/>`).join("");
+const WI={
+sun:`<svg viewBox="0 0 48 48" aria-hidden="true">${rays(24,24,14,5,8,3)}<circle cx="24" cy="24" r="10" fill="#ffc531"/></svg>`,
+partly:`<svg viewBox="0 0 48 48" aria-hidden="true">${rays(18,18,11,4,6,2.6)}<circle cx="18" cy="18" r="8" fill="#ffc531"/>${CLD(40,"#fff","#cfd6de")}</svg>`,
+cloud:`<svg viewBox="0 0 48 48" aria-hidden="true">${CLD(38,"#e7ebf0","#b9c2cc")}</svg>`,
+rain:`<svg viewBox="0 0 48 48" aria-hidden="true">${CLD(30,"#e7ebf0","#9fb0c2")}${drops(34,[16,24,32])}</svg>`,
+sunrain:`<svg viewBox="0 0 48 48" aria-hidden="true">${rays(17,15,10,4,6,2.4)}<circle cx="17" cy="15" r="7" fill="#ffc531"/>${CLD(32,"#fff","#a9b6c4")}${drops(36,[18,26,34])}</svg>`,
+storm:`<svg viewBox="0 0 48 48" aria-hidden="true">${CLD(28,"#cfd6de","#8796a7")}<path class="bolt" d="M25 28l-6 10h5l-3 8 9-12h-5l3-6Z" fill="#ffc531"/>${drops(32,[14,34])}</svg>`,
+sunstorm:`<svg viewBox="0 0 48 48" aria-hidden="true">${rays(17,15,10,4,6,2.4)}<circle cx="17" cy="15" r="7" fill="#ffc531"/>${CLD(32,"#eef1f5","#8796a7")}<path class="bolt" d="M27 32l-5 8h4l-2 6 7-9h-4l2-5Z" fill="#f5a524"/></svg>`,
+moon:`<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M30 8a16 16 0 1 0 10 26A13 13 0 0 1 30 8Z" fill="#f5d77a"/></svg>`};
+function period(){const f=fz(),h=f.getUTCHours()+f.getUTCMinutes()/60;return{h,p:h>=5&&h<6.6?"dawn":h>=6.6&&h<16?"day":h>=16&&h<17.6?"gold":h>=17.6&&h<18.6?"dusk":"night"}}
+const wIcon=(c,nowFlag)=>{const k=wkind(c);if(nowFlag&&period().p==="night"&&(k==="sun"||k==="partly"))return WI.moon;return WI[k]};
+
+/* cenário de Oeiras agora */
+const hx=h=>{h=h.replace("#","");return[0,2,4].map(i=>parseInt(h.slice(i,i+2),16))};
+const mix=(a,b,t)=>"#"+hx(a).map((v,i)=>Math.round(v+(hx(b)[i]-v)*t).toString(16).padStart(2,"0")).join("");
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const PAL={dawn:{sky:["#8fb1e3","#ffd8b4"],tint:"#9db8e6",tt:.12,hill:"#c6ad8c"},day:{sky:["#4fa9ee","#d3ebfb"],tint:"#ffffff",tt:0,hill:"#cdb98f"},gold:{sky:["#f59e63","#ffe1a4"],tint:"#ffb070",tt:.14,hill:"#c49a72"},dusk:{sky:["#55509f","#f29b84"],tint:"#6b5c9a",tt:.32,hill:"#8a7393"},night:{sky:["#1b2456","#46498d"],tint:"#1e2458",tt:.58,hill:"#353a72"}};
+function sceneSVG(){
+ seed=7;const{h,p}=period(),P=PAL[p],night=p==="night"||p==="dusk";
+ const W=TODAY?String(TODAY[3]):"",kind=wkind(W),wet=/rain|storm/.test(kind),grey=wet&&!/sol/i.test(W);
+ const dec=fz().getUTCMonth()===11,Tn=c=>P.tt?mix(c,P.tint,P.tt):c;
+ const sky=grey&&!night?["#8fa4b6","#d6dee5"]:P.sky;
+ let s=`<defs><linearGradient id="skg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${sky[0]}"/><stop offset="1" stop-color="${sky[1]}"/></linearGradient><radialGradient id="sung"><stop offset="0" stop-color="#fff6c8" stop-opacity=".9"/><stop offset="1" stop-color="#fff6c8" stop-opacity="0"/></radialGradient><radialGradient id="lmp"><stop offset="0" stop-color="#ffd36b" stop-opacity=".8"/><stop offset="1" stop-color="#ffd36b" stop-opacity="0"/></radialGradient></defs><rect x="-800" y="-10" width="2800" height="350" fill="url(#skg)"/>`;
+ if(p==="night")for(let i=0;i<80;i++){const x=-700+rnd()*2600,y=rnd()*180,r=rnd()*1.4+.4;s+=`<circle class="tw" cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${r.toFixed(1)}" fill="#fff" style="animation-delay:${(rnd()*3).toFixed(2)}s"/>`}
+ if(night&&p==="night")s+=`<g transform="translate(860 72)"><circle r="46" fill="url(#sung)" opacity=".45"/><circle r="20" fill="#f6f1d8"/><circle cx="9" cy="-6" r="17" fill="${sky[0]}"/></g>`;
+ else{const t=Math.min(1,Math.max(0,(h-5.3)/13.4)),x=300+t*600,y=236-190*Math.sin(Math.PI*t);s+=`<g transform="translate(${x.toFixed(0)} ${y.toFixed(0)})"><circle r="74" fill="url(#sung)"/><circle r="${p==="day"?26:30}" fill="${p==="day"?"#ffd34a":"#ffb347"}"/></g>`}
+ const cl=(x,y,sc,c,k)=>`<g class="${k}"><g transform="translate(${x} ${y}) scale(${sc})"><ellipse cx="0" cy="0" rx="46" ry="18" fill="${c}"/><ellipse cx="-26" cy="5" rx="28" ry="14" fill="${c}"/><ellipse cx="22" cy="-8" rx="30" ry="20" fill="${c}"/><ellipse cx="36" cy="6" rx="26" ry="12" fill="${c}"/></g></g>`;
+ const cw=night?"#c9c9e6":grey?"#eef2f5":"#ffffff";
+ s+=cl(140,70,1.1,cw,"cl")+cl(-180,52,.9,cw,"cl c2")+cl(560,44,.8,cw,"cl c2")+cl(1000,88,1.25,cw,"cl c3");
+ if(wet){const rc=night?"#8c8fb8":"#9aa8b6";s+=`<g>${cl(800,66,1.5,rc,"")}${[...Array(14)].map((_,i)=>`<path class="rn" d="M${750+i*9} 92 l-6 18" stroke="${night?"#c7cbea":"#7f93a6"}" stroke-width="2" stroke-linecap="round" style="animation-delay:${((i%5)*.18).toFixed(2)}s"/>`).join("")}</g>`;if(/storm/.test(kind))s+=`<path class="bolt" d="M812 90 l-12 26 h10 l-8 22 22-30 h-11 l9-18Z" fill="#ffe066"/>`}
+ s+=`<path d="M-800 250 Q-560 170 -330 222 T120 208 Q300 150 470 214 T900 200 Q1120 150 1300 210 T2000 220 V330 H-800Z" fill="${P.hill}" opacity=".92"/><path d="M-800 268 Q-500 232 -200 258 T400 250 T1000 252 T1600 246 T2000 256 V330 H-800Z" fill="${mix(P.hill,"#000000",.08)}"/>`;
+ const palm=(x,b,sc,col)=>{let g=`<g transform="translate(${x} ${b}) scale(${sc})"><path d="M0 0 C3 -40 -3 -80 4 -118" stroke="${col}" stroke-width="5" fill="none" stroke-linecap="round"/>`;for(let a=-170;a<=-10;a+=16){const r=a*Math.PI/180,L=36+(((a+170)/16)%2?6:0);g+=`<path d="M4 -118 L${(4+Math.cos(r)*L).toFixed(1)} ${(-118+Math.sin(r)*L).toFixed(1)}" stroke="${col}" stroke-width="3.2" stroke-linecap="round"/>`}for(let a=-160;a<=-20;a+=35){const r=a*Math.PI/180;g+=`<path d="M4 -118 L${(4+Math.cos(r)*24).toFixed(1)} ${(-104+Math.sin(r)*12).toFixed(1)}" stroke="${col}" stroke-width="3" stroke-linecap="round"/>`}return g+"</g>"};
+ const pc=Tn("#5d7a4a");s+=palm(250,292,.95,pc)+palm(320,292,.7,pc)+palm(1000,292,.92,pc)+palm(-130,292,.85,pc)+palm(1360,292,.8,pc);
+ const cols=["#fbe3c4","#ffffff","#cfe3ef","#f6cfc0","#fff0a6","#d6ead0","#f2d7e6","#e9e2d4"];let x=-760,i=0;
+ while(x<1960){const w=70+Math.floor(rnd()*60);if(x+w>440&&x<760){x=762;continue}
+  const hh=60+Math.floor(rnd()*44),y=292-hh,c=Tn(cols[i%cols.length]),rf=Tn("#c4572e"),tr=Tn("#e8dccb"),lit=night&&(i*7)%3!==0,wc=night?(lit?"#ffd36b":"#2c3160"):Tn("#7d98ad"),sh=Tn("#3f6f8f");
+  s+=`<rect x="${x}" y="${y}" width="${w}" height="${hh}" fill="${c}"/><rect x="${x}" y="${y}" width="${w}" height="6" fill="${tr}"/><path d="M${x-4} ${y} L${x+6} ${y-14} H${x+w-6} L${x+w+4} ${y}Z" fill="${rf}"/><path d="M${x+w/2-9} 292 V262 a9 9 0 0 1 18 0 V292Z" fill="${Tn("#6b4a33")}"/>`;
+  [x+10,x+w-26].forEach(wx=>{s+=`${lit?`<rect x="${wx-6}" y="${y+10}" width="28" height="34" rx="6" fill="#ffd36b" opacity=".2"/>`:""}<rect x="${wx}" y="${y+16}" width="16" height="22" rx="2" fill="${wc}"/><rect x="${wx-3}" y="${y+16}" width="3" height="22" fill="${sh}"/><rect x="${wx+16}" y="${y+16}" width="3" height="22" fill="${sh}"/>`});
+  x+=w+2+Math.floor(rnd()*6);i++}
+ const F=night?"#f3e4c2":"#fbf8f1",Tr=night?"#d8c193":"#e6dccb",Sh=night?"#e5cfa0":"#efe7da",Dk=night?"#6b4a2b":"#5e4535",Gl=night?"#ffd36b":"#7d98ad",Cr=night?"#f3e4c2":"#6b5b4a";
+ if(night)s+=`<ellipse cx="600" cy="292" rx="220" ry="54" fill="#ffd36b" opacity=".16"/>`;
+ const tower=x0=>`<rect x="${x0}" y="122" width="60" height="170" fill="${F}"/><rect x="${x0+44}" y="122" width="16" height="170" fill="${Sh}"/><path d="M${x0-2} 116 Q${x0+30} 64 ${x0+62} 116Z" fill="${F}" stroke="${Tr}" stroke-width="3"/><rect x="${x0-5}" y="112" width="70" height="10" fill="${Tr}"/><rect x="${x0-3}" y="196" width="66" height="7" fill="${Tr}"/><path d="M${x0+14} 172 V146 a16 16 0 0 1 32 0 V172Z" fill="${Dk}"/><path d="M${x0+20} 254 V226 a10 10 0 0 1 20 0 V254Z" fill="${Gl}"/><rect x="${x0+26}" y="72" width="8" height="20" fill="${Tr}"/><path d="M${x0+30} 50 V74 M${x0+23} 58 H${x0+37}" stroke="${Cr}" stroke-width="3" stroke-linecap="round"/>`;
+ s+=tower(478)+tower(662)+`<rect x="538" y="150" width="124" height="142" fill="${F}"/><path d="M528 154 L600 100 L672 154Z" fill="${F}" stroke="${Tr}" stroke-width="4" stroke-linejoin="round"/><path d="M600 76 V102 M590 86 H610" stroke="${Cr}" stroke-width="3.5" stroke-linecap="round"/><circle cx="600" cy="186" r="14" fill="${Gl}" stroke="${Tr}" stroke-width="4"/><rect x="536" y="210" width="128" height="7" fill="${Tr}"/><path d="M578 292 V250 a22 22 0 0 1 44 0 V292Z" fill="${Dk}"/>${night?`<path d="M585 292 V252 a15 15 0 0 1 30 0 V292Z" fill="#ffcf6b" opacity=".5"/>`:""}<rect x="512" y="290" width="176" height="6" fill="${Tr}"/>`;
+ if(dec){const gar=(x1,y1,x2,y2,cy,n)=>{const mx=(x1+x2)/2;let g=`<path d="M${x1} ${y1} Q${mx} ${cy} ${x2} ${y2}" stroke="${night?"#5a4a3a":"#7a6a5a"}" stroke-width="1.5" fill="none"/>`;for(let k=1;k<n;k++){const t=k/n,xx=(1-t)*(1-t)*x1+2*(1-t)*t*mx+t*t*x2,yy=(1-t)*(1-t)*y1+2*(1-t)*t*cy+t*t*y2;g+=`<circle class="tw" cx="${xx.toFixed(1)}" cy="${yy.toFixed(1)}" r="3.4" fill="${["#ffc531","#d7261e","#22c55e","#60a5fa"][k%4]}" style="animation-delay:${((k%5)*.3).toFixed(1)}s"/>`}return g};s+=gar(508,114,300,214,196,14)+gar(692,114,900,214,196,14)+gar(538,152,662,152,178,9)}
+ [180,380,820,1020,-220,1290].forEach(lx=>{s+=`${night?`<circle cx="${lx}" cy="236" r="36" fill="url(#lmp)"/>`:""}<rect x="${lx-2}" y="240" width="4" height="52" fill="${Tn("#3b3f4a")}"/><path d="M${lx-9} 240 h18 l-4 -10 h-10Z" fill="${night?"#ffe39a":Tn("#3b3f4a")}"/>`});
+ s+=`<rect x="-800" y="292" width="2800" height="40" fill="${Tn("#eadcc2")}"/><rect x="-800" y="292" width="2800" height="3" fill="${Tn("#d9c7a6")}"/>${[...Array(30)].map((_,k)=>`<path d="M${-760+k*96} 334 l40 -40" stroke="${Tn("#dccdb0")}" stroke-width="2"/>`).join("")}`;
+ return s}
+const vb=()=>innerWidth>=900?"-300 0 1200 320":"0 0 1200 320";
+function drawScene(){$("#scene").innerHTML=`<svg id="scs" viewBox="${vb()}" preserveAspectRatio="xMidYMax slice" aria-hidden="true">${sceneSVG()}</svg>`}
+
+/* horários */
+const nowMin=()=>{const f=fz();return f.getUTCHours()*60+f.getUTCMinutes()};
+const dur=m=>m<60?`${m} min`:`${Math.floor(m/60)}h${String(m%60).padStart(2,"0")}`;
+function busInfo(list){const t=(Array.isArray(list)?list:[]).map(s=>({s:String(s),m:tmin(s)})).filter(x=>x.m>=0).sort((a,b)=>a.m-b.m);if(!t.length)return null;const now=nowMin();let nx=t.find(x=>x.m>now),tom=false;if(!nx){nx=t[0];tom=true}return{t,nx,tom,now,dm:(tom?nx.m+1440:nx.m)-now}}
+function agDays(a){const mi=MES.indexOf(norm(a[1]).slice(0,3));const d=+a[0];if(mi<0||!d)return NaN;const y=fz().getUTCFullYear();let x=Math.floor(Date.UTC(y,mi,d)/864e5)-todayN();if(x<-200)x=Math.floor(Date.UTC(y+1,mi,d)/864e5)-todayN();return x}
+function anniv(){const a=AG.find(x=>/anivers/i.test(x[2]||""))||["26","dez","Aniversário de Oeiras","Feriado municipal"];const mi=Math.max(0,MES.indexOf(norm(a[1]).slice(0,3))),d=+a[0]||26,y=fz().getUTCFullYear();let t=Date.UTC(y,mi,d)+OFF;if(t+864e5<=Date.now())t=Date.UTC(y+1,mi,d)+OFF;return{a,t,mi,d}}
+const FER=AG.map(a=>({a,d:agDays(a)})).filter(o=>o.d>=0&&o.d<=1&&/feriado/i.test((o.a[2]||"")+" "+(o.a[3]||""))).sort((x,y)=>x.d-y.d)[0]||null;
+
+/* cabeçalho e saudação */
+function renderTop(){
+ const f=fz(),hr=f.getUTCHours();
+ const longD=(()=>{try{const s=new Intl.DateTimeFormat("pt-BR",{timeZone:"America/Fortaleza",weekday:"long",day:"numeric",month:"long"}).format(new Date());return s.charAt(0).toUpperCase()+s.slice(1)}catch(e){return`${f.getUTCDate()} de ${MESL[f.getUTCMonth()]}`}})();
+ $("#uDate").textContent=`${longD} de ${f.getUTCFullYear()} · Oeiras, Piauí`;
+ $("#greet").textContent=(hr>=5&&hr<12?"Bom dia":hr>=12&&hr<18?"Boa tarde":"Boa noite")+", Oeiras";
+ $("#gsub").textContent=`${longD} · Oeiras, Piauí`;
+ if(TODAY)$("#uWx").innerHTML=`${wIcon(TODAY[3],1)}${+TODAY[2]}° / ${+TODAY[1]}°`;
+ const up=new Date(D.atualizado||"");let u="Atualizado hoje";if(!isNaN(up)){const m=Math.max(0,Math.round((Date.now()-up)/6e4));const hm=new Date(up.getTime()-OFF);const hs=`${String(hm.getUTCHours()).padStart(2,"0")}h${String(hm.getUTCMinutes()).padStart(2,"0")}`;u=m<1?"Atualizado agora":m<60?`Atualizado há ${m} min`:m<24*60?`Atualizado às ${hs}`:`Atualizado em ${String(hm.getUTCDate()).padStart(2,"0")}/${String(hm.getUTCMonth()+1).padStart(2,"0")}`;$("#ed").textContent=`Edição de ${hm.getUTCDate()} de ${MESL[hm.getUTCMonth()]} de ${hm.getUTCFullYear()}, ${hs} (horário de Brasília).`}
+ $("#uUpd").textContent=u}
+let aiOn=false,aiFn=null,speaking=false;
+function renderPills(){const o=[];
+ if(TODAY){const k=wkind(TODAY[3]);o.push(`<a class="pill" href="#tempo">${wIcon(TODAY[3],1)}<span>${+TODAY[2]}° · ${esc(WL[k])}<small>Mínima ${+TODAY[1]}°${+TODAY[4]?` · chuva ${+TODAY[4]}%`:""}</small></span></a>`)}
+ if(FER)o.push(`<a class="pill hot" href="#festa">${IC.cal}<span>${FER.d===0?"Hoje é feriado":"Amanhã é feriado"}<small>${esc(/feriado/i.test(FER.a[2])?FER.a[3]:FER.a[2])}</small></span></a>`);
+ const bi=busInfo((D.onibus||{}).ida);if(bi)o.push(`<a class="pill" href="#onibus">${IC.bus}<span>Ônibus para Teresina<small>${bi.tom?`Amanhã às ${esc(bi.nx.s)}`:`Às ${esc(bi.nx.s)} · em ${dur(bi.dm)}`}</small></span></a>`);
+ const an=anniv(),dl=Math.ceil((an.t-Date.now())/864e5);o.push(`<a class="pill" href="#festa">${IC.party}<span>${dl<=0?"Hoje é aniversário de Oeiras":`Faltam ${dl} ${dl===1?"dia":"dias"}`}<small>${dl<=0?"Feliz aniversário, Oeiras!":"Aniversário de Oeiras"}</small></span></a>`);
+ const td=N.filter(n=>dd(n)<=0).length;if(HOME.length)o.push(`<button class="pill" type="button" data-story="0">${IC.play}<span>${td?`${td} ${td===1?"notícia":"notícias"} hoje`:"Histórias do dia"}<small>Ver em tela cheia</small></span></button>`);
+ if("speechSynthesis" in window&&HOME.length)o.push(`<button class="pill" type="button" data-speak>${IC.spk}<span>${speaking?"Parar leitura":"Ouvir manchetes"}<small>Leitura em voz alta</small></span></button>`);
+ if(aiOn)o.push(`<button class="pill dark" type="button" data-ai>${IC.spark}<span>Resumo com IA<small>As notícias do dia em 4 frases</small></span></button>`);
+ $("#pills").innerHTML=o.join("")}
+
+/* editorias */
+let sec="Tudo";
+function renderChips(){const cnt=s=>s==="Tudo"?N.length:N.filter(x=>x.c===s).length;const list=SECS.filter(s=>s==="Tudo"||cnt(s));
+ $("#chips").innerHTML=(U.length?'<a class="chip urgc" href="#urg">🚨 Urgente</a>':"")+list.map(s=>`<button class="chip" type="button" data-s="${esc(s)}" aria-pressed="${s===sec}" style="--c:${s==="Tudo"?"#14161a":cc(s)}">${s==="Tudo"?"":"<i></i>"}${esc(s)}</button>`).join("");
+ $("#mSecs").innerHTML=list.map(s=>`<li><button type="button" data-s="${esc(s)}" data-close style="--c:${s==="Tudo"?"#14161a":cc(s)}"><i></i>${s==="Tudo"?"Todas as notícias":esc(s)}<span class="n">${cnt(s)}</span></button></li>`).join("");
+ $("#fSecs").innerHTML=list.filter(s=>s!=="Tudo").map(s=>`<li><a href="#${slug(s)}">${esc(s)}</a></li>`).join("")}
+function setSec(s,scroll){sec=SECS.includes(s)&&(s==="Tudo"||N.some(n=>n.c===s))?s:"Tudo";$$("#chips .chip").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.s===sec)));const f=sec!=="Tudo";document.body.classList.toggle("filt",f);
+ if(f){const L=N.filter(n=>n.c===sec);$("#lT").style.setProperty("--c",cc(sec));$("#lT span").textContent=sec;$("#lN").textContent=`${L.length} ${L.length===1?"notícia":"notícias"}`;$("#lC").innerHTML=L.map(n=>card(n)).join("")||`<p class="empty">Nenhuma notícia de ${esc(sec)} nesta edição.</p>`;reveal();const c=$(`#chips [data-s="${sec}"]`);if(c)c.scrollIntoView({block:"nearest",inline:"center"});if(scroll)$("#lista").scrollIntoView({behavior:"smooth",block:"start"})}
+ try{history.replaceState(null,"",f?"#"+slug(sec):location.pathname+location.search)}catch(e){}}
+function fromHash(sc){let h="";try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}const s=SECS.find(x=>x!=="Tudo"&&slug(x)===h);if(s)setSec(s,sc)}
+
+/* notícias */
+let feedAll=false;
+function renderFeed(){const L=feedAll?N:N.slice(0,9);$("#feed").innerHTML=L.map(n=>`<li class="${dd(n)<=0?"nw":""}" style="--c:${cc(n.c)}"><time>${esc(sAgo(n))}</time><span class="d"></span><div><span class="tg">${esc(n.c)}</span><a href="${hrefN(n)}">${esc(n.t)}</a></div></li>`).join("")||`<li class="empty">Sem notícias no momento.</li>`;const b=$("#feedMore");b.hidden=N.length<=9;b.textContent=feedAll?"Mostrar menos":`Ver todas as ${N.length} notícias`}
+function renderHome(){const rest=HOME.slice(1),loc=rest.filter(n=>+n.lo===1),reg=rest.filter(n=>+n.lo!==1);
+ $("#lead").innerHTML=LEAD?leadH(LEAD):`<p class="empty">As notícias de hoje aparecem aqui em instantes.</p>`;
+ $("#subs").innerHTML=loc.slice(0,3).map(n=>card(n)).join("");$("#subs").hidden=!loc.length;
+ $("#oe").innerHTML=loc.slice(3).map(n=>card(n)).join("");$("#oeSec").hidden=loc.length<=3;
+ $("#reg").innerHTML=reg.map(n=>card(n,false)).join("");$("#regSec").hidden=!reg.length;
+ const tk=HOME.slice(0,12),dup=[...tk,...tk];$("#tk").innerHTML=dup.map((n,i)=>`<a href="${hrefN(n)}" style="--c:${cc(n.c)}"${i>=tk.length?' tabindex="-1" aria-hidden="true"':""}>${esc(n.t)}</a>`).join("");$("#tk").style.setProperty("--tkd",Math.max(40,tk.length*9)+"s");
+ renderFeed()}
+
+/* histórias */
+const SN=HOME.slice(0,10);let seen=new Set((store.get("no-vistos",[])||[]).map(String));
+const shortT=t=>{const w=String(t).split(/\s+/);return w.slice(0,4).join(" ")+(w.length>4?"…":"")};
+function renderStories(){$("#st").innerHTML=SN.map((n,i)=>`<button class="sb${seen.has(String(n.id))?" seen":""}" type="button" data-story="${i}" aria-label="Ver história: ${esc(n.t)}"><span class="ring"><span>${art(n)}</span></span><em>${esc(shortT(n.t))}</em></button>`).join("");$("#historias").hidden=!SN.length}
+const svw=$("#sv");let si=0,downAt=0,lastF=null;const DUR=7000;svw.style.setProperty("--dur",DUR+"ms");
+function lock(on){document.documentElement.classList.toggle("lock",on||!!$(".ov.on")||svw.classList.contains("on"))}
+function openSt(i){if(!SN.length)return;lastF=document.activeElement;si=Math.max(0,Math.min(SN.length-1,i));svw.classList.add("on");svw.setAttribute("aria-hidden","false");lock(true);showSt();setTimeout(()=>{try{$("#svX").focus({preventScroll:true})}catch(e){}},50)}
+function closeSt(){svw.classList.remove("on","ps");svw.setAttribute("aria-hidden","true");lock(false);renderStories();try{lastF&&lastF.focus({preventScroll:true})}catch(e){}}
+function showSt(){const n=SN[si];if(!n)return closeSt();const old=$("#svA>svg");if(old)old.remove();$("#svA").insertAdjacentHTML("afterbegin",art(n));
+ $("#svBars").innerHTML=SN.map((_,k)=>`<i class="${k<si?"dn":k===si?"cu":""}"><b></b></i>`).join("");
+ const c=$("#svC");c.textContent=n.c;c.style.setProperty("--c",cc(n.c));$("#svW").textContent=ago(n);
+ $("#svD").innerHTML=`<div class="svdi">${tagH(n)}<h3>${esc(n.t)}</h3><p>${esc(n.s)}</p><span class="meta">Fonte: ${esc(n.f)}</span><div class="sva2"><a class="btn p" href="${href(n.u)}" target="_blank" rel="noopener">${IC.ext}Ler matéria</a><a class="btn g" href="${esc(wa(n))}" target="_blank" rel="noopener" data-share="${esc(n.id)}">${IC.share}Compartilhar</a></div></div>`;
+ seen.add(String(n.id));store.set("no-vistos",[...seen].slice(-300))}
+const nextSt=()=>{if(si<SN.length-1){si++;showSt()}else closeSt()};const prevSt=()=>{if(si>0)si--;showSt()};
+svw.addEventListener("animationend",e=>{if(e.animationName==="prog"&&svw.classList.contains("on"))nextSt()});
+$("#svN").addEventListener("click",e=>{if(e.detail===0||Date.now()-downAt<400)nextSt()});
+$("#svP").addEventListener("click",e=>{if(e.detail===0||Date.now()-downAt<400)prevSt()});
+$("#svX").addEventListener("click",closeSt);
+const svz=$(".svz");svz.addEventListener("pointerdown",()=>{downAt=Date.now();svw.classList.add("ps")});["pointerup","pointercancel","pointerleave"].forEach(ev=>svz.addEventListener(ev,()=>svw.classList.remove("ps")));
+let ty=null;$("#svB").addEventListener("touchstart",e=>{ty=e.touches[0].clientY},{passive:true});$("#svB").addEventListener("touchend",e=>{if(ty!=null&&e.changedTouches[0].clientY-ty>90)closeSt();ty=null},{passive:true});
+svw.addEventListener("click",e=>{if(e.target===svw)closeSt()});
+
+/* festa e agenda */
+let cdPrev=[];
+function renderFesta(){const an=anniv(),a=an.a;$("#fzT").textContent=a[2]||"Aniversário de Oeiras";$("#fzK").innerHTML=`${IC.cal}${esc(`${an.d} de ${MESL[an.mi]}`)}${/feriado/i.test(a[3]||"")?" · feriado municipal":""}`;$("#fzP").textContent=String(a[3]||"").replace(/^Feriado municipal\.?\s*/i,"")||"A cidade celebra mais um ano de história.";
+ $("#cdn").innerHTML=["dias","horas","min","seg"].map(l=>`<div><b>0</b><span>${l}</span></div>`).join("");cdPrev=[];tickCd();
+ const L=AG.map(x=>({x,d:agDays(x)})).filter(o=>o.d>=0).sort((p,q)=>p.d-q.d);
+ $("#ag").innerHTML=L.map(({x,d})=>`<li><div class="dt"><b>${esc(String(x[0]).padStart(2,"0"))}</b><span>${esc(String(x[1]).slice(0,3).toLowerCase())}</span></div><div><strong>${esc(x[2])}</strong><span class="ms">${esc(x[3]||"")}</span><br><span class="q${d===0?" hj":""}">${d===0?"Hoje":d===1?"Amanhã":`Em ${d} dias`}</span></div></li>`).join("")||`<li><div></div><div class="ms">Nenhum evento confirmado na agenda.</div></li>`}
+function tickCd(){const an=anniv();let ms=an.t-Date.now();const box=$("#cdn");if(!box)return;if(ms<=0&&ms>-864e5){box.innerHTML=`<div style="grid-column:1/-1"><b>Hoje é dia de festa!</b><span>Feliz aniversário, Oeiras</span></div>`;cdPrev=[];return}ms=Math.max(0,ms);const v=[Math.floor(ms/864e5),Math.floor(ms/36e5)%24,Math.floor(ms/6e4)%60,Math.floor(ms/1e3)%60];const bs=box.querySelectorAll("b");if(bs.length!==4)return;v.forEach((x,k)=>{if(cdPrev[k]!==x){bs[k].textContent=x;bs[k].classList.remove("fl");void bs[k].offsetWidth;bs[k].classList.add("fl")}});cdPrev=v}
+
+/* serviços */
+function renderServ(){
+ if(DAYS.length){const t=TODAY||DAYS[0],k=wkind(t[3]),lo=Math.min(...DAYS.map(d=>+d[1])),hi=Math.max(...DAYS.map(d=>+d[2])),rg=Math.max(1,hi-lo);
+  $("#wxB").innerHTML=`<div class="wn">${wIcon(t[3],t===TODAY)}<div><div class="t">${+t[2]}°<small>${+t[1]}°</small></div><div class="c">${esc(t[3])}</div><div class="r">${+t[4]?`Chance de chuva: ${+t[4]}%`:"Sem chuva prevista"}</div></div></div><ul class="wd">${DAYS.slice(0,7).map(d=>{const x=dayN(d[0])-todayN(),nm=x===0?"Hoje":x===1?"Amanhã":(()=>{try{return new Intl.DateTimeFormat("pt-BR",{weekday:"short",timeZone:"UTC"}).format(new Date(dayN(d[0])*864e5)).replace(".","")}catch(e){return ddmm(d[0])}})();return`<li><span class="dn">${esc(nm.charAt(0).toUpperCase()+nm.slice(1))}</span>${WI[wkind(d[3])]}<span class="ch">${+d[4]?+d[4]+"%":""}</span><span class="mn">${+d[1]}°</span><span class="rb"><i style="left:${((+d[1]-lo)/rg*100).toFixed(0)}%;width:${Math.max(6,(+d[2]-+d[1])/rg*100).toFixed(0)}%"></i></span><span class="mx">${+d[2]}°</span></li>`}).join("")}</ul>`}
+ else $("#wxB").innerHTML=`<p class="meta">Previsão indisponível no momento.</p>`;
+ const ws=$("#wxS");ws.textContent=T.fonte||"Climatempo";if(okU(T.u))ws.href=T.u;
+ const B=D.onibus||{};const mk=(tt,list)=>{const i=busInfo(list);if(!i)return"";return`<div class="bt"><div class="rt">${IC.bus}${esc(tt)}</div><div class="nx">${esc(i.nx.s)}</div><div class="in">${i.tom?"Próxima saída amanhã":"Sai em "+dur(i.dm)}</div><div class="tms">${i.t.map(x=>`<span class="${x===i.nx?"nx2":!i.tom&&x.m<=i.now?"ps":""}">${esc(x.s)}</span>`).join("")}</div></div>`};
+ $("#bus").innerHTML=mk("Saindo de Oeiras",B.ida)+mk("Saindo de Teresina",B.volta)||`<p class="meta">Horários indisponíveis.</p>`;$("#busN").textContent=B.nota||"";
+ $("#farm").innerHTML=(Array.isArray(D.farmacias)?D.farmacias:[]).map(([n,e,t])=>`<li><div><strong>${esc(n)}</strong><span class="meta">${esc(e)}</span></div>${t?`<a class="call" href="tel:+55${esc(String(t).replace(/\D/g,""))}">${IC.phone}${esc(t)}</a>`:""}</li>`).join("");
+ const C=D.concursos||{};$("#conc").textContent=C.texto||"";$("#concL").innerHTML=(Array.isArray(C.links)?C.links:[]).filter(l=>okU(l[1])).map(([t,u])=>`<li><a class="lk" href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join("");
+ $("#obit").innerHTML=(Array.isArray(D.falecimentos)?D.falecimentos:[]).map(([n,x,d,u])=>`<li><div>${okU(u)?`<a href="${esc(u)}" target="_blank" rel="noopener"><strong>${esc(n)}</strong></a>`:`<strong>${esc(n)}</strong>`}<span class="meta">${esc(x)} ${esc(ddmm(d))}</span></div></li>`).join("")||`<li class="meta">Nenhuma nota recente.</li>`;
+ const M=Array.isArray(D.mural)?D.mural:[];$("#muralL").innerHTML=M.length?M.map(([t,x,d])=>`<div class="post"><b>${esc(t)}</b><span>${esc(x)}</span><div class="meta">${esc(d||"")}</div></div>`).join(""):`<div class="post"><b>Seja o primeiro a anunciar</b><span>Vende, aluga, perdeu ou achou alguma coisa? Mande pelo formulário e o seu recado aparece aqui.</span></div>`;
+ $("#fontes").innerHTML="Fontes desta edição:"+(Array.isArray(D.fontes)?D.fontes:[]).filter(f=>okU(f[1])).map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join("")}
+
+/* envio do leitor */
+const TIP=["Notícia","Foto ou vídeo","Classificado","Achado e perdido","Nota de falecimento","Correção","Outro assunto"];
+let tipo=TIP[0];const ftx=$("#ftx"),fbr=$("#fbr"),fnm=$("#fnm"),fpv=$("#fpv"),fok=$("#fok"),fwa=$("#fwa");
+const drawTip=()=>{$("#tps").innerHTML=TIP.map(t=>`<button type="button" aria-pressed="${t===tipo}">${t}</button>`).join("")};
+const msg=()=>`*Noticiário Oeirense: ${tipo}*\n${ftx.value.trim()}${fbr.value.trim()?"\nLocal: "+fbr.value.trim():""}${fnm.value.trim()?"\nEnviado por: "+fnm.value.trim():""}`;
+const upPrev=()=>{fpv.textContent=ftx.value.trim()?msg():"A mensagem pronta aparece aqui.";store.set("no-rascunho",{t:ftx.value,b:fbr.value,n:fnm.value,k:tipo})};
+function initForm(){const dr=store.get("no-rascunho",null);if(dr){ftx.value=dr.t||"";fbr.value=dr.b||"";fnm.value=dr.n||"";if(TIP.includes(dr.k))tipo=dr.k}drawTip();upPrev();
+ fwa.innerHTML=IC.chat+(WHATS?"Enviar pelo WhatsApp":"WhatsApp da redação em breve");fwa.disabled=!WHATS;$("#fcp").innerHTML=IC.copy+"Copiar mensagem";
+ $("#tps").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;tipo=b.textContent;drawTip();upPrev()});
+ [ftx,fbr,fnm].forEach(el=>el.addEventListener("input",upPrev));
+ $("#frm").addEventListener("submit",e=>{e.preventDefault();if(!ftx.value.trim()){ftx.focus();return}if(!WHATS)return;const a=document.createElement("a");a.href="https://wa.me/"+WHATS+"?text="+encodeURIComponent(msg());a.target="_blank";a.rel="noopener";document.body.appendChild(a);a.click();a.remove();fok.textContent="Abrimos o WhatsApp com a sua mensagem. É só tocar em enviar."});
+ $("#fcp").addEventListener("click",async()=>{if(!ftx.value.trim()){ftx.focus();fok.textContent="Escreva o que aconteceu primeiro.";return}try{await navigator.clipboard.writeText(msg());fok.textContent="Mensagem copiada."}catch(e){fok.textContent="Não deu para copiar automaticamente. Selecione o texto acima e copie."}})}
+
+/* busca */
+const sIn=$("#sIn");
+function hl(t,q){t=String(t||"");const nt=norm(t),nq=norm(q);if(!nq||nt.length!==t.length)return esc(t);let out="",i=0,j;while((j=nt.indexOf(nq,i))>-1){out+=esc(t.slice(i,j))+"<mark>"+esc(t.slice(j,j+nq.length))+"</mark>";i=j+nq.length}return out+esc(t.slice(i))}
+function doSearch(){const q=sIn.value.trim(),box=$("#sRes");if(!q){box.innerHTML=`<p class="meta">Sugestões</p><div class="sug">${["Prefeitura","Polícia","Escola","Natal","Cultura","Picos","Esporte"].map(w=>`<button type="button" data-q="${w}">${w}</button>`).join("")}</div>`;return}
+ const nq=norm(q),R=N.filter(n=>norm([n.t,n.s,n.c,n.f].join(" ")).includes(nq));
+ box.innerHTML=R.length?`<p class="meta">${R.length} ${R.length===1?"resultado":"resultados"}</p><ul class="res">${R.map(n=>`<li><a href="${hrefN(n)}"><span class="tag" style="color:${cc(n.c)}">${esc(n.c)}</span><b>${hl(n.t,q)}</b><span class="meta">${hl(n.s,q)} · ${esc(n.f)} · ${esc(ago(n))}</span></a></li>`).join("")}</ul>`:`<p class="empty">Nada encontrado para “${esc(q)}”. Tente outra palavra.</p>`}
+sIn.addEventListener("input",doSearch);
+$("#sRes").addEventListener("click",e=>{const b=e.target.closest("[data-q]");if(b){sIn.value=b.dataset.q;doSearch();sIn.focus()}});
+
+/* janelas */
+function openOv(id){lastF=document.activeElement;const o=$(id);o.classList.add("on");o.setAttribute("aria-hidden","false");lock(true)}
+function closeOv(o){o.classList.remove("on");o.setAttribute("aria-hidden","true");lock(false);try{lastF&&lastF.focus({preventScroll:true})}catch(e){}}
+$$(".ov").forEach(o=>o.addEventListener("click",e=>{if(e.target.closest("[data-close]"))closeOv(o)}));
+$("#bMenu").addEventListener("click",()=>{openOv("#menu");setTimeout(()=>{try{$("#menu .drh .ib").focus({preventScroll:true})}catch(e){}},60)});
+$("#bSearch").addEventListener("click",()=>{openOv("#busca");doSearch();setTimeout(()=>{try{sIn.focus()}catch(e){}},60)});
+$("#brand").addEventListener("click",e=>{e.preventDefault();setSec("Tudo");scrollTo({top:0,behavior:"smooth"})});
+function setFs(v){document.documentElement.classList.toggle("big",!!v);$$("[data-fs]").forEach(b=>b.setAttribute("aria-pressed",String(+b.dataset.fs===+v)));store.set("no-fs",v?1:0)}
+$$("[data-fs]").forEach(b=>b.addEventListener("click",()=>setFs(+b.dataset.fs)));
+const isIOS=/iPhone|iPad|iPod/.test(navigator.userAgent),standalone=navigator.standalone===true||(window.matchMedia&&matchMedia("(display-mode: standalone)").matches);
+const shareI=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5"/><path d="M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></svg>`;
+$("#instT").innerHTML=isIOS?`No Safari, toque em ${shareI} Compartilhar e depois em <b style="display:inline">Adicionar à Tela de Início</b>.`:`No navegador, abra o menu ⋮ e toque em <b style="display:inline">Adicionar à tela inicial</b> ou <b style="display:inline">Instalar app</b>.`;
+const showInst=()=>{if(DIP){DIP.prompt();DIP=null;return}$("#inst").classList.add("on")};
+$("#instX").addEventListener("click",()=>{$("#inst").classList.remove("on");store.set("no-inst",1)});
+if(!INFRAME&&!standalone&&!store.get("no-inst",0)&&/Mobi|iPhone|Android/.test(navigator.userAgent))setTimeout(()=>{if(!store.get("no-inst",0)){store.set("no-inst",1);showInst()}},25000);
+
+/* mais lidas */
+{const M=(Array.isArray(D.maislidas)?D.maislidas:[]).map(p=>N.find(n=>n.p===p)).filter(Boolean).slice(0,5);
+ if(M.length>=3){$("#ml").innerHTML=M.map(n=>`<li><a href="${hrefN(n)}">${esc(n.t)}</a></li>`).join("");$("#mlBox").hidden=false}}
+
+/* urgente */
+if(U.length){const hh=x=>{const d=new Date(x);return String(d.getHours()).padStart(2,"0")+"h"+String(d.getMinutes()).padStart(2,"0")};
+ const li=u=>`<li><time>${hh(u.dt)}</time><a href="${esc(u.u)}" target="_blank" rel="noopener">${esc(u.t)}</a><span>${esc(u.f)}</span></li>`;
+ $("#urgL").innerHTML=li(U[0])+(U.length>1?`<li class="mais"><button type="button" id="urgMais">+ ${U.length-1} ${U.length>2?"alertas":"alerta"} nas últimas 24h</button></li>`+U.slice(1,6).map(li).join("").replace(/<li>/g,'<li class="ex" hidden>'):"");
+ $("#urgQ").textContent="";$("#urg").hidden=false;
+ const bm=$("#urgMais");if(bm)bm.onclick=()=>{document.querySelectorAll("#urgL .ex").forEach(x=>x.hidden=false);bm.parentNode.remove()}}
+
+/* baixar app */
+const UA=navigator.userAgent,OS=/iPhone|iPad|iPod|Android/.test(UA)?"cel":/Windows/.test(UA)?"win":/Macintosh|Mac OS X/.test(UA)?"mac":/Linux|CrOS/.test(UA)?"linux":"";
+if(OS){const c=document.querySelector(`.os[data-os="${OS}"]`);if(c)c.classList.add("me")}
+const BRW=/Edg\//.test(UA)?"edge":/Chrome\//.test(UA)?"chrome":/Safari\//.test(UA)?"safari":/Firefox\//.test(UA)?"firefox":"";
+const DLT={
+ win:`<b>Windows</b><ol><li>Abra este site no <b>Microsoft Edge</b> ou no <b>Google Chrome</b>.</li><li>Clique no ícone de instalar (um monitor com seta ou ⊕) no fim da barra de endereço.<br>No Edge, também dá pelo menu <b>⋯ → Aplicativos → Instalar este site como aplicativo</b>.</li><li>Clique em <b>Instalar</b>. O app aparece no Menu Iniciar e você pode fixar na barra de tarefas.</li></ol>`,
+ mac:`<b>macOS</b><ol><li><b>Safari</b> (macOS Sonoma ou mais novo): menu <b>Arquivo → Adicionar ao Dock</b>.</li><li><b>Chrome ou Edge</b>: clique no ícone de instalar no fim da barra de endereço, ou menu <b>⋮ → Transmitir, salvar e compartilhar → Instalar página como app</b>.</li><li>O app fica na pasta Aplicativos e no Dock, com o ícone do Noticiário.</li></ol>`,
+ linux:`<b>Linux</b><ol><li>Abra este site no <b>Chrome</b>, <b>Chromium</b> ou <b>Edge</b> (o Firefox não instala apps).</li><li>Clique no ícone de instalar no fim da barra de endereço, ou menu <b>⋮ → Transmitir, salvar e compartilhar → Instalar página como app</b>.</li><li>O app aparece no menu de aplicativos do sistema.</li></ol>`,
+ cel:`<b>Celular</b><ol><li><b>iPhone</b>: no Safari, toque em Compartilhar e depois em <b>Adicionar à Tela de Início</b>.</li><li><b>Android</b>: no Chrome, abra o menu ⋮ e toque em <b>Instalar app</b> ou <b>Adicionar à tela inicial</b>.</li></ol>`};
+document.addEventListener("click",e=>{const b=e.target.closest("[data-dl]");if(!b)return;const k=b.dataset.dl,h=$("#dlh");
+ if(standalone){toast("Você já está usando o app instalado.");return}
+ if(DIP&&k===OS){DIP.prompt();DIP.userChoice.then(r=>{if(r.outcome==="accepted")toast("App instalado! Procure o ícone do Noticiário.")}).catch(()=>{});DIP=null;return}
+ let x=DLT[k];if(k===OS&&BRW==="firefox"&&k!=="cel")x=`<b>Seu navegador (Firefox) não instala apps.</b> Abra este endereço no Chrome ou no Edge e clique de novo em Baixar.<br><br>`+x;
+ if(k!==OS&&OS)x+=`<br>Abra este site nesse computador e siga os passos acima.`;
+ h.innerHTML=x;h.hidden=false;h.scrollIntoView({behavior:"smooth",block:"nearest"})});
+let tt;function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>t.classList.remove("on"),2800)}
+
+/* leitura em voz alta e IA */
+const VOZ={src:"manchetes.mp3"};let AUD=null;
+function speak(){if(speaking&&AUD){AUD.pause();AUD.currentTime=0;speaking=false;renderPills();return}
+if(!speaking&&D.voz&&/^https?:/.test(location.protocol)){try{AUD=AUD||new Audio(VOZ.src+"?v="+encodeURIComponent(D.voz));AUD.onended=()=>{speaking=false;renderPills()};AUD.onerror=()=>{AUD=null;speaking=false;speakTTS()};AUD.currentTime=0;const p=AUD.play();speaking=true;renderPills();if(p&&p.catch)p.catch(()=>{AUD=null;speaking=false;speakTTS()});return}catch(e){AUD=null}}
+speakTTS()}
+function speakTTS(){try{const ss=window.speechSynthesis;if(speaking){ss.cancel();speaking=false;renderPills();return}const u=new SpeechSynthesisUtterance("Noticiário Oeirense. Principais notícias. "+HOME.slice(0,6).map((n,i)=>`${i+1}. ${n.t}.`).join(" "));u.lang="pt-BR";const v=(ss.getVoices()||[]).find(v=>/pt[-_]BR/i.test(v.lang));if(v)u.voice=v;u.onend=u.onerror=()=>{speaking=false;renderPills()};ss.cancel();ss.speak(u);speaking=true;renderPills()}catch(e){toast("A leitura em voz alta não funciona neste navegador.")}}
+async function runAI(){const o=$("#aio");o.hidden=false;o.textContent="Lendo as manchetes...";try{await aiFn(`Você é editor de um portal de notícias de Oeiras, Piauí. Escreva um resumo do dia em português do Brasil, em 4 frases curtas e neutras, com as notícias mais importantes primeiro, usando SOMENTE os fatos abaixo, sem inventar nada. Texto puro, sem markdown.\n\n${HOME.slice(0,14).map(n=>`- [${n.c}] ${n.t} (${n.d}): ${n.s}`).join("\n")}`,{modelTier:"quick",onText:({text})=>{o.textContent=text}})}catch(e){if(e&&e.code==="not_granted"){aiOn=false;o.hidden=true;renderPills()}else o.textContent="Não foi possível gerar o resumo agora. Tente de novo em instantes."}}
+
+/* cliques gerais */
+document.addEventListener("click",e=>{
+ const st=e.target.closest("[data-story]");if(st){openSt(+st.dataset.story);return}
+ const s=e.target.closest("[data-s]");if(s){setSec(s.dataset.s,s.dataset.s!=="Tudo");if(s.dataset.s==="Tudo"&&s.closest("#chips"))$("#homeTop").scrollIntoView({behavior:"smooth",block:"start"});return}
+ if(e.target.closest("[data-inst]")){showInst();return}
+ if(e.target.closest("[data-speak]")){speak();return}
+ if(e.target.closest("[data-ai]")&&aiFn){runAI();return}
+ const sh=e.target.closest("[data-share]");if(sh&&!INFRAME&&navigator.share){const n=N.find(x=>String(x.id)===sh.dataset.share);if(n){e.preventDefault();navigator.share({title:n.t,text:n.t,url:pgU(n)}).catch(()=>{})}}
+});
+$("#lX").addEventListener("click",()=>{setSec("Tudo");$("#homeTop").scrollIntoView({behavior:"smooth",block:"start"})});
+$("#feedMore").addEventListener("click",()=>{feedAll=!feedAll;renderFeed()});
+$$(".cb").forEach(b=>b.addEventListener("click",()=>{const c=$("#reg");c.scrollBy({left:(+b.dataset.dir)*c.clientWidth*.85,behavior:"smooth"})}));
+$("#reg").addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();const c=$("#reg");c.scrollBy({left:(e.key==="ArrowRight"?1:-1)*c.clientWidth*.85,behavior:"smooth"})}});
+document.addEventListener("keydown",e=>{if(svw.classList.contains("on")){if(e.key==="Escape")closeSt();else if(e.key==="ArrowRight")nextSt();else if(e.key==="ArrowLeft")prevSt();else if(e.key===" "){e.preventDefault();svw.classList.toggle("ps")}return}if(e.key==="Escape"){const o=$(".ov.on");if(o)closeOv(o)}});
+addEventListener("hashchange",()=>fromHash(true));
+
+/* animação de entrada */
+let io=null,ioOk=false;try{io=new IntersectionObserver(es=>{ioOk=true;es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target)}})},{rootMargin:"0px 0px -40px 0px"})}catch(e){}
+function reveal(){$$(".rv:not(.in)").forEach((el,k)=>{if(io){el.style.transitionDelay=(k%4)*70+"ms";io.observe(el)}else el.classList.add("in")})}
+setTimeout(()=>{if(!ioOk)$$(".rv").forEach(e=>e.classList.add("in"))},1600);
+
+/* cabeçalho, topo e relógios */
+const hd=$("#hd"),setHH=()=>document.documentElement.style.setProperty("--hh",hd.offsetHeight+"px");setHH();try{new ResizeObserver(setHH).observe(hd)}catch(e){addEventListener("resize",setHH)}
+let rafS=false;addEventListener("scroll",()=>{if(rafS)return;rafS=true;requestAnimationFrame(()=>{const y=scrollY;document.body.classList.toggle("sc",y>24);$("#toTop").classList.toggle("on",y>900);rafS=false})},{passive:true});
+$("#toTop").addEventListener("click",()=>scrollTo({top:0,behavior:"smooth"}));
+let lastVb=vb();addEventListener("resize",()=>{const v=vb();if(v!==lastVb){lastVb=v;const s=$("#scs");if(s)s.setAttribute("viewBox",v)}});
+document.addEventListener("visibilitychange",()=>{if(document.hidden&&speaking){try{speechSynthesis.cancel();if(AUD)AUD.pause()}catch(e){}speaking=false;renderPills()}});
+
+/* início */
+if(store.get("no-fs",0))setFs(1);
+renderTop();drawScene();renderPills();renderChips();renderHome();renderStories();renderFesta();renderServ();initForm();
+fromHash(true);reveal();
+setInterval(tickCd,1000);
+setInterval(()=>{renderTop();renderPills();renderServ()},60000);
+setInterval(drawScene,10*60000);
+(typeof claude!=="undefined"&&claude&&claude.use?claude.use("sample"):Promise.resolve(null)).then(fn=>{if(!fn)return;aiFn=fn;aiOn=true;renderPills()}).catch(()=>{});
+}
+if(/^https?:$/.test(location.protocol)&&typeof fetch==="function"){let to=setTimeout(()=>boot(INL),2500);fetch("dados.json?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{clearTimeout(to);boot(j&&typeof j==="object"&&stamp(j)>=stamp(INL)?j:INL)}).catch(()=>{clearTimeout(to);boot(INL)})}else boot(INL);
+try{if("serviceWorker" in navigator&&location.protocol==="https:"&&window.self===window.top)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))}catch(e){}
+}
+</script>
+<script>document.addEventListener("copy",function(e){try{var s=String(window.getSelection()||"");if(s.trim().length<40||!e.clipboardData)return;var u=location.href.split("#")[0];e.clipboardData.setData("text/plain",s+"\n\nVia Noticiário Oeirense - "+u);e.preventDefault()}catch(x){}});</script>
+</body>
+</html>

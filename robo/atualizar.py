@@ -1,0 +1,407 @@
+# Robô do Noticiário Oeirense: busca notícias novas, previsão do tempo e grava a locução.
+# Roda no GitHub Actions (veja .github/workflows/atualizar.yml). Nunca apaga o que já existe se uma fonte falhar.
+import json, re, html, hashlib, unicodedata, subprocess, sys, os
+from datetime import datetime, timedelta, timezone
+from urllib.request import Request, urlopen
+from urllib.parse import urljoin
+import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
+
+TZ = timezone(timedelta(hours=-3))
+AGORA = datetime.now(TZ)
+RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ARQ = os.path.join(RAIZ, "dados.json")
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
+MAX_NOVAS = 15      # páginas novas lidas por execução
+MAX_LISTA = 40      # notícias guardadas
+DIAS = 10           # notícias mais velhas que isso saem
+
+
+def baixar(url, t=20):
+    r = Request(url, headers={"User-Agent": UA, "Accept-Language": "pt-BR,pt;q=0.9"})
+    with urlopen(r, timeout=t) as f:
+        b = f.read()
+        cs = f.headers.get_content_charset() or "utf-8"
+    try:
+        return b.decode(cs, "replace")
+    except LookupError:
+        return b.decode("utf-8", "replace")
+
+
+def sem_acento(s):
+    return "".join(c for c in unicodedata.normalize("NFD", s.lower()) if unicodedata.category(c) != "Mn")
+
+
+def limpar(s):
+    s = re.sub(r"<[^>]+>", " ", html.unescape(s or ""))
+    s = re.sub(r"\s+", " ", s).strip()
+    s = re.sub(r"\s*(O post|A postagem) .* apareceu primeiro em .*$", "", s)
+    s = re.sub(r"^Portal Integra..o\s*[–-]\s*Not.cias de Oeiras, Sul do Piau. e Regi.o\s*", "", s)
+    return s
+
+
+def resumo(s, n=160):
+    s = limpar(s)
+    m = re.match(r"(.{40,}?[.!?])\s", s + " ")
+    if m and len(m.group(1)) <= n:
+        return m.group(1).strip()
+    if len(s) <= n:
+        return s
+    corte = s[:n]
+    p = max(corte.rfind(". "), corte.rfind("; "))
+    return (corte[: p + 1] if p > 80 else corte.rsplit(" ", 1)[0] + "...").strip()
+
+
+REGIAO = ["oeiras", "colonia do piaui", "sao jose do peixe", "francinopolis", "sao miguel do fidalgo", "santa rosa do piaui",
+          "ipiranga do piaui", "tanque do piaui", "cajazeiras do piaui", "sao joao da varjota", "valenca do piaui", "picos",
+          "aroeiras do itaim", "floriano", "pio ix", "santo inacio do piaui", "nazare do piaui", "wall ferraz", "dom expedito",
+          "inhuma", "elesbao veloso", "sao francisco do piaui", "bocaina", "itainopolis", "paqueta", "pimenteiras", "piaui", "pi-"]
+
+
+def regional(txt):
+    t = sem_acento(txt)
+    return any(r in t for r in REGIAO)
+
+
+CATS = [
+    ("Polícia", "police", ["preso", "presa", "prisao", "policia", "delegacia", "suspeito", "crime", "homicid", "assassin", "trafico", "droga", "furto", "roubo", "assalto", "operacao", "pm ", "pm-", "flagrante", "morre", "morto", "acidente", "baleado", "esfaque"]),
+    ("Política", "court", ["prefeito", "vereador", "camara", "eleic", "deputad", "senador", "governador", "mpf", "ministerio publico", "licitac", "tcu", "tce", "denuncia", "justica", "partido"]),
+    ("Saúde", "health", ["saude", "hospital", "vacina", "ubs", "medic", "dengue", "sus ", "samu", "doenca", "atendimento"]),
+    ("Educação", "school", ["escola", "aluno", "estudante", "educac", "professor", "enem", "universid", "ifpi", "uespi", "ufpi", "bolsa", "creche", "matricula"]),
+    ("Esporte", "sport", ["futebol", "campeonato", "jogos", "atleta", "medalha", "torneio", "copa", "esporte", "time "]),
+    ("Cultura", "stage", ["cultura", "show", "festival", "teatro", "musica", "artista", "natal", "festa", "mostra", "patrimonio", "iphan", "historic"]),
+    ("Economia", "money", ["emprego", "empresa", "loja", "comercio", "investimento", "economia", "agro", "safra", "preco", "salario", "vagas"]),
+    ("Cidade", "build", ["obra", "rua", "pavimenta", "agua", "energia", "moradia", "casa", "praca", "reforma", "prefeitura", "chuva", "estrada"]),
+]
+
+
+def classificar(titulo, txt):
+    t = " " + sem_acento(titulo + " " + titulo + " " + txt) + " "
+    melhor, pontos = ("Cidade", "build"), 0
+    for cat, k, chaves in CATS:
+        p = sum(t.count(c) for c in chaves)
+        if p > pontos:
+            melhor, pontos = (cat, k), p
+    cat, k = melhor
+    tl = sem_acento(titulo)
+    if cat == "Cultura" and "natal" in tl:
+        k = "christmas"
+    if cat == "Cidade" and ("chuva" in tl or "temporal" in tl):
+        k = "storm"
+    if cat == "Cidade" and ("estrada" in tl or "rodovia" in tl or "br-" in tl or "pi-" in tl):
+        k = "road"
+    if cat == "Cidade" and "agua" in tl:
+        k = "water"
+    if cat == "Economia" and "agro" in tl:
+        k = "agro"
+    if cat == "Polícia" and ("acidente" in tl or "bate" in tl or "moto" in tl):
+        k = "road"
+    if cat == "Cidade" and "oeiras" not in sem_acento(titulo + " " + txt):
+        cat = "Região"
+    return cat, k
+
+
+def meta(pagina, nome):
+    for pat in (rf'<meta[^>]+(?:property|name)=["\']{nome}["\'][^>]+content=["\']([^"\']*)["\']',
+                rf'<meta[^>]+content=["\']([^"\']*)["\'][^>]+(?:property|name)=["\']{nome}["\']'):
+        m = re.search(pat, pagina, re.I)
+        if m:
+            return html.unescape(m.group(1)).strip()
+    return ""
+
+
+def ler_pagina(url):
+    p = baixar(url)
+    titulo = meta(p, "og:title") or limpar((re.search(r"<title>(.*?)</title>", p, re.S | re.I) or [None, ""])[1])
+    titulo = re.sub(r"\s*[|\-–]\s*(O Oeirense|Mural da Vila|Portal Integra[cç][aã]o|Prefeitura.*)$", "", titulo).strip()
+    desc = meta(p, "og:description") or meta(p, "description")
+    quando = meta(p, "article:published_time") or meta(p, "og:updated_time")
+    if not quando:
+        m = re.search(r'"datePublished"\s*:\s*"([^"]+)"', p)
+        quando = m.group(1) if m else ""
+    if not desc:
+        m = re.search(r"<article.*?<p[^>]*>(.*?)</p>", p, re.S | re.I)
+        desc = m.group(1) if m else ""
+    return titulo, resumo(desc), quando
+
+
+def data_de(txt):
+    if not txt:
+        return None
+    try:
+        d = datetime.fromisoformat(txt.replace("Z", "+00:00"))
+        return d.astimezone(TZ) if d.tzinfo else d.replace(tzinfo=TZ)
+    except Exception:
+        pass
+    try:
+        return parsedate_to_datetime(txt).astimezone(TZ)
+    except Exception:
+        return None
+
+
+# ---------- fontes ----------
+def fonte_feed(url, nome):
+    xml = baixar(url)
+    raiz = ET.fromstring(xml.encode("utf-8"))
+    out = []
+    for it in raiz.iter("item"):
+        t = limpar(it.findtext("title"))
+        link = (it.findtext("link") or "").strip()
+        d = data_de(it.findtext("pubDate"))
+        desc = resumo(it.findtext("description") or "")
+        if t and link:
+            out.append({"t": t, "u": link, "dt": d, "s": desc, "f": nome})
+    return out
+
+
+def fonte_links(url, nome, padrao):
+    p = baixar(url)
+    vistos, out = set(), []
+    for m in re.finditer(r'href=["\']([^"\']+)["\']', p):
+        u = urljoin(url, html.unescape(m.group(1))).split("#")[0]
+        if re.search(padrao, u) and u not in vistos:
+            vistos.add(u)
+            out.append({"u": u, "f": nome})
+    return out[:15]
+
+
+FONTES = [
+    lambda: fonte_feed("https://portalintegracao.com.br/feed/", "Portal Integração"),
+    lambda: fonte_feed("https://ooeirense.com.br/feed/", "O Oeirense"),
+    lambda: fonte_links("https://ooeirense.com.br/", "O Oeirense", r"^https://ooeirense\.com\.br/[a-z0-9-]+/[a-z0-9-]{25,}/?$"),
+    lambda: fonte_links("https://www.muraldavila.com.br/", "Mural da Vila", r"^https://www\.muraldavila\.com\.br/noticias/[a-z0-9-]+-\d+\.html$"),
+    lambda: fonte_links("https://oeiras.pi.gov.br/oeiras/portalnoticias", "Prefeitura de Oeiras", r"^https://oeiras\.pi\.gov\.br/oeiras/portalnoticias/noticia/\d{2}-\d{2}-\d{4}/[a-z0-9-]+"),
+]
+LOCAIS = {"O Oeirense", "Mural da Vila", "Prefeitura de Oeiras"}
+
+
+ANUNCIO = ["oferta", "desconto", "promocao", "imperdive", "aproveite", "patrocinad", "publieditorial", "sorteio de premios"]
+
+
+def palavras(t):
+    return {w for w in re.findall(r"[a-z0-9]+", sem_acento(t)) if len(w) > 3}
+
+
+def parecida(t, titulos):
+    a = palavras(t)
+    if not a:
+        return False
+    return any(len(a & b) / max(1, min(len(a), len(b))) >= 0.6 for b in titulos)
+
+
+def chave_url(u):
+    return re.sub(r"^https?://(www\.)?", "", u).rstrip("/").lower()
+
+
+def atualizar_noticias(d):
+    lista = d.get("noticias", [])
+    conhecidas = {chave_url(n["u"]) for n in lista}
+    titulos = [palavras(n["t"]) for n in lista]
+    prox = max([n.get("id", 0) for n in lista] + [0]) + 1
+    novas, lidas = [], 0
+    for f in FONTES:
+        try:
+            itens = f()
+        except Exception as e:
+            print("fonte falhou:", e, file=sys.stderr)
+            continue
+        for it in itens:
+            k = chave_url(it["u"])
+            if k in conhecidas:
+                continue
+            conhecidas.add(k)
+            t, s, dt = it.get("t", ""), it.get("s", ""), it.get("dt")
+            if t and (not regional(t) or parecida(t, titulos)):
+                continue
+            if s and (len(s) < 60 or sem_acento(s).startswith(sem_acento(t)[:40])):
+                s = ""
+            if (not t or not s or not dt) and lidas < MAX_NOVAS:
+                lidas += 1
+                try:
+                    t2, s2, q = ler_pagina(it["u"])
+                    t, s = t or t2, s or s2
+                    dt = dt or data_de(q)
+                except Exception as e:
+                    print("página falhou:", it["u"], e, file=sys.stderr)
+            if not t:
+                continue
+            if not dt:
+                m = re.search(r"/(\d{2})-(\d{2})-(\d{4})/", it["u"])
+                dt = datetime(int(m.group(3)), int(m.group(2)), int(m.group(1)), tzinfo=TZ) if m else AGORA
+            if dt < AGORA - timedelta(days=DIAS):
+                continue
+            if not regional(t + " " + s) or parecida(t, titulos):
+                continue
+            if any(x in sem_acento(t + " " + s) for x in ANUNCIO):
+                continue
+            titulos.append(palavras(t))
+            cat, kk = classificar(t, s)
+            lo = 1 if "oeiras" in sem_acento(t + " " + s) else 0
+            tem_hora = not (dt.hour == 0 and dt.minute == 0)
+            novas.append({"c": cat, "lo": lo, "d": dt.strftime("%Y-%m-%d"), "h": dt.strftime("%Hh%M") if tem_hora else "",
+                          "t": t, "s": s or "Leia a matéria completa na fonte.", "f": it["f"], "u": it["u"], "k": kk, "id": prox})
+            prox += 1
+    limite = (AGORA - timedelta(days=DIAS)).strftime("%Y-%m-%d")
+    lista = [n for n in novas + lista if n.get("d", "") >= limite or n.get("dest")]
+    lista.sort(key=lambda n: (n.get("d", ""), n.get("h") or "00h00"), reverse=True)
+    d["noticias"] = lista[:MAX_LISTA]
+    print(f"{len(novas)} notícia(s) nova(s)")
+    return len(novas)
+
+
+
+# ---------- urgente (Brasil e mundo) ----------
+FEEDS_URG = [("https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml", "Agência Brasil"),
+             ("https://g1.globo.com/rss/g1/", "g1"),
+             ("https://www.cnnbrasil.com.br/feed/", "CNN Brasil")]
+URG_CHAVES = ["urgente", "tiroteio", "operacao policial", "massacre", "chacina", "atentado", "ataque terrorista",
+              "explosao", "terremoto", "tsunami", "furacao", "ciclone", "enchente", "inundac", "deslizamento", "desabamento",
+              "queda de aviao", "acidente aereo", "aviao cai", "aeronave cai", "rompimento de barragem", "barragem rompe", "apagao",
+              "bombardeio", "estado de sitio", "estado de calamidade", "calamidade publica", "refens", "evacuac",
+              "incendio de grandes proporcoes", "renuncia", "e eleito", "golpe de estado"]
+URG_FORA = ["quem era", "veja ", "video:", "assista", "se despedem", "despedida", "sepultad", "velorio", "enterro", "receita",
+            "horoscopo", "bbb", "novela", "jogo de hoje", "onde assistir", "melhores momentos"]
+NUM = r"(\d{1,4}|tres|quatro|cinco|seis|sete|oito|nove|dez|dezenas|centenas)"
+
+
+def e_urgente(txt):
+    t = " " + txt + " "
+    if any(x in t for x in URG_FORA):
+        return False
+    if any(c in t for c in URG_CHAVES):
+        return True
+    m = re.search(NUM + r"\s+(mortos|mortes|vitimas|feridos|pessoas morrem|morrem)", t)
+    if m:
+        n = m.group(1)
+        return (not n.isdigit()) or int(n) >= 3
+    return False
+
+
+def atualizar_urgente(d):
+    antigos = d.get("urgente", [])
+    vistos = {chave_url(u["u"]) for u in antigos}
+    tit = [palavras(u["t"]) for u in antigos]
+    novos = []
+    for url, nome in FEEDS_URG:
+        try:
+            itens = fonte_feed(url, nome)
+        except Exception as e:
+            print("urgente falhou:", nome, e, file=sys.stderr)
+            continue
+        for it in itens:
+            if not it.get("dt") or AGORA - it["dt"] > timedelta(hours=12):
+                continue
+            k = chave_url(it["u"])
+            txt = sem_acento(it["t"] + " " + (it.get("s") or ""))
+            if k in vistos or parecida(it["t"], tit) or not e_urgente(sem_acento(it["t"])):
+                continue
+            if any(x in txt for x in ANUNCIO):
+                continue
+            vistos.add(k)
+            tit.append(palavras(it["t"]))
+            novos.append({"t": it["t"], "s": resumo(it.get("s") or "", 180), "u": it["u"], "f": nome,
+                          "dt": it["dt"].strftime("%Y-%m-%dT%H:%M:00-03:00")})
+    lim = (AGORA - timedelta(hours=24)).strftime("%Y-%m-%dT%H:%M")
+    L = [u for u in novos + antigos if u.get("dt", "") >= lim]
+    L.sort(key=lambda u: u["dt"], reverse=True)
+    d["urgente"] = L[:8]
+    print(f"{len(novos)} urgente(s) nova(s)")
+    return len(novos)
+
+
+# ---------- mais lidas (GoatCounter) ----------
+def atualizar_mais_lidas(d):
+    tok = os.environ.get("GOATCOUNTER_TOKEN", "").strip()
+    if not tok:
+        return
+    try:
+        ini = (AGORA - timedelta(days=2)).strftime("%Y-%m-%d")
+        r = Request(f"https://noticiariooeirense.goatcounter.com/api/v0/stats/hits?start={ini}&limit=20",
+                    headers={"Authorization": "Bearer " + tok, "Content-Type": "application/json", "User-Agent": UA})
+        with urlopen(r, timeout=20) as f:
+            j = json.loads(f.read().decode("utf-8"))
+        pg = []
+        for h in j.get("hits", []):
+            path = (h.get("path") or "").lstrip("/")
+            if path.startswith("n/") and path.endswith(".html") and path not in pg:
+                pg.append(path)
+        d["maislidas"] = pg[:5]
+    except Exception as e:
+        print("mais lidas falhou:", e, file=sys.stderr)
+
+# ---------- tempo ----------
+WMO = {0: "Céu limpo", 1: "Sol com poucas nuvens", 2: "Sol com algumas nuvens", 3: "Sol com muitas nuvens", 45: "Nevoeiro", 48: "Nevoeiro",
+       51: "Garoa", 53: "Garoa", 55: "Garoa", 61: "Chuva fraca", 63: "Chuva", 65: "Chuva forte", 80: "Sol e pancadas de chuva",
+       81: "Sol, pancadas de chuva", 82: "Chuva forte", 95: "Sol, pancadas de chuva e trovoadas", 96: "Chuva com trovoadas", 99: "Chuva com trovoadas"}
+
+
+def atualizar_tempo(d):
+    try:
+        u = ("https://api.open-meteo.com/v1/forecast?latitude=-7.025&longitude=-42.131&daily=weather_code,temperature_2m_max,"
+             "temperature_2m_min,precipitation_probability_max&timezone=America%2FFortaleza&forecast_days=5")
+        j = json.loads(baixar(u))["daily"]
+        dias = []
+        for i, dia in enumerate(j["time"]):
+            dias.append([dia, round(j["temperature_2m_min"][i]), round(j["temperature_2m_max"][i]),
+                         WMO.get(j["weather_code"][i], "Sol com nuvens"), int(j["precipitation_probability_max"][i] or 0)])
+        d["tempo"] = {"fonte": "Open-Meteo", "u": "https://open-meteo.com/", "dias": dias}
+    except Exception as e:
+        print("tempo falhou:", e, file=sys.stderr)
+
+
+# ---------- locução ----------
+def manchetes(d):
+    N = d["noticias"]
+    lead = next((n for n in N if n.get("dest")), None)
+    ordem = ([lead] if lead else []) + [n for n in N if n is not lead]
+    return [n["t"] for n in ordem[:6]]
+
+
+def gravar_voz(d):
+    tit = manchetes(d)
+    chave = hashlib.sha1("|".join(tit).encode()).hexdigest()[:10]
+    if d.get("voz_t") == chave and os.path.exists(os.path.join(RAIZ, "manchetes.mp3")):
+        return
+    lig = ["Primeiro:", "Também hoje:", "Em seguida:", "E mais:", "Outra notícia:", "Por fim:"]
+    txt = "Noticiário Oeirense. Estas são as principais notícias. " + " ".join(f"{lig[i]} {t}." for i, t in enumerate(tit)) + \
+          " Essas e outras notícias você acompanha aqui, no Noticiário Oeirense."
+    try:
+        subprocess.run(["edge-tts", "--voice", "pt-BR-AntonioNeural", "--rate=-6%", "--text", txt,
+                        "--write-media", os.path.join(RAIZ, "manchetes.mp3")], check=True, timeout=120)
+        d["voz"] = AGORA.strftime("%Y%m%d%H%M")
+        d["voz_t"] = chave
+    except Exception as e:
+        print("voz falhou:", e, file=sys.stderr)
+        d.pop("voz", None)
+        d.pop("voz_t", None)
+
+
+def main():
+    d = json.load(open(ARQ, encoding="utf-8"))
+    novas = atualizar_noticias(d)
+    novas += atualizar_urgente(d)
+    ultima = data_de(d.get("atualizado", ""))
+    if not novas and ultima and AGORA - ultima < timedelta(minutes=30):
+        print("nada novo; sem publicar")  # economiza publicações do GitHub Pages
+        return
+    atualizar_tempo(d)
+    atualizar_mais_lidas(d)
+    gravar_voz(d)
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import paginas
+        paginas.gerar(d)
+    except Exception as e:
+        print("páginas falharam:", e, file=sys.stderr)
+    d.pop("gh_erro", None)
+    d["atualizado"] = AGORA.strftime("%Y-%m-%dT%H:%M:00-03:00")
+    json.dump(d, open(ARQ, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    if False:
+        open(os.path.join(RAIZ, "sitemap.xml"), "w", encoding="utf-8").write(
+            '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+            f' <url><loc>https://noticiariooeirense.github.io/</loc><lastmod>{AGORA.strftime("%Y-%m-%dT%H:%M:00-03:00")}</lastmod>'
+            '<changefreq>hourly</changefreq><priority>1.0</priority></url>\n</urlset>\n')
+
+
+if __name__ == "__main__":
+    main()
