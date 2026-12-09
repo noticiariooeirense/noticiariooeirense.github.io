@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T16:27:00-03:00",
+ "atualizado": "2026-12-09T16:37:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -720,6 +720,13 @@
  "voz_t": "e742ab52cc",
  "urgente": [
   {
+   "t": "Tempestade no Paraguai desaloja 3 mil famílias e deixa pelo menos 11 mortos",
+   "s": "Temporal de mais de 100 km/h tirou a energia de 80% da população da região metropolitana da capital e 25% no resto do país;",
+   "u": "https://www.cnnbrasil.com.br/internacional/tempestade-no-paraguai-desaloja-familias-e-deixa-mortos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T16:16:00-03:00"
+  },
+  {
    "t": "Capotamento deixa três feridos e provoca congestionamento na Castello Branco em São Roque",
    "s": "Utilitário capotou na rodovia Castello Branco, em São Roque (SP), deixou três ocupantes feridos e provocou congestionamento de cerca de três quilômetros Portal...",
    "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/09/capotamento-deixa-feridos-e-provoca-congestionamento-na-castello-branco-em-sao-roque.ghtml",
@@ -767,21 +774,68 @@
    "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/09/enchentes-capivari-tem-83-pontos-de-interdicoes-e-aulas-na-rede-municipal-seguem-suspensas-ate-sexta-entenda.ghtml",
    "f": "g1",
    "dt": "2026-12-09T11:10:00-03:00"
-  },
-  {
-   "t": "Capotamento de carro deixa um morto e três feridos em Guaratinguetá",
-   "s": "Uma pessoa morreu e outras três ficaram feridas após um carro capotar na madrugada desta quarta-feira (9), em uma área rural de Guaratinguetá, no interior de...",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/09/capotamento-de-carro-deixa-um-morto-e-tres-feridos-em-guaratingueta.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T10:43:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Vendas de veículos batem recorde, mas produção cai em novembro, diz Anfavea",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/vendas-de-veiculos-batem-recorde-mas-producao-cai-em-novembro-diz-anfavea/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T16:33:00-03:00"
+  },
+  {
+   "t": "Concurso da Saúde de Porto Velho: locais de prova já estão disponíveis; veja horários",
+   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/09/concurso-da-saude-de-porto-velho-locais-de-prova-ja-estao-disponiveis-veja-horarios.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:30:00-03:00"
+  },
+  {
+   "t": "Chuvas em Piracicaba: prefeito anuncia auxílio de até R$ 3 mil e isenção na conta de água para famílias atingidas",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/09/chuvas-em-piracicaba-prefeito-anuncia-auxilio-de-ate-r-3-mil-e-isencao-na-conta-de-agua-para-familias-atingidas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:30:00-03:00"
+  },
+  {
+   "t": "Anta é encontrada circulando por ruas em cidade no interior de SP",
+   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/09/anta-e-encontrada-circulando-por-ruas-em-cidade-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:27:00-03:00"
+  },
+  {
+   "t": "Turismo no RN cresce 6,8% em 2025 e alcança receita recorde de R$ 12,9 bilhões",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/09/turismo-no-rn-cresce-68percent-em-2025-e-alcanca-receita-recorde-de-r-129-bilhoes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T16:25:00-03:00"
+  },
+  {
+   "t": "França dá 1° passo para fabricar míssil de longo alcance inédito na Europa",
+   "u": "https://www.cnnbrasil.com.br/internacional/franca-da-1-passo-para-fabricar-missil-de-longo-alcance-inedito-na-europa/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T16:25:00-03:00"
+  },
+  {
+   "t": "Vídeo: Cidade da Rússia enfrenta incêndios após ataque ucraniano",
+   "u": "https://www.cnnbrasil.com.br/internacional/video-cidade-da-russia-enfrenta-incendios-apos-ataque-ucraniano/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T16:25:00-03:00"
+  },
+  {
+   "t": "STF mantém exigência de consulta prévia a indígenas em obras públicas",
+   "u": "https://www.cnnbrasil.com.br/politica/stf-mantem-exigencia-de-consulta-previa-a-indigenas-em-obras-publicas/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T16:24:00-03:00"
+  },
   {
    "t": "IBGE divulga dados sobre nascimento, casamento, divórcio e óbitos em Sergipe; veja números por cidade",
    "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/09/ibge-nascimento-casamento-divorcio-obitos-sergipe.ghtml",
    "f": "g1",
    "dt": "2026-12-09T16:24:00-03:00"
+  },
+  {
+   "t": "Palmeiras x Mamelodi Sundowns: horário e onde assistir ao Intercontinental",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/palmeiras-x-mamelodi-sundowns-horario-e-onde-assistir-ao-intercontinental/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T16:23:00-03:00"
   },
   {
    "t": "PF entrega ao STF novo relatório sobre menções ao ministro André Mendonça no celular de Vorcaro",
@@ -826,10 +880,22 @@
    "dt": "2026-12-09T16:18:00-03:00"
   },
   {
+   "t": "Queda de torre de energia deixa seis mortos em Minas Gerais",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/queda-de-torre-de-energia-deixa-seis-mortos-em-minas-gerais/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T16:17:00-03:00"
+  },
+  {
    "t": "VÍDEOS: MG1 de quarta-feira, 9 de dezembro de 2026",
    "u": "https://g1.globo.com/mg/minas-gerais/videos-mg1/playlist/videos-mg1-de-quarta-feira-9-de-dezembro-de-2026.ghtml",
    "f": "g1",
    "dt": "2026-12-09T16:17:00-03:00"
+  },
+  {
+   "t": "Tempestade no Paraguai desaloja 3 mil famílias e deixa pelo menos 11 mortos",
+   "u": "https://www.cnnbrasil.com.br/internacional/tempestade-no-paraguai-desaloja-familias-e-deixa-mortos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T16:16:00-03:00"
   },
   {
    "t": "Ex-policiais civis do Paraná condenados à prisão por desvio de mercadorias do Paraguai apreendidas estão foragidos",
@@ -848,6 +914,12 @@
    "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/09/capotamento-deixa-feridos-e-provoca-congestionamento-na-castello-branco-em-sao-roque.ghtml",
    "f": "g1",
    "dt": "2026-12-09T16:12:00-03:00"
+  },
+  {
+   "t": "Nunes pede reunião com Lula para destravar empréstimos para São Paulo",
+   "u": "https://www.cnnbrasil.com.br/politica/nunes-pede-reuniao-com-lula-para-destravar-emprestimos-para-sao-paulo/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T16:11:00-03:00"
   },
   {
    "t": "Você busca o melhor médico para seu filho e o melhor contador para sua empresa?",
@@ -884,78 +956,6 @@
    "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/09/policia-investiga-se-prefeitura-tinha-licenca-para-descartar-lixo-em-area-de-secretaria-municipal-de-macapa.ghtml",
    "f": "g1",
    "dt": "2026-12-09T16:09:00-03:00"
-  },
-  {
-   "t": "Câmara do Rio aprova em 1ª discussão projeto que cria taxa de até R$ 20 por dia para turistas",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/09/camara-do-rio-aprova-em-1a-discussao-projeto-que-cria-taxa-de-ate-r-20-por-dia-para-turistas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T16:09:00-03:00"
-  },
-  {
-   "t": "Forte temporal atinge estrutura de evento em município gaúcho na fronteira com a Argentina",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/09/temporal-estragos-rs.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T16:08:00-03:00"
-  },
-  {
-   "t": "Comerciante morre após tentar defender cachorro de ataque; vídeo",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/09/comerciante-morre-apos-tentar-defender-cachorro-de-ataque-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T16:07:00-03:00"
-  },
-  {
-   "t": "Conta de luz fica mais cara em Rondônia a partir de dezembro; veja o aumento",
-   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/09/conta-de-luz-fica-mais-cara-em-rondonia-a-partir-de-dezembro-veja-o-aumento.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T16:05:00-03:00"
-  },
-  {
-   "t": "Morre estudante de 19 anos atropelado por motorista de caminhonete que fugiu em Taquaritinga, SP",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/09/morre-estudante-de-19-anos-atropelado-por-motorista-de-caminhonete-que-fugiu-em-taquaritinga-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T16:05:00-03:00"
-  },
-  {
-   "t": "Vereador de Cuiabá é nomeado novo secretário de Educação de MT",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/09/vereador-de-cuiaba-e-nomeado-novo-secretario-de-educacao-de-mt.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T16:01:00-03:00"
-  },
-  {
-   "t": "Fed eleva juros dos EUA para a faixa de 4% a 4,25% ao ano",
-   "u": "https://g1.globo.com/economia/noticia/2026/12/09/decisao-fed-dezembro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T16:00:00-03:00"
-  },
-  {
-   "t": "EUA: Câmara vota para evitar shutdown, mas impasse no Senado continua",
-   "u": "https://www.cnnbrasil.com.br/internacional/eua-camara-vota-para-evitar-shutdown-mas-impasse-no-senado-continua/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T16:00:00-03:00"
-  },
-  {
-   "t": "Motociclista é preso suspeito de ameaçar mulher e provocar queda durante tentativa de roubo em Presidente Prudente",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/09/motociclista-e-preso-suspeito-de-ameacar-mulher-e-provocar-queda-durante-tentativa-de-roubo-em-presidente-prudente.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:59:00-03:00"
-  },
-  {
-   "t": "EUA planejam testar armas espaciais em 2027, diz secretário da Força Aérea",
-   "u": "https://www.cnnbrasil.com.br/internacional/eua-planejam-testar-armas-espaciais-em-2027-diz-secretario-da-forca-aerea/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T15:58:00-03:00"
-  },
-  {
-   "t": "Prazo prorrogado para CNH vencida acaba hoje; veja se sua renovação pode ser grátis",
-   "u": "https://g1.globo.com/carros/noticia/2026/12/09/cnh-prazo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:57:00-03:00"
-  },
-  {
-   "t": "Polícia prende mulher suspeita de maus-tratos contra pit bull em Piraju; animal foi resgatado",
-   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/09/policia-prende-mulher-suspeita-de-maus-tratos-contra-pit-bull-em-piraju-animal-foi-resgatado.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:57:00-03:00"
   }
  ]
 }
