@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T19:01:00-03:00",
+ "atualizado": "2026-12-09T19:11:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,6 +778,126 @@
  ],
  "nacional": [
   {
+   "t": "Júri absolve PM denunciado por atirar e matar ajudante de pedreiro que já estava rendido em SP",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/09/juri-absolve-pm-denunciado-por-atirar-e-matar-ajudante-de-pedreiro-que-ja-estava-rendido-em-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T19:09:00-03:00"
+  },
+  {
+   "t": "Morre Bruno Quick, diretor técnico do Sebrae e referência na defesa dos pequenos negócios no Brasil",
+   "u": "https://g1.globo.com/empreendedorismo/noticia/2026/12/09/morre-bruno-quick-sebrae.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T19:06:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: NE1 de quarta-feira, 9 de dezembro de 2026",
+   "u": "https://g1.globo.com/pe/pernambuco/videos-ne1/playlist/videos-ne1-de-quarta-feira-9-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T19:05:00-03:00"
+  },
+  {
+   "t": "Assista ao JRO2 desta quarta-feira, 09",
+   "u": "https://g1.globo.com/ro/rondonia/ao-vivo/assista-ao-jro2-desta-quarta-feira-09.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T19:05:00-03:00"
+  },
+  {
+   "t": "Escolta policial e animais sedados: como será a transferência de ursos do zoo de Sorocaba para santuário",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/09/escolta-policial-e-animais-sedados-como-sera-a-transferencia-de-ursos-do-zoo-de-sorocaba-para-santuario.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T19:05:00-03:00"
+  },
+  {
+   "t": "DPE-PA abre 100 vagas de estágio em direito com inscrições até 8 de janeiro; saiba como se inscrever",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/09/dpe-pa-abre-100-vagas-de-estagio-em-direito-com-inscricoes-ate-8-de-janeiro-saiba-como-se-inscrever.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T19:04:00-03:00"
+  },
+  {
+   "t": "Estudantes de escola pública do AP unem marabaixo e robótica e vencem prêmio nacional",
+   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/09/estudantes-de-escola-publica-do-ap-unem-marabaixo-e-robotica-e-vencem-premio-nacional.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T19:03:00-03:00"
+  },
+  {
+   "t": "Adolescente que estava desaparecido é encontrado carbonizado em antiga pista de kart em RO",
+   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/09/adolescente-que-estava-desaparecido-e-encontrado-carbonizado-em-antiga-pista-de-kart-em-ro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T19:03:00-03:00"
+  },
+  {
+   "t": "AO VIVO: Assista ao JAC2 com Quésia Melo",
+   "u": "https://g1.globo.com/ac/acre/ao-vivo/ao-vivo-assista-ao-jac2-com-quesia-melo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T19:03:00-03:00"
+  },
+  {
+   "t": "Jensen Huang, CEO da Nvidia terá salário de apenas US$ 1 por ano até 2028",
+   "u": "https://g1.globo.com/economia/noticia/2026/12/09/jensen-huang-ceo-da-nvidia-tera-salario-de-apenas-us-1-por-ano-ate-2028.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T19:02:00-03:00"
+  },
+  {
+   "t": "Assista aos telejornais da TV Liberal",
+   "u": "https://g1.globo.com/pa/para/ao-vivo/assista-aos-telejornais-da-tv-liberal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T19:02:00-03:00"
+  },
+  {
+   "t": "Prejuízo com ataque hacker ao IPREM de Machado ultrapassa R$ 5,7 milhões",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/09/prejuizo-com-ataque-hacker-ao-iprem-de-machado-ultrapassa-r-57-milhoes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:59:00-03:00"
+  },
+  {
+   "t": "Chuva causa queda de postes, muros e árvores em cidade no interior de SP",
+   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/09/chuva-causa-queda-de-postes-muros-e-arvores-em-cidade-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:57:00-03:00"
+  },
+  {
+   "t": "Assista ao Jornal Vanguarda ao vivo no g1",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/ao-vivo/assista-ao-jornal-vanguarda-ao-vivo-no-g1.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:57:00-03:00"
+  },
+  {
+   "t": "Câmara de Fortaleza começa a discutir projeto que prevê calçadas mais largas e incentivos para reformas no Centro",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/09/camara-de-fortaleza-comeca-a-discutir-projeto-que-preve-calcadas-mais-largas-e-incentivos-para-reformas-no-centro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:56:00-03:00"
+  },
+  {
+   "t": "Morte de mulher soterrada em Caruaru foi causada por acidente, diz polícia",
+   "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/09/morte-de-mulher-soterrada-em-caruaru-foi-causada-por-acidente-diz-policia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:56:00-03:00"
+  },
+  {
+   "t": "Caso Beatriz: após quase 11 anos, júri de Marcelo da Silva é marcado para abril de 2027, em Petrolina",
+   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/09/caso-beatriz-apos-quase-11-anos-juri-de-marcelo-da-silva-e-marcado-para-abril-de-2027-em-petrolina.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:56:00-03:00"
+  },
+  {
+   "t": "Brasil cai para 3º no ranking de maiores juros reais do mundo após Copom manter Selic; veja lista",
+   "u": "https://g1.globo.com/economia/noticia/2026/12/09/ranking-juro-real-dezembro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:54:00-03:00"
+  },
+  {
+   "t": "Organização que administra hospitais 28 de Agosto e Dona Lindu aponta dívida de R$ 79 milhões do Governo do AM",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/09/organizacao-que-administra-hospitais-28-de-agosto-e-dona-lindu-aponta-divida-de-r-79-milhoes-do-governo-do-am.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:54:00-03:00"
+  },
+  {
+   "t": "Pesadelo recorrente: enxurrada alaga ruas, invade casas e destrói móveis de moradores em Campo Grande: 'Estamos esquecidos'",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/09/pesadelo-recorrente-enxurrada-alaga-ruas-invade-casas-e-destroi-moveis-de-moradores-em-campo-grande-estamos-esquecidos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T18:54:00-03:00"
+  },
+  {
    "t": "Copom mantém taxa básica de juros da economia em 13,75% ao ano",
    "u": "https://g1.globo.com/economia/noticia/2026/12/09/copom-mantem-taxa-basica-de-juros-da-economia-em-1375percent-ao-ano.ghtml",
    "f": "g1",
@@ -836,126 +956,6 @@
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/09/parcaes-cidade-de-sp-tem-246-parques-para-cachorros-numero-de-pets-nos-lares-da-capital-quase-dobrou-em-dez-anos.ghtml",
    "f": "g1",
    "dt": "2026-12-09T18:47:00-03:00"
-  },
-  {
-   "t": "Justiça determina que homem que se masturbou em academia de condomínio na BA pague R$ 25 mil de indenização",
-   "u": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/09/justica-determina-indenizacao-para-vitima-de-homem-que-se-masturbou-em-academia-de-feira-de-santana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T18:45:00-03:00"
-  },
-  {
-   "t": "Jovem entra em área alagada e salva cachorro durante enchente em Lençóis Paulista; VÍDEO",
-   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/09/jovem-entra-em-area-alagada-e-salva-cachorro-durante-enchente-em-lencois-paulista-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T18:45:00-03:00"
-  },
-  {
-   "t": "Câmara deve votar projeto que aumenta impostos de big techs e bancos",
-   "u": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T18:45:00-03:00"
-  },
-  {
-   "t": "De pedido para trocar roupa de bebê a câmera estragada: veja detalhes do sequestro de recém-nascido em hospital de Goiânia há quase 30 anos que nunca foi desvendado",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/09/de-pedido-para-trocar-roupa-de-bebe-a-camera-estragada-veja-detalhes-do-sequestro-de-recem-nascido-em-hospital-de-goiania-ha-quase-30-anos-que-nunca-foi-desvendado.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T18:44:00-03:00"
-  },
-  {
-   "t": "Freio a pautas-bomba deve ser ajuda do STF a Lula 4",
-   "u": "https://www.cnnbrasil.com.br/politica/freio-a-pautas-bomba-deve-ser-ajuda-do-stf-a-lula-4/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T18:43:00-03:00"
-  },
-  {
-   "t": "EPTV 2 Campinas ao vivo",
-   "u": "https://g1.globo.com/sp/campinas-regiao/ao-vivo/veja-o-eptv-2-campinas-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T18:43:00-03:00"
-  },
-  {
-   "t": "Siga o EPTV 2 Ribeirão e Franca",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T18:42:00-03:00"
-  },
-  {
-   "t": "Estiagem faz Barragem do Poxim perder 5,5% do volume de água em um mês na Grande Aracaju; veja gráfico",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/09/barragem-poxim-volume-de-agua-grande-aracaju-grafico.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T18:42:00-03:00"
-  },
-  {
-   "t": "Rapper Vandal denuncia racismo em abordagem policial durante festa religiosa em Salvador: ‘Me senti humilhado’",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/09/vandal-denuncia-racismo-em-abordagem-policial-na-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T18:42:00-03:00"
-  },
-  {
-   "t": "PEC do ajuste fiscal precisa chegar “redonda” para votação, diz relator",
-   "u": "https://www.cnnbrasil.com.br/politica/pec-do-ajuste-fiscal-precisa-chegar-redonda-para-votacao-diz-relator/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T18:41:00-03:00"
-  },
-  {
-   "t": "Círio de N. Sra. da Conceição 2027 terá como tema ‘Maria Imaculada, Mãe que nos busca e leva a Jesus’",
-   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/09/cirio-de-n-sra-da-conceicao-2027-tera-como-tema-maria-imaculada-mae-que-nos-busca-e-leva-a-jesus.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T18:40:00-03:00"
-  },
-  {
-   "t": "Rio de Janeiro registra alta de casos de Covid-19 em novembro",
-   "u": "https://www.cnnbrasil.com.br/saude/rio-de-janeiro-registra-alta-de-casos-de-covid-19-em-novembro/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T18:37:00-03:00"
-  },
-  {
-   "t": "Assista ao BATV da TV Subaé",
-   "u": "https://g1.globo.com/ba/feira-de-santana-regiao/ao-vivo/assista-aos-telejornais-da-tv-subae.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T18:37:00-03:00"
-  },
-  {
-   "t": "Projeto prevê reajuste de 5% para servidores municipais de São José dos Campos",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/09/projeto-preve-reajuste-de-5percent-para-servidores-municipais-de-sao-jose-dos-campos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T18:36:00-03:00"
-  },
-  {
-   "t": "Voo que saiu do Brasil tem todos os 268 passageiros fiscalizados em operação antidrogas na França",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/09/voo-que-saiu-do-brasil-tem-todos-os-268-passageiros-fiscalizados-em-operacao-antidrogas-na-franca.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T18:35:00-03:00"
-  },
-  {
-   "t": "Professor preso por abuso usou material de aula para abordar aluna de 9 anos, diz MP",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/09/professor-preso-por-abuso-usou-material-de-aula-para-abordar-aluna-de-9-anos-diz-mp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T18:32:00-03:00"
-  },
-  {
-   "t": "Homem é preso após agredir estudante com socos na mandíbula e roubar celular em universidade; vídeo",
-   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/09/homem-e-preso-apos-agredir-estudante-com-socos-na-mandibula-e-roubar-celular-em-universidade-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T18:31:00-03:00"
-  },
-  {
-   "t": "Ministério da Saúde destina R$ 1 milhão para ações emergenciais contra impactos da fumaça em Santarém",
-   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/09/ministerio-da-saude-destina-r-1-milhao-para-acoes-emergenciais-contra-impactos-da-fumaca-em-santarem.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T18:31:00-03:00"
-  },
-  {
-   "t": "Homem é preso suspeito de invadir e furtar secretaria municipal no litoral de SP",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/09/homem-e-preso-suspeito-de-invadir-e-furtar-secretaria-municipal-no-litoral-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T18:29:00-03:00"
-  },
-  {
-   "t": "Cigarro eletrônico: entenda os riscos do vape para a saúde",
-   "u": "https://g1.globo.com/saude/noticia/2026/12/09/cigarro-eletronico-vape-saude.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T18:28:00-03:00"
   }
  ]
 }
