@@ -1,6 +1,20 @@
 {
- "atualizado": "2026-12-09T15:36:00-03:00",
+ "atualizado": "2026-12-09T15:46:00-03:00",
  "noticias": [
+  {
+   "c": "Polícia",
+   "lo": 0,
+   "d": "2026-12-09",
+   "h": "15h38",
+   "t": "Operação no Piauí mira esquema de tráfico e lavagem de dinheiro",
+   "s": "Movimentações financeiras que ultrapassam R$ 20,4 milhões estão entre os elementos de uma investigação que resultou no cumprimento de 13 mandados de prisão",
+   "f": "Portal Integração",
+   "u": "https://portalintegracao.com.br/operacao-no-piaui-mira-esquema-de-trafico-e-lavagem-de-dinheiro/",
+   "k": "police",
+   "id": 63,
+   "p": "n/63-operacao-no-piaui-mira-esquema-de-trafico-e-lavagem-de-dinheiro.html",
+   "pi": "n/63.jpg"
+  },
   {
    "c": "Cidade",
    "lo": 1,
@@ -551,20 +565,6 @@
    "id": 15,
    "p": "n/15-prefeitura-de-oeiras-paga-premiacoes-e-bolsas-de-formacao-da-pnab.html",
    "pi": "n/15.jpg"
-  },
-  {
-   "c": "Saúde",
-   "lo": 1,
-   "d": "2026-12-04",
-   "h": "15h11",
-   "t": "Labem divulga programação de atendimentos para dezembro com consultas especializadas, exames e procedimentos em Oeiras",
-   "s": "Laboratório reúne profissionais de diferentes áreas da saúde, com atendimentos em datas específicas e serviços regulares",
-   "f": "Mural da Vila",
-   "u": "https://www.muraldavila.com.br/noticias/labem-divulga-programacao-de-atendimentos-para-dezembro-com-consultas-especializadas-exames-e-procedimentos-em-oeiras-89248.html",
-   "k": "health",
-   "id": 43,
-   "p": "n/43-labem-divulga-programacao-de-atendimentos-para-dezembro-com-consultas.html",
-   "pi": "n/43.jpg"
   }
  ],
  "agenda": [
@@ -716,8 +716,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612091425",
- "voz_t": "a62631603d",
+ "voz": "202612091546",
+ "voz_t": "64c16394e9",
  "urgente": [
   {
    "t": "Bombardeio militar mata 10 suspeitos de integrar grupo criminoso na Colômbia",
@@ -778,10 +778,88 @@
  ],
  "nacional": [
   {
+   "t": "Defesa Civil emite alerta severo para ventos fortes, raios e granizo nas zonas Oeste, Sul e Central de SP",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/09/defesa-civil-emite-alerta-severo-para-ventos-fortes-raios-e-granizo-nas-zonas-oeste-sul-e-central-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:42:00-03:00"
+  },
+  {
+   "t": "Câmara de Vereadores debate orçamento de R$ 4,93 bilhões para Aracaju em 2027",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/09/camara-aracaju-orcamento.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:40:00-03:00"
+  },
+  {
+   "t": "Gestão financeira: como empreendedores podem organizar as contas com a ajuda do ChatGPT",
+   "u": "https://g1.globo.com/empreendedorismo/pegn/especial-publicitario/chatgpt/noticia/2026/12/09/gestao-financeira-como-empreendedores-podem-organizar-as-contas-com-a-ajuda-do-chatgpt.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:39:00-03:00"
+  },
+  {
+   "t": "Cachorrinha é resgatada após ficar presa em bueiro e correr por tubulação em Porto Velho",
+   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/09/cachorrinha-e-resgatada-apos-ficar-presa-em-bueiro-e-correr-por-tubulacao-em-porto-velho.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:37:00-03:00"
+  },
+  {
+   "t": "Netanyahu pede que apoiadores 'se unam e lutem' contra rival; Eisenkot pode tirá-lo do cargo em Israel",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/09/israel-netanyahu-pede-que-apoiadores-se-unam-e-lutem-contra-o-governo-de-eisenkot.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:36:00-03:00"
+  },
+  {
+   "t": "Relator da LDO de 2027 propõe proibir congelamento de pagamento de emendas pelo governo",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/09/relator-da-ldo-de-2027-propoe-proibir-congelamento-de-pagamento-de-emendas-pelo-governo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:35:00-03:00"
+  },
+  {
+   "t": "O conhecimento por trás dos novos sabores da Kinino",
+   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/especial-publicitario/kinino/noticia/2026/12/09/o-conhecimento-por-tras-dos-novos-sabores-da-kinino.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:35:00-03:00"
+  },
+  {
+   "t": "Autorizações de viagem para menores crescem 37% e batem recorde no RN",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/09/autorizacoes-de-viagem-para-menores-crescem-37percent-e-batem-recorde-no-rn.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:35:00-03:00"
+  },
+  {
+   "t": "Idoso morre após ser baleado dentro de casa em Conceição da Barra, no Norte do ES",
+   "u": "https://g1.globo.com/es/espirito-santo/norte-noroeste-es/noticia/2026/12/09/idoso-morre-apos-ser-baleado-dentro-de-casa-em-conceicao-da-barra-no-norte-do-es.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:35:00-03:00"
+  },
+  {
+   "t": "Senado deve votar PEC que prevê corte de emendas parlamentares e redução de gastos públicos",
+   "u": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:35:00-03:00"
+  },
+  {
+   "t": "Homem morre após acidente entre carro e moto em João Pessoa",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/09/homem-morre-apos-acidente-entre-carro-e-moto-em-joao-pessoa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:34:00-03:00"
+  },
+  {
+   "t": "Indígenas Xikrin e Kayapó sofrem impactos de incêndio florestal em Porto de Moz, no Pará",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/09/indigenas-xikrin-e-kayapo-sofrem-impactos-de-incendio-florestal-em-porto-de-moz-no-para.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T15:33:00-03:00"
+  },
+  {
    "t": "Celulares de Vinicius Drumond são entregues à polícia após desaparecimento no local do crime",
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/09/celulares-de-vinicius-drumond-sao-entregues-a-policia-apos-desaparecimento-no-local-do-crime.ghtml",
    "f": "g1",
    "dt": "2026-12-09T15:33:00-03:00"
+  },
+  {
+   "t": "Após adiar decisão, UE propõe novas exigências para avicultura",
+   "u": "https://www.cnnbrasil.com.br/agro/apos-adiar-decisao-ue-propoe-novas-exigencias-para-avicultura/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T15:32:00-03:00"
   },
   {
    "t": "Câmara deve votar projeto que aumenta impostos de big techs, bancos e produtores rurais de alta renda",
@@ -794,6 +872,12 @@
    "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/09/quando-desmatamento-cai-queimadas-aumentam-por-que-o-fogo-avanca-na-amazonia-sob-lula.ghtml",
    "f": "g1",
    "dt": "2026-12-09T15:32:00-03:00"
+  },
+  {
+   "t": "Morando sozinho pela primeira vez? Aprenda a limpar a casa sem complicação",
+   "u": "https://www.cnnbrasil.com.br/comportamento/casa-e-decoracao/morando-sozinho-pela-primeira-vez-aprenda-a-limpar-a-casa-sem-complicacao/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T15:30:00-03:00"
   },
   {
    "t": "Orla de São Vicente terá nova área de lazer no lugar de quiosques",
@@ -844,6 +928,12 @@
    "dt": "2026-12-09T15:24:00-03:00"
   },
   {
+   "t": "Exportações de carne bovina aos EUA crescem 98,2% até novembro",
+   "u": "https://www.cnnbrasil.com.br/agro/exportacoes-de-carne-bovina-aos-eua-crescem-982-ate-novembro/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T15:23:00-03:00"
+  },
+  {
    "t": "Três homens são denunciados por tentativa de latrocínio contra casal em Volta Redonda",
    "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/09/tres-homens-sao-denunciados-por-tentativa-de-latrocinio-contra-casal-em-volta-redonda.ghtml",
    "f": "g1",
@@ -866,96 +956,6 @@
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/09/video-viatura-da-gcm-atropela-morador-de-rua-e-vai-embora-sem-prestar-socorro-no-centro-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-09T15:20:00-03:00"
-  },
-  {
-   "t": "Bombardeio militar mata 10 suspeitos de integrar grupo criminoso na Colômbia",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/09/bombardeio-militar-mata-10-suspeitos-de-integrar-grupo-criminoso-na-colombia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:18:00-03:00"
-  },
-  {
-   "t": "Passeios de buggy são retomados após protesto contra projeto de lei no RN",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/09/passeios-de-buggy-sao-retomados-apos-protesto-contra-projeto-de-lei-no-rn.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:18:00-03:00"
-  },
-  {
-   "t": "Casamentos duram menos em MS, que tem 3º menor tempo até o divórcio no Brasil, aponta IBGE",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/09/casamentos-duram-menos-em-ms-que-tem-3o-menor-tempo-ate-o-divorcio-no-brasil-aponta-ibge.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:17:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: Jornal do Amazonas 1ª edição - 9 de dezembro de 2026",
-   "u": "https://g1.globo.com/am/amazonas/playlist/videos-jornal-do-amazonas-1-edicao-9-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:17:00-03:00"
-  },
-  {
-   "t": "Motorista morre prensado por caminhão contra parede em empresa de Jaú",
-   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/09/motorista-morre-prensado-por-caminhao-contra-parede-em-empresa-de-jau.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:16:00-03:00"
-  },
-  {
-   "t": "Homem que ofendeu juiz que não conhecia prato típico do RS é denunciado por injúria motivada por xenofobia",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/09/mprs-denuncia-homem-xenofobia-juiz-sergipano.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:15:00-03:00"
-  },
-  {
-   "t": "Empresário é suspeito de mandar matar ex-esposa em Rorainópolis",
-   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/09/empresario-e-suspeito-de-mandar-matar-ex-esposa-em-rorainopolis.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:10:00-03:00"
-  },
-  {
-   "t": "Região Leste de Minas registra nove mortes por Covid-19 entre novembro e início de dezembro",
-   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/09/regiao-leste-de-minas-registra-nove-mortes-por-covid-19-entre-novembro-e-inicio-de-dezembro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:09:00-03:00"
-  },
-  {
-   "t": "Homem tenta enforcar esposa com cabo de carregador de celular, machuca filho de 3 anos e acaba preso em Patos de Minas",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/09/homem-tenta-enforcar-esposa-com-cabo-de-carregador-de-celular-machuca-filho-de-3-anos-e-acaba-preso-em-patos-de-minas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:07:00-03:00"
-  },
-  {
-   "t": "Clientes ficam desesperados após piso se romper em churrascaria de Goiânia; vídeo",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/09/churrascaria-e-evacuada-em-goiania.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:05:00-03:00"
-  },
-  {
-   "t": "Motorista é preso após atropelar idosa em avenida de Itupeva",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/09/motorista-e-preso-apos-atropelar-idosa-em-avenida-de-itupeva.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:05:00-03:00"
-  },
-  {
-   "t": "Padre repreende fiéis que tentavam retirar flores de andor durante procissão em Belo Jardim; VÍDEO",
-   "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/09/padre-repreende-fieis-que-tentavam-retirar-flores-de-andor-durante-procissao-em-belo-jardim-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:04:00-03:00"
-  },
-  {
-   "t": "Projetos propõem aumento de 89% nos salários de governador, vice, secretários e comissionados no RN; veja valores",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/09/projetos-propoem-aumento-de-89percent-nos-salarios-de-governador-vice-secretarios-e-comissionados-no-rn-veja-valores.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:03:00-03:00"
-  },
-  {
-   "t": "Prova para título de especialista é anulada após médicos denunciarem vazamento em SP; nova avaliação será virtual",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/09/prova-para-titulo-de-especialista-e-anulada-apos-medicos-denunciarem-vazamento-em-sp-nova-avaliacao-sera-virtual.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T15:02:00-03:00"
-  },
-  {
-   "t": "Um novo estudo sugere que o colapso das correntes oceânicas não mergulhará partes do planeta em um congelamento profundo. Pelo menos, não ainda",
-   "u": "https://www.cnnbrasil.com.br/ciencia/um-novo-estudo-sugere-que-o-colapso-das-correntes-oceanicas-nao-mergulhara-partes-do-planeta-em-um-congelamento-profundo-pelo-menos-nao-ainda/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T15:02:00-03:00"
   }
  ]
 }
