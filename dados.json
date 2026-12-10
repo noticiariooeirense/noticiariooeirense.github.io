@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T05:28:00-03:00",
+ "atualizado": "2026-12-10T05:29:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -874,6 +874,12 @@
    "dt": "2026-12-10T04:05:00-03:00"
   },
   {
+   "t": "Dos 324 km de rotas para bicicletas em Curitiba, apenas 11% são ciclovias; cidade construiu menos de 1 km por ano nos últimos 7 anos",
+   "u": "https://g1.globo.com/pr/parana/noticia/2026/12/10/dos-324-km-de-rotas-para-bicicletas-em-curitiba-apenas-11percent-sao-ciclovias-cidade-construiu-menos-de-1-km-por-ano-nos-ultimos-7-anos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T04:00:00-03:00"
+  },
+  {
    "t": "Quem é Ella, filha de bicampeão da Fórmula 1 que vai correr pela McLaren",
    "u": "https://www.cnnbrasil.com.br/esportes/automobilismo/quem-e-ella-filha-de-bicampeao-da-formula-1-que-vai-correr-pela-mclaren/",
    "f": "CNN Brasil",
@@ -948,12 +954,6 @@
   {
    "t": "Emprego: confira as 87 vagas em Petrolina e Salgueiro",
    "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/10/emprego-confira-as-87-vagas-em-petrolina-e-salgueiro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T04:00:00-03:00"
-  },
-  {
-   "t": "Câmara vota nesta quinta auxílio de até R$ 3 mil e isenção na conta de água para famílias afetadas por chuvas em Piracicaba",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/10/camara-vota-nesta-quinta-auxilio-de-ate-r-3-mil-e-isencao-na-conta-de-agua-para-familias-afetadas-por-chuvas-em-piracicaba.ghtml",
    "f": "g1",
    "dt": "2026-12-10T04:00:00-03:00"
   }
