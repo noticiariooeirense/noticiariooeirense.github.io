@@ -1,6 +1,20 @@
 {
- "atualizado": "2026-12-10T09:01:00-03:00",
+ "atualizado": "2026-12-10T09:11:00-03:00",
  "noticias": [
+  {
+   "c": "Polícia",
+   "lo": 0,
+   "d": "2026-12-10",
+   "h": "09h10",
+   "t": "Polícia investiga maus-tratos contra dois irmãos no Piauí",
+   "s": "A internação de um menino de três anos no Hospital Regional de Campo Maior levou à descoberta de um possível caso de violência infantil em Sigefredo Pacheco,",
+   "f": "Portal Integração",
+   "u": "https://portalintegracao.com.br/policia-investiga-maus-tratos-contra-dois-irmaos-no-piaui/",
+   "k": "police",
+   "id": 68,
+   "p": "n/68-policia-investiga-maus-tratos-contra-dois-irmaos-no-piaui.html",
+   "pi": "n/68.jpg"
+  },
   {
    "c": "Cidade",
    "lo": 1,
@@ -551,20 +565,6 @@
    "id": 6,
    "p": "n/6-acude-municipal-tanque-velho-no-buriti-do-rei-recebe-melhorias.html",
    "pi": "n/6.jpg"
-  },
-  {
-   "c": "Região",
-   "lo": 0,
-   "d": "2026-12-05",
-   "h": "",
-   "t": "Temporal com granizo e rajadas de até 77 km/h causa estragos em Picos",
-   "s": "Chuva forte atingiu a cidade vizinha.",
-   "f": "O Oeirense",
-   "u": "https://ooeirense.com.br/cidades/temporal-com-granizo-e-rajadas-de-ate-77-kmh-causa-estragos-em-picos",
-   "k": "storm",
-   "id": 9,
-   "p": "n/9-temporal-com-granizo-e-rajadas-de-ate-77-km-h-causa-estragos-em-picos.html",
-   "pi": "n/9.jpg"
   }
  ],
  "agenda": [
@@ -716,8 +716,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612091855",
- "voz_t": "05dbb89d37",
+ "voz": "202612100911",
+ "voz_t": "8244795865",
  "urgente": [
   {
    "t": "Explosão mata cientistas em centro nuclear russo, diz Reuters",
@@ -777,6 +777,42 @@
   }
  ],
  "nacional": [
+  {
+   "t": "Homem desaparece após entrar no mar para fugir de abordagem policial em Olinda; VÍDEO",
+   "u": "https://g1.globo.com/pe/pernambuco/bom-dia-pe/noticia/2026/12/10/homem-desaparece-apos-entrar-no-mar-para-fugir-de-abordagem-policial-em-olinda-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T09:07:00-03:00"
+  },
+  {
+   "t": "Aeroporto de Guarujá entra no plano federal para expansão da aviação até 2056",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/10/aeroporto-de-guaruja-entra-no-plano-federal-para-expansao-da-aviacao-ate-2056.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T09:07:00-03:00"
+  },
+  {
+   "t": "Velório de Marcos Abrahão reúne amigos e moradores de Rio Bonito",
+   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/10/velorio-de-marcos-abrahao-reune-amigos-e-moradores-de-rio-bonito.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T09:06:00-03:00"
+  },
+  {
+   "t": "Elba Ramalho, Festival Coral e Ribeira Boêmia: veja agenda cultural do fim de semana em Natal",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/o-que-fazer-em-natal-e-regiao/noticia/2026/12/10/elba-ramalho-festival-coral-e-ribeira-boemia-veja-agenda-cultural-do-fim-de-semana-em-natal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T09:04:00-03:00"
+  },
+  {
+   "t": "Governo de SP assina aditivo de R$ 3 bilhões para concluir Rodoanel Norte; obra custará quatro vezes o valor previsto por Tarcísio",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/10/governo-de-sp-assina-aditivo-de-r-3-bilhoes-para-concluir-rodoanel-norte-obra-custara-quatro-vezes-o-valor-previsto-por-tarcisio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T09:04:00-03:00"
+  },
+  {
+   "t": "Jovem acusado de atear fogo na namoradora em São Tomé das Letras é julgado nesta quinta-feira",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/10/julgamento-namorado-ateou-fogo-namorada-sao-tome-das-letras.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T09:02:00-03:00"
+  },
   {
    "t": "Dólar abre sessão desta quinta-feira, com inflação dos EUA e pacote fiscal no radar",
    "u": "https://g1.globo.com/economia/noticia/2026/12/10/dolar-ibovespa.ghtml",
@@ -874,6 +910,12 @@
    "dt": "2026-12-10T08:41:00-03:00"
   },
   {
+   "t": "PF cumpre 74 mandados e bloqueia R$ 2,45 milhões em operação no RN e no RJ",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/10/pf-cumpre-74-mandados-e-bloqueia-r-245-milhoes-em-operacao-no-rn-e-no-rj.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T08:40:00-03:00"
+  },
+  {
    "t": "População ajuda no combate a incêndio em loja na Zona Leste de Teresina; fumaça se espalha pela região",
    "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/10/populacao-ajuda-combate-incendio.ghtml",
    "f": "g1",
@@ -914,48 +956,6 @@
    "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/10/fumaca-incendio-teresina.ghtml",
    "f": "g1",
    "dt": "2026-12-10T08:30:00-03:00"
-  },
-  {
-   "t": "Motoristas de app apostam em alta no faturamento em dezembro, diz pesquisa",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/motoristas-de-app-apostam-em-alta-no-faturamento-em-dezembro-diz-pesquisa/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T08:28:00-03:00"
-  },
-  {
-   "t": "Tensão no Líbano cresce com bloqueio de vias por aliados do Hezbollah",
-   "u": "https://www.cnnbrasil.com.br/internacional/tensao-no-libano-cresce-com-bloqueio-de-vias-por-aliados-do-hezbollah/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T08:26:00-03:00"
-  },
-  {
-   "t": "Temporal com microexplosão arrasta carro, derruba muro e provoca alagamentos em Botucatu",
-   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/10/temporal-com-microexplosao-arrasta-carro-derruba-muro-e-provoca-alagamentos-em-botucatu.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T08:24:00-03:00"
-  },
-  {
-   "t": "Homem visto em carro com padre que desapareceu no ES é localizado e preso em Guarapari",
-   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/10/homem-visto-em-carro-com-padre-que-desapareceu-no-es-e-localizado-e-preso.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T08:22:00-03:00"
-  },
-  {
-   "t": "Disque Denúncia divulga cartaz para ajudar a identificar autores da morte de Marcos Abrahão",
-   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/10/disque-denuncia-divulga-cartaz-para-ajudar-a-identificar-autores-da-morte-de-marcos-abrahao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T08:20:00-03:00"
-  },
-  {
-   "t": "Prêmio Multishow 2026: Anitta vence cinco categorias e Alceu Valença é homenageado",
-   "u": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/10/premio-multishow-2026-anitta-vence-cinco-categorias-e-alceu-valenca-e-homenageado.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T08:19:00-03:00"
-  },
-  {
-   "t": "Legislativo em Uberaba acaba com exigência de renúncia para vereador assumir cargo de deputado",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/10/legislativo-em-uberaba-acaba-com-exigencia-de-renuncia-para-vereador-assumir-cargo-de-deputado.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T08:19:00-03:00"
   }
  ]
 }
