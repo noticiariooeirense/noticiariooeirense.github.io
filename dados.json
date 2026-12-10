@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T13:12:00-03:00",
+ "atualizado": "2026-12-10T13:22:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,10 +778,76 @@
  ],
  "nacional": [
   {
+   "t": "Juiz rejeita tentativa de Luigi Mangione de evitar julgamento estadual",
+   "u": "https://www.cnnbrasil.com.br/internacional/juiz-rejeita-tentativa-de-luigi-mangione-de-evitar-julgamento-estadual/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T13:19:00-03:00"
+  },
+  {
+   "t": "Liminar suspende decreto que liberou garimpo em trecho do rio Madeira protegido há mais de 30 anos",
+   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/10/liminar-suspende-decreto-que-liberou-garimpo-em-trecho-do-rio-madeira.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T13:18:00-03:00"
+  },
+  {
+   "t": "Tempestade causa transbordamento de ribeirão e deixa seis famílias desalojadas em Itapetininga",
+   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/10/tempestade-causa-transbordamento-de-ribeirao-e-deixa-seis-familias-desalojadas-em-itapetininga.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T13:16:00-03:00"
+  },
+  {
+   "t": "Parente de Frei Galvão, Tom Maia recebeu comunhão das mãos do papa João Paulo II e conheceu presidentes e príncipes; veja FOTOS",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/10/parente-de-frei-galvao-tom-maia-recebeu-comunhao-das-maos-do-papa-joao-paulo-ii-e-conheceu-presidentes-e-principes-veja-fotos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T13:14:00-03:00"
+  },
+  {
+   "t": "Assista ao EPTV1",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv1.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T13:14:00-03:00"
+  },
+  {
+   "t": "Trilhas ao nascer do sol, oficinas e atividades especiais: parques do interior de SP abrem programação especial para as férias",
+   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/10/trilhas-ao-nascer-do-sol-oficinas-e-atividades-especiais-parques-do-interior-de-sp-abrem-programacao-especial-para-as-ferias.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T13:13:00-03:00"
+  },
+  {
+   "t": "Gilberto Gil recebe título de Doutor Honoris Causa pela USP",
+   "u": "https://www.cnnbrasil.com.br/pop/gilberto-gil-recebe-titulo-de-doutor-honoris-causa-pela-usp/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T13:13:00-03:00"
+  },
+  {
+   "t": "Mulher é atropelada por moto, e moradores cobram faixa em avenida da zona Leste de Ribeirão Preto; VÍDEO",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/10/mulher-e-atropelada-por-moto-e-moradores-cobram-faixa-em-avenida-da-zona-leste-de-ribeirao-preto-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T13:12:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: RJ1 de quinta, 10 de dezembro de 2026",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/videos-rj1/playlist/videos-rj1-de-quinta-10-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T13:11:00-03:00"
+  },
+  {
+   "t": "'Mayday, mayday, mayday': áudio revela comunicação entre piloto e torre durante emergência em Viracopos",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/mayday-mayday-mayday-audio-revela-comunicacao-entre-piloto-e-torre-durante-emergencia-em-viracopos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T13:10:00-03:00"
+  },
+  {
    "t": "Sortudo que fez aposta de R$ 6 na Mega-Sena resgata prêmio de R$ 128 milhões",
    "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/10/sortudo-que-fez-aposta-de-r-6-na-mega-sena-resgata-premio-de-r-128-milhoes.ghtml",
    "f": "g1",
    "dt": "2026-12-10T13:08:00-03:00"
+  },
+  {
+   "t": "Cantora viraliza por “estar idêntica” a Anitta no Prêmio Multishow; compare",
+   "u": "https://www.cnnbrasil.com.br/pop/cantora-viraliza-por-estar-identica-a-anitta-no-premio-multishow-compare/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T13:07:00-03:00"
   },
   {
    "t": "Senado aprova PEC do ajuste fiscal: como votaram os senadores",
@@ -824,6 +890,18 @@
    "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-gazeta-meio-dia-edicao-regional.ghtml",
    "f": "g1",
    "dt": "2026-12-10T13:01:00-03:00"
+  },
+  {
+   "t": "Espanha vence Senegal nos pênaltis e vai à final da Copa do Mundo Sub-17",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-mundo/espanha-vence-senegal-nos-penaltis-e-vai-a-final-da-copa-do-mundo-sub-17/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T13:00:00-03:00"
+  },
+  {
+   "t": "China exibe poderio militar à medida que rivalidade com EUA se intensifica",
+   "u": "https://www.cnnbrasil.com.br/internacional/china-exibe-poderio-militar-a-medida-que-rivalidade-com-eua-se-intensifica/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T13:00:00-03:00"
   },
   {
    "t": "VÍDEO: homem embriagado e sem habilitação atravessa parede com carro e é preso no DF",
@@ -878,84 +956,6 @@
    "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/10/homem-e-preso-apontado-como-mandante-do-ataque-contra-dono-de-paginas-de-noticias-no-ceara.ghtml",
    "f": "g1",
    "dt": "2026-12-10T12:47:00-03:00"
-  },
-  {
-   "t": "STJ afasta royalties a municípios com estações de compressão de gás",
-   "u": "https://www.cnnbrasil.com.br/infra/stj-afasta-royalties-a-municipios-com-estacoes-de-compressao-de-gas/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T12:45:00-03:00"
-  },
-  {
-   "t": "VÍDEO: Quedas de barreiras e deslizamentos de terra interditam trechos de rodovias no Sul do Rio",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/10/video-quedas-de-barreiras-e-deslizamentos-de-terra-interditam-trechos-de-rodovias-no-sul-do-rio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T12:44:00-03:00"
-  },
-  {
-   "t": "VÍDEO: trio assalta loja de produtos importados e rende atendente em Mogi Guaçu",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/video-trio-assalta-loja-de-produtos-importados-e-rende-atendente-em-mogi-guacu.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T12:44:00-03:00"
-  },
-  {
-   "t": "Senado aprova PEC do ajuste com corte em emendas e sem trecho sobre 6×1",
-   "u": "https://www.cnnbrasil.com.br/politica/senado-aprova-pec-do-ajuste-com-corte-em-emendas-e-sem-trecho-sobre-6x1/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T12:43:00-03:00"
-  },
-  {
-   "t": "Pedreiro deixa casa acima do nível da rua para escapar de inundações em Capivari: 'Cansei de enchentes'",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/10/pedreiro-deixa-casa-acima-do-nivel-da-rua-para-escapar-de-inundacoes-em-capivari-cansei-de-enchentes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T12:41:00-03:00"
-  },
-  {
-   "t": "Senado aprova PEC do ajuste fiscal em primeiro turno após mudanças no texto",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-em-primeiro-turno-apos-recuo-sobre-5x2-e-financiamento-de-fundo-de-investimentos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T12:41:00-03:00"
-  },
-  {
-   "t": "Constellation adquire Foresea e forma gigante global de perfuração offshore",
-   "u": "https://www.cnnbrasil.com.br/infra/constellation-adquire-foresea-e-forma-gigante-global-de-perfuracao-offshore/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T12:39:00-03:00"
-  },
-  {
-   "t": "Quem era o padre Paulo Régis, encontrado morto após desaparecer no ES",
-   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/10/quem-era-o-padre-paulo-regis-encontrado-morto-apos-desaparecer-no-es.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T12:38:00-03:00"
-  },
-  {
-   "t": "Justiça condena Banco do Brasil a pagar mais de R$ 2 milhões por falhas em residencial de Porto Velho",
-   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/10/justica-condena-banco-do-brasil-a-pagar-mais-de-r-2-milhoes-por-falhas-em-residencial-de-porto-velho.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T12:37:00-03:00"
-  },
-  {
-   "t": "Eisenkot apresenta formação do governo antes de votação que pode tirar Netanyahu do poder",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/10/eisenkot-apresenta-formacao-do-governo-antes-de-votacao-que-pode-tirar-netanyahu-do-poder.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T12:36:00-03:00"
-  },
-  {
-   "t": "Morre aos 97 anos Tom Maia, artista e historiador de Guaratinguetá parente do santo Frei Galvão",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/10/morre-aos-97-anos-tom-maia-artista-e-historiador-de-guaratingueta-parente-do-santo-frei-galvao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T12:35:00-03:00"
-  },
-  {
-   "t": "Como a tecnologia dos pneus acompanha a evolução para carros elétricos",
-   "u": "https://g1.globo.com/especial-publicitario/bridgestone/noticia/2026/12/10/como-a-tecnologia-dos-pneus-acompanha-a-evolucao-para-carros-eletricos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T12:34:00-03:00"
-  },
-  {
-   "t": "Morte de menino em emboscada contra o padrasto: homens são condenados, juntos, a mais de 67 anos de prisão pelo crime",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/10/morte-de-menino-em-emboscada-contra-o-padrasto-homens-sao-condenados-juntos-a-mais-de-67-anos-de-prisao-pelo-crime.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T12:32:00-03:00"
   }
  ]
 }
