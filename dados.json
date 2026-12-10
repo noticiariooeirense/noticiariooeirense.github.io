@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T07:21:00-03:00",
+ "atualizado": "2026-12-10T07:31:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,6 +778,108 @@
  ],
  "nacional": [
   {
+   "t": "Homem é empurrado em tentativa de assalto e morre atropelado por ônibus em Fortaleza",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/10/homem-e-empurrado-em-tentativa-de-assalto-e-morre-atropelado-por-onibus-em-fortaleza.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:27:00-03:00"
+  },
+  {
+   "t": "Coletor de lixo vence corrida com uniforme de trabalho: 'Planos de chegar à seleção brasileira'",
+   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/10/coletor-de-lixo-vence-corrida-com-uniforme-de-trabalho-planos-de-chegar-a-selecao-brasileira.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:26:00-03:00"
+  },
+  {
+   "t": "Esquema de golpes com uso de contas fraudulentas é alvo de operação na Bahia; prejuízo estimado é de mais de R$ 11 mi",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/10/esquema-de-golpes-com-uso-de-contas-fraudulentas-e-alvo-de-operacao-na-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:26:00-03:00"
+  },
+  {
+   "t": "MP faz operação contra auditores fiscais suspeitos de beneficiar a Refit e empresas do grupo de Ricardo Magro",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/mp-faz-operacao-contra-auditores-fiscais-suspeitos-de-beneficiar-a-refit.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:26:00-03:00"
+  },
+  {
+   "t": "Congadas em Sorocaba: como festa afro-brasileira do século 19 foi reprimida e apagada da história",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/congadas-em-sorocaba-como-festa-afro-brasileira-do-seculo-19-foi-reprimida-e-apagada-da-historia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:26:00-03:00"
+  },
+  {
+   "t": "Bom Dia Cidade",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/bom-dia-cidade-ribeirao-preto.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:25:00-03:00"
+  },
+  {
+   "t": "Dia do Palhaço: formado em direito, morador de Bauru se especializa em palhaçaria e conquista doutorado na França",
+   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/10/dia-do-palhaco-formado-em-direito-morador-de-bauru-se-especializa-em-palhacaria-e-conquista-doutorado-na-franca.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:24:00-03:00"
+  },
+  {
+   "t": "SP tem rodovia parcialmente interditada, asfalto arrancado e estragos após dia de chuva",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/10/sp-tem-rodovia-parcialmente-interditada-asfalto-arrancado-e-estragos-apos-dia-de-chuva.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:24:00-03:00"
+  },
+  {
+   "t": "Câmara de Vereadores de Petrolina prorroga as inscrições do concurso até 11 de janeiro de 2027",
+   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/10/camara-de-vereadores-de-petrolina-prorroga-as-inscricoes-do-concurso-ate-11-de-janeiro-de-2027.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:24:00-03:00"
+  },
+  {
+   "t": "PEC do ajuste fiscal prevê fundo que funciona como super ministério e pode receber até R$ 20 bi em 2027",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/10/pec-do-ajuste-fiscal-preve-fundo-que-funciona-como-super-ministerio-e-pode-receber-ate-r-20-bi-em-2027.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:24:00-03:00"
+  },
+  {
+   "t": "Batedor de quadrilha que atraía motoristas de aplicativo para roubar carros de luxo é preso no Rio",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/batedor-de-quadrilha-que-atraia-motoristas-de-aplicativo-para-roubar-carros-de-luxo-e-preso-no-rio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:23:00-03:00"
+  },
+  {
+   "t": "Novas imagens mostram momento em que criminoso armado corre na direção do prefeito Marcos Abrahão",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/cameras-seguranca-ataque-prefeito-marcos-abrahao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:23:00-03:00"
+  },
+  {
+   "t": "Saiba como grupo suspeito de comercializar peças de veículos roubados em SP atuava em Teresina",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/10/operacao-veiculos-roubados.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:22:00-03:00"
+  },
+  {
+   "t": "Mães denunciam suposto golpe de R$ 15 mil em formatura infantil em Cabo Frio; mobilização garante festa",
+   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/10/maes-denunciam-suposto-golpe-de-r-15-mil-em-formatura-infantil-em-cabo-frio-mobilizacao-garante-festa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:22:00-03:00"
+  },
+  {
+   "t": "Alerta vermelho no Tocantins: sete cidades podem enfrentar onda de calor; veja quais",
+   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/10/alerta-vermelho-no-tocantins-sete-cidades-podem-enfrentar-onda-de-calor-veja-quais.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:21:00-03:00"
+  },
+  {
+   "t": "Adolescente é apreendido com pistola e munições em Barra do Piraí",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/10/adolescente-e-apreendido-com-pistola-e-municoes-em-barra-do-pirai.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:20:00-03:00"
+  },
+  {
+   "t": "Saiba quem são os seis trabalhadores que morreram após queda de torre de energia em MG",
+   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/10/saiba-quem-sao-os-seis-trabalhadores-que-morreram-apos-queda-de-torre-de-energia-em-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:20:00-03:00"
+  },
+  {
    "t": "Vídeo mostra momento em que polícia invade casa de deputado alvo de operação no interior da Bahia",
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/10/video-mostra-momento-em-que-policia-invade-casa-de-politico-alvo-de-operacao.ghtml",
    "f": "g1",
@@ -788,6 +890,12 @@
    "u": "https://g1.globo.com/mg/minas-gerais/bom-dia-minas/noticia/2026/12/10/chuva-forte-atinge-bh-durante-a-madrugada-e-previsao-e-de-temporais-em-minas-gerais-video.ghtml",
    "f": "g1",
    "dt": "2026-12-10T07:14:00-03:00"
+  },
+  {
+   "t": "Assista ao Bom Dia Amapá desta quinta (10)",
+   "u": "https://g1.globo.com/ap/ao-vivo/assista-ao-bom-dia-amapa-desta-quinta-10.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:13:00-03:00"
   },
   {
    "t": "Superintendente de Turismo de Fernando de Noronha é exonerado após denúncia sobre festa privada",
@@ -848,114 +956,6 @@
    "u": "https://g1.globo.com/ac/acre/noticia/2026/12/10/plano-preve-retirada-de-escombros-de-ponte-que-desabou-em-rio-ha-seis-meses-no-acre.ghtml",
    "f": "g1",
    "dt": "2026-12-10T07:00:00-03:00"
-  },
-  {
-   "t": "PM estreia novos veículos blindados durante 'Operação Impacto' na Zona Oeste de SP",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/10/pm-estreia-novos-veiculos-blindados-durante-operacao-impacto-na-zona-oeste-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T06:58:00-03:00"
-  },
-  {
-   "t": "Justiça de NY vai decidir se Luigi Mangione será julgado duas vezes",
-   "u": "https://www.cnnbrasil.com.br/internacional/justica-de-ny-vai-decidir-se-luigi-mangione-sera-julgado-duas-vezes/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T06:57:00-03:00"
-  },
-  {
-   "t": "‘Behemoth! Uma Vida Composta em Peças’ e ‘One Piece: Aventura em Dobro’ estreiam nos cinemas da Paraíba",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/10/behemoth-uma-vida-composta-em-pecas-e-one-piece-aventura-em-dobro-estreiam-nos-cinemas-da-paraiba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T06:56:00-03:00"
-  },
-  {
-   "t": "Empresário é preso suspeito de fraude em licitações e deixar trabalhadores sem salários no RS",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/10/empresario-preso-fraude-licitacoes-rs.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T06:53:00-03:00"
-  },
-  {
-   "t": "Veja como está a circulação de ônibus no 4º dia de greve dos rodoviários no ES",
-   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/10/veja-como-esta-a-circulacao-de-onibus-no-4o-dia-de-greve-dos-rodoviarios-no-es.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T06:50:00-03:00"
-  },
-  {
-   "t": "Homem quebra espelhos de delegacia no Rio e come vidro para tentar ficar preso na mesma cela que namorado",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/homem-e-preso-por-danificar-delegacia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T06:49:00-03:00"
-  },
-  {
-   "t": "Frio extremo e tempestades causam 13 mortes no último mês em Gaza",
-   "u": "https://www.cnnbrasil.com.br/internacional/frio-e-tempestades-de-inverno-deixam-mortos-em-gaza/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T06:48:00-03:00"
-  },
-  {
-   "t": "Cliente que se deparou com homem dentro de caixa eletrônico enviou vídeo de 'cena inusitada' para a polícia",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/10/cliente-que-se-deparou-com-homem-dentro-de-caixa-eletronico-enviou-video-de-cena-inusitada-para-a-policia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T06:48:00-03:00"
-  },
-  {
-   "t": "Putin anuncia reforço militar em território vizinho a países da Otan",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/10/putin-anuncia-reforco-militar-em-territorio-vizinho-a-paises-da-otan.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T06:47:00-03:00"
-  },
-  {
-   "t": "Vídeos do g1 Bahia e TV Bahia – quinta-feira, 10 de dezembro de 2026",
-   "u": "https://g1.globo.com/ba/bahia/edicao/2026/12/10/videos-do-g1-bahia-e-tv-bahia-quinta-feira-10-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T06:47:00-03:00"
-  },
-  {
-   "t": "Relatório aponta falhas do ICE ao apurar denúncias de má conduta",
-   "u": "https://www.cnnbrasil.com.br/internacional/relatorio-aponta-falhas-do-ice-ao-apurar-denuncias-de-ma-conduta/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T06:41:00-03:00"
-  },
-  {
-   "t": "Casal suspeito de comercializar anabolizantes falsificados é preso em Fortaleza",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/10/casal-suspeito-de-comercializar-anabolizantes-falsificados-e-preso-em-fortaleza.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T06:33:00-03:00"
-  },
-  {
-   "t": "Diretor do FBI faz viagem não anunciada à Rússia para reuniões",
-   "u": "https://www.cnnbrasil.com.br/internacional/diretor-do-fbi-faz-viagem-nao-anunciada-a-russia-para-reunioes/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T06:32:00-03:00"
-  },
-  {
-   "t": "Austrália diz suspeitar que China testou míssil capaz de transportar 'arma de destruição em massa'",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/10/australia-suspeita-china-testou-missil-arma-destruicao-em-massa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T06:29:00-03:00"
-  },
-  {
-   "t": "Diretor do FBI fez visita não anunciada a Moscou, diz governo Trump",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/10/diretor-fbi-visita-nao-anunciada-a-moscou.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T06:24:00-03:00"
-  },
-  {
-   "t": "“A cada ano é mais difícil”: como ataques russos mudaram a rotina em Kiev",
-   "u": "https://www.cnnbrasil.com.br/internacional/a-cada-ano-e-mais-dificil-como-ataques-russos-mudaram-a-rotina-em-kiev/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T06:21:00-03:00"
-  },
-  {
-   "t": "2027 deverá ser o ano mais quente já registrado no mundo",
-   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/10/2027-devera-ser-o-ano-mais-quente-ja-registrado-no-mundo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T06:20:00-03:00"
-  },
-  {
-   "t": "Bem-Estar #380 - Métodos anticoncepcionais: principais mitos e como escolher o melhor pra você",
-   "u": "https://g1.globo.com/bemestar/podcast/noticia/2026/12/10/bem-estar-380-metodos-anticoncepcionais-principais-mitos-e-como-escolher-o-melhor-pra-voce.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T06:16:00-03:00"
   }
  ]
 }
