@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T20:13:00-03:00",
+ "atualizado": "2026-12-10T20:23:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -617,14 +617,14 @@
     26,
     38,
     "Garoa",
-    51
+    47
    ],
    [
     "2026-12-14",
     26,
     38,
     "Garoa",
-    25
+    27
    ]
   ]
  },
@@ -778,10 +778,28 @@
  ],
  "nacional": [
   {
+   "t": "Justiça mantém prisão de dois torcedores do Inter por agressão a gremista",
+   "u": "https://www.cnnbrasil.com.br/nacional/sul/rs/justica-mantem-prisao-de-dois-torcedores-do-inter-por-agressao-a-gremista/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T20:17:00-03:00"
+  },
+  {
+   "t": "Vereador de Sorocaba Rogério Marques tem mandato cassado pelo TSE por infidelidade partidária",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/vereador-de-sorocaba-rogerio-marques-tem-mandato-cassado-pelo-tse.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T20:16:00-03:00"
+  },
+  {
    "t": "Hotéis e pousadas no litoral de SP têm diárias de R$ 333 a R$ 631 na temporada de verão; confira",
    "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/10/hoteis-e-pousadas-no-litoral-de-sp-tem-diarias-de-r-333-a-r-631-na-temporada-de-verao-confira.ghtml",
    "f": "g1",
    "dt": "2026-12-10T20:09:00-03:00"
+  },
+  {
+   "t": "Câmara dos EUA aprova resolução que busca encerrar guerra com o Irã",
+   "u": "https://www.cnnbrasil.com.br/internacional/camara-dos-eua-aprova-resolucao-que-busca-encerrar-guerra-com-o-ira/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T20:08:00-03:00"
   },
   {
    "t": "Manu Bahtidão anuncia encontro com fãs na Praça do Eldorado, em Manaus, nesta quinta-feira: 'fazer um som na rua'",
@@ -836,6 +854,12 @@
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/10/cidade-de-sp-preve-destinar-11percent-dos-residuos-a-reciclagem-ate-2040-e-instalar-usinas-para-queimar-4-mil-toneladas-de-lixo-por-dia.ghtml",
    "f": "g1",
    "dt": "2026-12-10T19:59:00-03:00"
+  },
+  {
+   "t": "Wall Street cai com preocupações sobre IA e expectativa de juros mais altos",
+   "u": "https://www.cnnbrasil.com.br/economia/money/mercado/wall-street-cai-com-preocupacoes-sobre-ia-e-expectativa-de-juros-mais-altos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T19:58:00-03:00"
   },
   {
    "t": "Investidores chineses têm cerca de R$ 60 mil furtados durante viagem a negócios em Goiás, diz polícia",
@@ -898,6 +922,12 @@
    "dt": "2026-12-10T19:45:00-03:00"
   },
   {
+   "t": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox",
+   "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
+   "f": "Agência Brasil",
+   "dt": "2026-12-10T19:44:00-03:00"
+  },
+  {
    "t": "Ex-subcomandante da GCM de Votorantim é condenado por escuta ilegal em caso de gravação na base",
    "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/ex-subcomandante-da-gcm-de-votorantim-e-condenado-por-escuta-ilegal-em-caso-de-gravacao-na-base.ghtml",
    "f": "g1",
@@ -916,46 +946,16 @@
    "dt": "2026-12-10T19:42:00-03:00"
   },
   {
+   "t": "Lula diz que enviará projeto para regular supersalários de servidores",
+   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-enviara-projeto-para-regular-supersalarios-de-servidores",
+   "f": "Agência Brasil",
+   "dt": "2026-12-10T19:40:00-03:00"
+  },
+  {
    "t": "Siga o EPTV 2 Ribeirão e Franca",
    "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
    "f": "g1",
    "dt": "2026-12-10T19:40:00-03:00"
-  },
-  {
-   "t": "Assista ao JAP2 desta quinta (10)",
-   "u": "https://g1.globo.com/ap/ao-vivo/assista-ao-bom-dia-amapa-desta-quinta-10.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T19:39:00-03:00"
-  },
-  {
-   "t": "Nadal se explica após fala polêmica sobre Djokovic e recorde histórico",
-   "u": "https://www.cnnbrasil.com.br/esportes/tenis/nadal-se-explica-apos-fala-polemica-sobre-djokovic-e-recorde-historico/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T19:37:00-03:00"
-  },
-  {
-   "t": "Morre Lundenbergue Góes, jornalista que marcou a cobertura esportiva do Estadão",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/10/morre-lundenbergue-goes-jornalista-que-marcou-a-cobertura-esportiva-do-estadao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T19:36:00-03:00"
-  },
-  {
-   "t": "Câmara de Parnamirim aprova projeto que flexibiliza regras para construção no entorno das falésias de Cotovelo",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/10/camara-parnamirim-projeto-construcao-entorno-falesias-cotovelo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T19:36:00-03:00"
-  },
-  {
-   "t": "Mais de 60 trabalhadores são resgatados em condições análogas à escravidão em usina de Goiás",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/10/mais-de-60-trabalhadores-sao-resgatados-em-condicoes-analogas-a-escravidao-em-usina-de-goias.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T19:34:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: NE2 de quinta-feira, 10 de dezembro de 2026",
-   "u": "https://g1.globo.com/pe/pernambuco/videos-ne2/playlist/videos-ne2-de-quinta-feira-10-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T19:32:00-03:00"
   }
  ]
 }
