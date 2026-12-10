@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T11:25:00-03:00",
+ "atualizado": "2026-12-10T11:35:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,84 @@
  ],
  "nacional": [
   {
+   "t": "Trump diz que os EUA vão estender a trégua comercial com a China",
+   "u": "https://g1.globo.com/economia/noticia/2026/12/10/trump-eua-china-tregua.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:32:00-03:00"
+  },
+  {
+   "t": "Suspeito de matar homem após discussão por jogo de sinuca é preso no TO",
+   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/10/suspeito-de-matar-homem-apos-discussao-por-jogo-de-sinuca-e-preso-no-to.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:32:00-03:00"
+  },
+  {
+   "t": "Projeto que taxa big techs e aumenta imposto sobre bancos: veja como votaram os deputados de Sergipe",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/10/projeto-que-taxa-big-techs-e-aumenta-imposto-sobre-bancos-veja-como-votaram-os-deputados-de-sergipe.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:29:00-03:00"
+  },
+  {
+   "t": "Mulher é alvo de busca e apreensão por suspeita de criar perfis falsos e ameaçar influenciadora na Bahia",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/10/mulher-e-alvo-de-busca-e-apreensao-por-suspeita-de-criar-perfis-falsos-e-ameacar-influenciadora-na-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:29:00-03:00"
+  },
+  {
+   "t": "Assista aos telejornais da TV Liberal",
+   "u": "https://g1.globo.com/pa/para/ao-vivo/assista-aos-telejornais-da-tv-liberal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:28:00-03:00"
+  },
+  {
+   "t": "AO VIVO: Assista ao GR1",
+   "u": "https://g1.globo.com/pe/petrolina-regiao/ao-vivo/ao-vivo-assista-ao-gr1.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:28:00-03:00"
+  },
+  {
+   "t": "Trabalhador fica ferido durante manutenção em silo e é resgatado a 10 metros de altura em MG",
+   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/10/trabalhador-fica-ferido-durante-manutencao-em-silo-e-e-resgatado-a-10-metros-de-altura-em-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:28:00-03:00"
+  },
+  {
+   "t": "Relógio inteligente de motorista detecta acidente de trânsito e aciona a polícia no Sul do ES",
+   "u": "https://g1.globo.com/es/espirito-santo/sul-es/noticia/2026/12/10/relogio-inteligente-de-motorista-detecta-acidente-de-transito-e-aciona-a-policia-no-sul-do-es.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:27:00-03:00"
+  },
+  {
+   "t": "Jornalista investigativo russo é condenado a 5 anos e 10 meses de prisão",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/10/jornalista-investigativo-russo-e-condenado-a-5-anos-e-10-meses-de-prisao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:27:00-03:00"
+  },
+  {
+   "t": "Receitas de família: prato de outras gerações mantém viva as memórias do Natal",
+   "u": "https://g1.globo.com/sp/campinas-regiao/especial-publicitario/cba-cestas-muito-alem-da-tradicao-cba-cestas/noticia/2026/12/10/receitas-de-familia-prato-de-outras-geracoes-mantem-viva-as-memorias-do-natal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:27:00-03:00"
+  },
+  {
+   "t": "Assista ao EPTV1",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv1.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:26:00-03:00"
+  },
+  {
+   "t": "Site da Prefeitura de Mogi das Cruzes é tirado do ar após tentativas de invasão",
+   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/10/site-da-prefeitura-de-mogi-das-cruzes-e-tirado-do-ar-apos-tentativas-de-invasao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:26:00-03:00"
+  },
+  {
+   "t": "'Bombacha e carne de ovelha': idosos de asilo em São Gabriel pedem presentes de Natal",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/blog/reporter-farroupilha/post/2026/12/10/bombacha-e-carne-de-ovelha-idosos-de-asilo-em-sao-gabriel-pedem-presentes-de-natal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:23:00-03:00"
+  },
+  {
    "t": "Relator recua e retira trecho sobre escala 5×2 da PEC do ajuste fiscal",
    "u": "https://www.cnnbrasil.com.br/politica/relator-recua-e-retira-trecho-sobre-escala-5x2-da-pec-do-ajuste-fiscal/",
    "f": "CNN Brasil",
@@ -878,84 +956,6 @@
    "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/10/mulher-encontrada-ponte-parana.ghtml",
    "f": "g1",
    "dt": "2026-12-10T11:06:00-03:00"
-  },
-  {
-   "t": "Defesa de Daniel Alves se pronuncia após fim de processo por estupro: 'Presunção de inocência deve ser respeitada'",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/10/defesa-de-daniel-alves-se-pronuncia-apos-fim-de-processo-por-estupro-presuncao-de-inocencia-deve-ser-respeitada.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:05:00-03:00"
-  },
-  {
-   "t": "El Niño deve atingir seu pico em janeiro e se manter muito forte até março, diz agência climática dos EUA",
-   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/10/el-nino-dezembro-noaa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:05:00-03:00"
-  },
-  {
-   "t": "Acusado de matar ex-companheira com faca e martelo vai a júri popular no litoral de SP",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/10/acusado-de-matar-ex-companheira-com-faca-e-martelo-vai-a-juri-popular-no-litoral-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:05:00-03:00"
-  },
-  {
-   "t": "Saiba quais são os bairros de Itabaiana que terão abastecimento de água afetado nesta quinta-feira",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/10/bairros-itabaiana-abastecimento-quinta.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:02:00-03:00"
-  },
-  {
-   "t": "Justiça afasta superintendente do DNIT em MG; PF aponta que servidor do órgão recebeu R$ 1 milhão em dinheiro vivo",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/10/operaca-pf-dnit-mg-pa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:02:00-03:00"
-  },
-  {
-   "t": "Lula deve oficializar nomes de ministros em live com Janones no sábado",
-   "u": "https://www.cnnbrasil.com.br/politica/lula-deve-oficializar-nomes-de-ministros-em-live-com-janones-no-sabado/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T11:01:00-03:00"
-  },
-  {
-   "t": "Câmara de Campinas aprova aumento da idade mínima para aposentadoria de servidores; veja o que muda",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/camara-de-campinas-aprova-aumento-da-idade-minima-para-aposentadoria-de-servidores-veja-o-que-muda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:01:00-03:00"
-  },
-  {
-   "t": "Refil, reciclagem e menos plástico: o que mudou nas embalagens de limpeza",
-   "u": "https://www.cnnbrasil.com.br/comportamento/casa-e-decoracao/refil-reciclagem-e-menos-plastico-o-que-mudou-nas-embalagens-de-limpeza/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T11:00:00-03:00"
-  },
-  {
-   "t": "ONS pede adiamento de modernização em usina da Engie para atender demanda",
-   "u": "https://www.cnnbrasil.com.br/infra/ons-pede-adiamento-de-modernizacao-em-usina-da-engie-para-atender-demanda/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T11:00:00-03:00"
-  },
-  {
-   "t": "São Sebastião prepara Réveillon em 13 pontos e espera mais de 500 mil visitantes",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/prefeitura-de-sao-sebastiao-sao-sebastiao-bem-cuidada/noticia/2026/12/10/sao-sebastiao-prepara-reveillon-em-13-pontos-e-espera-mais-de-500-mil-visitantes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:00:00-03:00"
-  },
-  {
-   "t": "22 estados e o DF têm leis que obrigam condomínios a denunciarem violência conta a mulher",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/10/22-estados-e-o-df-tem-leis-que-obrigam-condominios-a-denunciarem-violencia-conta-a-mulher.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:00:00-03:00"
-  },
-  {
-   "t": "Enchentes em Capivari: rio recua para 2,82 metros e parte dos moradores inicia limpeza das casas",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/10/enchentes-em-capivari-rio-recua-para-282-metros-e-parte-dos-moradores-inicia-limpeza-das-casas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:58:00-03:00"
-  },
-  {
-   "t": "Pai é condenado a mais de 30 anos por matar filho com tiro na cabeça após jovem sair de casa em MT",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/10/pai-e-condenado-a-mais-de-30-anos-por-matar-filho-com-tiro-na-cabeca-apos-jovem-sair-de-casa-em-mt.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:58:00-03:00"
   }
  ]
 }
