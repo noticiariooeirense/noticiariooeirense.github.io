@@ -1,6 +1,21 @@
 {
- "atualizado": "2026-12-10T12:46:00-03:00",
+ "atualizado": "2026-12-10T12:51:00-03:00",
  "noticias": [
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-10",
+   "h": "11h18",
+   "t": "Estudantes da Rede Municipal de Curitiba se destacam na Etapa dos Campeões de Xadrez",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "Prefeitura de Curitiba",
+   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcWhzc182NzRZbzFHR2pXbGd1TlR1cVlMZkhDUE9aRjl2bU5RcjBudnVOM0ExVUdIbmJ0TkhSYmZickx3S19TcDJYd1NaUXJiT2FZLWlhV0tra3dDTkoydTA0Y1dQYjNyV2ExV0w2U1dZZG94eXlFSHNLSzFLemtjMW5NQVpURTBOd2Z6Mk5hSGtBY2k3d0FSR29yY2d1WWdMdkNkc0p5anRhNGlrSHVGUzBpRkluYmY4RFpMT2lLbG5lQkkyVnI5QU1n?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 72,
+   "p": "n/72-estudantes-da-rede-municipal-de-curitiba-se-destacam-na-etapa-dos-camp.html",
+   "pi": "n/72.jpg"
+  },
   {
    "c": "Esporte",
    "lo": 0,
@@ -101,21 +116,6 @@
    "id": 65,
    "p": "n/65-jacarei-conquista-titulo-de-xadrez-apos-oito-anos-sem-vitoria-confira.html",
    "pi": "n/65.jpg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-09",
-   "h": "16h11",
-   "t": "Osasquense é vice no Sul-Americano de Xadrez",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "Prefeitura de Osasco",
-   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSTXF3Qm8zZWZXdnhmODkwZ2dDNFpqYmNjeDIwM2xjV3hLcF9SYWgyQ25udkVRVmo2TmtacENqQ0dCdzhxUW5zRHdGUC1kZTdUSmNNeDV2d0hBeDRpaFlZWjhwd2RYOGI2QTdXSVpPT0I5WC1MUDh3ZjVn?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 64,
-   "p": "n/64-osasquense-e-vice-no-sul-americano-de-xadrez.html",
-   "pi": "n/64.jpg"
   },
   {
    "c": "Polícia",
@@ -716,8 +716,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612101124",
- "voz_t": "f06b724917",
+ "voz": "202612101251",
+ "voz_t": "0f9cfa225e",
  "urgente": [
   {
    "t": "Cinco mortos em acidente em MT voltavam ao Maranhão para passar o fim de ano com a família",
@@ -777,6 +777,24 @@
   }
  ],
  "nacional": [
+  {
+   "t": "Homem é preso apontado como mandante do ataque contra dono de páginas de notícias no Ceará",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/10/homem-e-preso-apontado-como-mandante-do-ataque-contra-dono-de-paginas-de-noticias-no-ceara.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T12:47:00-03:00"
+  },
+  {
+   "t": "VÍDEO: Quedas de barreiras e deslizamentos de terra interditam trechos de rodovias no Sul do Rio",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/10/video-quedas-de-barreiras-e-deslizamentos-de-terra-interditam-trechos-de-rodovias-no-sul-do-rio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T12:44:00-03:00"
+  },
+  {
+   "t": "VÍDEO: trio assalta loja de produtos importados e rende atendente em Mogi Guaçu",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/video-trio-assalta-loja-de-produtos-importados-e-rende-atendente-em-mogi-guacu.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T12:44:00-03:00"
+  },
   {
    "t": "Pedreiro deixa casa acima do nível da rua para escapar de inundações em Capivari: 'Cansei de enchentes'",
    "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/10/pedreiro-deixa-casa-acima-do-nivel-da-rua-para-escapar-de-inundacoes-em-capivari-cansei-de-enchentes.ghtml",
@@ -937,24 +955,6 @@
    "t": "Desoneração dos combustíveis terá impacto de R$ 1,8 bi, diz Fazenda",
    "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/desoneracao-dos-combustiveis-tera-impacto-de-r-18-bi-diz-fazenda/",
    "f": "CNN Brasil",
-   "dt": "2026-12-10T12:09:00-03:00"
-  },
-  {
-   "t": "China deve cortar juros e compulsório em 2027 com política “mais proativa”",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/china-deve-cortar-juros-e-compulsorio-em-2027-com-politica-mais-proativa/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T12:09:00-03:00"
-  },
-  {
-   "t": "Desemprego na OCDE fica estável em 5% em outubro, mas recua entre jovens",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/taxa-de-desemprego-na-ocde-fica-estavel-em-5-em-outubro-mas-recua-entre-jovens/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T12:09:00-03:00"
-  },
-  {
-   "t": "Presentear clientes e parceiros: guia de etiqueta corporativa e não errar o tom",
-   "u": "https://g1.globo.com/sp/campinas-regiao/especial-publicitario/cba-cestas-muito-alem-da-tradicao-cba-cestas/noticia/2026/12/10/presentear-clientes-e-parceiros-guia-de-etiqueta-corporativa-e-nao-errar-o-tom.ghtml",
-   "f": "g1",
    "dt": "2026-12-10T12:09:00-03:00"
   }
  ]
