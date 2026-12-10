@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T15:54:00-03:00",
+ "atualizado": "2026-12-10T16:05:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,78 @@
  ],
  "nacional": [
   {
+   "t": "Clientes que não receberam eletrodoméstico de programa da Equatorial podem pedir reembolso ou novo prazo; veja como",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/10/clientes-que-nao-receberam-eletrodomestico-de-programa-da-equatorial-podem-pedir-reembolso-ou-novo-prazo-veja-como.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:03:00-03:00"
+  },
+  {
+   "t": "Rogério Flausino, do Jota Quest, é entrevistado no g1 Ouviu ao vivo desta quinta-feira (10)",
+   "u": "https://g1.globo.com/pop-arte/musica/ao-vivo/rogerio-flausino-do-jota-quest-e-entrevistado-no-g1-ouviu-ao-vivo-desta-quinta-feira-10.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:01:00-03:00"
+  },
+  {
+   "t": "Dentista morre aos 27 anos com 48% do corpo queimado após acender fogueira no interior de SP",
+   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/10/dentista-morre-aos-27-anos-com-48percent-do-corpo-queimado-apos-acender-fogueira-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:01:00-03:00"
+  },
+  {
+   "t": "Empresa de internet abre 206 vagas de emprego em 32 cidades do Ceará; veja como participar",
+   "u": "https://g1.globo.com/ce/ceara/suachance/noticia/2026/12/10/empresa-de-internet-abre-206-vagas-de-emprego-em-32-cidades-do-ceara-veja-como-participar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:00:00-03:00"
+  },
+  {
+   "t": "Chefe de facção gaúcha, condenado a quase 50 anos de prisão e procurado pela Interpol é capturado na Bolívia",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/10/foragido-interpol-preso-bolivia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T15:57:00-03:00"
+  },
+  {
+   "t": "Pesquisadora destaca papel da educação contra violência à mulher, mas diz que patriarcado é desafio: ‘Enfrenta a própria sociedade’",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/pesquisadora-papel-educacao-violencia-mulher-patriarcado-desafio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T15:57:00-03:00"
+  },
+  {
+   "t": "Justiça solta ex-diretor de Hospital Municipal preso por suspeita de corrupção em Cacoal, RO",
+   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/10/justica-solta-ex-diretor-de-hospital-municipal-preso-por-suspeita-de-corrupcao-em-cacoal-ro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T15:55:00-03:00"
+  },
+  {
+   "t": "Frente do agro prioriza defesa da renda rural em pacote fiscal",
+   "u": "https://www.cnnbrasil.com.br/agro/frente-do-agro-prioriza-defesa-da-renda-rural-em-pacote-fiscal/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T15:55:00-03:00"
+  },
+  {
+   "t": "Reorganização de áreas do Porto de Santos prevê mudanças e investimento de R$ 3 bilhões; veja o projeto",
+   "u": "https://g1.globo.com/sp/santos-regiao/porto-mar/noticia/2026/12/10/reorganizacao-de-areas-do-porto-de-santos-preve-mudancas-e-investimento-de-r-3-bilhoes-veja-o-projeto.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T15:53:00-03:00"
+  },
+  {
+   "t": "Dois suspeitos de integrar a 'Gangue do Ouro' são presos em São Gonçalo",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/dois-suspeitos-de-integrar-a-gangue-do-ouro-sao-presos-em-sao-goncalo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T15:52:00-03:00"
+  },
+  {
+   "t": "Idoso carregado por socorristas após ambulância atolar morre em UPA de Santa Isabel",
+   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/10/idoso-carregado-por-socorristas-apos-ambulancia-atolar-morre-em-upa-de-santa-isabel.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T15:51:00-03:00"
+  },
+  {
+   "t": "Prefeitura divulga detalhes de colônia de férias com 160 vagas para crianças em Montes Claros",
+   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/10/prefeitura-divulga-detalhes-de-colonia-de-ferias-com-160-vagas-para-criancas-em-montes-claros.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T15:50:00-03:00"
+  },
+  {
    "t": "GPTW: Cresol é destaque entre as melhores para trabalhar no setor financeiro",
    "u": "https://g1.globo.com/pr/parana/especial-publicitario/cresol/guia-de-solucoes-financeiras/noticia/2026/12/10/gptw-cresol-e-destaque-entre-as-melhores-para-trabalhar-no-setor-financeiro.ghtml",
    "f": "g1",
@@ -824,6 +896,12 @@
    "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/10/mulher-suspeita-de-exercer-ilegalmente-a-odontologia-e-alvo-de-acao-em-iguaba-grande.ghtml",
    "f": "g1",
    "dt": "2026-12-10T15:42:00-03:00"
+  },
+  {
+   "t": "Alerj adia votação de projeto que reajusta salário do governador",
+   "u": "https://www.cnnbrasil.com.br/politica/alerj-adia-votacao-de-projeto-que-reajusta-salario-do-governador/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T15:41:00-03:00"
   },
   {
    "t": "Suspeito de planejar assalto a posto de combustíveis morre em confronto com a PM em Mazagão",
@@ -878,84 +956,6 @@
    "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/10/acusada-de-matar-nora-com-chumbinho-admite-em-carta-que-pode-ter-sofrido-surto-e-cometido-crime.ghtml",
    "f": "g1",
    "dt": "2026-12-10T15:29:00-03:00"
-  },
-  {
-   "t": "DeepSeek mira IPO de US$ 250 bilhões e quer entrar para o grupo das gigantes da IA até fevereiro, diz agência",
-   "u": "https://g1.globo.com/tecnologia/noticia/2026/12/10/deepseek-mira-ipo-de-us-250-bilhoes-e-quer-entrar-para-o-grupo-das-gigantes-da-ia-ate-fevereiro-diz-agencia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:26:00-03:00"
-  },
-  {
-   "t": "Homem tem parte da orelha arrancada a mordidas e é alvo de ofensas homofóbicas em festa de casamento",
-   "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/10/homem-tem-parte-da-orelha-arrancada-a-mordidas-em-festa-de-casamento.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:24:00-03:00"
-  },
-  {
-   "t": "Prazo extra para CNH vencida acabou; veja como renovar de graça",
-   "u": "https://g1.globo.com/carros/noticia/2026/12/10/prazo-extra-cnh.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:22:00-03:00"
-  },
-  {
-   "t": "Homem é preso por suspeita de matar a sogra no interior do Ceará",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/10/homem-e-preso-por-suspeita-de-matar-a-sogra-no-interior-do-ceara.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:21:00-03:00"
-  },
-  {
-   "t": "Porto de Santos reconstrói ambiente digital após ataque hacker e sugere centro nacional para portos",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/10/porto-de-santos-reconstroi-ambiente-digital-apos-ataque-hacker-e-sugere-centro-nacional-para-portos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:21:00-03:00"
-  },
-  {
-   "t": "BB vê recuperação de margens no agro em 2027, apesar de produção menor",
-   "u": "https://www.cnnbrasil.com.br/agro/bb-ve-recuperacao-de-margens-no-agro-em-2027-apesar-de-producao-menor/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T15:21:00-03:00"
-  },
-  {
-   "t": "2027 deve ser o ano mais quente já registrado no planeta com impulso do El Niño e combustíveis fósseis",
-   "u": "https://www.cnnbrasil.com.br/ciencia/2027-deve-ser-o-ano-mais-quente-ja-registrado-no-planeta-com-impulso-do-el-nino-e-combustiveis-fosseis/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T15:21:00-03:00"
-  },
-  {
-   "t": "Vídeos do g1 e TV Subaé - quinta-feira, 10 de dezembro de 2026",
-   "u": "https://g1.globo.com/ba/feira-de-santana-regiao/edicao/2026/12/10/videos-do-g1-e-tv-subae-quinta-feira-10-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:20:00-03:00"
-  },
-  {
-   "t": "10 vinhos especiais para dar de presente no Natal",
-   "u": "https://g1.globo.com/pr/parana/especial-publicitario/porto-a-porto/guia-do-vinho-e-da-gastronomia/noticia/2026/12/10/10-vinhos-especiais-para-dar-de-presente-no-natal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:20:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: Jornal do Amazonas 1ª edição - 10 de dezembro de 2026.",
-   "u": "https://g1.globo.com/am/amazonas/playlist/videos-jornal-do-amazonas-1-edicao-10-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:19:00-03:00"
-  },
-  {
-   "t": "Conselhão propõe a Lula mais empregos para idosos e mulher negra no STF",
-   "u": "https://www.cnnbrasil.com.br/politica/conselhao-propoe-a-lula-mais-empregos-para-idosos-e-mulher-negra-no-stf/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T15:19:00-03:00"
-  },
-  {
-   "t": "Sexto suspeito de envolvimento na morte de terapeuta é preso na Bahia",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/10/suspeito-de-envolvimento-na-morte-de-terapeuta-e-preso-na-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:18:00-03:00"
-  },
-  {
-   "t": "Leilão do aeroporto de Brasília só recebe proposta da Inframerica",
-   "u": "https://www.cnnbrasil.com.br/infra/leilao-do-aeroporto-de-brasilia-so-recebe-proposta-da-inframerica/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T15:18:00-03:00"
   }
  ]
 }
