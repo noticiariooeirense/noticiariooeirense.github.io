@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T20:34:00-03:00",
+ "atualizado": "2026-12-10T20:44:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,12 @@
  ],
  "nacional": [
   {
+   "t": "Câmara começa a discutir PEC do ajuste fiscal aprovada pelo Senado",
+   "u": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T20:38:00-03:00"
+  },
+  {
    "t": "Investigado pela PF por fraudes em licitações do Dnit tem coleção de arte que pode valer mais de R$ 6 milhões; veja peças apreendidas",
    "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/10/investigado-pela-pf-por-fraudes-em-licitacoes-do-dnit-tem-colecao-de-arte-que-pode-valer-mais-de-r-6-milhoes-veja-pecas-apreendidas.ghtml",
    "f": "g1",
@@ -949,12 +955,6 @@
    "t": "Assista ao Boa Noite Espírito Santo",
    "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-boa-noite-espirito-santo.ghtml",
    "f": "g1",
-   "dt": "2026-12-10T19:45:00-03:00"
-  },
-  {
-   "t": "Juros futuros fecham perto da estabilidade após decisões do Fed e do Copom",
-   "u": "https://www.cnnbrasil.com.br/economia/money/mercado/juros-futuros-fecham-perto-da-estabilidade-apos-decisoes-do-fed-e-do-copom/",
-   "f": "CNN Brasil",
    "dt": "2026-12-10T19:45:00-03:00"
   }
  ]
