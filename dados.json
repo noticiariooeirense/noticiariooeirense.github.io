@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T02:17:00-03:00",
+ "atualizado": "2026-12-10T02:27:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,6 +778,12 @@
  ],
  "nacional": [
   {
+   "t": "Parlamento de Israel realiza votação que vai decidir futuro de Netanyahu",
+   "u": "https://www.cnnbrasil.com.br/internacional/parlamento-de-israel-realiza-votacao-que-vai-decidir-futuro-de-netanyahu/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T02:07:00-03:00"
+  },
+  {
    "t": "Rios secos, animais mortos e comunidades isoladas: seca castiga todos municípios de Roraima",
    "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/10/rios-secos-animais-mortos-e-comunidades-isoladas-seca-castiga-todos-municipios-de-roraima.ghtml",
    "f": "g1",
@@ -950,12 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/nacional/norte/pa/governo-mobiliza-38-mil-agentes-para-combater-incendios-no-norte/",
    "f": "CNN Brasil",
    "dt": "2026-12-10T00:08:00-03:00"
-  },
-  {
-   "t": "Ladrões acabam com iluminação de Natal feita por moradores no interior de SP: 'Não tem condição de montar mais'",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/10/ladroes-acabam-com-iluminacao-de-natal-feita-por-moradores-no-interior-de-sp-nao-tem-condicao-de-montar-mais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T00:05:00-03:00"
   }
  ]
 }
