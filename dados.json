@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T18:47:00-03:00",
+ "atualizado": "2026-12-10T18:52:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,36 @@
  ],
  "nacional": [
   {
+   "t": "AO VIVO: Assista ao GR2",
+   "u": "https://g1.globo.com/pe/petrolina-regiao/ao-vivo/ao-vivo-assista-ao-gr2.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T18:49:00-03:00"
+  },
+  {
+   "t": "Motorista de uber é preso suspeito de estuprar enteada após fingir estar bêbado, em João Pessoa",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/10/motorista-de-uber-e-preso-suspeito-de-estuprar-enteada-apos-fingir-estar-bebado-em-joao-pessoa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T18:49:00-03:00"
+  },
+  {
+   "t": "Homem acusado de matar ex-namorada e amiga é condenado a 24 anos de prisão em Jacareí, SP",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/10/homem-acusado-de-matar-ex-namorada-e-amiga-e-condenado-a-24-anos-de-prisao-em-jacarei-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T18:48:00-03:00"
+  },
+  {
+   "t": "EPTV 2 Campinas ao vivo",
+   "u": "https://g1.globo.com/sp/campinas-regiao/ao-vivo/veja-o-eptv-2-campinas-ao-vivo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T18:45:00-03:00"
+  },
+  {
+   "t": "Manutenção pode deixar bairros da região do Parque Morumbi sem água nesta sexta-feira, em Mogi das Cruzes",
+   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/10/manutencao-pode-deixar-bairros-da-regiao-do-parque-morumbi-sem-agua-nesta-sexta-feira-em-mogi-das-cruzes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T18:43:00-03:00"
+  },
+  {
    "t": "Câmara deve votar ainda hoje PEC do ajuste fiscal aprovada pelo Senado",
    "u": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
    "f": "g1",
@@ -926,36 +956,6 @@
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/10/xuxa-anuncia-show-da-turne-de-despedida-em-belem-veja-datas-de-venda-dos-ingressos.ghtml",
    "f": "g1",
    "dt": "2026-12-10T18:18:00-03:00"
-  },
-  {
-   "t": "Petrolina confirma quatro casos de Mpox e registra sete notificações da doença em 2026",
-   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/10/petrolina-confirma-quatro-casos-de-mpox-e-registra-sete-notificacoes-da-doenca-em-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T18:15:00-03:00"
-  },
-  {
-   "t": "Transparência Internacional critica doações na PEC do Ajuste Fiscal",
-   "u": "https://www.cnnbrasil.com.br/politica/transparencia-internacional-critica-doacoes-na-pec-do-ajuste-fiscal/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T18:13:00-03:00"
-  },
-  {
-   "t": "Lula discursa no TSE de óculos escuros; presidente passou por cirurgia nas pálpebras",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/10/lula-discursa-no-tse-de-oculos-escuros-presidente-passou-por-cirurgia-nas-palpebras.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T18:12:00-03:00"
-  },
-  {
-   "t": "Suspeito de matar companheira em MG é localizado em favela do Rio e se entrega à polícia",
-   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/10/suspeito-de-matar-companheira-em-mg-e-localizado-em-favela-do-rio-e-se-entrega-a-policia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T18:12:00-03:00"
-  },
-  {
-   "t": "VÍDEO: filhote de macaco-aranha-de-cara-branca completa um mês de vida e ganha bolo de frutas em zoobotânico no interior de SP",
-   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/10/video-filhote-de-macaco-aranha-de-cara-branca-completa-um-mes-de-vida-e-ganha-bolo-de-frutas-em-zoobotanico-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T18:12:00-03:00"
   }
  ]
 }
