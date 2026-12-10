@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T07:10:00-03:00",
+ "atualizado": "2026-12-10T07:11:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -720,6 +720,13 @@
  "voz_t": "05dbb89d37",
  "urgente": [
   {
+   "t": "Frio extremo e tempestades causam 13 mortes no último mês em Gaza",
+   "s": "Balanço do Ministério da Saúde inclui pacientes com doenças respiratórias e um bebê que morreu de hipotermia",
+   "u": "https://www.cnnbrasil.com.br/internacional/frio-e-tempestades-de-inverno-deixam-mortos-em-gaza/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T06:48:00-03:00"
+  },
+  {
    "t": "Português, inglês, espanhol e crioulo haitiano: cidade do RS instala placas em quatro idiomas para orientar sobre enchentes",
    "s": "Lajeado (RS) instala placas em quatro idiomas para orientar sobre enchentes Quem circula por algumas ruas de Lajeado, na Regiãos dos Vales no RS, pode...",
    "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/10/cidade-rs-placas-quatro-idiomas-orientar-enchentes.ghtml",
@@ -767,13 +774,6 @@
    "u": "https://g1.globo.com/mundo/noticia/2026/12/09/quem-e-abelardo-de-la-espriella-presidente-da-colombia-que-diz-ter-sido-alvo-de-atentado.ghtml",
    "f": "g1",
    "dt": "2026-12-09T18:14:00-03:00"
-  },
-  {
-   "t": "Helicóptero de presidente da Colômbia é alvo de atentado; uma pessoa morreu",
-   "s": "Abelardo De La Espriella Charlie Cordero/Reuters O helicóptero utilizado pelo presidente da Colômbia, Abelardo de la Espriella, foi alvo de um atentado...",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/09/helicoptero-de-presidente-da-colombia-e-alvo-de-atentado-uma-pessoa-morreu.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T17:55:00-03:00"
   }
  ],
  "nacional": [
@@ -838,6 +838,12 @@
    "dt": "2026-12-10T06:49:00-03:00"
   },
   {
+   "t": "Frio extremo e tempestades causam 13 mortes no último mês em Gaza",
+   "u": "https://www.cnnbrasil.com.br/internacional/frio-e-tempestades-de-inverno-deixam-mortos-em-gaza/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T06:48:00-03:00"
+  },
+  {
    "t": "Cliente que se deparou com homem dentro de caixa eletrônico enviou vídeo de 'cena inusitada' para a polícia",
    "u": "https://g1.globo.com/go/goias/noticia/2026/12/10/cliente-que-se-deparou-com-homem-dentro-de-caixa-eletronico-enviou-video-de-cena-inusitada-para-a-policia.ghtml",
    "f": "g1",
@@ -854,6 +860,12 @@
    "u": "https://g1.globo.com/ba/bahia/edicao/2026/12/10/videos-do-g1-bahia-e-tv-bahia-quinta-feira-10-de-dezembro-de-2026.ghtml",
    "f": "g1",
    "dt": "2026-12-10T06:47:00-03:00"
+  },
+  {
+   "t": "Relatório aponta falhas do ICE ao apurar denúncias de má conduta",
+   "u": "https://www.cnnbrasil.com.br/internacional/relatorio-aponta-falhas-do-ice-ao-apurar-denuncias-de-ma-conduta/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T06:41:00-03:00"
   },
   {
    "t": "Casal suspeito de comercializar anabolizantes falsificados é preso em Fortaleza",
@@ -904,6 +916,12 @@
    "dt": "2026-12-10T06:15:00-03:00"
   },
   {
+   "t": "Assista ao Bom Dia ES",
+   "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/assista-bdes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T06:03:00-03:00"
+  },
+  {
    "t": "PM do Paraná regulamenta uso de redes sociais por policiais e prevê punições para quem descumprir determinações",
    "u": "https://g1.globo.com/pr/parana/noticia/2026/12/10/pm-do-parana-regulamenta-uso-de-redes-sociais-por-policiais-e-preve-punicoes-para-quem-descumprir-determinacoes.ghtml",
    "f": "g1",
@@ -937,24 +955,6 @@
    "t": "Escultura de Louro José feita para Ana Maria Braga tem 20 mil espelhos colados à mão e pesa 30 kg",
    "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/10/escultura-de-louro-jose-feita-para-ana-maria-braga-tem-20-mil-espelhos-colados-a-mao-e-pesa-30-kg.ghtml",
    "f": "g1",
-   "dt": "2026-12-10T06:00:00-03:00"
-  },
-  {
-   "t": "Projeto prevê punição a deputados do Amazonas por ataques em redes sociais, entrevistas e eventos",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/10/projeto-preve-punicao-a-deputados-do-amazonas-por-ataques-em-redes-sociais-entrevistas-e-eventos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T06:00:00-03:00"
-  },
-  {
-   "t": "Como juntar dinheiro para viajar: 5 passos para tirar o plano do papel",
-   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/como-juntar-dinheiro-para-viajar-5-passos-para-tirar-o-plano-do-papel/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T06:00:00-03:00"
-  },
-  {
-   "t": "Como achar no celular a apólice certa antes de acionar o seguro",
-   "u": "https://www.cnnbrasil.com.br/economia/como-achar-no-celular-a-apolice-certa-antes-de-acionar-o-seguro/",
-   "f": "CNN Brasil",
    "dt": "2026-12-10T06:00:00-03:00"
   }
  ]
