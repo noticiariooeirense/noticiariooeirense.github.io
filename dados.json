@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T23:55:00-03:00",
+ "atualizado": "2026-12-10T00:05:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -592,13 +592,6 @@
   "u": "https://open-meteo.com/",
   "dias": [
    [
-    "2026-12-09",
-    27,
-    38,
-    "Garoa",
-    29
-   ],
-   [
     "2026-12-10",
     27,
     38,
@@ -625,6 +618,13 @@
     38,
     "Garoa",
     45
+   ],
+   [
+    "2026-12-14",
+    27,
+    38,
+    "Garoa",
+    29
    ]
   ]
  },
@@ -720,6 +720,13 @@
  "voz_t": "05dbb89d37",
  "urgente": [
   {
+   "t": "Após mortes no Paraguai e estragos na Argentina, ciclone pode levar ventos de 100 km/h ao Sul",
+   "s": "Pedestres enfrentam chuva e vento forte durante temporal no Rio de Janeiro (RJ).",
+   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/10/ciclone-ventos-100-kmh-sul.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T00:00:00-03:00"
+  },
+  {
    "t": "Enchente arrasta carros que ficaram empilhados no Capão Redondo (SP)",
    "s": "Temporada de pancadas em São Paulo causou alagamentos na Avenida Ellis Maas próximo à obra de um piscinão",
    "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/enchente-arrasta-carros-que-ficaram-empilhados-no-capao-redondo-sp/",
@@ -767,16 +774,99 @@
    "u": "https://www.cnnbrasil.com.br/internacional/bombardeios-militares-matam-supostos-integrantes-de-gangues-na-colombia/",
    "f": "CNN Brasil",
    "dt": "2026-12-09T16:53:00-03:00"
-  },
-  {
-   "t": "Estação afetada por enchente em Salto será reativada após limpeza; 25 mil moradores ficaram sem água",
-   "s": "Abastecimento de água deve ser retomado a partir do meio-dia em 16 bairros de Salto A Estação de Tratamento de Água (ETA) João Jabour, em Salto (SP), deve ser...",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/09/reativa-estacao-salto.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T16:37:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Bolsa Família 2026: pagamentos de dezembro são realizados nesta quinta",
+   "u": "https://g1.globo.com/economia/noticia/2026/12/10/bolsa-familia-2026-pagamentos-de-dezembro-sao-realizados-nesta-quinta.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T00:00:00-03:00"
+  },
+  {
+   "t": "Trabalhadores mortos em queda de torre em MG sofreram impacto contra o solo e ferragens, dizem bombeiros",
+   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/10/trabalhadores-mortos-em-queda-de-torre-em-mg-sofreram-impacto-contra-o-solo-e-ferragens-dizem-bombeiros.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T00:00:00-03:00"
+  },
+  {
+   "t": "A poucos dias da diplomação, ao menos 7 eleitos têm candidaturas na Justiça e podem perder o mandato",
+   "u": "https://g1.globo.com/politica/eleicoes/2026/noticia/2026/12/10/eleitos-candidaturas-justica-eleitoral-diplomacao-mandato.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T00:00:00-03:00"
+  },
+  {
+   "t": "Novembro foi o primeiro mês da história a superar em 2°C os níveis pré-industriais, confirma observatório europeu",
+   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/10/novembro-foi-o-primeiro-mes-da-historia-a-superar-em-2c-os-niveis-pre-industriais-confirma-observatorio-europeu.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T00:00:00-03:00"
+  },
+  {
+   "t": "Mega-Sena pode pagar R$ 7 milhões nesta quinta-feira; g1 transmite ao vivo",
+   "u": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/10/mega-sena-pode-pagar-r-7-milhoes-nesta-quinta-feira-g1-transmite-ao-vivo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T00:00:00-03:00"
+  },
+  {
+   "t": "TSE diploma Lula e Alckmin pela reeleição nesta quinta-feira; documento permite posse",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/10/tse-diploma-lula-e-alckmin-pela-reeleicao-nesta-quinta-feira-documento-permite-posse.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T00:00:00-03:00"
+  },
+  {
+   "t": "Consenso internacional cobra acesso ao tratamento da obesidade nos sistemas públicos",
+   "u": "https://g1.globo.com/saude/noticia/2026/12/10/consenso-internacional-cobra-acesso-ao-tratamento-da-obesidade-nos-sistemas-publicos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T00:00:00-03:00"
+  },
+  {
+   "t": "Polícia tenta identificar autores do assassinato de prefeito de Rio Bonito; velório segue até quinta",
+   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/10/policia-tenta-identificar-autores-do-assassinato-de-prefeito-de-rio-bonito-velorio-segue-ate-quinta.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T00:00:00-03:00"
+  },
+  {
+   "t": "Parlamento de Israel vota nesta quinta para formar novo governo e pode encerrar 'Era Netanyahu' no poder",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/10/parlamento-de-israel-vota-nesta-quinta-para-formar-novo-governo-e-pode-encerrar-era-netanyahu-no-poder.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T00:00:00-03:00"
+  },
+  {
+   "t": "Após mortes no Paraguai e estragos na Argentina, ciclone pode levar ventos de 100 km/h ao Sul",
+   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/10/ciclone-ventos-100-kmh-sul.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T00:00:00-03:00"
+  },
+  {
+   "t": "Quem é Gadi Eisenkot, ex-general que perdeu filho em Gaza e pode tirar Netanyahu do poder em Israel",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/10/quem-e-gadi-eisenkot-ex-general-que-perdeu-filho-em-gaza-e-pode-tirar-netanyahu-do-poder-em-israel.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T00:00:00-03:00"
+  },
+  {
+   "t": "Paraná tem 15 cidades fora de alerta laranja do Inmet para tempestades e ventos de 100 km/h; veja lista",
+   "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/10/previsao-tempo-parana-alerta-tempestade.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T00:00:00-03:00"
+  },
+  {
+   "t": "Caso Jeff Machado: produtor acusado de matar ator para esconder golpe de R$ 23 mil vai a júri popular no Rio",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/caso-jeff-machado-produtor-acusado-juri.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T00:00:00-03:00"
+  },
+  {
+   "t": "Investigação aponta que técnica em enfermagem nunca teve relacionamento com funcionária que a matou em hospital de SP",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/10/investigacao-aponta-que-tecnica-em-enfermagem-nunca-teve-relacionamento-com-funcionaria-que-a-matou-em-hospital-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T00:00:00-03:00"
+  },
+  {
+   "t": "Família voltava de comemoração de aniversário em Sergipe quando seis integrantes morreram em acidente",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/10/familia-morreu-apos-acidente-na-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T00:00:00-03:00"
+  },
   {
    "t": "Entenda o projeto do ajuste fiscal e o impacto das medidas na arrecadação",
    "u": "https://www.cnnbrasil.com.br/economia/entenda-o-projeto-do-ajuste-fiscal-e-o-impacto-das-medidas-na-arrecadacao/",
@@ -866,96 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/politica/pec-do-ajuste-relator-poupa-fundo-partidario-e-preve-doacao-pj-a-campanhas/",
    "f": "CNN Brasil",
    "dt": "2026-12-09T22:31:00-03:00"
-  },
-  {
-   "t": "Menino de 3 anos morre atropelado por motorista sem CNH na Região Metropolitana de Porto Alegre",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/09/menino-morre-atropelado-motorista-cnh-regiao-metropolitana-porto-alegre.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T22:30:00-03:00"
-  },
-  {
-   "t": "Casos confirmados de Mpox no Brasil mais que dobram em 2026",
-   "u": "https://www.cnnbrasil.com.br/saude/casos-confirmados-de-mpox-no-brasil-mais-que-dobram-em-2026/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T22:28:00-03:00"
-  },
-  {
-   "t": "Vereadores aprovam orçamento de quase R$ 3 bilhões para 2027 em Rio Branco",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/09/camara-municipal-orcamento-2027-rio-branco.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T22:25:00-03:00"
-  },
-  {
-   "t": "MP denuncia homem que ofendeu juiz por não conhecer prato gaúcho",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/mp-denuncia-homem-que-ofendeu-juiz-por-nao-conhecer-prato-gaucho/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T22:24:00-03:00"
-  },
-  {
-   "t": "Câmara aprova projeto do ajuste com taxação de big techs e alívio ao agro",
-   "u": "https://www.cnnbrasil.com.br/politica/camara-aprova-projeto-de-lei-do-ajuste-fiscal/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T22:23:00-03:00"
-  },
-  {
-   "t": "IBGE: mortes crescem mais que nascimentos no Rio de Janeiro em 2025",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/ibge-mortes-crescem-mais-que-nascimentos-no-rio-de-janeiro-em-2025/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T22:22:00-03:00"
-  },
-  {
-   "t": "CNN Brasil recebe prêmio CNT de Jornalismo com série sobre Rota Bioceânica",
-   "u": "https://www.cnnbrasil.com.br/economia/cnn-brasil-recebe-premio-cnt-de-jornalismo-com-serie-sobre-rota-bioceanica/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T22:22:00-03:00"
-  },
-  {
-   "t": "Trump acusa Fed de “matar” economia americana com aumento da taxa de juros",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trump-acusa-fed-de-matar-economia-americana-com-aumento-da-taxa-de-juros/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T22:20:00-03:00"
-  },
-  {
-   "t": "Pesquisador brasileiro na Antártica relata que região está com ‘febre’ e divulga imagens do local; subida da temperatura impulsiona avanço do degelo",
-   "u": "https://www.cnnbrasil.com.br/ciencia/pesquisador-brasileiro-na-antartica-relata-que-regiao-esta-com-febre-e-divulga-imagens-do-local-subida-da-temperatura-impulsiona-avanco-do-degelo/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T22:15:00-03:00"
-  },
-  {
-   "t": "Lotofácil 3850: seis apostas de MT acertam 14 números e ganham até R$ 4,3 mil",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/09/lotofacil-3850-seis-apostas-de-mt-acertam-14-numeros-e-ganham-ate-r-43-mil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T22:09:00-03:00"
-  },
-  {
-   "t": "Waack: Relatório da PF aumenta a pressão sobre o Supremo",
-   "u": "https://www.cnnbrasil.com.br/politica/waack-relatorio-da-pf-aumenta-a-pressao-sobre-o-supremo/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T22:01:00-03:00"
-  },
-  {
-   "t": "Quina 7182: aposta única de MT acerta quatro números e ganha R$ 5,1 mil",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/09/quina-7182-aposta-unica-de-mt-acerta-quatro-numeros-e-ganha-r-51-mil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T21:57:00-03:00"
-  },
-  {
-   "t": "Bracell abre processo seletivo para programa de aprendizagem técnica em Camaçari",
-   "u": "https://g1.globo.com/ba/bahia/blogdoemprego/noticia/2026/12/09/processo-seletivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T21:54:00-03:00"
-  },
-  {
-   "t": "Resultados das Loterias Caixa",
-   "u": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T21:43:00-03:00"
-  },
-  {
-   "t": "Câmara discute projeto que aumenta impostos de big techs",
-   "u": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T21:38:00-03:00"
   }
  ]
 }
