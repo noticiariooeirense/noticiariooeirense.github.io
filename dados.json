@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T16:55:00-03:00",
+ "atualizado": "2026-12-10T17:05:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -720,6 +720,13 @@
  "voz_t": "ac627a1186",
  "urgente": [
   {
+   "t": "Com risco de explosão, incêndio atinge caminhão e caldeira de usina em MG",
+   "s": "Caminhão e caldeira de usina em chamas no Distrito industrial em Araxá.",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/10/com-risco-de-explosao-incendio-atinge-caminhao-e-caldeira-de-usina-em-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:56:00-03:00"
+  },
+  {
    "t": "Qual foi o papel do ChatGPT na chacina em uma escola do Canadá?",
    "s": "Escola Secundária Tumbler Ridge em Tumbler Ridge, na província de Colúmbia Britânica, no Canadá, foi alvo de ataque a tiros no dia 10 de fevereiro de 2026...",
    "u": "https://g1.globo.com/tecnologia/noticia/2026/12/10/qual-foi-o-papel-do-chatgpt-na-chacina-em-uma-escola-do-canada.ghtml",
@@ -767,16 +774,33 @@
    "u": "https://www.cnnbrasil.com.br/infra/constellation-adquire-foresea-e-forma-gigante-global-de-perfuracao-offshore/",
    "f": "CNN Brasil",
    "dt": "2026-12-10T12:39:00-03:00"
-  },
-  {
-   "t": "Cinco mortos em acidente em MT voltavam ao Maranhão para passar o fim de ano com a família",
-   "s": "Batida entre carreta e caminhonete deixa 5 mortos em rodovia de MT Os cinco moradores de Lago Verde, no Maranhão, que morreram em um acidente na BR-158, em...",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/10/cinco-mortos-em-acidente-em-mt-voltavam-ao-maranhao-para-passar-o-fim-de-ano-com-a-familia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T12:30:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Aeronaves e navio da Marinha fazem buscas por barco de pesca desaparecido há mais de um dia no litoral do RS",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/10/marinha-buscas-barco-de-pesca-desaparecido-litoral-rs.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:57:00-03:00"
+  },
+  {
+   "t": "Com risco de explosão, incêndio atinge caminhão e caldeira de usina em MG",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/10/com-risco-de-explosao-incendio-atinge-caminhao-e-caldeira-de-usina-em-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:56:00-03:00"
+  },
+  {
+   "t": "Mulher morre após acidente entre moto e carro em rodovia de Nossa Senhora da Glória",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/10/mulher-morre-apos-acidente-entre-moto-e-carro-em-rodovia-de-nossa-senhora-da-gloria.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:55:00-03:00"
+  },
+  {
+   "t": "MP pede júri popular para empresário acusado de incendiar apartamento da ex na Ponta Verde",
+   "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/10/mp-pede-juri-popular-para-empresario-acusado-de-incendiar-apartamento-da-ex-na-ponta-verde.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:54:00-03:00"
+  },
   {
    "t": "Idoso é preso por suspeita de homofobia e injúria contra bancário em Juiz de Fora",
    "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/10/idoso-e-preso-por-suspeita-de-homofobia-e-injuria-contra-bancario-em-juiz-de-fora.ghtml",
@@ -932,30 +956,6 @@
    "u": "https://g1.globo.com/go/goias/noticia/2026/12/10/cadela-e-encontrada-em-situacao-critica-com-ferimentos-profundos-e-cheia-de-larvas-diz-policia.ghtml",
    "f": "g1",
    "dt": "2026-12-10T16:29:00-03:00"
-  },
-  {
-   "t": "Pedagoga escancara machismo que alunas enfrentam para ter acesso à educação: ‘Tiveram de esperar companheiros morrerem’",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/pedagoga-escancara-machismo-que-alunas-enfrentam-para-ter-acesso-a-educacao-tiveram-de-esperar-companheiros-morrerem.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T16:28:00-03:00"
-  },
-  {
-   "t": "PM fecha 'Boca do Fabinho' e apreende drogas e R$ 3,7 mil em Santarém",
-   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/10/pm-fecha-boca-do-fabinho-e-apreende-drogas-e-r-37-mil-em-santarem.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T16:27:00-03:00"
-  },
-  {
-   "t": "Shows, espetáculos e mais: veja opções de lazer em Feira de Santana e região",
-   "u": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/10/veja-opcoes-de-lazer-em-feira-de-santana-e-regiao-segunda-quinzena-de-novembro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T16:25:00-03:00"
-  },
-  {
-   "t": "Senac abre seletivo com salários de até R$ 7,2 mil para vagas em São Luís",
-   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/10/senac-abre-seletivo-com-salarios-de-ate-r-72-mil-para-vagas-em-sao-luis.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T16:25:00-03:00"
   }
  ]
 }
