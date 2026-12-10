@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T08:01:00-03:00",
+ "atualizado": "2026-12-10T08:11:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -596,35 +596,35 @@
     27,
     37,
     "Garoa",
-    31
+    41
    ],
    [
     "2026-12-11",
     25,
     37,
     "Garoa",
-    61
+    37
    ],
    [
     "2026-12-12",
     25,
     37,
     "Sol com muitas nuvens",
-    41
+    37
    ],
    [
     "2026-12-13",
     27,
     39,
     "Garoa",
-    45
+    41
    ],
    [
     "2026-12-14",
     26,
     39,
     "Garoa",
-    29
+    19
    ]
   ]
  },
@@ -778,6 +778,120 @@
  ],
  "nacional": [
   {
+   "t": "Suspeito de transportar possível explosivo e drogas em carro morre em troca de tiros com a PM perto da Rodovia Fernão Dias",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/10/suspeito-de-transportar-possivel-explosivo-e-drogas-em-carro-morre-em-troca-de-tiros-com-a-pm-perto-da-rodovia-fernao-dias.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T08:07:00-03:00"
+  },
+  {
+   "t": "Governo prorroga desoneração da gasolina e etanol até o final de 2026",
+   "u": "https://g1.globo.com/economia/noticia/2026/12/10/governo-prorroga-desoneracao-da-gasolina-e-etanol-ate-o-final-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T08:07:00-03:00"
+  },
+  {
+   "t": "Ex-gestor é investigado por suspeita de desviar mais de R$ 2 milhões de empresa em Cuiabá",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/10/ex-gestor-e-investigado-por-suspeita-de-desviar-mais-de-r-2-milhoes-de-empresa-em-cuiaba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T08:06:00-03:00"
+  },
+  {
+   "t": "Após encontrar o maior jequitibá-rosa do Brasil, biólogo registra outro exemplar gigante em MG",
+   "u": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2026/12/10/apos-encontrar-o-maior-jequitiba-rosa-do-brasil-biologo-registra-outro-exemplar-gigante-em-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T08:05:00-03:00"
+  },
+  {
+   "t": "Homem morre e duas pessoas ficam feridas após capotamento na Grande Natal",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/10/homem-morre-e-duas-pessoas-ficam-feridas-apos-capotamento-na-grande-natal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T08:05:00-03:00"
+  },
+  {
+   "t": "Veja como cada deputado votou em projetos que autorizam governo a federalizar ou privatizar o BRB",
+   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/10/veja-como-cada-deputado-votou-em-projetos-que-autorizam-governo-a-federalizar-ou-privatizar-o-brb.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T08:04:00-03:00"
+  },
+  {
+   "t": "Aparelho localizou no RS carga de 31 toneladas de trilhos furtada da Transnordestina no Ceará",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/10/aparelho-localizou-no-rs-carga-de-31-toneladas-de-trilhos-furtada-da-transnordestina-no-ceara.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T08:03:00-03:00"
+  },
+  {
+   "t": "Saiba quem são deputado eleito e pai vereador presos em operação contra lavagem de dinheiro na Bahia",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/10/saiba-quem-sao-deputado-eleito-e-pai-vereador-presos-em-operacao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T08:01:00-03:00"
+  },
+  {
+   "t": "Idoso de 93 anos é encontrado em estado de decomposição dentro de casa, na Grande João Pessoa",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/10/idoso-de-93-anos-e-encontrado-em-estado-de-decomposicao-dentro-de-casa-na-grande-joao-pessoa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T08:00:00-03:00"
+  },
+  {
+   "t": "São Sebastião lança Programa Bem Viver com esporte e lazer para idosos",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/prefeitura-de-sao-sebastiao-sao-sebastiao-bem-cuidada/noticia/2026/12/10/sao-sebastiao-lanca-programa-bem-viver-com-esporte-e-lazer-para-idosos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T08:00:00-03:00"
+  },
+  {
+   "t": "De 9 casamentos para cada divórcio a quase empate: VEJA como ficam as uniões e separações no Acre",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/10/veja-como-ficam-as-unioes-e-separacoes-no-acre.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T08:00:00-03:00"
+  },
+  {
+   "t": "AfD contesta “cordão sanitário” após assumir governo na Alemanha",
+   "u": "https://www.cnnbrasil.com.br/internacional/afd-contesta-cordao-sanitario-apos-assumir-governo-na-alemanha/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T08:00:00-03:00"
+  },
+  {
+   "t": "Financiamento imobiliário: como funciona o limite de 30% da renda",
+   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/financiamento-imobiliario-como-funciona-o-limite-de-30-da-renda/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T08:00:00-03:00"
+  },
+  {
+   "t": "Fux retira pedido para levar julgamento da escala 5x2 ao plenário físico do STF",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/10/fux-retira-pedido-para-levar-julgamento-da-escala-5x2-ao-plenario-fisico-do-stf.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:59:00-03:00"
+  },
+  {
+   "t": "Mariana Fagundes vence Hit do Ano no Prêmio Multishow 2026",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/10/mariana-fagundes-vence-hit-do-ano-no-premio-multishow-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:59:00-03:00"
+  },
+  {
+   "t": "Chuva forte provoca estragos em Serra Negra e eleva nível do Rio Capivari em Monte Mor",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/chuva-forte-provoca-estragos-em-serra-negra-e-eleva-nivel-do-rio-capivari-em-monte-mor.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:59:00-03:00"
+  },
+  {
+   "t": "Último adolescente suspeito de participar de assalto a posto em Teresópolis é apreendido pela polícia",
+   "u": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/10/ultimo-adolescente-suspeito-de-participar-de-assalto-a-posto-em-teresopolis-e-apreendido-pela-policia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:58:00-03:00"
+  },
+  {
+   "t": "Operação investiga auditores por corrupção fiscal em secretaria no Rio",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/operacao-investiga-auditores-por-corrupcao-fiscal-em-secretaria-no-rio/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T07:58:00-03:00"
+  },
+  {
+   "t": "Marcelo Portugal Gouvêa será eleito presidente do São Paulo nesta quinta",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/marcelo-portugal-gouvea-sera-eleito-presidente-do-sao-paulo-nesta-quinta/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T07:57:00-03:00"
+  },
+  {
    "t": "Jiboia é resgatada de árvore em chamas durante combate a incêndio no Pará",
    "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/10/jiboia-e-resgatada-de-arvore-em-chamas-durante-combate-a-incendio-no-para.ghtml",
    "f": "g1",
@@ -808,6 +922,12 @@
    "dt": "2026-12-10T07:52:00-03:00"
   },
   {
+   "t": "Grávida desaparece e jovem de 16 anos morre após fortes chuvas no Paraná",
+   "u": "https://www.cnnbrasil.com.br/nacional/sul/pr/gravida-desaparece-e-jovem-de-16-anos-morre-apos-fortes-chuvas-no-parana/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T07:51:00-03:00"
+  },
+  {
    "t": "Vítima de feminicídio no Lago Norte era servidora do Tribunal Regional do Trabalho; Justiça mantém prisão do filho",
    "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/10/vitima-feminicidio-lago-norte-servidora-tribunal-regional-trabalho-justica-mantem-prisao-filho.ghtml",
    "f": "g1",
@@ -836,126 +956,6 @@
    "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/ao-vivo/assista-ao-bom-dia-vanguarda-ao-vivo-no-g1.ghtml",
    "f": "g1",
    "dt": "2026-12-10T07:46:00-03:00"
-  },
-  {
-   "t": "Putin diz que Rússia vai ampliar corredor terrestre até a Crimeia ocupada",
-   "u": "https://www.cnnbrasil.com.br/internacional/putin-diz-que-russia-vai-ampliar-corredor-terrestre-ate-a-crimeia-ocupada/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T07:44:00-03:00"
-  },
-  {
-   "t": "Duas pessoas morrem e uma fica ferida em acidente entre dois caminhões e caminhonete na BR-163, no Paraná",
-   "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/10/acidente-caminhoes-caminhonete-parana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:44:00-03:00"
-  },
-  {
-   "t": "Torcedor do Botafogo investigado por envolvimento na morte de santista é preso na Zona Norte do Rio",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/torcedor-do-botafogo-investigado-por-envolvimento-na-morte-de-santista-e-preso-na-zona-norte-do-rio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:41:00-03:00"
-  },
-  {
-   "t": "'Cantava para uma ou duas pessoas e hoje posso cantar para uma multidão', diz Filho do Piseiro ao vencer no Prêmio Multishow 2026",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/10/cantava-para-uma-ou-duas-pessoas-e-hoje-posso-cantar-para-uma-multidao-diz-filho-do-piseiro-ao-vencer-no-premio-multishow-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:39:00-03:00"
-  },
-  {
-   "t": "Tomografia revela estado de saúde do Patriarca, maior jequitibá-rosa de SP",
-   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/10/tomografia-revela-estado-de-saude-do-patriarca-maior-jequitiba-rosa-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:39:00-03:00"
-  },
-  {
-   "t": "Após roubo de oficina, trio é encontrado em condomínio com arma, drogas e dinheiro em MS",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/10/apos-roubo-de-oficina-trio-e-encontrado-em-condominio-com-arma-drogas-e-dinheiro-em-ms.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:39:00-03:00"
-  },
-  {
-   "t": "O que abre em Londrina nesta quinta-feira (10), aniversário da cidade",
-   "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/10/o-que-abre-em-londrina-aniversario.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:38:00-03:00"
-  },
-  {
-   "t": "Por que Irã decretou paralisação nacional de serviços públicos",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/10/por-que-ira-decretou-paralisacao-nacional-de-servicos-publicos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:38:00-03:00"
-  },
-  {
-   "t": "BAC apreende grande quantidade de drogas e simulacro de pistola em Volta Redonda",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/10/bac-apreende-grande-quantidade-de-drogas-e-simulacro-de-pistola-em-volta-redonda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:37:00-03:00"
-  },
-  {
-   "t": "Câmara Legislativa aprova orçamento de R$ 80,1 bilhões para 2027",
-   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/10/camara-legislativa-aprova-orcamento-de-r-801-bilhoes-para-2027.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:37:00-03:00"
-  },
-  {
-   "t": "Assista ao Bom Dia Cidade Campinas",
-   "u": "https://g1.globo.com/sp/campinas-regiao/ao-vivo/assista-ao-bom-dia-cidade-campinas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:36:00-03:00"
-  },
-  {
-   "t": "Chuva interdita túnel, estraga ponte e alaga dezenas de casas em cidades do Vale e região",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/10/chuva-interdita-tunel-estraga-ponte-e-alaga-dezenas-de-casas-em-cidades-do-vale-e-regiao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:36:00-03:00"
-  },
-  {
-   "t": "PF deflagra operação para investigar furto de celulares e tablets na UFPB, em João Pessoa",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/10/pf-deflagra-operacao-para-investigar-furto-de-celulares-e-tablets-na-ufpb-em-joao-pessoa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:34:00-03:00"
-  },
-  {
-   "t": "Sírio é preso após tentar matar a esposa em Copacabana; mulher está em coma, diz polícia",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/homem-e-preso-por-tentativa-de-feminicidio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:34:00-03:00"
-  },
-  {
-   "t": "Homem é detido com semirreboque de carreta adulterado na Via Dutra, em Porto Real",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/10/homem-e-detido-com-semirreboque-de-carreta-adulterado-na-via-dutra-em-porto-real.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:33:00-03:00"
-  },
-  {
-   "t": "DJ Dennis aposta em 'Picolé' com Luísa Sonza e Melody para tentar emplacar o hit do verão",
-   "u": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/10/dj-dennis-aposta-em-picole-com-luisa-sonza-e-melody-para-tentar-emplacar-o-hit-do-verao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:31:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: Bom Dia Minas, de quinta-feira, 10 de dezembro de 2026",
-   "u": "https://g1.globo.com/mg/minas-gerais/videos-bom-dia-minas/playlist/videos-bom-dia-minas-de-quinta-feira-10-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:30:00-03:00"
-  },
-  {
-   "t": "Rolê no Alto Tietê: fim de semana tem stand-up com Hélio de La Peña e show de Mc Luuky",
-   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/10/role-no-alto-tiete-fim-de-semana-tem-stand-up-com-helio-de-la-pena-e-show-de-mc-luuky.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:30:00-03:00"
-  },
-  {
-   "t": "UE alcança acordo sobre o euro digital",
-   "u": "https://g1.globo.com/economia/noticia/2026/12/10/ue-alcanca-acordo-sobre-o-euro-digital.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:29:00-03:00"
-  },
-  {
-   "t": "PF faz operação contra suspeita de corrupção e lavagem de dinheiro em investigação sobre venda de sentenças",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/10/pf-faz-operacao-contra-suspeita-de-corrupcao-e-lavagem-de-dinheiro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:29:00-03:00"
   }
  ]
 }
