@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T18:37:00-03:00",
+ "atualizado": "2026-12-10T18:42:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -720,6 +720,13 @@
  "voz_t": "ac627a1186",
  "urgente": [
   {
+   "t": "Baiano de Buritirama está entre seis mortos em queda de torre de energia em Minas Gerais",
+   "s": "Baiano de Buritirama está entre seis mortos em queda de torre de energia em Minas Gerais Reprodução/Redes Sociais O baiano Douglas Gama de Souza, de 39 anos,...",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/10/baiano-esta-mortos-em-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T18:38:00-03:00"
+  },
+  {
    "t": "Gadi Eisenkot, rival de Netanyahu, é eleito primeiro-ministro de Israel",
    "s": "O ex-chefe das Forças Armadas Gadi Eisenkot, líder do partido Yashar, faz sinal de positivo após a divulgação das pesquisas de boca de urna, na sede de seu...",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/10/gadi-eisenkot-rival-de-netanyahu-e-eleito-primeiro-ministro-de-israel.ghtml",
@@ -767,16 +774,57 @@
    "u": "https://www.cnnbrasil.com.br/internacional/onda-de-ataques-de-drones-na-colombia-matou-e-deixou-feridos/",
    "f": "CNN Brasil",
    "dt": "2026-12-10T16:21:00-03:00"
-  },
-  {
-   "t": "Estação afetada por enchente volta a funcionar e abastecimento de água é retomado em Salto",
-   "s": "Estação de tratamento João Jabour volta a funcionar após inundação em Salto A Estação de Tratamento de Água (ETA) João Jabour, em Salto (SP), voltou a...",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/retoma-estacao-em-salto.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T14:56:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Baiano de Buritirama está entre seis mortos em queda de torre de energia em Minas Gerais",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/10/baiano-esta-mortos-em-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T18:38:00-03:00"
+  },
+  {
+   "t": "Homem que matou cunhado em frente a banco após briga por dívida vai a júri popular em Santos",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/10/homem-que-matou-cunhado-em-frente-a-banco-apos-briga-por-divida-vai-a-juri-popular-em-santos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T18:37:00-03:00"
+  },
+  {
+   "t": "Nando Reis, Ivete Sangalo, Ferrugem e Pixote: veja o que fazer em Campinas e região",
+   "u": "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/10/nando-reis-ivete-sangalo-ferrugem-e-pixote-veja-o-que-fazer-em-campinas-e-regiao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T18:36:00-03:00"
+  },
+  {
+   "t": "Ex-marido de réu por morte de Jeff Machado diz ter perdido mais de R$ 600 mil em extorsões: 'Tenho medo de ele sair e me matar",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/ex-marido-de-reu-por-morte-de-jeff-machado-depoimento-juri.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T18:36:00-03:00"
+  },
+  {
+   "t": "Contêiner se solta de caminhão e atinge carros no bairro Santa Etelvina, em Manaus",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/10/conteiner-se-solta-de-caminhao-e-atinge-carros-no-bairro-santa-etelvina-em-manaus.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T18:36:00-03:00"
+  },
+  {
+   "t": "Xande de Pilares canta Caetano Veloso, com feats com o próprio Caetano, em álbum ao vivo lançado quase dois anos depois da gravação do show no Rio",
+   "u": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/10/xande-de-pilares-canta-caetano-veloso-com-feats-com-o-proprio-caetano-em-album-ao-vivo-lancado-quase-dois-anos-depois-da-gravacao-do-show-no-rio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T18:34:00-03:00"
+  },
+  {
+   "t": "Líderes mundiais parabenizam Eisenkot, que será novo premiê de Israel",
+   "u": "https://www.cnnbrasil.com.br/internacional/lideres-mundiais-parabenizam-eisenkot-que-sera-novo-premie-de-israel/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T18:34:00-03:00"
+  },
+  {
+   "t": "Especialista: Eisenkot cumpre principal promessa, que era trocar Netanyahu",
+   "u": "https://www.cnnbrasil.com.br/internacional/especialista-eisenkot-cumpre-principal-promessa-que-era-trocar-netanyahu/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T18:33:00-03:00"
+  },
   {
    "t": "Adolescente de 16 anos é internado suspeito de matar homem em briga após carreata pró-Bolsonaro em MS",
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/10/adolescente-de-16-anos-e-internado-suspeito-de-matar-homem-em-briga-apos-carreata-pro-bolsonaro-em-ms.ghtml",
@@ -802,6 +850,12 @@
    "dt": "2026-12-10T18:30:00-03:00"
   },
   {
+   "t": "Lula anuncia envio de projeto sobre supersalários ao Congresso nesta semana",
+   "u": "https://www.cnnbrasil.com.br/politica/lula-anuncia-envio-de-projeto-sobre-supersalarios-ao-congresso-nesta-semana/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T18:29:00-03:00"
+  },
+  {
    "t": "Condenado por matar ex-companheira com 50 facadas em Alagoas é preso em Jundiaí",
    "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/condenado-por-matar-ex-companheira-a-facadas-em-alagoas-e-preso-em-jundiai.ghtml",
    "f": "g1",
@@ -820,10 +874,22 @@
    "dt": "2026-12-10T18:24:00-03:00"
   },
   {
+   "t": "Lula fala em “promiscuidade” e diz que é preciso “moralizar” a política",
+   "u": "https://www.cnnbrasil.com.br/politica/lula-fala-em-promiscuidade-e-diz-que-e-preciso-moralizar-a-politica/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T18:23:00-03:00"
+  },
+  {
    "t": "Mulher morre e marido fica ferido em colisão entre carro e moto na Linha Vermelha",
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/mulher-morre-e-marido-fica-ferido-em-colisao-entre-carro-e-moto-na-linha-vermelha.ghtml",
    "f": "g1",
    "dt": "2026-12-10T18:21:00-03:00"
+  },
+  {
+   "t": "Líder de facção criminosa do RS foragido há um ano é preso na Bolívia",
+   "u": "https://www.cnnbrasil.com.br/nacional/sul/rs/lider-de-faccao-criminosa-do-rs-foragido-ha-um-ano-e-preso-na-bolivia/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T18:20:00-03:00"
   },
   {
    "t": "Políticos ao redor do mundo parabenizam vitória de Eisenkot",
@@ -842,6 +908,12 @@
    "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/10/petrolina-confirma-quatro-casos-de-mpox-e-registra-sete-notificacoes-da-doenca-em-2026.ghtml",
    "f": "g1",
    "dt": "2026-12-10T18:15:00-03:00"
+  },
+  {
+   "t": "Transparência Internacional critica doações na PEC do Ajuste Fiscal",
+   "u": "https://www.cnnbrasil.com.br/politica/transparencia-internacional-critica-doacoes-na-pec-do-ajuste-fiscal/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T18:13:00-03:00"
   },
   {
    "t": "Lula discursa no TSE de óculos escuros; presidente passou por cirurgia nas pálpebras",
@@ -868,6 +940,12 @@
    "dt": "2026-12-10T18:08:00-03:00"
   },
   {
+   "t": "Lula e Alckmin são diplomados no TSE para novo mandato",
+   "u": "https://www.cnnbrasil.com.br/politica/lula-e-alckmin-sao-diplomados-no-tse-para-novo-mandato/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T18:07:00-03:00"
+  },
+  {
    "t": "Siga o EPTV 2 Ribeirão e Franca",
    "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
    "f": "g1",
@@ -878,84 +956,6 @@
    "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/10/virou-pesadelo-80-noivas-denunciam-prejuizo-milionario-apos-empresas-de-decoracao-e-buffet-de-eventos-fecharem-no-es.ghtml",
    "f": "g1",
    "dt": "2026-12-10T18:06:00-03:00"
-  },
-  {
-   "t": "Justiça concede liberdade provisória a filha de idoso encontrado em estado de decomposição dentro de casa na PB",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/10/justica-concede-liberdade-provisoria-a-filha-de-idoso-encontrado-em-estado-de-decomposicao-dentro-de-casa-na-pb.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T18:04:00-03:00"
-  },
-  {
-   "t": "Nvidia corta salário de Jensen Huang para US$ 1 após escândalo",
-   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/nvidia-corta-salario-de-jensen-huang-para-us-1-apos-escandalo/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T18:04:00-03:00"
-  },
-  {
-   "t": "Motorista morre após perder o controle durante ultrapassagem e bater contra guard-rail e carreta em Bariri; VÍDEO",
-   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/10/acidente-bariri-morte-carro-e-carreta.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T18:03:00-03:00"
-  },
-  {
-   "t": "Quem é Gadi Eisenkot, ex-general que perdeu filho em Gaza e tirou Netanyahu do poder em Israel",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/10/quem-e-gadi-eisenkot-ex-general-que-perdeu-filho-em-gaza-e-tirou-netanyahu-do-poder-em-israel.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T18:03:00-03:00"
-  },
-  {
-   "t": "Três suspeitos de furtar sete cabeças de gado são presos em Coroatá",
-   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/10/tres-suspeitos-de-furtar-sete-cabecas-de-gado-sao-presos-em-coroata.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T18:00:00-03:00"
-  },
-  {
-   "t": "Após reeleição, Lula e Geraldo Alckmin são diplomados pelo TSE",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/10/apos-reeleicao-lula-e-geraldo-alckmin-sao-diplomados-pelo-tse.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T17:59:00-03:00"
-  },
-  {
-   "t": "Sobrado protegido pelo patrimônio histórico começa a ser demolido sem alvará na Santa Cecília",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/10/sobrado-protegido-pelo-patrimonio-historico-comeca-a-ser-demolido-sem-alvara-na-santa-cecilia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T17:56:00-03:00"
-  },
-  {
-   "t": "Corpo de jovem desaparecido em córrego de Campinas é encontrado após dois dias de buscas",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/corpo-de-jovem-desaparecido-em-corrego-de-campinas-e-encontrado-apos-dois-dias-de-busca.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T17:56:00-03:00"
-  },
-  {
-   "t": "Criminosos arrombam portas de posto de saúde, fazem arrastão e roubam celulares de pacientes e funcionários na Grande Fortaleza",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/10/assalto-posto-de-saude-grande-fortaleza.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T17:55:00-03:00"
-  },
-  {
-   "t": "Mulher é presa e adolescente apreendido com pasta base de cocaína em ônibus que saiu do RJ para Teresina",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/10/pasta-base-de-cocaina-em-onibus-teresina.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T17:55:00-03:00"
-  },
-  {
-   "t": "INSS alerta para golpes relacionados à prova de vida",
-   "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inss-alerta-para-golpes-relacionados-prova-de-vida",
-   "f": "Agência Brasil",
-   "dt": "2026-12-10T17:54:00-03:00"
-  },
-  {
-   "t": "Sobe para 37 o número de casos suspeitos de leptospirose após corrida em Atibaia; governo de SP fará treinamento estadual",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/10/sobe-para-37-o-numero-de-casos-suspeitos-de-leptospirose-apos-corrida-em-atibaia-governo-de-sp-fara-treinamento-estadual.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T17:53:00-03:00"
-  },
-  {
-   "t": "Viagens internacionais de brasileiros crescem 10,6% em 2025, diz IBGE",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/viagens-internacionais-de-brasileiros-crescem-106-em-2025-diz-ibge/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T17:52:00-03:00"
   }
  ]
 }
