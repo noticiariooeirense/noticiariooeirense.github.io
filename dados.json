@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T21:53:00-03:00",
+ "atualizado": "2026-12-09T22:03:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,6 +778,18 @@
  ],
  "nacional": [
   {
+   "t": "Quina 7182: aposta única de MT acerta quatro números e ganha R$ 5,1 mil",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/09/quina-7182-aposta-unica-de-mt-acerta-quatro-numeros-e-ganha-r-51-mil.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T21:57:00-03:00"
+  },
+  {
+   "t": "Bracell abre processo seletivo para programa de aprendizagem técnica em Camaçari",
+   "u": "https://g1.globo.com/ba/bahia/blogdoemprego/noticia/2026/12/09/processo-seletivo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T21:54:00-03:00"
+  },
+  {
    "t": "Resultados das Loterias Caixa",
    "u": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
    "f": "g1",
@@ -944,18 +956,6 @@
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/09/festejos-de-natal-no-centro-historico-de-salvador.ghtml",
    "f": "g1",
    "dt": "2026-12-09T20:48:00-03:00"
-  },
-  {
-   "t": "Senado aprova proposta que fixa alíquota da CBS em 10,5% em 2027",
-   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/09/senado-aprova-proposta-que-fixa-aliquota-da-cbs-em-105percent-em-2027.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T20:47:00-03:00"
-  },
-  {
-   "t": "Agora: Câmara e Senado analisam propostas de ajuste fiscal; entenda textos",
-   "u": "https://www.cnnbrasil.com.br/politica/agora-camara-e-senado-analisam-propostas-de-ajuste-fiscal-entenda-textos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T20:47:00-03:00"
   }
  ]
 }
