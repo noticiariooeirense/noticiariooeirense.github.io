@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T21:43:00-03:00",
+ "atualizado": "2026-12-09T21:53:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,10 +778,22 @@
  ],
  "nacional": [
   {
+   "t": "Resultados das Loterias Caixa",
+   "u": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T21:43:00-03:00"
+  },
+  {
    "t": "Câmara discute projeto que aumenta impostos de big techs",
    "u": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
    "f": "g1",
    "dt": "2026-12-09T21:38:00-03:00"
+  },
+  {
+   "t": "Klabin reduz previsão de investimentos para 2026",
+   "u": "https://www.cnnbrasil.com.br/agro/klabin-reduz-previsao-de-investimentos-para-2026/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T21:37:00-03:00"
   },
   {
    "t": "PF envia ao STF relatórios sobre a relação de Toffoli, Moraes e Nunes com Vorcaro e vê indícios de crimes",
@@ -796,6 +808,12 @@
    "dt": "2026-12-09T21:37:00-03:00"
   },
   {
+   "t": "Decisão do Copom era esperada, mas inflação de serviços preocupa, diz Inter",
+   "u": "https://www.cnnbrasil.com.br/economia/decisao-do-copom-era-esperada-mas-inflacao-preocupa-diz-rafaela-vitoria/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T21:36:00-03:00"
+  },
+  {
    "t": "Câmara de Guarulhos aprova mudança na Lei Orgânica que permite presidente da Casa assumir cargo na prefeitura",
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/09/camara-de-guarulhos-aprova-mudanca-na-lei-organica-que-permite-presidente-da-casa-assumir-cargo-na-prefeitura.ghtml",
    "f": "g1",
@@ -806,6 +824,12 @@
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/09/reveillon-em-cuiaba-tera-shows-de-gospel-e-pagode-no-parque-das-aguas.ghtml",
    "f": "g1",
    "dt": "2026-12-09T21:32:00-03:00"
+  },
+  {
+   "t": "Mercado pressiona CSN por clareza sobre venda de ativos de infraestrutura",
+   "u": "https://www.cnnbrasil.com.br/infra/mercado-pressiona-csn-por-clareza-sobre-venda-de-ativos-de-infraestrutura/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T21:30:00-03:00"
   },
   {
    "t": "Resumão diário do JN: RJ tem 3 execuções em menos de 24 horas; Copom mantém taxa básica de juros em 13,75%; Senado aprova alíquota de 10,5% para o CBS",
@@ -824,6 +848,12 @@
    "u": "https://g1.globo.com/mundo/noticia/2026/12/09/senado-dos-eua-rejeita-pacote-para-evitar-paralisacao-do-governo.ghtml",
    "f": "g1",
    "dt": "2026-12-09T21:23:00-03:00"
+  },
+  {
+   "t": "Análise: Lula terá desafio de conciliar interesses",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/analise-lula-tera-desafio-de-conciliar-interesses/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T21:21:00-03:00"
   },
   {
    "t": "Prefeito, policial militar e bicheiro são mortos a tiros no RJ em menos de 24 horas",
@@ -848,6 +878,12 @@
    "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/09/vestido-da-vinganca-de-lady-di-e-arrematado-por-r-33-milhoes-em-leilao-e-se-torna-o-mais-caro-da-historia.ghtml",
    "f": "g1",
    "dt": "2026-12-09T21:07:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: GR2 de quarta-feira, 9 de dezembro",
+   "u": "https://g1.globo.com/pe/petrolina-regiao/playlist/videos-gr2-de-quarta-feira-9-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T21:04:00-03:00"
   },
   {
    "t": "CIA compartilha informações secretas sobre a China com gigantes de IA dos EUA",
@@ -920,42 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/politica/relatorios-podem-fundamentar-pedido-da-pgr-por-investigacao-diz-professor/",
    "f": "CNN Brasil",
    "dt": "2026-12-09T20:47:00-03:00"
-  },
-  {
-   "t": "Senado aprova proposta que fixa alíquota da CBS em 10,5% em 2027",
-   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/09/senado-aprova-proposta-que-fixa-aliquota-da-cbs-em-105percent-em-2027.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T20:47:00-03:00"
-  },
-  {
-   "t": "Homens arrombam pátio de veículos para furtar bicicletas elétricas e são detidos em Pirapora",
-   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/09/homens-arrombam-patio-de-veiculos-para-furtar-bicicletas-eletricas-e-sao-detidos-em-pirapora.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T20:44:00-03:00"
-  },
-  {
-   "t": "Estado de São Paulo registra enchentes e alagamentos com chuvas fortes",
-   "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sao-paulo-registra-enchentes-e-alagamentos-com-chuvas-fortes-hoje",
-   "f": "Agência Brasil",
-   "dt": "2026-12-09T20:42:00-03:00"
-  },
-  {
-   "t": "Jacaré-açu gigante é segurado por ribeirinhos dentro de rio no Amazonas: 'Vamos comer ele agora'",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/09/jacare-acu-gigante-e-segurado-por-ribeirinhos-dentro-de-rio-no-amazonas-vamos-comer-ele-agora.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T20:42:00-03:00"
-  },
-  {
-   "t": "CLDF aprova projeto que autoriza federalização do BRB",
-   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/09/cldf-aprova-projeto-que-autoriza-federalizacao-ou-privatizacao-do-brb.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T20:41:00-03:00"
-  },
-  {
-   "t": "Nunes quer aval de Lula para ampliar Faixa Azul em São Paulo",
-   "u": "https://www.cnnbrasil.com.br/politica/nunes-quer-aval-de-lula-para-ampliar-faixa-azul-em-sao-paulo/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T20:41:00-03:00"
   }
  ]
 }
