@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T15:44:00-03:00",
+ "atualizado": "2026-12-10T15:54:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -594,7 +594,7 @@
    [
     "2026-12-10",
     26,
-    37,
+    38,
     "Garoa",
     33
    ],
@@ -608,20 +608,20 @@
    [
     "2026-12-12",
     26,
-    37,
+    38,
     "Garoa",
     27
    ],
    [
     "2026-12-13",
-    27,
+    26,
     38,
     "Garoa",
     51
    ],
    [
     "2026-12-14",
-    25,
+    26,
     38,
     "Garoa",
     25
@@ -778,6 +778,54 @@
  ],
  "nacional": [
   {
+   "t": "GPTW: Cresol é destaque entre as melhores para trabalhar no setor financeiro",
+   "u": "https://g1.globo.com/pr/parana/especial-publicitario/cresol/guia-de-solucoes-financeiras/noticia/2026/12/10/gptw-cresol-e-destaque-entre-as-melhores-para-trabalhar-no-setor-financeiro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T15:47:00-03:00"
+  },
+  {
+   "t": "Enquanto MT tem queda na duração de casamentos, município registra 8000% mais uniões que divórcios",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/10/enquanto-mt-tem-queda-na-duracao-de-casamentos-municipio-registra-8000percent-mais-unioes-que-divorcios.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T15:46:00-03:00"
+  },
+  {
+   "t": "Carnes e queijos são apreendidos em condições insalubres no Mercado do Porto em Cuiabá",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/10/carnes-e-queijos-sao-apreendidos-em-condicoes-insalubres-no-mercado-do-porto-em-cuiaba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T15:45:00-03:00"
+  },
+  {
+   "t": "MT cria refúgio de 44 mil hectares para proteger onça-pintada no Pantanal",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/10/mt-cria-refugio-de-44-mil-hectares-para-proteger-onca-pintada-no-pantanal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T15:45:00-03:00"
+  },
+  {
+   "t": "Vereadores do Rio votam projeto que cria taxa para turistas hospedados na cidade",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/projeto-cria-taxa-para-turistas-hospedados-na-cidade.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T15:44:00-03:00"
+  },
+  {
+   "t": "Coletor de recicláveis perde móveis e eletrodomésticos após ribeirão transbordar e alagar casas em Itapetininga: 'Desesperador'",
+   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/10/coletor-de-reciclaveis-perde-moveis-e-eletrodomesticos-apos-ribeirao-transbordar-e-alagar-casas-em-itapetininga-desesperador.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T15:43:00-03:00"
+  },
+  {
+   "t": "Thiago Matos é anunciado para comandar a Secretaria de Administração do Pará a partir de 2027",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/10/thiago-matos-e-anunciado-para-comandar-a-secretaria-de-administracao-do-para-a-partir-de-2027.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T15:43:00-03:00"
+  },
+  {
+   "t": "Mulher suspeita de exercer ilegalmente a Odontologia é alvo de ação em Iguaba Grande",
+   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/10/mulher-suspeita-de-exercer-ilegalmente-a-odontologia-e-alvo-de-acao-em-iguaba-grande.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T15:42:00-03:00"
+  },
+  {
    "t": "Suspeito de planejar assalto a posto de combustíveis morre em confronto com a PM em Mazagão",
    "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/10/suspeito-de-planejar-assalto-a-posto-de-combustiveis-morre-em-confronto-com-a-pm-em-mazagao.ghtml",
    "f": "g1",
@@ -908,54 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/infra/leilao-do-aeroporto-de-brasilia-so-recebe-proposta-da-inframerica/",
    "f": "CNN Brasil",
    "dt": "2026-12-10T15:18:00-03:00"
-  },
-  {
-   "t": "Acabamento de metais: como escolher e conservar torneiras",
-   "u": "https://g1.globo.com/pr/parana/especial-publicitario/panorama/guia-da-construcao-panorama/noticia/2026/12/10/acabamento-de-metais-como-escolher-e-conservar-torneiras.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:17:00-03:00"
-  },
-  {
-   "t": "Almoço nas férias: veja como cadastrar alunos da rede estadual de SP para receber merenda em janeiro",
-   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/10/almoco-nas-ferias-veja-como-cadastrar-alunos-da-rede-estadual-de-sp-para-receber-merenda-em-janeiro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:15:00-03:00"
-  },
-  {
-   "t": "De novos negócios à visibilidade mundial: o que marcou o ano do Grupo Marbor",
-   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/especial-publicitario/marbor/noticia/2026/12/10/de-novos-negocios-a-visibilidade-mundial-o-que-marcou-o-ano-do-grupo-marbor.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:15:00-03:00"
-  },
-  {
-   "t": "Rogério Flausino diz ter orgulho de Jota Quest ser 'banda de formatura': 'A gente é a banda da festa'",
-   "u": "https://g1.globo.com/pop-arte/noticia/2026/12/10/rogerio-flausino-diz-ter-orgulho-de-jota-quest-ser-banda-de-formatura-a-gente-e-a-banda-da-festa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:13:00-03:00"
-  },
-  {
-   "t": "IPTU 2027: com reajuste de 4,6%, cobrança será entregue por e-Carta em vez do tradicional carnê em Ribeirão Preto",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/10/iptu-2027-com-reajuste-de-46percent-cobranca-sera-entregue-por-e-carta-em-vez-do-tradicional-carne-em-ribeirao-preto.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:12:00-03:00"
-  },
-  {
-   "t": "Trilho, spots e fita de LED: como planejar a iluminação da casa",
-   "u": "https://g1.globo.com/pr/parana/especial-publicitario/panorama/guia-da-construcao-panorama/noticia/2026/12/10/trilho-spots-e-fita-de-led-como-planejar-a-iluminacao-da-casa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:11:00-03:00"
-  },
-  {
-   "t": "Justiça afasta chefe do DNIT em Teófilo Otoni que teria recebido R$ 1 milhão em 585 depósitos",
-   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/10/justica-afasta-chefe-do-dnit-em-teofilo-otoni-que-teria-recebido-r-1-milhao-em-585-depositos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:10:00-03:00"
-  },
-  {
-   "t": "Quem era grávida morta após carro cair de ponte durante temporal no Paraná",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/10/quem-era-gravida-morta-apos-carro-cair-de-ponte-durante-temporal-no-parana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:10:00-03:00"
   }
  ]
 }
