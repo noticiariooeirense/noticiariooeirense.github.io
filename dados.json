@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T15:04:00-03:00",
+ "atualizado": "2026-12-10T15:14:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,84 @@
  ],
  "nacional": [
   {
+   "t": "IPTU 2027: com reajuste de 4,6%, cobrança será entregue por e-Carta em vez do tradicional carnê em Ribeirão Preto",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/10/iptu-2027-com-reajuste-de-46percent-cobranca-sera-entregue-por-e-carta-em-vez-do-tradicional-carne-em-ribeirao-preto.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T15:12:00-03:00"
+  },
+  {
+   "t": "Trilho, spots e fita de LED: como planejar a iluminação da casa",
+   "u": "https://g1.globo.com/pr/parana/especial-publicitario/panorama/guia-da-construcao-panorama/noticia/2026/12/10/trilho-spots-e-fita-de-led-como-planejar-a-iluminacao-da-casa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T15:11:00-03:00"
+  },
+  {
+   "t": "Justiça afasta chefe do DNIT em Teófilo Otoni que teria recebido R$ 1 milhão em 585 depósitos",
+   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/10/justica-afasta-chefe-do-dnit-em-teofilo-otoni-que-teria-recebido-r-1-milhao-em-585-depositos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T15:10:00-03:00"
+  },
+  {
+   "t": "Quem era grávida morta após carro cair de ponte durante temporal no Paraná",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/10/quem-era-gravida-morta-apos-carro-cair-de-ponte-durante-temporal-no-parana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T15:10:00-03:00"
+  },
+  {
+   "t": "Polícia Civil prende condenado por estuprar adolescente em Macapá",
+   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/10/policia-civil-prende-condenado-por-estuprar-adolescente-em-macapa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T15:05:00-03:00"
+  },
+  {
+   "t": "De Black a Pepito e Penélope: relembre animais que deixaram zoo de Sorocaba após decisões judiciais",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/de-black-a-pepito-e-penelope-relembre-animais-que-deixaram-zoo-de-sorocaba-apos-decisoes-judiciais.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T15:03:00-03:00"
+  },
+  {
+   "t": "Vereadores de Pouso Alegre terão auxílio de Natal 440% maior que abono de servidores da prefeitura",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/10/vereadores-de-pouso-alegre-terao-auxilio-de-natal-maior-que-abono-de-servidores-da-prefeitura.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T15:03:00-03:00"
+  },
+  {
+   "t": "Quer conhecer o Natal Encantado de Guararema? Saiba como aproveitar a viagem",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/guararema-acqua-thermas/noticia/2026/12/10/quer-conhecer-o-natal-encantado-de-guararema-saiba-como-aproveitar-a-viagem.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T15:00:00-03:00"
+  },
+  {
+   "t": "Moradores relatam rotina 'nojenta' com invasão de moscas e caso vai à Justiça em SC: 'não tem como viver tranquilo'",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/10/invasao-moscas-biguacu-caso-justica.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T14:59:00-03:00"
+  },
+  {
+   "t": "Polícia prende suspeito de participar de ataque a tiros que matou idoso inocente em BH",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/10/policia-prende-suspeito-de-participar-de-ataque-a-tiros-que-matou-idoso-em-bh.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T14:58:00-03:00"
+  },
+  {
+   "t": "Médicos ainda não receberam salários e UBSs têm atendimento reduzido em Santa Isabel",
+   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/10/medicos-ainda-nao-receberam-salarios-e-ubss-tem-atendimento-reduzido-em-santa-isabel.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T14:58:00-03:00"
+  },
+  {
+   "t": "Com obra embargada, Juventus pede para usar arquibancada irregular no Paulistão e demolir depois",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/10/com-obra-embargada-juventus-pede-para-usar-arquibancada-irregular-no-paulistao-e-demolir-depois.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T14:58:00-03:00"
+  },
+  {
+   "t": "Comércio de Campo Grande terá horário estendido; confira o cronograma de Natal",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/10/comercio-de-campo-grande-tera-horario-estendido-confira-o-cronograma-de-natal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T14:57:00-03:00"
+  },
+  {
    "t": "Estação afetada por enchente volta a funcionar e abastecimento de água é retomado em Salto",
    "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/retoma-estacao-em-salto.ghtml",
    "f": "g1",
@@ -878,84 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/agro/raizen-preve-aporte-de-r-3238-bilhoes-em-aumento-de-capital-privado/",
    "f": "CNN Brasil",
    "dt": "2026-12-10T14:35:00-03:00"
-  },
-  {
-   "t": "SP: polícia mira esquema internacional de tráfico envolvendo “Hulk” do PCC",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/sp-policia-mira-esquema-internacional-de-trafico-envolvendo-hulk-do-pcc/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T14:35:00-03:00"
-  },
-  {
-   "t": "São Cristóvão terá intervenções no abastecimento nesta quinta e sexta-feira; veja bairros afetados",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/10/sao-cristovao-tera-intervencoes-no-abastecimento-nesta-quinta-e-sexta-feira-veja-bairros-afetados.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T14:35:00-03:00"
-  },
-  {
-   "t": "Férias escolares: como ajudar os filhos a manter amizades longe das telas",
-   "u": "https://www.cnnbrasil.com.br/educacao/ferias-escolares-como-ajudar-os-filhos-a-manter-amizades-longe-das-telas/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T14:34:00-03:00"
-  },
-  {
-   "t": "Chuva afeta captação da Sabesp e deixa bairros de Presidente Prudente sem água há 24 horas; normalização é prevista para sexta-feira",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/10/chuva-afeta-captacao-da-sabesp-e-deixa-bairros-de-presidente-prudente-sem-agua.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T14:32:00-03:00"
-  },
-  {
-   "t": "Homem acusado de matar ex-namorada e amiga dela confessa crimes durante júri popular em Jacareí",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/10/homem-acusado-de-matar-ex-namorada-e-amiga-dela-confessa-crimes-durante-juri-popular-em-jacarei.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T14:30:00-03:00"
-  },
-  {
-   "t": "Einstein é alvo de novo ataque hacker e confirma acesso indevido a dados pessoais e de saúde",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/10/einstein-e-alvo-de-novo-ataque-hacker-e-confirma-acesso-indevido-a-dados-pessoais-e-de-saude.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T14:29:00-03:00"
-  },
-  {
-   "t": "Sindicatos do PR e de SC criticam adiamento da UE sobre frango brasileiro",
-   "u": "https://www.cnnbrasil.com.br/agro/sindicatos-do-pr-e-de-sc-criticam-adiamento-da-ue-sobre-frango-brasileiro/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T14:25:00-03:00"
-  },
-  {
-   "t": "Corinthians: Justiça suspende posse de Janikian",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-justica-suspende-posse-de-janikian/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T14:24:00-03:00"
-  },
-  {
-   "t": "Receita Federal e Polícia Civil fazem operação contra produtos falsificados em Caruaru",
-   "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/10/receita-federal-e-policia-civil-fazem-operacao-contra-produtos-falsificados-em-caruaru.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T14:24:00-03:00"
-  },
-  {
-   "t": "Morte de padre no ES: suspeito confessou crime e indicou localização do corpo por chamada de vídeo",
-   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/10/morte-de-padre-no-es-suspeito-confessou-crime-e-indicou-localizacao-do-corpo-por-chamada-de-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T14:22:00-03:00"
-  },
-  {
-   "t": "Dupla se passa por clientes e agride vendedor com taco de beisebol em assalto a loja de celulares; VÍDEO",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/10/dupla-se-passa-por-clientes-e-agride-vendedor-com-taco-de-beisebol-em-assalto-a-loja-de-celulares-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T14:21:00-03:00"
-  },
-  {
-   "t": "Defesa de Daniel Alves comemora decisão que manteve absolvição por estupro",
-   "u": "https://www.cnnbrasil.com.br/nacional/brasil/defesa-de-daniel-alves-comemora-decisao-que-manteve-absolvicao-por-estupro/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T14:21:00-03:00"
-  },
-  {
-   "t": "Projeto que taxa big techs e aumenta imposto sobre bancos: veja como votaram os deputados do Acre",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/10/projeto-que-taxa-big-techs-e-aumenta-imposto-sobre-bancos-veja-como-votaram-os-deputados-do-acre.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T14:20:00-03:00"
   }
  ]
 }
