@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T16:05:00-03:00",
+ "atualizado": "2026-12-10T16:15:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,84 @@
  ],
  "nacional": [
   {
+   "t": "Homem é preso suspeito de expulsar família de casa para vender drogas em Timon, no MA",
+   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/10/homem-e-preso-suspeito-de-expulsar-familia-de-casa-para-vender-drogas-em-timon-no-ma.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:14:00-03:00"
+  },
+  {
+   "t": "Paraíba registra aumento de quase 30% na emissão de autorizações de viagem para menores em 2026",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/10/paraiba-registra-aumento-emissao-de-autorizacoes-de-viagem-para-menores-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:13:00-03:00"
+  },
+  {
+   "t": "Deputados aprovam em 1ª votação projeto que altera piso dos professores e extingue 8 mil cargos na educação de MS",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/10/deputados-aprovam-em-1a-votacao-projeto-que-altera-piso-dos-professores-e-extingue-8-mil-cargos-na-educacao-de-ms.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:12:00-03:00"
+  },
+  {
+   "t": "Cachorro resgatado desnutrido no AP está recuperado e aguarda adoção em lar temporário",
+   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/10/cachorro-resgatado-desnutrido-no-ap-esta-recuperado-e-aguarda-adocao-em-lar-temporario.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:11:00-03:00"
+  },
+  {
+   "t": "Imposto de Renda: destine parte do imposto ao Erasto e Erastinho",
+   "u": "https://g1.globo.com/pr/parana/especial-publicitario/hospital-erasto-gaetner-complexo-hospital-erasto-gaertner/noticia/2026/12/10/imposto-de-renda-destine-parte-do-imposto-ao-erasto-e-erastinho.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:10:00-03:00"
+  },
+  {
+   "t": "Por que Netflix, YouTube e redes sociais vão pagar mais impostos no Brasil — e o que isso muda pra você",
+   "u": "https://g1.globo.com/tecnologia/noticia/2026/12/10/por-que-netflix-youtube-e-redes-sociais-vao-pagar-mais-impostos-no-brasil-e-o-que-isso-muda-pra-voce.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:09:00-03:00"
+  },
+  {
+   "t": "Motorista de app desaparecido em Bauru é encontrado desorientado em vicinal de Piratininga",
+   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/10/motorista-de-app-desaparecido-em-bauru-e-encontrado-desorientado-em-vicinal-de-piratininga.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:09:00-03:00"
+  },
+  {
+   "t": "O impacto dos kits chineses CKD na produção de carros e por que a Anfavea vê risco para o Brasil",
+   "u": "https://g1.globo.com/carros/noticia/2026/12/10/kits-chineses-ckd-anfavea.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:07:00-03:00"
+  },
+  {
+   "t": "Nota Paraná: consumidores de 38 cidades são contemplados com prêmios de R$ 1 mil no sorteio; veja quais",
+   "u": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/10/nota-parana-premios-de-r-1-mil.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:07:00-03:00"
+  },
+  {
+   "t": "'Aterrorizante', diz ex-prefeito agredido e feito refém com família durante assalto no Acre",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/10/aterrorizante-diz-ex-prefeito-agredido-e-feito-refem-com-familia-durante-assalto-no-acre.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:06:00-03:00"
+  },
+  {
+   "t": "Hera combina apartamentos compactos e alto padrão",
+   "u": "https://g1.globo.com/pr/parana/especial-publicitario/vectra-30-anos-transformando-londrina/noticia/2026/12/10/hera-combina-apartamentos-compactos-e-alto-padrao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:06:00-03:00"
+  },
+  {
+   "t": "Regente Feijó decreta situação de emergência após temporal atingir 148 pessoas e danificar pontes",
+   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/10/regente-feijo-decreta-situacao-de-emergencia-apos-temporal-atingir-148-pessoas-e-danificar-pontes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:05:00-03:00"
+  },
+  {
+   "t": "Pastor é sequestrado e encontrado dentro de carro sob ameaça em Teresina, diz GCM",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/10/pastor-teresina.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:04:00-03:00"
+  },
+  {
    "t": "Clientes que não receberam eletrodoméstico de programa da Equatorial podem pedir reembolso ou novo prazo; veja como",
    "u": "https://g1.globo.com/go/goias/noticia/2026/12/10/clientes-que-nao-receberam-eletrodomestico-de-programa-da-equatorial-podem-pedir-reembolso-ou-novo-prazo-veja-como.ghtml",
    "f": "g1",
@@ -838,6 +916,12 @@
    "dt": "2026-12-10T15:52:00-03:00"
   },
   {
+   "t": "VÍDEOS: MG2 de quinta-feira, 10 de dezembro de 2026",
+   "u": "https://g1.globo.com/mg/minas-gerais/videos-mg2/playlist/videos-mg2-de-quinta-feira-10-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T15:51:00-03:00"
+  },
+  {
    "t": "Idoso carregado por socorristas após ambulância atolar morre em UPA de Santa Isabel",
    "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/10/idoso-carregado-por-socorristas-apos-ambulancia-atolar-morre-em-upa-de-santa-isabel.ghtml",
    "f": "g1",
@@ -872,90 +956,6 @@
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/10/mt-cria-refugio-de-44-mil-hectares-para-proteger-onca-pintada-no-pantanal.ghtml",
    "f": "g1",
    "dt": "2026-12-10T15:45:00-03:00"
-  },
-  {
-   "t": "Vereadores do Rio votam projeto que cria taxa para turistas hospedados na cidade",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/projeto-cria-taxa-para-turistas-hospedados-na-cidade.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:44:00-03:00"
-  },
-  {
-   "t": "Coletor de recicláveis perde móveis e eletrodomésticos após ribeirão transbordar e alagar casas em Itapetininga: 'Desesperador'",
-   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/10/coletor-de-reciclaveis-perde-moveis-e-eletrodomesticos-apos-ribeirao-transbordar-e-alagar-casas-em-itapetininga-desesperador.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:43:00-03:00"
-  },
-  {
-   "t": "Thiago Matos é anunciado para comandar a Secretaria de Administração do Pará a partir de 2027",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/10/thiago-matos-e-anunciado-para-comandar-a-secretaria-de-administracao-do-para-a-partir-de-2027.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:43:00-03:00"
-  },
-  {
-   "t": "Mulher suspeita de exercer ilegalmente a Odontologia é alvo de ação em Iguaba Grande",
-   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/10/mulher-suspeita-de-exercer-ilegalmente-a-odontologia-e-alvo-de-acao-em-iguaba-grande.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:42:00-03:00"
-  },
-  {
-   "t": "Alerj adia votação de projeto que reajusta salário do governador",
-   "u": "https://www.cnnbrasil.com.br/politica/alerj-adia-votacao-de-projeto-que-reajusta-salario-do-governador/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T15:41:00-03:00"
-  },
-  {
-   "t": "Suspeito de planejar assalto a posto de combustíveis morre em confronto com a PM em Mazagão",
-   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/10/suspeito-de-planejar-assalto-a-posto-de-combustiveis-morre-em-confronto-com-a-pm-em-mazagao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:40:00-03:00"
-  },
-  {
-   "t": "PEC do Ajuste Fiscal: Veja como votaram os senadores do PI; proposta foi aprovada após mudanças no texto",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/10/pec-do-ajuste-fiscal-senadores-do-piaui.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:38:00-03:00"
-  },
-  {
-   "t": "Réveillon 2027 em Maceió: veja o que é proibido, onde terá festa e as regras para a virada",
-   "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/10/reveillon-2027-em-maceio-veja-o-que-e-proibido-onde-tera-festa-e-as-regras-para-a-virada.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:35:00-03:00"
-  },
-  {
-   "t": "Deputados aprovam orçamento de R$ 27 bilhões para o RN em 2027; déficit previsto é de R$ 1,2 bilhão",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/10/deputados-aprovam-orcamento-rn-2027-deficit-previsto.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:33:00-03:00"
-  },
-  {
-   "t": "Doce Natal do Jockey Plaza Shopping terá edição especial para autistas",
-   "u": "https://g1.globo.com/pr/parana/especial-publicitario/jockey-plaza-shopping/jockey-plaza-shopping/noticia/2026/12/10/doce-natal-do-jockey-plaza-shopping-tera-edicao-especial-para-autistas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:32:00-03:00"
-  },
-  {
-   "t": "Seis integrantes de facção são condenados a 119 anos de prisão em MG",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/10/seis-integrantes-de-faccao-sao-condenados-a-119-anos-de-prisao-em-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:32:00-03:00"
-  },
-  {
-   "t": "Carro é abandonado há mais de 1 ano em rua de MT após suposto dono se mudar de país; prefeitura alega falta de pátio",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/10/carro-e-abandonado-ha-mais-de-1-ano-em-rua-de-mt-apos-suposto-dono-se-mudar-de-pais-prefeitura-alega-falta-de-patio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:31:00-03:00"
-  },
-  {
-   "t": "Credencial de estacionamento para idosos e PcDs pode ser emitida sem sair de casa em Manaus; saiba como solicitar",
-   "u": "https://g1.globo.com/am/amazonas/utilidade-publica/noticia/2026/12/10/credencial-de-estacionamento-para-idosos-e-pcds-pode-ser-emitida-sem-sair-de-casa-em-manaus-saiba-como-solicitar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:31:00-03:00"
-  },
-  {
-   "t": "Acusada de matar nora com chumbinho admite em carta que pode ter sofrido surto e cometido crime",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/10/acusada-de-matar-nora-com-chumbinho-admite-em-carta-que-pode-ter-sofrido-surto-e-cometido-crime.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:29:00-03:00"
   }
  ]
 }
