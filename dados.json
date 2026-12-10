@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T08:31:00-03:00",
+ "atualizado": "2026-12-10T08:41:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,6 +778,42 @@
  ],
  "nacional": [
   {
+   "t": "Assista ao Bom Dia ES",
+   "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/assista-bdes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T08:32:00-03:00"
+  },
+  {
+   "t": "Incêndio atinge três lojas no Alecrim, em Natal",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/10/incendio-atinge-tres-lojas-no-alecrim-em-natal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T08:30:00-03:00"
+  },
+  {
+   "t": "Bom Dia Cidade",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/bom-dia-cidade-ribeirao-preto.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T08:30:00-03:00"
+  },
+  {
+   "t": "Fumaça de incêndio em loja de Teresina pode ser vista de vários pontos da capital",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/10/fumaca-incendio-teresina.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T08:30:00-03:00"
+  },
+  {
+   "t": "Motoristas de app apostam em alta no faturamento em dezembro, diz pesquisa",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/motoristas-de-app-apostam-em-alta-no-faturamento-em-dezembro-diz-pesquisa/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T08:28:00-03:00"
+  },
+  {
+   "t": "Tensão no Líbano cresce com bloqueio de vias por aliados do Hezbollah",
+   "u": "https://www.cnnbrasil.com.br/internacional/tensao-no-libano-cresce-com-bloqueio-de-vias-por-aliados-do-hezbollah/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T08:26:00-03:00"
+  },
+  {
    "t": "Temporal com microexplosão arrasta carro, derruba muro e provoca alagamentos em Botucatu",
    "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/10/temporal-com-microexplosao-arrasta-carro-derruba-muro-e-provoca-alagamentos-em-botucatu.ghtml",
    "f": "g1",
@@ -802,6 +838,18 @@
    "dt": "2026-12-10T08:19:00-03:00"
   },
   {
+   "t": "Debêntures de infraestrutura escapam de taxação em projeto do ajuste fiscal",
+   "u": "https://www.cnnbrasil.com.br/infra/debentures-de-infraestrutura-escapam-de-taxacao-em-projeto-do-ajuste-fiscal/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T08:17:00-03:00"
+  },
+  {
+   "t": "Homem que tentou matar jovem com mais de 50 facadas é condenado no RJ",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/homem-que-tentou-matar-jovem-com-mais-de-50-facadas-e-condenado-no-rj/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T08:17:00-03:00"
+  },
+  {
    "t": "Inscrições para sorteio de vagas em colégios da Polícia Militar abrem na próxima segunda-feira (14)",
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/10/inscricoes-para-sorteio-de-vagas-em-colegios-da-policia-militar.ghtml",
    "f": "g1",
@@ -824,6 +872,12 @@
    "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/10/operacao-contra-organizacao-criminosa-ligada-ao-trafico-de-drogas-em-bh-cumpre-mandados-em-quatro-estados.ghtml",
    "f": "g1",
    "dt": "2026-12-10T08:14:00-03:00"
+  },
+  {
+   "t": "Festival Fyre volta uma década depois de fiasco e golpe milionário",
+   "u": "https://www.cnnbrasil.com.br/internacional/festival-fyre-volta-uma-decada-depois-de-fiasco-e-golpe-milionario/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T08:12:00-03:00"
   },
   {
    "t": "Governo de SP decreta situação de emergência em 10 cidades após fortes chuvas",
@@ -892,70 +946,16 @@
    "dt": "2026-12-10T08:03:00-03:00"
   },
   {
+   "t": "Rio aprova medida de combate a roubos de cabos metálicos",
+   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/rio-aprova-medida-de-combate-roubos-de-cabos-metalicos",
+   "f": "Agência Brasil",
+   "dt": "2026-12-10T08:02:00-03:00"
+  },
+  {
    "t": "Saiba quem são deputado eleito e pai vereador presos em operação contra lavagem de dinheiro na Bahia",
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/10/saiba-quem-sao-deputado-eleito-e-pai-vereador-presos-em-operacao.ghtml",
    "f": "g1",
    "dt": "2026-12-10T08:01:00-03:00"
-  },
-  {
-   "t": "Idoso de 93 anos é encontrado em estado de decomposição dentro de casa, na Grande João Pessoa",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/10/idoso-de-93-anos-e-encontrado-em-estado-de-decomposicao-dentro-de-casa-na-grande-joao-pessoa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T08:00:00-03:00"
-  },
-  {
-   "t": "São Sebastião lança Programa Bem Viver com esporte e lazer para idosos",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/prefeitura-de-sao-sebastiao-sao-sebastiao-bem-cuidada/noticia/2026/12/10/sao-sebastiao-lanca-programa-bem-viver-com-esporte-e-lazer-para-idosos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T08:00:00-03:00"
-  },
-  {
-   "t": "De 9 casamentos para cada divórcio a quase empate: VEJA como ficam as uniões e separações no Acre",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/10/veja-como-ficam-as-unioes-e-separacoes-no-acre.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T08:00:00-03:00"
-  },
-  {
-   "t": "AfD contesta “cordão sanitário” após assumir governo na Alemanha",
-   "u": "https://www.cnnbrasil.com.br/internacional/afd-contesta-cordao-sanitario-apos-assumir-governo-na-alemanha/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T08:00:00-03:00"
-  },
-  {
-   "t": "Financiamento imobiliário: como funciona o limite de 30% da renda",
-   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/financiamento-imobiliario-como-funciona-o-limite-de-30-da-renda/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T08:00:00-03:00"
-  },
-  {
-   "t": "Fux retira pedido para levar julgamento da escala 5x2 ao plenário físico do STF",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/10/fux-retira-pedido-para-levar-julgamento-da-escala-5x2-ao-plenario-fisico-do-stf.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:59:00-03:00"
-  },
-  {
-   "t": "Mariana Fagundes vence Hit do Ano no Prêmio Multishow 2026",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/10/mariana-fagundes-vence-hit-do-ano-no-premio-multishow-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:59:00-03:00"
-  },
-  {
-   "t": "Chuva forte provoca estragos em Serra Negra e eleva nível do Rio Capivari em Monte Mor",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/chuva-forte-provoca-estragos-em-serra-negra-e-eleva-nivel-do-rio-capivari-em-monte-mor.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:59:00-03:00"
-  },
-  {
-   "t": "Último adolescente suspeito de participar de assalto a posto em Teresópolis é apreendido pela polícia",
-   "u": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/10/ultimo-adolescente-suspeito-de-participar-de-assalto-a-posto-em-teresopolis-e-apreendido-pela-policia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:58:00-03:00"
-  },
-  {
-   "t": "Operação investiga auditores por corrupção fiscal em secretaria no Rio",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/operacao-investiga-auditores-por-corrupcao-fiscal-em-secretaria-no-rio/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T07:58:00-03:00"
   }
  ]
 }
