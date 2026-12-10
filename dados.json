@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T20:03:00-03:00",
+ "atualizado": "2026-12-10T20:13:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -603,14 +603,14 @@
     26,
     36,
     "Garoa",
-    41
+    43
    ],
    [
     "2026-12-12",
     26,
     38,
     "Garoa",
-    27
+    31
    ],
    [
     "2026-12-13",
@@ -778,6 +778,48 @@
  ],
  "nacional": [
   {
+   "t": "Hotéis e pousadas no litoral de SP têm diárias de R$ 333 a R$ 631 na temporada de verão; confira",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/10/hoteis-e-pousadas-no-litoral-de-sp-tem-diarias-de-r-333-a-r-631-na-temporada-de-verao-confira.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T20:09:00-03:00"
+  },
+  {
+   "t": "Manu Bahtidão anuncia encontro com fãs na Praça do Eldorado, em Manaus, nesta quinta-feira: 'fazer um som na rua'",
+   "u": "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/12/10/manu-bahtidao-anuncia-encontro-com-fas-na-praca-do-eldorado-em-manaus-nesta-quinta-feira-fazer-um-som-na-rua.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T20:07:00-03:00"
+  },
+  {
+   "t": "Mulher é arrastada por carro de ex ao tentar recuperar bebê e homem é preso em SC; VÍDEO",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/10/mulher-arrastada-carro-ex-recuperar-bebe-homem-preso-sc-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T20:04:00-03:00"
+  },
+  {
+   "t": "UEPB vai abrir quase 6 mil vagas no Sisu 2027",
+   "u": "https://g1.globo.com/pb/paraiba/la-vem-o-enem/noticia/2026/12/10/uepb-vai-abrir-quase-6-mil-vagas-no-sisu-2027.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T20:04:00-03:00"
+  },
+  {
+   "t": "Coletor de castanha de 36 anos morre após passar mal enquanto trabalhava no interior do Acre",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/10/coletor-de-castanha-de-36-anos-enquanto-trabalhava-no-interior-do-acre.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T20:02:00-03:00"
+  },
+  {
+   "t": "Rainha das Rainhas 2027: conheça as 19 candidatas que disputam o título em Belém",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/10/rainha-das-rainhas-2027-conheca-as-19-candidatas-que-disputam-o-titulo-em-belem.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T20:02:00-03:00"
+  },
+  {
+   "t": "Dois homens são presos transportando 400 kg de maconha em rodovia de Regente Feijó",
+   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/10/dois-homens-sao-presos-transportando-400-kg-de-maconha-em-rodovia-de-regente-feijo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T20:00:00-03:00"
+  },
+  {
    "t": "Tubarão 'invade' o Rio Capibaribe e é filmado nadando entre pontes no Recife; VÍDEO",
    "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/10/tubarao-invade-o-rio-capibaribe-e-e-filmado-nadando-entre-pontes-no-recife-video.ghtml",
    "f": "g1",
@@ -914,48 +956,6 @@
    "u": "https://g1.globo.com/pe/pernambuco/videos-ne2/playlist/videos-ne2-de-quinta-feira-10-de-dezembro-de-2026.ghtml",
    "f": "g1",
    "dt": "2026-12-10T19:32:00-03:00"
-  },
-  {
-   "t": "Equipe de Carlinhos Brown desiste de processo para anular marca de Mano Brown",
-   "u": "https://g1.globo.com/pop-arte/noticia/2026/12/10/equipe-de-carlinhos-brown-desiste-de-processo-para-anular-marca-de-mano-brown.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T19:32:00-03:00"
-  },
-  {
-   "t": "Fifa reabre venda de ingressos para Copa Feminina na segunda-feira",
-   "u": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/fifa-reabre-venda-de-ingressos-para-copa-feminina-na-segunda-feira",
-   "f": "Agência Brasil",
-   "dt": "2026-12-10T19:29:00-03:00"
-  },
-  {
-   "t": "Cidade brasileira inspirada na Holanda vence prêmio da ONU e entra para lista das melhores vilas turísticas do mundo",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/cidade-brasileira-inspirada-na-holanda-vence-premio-da-onu-e-entra-para-lista-das-melhores-vilas-turisticas-do-mundo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T19:29:00-03:00"
-  },
-  {
-   "t": "Governo de Eisenkot em Israel deve ter número recorde de ministras",
-   "u": "https://www.cnnbrasil.com.br/internacional/governo-de-eisenkot-em-israel-deve-ter-numero-recorde-de-ministras/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T19:28:00-03:00"
-  },
-  {
-   "t": "Acusado de matar esposa espancada e comprar cerveja após crime é condenado a 37 anos de prisão",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/acusado-matar-esposa-espancada-comprar-cerveja-crime-condenado.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T19:27:00-03:00"
-  },
-  {
-   "t": "CNN e Itatiaia transmitem Auxerre x Toulouse pela Ligue 1; saiba mais",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/cnn-e-itatiaia-transmitem-auxerre-x-toulouse-pela-ligue-1-saiba-mais/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T19:26:00-03:00"
-  },
-  {
-   "t": "Presidente do TCE-SP promete ampliar uso de IA, reforçar fiscalização e alerta prefeitos para ano pré-eleitoral",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/presidente-do-tce-sp-promete-ampliar-uso-de-ia-reforcar-fiscalizacao-e-alerta-prefeitos-para-ano-pre-eleitoral.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T19:25:00-03:00"
   }
  ]
 }
