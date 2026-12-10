@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T12:31:00-03:00",
+ "atualizado": "2026-12-10T12:36:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -720,6 +720,13 @@
  "voz_t": "f06b724917",
  "urgente": [
   {
+   "t": "Cinco mortos em acidente em MT voltavam ao Maranhão para passar o fim de ano com a família",
+   "s": "Batida entre carreta e caminhonete deixa 5 mortos em rodovia de MT Os cinco moradores de Lago Verde, no Maranhão, que morreram em um acidente na BR-158, em...",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/10/cinco-mortos-em-acidente-em-mt-voltavam-ao-maranhao-para-passar-o-fim-de-ano-com-a-familia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T12:30:00-03:00"
+  },
+  {
    "t": "Quatro homens são presos em Manhuaçu após renderem reféns durante roubo",
    "s": "Quatro homens são presos em Manhuaçu após renderem reféns durante roubo em MG Polícia Militar Quatro homens, de 19, 25, 34 e 39 anos, foram presos em Realeza,...",
    "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/10/quatro-homens-sao-presos-em-manhuacu-apos-renderem-refens-durante-roubo-em-mg.ghtml",
@@ -767,16 +774,21 @@
    "u": "https://g1.globo.com/mundo/noticia/2026/12/10/risco-de-ficar-em-situacao-complicada-chefe-do-exercito-dos-eua-fez-apelo-urgente-a-trump-dias-antes-de-guerra-do-ira-diz-jornal.ghtml",
    "f": "g1",
    "dt": "2026-12-10T10:06:00-03:00"
-  },
-  {
-   "t": "Ciclone mantém risco de chuva no RS após vento de quase 90 km/h arrancar telhado de escola e adiar festival",
-   "s": "Forte temporal atinge estrutura de evento em município gaúcho na fronteira com a Argentina A passagem de um ciclone extratropical na costa do Uruguai deve...",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/10/ciclone-chuva-no-rs-vento-de-quase-90-kmh-festival-uruguaiana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T09:48:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Trump diz que Eisenkot será um 'excelente' primeiro-ministro de Israel",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/10/trump-diz-que-gadi-eisenkot-sera-excelente-primeiro-ministro-de-israel.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T12:31:00-03:00"
+  },
+  {
+   "t": "Cinco mortos em acidente em MT voltavam ao Maranhão para passar o fim de ano com a família",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/10/cinco-mortos-em-acidente-em-mt-voltavam-ao-maranhao-para-passar-o-fim-de-ano-com-a-familia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T12:30:00-03:00"
+  },
   {
    "t": "Van com 14 pacientes e acompanhantes é roubada por criminosos armados no RJ",
    "u": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/10/van-com-14-pacientes-e-acompanhantes-e-roubada-por-criminosos-armados-no-rj.ghtml",
@@ -838,6 +850,12 @@
    "dt": "2026-12-10T12:14:00-03:00"
   },
   {
+   "t": "“Castelo Rá-Tim-Bum” volta aos palcos em 2027 com elenco original",
+   "u": "https://www.cnnbrasil.com.br/pop/tv/castelo-ra-tim-bum-volta-aos-palcos-em-2027-com-elenco-original/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T12:13:00-03:00"
+  },
+  {
    "t": "Por que Jesus pode ter nascido antes do ano 1 do nosso calendário",
    "u": "https://g1.globo.com/ciencia/noticia/2026/12/10/por-que-jesus-pode-ter-nascido-antes-do-ano-1-do-nosso-calendario.ghtml",
    "f": "g1",
@@ -862,10 +880,40 @@
    "dt": "2026-12-10T12:10:00-03:00"
   },
   {
+   "t": "Alemanha: CPI anual desacelera a 2,6% em novembro conforme esperado",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/alemanha-cpi-anual-desacelera-a-26-em-novembro-conforme-esperado/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T12:09:00-03:00"
+  },
+  {
+   "t": "Desoneração dos combustíveis terá impacto de R$ 1,8 bi, diz Fazenda",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/desoneracao-dos-combustiveis-tera-impacto-de-r-18-bi-diz-fazenda/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T12:09:00-03:00"
+  },
+  {
+   "t": "China deve cortar juros e compulsório em 2027 com política “mais proativa”",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/china-deve-cortar-juros-e-compulsorio-em-2027-com-politica-mais-proativa/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T12:09:00-03:00"
+  },
+  {
+   "t": "Desemprego na OCDE fica estável em 5% em outubro, mas recua entre jovens",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/taxa-de-desemprego-na-ocde-fica-estavel-em-5-em-outubro-mas-recua-entre-jovens/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T12:09:00-03:00"
+  },
+  {
    "t": "Presentear clientes e parceiros: guia de etiqueta corporativa e não errar o tom",
    "u": "https://g1.globo.com/sp/campinas-regiao/especial-publicitario/cba-cestas-muito-alem-da-tradicao-cba-cestas/noticia/2026/12/10/presentear-clientes-e-parceiros-guia-de-etiqueta-corporativa-e-nao-errar-o-tom.ghtml",
    "f": "g1",
    "dt": "2026-12-10T12:09:00-03:00"
+  },
+  {
+   "t": "Trump acredita que Eisenkot fará um ótimo trabalho: “Conversei com ele”",
+   "u": "https://www.cnnbrasil.com.br/internacional/trump-acredita-que-eisenkot-fara-um-otimo-trabalho-conversei-com-ele/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T12:08:00-03:00"
   },
   {
    "t": "ASSISTA: Relator de PEC muda texto e retira trecho sobre receitas do petróleo que iriam para fundo",
@@ -908,54 +956,6 @@
    "u": "https://g1.globo.com/sp/campinas-regiao/especial-publicitario/cba-cestas-muito-alem-da-tradicao-cba-cestas/noticia/2026/12/10/como-a-falta-de-reconhecimento-no-fim-de-ano-impacta-o-engajamento-das-equipes.ghtml",
    "f": "g1",
    "dt": "2026-12-10T12:05:00-03:00"
-  },
-  {
-   "t": "VÍDEO: câmera registra momento em que PM é morto a tiros em condomínio de Cuiabá",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/10/video-camera-registra-momento-em-que-pm-e-morto-a-tiros-em-condominio-de-cuiaba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T12:05:00-03:00"
-  },
-  {
-   "t": "Festival de Natal terá shows gratuitos de Gilsons, Roberta Sá e Geraldo Azevedo em São Luís",
-   "u": "https://g1.globo.com/ma/maranhao/cultura/noticia/2026/12/10/festival-de-natal-tera-shows-gratuitos-de-gilsons-roberta-sa-e-geraldo-azevedo-em-sao-luis.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T12:03:00-03:00"
-  },
-  {
-   "t": "Show de Ana Castela é liberado em Sidrolândia após ser suspenso pelo TCE",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/10/show-de-ana-castela-e-liberado-em-sidrolandia-apos-comprovacao-de-pagamento-de-r-870-mil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T12:03:00-03:00"
-  },
-  {
-   "t": "Vereadores aprovam criação de secretaria da Mulher, mas rejeitam emenda sobre atendimento a vítimas de violência em Rio Branco",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/10/vereadores-aprovam-criacao-de-secretaria-da-mulher-mas-rejeitam-emenda-sobre-atendimento-a-vitimas-de-violencia-em-rio-branco.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T12:02:00-03:00"
-  },
-  {
-   "t": "Cursinho gratuito da UFSCar oferece 220 vagas no interior de SP; saiba como participar",
-   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/10/cursinho-gratuito-da-ufscar-oferece-220-vagas-no-interior-de-sp-saiba-como-participar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T12:01:00-03:00"
-  },
-  {
-   "t": "Empresário chinês investigado por disparos em ataque a ocupação feminista alega legítima defesa",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/10/empresario-chines-investigado-por-disparos-em-ataque-a-ocupacao-feminista-alega-legitima-defesa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T12:00:00-03:00"
-  },
-  {
-   "t": "Natal em Guararema: celebre a data com ceia, hospedagem e lazer",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/guararema-acqua-thermas/noticia/2026/12/10/natal-em-guararema-celebre-a-data-com-ceia-hospedagem-e-lazer.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T12:00:00-03:00"
-  },
-  {
-   "t": "Como envolver a família do colaborador fortalece o vínculo com a empresa",
-   "u": "https://g1.globo.com/sp/campinas-regiao/especial-publicitario/cba-cestas-muito-alem-da-tradicao-cba-cestas/noticia/2026/12/10/como-envolver-a-familia-do-colaborador-fortalece-o-vinculo-com-a-empresa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:58:00-03:00"
   }
  ]
 }
