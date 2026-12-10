@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T08:21:00-03:00",
+ "atualizado": "2026-12-10T08:31:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -720,6 +720,20 @@
  "voz_t": "05dbb89d37",
  "urgente": [
   {
+   "t": "Temporal com microexplosão arrasta carro, derruba muro e provoca alagamentos em Botucatu",
+   "s": "Temporais causam alagamentos, quedas de árvores e resgate de idoso no Centro-Oeste Em Botucatu (SP), as fortes chuvas de quarta-feira (9) provocaram a queda de...",
+   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/10/temporal-com-microexplosao-arrasta-carro-derruba-muro-e-provoca-alagamentos-em-botucatu.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T08:24:00-03:00"
+  },
+  {
+   "t": "Legislativo em Uberaba acaba com exigência de renúncia para vereador assumir cargo de deputado",
+   "s": "Diego Fabiano de Oliveira (PL) e Thiago Mariscal (PSDB), vereadores de Uberaba Câmara de Uberaba/Divulgação Foi aprovada nesta quarta-feira (9) pelo...",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/10/legislativo-em-uberaba-acaba-com-exigencia-de-renuncia-para-vereador-assumir-cargo-de-deputado.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T08:19:00-03:00"
+  },
+  {
    "t": "Frio extremo e tempestades causam 13 mortes no último mês em Gaza",
    "s": "Balanço do Ministério da Saúde inclui pacientes com doenças respiratórias e um bebê que morreu de hipotermia",
    "u": "https://www.cnnbrasil.com.br/internacional/frio-e-tempestades-de-inverno-deixam-mortos-em-gaza/",
@@ -760,23 +774,33 @@
    "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/09/microexplosao-provoca-queda-de-arvores-atinge-veiculos-e-causa-transtornos-no-interior-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-09T19:37:00-03:00"
-  },
-  {
-   "t": "Jovem entra em área alagada e salva cachorro durante enchente em Lençóis Paulista; VÍDEO",
-   "s": "Jovem entra em área alagada e salva cachorro durante enchente em Lençóis Paulista O vídeo de um jovem entrando em uma área alagada para resgatar um cachorro...",
-   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/09/jovem-entra-em-area-alagada-e-salva-cachorro-durante-enchente-em-lencois-paulista-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T18:45:00-03:00"
-  },
-  {
-   "t": "Quem é Abelardo de la Espriella, presidente da Colômbia que diz ter sido alvo de atentado",
-   "s": "O presidente da Colômbia, Abelardo de la Espriella, fala durante uma entrevista coletiva na sede da Procuradoria-Geral, em Bogotá, em 18 de novembro de 2026.",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/09/quem-e-abelardo-de-la-espriella-presidente-da-colombia-que-diz-ter-sido-alvo-de-atentado.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T18:14:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Temporal com microexplosão arrasta carro, derruba muro e provoca alagamentos em Botucatu",
+   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/10/temporal-com-microexplosao-arrasta-carro-derruba-muro-e-provoca-alagamentos-em-botucatu.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T08:24:00-03:00"
+  },
+  {
+   "t": "Homem visto em carro com padre que desapareceu no ES é localizado e preso em Guarapari",
+   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/10/homem-visto-em-carro-com-padre-que-desapareceu-no-es-e-localizado-e-preso.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T08:22:00-03:00"
+  },
+  {
+   "t": "Disque Denúncia divulga cartaz para ajudar a identificar autores da morte de Marcos Abrahão",
+   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/10/disque-denuncia-divulga-cartaz-para-ajudar-a-identificar-autores-da-morte-de-marcos-abrahao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T08:20:00-03:00"
+  },
+  {
+   "t": "Legislativo em Uberaba acaba com exigência de renúncia para vereador assumir cargo de deputado",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/10/legislativo-em-uberaba-acaba-com-exigencia-de-renuncia-para-vereador-assumir-cargo-de-deputado.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T08:19:00-03:00"
+  },
   {
    "t": "Inscrições para sorteio de vagas em colégios da Polícia Militar abrem na próxima segunda-feira (14)",
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/10/inscricoes-para-sorteio-de-vagas-em-colegios-da-policia-militar.ghtml",
@@ -932,30 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/operacao-investiga-auditores-por-corrupcao-fiscal-em-secretaria-no-rio/",
    "f": "CNN Brasil",
    "dt": "2026-12-10T07:58:00-03:00"
-  },
-  {
-   "t": "Marcelo Portugal Gouvêa será eleito presidente do São Paulo nesta quinta",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/marcelo-portugal-gouvea-sera-eleito-presidente-do-sao-paulo-nesta-quinta/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T07:57:00-03:00"
-  },
-  {
-   "t": "Jiboia é resgatada de árvore em chamas durante combate a incêndio no Pará",
-   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/10/jiboia-e-resgatada-de-arvore-em-chamas-durante-combate-a-incendio-no-para.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:56:00-03:00"
-  },
-  {
-   "t": "Coreia do Norte dispara mísseis balísticos pelo 2º dia seguido; Coreia do Sul fica em alerta",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/10/coreia-do-norte-dispara-misseis-balisticos-2o-dia-seguido.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:54:00-03:00"
-  },
-  {
-   "t": "Homem é detido após ação de grupo armado contra moradores de ocupação no Gapara, em São Luís",
-   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/10/homem-e-detido-apos-acao-de-grupo-armado-contra-moradores-de-ocupacao-no-gapara-em-sao-luis.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:54:00-03:00"
   }
  ]
 }
