@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T20:23:00-03:00",
+ "atualizado": "2026-12-10T20:34:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,24 @@
  ],
  "nacional": [
   {
+   "t": "Escola de Santarém conquista 2º lugar no Prêmio Nacional de Educação Fiscal",
+   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/10/escola-de-santarem-conquista-2o-lugar-no-premio-nacional-de-educacao-fiscal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T20:25:00-03:00"
+  },
+  {
+   "t": "MP vai multar loja de pneus após relatos de cobranças abusivas de até R$ 21,5 mil por serviços não autorizados",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/10/mp-vai-multar-loja-de-pneus-apos-relatos-de-cobrancas-abusivas-de-ate-r-215-mil-por-servicos-nao-autorizados.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T20:20:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: AB2 de quinta-feira, 10 de dezembro de 2026",
+   "u": "https://g1.globo.com/pe/caruaru-regiao/playlist/videos-ab2-de-quinta-feira-10-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T20:17:00-03:00"
+  },
+  {
    "t": "Justiça mantém prisão de dois torcedores do Inter por agressão a gremista",
    "u": "https://www.cnnbrasil.com.br/nacional/sul/rs/justica-mantem-prisao-de-dois-torcedores-do-inter-por-agressao-a-gremista/",
    "f": "CNN Brasil",
@@ -862,6 +880,12 @@
    "dt": "2026-12-10T19:58:00-03:00"
   },
   {
+   "t": "Desoneração de gasolina e etanol é prorrogada até fim do ano",
+   "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-de-gasolina-e-etanol-e-prorrogada-ate-fim-do-ano",
+   "f": "Agência Brasil",
+   "dt": "2026-12-10T19:56:00-03:00"
+  },
+  {
    "t": "Investidores chineses têm cerca de R$ 60 mil furtados durante viagem a negócios em Goiás, diz polícia",
    "u": "https://g1.globo.com/go/goias/noticia/2026/12/10/investidores-chineses-tem-cerca-de-r-60-mil-furtados-durante-viagem-a-negocios-em-goias-diz-policia.ghtml",
    "f": "g1",
@@ -932,30 +956,6 @@
    "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/ex-subcomandante-da-gcm-de-votorantim-e-condenado-por-escuta-ilegal-em-caso-de-gravacao-na-base.ghtml",
    "f": "g1",
    "dt": "2026-12-10T19:44:00-03:00"
-  },
-  {
-   "t": "Mata Maravilha: Câmara do Rio aprova em segunda discussão projeto que prevê torres de 80 andares na Zona Portuária",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/mata-maravilha-camara-do-rio-aprova-em-segunda-discussao-projeto-que-preve-torres-de-80-andares-na-zona-portuaria.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T19:44:00-03:00"
-  },
-  {
-   "t": "Cleitinho anuncia secretária de Educação do novo governo",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/10/cleitinho-anuncia-secretaria-de-educacao-do-novo-governo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T19:42:00-03:00"
-  },
-  {
-   "t": "Lula diz que enviará projeto para regular supersalários de servidores",
-   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-diz-que-enviara-projeto-para-regular-supersalarios-de-servidores",
-   "f": "Agência Brasil",
-   "dt": "2026-12-10T19:40:00-03:00"
-  },
-  {
-   "t": "Siga o EPTV 2 Ribeirão e Franca",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T19:40:00-03:00"
   }
  ]
 }
