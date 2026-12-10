@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T18:22:00-03:00",
+ "atualizado": "2026-12-10T18:27:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,24 @@
  ],
  "nacional": [
   {
+   "t": "Mulher morre e marido fica ferido em colisão entre carro e moto na Linha Vermelha",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/mulher-morre-e-marido-fica-ferido-em-colisao-entre-carro-e-moto-na-linha-vermelha.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T18:21:00-03:00"
+  },
+  {
+   "t": "Políticos ao redor do mundo parabenizam vitória de Eisenkot",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/10/politicos-ao-redor-do-mundo-parabenizam-vitoria-de-eisenkot.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T18:20:00-03:00"
+  },
+  {
+   "t": "Xuxa anuncia show da turnê de despedida em Belém; veja datas de venda dos ingressos",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/10/xuxa-anuncia-show-da-turne-de-despedida-em-belem-veja-datas-de-venda-dos-ingressos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T18:18:00-03:00"
+  },
+  {
    "t": "Petrolina confirma quatro casos de Mpox e registra sete notificações da doença em 2026",
    "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/10/petrolina-confirma-quatro-casos-de-mpox-e-registra-sete-notificacoes-da-doenca-em-2026.ghtml",
    "f": "g1",
@@ -938,24 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/saude/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox/",
    "f": "CNN Brasil",
    "dt": "2026-12-10T17:44:00-03:00"
-  },
-  {
-   "t": "Criança de 1 ano é encontrada sozinha em casa com drogas em Novo Aripuanã, no Amazonas",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/10/crianca-de-1-ano-e-encontrada-sozinha-em-casa-com-drogas-em-novo-aripuana-no-amazonas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T17:44:00-03:00"
-  },
-  {
-   "t": "Carro que transportava paciente de Álvares Machado capota em rodovia de Martinópolis e deixa dois feridos",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/10/carro-que-transportava-paciente-de-alvares-machado-capota-em-rodovia-de-martinopolis-e-deixa-dois-feridos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T17:44:00-03:00"
-  },
-  {
-   "t": "Trump volta a criticar juros altos e diz que trabalha para evitar shutdown",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trump-volta-a-criticar-juros-altos-e-diz-que-trabalha-para-evitar-shutdown/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T17:42:00-03:00"
   }
  ]
 }
