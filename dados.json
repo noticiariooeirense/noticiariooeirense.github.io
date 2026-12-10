@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T01:06:00-03:00",
+ "atualizado": "2026-12-10T01:16:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,6 +778,30 @@
  ],
  "nacional": [
   {
+   "t": "Previsão do tempo hoje para Osasco (SP): céu nublado com possibilidade de garoa de manhã; à tarde o sol aparece, pancadas de chuva à tarde e à noite",
+   "u": "https://g1.globo.com/sp/sao-paulo/previsao-do-tempo/noticia/2026/12/10/previsao-do-tempo-hoje-para-osasco-sp-ceu-nublado-com-possibilidade-de-garoa-de-manha-a-tarde-o-sol-aparece-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T01:11:00-03:00"
+  },
+  {
+   "t": "Senado adia votação da PEC que prevê corte de emendas parlamentares e redução de gastos públicos",
+   "u": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T01:09:00-03:00"
+  },
+  {
+   "t": "Ajuste fiscal: Senado adia votação da PEC que prevê limite menor para crescimento das despesas",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/10/ajuste-fiscal-senado-adia-votacao-da-pec-que-preve-limite-menor-para-crescimento-das-despesas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T01:06:00-03:00"
+  },
+  {
+   "t": "Brô MC’s resiste na terra do agro enquanto faz história nos palcos do mundo, brilha ao lado de Anitta e chega à TV europeia",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/10/bro-mcs-resiste-na-terra-do-agro-enquanto-faz-historia-nos-palcos-do-mundo-brilha-ao-lado-de-anitta-e-chega-a-tv-europeia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T01:04:00-03:00"
+  },
+  {
    "t": "Previsão do tempo hoje para Macapá (AP): sol com algumas nuvens; chove rápido durante o dia e à noite",
    "u": "https://g1.globo.com/ap/amapa/previsao-do-tempo/noticia/2026/12/10/previsao-do-tempo-hoje-para-macapa-ap-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
    "f": "g1",
@@ -932,30 +956,6 @@
    "u": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
    "f": "g1",
    "dt": "2026-12-09T23:34:00-03:00"
-  },
-  {
-   "t": "Saiba como votou cada deputado no projeto do ajuste que taxa big techs",
-   "u": "https://www.cnnbrasil.com.br/politica/saiba-como-votou-cada-deputado-no-projeto-do-ajuste-que-taxa-big-techs/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T23:29:00-03:00"
-  },
-  {
-   "t": "Câmara aprova projeto de pacote fiscal do governo",
-   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-de-pacote-fiscal-do-governo",
-   "f": "Agência Brasil",
-   "dt": "2026-12-09T23:26:00-03:00"
-  },
-  {
-   "t": "CNN Talks debate como enfrentar o crime organizado após a PEC da Segurança",
-   "u": "https://www.cnnbrasil.com.br/nacional/brasil/cnn-talks-debate-como-enfrentar-o-crime-organizado-apos-a-pec-da-seguranca/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T23:25:00-03:00"
-  },
-  {
-   "t": "Escala 5×2 começa em uma semana; veja impactos na economia e nas empresas",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/escala-5x2-comeca-em-uma-semana-veja-impactos-na-economia-e-nas-empresas/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T23:05:00-03:00"
   }
  ]
 }
