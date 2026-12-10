@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T03:58:00-03:00",
+ "atualizado": "2026-12-10T04:08:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -594,35 +594,35 @@
    [
     "2026-12-10",
     27,
-    38,
+    37,
     "Garoa",
     31
    ],
    [
     "2026-12-11",
-    24,
+    25,
     37,
     "Garoa",
     61
    ],
    [
     "2026-12-12",
-    24,
-    38,
-    "Garoa",
+    25,
+    37,
+    "Sol com muitas nuvens",
     41
    ],
    [
     "2026-12-13",
-    26,
-    38,
+    27,
+    39,
     "Garoa",
     45
    ],
    [
     "2026-12-14",
-    27,
-    38,
+    26,
+    39,
     "Garoa",
     29
    ]
@@ -778,6 +778,60 @@
  ],
  "nacional": [
   {
+   "t": "Após pressão, relator altera projeto que proíbe bancos de recusar conta e crédito a políticos só pelo cargo",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/10/apos-pressao-relator-altera-projeto-que-proibe-bancos-de-recusar-conta-e-credito-a-politicos-so-pelo-cargo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T04:00:00-03:00"
+  },
+  {
+   "t": "Natal 2026: Divinópolis tem horário estendido para o comércio a partir de segunda-feira",
+   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/10/natal-2026-divinopolis-tem-horario-estendido-para-o-comercio-a-partir-de-segunda-feira.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T04:00:00-03:00"
+  },
+  {
+   "t": "Além do riso: como a palhaçaria estimula o cérebro e fortalece conexões humanas",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/alem-do-riso-como-a-palhacaria-estimula-o-cerebro-e-fortalece-conexoes-humanas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T04:00:00-03:00"
+  },
+  {
+   "t": "BH tem mutirão com emissão de documentos e vacinação nesta quinta; saiba quais serviços são oferecidos",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/10/bh-tem-mutirao-com-emissao-de-documentos-e-vacinacao-nesta-quinta-saiba-quais-servicos-sao-oferecidos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T04:00:00-03:00"
+  },
+  {
+   "t": "Prédio mais alto do ES tem 158 metros e elevador que percorre 50 andares em 30 segundos; veja os maiores do estado",
+   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/10/predio-mais-alto-do-es-tem-158-metros-e-elevador-que-percorre-50-andares-em-30-segundos-veja-os-maiores-do-estado.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T04:00:00-03:00"
+  },
+  {
+   "t": "IBGE: Saiba quais cidades do Vale e região tiveram mais casamentos e divórcios em 2025",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/10/ibge-saiba-quais-cidades-do-vale-e-regiao-tiveram-mais-casamentos-e-divorcios-em-2025.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T04:00:00-03:00"
+  },
+  {
+   "t": "Emprego: confira as 87 vagas em Petrolina e Salgueiro",
+   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/10/emprego-confira-as-87-vagas-em-petrolina-e-salgueiro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T04:00:00-03:00"
+  },
+  {
+   "t": "Câmara vota nesta quinta auxílio de até R$ 3 mil e isenção na conta de água para famílias afetadas por chuvas em Piracicaba",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/10/camara-vota-nesta-quinta-auxilio-de-ate-r-3-mil-e-isencao-na-conta-de-agua-para-familias-afetadas-por-chuvas-em-piracicaba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T04:00:00-03:00"
+  },
+  {
+   "t": "Dos 324 km de rotas para bicicletas em Curitiba, apenas 11% são ciclovias; cidade construiu menos de 1 km por ano nos últimos 7 anos",
+   "u": "https://g1.globo.com/pr/parana/noticia/2026/12/10/dos-324-km-de-rotas-para-bicicletas-em-curitiba-apenas-11percent-sao-ciclovias-cidade-construiu-menos-de-1-km-por-ano-nos-ultimos-7-anos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T04:00:00-03:00"
+  },
+  {
    "t": "Desdobramentos do caso Master são imprevisíveis, diz advogada",
    "u": "https://www.cnnbrasil.com.br/politica/desdobramentos-do-caso-master-sao-imprevisiveis-diz-advogada/",
    "f": "CNN Brasil",
@@ -812,6 +866,12 @@
    "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/sao-paulo-volta-a-entrar-em-alerta-de-perigo-para-chuva-nesta-quinta-10/",
    "f": "CNN Brasil",
    "dt": "2026-12-10T03:33:00-03:00"
+  },
+  {
+   "t": "Lula e Alckmin são diplomados nesta quinta (10) em cerimônia no TSE",
+   "u": "https://www.cnnbrasil.com.br/politica/lula-e-alckmin-sao-diplomados-nesta-quinta-10-em-cerimonia-no-tse/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T03:30:00-03:00"
   },
   {
    "t": "O Grande Debate: STF será capaz de julgar eventuais crimes de ministros?",
@@ -896,66 +956,6 @@
    "u": "https://g1.globo.com/fantastico/noticia/2026/12/10/sem-comer-desde-ontem-audios-mostram-sofrimento-de-brasileiros-em-travessia-clandestina-para-os-eua.ghtml",
    "f": "g1",
    "dt": "2026-12-10T03:00:00-03:00"
-  },
-  {
-   "t": "Parlamento de Israel realiza votação que vai decidir futuro de Netanyahu",
-   "u": "https://www.cnnbrasil.com.br/internacional/parlamento-de-israel-realiza-votacao-que-vai-decidir-futuro-de-netanyahu/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T02:07:00-03:00"
-  },
-  {
-   "t": "Duração média dos casamentos cai na Bahia, mas estado tem a 6ª maior do Brasil",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/10/duracao-media-dos-casamentos-cai-na-bahia-mas-estado-tem-a-6a-maior-do-brasil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T02:00:00-03:00"
-  },
-  {
-   "t": "Caixão cai de carro funerário em avenida do DF e assusta motoristas; veja vídeo",
-   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/10/caixao-cai-de-carro-funerario-em-avenida-do-df-e-assusta-motoristas-veja-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T02:00:00-03:00"
-  },
-  {
-   "t": "Cachorro Pablo: Indiciado por morte tem histórico de violência contra filho adotivo que tem o mesmo nome do animal",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/10/cachorro-pablo-indiciado-por-morte-tem-historico-de-violencia-contra-filho-adotivo-que-tem-o-mesmo-nome-do-animal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T02:00:00-03:00"
-  },
-  {
-   "t": "Como é criar um filho a três? Trisal que teve união estável poliafetiva reconhecida no RS conta o que mudou na rotina",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/10/como-filho-tres-trisal-uniao-estavel-poliafetiva-rs-rotina.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T02:00:00-03:00"
-  },
-  {
-   "t": "Cinco queimaduras de sol com bolhas na juventude podem quase dobrar o risco de melanoma",
-   "u": "https://g1.globo.com/saude/noticia/2026/12/10/cinco-queimaduras-de-sol-com-bolhas-na-juventude-podem-quase-dobrar-o-risco-de-melanoma.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T02:00:00-03:00"
-  },
-  {
-   "t": "Vênus pode ter sido habitável por muito menos tempo do que se imaginava, aponta estudo",
-   "u": "https://g1.globo.com/ciencia/noticia/2026/12/10/venus-habitavel-estudo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T02:00:00-03:00"
-  },
-  {
-   "t": "Como o auge da direita radical na Alemanha afeta os imigrantes latinos: 'Eles ficam irritados por respirarem o mesmo ar que eu'",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/10/como-o-auge-da-direita-radical-na-alemanha-afeta-os-imigrantes-latinos-eles-ficam-irritados-por-respirarem-o-mesmo-ar-que-eu.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T02:00:00-03:00"
-  },
-  {
-   "t": "Por que a joia escurece? Saiba como limpar sem danificar o acessório",
-   "u": "https://g1.globo.com/guia/guia-de-compras/moda-e-beleza/por-que-a-joia-escurece-saiba-como-limpar-sem-danificar-o-acessorio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T02:00:00-03:00"
-  },
-  {
-   "t": "Um ano após restrição de redes sociais para menores de 16 anos na Austrália, estudo mostra que maioria dos adolescentes ainda navega nelas",
-   "u": "https://g1.globo.com/tecnologia/noticia/2026/12/10/um-ano-apos-restricao-de-redes-sociais-para-menores-de-16-anos-na-australia-estudo-mostra-que-maioria-dos-adolescentes-ainda-navega-nelas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T02:00:00-03:00"
   }
  ]
 }
