@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T23:14:00-03:00",
+ "atualizado": "2026-12-09T23:24:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -720,6 +720,13 @@
  "voz_t": "05dbb89d37",
  "urgente": [
   {
+   "t": "Enchente arrasta carros que ficaram empilhados no Capão Redondo (SP)",
+   "s": "Temporada de pancadas em São Paulo causou alagamentos na Avenida Ellis Maas próximo à obra de um piscinão",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/enchente-arrasta-carros-que-ficaram-empilhados-no-capao-redondo-sp/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T23:01:00-03:00"
+  },
+  {
    "t": "Estado de São Paulo registra enchentes e alagamentos com chuvas fortes",
    "s": "O estado de São Paulo registrou chuvas intensas nesta quarta-feira (9), atingindo principalmente a região central do estado, desde Piracicaba até a região...",
    "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sao-paulo-registra-enchentes-e-alagamentos-com-chuvas-fortes-hoje",
@@ -767,16 +774,45 @@
    "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/09/reativa-estacao-salto.ghtml",
    "f": "g1",
    "dt": "2026-12-09T16:37:00-03:00"
-  },
-  {
-   "t": "Queda de torre de energia deixa seis mortos em Minas Gerais",
-   "s": "Acidente ocorreu na zona rural de Engenheiro Navarro e mobilizou bombeiros e aeronave de resgate",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/queda-de-torre-de-energia-deixa-seis-mortos-em-minas-gerais/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T16:17:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Escala 5×2 começa em uma semana; veja impactos na economia e nas empresas",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/escala-5x2-comeca-em-uma-semana-veja-impactos-na-economia-e-nas-empresas/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T23:05:00-03:00"
+  },
+  {
+   "t": "Polícia investiga sumiço de padre no Espírito Santos como assassinato",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/es/policia-investiga-sumico-de-padre-no-espirito-santos-como-assassinato/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T23:05:00-03:00"
+  },
+  {
+   "t": "Enchente arrasta carros que ficaram empilhados no Capão Redondo (SP)",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/enchente-arrasta-carros-que-ficaram-empilhados-no-capao-redondo-sp/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T23:01:00-03:00"
+  },
+  {
+   "t": "Suspeito de ataque contra ocupação de mulheres depõe em SP",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/suspeito-de-ataque-contra-ocupacao-de-mulheres-depoe-em-sp/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T22:59:00-03:00"
+  },
+  {
+   "t": "Câmara do Distrito Federal aprova federalização do BRB",
+   "u": "https://www.cnnbrasil.com.br/politica/camara-do-distrito-federal-aprova-federalizacao-do-brb/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T22:57:00-03:00"
+  },
+  {
+   "t": "Fuvest anuncia mudanças para a segunda fase do vestibular de 2028",
+   "u": "https://www.cnnbrasil.com.br/educacao/fuvest-anuncia-mudancas-para-a-segunda-fase-do-vestibular-de-2028/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T22:51:00-03:00"
+  },
   {
    "t": "Manu Bahtidão chega a Manaus para gravar DVD e pede dicas de barzinhos para fazer esquenta",
    "u": "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/12/09/manu-bahtidao-chega-a-manaus-para-gravar-dvd-e-pede-dicas-de-barzinhos-para-fazer-esquenta.ghtml",
@@ -920,42 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/economia/decisao-do-copom-era-esperada-mas-inflacao-preocupa-diz-rafaela-vitoria/",
    "f": "CNN Brasil",
    "dt": "2026-12-09T21:36:00-03:00"
-  },
-  {
-   "t": "Câmara de Guarulhos aprova mudança na Lei Orgânica que permite presidente da Casa assumir cargo na prefeitura",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/09/camara-de-guarulhos-aprova-mudanca-na-lei-organica-que-permite-presidente-da-casa-assumir-cargo-na-prefeitura.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T21:36:00-03:00"
-  },
-  {
-   "t": "Réveillon em Cuiabá terá shows de gospel e pagode no Parque das Águas",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/09/reveillon-em-cuiaba-tera-shows-de-gospel-e-pagode-no-parque-das-aguas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T21:32:00-03:00"
-  },
-  {
-   "t": "Mercado pressiona CSN por clareza sobre venda de ativos de infraestrutura",
-   "u": "https://www.cnnbrasil.com.br/infra/mercado-pressiona-csn-por-clareza-sobre-venda-de-ativos-de-infraestrutura/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T21:30:00-03:00"
-  },
-  {
-   "t": "Resumão diário do JN: RJ tem 3 execuções em menos de 24 horas; Copom mantém taxa básica de juros em 13,75%; Senado aprova alíquota de 10,5% para o CBS",
-   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/09/resumao-diario-do-jn-rj-tem-3-execucoes-em-menos-de-24-horas-copom-mantem-taxa-basica-de-juros-em-1375percent-senado-aprova-aliquota-de-105percent-para-o-cbs.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T21:30:00-03:00"
-  },
-  {
-   "t": "Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic",
-   "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-e-centrais-sindicais-criticam-manutencao-da-taxa-selic",
-   "f": "Agência Brasil",
-   "dt": "2026-12-09T21:28:00-03:00"
-  },
-  {
-   "t": "Relator da PEC do Ajuste Fiscal retoma doações de pessoas físicas e jurídicas para campanhas eleitorais",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/09/relator-da-pec-do-ajuste-fiscal-retoma-doacoes-de-pessoas-fisicas-e-juridicas-para-campanhas-eleitorais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T21:26:00-03:00"
   }
  ]
 }
