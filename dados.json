@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T18:07:00-03:00",
+ "atualizado": "2026-12-10T18:12:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,36 @@
  ],
  "nacional": [
   {
+   "t": "Veja como participar de mutirão de empregos com mais de 200 vagas em Uberaba",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/10/veja-como-participar-de-mutirao-de-empregos-com-mais-de-200-vagas-em-uberaba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T18:08:00-03:00"
+  },
+  {
+   "t": "Siga o EPTV 2 Ribeirão e Franca",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T18:07:00-03:00"
+  },
+  {
+   "t": "'Virou pesadelo': 80 noivas denunciam prejuízo milionário após empresas de decoração e buffet de eventos fecharem no ES",
+   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/10/virou-pesadelo-80-noivas-denunciam-prejuizo-milionario-apos-empresas-de-decoracao-e-buffet-de-eventos-fecharem-no-es.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T18:06:00-03:00"
+  },
+  {
+   "t": "Justiça concede liberdade provisória a filha de idoso encontrado em estado de decomposição dentro de casa na PB",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/10/justica-concede-liberdade-provisoria-a-filha-de-idoso-encontrado-em-estado-de-decomposicao-dentro-de-casa-na-pb.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T18:04:00-03:00"
+  },
+  {
+   "t": "Nvidia corta salário de Jensen Huang para US$ 1 após escândalo",
+   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/nvidia-corta-salario-de-jensen-huang-para-us-1-apos-escandalo/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T18:04:00-03:00"
+  },
+  {
    "t": "Motorista morre após perder o controle durante ultrapassagem e bater contra guard-rail e carreta em Bariri; VÍDEO",
    "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/10/acidente-bariri-morte-carro-e-carreta.ghtml",
    "f": "g1",
@@ -926,36 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/nacional/sul/sul-do-brasil-deve-registrar-novas-tempestades-alerta-e-emitido-pelo-inmet/",
    "f": "CNN Brasil",
    "dt": "2026-12-10T17:37:00-03:00"
-  },
-  {
-   "t": "Justiça manda Câmara de Sorocaba abrir CPI para investigar contas públicas do município",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/justica-manda-camara-de-sorocaba-abrir-cpi-para-investigar-contas-publicas-do-municipio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T17:37:00-03:00"
-  },
-  {
-   "t": "Até 150 meteoros por hora: saiba quando observar a chuva de Geminídeas no céu brasileiro",
-   "u": "https://www.cnnbrasil.com.br/ciencia/ate-150-meteoros-por-hora-saiba-quando-observar-a-chuva-de-geminideas-no-ceu-brasileiro/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T17:35:00-03:00"
-  },
-  {
-   "t": "Lula chega à cerimônia de diplomação no TSE usando óculos escuros",
-   "u": "https://www.cnnbrasil.com.br/politica/lula-chega-a-cerimonia-de-diplomacao-no-tse-usando-oculos-escuros/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T17:35:00-03:00"
-  },
-  {
-   "t": "Operação contra sonegação fiscal no setor têxtil mira empresas suspeitas de fraude milionária em Betim",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/10/operacao-contra-sonegacao-fiscal-no-setor-textil-mira-empresas-suspeitas-de-fraude-milionaria-em-betim.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T17:34:00-03:00"
-  },
-  {
-   "t": "Mulher morre após bater carro contra caminhão e capotar em rodovia de Boituva",
-   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/10/mulher-morre-apos-bater-carro-contra-caminhao-e-capotar-em-rodovia-de-boituva.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T17:33:00-03:00"
   }
  ]
 }
