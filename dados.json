@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T04:28:00-03:00",
+ "atualizado": "2026-12-10T04:38:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,6 +778,12 @@
  ],
  "nacional": [
   {
+   "t": "Homem morto com barra de ferro em academia no Paraná contou a amigo que suspeito havia descoberto traição de esposa; ÁUDIO",
+   "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/10/homem-morto-com-barra-de-ferro-em-academia-no-parana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T04:31:00-03:00"
+  },
+  {
    "t": "Análise: Kevin Warsh e a corda bamba na condução do maior BC do mundo",
    "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/analise-kevin-warsh-e-a-corda-bamba-na-conducao-do-maior-bc-do-mundo/",
    "f": "CNN Brasil",
@@ -950,12 +956,6 @@
    "u": "https://g1.globo.com/ce/ceara/educacao/noticia/2026/12/10/aprovada-no-ita-diz-que-tempo-para-lazer-e-saude-mental-foi-diferencial-na-aprovacao.ghtml",
    "f": "g1",
    "dt": "2026-12-10T03:03:00-03:00"
-  },
-  {
-   "t": "Garota de programa acredita que foi espancada em pousada no Ceará por não seguir ordens de cafetão",
-   "u": "https://g1.globo.com/ce/ceara/cariri/noticia/2026/12/10/garota-de-programa-acredita-que-foi-espancada-em-pousada-no-ceara-por-nao-seguir-ordens-de-cafetao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T03:01:00-03:00"
   }
  ]
 }
