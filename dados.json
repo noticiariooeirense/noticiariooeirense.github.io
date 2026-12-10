@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T05:29:00-03:00",
+ "atualizado": "2026-12-10T05:39:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,6 +778,18 @@
  ],
  "nacional": [
   {
+   "t": "Três criminosos, carro abandonado em bosque, atropelamento na fuga, escolta dispensada: o que se sabe sobre a morte de Vinicius Drumond",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/o-que-se-sabe-sobre-a-morte-de-vinicius-drumond.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T05:30:00-03:00"
+  },
+  {
+   "t": "Cadela caramelo transforma plenário de Câmara no TO em cantinho de descanso; VÍDEO",
+   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/10/cadela-caramelo-transforma-plenario-de-camara-no-to-em-cantinho-de-descanso-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T05:21:00-03:00"
+  },
+  {
    "t": "Piauí tem maior proporção de operações policiais entre nove estados, aponta levantamento",
    "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/10/piaui-operacoes-policiais-levantamento.ghtml",
    "f": "g1",
@@ -874,6 +886,12 @@
    "dt": "2026-12-10T04:05:00-03:00"
   },
   {
+   "t": "Câmara vota nesta quinta auxílio de até R$ 3 mil e isenção na conta de água para famílias afetadas por chuvas em Piracicaba",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/10/camara-vota-nesta-quinta-auxilio-de-ate-r-3-mil-e-isencao-na-conta-de-agua-para-familias-afetadas-por-chuvas-em-piracicaba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T04:00:00-03:00"
+  },
+  {
    "t": "Dos 324 km de rotas para bicicletas em Curitiba, apenas 11% são ciclovias; cidade construiu menos de 1 km por ano nos últimos 7 anos",
    "u": "https://g1.globo.com/pr/parana/noticia/2026/12/10/dos-324-km-de-rotas-para-bicicletas-em-curitiba-apenas-11percent-sao-ciclovias-cidade-construiu-menos-de-1-km-por-ano-nos-ultimos-7-anos.ghtml",
    "f": "g1",
@@ -936,24 +954,6 @@
   {
    "t": "BH tem mutirão com emissão de documentos e vacinação nesta quinta; saiba quais serviços são oferecidos",
    "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/10/bh-tem-mutirao-com-emissao-de-documentos-e-vacinacao-nesta-quinta-saiba-quais-servicos-sao-oferecidos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T04:00:00-03:00"
-  },
-  {
-   "t": "Prédio mais alto do ES tem 158 metros e elevador que percorre 50 andares em 30 segundos; veja os maiores do estado",
-   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/10/predio-mais-alto-do-es-tem-158-metros-e-elevador-que-percorre-50-andares-em-30-segundos-veja-os-maiores-do-estado.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T04:00:00-03:00"
-  },
-  {
-   "t": "IBGE: Saiba quais cidades do Vale e região tiveram mais casamentos e divórcios em 2025",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/10/ibge-saiba-quais-cidades-do-vale-e-regiao-tiveram-mais-casamentos-e-divorcios-em-2025.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T04:00:00-03:00"
-  },
-  {
-   "t": "Emprego: confira as 87 vagas em Petrolina e Salgueiro",
-   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/10/emprego-confira-as-87-vagas-em-petrolina-e-salgueiro.ghtml",
    "f": "g1",
    "dt": "2026-12-10T04:00:00-03:00"
   }
