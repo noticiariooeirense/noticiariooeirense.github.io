@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T03:08:00-03:00",
+ "atualizado": "2026-12-10T03:18:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -862,6 +862,18 @@
    "dt": "2026-12-10T02:07:00-03:00"
   },
   {
+   "t": "Senado Cultural é inaugurado às margens do Lago Paranoá, em Brasília, com exposição gratuita",
+   "u": "https://g1.globo.com/df/distrito-federal/o-que-fazer-no-distrito-federal/noticia/2026/12/10/senado-cultural-e-inaugurado-as-margens-do-lago-paranoa-em-brasilia-com-exposicao-gratuita.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T02:00:00-03:00"
+  },
+  {
+   "t": "Espremida entre pedras, praia entre as menores do país em SC tem só 2 metros; veja como chegar",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/10/espremida-pedras-praia-fenda-garopaba-2-metros-veja-como-chegar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T02:00:00-03:00"
+  },
+  {
    "t": "Rios secos, animais mortos e comunidades isoladas: seca castiga todos municípios de Roraima",
    "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/10/rios-secos-animais-mortos-e-comunidades-isoladas-seca-castiga-todos-municipios-de-roraima.ghtml",
    "f": "g1",
@@ -942,18 +954,6 @@
   {
    "t": "Quais aparelhos mais gastam energia e fazem a conta de luz subir?",
    "u": "https://g1.globo.com/guia/guia-de-compras/casa/quais-aparelhos-mais-gastam-energia-e-fazem-a-conta-de-luz-subir-1.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T02:00:00-03:00"
-  },
-  {
-   "t": "Espiritualidade e religiosidade estão associadas a uma melhor qualidade de vida na velhice",
-   "u": "https://g1.globo.com/bemestar/blog/longevidade-modo-de-usar/post/2026/12/10/espiritualidade-e-religiosidade-estao-associadas-a-uma-melhor-qualidade-de-vida-na-velhice.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T02:00:00-03:00"
-  },
-  {
-   "t": "Polícia Penal pediu que 'Pablo Escobar de Goiás' não ficasse detido no estado pela 'alta periculosidade' e 'influência'",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/10/policia-penal-pediu-que-pablo-escobar-de-goias-nao-ficasse-detido-no-estado-pela-alta-periculosidade-e-influencia.ghtml",
    "f": "g1",
    "dt": "2026-12-10T02:00:00-03:00"
   }
