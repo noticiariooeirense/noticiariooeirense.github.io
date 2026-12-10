@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T18:57:00-03:00",
+ "atualizado": "2026-12-10T18:58:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -814,10 +814,22 @@
    "dt": "2026-12-10T18:45:00-03:00"
   },
   {
+   "t": "PEC do ajuste aprovada no Senado viabiliza doação de empresa para campanhas",
+   "u": "https://www.cnnbrasil.com.br/politica/pec-do-ajuste-aprovada-no-senado-viabiliza-doacao-de-empresa-para-campanhas/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T18:43:00-03:00"
+  },
+  {
    "t": "Manutenção pode deixar bairros da região do Parque Morumbi sem água nesta sexta-feira, em Mogi das Cruzes",
    "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/10/manutencao-pode-deixar-bairros-da-regiao-do-parque-morumbi-sem-agua-nesta-sexta-feira-em-mogi-das-cruzes.ghtml",
    "f": "g1",
    "dt": "2026-12-10T18:43:00-03:00"
+  },
+  {
+   "t": "Tyson Fury x Anthony Joshua: luta histórica acontece após adiamentos",
+   "u": "https://www.cnnbrasil.com.br/esportes/lutas/tyson-fury-x-anthony-joshua-luta-historica-acontece-apos-adiamentos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T18:42:00-03:00"
   },
   {
    "t": "Câmara deve votar ainda hoje PEC do ajuste fiscal aprovada pelo Senado",
@@ -944,18 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/politica/lula-fala-em-promiscuidade-e-diz-que-e-preciso-moralizar-a-politica/",
    "f": "CNN Brasil",
    "dt": "2026-12-10T18:23:00-03:00"
-  },
-  {
-   "t": "Organizações pedem audiência para denunciar ameaças em favelas",
-   "u": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/organizacoes-pedem-audiencia-para-denunciar-ameacas-em-favelas",
-   "f": "Agência Brasil",
-   "dt": "2026-12-10T18:21:00-03:00"
-  },
-  {
-   "t": "Mulher morre e marido fica ferido em colisão entre carro e moto na Linha Vermelha",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/mulher-morre-e-marido-fica-ferido-em-colisao-entre-carro-e-moto-na-linha-vermelha.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T18:21:00-03:00"
   }
  ]
 }
