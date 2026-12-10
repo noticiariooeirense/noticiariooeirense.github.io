@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T11:24:00-03:00",
+ "atualizado": "2026-12-10T11:25:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,12 @@
  ],
  "nacional": [
   {
+   "t": "Relator recua e retira trecho sobre escala 5×2 da PEC do ajuste fiscal",
+   "u": "https://www.cnnbrasil.com.br/politica/relator-recua-e-retira-trecho-sobre-escala-5x2-da-pec-do-ajuste-fiscal/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T11:22:00-03:00"
+  },
+  {
    "t": "Assista ao Bahia Meio Dia",
    "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
    "f": "g1",
@@ -948,12 +954,6 @@
   {
    "t": "Pai é condenado a mais de 30 anos por matar filho com tiro na cabeça após jovem sair de casa em MT",
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/10/pai-e-condenado-a-mais-de-30-anos-por-matar-filho-com-tiro-na-cabeca-apos-jovem-sair-de-casa-em-mt.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:58:00-03:00"
-  },
-  {
-   "t": "Cidades do Sul de Minas registram furtos e vandalismo em decorações de Natal",
-   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/10/cidades-do-sul-de-minas-registram-furtos-e-vandalismo-em-decoracoes-de-natal.ghtml",
    "f": "g1",
    "dt": "2026-12-10T10:58:00-03:00"
   }
