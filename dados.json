@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T12:21:00-03:00",
+ "atualizado": "2026-12-10T12:26:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,30 @@
  ],
  "nacional": [
   {
+   "t": "Projeto do reajuste de salários do governador recebe 17 emendas e votação é adiada",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/projeto-reajuste-de-salarios-do-governador.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T12:20:00-03:00"
+  },
+  {
+   "t": "PGR defende abertura de investigação da PF contra instituto ligado a André Mendonça",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/10/pgr-defende-abertura-de-investigacao-da-pf-contra-instituto-ligado-a-andre-mendonca.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T12:20:00-03:00"
+  },
+  {
+   "t": "MPRN recomenda implantação de 15 equipes multiprofissionais na saúde de Natal",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/10/mprn-recomenda-implantacao-de-15-equipes-multiprofissionais-na-saude-de-natal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T12:20:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: GR1 de quinta-feira, 10 de dezembro de 2026",
+   "u": "https://g1.globo.com/pe/petrolina-regiao/edicao/2026/12/10/videos-gr1-de-quinta-feira-10-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T12:19:00-03:00"
+  },
+  {
    "t": "Calor intenso exige cuidados com a hidratação dos pets; veja principais orientações",
    "u": "https://g1.globo.com/sp/sorocaba-jundiai/tem-mais-pet/noticia/2026/12/10/calor-intenso-exige-cuidados-com-a-hidratacao-dos-pets-veja-principais-orientacoes.ghtml",
    "f": "g1",
@@ -932,30 +956,6 @@
    "u": "https://g1.globo.com/politica/noticia/2026/12/10/relator-anuncia-ajustes-na-pec-do-ajuste-fiscal.ghtml",
    "f": "g1",
    "dt": "2026-12-10T11:57:00-03:00"
-  },
-  {
-   "t": "Lista de exigências de Shakira para show em SC tem 50 páginas e pedido curioso envolvendo vodka",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/10/lista-exigencias-shakira-show-balneario-camboriu-pedido-curioso-vodka.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:56:00-03:00"
-  },
-  {
-   "t": "Ouro pode subir até 20% no próximo ano, prevê entidade do setor",
-   "u": "https://www.cnnbrasil.com.br/economia/money/mercado/ouro-pode-subir-ate-20-no-proximo-ano-preve-entidade-do-setor/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T11:54:00-03:00"
-  },
-  {
-   "t": "Homem morre e outro fica gravemente ferido após acidente entre carro e moto na BR-230, na Paraíba",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/10/homem-morre-e-outro-fica-gravemente-ferido-apos-acidente-entre-carro-e-moto-na-br-230-na-paraiba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:52:00-03:00"
-  },
-  {
-   "t": "Caminhão pega fogo e interdita anel viário de Campinas",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/caminhao-pega-fogo-e-interdita-anel-viario-de-campinas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:52:00-03:00"
   }
  ]
 }
