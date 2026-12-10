@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T07:11:00-03:00",
+ "atualizado": "2026-12-10T07:21:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,6 +778,48 @@
  ],
  "nacional": [
   {
+   "t": "Vídeo mostra momento em que polícia invade casa de deputado alvo de operação no interior da Bahia",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/10/video-mostra-momento-em-que-policia-invade-casa-de-politico-alvo-de-operacao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:15:00-03:00"
+  },
+  {
+   "t": "Chuva forte atinge BH durante a madrugada e previsão é de temporais em Minas Gerais; VÍDEO",
+   "u": "https://g1.globo.com/mg/minas-gerais/bom-dia-minas/noticia/2026/12/10/chuva-forte-atinge-bh-durante-a-madrugada-e-previsao-e-de-temporais-em-minas-gerais-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:14:00-03:00"
+  },
+  {
+   "t": "Superintendente de Turismo de Fernando de Noronha é exonerado após denúncia sobre festa privada",
+   "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/10/superintendente-de-turismo-de-fernando-de-noronha-e-exonerado-apos-denuncia-sobre-festa-privada.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:13:00-03:00"
+  },
+  {
+   "t": "Foragido da Justiça por uso de moeda falsa é preso na Via Dutra, em Resende",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/10/foragido-da-justica-por-uso-de-moeda-falsa-e-preso-na-via-dutra-em-resende.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:12:00-03:00"
+  },
+  {
+   "t": "Projeto de leilão de área do alojamento do Conservatório de Tatuí gera debate: 'Ficamos no escuro', diz moradora",
+   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/10/projeto-de-leilao-de-area-do-alojamento-do-conservatorio-de-tatui-gera-debate-ficamos-no-escuro-diz-moradora.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:12:00-03:00"
+  },
+  {
+   "t": "Palhaço não é só quem faz rir: grupo do interior de SP usa arte para provocar encontros e reflexões",
+   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/10/palhaco-nao-e-so-quem-faz-rir-grupo-do-interior-de-sp-usa-arte-para-provocar-encontros-e-reflexoes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:12:00-03:00"
+  },
+  {
+   "t": "Leilão de terreno de construtora falida com dívida de quase R$ 100 milhões tem lances a partir de R$ 27,8 milhões",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/10/leilao-de-terreno-de-construtora-falida-com-divida-de-quase-r-100-milhoes-tem-lances-a-partir-de-r-278-milhoes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:11:00-03:00"
+  },
+  {
    "t": "Casos de Covid-19 voltam a crescer no Sul de Minas; cidades reforçam vacinação",
    "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/10/casos-de-covid-19-voltam-a-crescer-no-sul-de-minas-cidades-reforcam-vacinacao.ghtml",
    "f": "g1",
@@ -812,6 +854,12 @@
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/10/pm-estreia-novos-veiculos-blindados-durante-operacao-impacto-na-zona-oeste-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-10T06:58:00-03:00"
+  },
+  {
+   "t": "Justiça de NY vai decidir se Luigi Mangione será julgado duas vezes",
+   "u": "https://www.cnnbrasil.com.br/internacional/justica-de-ny-vai-decidir-se-luigi-mangione-sera-julgado-duas-vezes/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T06:57:00-03:00"
   },
   {
    "t": "‘Behemoth! Uma Vida Composta em Peças’ e ‘One Piece: Aventura em Dobro’ estreiam nos cinemas da Paraíba",
@@ -908,54 +956,6 @@
    "u": "https://g1.globo.com/bemestar/podcast/noticia/2026/12/10/bem-estar-380-metodos-anticoncepcionais-principais-mitos-e-como-escolher-o-melhor-pra-voce.ghtml",
    "f": "g1",
    "dt": "2026-12-10T06:16:00-03:00"
-  },
-  {
-   "t": "Deputado eleito é preso em Salvador em operação contra lavagem de dinheiro",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/10/politico-alvo-de-operacao-contra-lavagem-de-dinheiro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T06:15:00-03:00"
-  },
-  {
-   "t": "Assista ao Bom Dia ES",
-   "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/assista-bdes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T06:03:00-03:00"
-  },
-  {
-   "t": "PM do Paraná regulamenta uso de redes sociais por policiais e prevê punições para quem descumprir determinações",
-   "u": "https://g1.globo.com/pr/parana/noticia/2026/12/10/pm-do-parana-regulamenta-uso-de-redes-sociais-por-policiais-e-preve-punicoes-para-quem-descumprir-determinacoes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T06:00:00-03:00"
-  },
-  {
-   "t": "Ex-prefeito de cidade de MG é condenado por trocar jornal oficial por outro que cobrava até 58 vezes mais",
-   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/10/ex-prefeito-de-cidade-de-mg-e-condenado-por-trocar-jornal-oficial-por-outro-que-cobrava-ate-58-vezes-mais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T06:00:00-03:00"
-  },
-  {
-   "t": "Após perder 65 kg, influenciador do AC pretende retirar excesso de pele e praticar novos esportes: 'Melhorar o que está bom'",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/10/apos-perder-65-kg-influenciador-do-ac-pretende-retirar-excesso-de-pele-e-praticar-novos-esportes-melhorar-o-que-esta-bom.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T06:00:00-03:00"
-  },
-  {
-   "t": "Homenagens a Arlindo, Wilson Moreira e Beto Sem Braço, Blitz no Morro da Urca, exposição Gordon Parks: o que fazer no Rio",
-   "u": "https://g1.globo.com/guia/guia-rj/noticia/2026/12/10/o-que-fazer-no-rio-10-a-16.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T06:00:00-03:00"
-  },
-  {
-   "t": "TJ rejeita denúncia contra ex-procurador-geral de Justiça Cláudio Lopes por prejuízo de R$ 3 milhões aos cofres públicos",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/tj-rejeita-denuncia-contra-ex-procurador-geral-de-justica-claudio-lopes-por-prejuizo-de-r-3-milhoes-aos-cofres-publicos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T06:00:00-03:00"
-  },
-  {
-   "t": "Escultura de Louro José feita para Ana Maria Braga tem 20 mil espelhos colados à mão e pesa 30 kg",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/10/escultura-de-louro-jose-feita-para-ana-maria-braga-tem-20-mil-espelhos-colados-a-mao-e-pesa-30-kg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T06:00:00-03:00"
   }
  ]
 }
