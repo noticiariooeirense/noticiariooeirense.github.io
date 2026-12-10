@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T21:13:00-03:00",
+ "atualizado": "2026-12-09T21:23:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -600,14 +600,14 @@
    ],
    [
     "2026-12-10",
-    24,
-    37,
-    "Sol e pancadas de chuva",
+    27,
+    38,
+    "Garoa",
     33
    ],
    [
     "2026-12-11",
-    26,
+    24,
     37,
     "Garoa",
     51
@@ -615,8 +615,8 @@
    [
     "2026-12-12",
     24,
-    37,
-    "Sol e pancadas de chuva",
+    38,
+    "Garoa",
     38
    ],
    [
@@ -720,6 +720,13 @@
  "voz_t": "05dbb89d37",
  "urgente": [
   {
+   "t": "Estado de São Paulo registra enchentes e alagamentos com chuvas fortes",
+   "s": "O estado de São Paulo registrou chuvas intensas nesta quarta-feira (9), atingindo principalmente a região central do estado, desde Piracicaba até a região...",
+   "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sao-paulo-registra-enchentes-e-alagamentos-com-chuvas-fortes-hoje",
+   "f": "Agência Brasil",
+   "dt": "2026-12-09T20:42:00-03:00"
+  },
+  {
    "t": "Microexplosão provoca queda de árvores, atinge veículos e causa transtornos no interior de SP",
    "s": "Microexplosão provoca queda de árvores, atinge veículos e causa transtornos em Araraquara Uma microexplosão atmosférica causou transtornos na tarde desta...",
    "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/09/microexplosao-provoca-queda-de-arvores-atinge-veiculos-e-causa-transtornos-no-interior-de-sp.ghtml",
@@ -767,16 +774,33 @@
    "u": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/queda-de-torre-de-energia-deixa-seis-mortos-em-minas-gerais/",
    "f": "CNN Brasil",
    "dt": "2026-12-09T16:17:00-03:00"
-  },
-  {
-   "t": "Tempestade no Paraguai desaloja 3 mil famílias e deixa pelo menos 11 mortos",
-   "s": "Temporal de mais de 100 km/h tirou a energia de 80% da população da região metropolitana da capital e 25% no resto do país;",
-   "u": "https://www.cnnbrasil.com.br/internacional/tempestade-no-paraguai-desaloja-familias-e-deixa-mortos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T16:16:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Prefeito, policial militar e bicheiro são mortos a tiros no RJ em menos de 24 horas",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/09/prefeito-policial-militar-e-bicheiro-sao-mortos-a-tiros-no-rj-em-menos-de-24-horas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T21:20:00-03:00"
+  },
+  {
+   "t": "Chuva provoca queda de árvores, alagamentos e deixa moradores sem energia no Sul de MG",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/09/chuva-provoca-queda-de-arvores-alagamentos-e-deixa-moradores-sem-energia-no-sul-de-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T21:13:00-03:00"
+  },
+  {
+   "t": "Indígenas e comunidades tradicionais protestam em frente ao Palácio do Governo, em Belém",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/09/indigenas-e-comunidades-tradicionais-protestam-em-frente-ao-palacio-do-governo-em-belem.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T21:13:00-03:00"
+  },
+  {
+   "t": "Vestido da vingança de Lady Di é arrematado por R$ 33 milhões em leilão e se torna o mais caro da história",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/09/vestido-da-vinganca-de-lady-di-e-arrematado-por-r-33-milhoes-em-leilao-e-se-torna-o-mais-caro-da-historia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T21:07:00-03:00"
+  },
   {
    "t": "CIA compartilha informações secretas sobre a China com gigantes de IA dos EUA",
    "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/09/cia-compartilha-informacoes-secretas-sobre-a-china-com-gigantes-de-ia-dos-eua.ghtml",
@@ -796,10 +820,46 @@
    "dt": "2026-12-09T21:00:00-03:00"
   },
   {
+   "t": "Futuro porta-voz da Casa Branca já chamou Trump de inapto e aliado de Putin",
+   "u": "https://www.cnnbrasil.com.br/internacional/futuro-porta-voz-da-casa-branca-ja-chamou-trump-de-inapto-e-aliado-de-putin/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T20:52:00-03:00"
+  },
+  {
+   "t": "Relator da PEC do ajuste fiscal reduz corte em emendas de 30% para 10%",
+   "u": "https://www.cnnbrasil.com.br/politica/relator-da-pec-do-ajuste-fiscal-reduz-corte-em-emendas-de-30-para-10/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T20:51:00-03:00"
+  },
+  {
+   "t": "Reforma tributária: Senado aprova CBS de 10,5% para 2027",
+   "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027",
+   "f": "Agência Brasil",
+   "dt": "2026-12-09T20:48:00-03:00"
+  },
+  {
+   "t": "TSE julgará recurso de Bolsonaro no caso da reunião com embaixadores",
+   "u": "https://www.cnnbrasil.com.br/politica/tse-julgara-recurso-de-bolsonaro-no-caso-da-reuniao-com-embaixadores/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T20:48:00-03:00"
+  },
+  {
    "t": "Confira atrações e horários dos festejos de Natal no Centro Histórico de Salvador; programação começa nesta quinta-feira",
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/09/festejos-de-natal-no-centro-historico-de-salvador.ghtml",
    "f": "g1",
    "dt": "2026-12-09T20:48:00-03:00"
+  },
+  {
+   "t": "Agora: Câmara e Senado analisam propostas de ajuste fiscal; entenda textos",
+   "u": "https://www.cnnbrasil.com.br/politica/agora-camara-e-senado-analisam-propostas-de-ajuste-fiscal-entenda-textos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T20:47:00-03:00"
+  },
+  {
+   "t": "Relatórios podem fundamentar pedido da PGR por investigação, diz professor",
+   "u": "https://www.cnnbrasil.com.br/politica/relatorios-podem-fundamentar-pedido-da-pgr-por-investigacao-diz-professor/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T20:47:00-03:00"
   },
   {
    "t": "Senado aprova proposta que fixa alíquota da CBS em 10,5% em 2027",
@@ -812,6 +872,12 @@
    "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/09/homens-arrombam-patio-de-veiculos-para-furtar-bicicletas-eletricas-e-sao-detidos-em-pirapora.ghtml",
    "f": "g1",
    "dt": "2026-12-09T20:44:00-03:00"
+  },
+  {
+   "t": "Estado de São Paulo registra enchentes e alagamentos com chuvas fortes",
+   "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sao-paulo-registra-enchentes-e-alagamentos-com-chuvas-fortes-hoje",
+   "f": "Agência Brasil",
+   "dt": "2026-12-09T20:42:00-03:00"
   },
   {
    "t": "Jacaré-açu gigante é segurado por ribeirinhos dentro de rio no Amazonas: 'Vamos comer ele agora'",
@@ -890,72 +956,6 @@
    "u": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
    "f": "g1",
    "dt": "2026-12-09T20:27:00-03:00"
-  },
-  {
-   "t": "Suspeitos de participar de invasão armada a hospital na Bolívia para tentar resgatar 'Pablo Escobar de Goiás' são presos",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/09/suspeitos-de-participar-de-invasao-armada-a-hospital-na-bolivia-para-tentar-resgatar-pablo-escobar-de-goias-sao-presos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T20:23:00-03:00"
-  },
-  {
-   "t": "Senado aprova projeto que regulamenta e tributa plataformas de streaming",
-   "u": "https://www.cnnbrasil.com.br/politica/senado-aprova-projeto-que-regulamenta-e-tributa-plataformas-de-streaming/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T20:20:00-03:00"
-  },
-  {
-   "t": "Porto Piauí diz que segue operando mesmo com embargo do ICMBio sobre minério de ferro",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/09/porto-embargo-icmbio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T20:20:00-03:00"
-  },
-  {
-   "t": "Empresários articulam criação de CDL em Rorainópolis para fortalecer comércio",
-   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/09/empresarios-articulam-criacao-de-cdl-em-rorainopolis-para-fortalecer-comercio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T20:19:00-03:00"
-  },
-  {
-   "t": "Senado aprova regulação do streaming com cota de conteúdo nacional e contribuição de até 3% das plataformas",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/09/senado-aprova-regulacao-do-streaming-com-cota-de-conteudo-nacional-e-contribuicao-de-ate-3percent-das-plataformas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T20:19:00-03:00"
-  },
-  {
-   "t": "Governo reconhece mais oito cidades do Pará afetadas por desastres",
-   "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-reconhece-mais-oito-cidades-do-para-afetadas-por-desastres",
-   "f": "Agência Brasil",
-   "dt": "2026-12-09T20:16:00-03:00"
-  },
-  {
-   "t": "Alagamento interdita trecho da SP-127 em Tatuí e provoca congestionamento",
-   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/09/alagamento-interdita-trecho-da-rodovia-sp-127-em-tatui-e-provoca-congestionamento.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T20:16:00-03:00"
-  },
-  {
-   "t": "Energia e mineração ganham novo instituto para discutir políticas públicas",
-   "u": "https://www.cnnbrasil.com.br/infra/energia-e-mineracao-ganham-novo-instituto-para-discutir-politicas-publicas/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T20:14:00-03:00"
-  },
-  {
-   "t": "Gilberto Gil recebe na USP o 14º título de doutor honoris causa da carreira",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/09/gilberto-gil-recebe-na-usp-o-14o-titulo-de-doutor-honoris-causa-da-carreira.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T20:14:00-03:00"
-  },
-  {
-   "t": "Obras do trem-bala SP-Rio podem iniciar em três anos, diz ministro à CNN",
-   "u": "https://www.cnnbrasil.com.br/infra/obras-do-trem-bala-sp-rio-podem-iniciar-em-tres-anos-diz-ministro-a-cnn/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T20:11:00-03:00"
-  },
-  {
-   "t": "Estudante conquista maior nota do PI no ITA após estudar até 10 horas por dia; vídeo mostra reação",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/09/estudante-aprovado-no-ita-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T20:10:00-03:00"
   }
  ]
 }
