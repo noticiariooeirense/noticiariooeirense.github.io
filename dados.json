@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T00:05:00-03:00",
+ "atualizado": "2026-12-10T00:15:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,6 +778,24 @@
  ],
  "nacional": [
   {
+   "t": "Ladrões acabam com iluminação de Natal feita por moradores no interior de SP: 'Não tem condição de montar mais'",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/10/ladroes-acabam-com-iluminacao-de-natal-feita-por-moradores-no-interior-de-sp-nao-tem-condicao-de-montar-mais.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T00:05:00-03:00"
+  },
+  {
+   "t": "Natal em Natal leva luzes a 28 pontos da capital e movimenta o comércio local",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/especial-publicitario/prefeitura-de-natal/noticia/2026/12/10/natal-em-natal-leva-luzes-a-28-pontos-da-capital-e-movimenta-o-comercio-local.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T00:04:00-03:00"
+  },
+  {
+   "t": "Programa Benedito Lacerda levará música a mais de 10 mil estudantes em Macaé",
+   "u": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/prefeitura-de-macae/capital-de-energia-e-do-orgulho-de-ser-macaense/noticia/2026/12/10/programa-benedito-lacerda-levara-musica-a-mais-de-10-mil-estudantes-em-macae.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T00:03:00-03:00"
+  },
+  {
    "t": "Bolsa Família 2026: pagamentos de dezembro são realizados nesta quinta",
    "u": "https://g1.globo.com/economia/noticia/2026/12/10/bolsa-familia-2026-pagamentos-de-dezembro-sao-realizados-nesta-quinta.ghtml",
    "f": "g1",
@@ -880,10 +898,22 @@
    "dt": "2026-12-09T23:41:00-03:00"
   },
   {
+   "t": "Câmara aprova projeto que taxa big techs e aumenta imposto sobre bancos",
+   "u": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T23:34:00-03:00"
+  },
+  {
    "t": "Saiba como votou cada deputado no projeto do ajuste que taxa big techs",
    "u": "https://www.cnnbrasil.com.br/politica/saiba-como-votou-cada-deputado-no-projeto-do-ajuste-que-taxa-big-techs/",
    "f": "CNN Brasil",
    "dt": "2026-12-09T23:29:00-03:00"
+  },
+  {
+   "t": "Câmara aprova projeto de pacote fiscal do governo",
+   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-de-pacote-fiscal-do-governo",
+   "f": "Agência Brasil",
+   "dt": "2026-12-09T23:26:00-03:00"
   },
   {
    "t": "CNN Talks debate como enfrentar o crime organizado após a PEC da Segurança",
@@ -926,36 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/educacao/fuvest-anuncia-mudancas-para-a-segunda-fase-do-vestibular-de-2028/",
    "f": "CNN Brasil",
    "dt": "2026-12-09T22:51:00-03:00"
-  },
-  {
-   "t": "Manu Bahtidão chega a Manaus para gravar DVD e pede dicas de barzinhos para fazer esquenta",
-   "u": "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/12/09/manu-bahtidao-chega-a-manaus-para-gravar-dvd-e-pede-dicas-de-barzinhos-para-fazer-esquenta.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T22:49:00-03:00"
-  },
-  {
-   "t": "Câmara de Campinas aprova em definitivo orçamento para 2027; veja valores previstos por pastas",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/09/camara-de-campinas-aprova-em-definitivo-orcamento-para-2027-veja-valores-previstos-por-pastas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T22:41:00-03:00"
-  },
-  {
-   "t": "Quanta água e energia o ChatGPT gasta? OpenAI divulga dados sobre impacto ambiental de sua IA",
-   "u": "https://g1.globo.com/tecnologia/noticia/2026/12/09/openai-chatgpt-consumo-agua-energia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T22:38:00-03:00"
-  },
-  {
-   "t": "Santa Catarina confirma 682 casos e 63 óbitos de meningite durante 2026",
-   "u": "https://www.cnnbrasil.com.br/saude/santa-catarina-confirma-682-casos-e-63-obitos-de-meningite-durante-2026/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T22:32:00-03:00"
-  },
-  {
-   "t": "PEC do ajuste: relator poupa fundo partidário e prevê doação PJ a campanhas",
-   "u": "https://www.cnnbrasil.com.br/politica/pec-do-ajuste-relator-poupa-fundo-partidario-e-preve-doacao-pj-a-campanhas/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T22:31:00-03:00"
   }
  ]
 }
