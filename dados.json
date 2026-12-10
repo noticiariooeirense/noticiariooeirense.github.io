@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T19:33:00-03:00",
+ "atualizado": "2026-12-10T19:43:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,36 @@
  ],
  "nacional": [
   {
+   "t": "Mais de 60 trabalhadores são resgatados em condições análogas à escravidão em usina de Goiás",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/10/mais-de-60-trabalhadores-sao-resgatados-em-condicoes-analogas-a-escravidao-em-usina-de-goias.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T19:34:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: NE2 de quinta-feira, 10 de dezembro de 2026",
+   "u": "https://g1.globo.com/pe/pernambuco/videos-ne2/playlist/videos-ne2-de-quinta-feira-10-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T19:32:00-03:00"
+  },
+  {
+   "t": "Equipe de Carlinhos Brown desiste de processo para anular marca de Mano Brown",
+   "u": "https://g1.globo.com/pop-arte/noticia/2026/12/10/equipe-de-carlinhos-brown-desiste-de-processo-para-anular-marca-de-mano-brown.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T19:32:00-03:00"
+  },
+  {
+   "t": "Cidade brasileira inspirada na Holanda vence prêmio da ONU e entra para lista das melhores vilas turísticas do mundo",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/cidade-brasileira-inspirada-na-holanda-vence-premio-da-onu-e-entra-para-lista-das-melhores-vilas-turisticas-do-mundo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T19:29:00-03:00"
+  },
+  {
+   "t": "Acusado de matar esposa espancada e comprar cerveja após crime é condenado a 37 anos de prisão",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/acusado-matar-esposa-espancada-comprar-cerveja-crime-condenado.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T19:27:00-03:00"
+  },
+  {
    "t": "Presidente do TCE-SP promete ampliar uso de IA, reforçar fiscalização e alerta prefeitos para ano pré-eleitoral",
    "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/presidente-do-tce-sp-promete-ampliar-uso-de-ia-reforcar-fiscalizacao-e-alerta-prefeitos-para-ano-pre-eleitoral.ghtml",
    "f": "g1",
@@ -898,6 +928,12 @@
    "dt": "2026-12-10T19:08:00-03:00"
   },
   {
+   "t": "Encontro da RNCP faz balanço dos avanços da comunicação pública",
+   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/ii-encontro-da-rncp-faz-balanco-dos-avancos-da-comunicacao-publica",
+   "f": "Agência Brasil",
+   "dt": "2026-12-10T19:06:00-03:00"
+  },
+  {
    "t": "Bayer Leverkusen goleia Besiktas e segue na caça ao líder da Europa League",
    "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/bayer-leverkusen-goleia-besiktas-e-segue-na-caca-ao-lider-da-europa-league/",
    "f": "CNN Brasil",
@@ -916,46 +952,10 @@
    "dt": "2026-12-10T19:04:00-03:00"
   },
   {
-   "t": "Trânsito na Zona Sul de Aracaju ganha novos semáforos e passa por mudanças a partir desta sexta-feira",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/10/transito-na-zona-sul-de-aracaju-ganha-novos-semaforos-e-passa-por-mudancas-a-partir-desta-sexta-feira.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T19:01:00-03:00"
-  },
-  {
-   "t": "Siga o EPTV 2 Ribeirão e Franca",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T19:00:00-03:00"
-  },
-  {
-   "t": "Temporal e ventos derrubam árvores e provocam estragos em Palmas",
-   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/10/temporal-e-ventos-derrubam-arvores-e-provocam-estragos-em-palmas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T18:59:00-03:00"
-  },
-  {
-   "t": "Senai abre inscrições para curso de inteligência artificial de graça em Goiânia; saiba como participar",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/10/senai-abre-inscricoes-para-curso-de-inteligencia-artificial-de-graca-em-goiania-saiba-como-participar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T18:57:00-03:00"
-  },
-  {
-   "t": "Covid-19: Doses chegam ao Norte de MG para atualização de esquemas vacinais; veja quem deve tomar",
-   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/10/covid-19-doses-chegam-ao-norte-de-mg-para-atualizacao-de-esquemas-vacinais-veja-quem-deve-tomar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T18:56:00-03:00"
-  },
-  {
-   "t": "Nunes Marques elogia Lula e defende diálogo em discurso na diplomação",
-   "u": "https://www.cnnbrasil.com.br/politica/nunes-marques-elogia-lula-e-defende-dialogo-em-discurso-na-diplomacao/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T18:55:00-03:00"
-  },
-  {
-   "t": "Piauí registrou 514 incêndios em estabelecimentos comerciais desde 2021; Teresina concentra 80% dos casos",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/10/piaui-incendios-estabelecimentos-comerciais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T18:55:00-03:00"
+   "t": "Lula e Alckmin são diplomados para novo mandato presidencial",
+   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-e-alckmin-sao-diplomados-para-novo-mandato-presidencial",
+   "f": "Agência Brasil",
+   "dt": "2026-12-10T19:03:00-03:00"
   }
  ]
 }
