@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T08:00:00-03:00",
+ "atualizado": "2026-12-10T08:01:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -874,6 +874,12 @@
    "dt": "2026-12-10T07:39:00-03:00"
   },
   {
+   "t": "O que abre em Londrina nesta quinta-feira (10), aniversário da cidade",
+   "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/10/o-que-abre-em-londrina-aniversario.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:38:00-03:00"
+  },
+  {
    "t": "Por que Irã decretou paralisação nacional de serviços públicos",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/10/por-que-ira-decretou-paralisacao-nacional-de-servicos-publicos.ghtml",
    "f": "g1",
@@ -890,6 +896,12 @@
    "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/10/camara-legislativa-aprova-orcamento-de-r-801-bilhoes-para-2027.ghtml",
    "f": "g1",
    "dt": "2026-12-10T07:37:00-03:00"
+  },
+  {
+   "t": "Assista ao Bom Dia Cidade Campinas",
+   "u": "https://g1.globo.com/sp/campinas-regiao/ao-vivo/assista-ao-bom-dia-cidade-campinas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:36:00-03:00"
   },
   {
    "t": "Chuva interdita túnel, estraga ponte e alaga dezenas de casas em cidades do Vale e região",
@@ -944,18 +956,6 @@
    "u": "https://g1.globo.com/politica/noticia/2026/12/10/pf-faz-operacao-contra-suspeita-de-corrupcao-e-lavagem-de-dinheiro.ghtml",
    "f": "g1",
    "dt": "2026-12-10T07:29:00-03:00"
-  },
-  {
-   "t": "Campanha Papai Noel dos Correios em Sergipe: prazo para adotar cartinha acaba nesta sexta-feira",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/10/campanha-papai-noel-dos-correios-em-sergipe-prazo-para-adotar-cartinha-acaba-nesta-sexta-feira.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:28:00-03:00"
-  },
-  {
-   "t": "Gestão Tarcísio escolhe consórcio do Banco do Brasil para tomar empréstimo de R$ 3,4 bi e construir o novo Centro Administrativo",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/10/gestao-tarcisio-escolhe-consorcio-do-banco-do-brasil-para-tomar-emprestimo-de-r-34-bi-e-construir-o-novo-centro-administrativo-em-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:27:00-03:00"
   }
  ]
 }
