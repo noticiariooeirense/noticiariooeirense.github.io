@@ -720,6 +720,13 @@
  "voz_t": "05dbb89d37",
  "urgente": [
   {
+   "t": "Explosão mata cientistas em centro nuclear russo, diz Reuters",
+   "s": "Caso aconteceu no Centro Nuclear Federal Russo, em Sarov, a cerca de 400 quilômetros a sudeste de Moscou",
+   "u": "https://www.cnnbrasil.com.br/internacional/explosao-mata-cientistas-em-centro-nuclear-russo-diz-reuters/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T08:41:00-03:00"
+  },
+  {
    "t": "Temporal com microexplosão arrasta carro, derruba muro e provoca alagamentos em Botucatu",
    "s": "Temporais causam alagamentos, quedas de árvores e resgate de idoso no Centro-Oeste Em Botucatu (SP), as fortes chuvas de quarta-feira (9) provocaram a queda de...",
    "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/10/temporal-com-microexplosao-arrasta-carro-derruba-muro-e-provoca-alagamentos-em-botucatu.ghtml",
@@ -767,13 +774,6 @@
    "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/sao-paulo-registra-enchentes-e-alagamentos-com-chuvas-fortes-hoje",
    "f": "Agência Brasil",
    "dt": "2026-12-09T20:42:00-03:00"
-  },
-  {
-   "t": "Microexplosão provoca queda de árvores, atinge veículos e causa transtornos no interior de SP",
-   "s": "Microexplosão provoca queda de árvores, atinge veículos e causa transtornos em Araraquara Uma microexplosão atmosférica causou transtornos na tarde desta...",
-   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/09/microexplosao-provoca-queda-de-arvores-atinge-veiculos-e-causa-transtornos-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T19:37:00-03:00"
   }
  ],
  "nacional": [
@@ -800,6 +800,12 @@
    "u": "https://g1.globo.com/mundo/noticia/2026/12/10/o-que-a-direita-radical-pode-fazer-com-seu-novo-poder-na-alemanha-e-ate-onde-pode-chegar.ghtml",
    "f": "g1",
    "dt": "2026-12-10T08:45:00-03:00"
+  },
+  {
+   "t": "Explosão mata cientistas em centro nuclear russo, diz Reuters",
+   "u": "https://www.cnnbrasil.com.br/internacional/explosao-mata-cientistas-em-centro-nuclear-russo-diz-reuters/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T08:41:00-03:00"
   },
   {
    "t": "Homem que se passou por piloto para fazer voos de graça é condenado a seis meses de prisão nos EUA",
@@ -948,12 +954,6 @@
   {
    "t": "VÍDEO: Motorista pula de caminhão em movimento após cabine se desprender e tombar para frente no RS",
    "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/10/cabine-caminhao-desprende-motorista-pula-veiculo-erechim.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T08:08:00-03:00"
-  },
-  {
-   "t": "Tripulantes são rendidos e torturados por piratas durante ataque a barco pesqueiro em rio do AM",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/10/tripulantes-sao-rendidos-e-torturados-por-piratas-durante-ataque-a-barco-pesqueiro-em-rio-do-am.ghtml",
    "f": "g1",
    "dt": "2026-12-10T08:08:00-03:00"
   }
