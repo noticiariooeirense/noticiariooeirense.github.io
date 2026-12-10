@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T17:15:00-03:00",
+ "atualizado": "2026-12-10T17:16:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -928,6 +928,12 @@
    "dt": "2026-12-10T16:59:00-03:00"
   },
   {
+   "t": "Brasil tem “tempestade perfeita” com consequências nos negócios, diz Roscoe",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/brasil-tem-tempestade-perfeita-com-consequencias-nos-negocios-diz-roscoe/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T16:57:00-03:00"
+  },
+  {
    "t": "Aeronaves e navio da Marinha fazem buscas por barco de pesca desaparecido há mais de um dia no litoral do RS",
    "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/10/marinha-buscas-barco-de-pesca-desaparecido-litoral-rs.ghtml",
    "f": "g1",
@@ -950,12 +956,6 @@
    "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/10/mp-pede-juri-popular-para-empresario-acusado-de-incendiar-apartamento-da-ex-na-ponta-verde.ghtml",
    "f": "g1",
    "dt": "2026-12-10T16:54:00-03:00"
-  },
-  {
-   "t": "Idoso é preso por suspeita de homofobia e injúria contra bancário em Juiz de Fora",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/10/idoso-e-preso-por-suspeita-de-homofobia-e-injuria-contra-bancario-em-juiz-de-fora.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T16:52:00-03:00"
   }
  ]
 }
