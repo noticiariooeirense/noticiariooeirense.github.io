@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T04:58:00-03:00",
+ "atualizado": "2026-12-10T05:08:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,6 +778,60 @@
  ],
  "nacional": [
   {
+   "t": "Piauí tem maior proporção de operações policiais entre nove estados, aponta levantamento",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/10/piaui-operacoes-policiais-levantamento.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T05:02:00-03:00"
+  },
+  {
+   "t": "Com Padre Fábio de Melo e Rosa de Saron, evento católico na Canção Nova espera reunir mais de 75 mil fiéis; veja a programação",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/10/com-padre-fabio-de-melo-e-rosa-de-saron-evento-catolico-na-cancao-nova-espera-reunir-mais-de-75-mil-fieis-veja-a-programacao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T05:00:00-03:00"
+  },
+  {
+   "t": "Cidade menos populosa do Brasil, Serra da Saudade ganha 23 moradores e não registra divórcios",
+   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/10/cidade-menos-populosa-do-brasil-serra-da-saudade-ganha-23-moradores-e-nao-registra-divorcios.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T05:00:00-03:00"
+  },
+  {
+   "t": "VÍDEO: Visitante inesperado, jacaré de 1,6 m é encontrado em piscina de sítio em MG",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/10/video-visitante-inesperado-jacare-de-16-m-e-encontrado-em-piscina-de-sitio-em-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T05:00:00-03:00"
+  },
+  {
+   "t": "VÍDEO: Noivo chega de bicicleta ao casamento e mantém tradição familiar com mais de 30 anos em MG",
+   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/10/video-noivo-chega-de-bicicleta-ao-casamento-e-mantem-tradicao-familiar-com-mais-de-30-anos-em-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T05:00:00-03:00"
+  },
+  {
+   "t": "VÍDEO: homem é preso após dirigir embriagado, causar acidente e fazer ofensas racistas no interior de SP",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/video-homem-e-preso-apos-dirigir-embriagado-causar-acidente-e-fazer-ofensas-racistas-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T05:00:00-03:00"
+  },
+  {
+   "t": "Cóccix, apêndice e músculos das orelhas: ciência revela funções de partes do corpo antes consideradas inúteis",
+   "u": "https://g1.globo.com/saude/noticia/2026/12/10/coccix-apendice-e-musculos-das-orelhas-ciencia-revela-funcoes-de-partes-do-corpo-antes-consideradas-inuteis.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T05:00:00-03:00"
+  },
+  {
+   "t": "Número de vítimas atendidas em acidentes com motos mais que triplica no Rio, apontam bombeiros",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/numero-de-vitimas-atendidas-em-acidentes-no-rio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T05:00:00-03:00"
+  },
+  {
+   "t": "Três em cada quatro bebês do Amapá nascem em Macapá e Santana, aponta IBGE",
+   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/10/tres-em-cada-quatro-bebes-do-amapa-nascem-em-macapa-e-santana-aponta-ibge.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T05:00:00-03:00"
+  },
+  {
    "t": "Homem morto com barra de ferro em academia no Paraná contou a amigo que suspeito havia descoberto traição de esposa; ÁUDIO",
    "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/10/homem-morto-com-barra-de-ferro-em-academia-no-parana.ghtml",
    "f": "g1",
@@ -902,60 +956,6 @@
    "u": "https://g1.globo.com/pr/parana/noticia/2026/12/10/dos-324-km-de-rotas-para-bicicletas-em-curitiba-apenas-11percent-sao-ciclovias-cidade-construiu-menos-de-1-km-por-ano-nos-ultimos-7-anos.ghtml",
    "f": "g1",
    "dt": "2026-12-10T04:00:00-03:00"
-  },
-  {
-   "t": "UE fecha acordo para agilizar a movimentação de tropas pelo bloco",
-   "u": "https://www.cnnbrasil.com.br/internacional/ue-fecha-acordo-para-agilizar-a-movimentacao-de-tropas-pelo-bloco/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T03:51:00-03:00"
-  },
-  {
-   "t": "Congresso deve concluir hoje votação da segunda etapa do ajuste fiscal",
-   "u": "https://www.cnnbrasil.com.br/politica/congresso-deve-concluir-hoje-votacao-da-segunda-etapa-do-ajuste-fiscal/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T03:50:00-03:00"
-  },
-  {
-   "t": "Desdobramentos do caso Master são imprevisíveis, diz advogada",
-   "u": "https://www.cnnbrasil.com.br/politica/desdobramentos-do-caso-master-sao-imprevisiveis-diz-advogada/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T03:45:00-03:00"
-  },
-  {
-   "t": "Novos relatórios da PF sobre ministros do STF devem ser encaminhados à PGR",
-   "u": "https://www.cnnbrasil.com.br/politica/novos-relatorios-da-pf-sobre-ministros-do-stf-devem-ser-encaminhados-a-pgr/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T03:45:00-03:00"
-  },
-  {
-   "t": "EUA prometem ajuda para localizar autores de ataque contra De la Espriella",
-   "u": "https://www.cnnbrasil.com.br/internacional/eua-prometem-ajuda-para-localizar-autores-de-ataque-contra-de-la-espriella/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T03:37:00-03:00"
-  },
-  {
-   "t": "Voepass: seguro indeniza 267 pessoas, mas famílias preparam ação coletiva",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/voepass-seguro-indeniza-267-pessoas-mas-familias-preparam-acao-coletiva/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T03:37:00-03:00"
-  },
-  {
-   "t": "Queimadas: FAB já lançou um milhão de litros de água em incêndios",
-   "u": "https://www.cnnbrasil.com.br/nacional/norte/pa/queimadas-fab-ja-lancou-1-milhao-de-litros-de-agua-em-combate-a-incendios/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T03:33:00-03:00"
-  },
-  {
-   "t": "São Paulo volta a entrar em alerta de perigo para chuva nesta quinta (10)",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/sao-paulo-volta-a-entrar-em-alerta-de-perigo-para-chuva-nesta-quinta-10/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T03:33:00-03:00"
-  },
-  {
-   "t": "Lula e Alckmin são diplomados nesta quinta (10) em cerimônia no TSE",
-   "u": "https://www.cnnbrasil.com.br/politica/lula-e-alckmin-sao-diplomados-nesta-quinta-10-em-cerimonia-no-tse/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T03:30:00-03:00"
   }
  ]
 }
