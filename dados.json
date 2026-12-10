@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T13:32:00-03:00",
+ "atualizado": "2026-12-10T13:42:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,30 @@
  ],
  "nacional": [
   {
+   "t": "Rogério Flausino, do Jota Quest, é entrevistado no g1 Ouviu ao vivo desta quinta-feira (10)",
+   "u": "https://g1.globo.com/pop-arte/musica/ao-vivo/rogerio-flausino-do-jota-quest-e-entrevistado-no-g1-ouviu-ao-vivo-desta-quinta-feira-10.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T13:34:00-03:00"
+  },
+  {
+   "t": "Volta Redonda amplia serviço gratuito de microchipagem de cães e gatos em quatro bairros",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/10/volta-redonda-amplia-servico-gratuito-de-microchipagem-de-caes-e-gatos-em-quatro-bairros.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T13:31:00-03:00"
+  },
+  {
+   "t": "Quatro antas são levadas para Guapimirim para voltar a viver na natureza após mais de 100 anos",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/quatro-antas-sao-levadas-para-guapimirim-para-voltar-a-viver-na-natureza-apos-mais-de-100-anos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T13:31:00-03:00"
+  },
+  {
+   "t": "AO VIVO: Assista ao JAC1 com Murilo Lima",
+   "u": "https://g1.globo.com/ac/acre/ao-vivo/ao-vivo-assista-ao-jac1-com-murilo-lima.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T13:31:00-03:00"
+  },
+  {
    "t": "Homem é preso suspeito de tentar roubar caminhão em Itatiba; comparsa fugiu",
    "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/homem-e-preso-suspeito-de-tentar-roubar-caminhao-em-itatiba.ghtml",
    "f": "g1",
@@ -932,30 +956,6 @@
    "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-gazeta-meio-dia-edicao-regional.ghtml",
    "f": "g1",
    "dt": "2026-12-10T13:01:00-03:00"
-  },
-  {
-   "t": "Espanha vence Senegal nos pênaltis e vai à final da Copa do Mundo Sub-17",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-mundo/espanha-vence-senegal-nos-penaltis-e-vai-a-final-da-copa-do-mundo-sub-17/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T13:00:00-03:00"
-  },
-  {
-   "t": "China exibe poderio militar à medida que rivalidade com EUA se intensifica",
-   "u": "https://www.cnnbrasil.com.br/internacional/china-exibe-poderio-militar-a-medida-que-rivalidade-com-eua-se-intensifica/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T13:00:00-03:00"
-  },
-  {
-   "t": "VÍDEO: homem embriagado e sem habilitação atravessa parede com carro e é preso no DF",
-   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/10/video-homem-embriagado-e-sem-habilitacao-atravessa-parede-com-carro-e-e-preso-no-df.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T12:59:00-03:00"
-  },
-  {
-   "t": "Policial relata que acusado de matar Jeff Machado apresentou carta acusando miliciano de crime",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/depoimentos-juri-produtor-morte-jeff-machado.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T12:59:00-03:00"
   }
  ]
 }
