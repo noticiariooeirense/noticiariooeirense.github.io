@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T21:02:00-03:00",
+ "atualizado": "2026-12-09T21:13:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,6 +778,12 @@
  ],
  "nacional": [
   {
+   "t": "CIA compartilha informações secretas sobre a China com gigantes de IA dos EUA",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/09/cia-compartilha-informacoes-secretas-sobre-a-china-com-gigantes-de-ia-dos-eua.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T21:04:00-03:00"
+  },
+  {
    "t": "Roraima tem maior perda de superfície de água do Brasil em 2026, aponta MapBiomas",
    "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/09/roraima-tem-maior-perda-de-superficie-de-agua-do-brasil-em-2026-aponta-mapbiomas.ghtml",
    "f": "g1",
@@ -950,12 +956,6 @@
    "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/09/estudante-aprovado-no-ita-video.ghtml",
    "f": "g1",
    "dt": "2026-12-09T20:10:00-03:00"
-  },
-  {
-   "t": "Piauí tem segundo maior avanço na alfabetização infantil entre estados avaliados pelo Unicef",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/09/piaui-selo-unicef.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T20:09:00-03:00"
   }
  ]
 }
