@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T01:16:00-03:00",
+ "atualizado": "2026-12-10T01:26:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,6 +778,24 @@
  ],
  "nacional": [
   {
+   "t": "A fase 2 do ajuste fiscal de Lula - O Assunto #1863",
+   "u": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/10/a-fase-2-do-ajuste-fiscal-de-lula-o-assunto-1863.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T01:20:00-03:00"
+  },
+  {
+   "t": "Previsão do tempo hoje para Caxias do Sul (RS): sol fechando ainda de manhã, com chuva que se estende pela tarde; à noite, tempo seco",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/10/previsao-do-tempo-hoje-para-caxias-do-sul-rs-sol-fechando-ainda-de-manha-com-chuva-que-se-estende-pela-tarde-a-noite-tempo-seco.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T01:14:00-03:00"
+  },
+  {
+   "t": "Previsão do tempo hoje para Londrina (PR): tempo nublado com chuva forte durante o dia; à noite, chuva diminui de intensidade, mas não para",
+   "u": "https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2026/12/10/previsao-do-tempo-hoje-para-londrina-pr-tempo-nublado-com-chuva-forte-durante-o-dia-a-noite-chuva-diminui-de-intensidade-mas-nao-para.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T01:13:00-03:00"
+  },
+  {
    "t": "Previsão do tempo hoje para Osasco (SP): céu nublado com possibilidade de garoa de manhã; à tarde o sol aparece, pancadas de chuva à tarde e à noite",
    "u": "https://g1.globo.com/sp/sao-paulo/previsao-do-tempo/noticia/2026/12/10/previsao-do-tempo-hoje-para-osasco-sp-ceu-nublado-com-possibilidade-de-garoa-de-manha-a-tarde-o-sol-aparece-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
    "f": "g1",
@@ -938,24 +956,6 @@
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/10/familia-morreu-apos-acidente-na-bahia.ghtml",
    "f": "g1",
    "dt": "2026-12-10T00:00:00-03:00"
-  },
-  {
-   "t": "Entenda o projeto do ajuste fiscal e o impacto das medidas na arrecadação",
-   "u": "https://www.cnnbrasil.com.br/economia/entenda-o-projeto-do-ajuste-fiscal-e-o-impacto-das-medidas-na-arrecadacao/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T23:42:00-03:00"
-  },
-  {
-   "t": "Câmara rejeita legalização de cigarros eletrônicos após resistência de partidos",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/09/camara-rejeita-legalizacao-de-cigarros-eletronicos-apos-resistencia-de-partidos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T23:41:00-03:00"
-  },
-  {
-   "t": "Câmara aprova projeto que taxa big techs e aumenta imposto sobre bancos",
-   "u": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T23:34:00-03:00"
   }
  ]
 }
