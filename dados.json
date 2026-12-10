@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T23:35:00-03:00",
+ "atualizado": "2026-12-09T23:45:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,6 +778,12 @@
  ],
  "nacional": [
   {
+   "t": "Câmara rejeita legalização de cigarros eletrônicos após resistência de partidos",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/09/camara-rejeita-legalizacao-de-cigarros-eletronicos-apos-resistencia-de-partidos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T23:41:00-03:00"
+  },
+  {
    "t": "Escala 5×2 começa em uma semana; veja impactos na economia e nas empresas",
    "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/escala-5x2-comeca-em-uma-semana-veja-impactos-na-economia-e-nas-empresas/",
    "f": "CNN Brasil",
@@ -950,12 +956,6 @@
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/09/taxista-e-morto-a-tiros-dentro-do-proprio-carro-na-br-010-em-mae-do-rio-no-pa.ghtml",
    "f": "g1",
    "dt": "2026-12-09T21:37:00-03:00"
-  },
-  {
-   "t": "Decisão do Copom era esperada, mas inflação de serviços preocupa, diz Inter",
-   "u": "https://www.cnnbrasil.com.br/economia/decisao-do-copom-era-esperada-mas-inflacao-preocupa-diz-rafaela-vitoria/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T21:36:00-03:00"
   }
  ]
 }
