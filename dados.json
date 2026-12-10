@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T11:14:00-03:00",
+ "atualizado": "2026-12-10T11:24:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -15,6 +15,21 @@
    "id": 70,
    "p": "n/70-estudante-de-jardinopolis-conquista-o-segundo-lugar-no-xadrez.html",
    "pi": "n/70.jpg"
+  },
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-10",
+   "h": "10h59",
+   "t": "Cinco jovens estrelas do xadrez que podem destronar Magnus Carlsen",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "DAZN",
+   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONDBBNVZRX1Nmeld4ellqc1FtNFlILUJLdXMwaVlGVng4SXNZWlZIelJDZGlvRUNLX0p5eVNDNXk3YUg4cW5raFF4SENELVhJU09Ia19UQnE2TGMwLVJ6WDJVZnN3Q2pKQldpQVNseGZ0WnItOWVfWHJBNk90ak81ajJZeVZqUXV3b2JRZl9oWkNvX0QwTnVTS2tPZExXOFpueHFjREVYX3NaeTJVQkpTYW81MXVJWGN0MDdhZzg0YkV1a214LXlKQw?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 71,
+   "p": "n/71-cinco-jovens-estrelas-do-xadrez-que-podem-destronar-magnus-carlsen.html",
+   "pi": "n/71.jpg"
   },
   {
    "c": "Cidade",
@@ -129,21 +144,6 @@
    "id": 62,
    "p": "n/62-premiacao-do-leao-amigo-destaca-solidariedade-em-oeiras.html",
    "pi": "n/62.jpg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-09",
-   "h": "13h43",
-   "t": "Peças que contam o passado: pesquisa da Uesb relaciona xadrez e ensino de História",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "UESB",
-   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVmNrMXJWVlRndlZ3eUFfamZ1WUxhemFzNm1UT2RnbmE4elV1ZUJHLW94RUdWYmw2cGR1SFNlaWVwQ21GNjdpbGZhVlBnUGwyMk1XMXNaWk5sMDJESGxzLU05eGVfcEJxZnJCLWkzcmR5YW9VajU4QlZqTG5LS2o0Y21QMEtGT2l4UlAyMXVGeF80TGpGLURaZEFOTTJEMjV3dUR3Q1dlZldsLW5mSVRNUA?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 61,
-   "p": "n/61-pecas-que-contam-o-passado-pesquisa-da-uesb-relaciona-xadrez-e-ensino.html",
-   "pi": "n/61.jpg"
   },
   {
    "c": "Educação",
@@ -716,8 +716,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612101114",
- "voz_t": "819371f1cc",
+ "voz": "202612101124",
+ "voz_t": "f06b724917",
  "urgente": [
   {
    "t": "Enchentes em Capivari: rio recua para 2,82 metros e parte dos moradores inicia limpeza das casas",
@@ -725,6 +725,13 @@
    "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/10/enchentes-em-capivari-rio-recua-para-282-metros-e-parte-dos-moradores-inicia-limpeza-das-casas.ghtml",
    "f": "g1",
    "dt": "2026-12-10T10:58:00-03:00"
+  },
+  {
+   "t": "Criador do Claude, Dario Amodei é eleito Pessoa do Ano da revista Time",
+   "s": "Executivo é cofundador e CEO da Anthropic, que recentemente estreou na bolsa de valores com valor recorde",
+   "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/criador-do-claude-dario-amodei-e-eleito-pessoa-do-ano-da-revista-time/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T10:48:00-03:00"
   },
   {
    "t": "Explosão em usina nuclear russa matou cientistas de projeto militar experimental, diz agência",
@@ -767,16 +774,63 @@
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/10/incendio-de-grandes-proporcoes-atinge-reserva-ecologica-em-salvaterra-no-marajo.ghtml",
    "f": "g1",
    "dt": "2026-12-10T09:28:00-03:00"
-  },
-  {
-   "t": "Três pessoas morrem em Gaza após prédio desabar durante tempestade",
-   "s": "Outras dezenas de milhares de tendas que abrigavam pessoas deslocadas foram inundadas; ao menos 13 morreram em decorrência das chuvas",
-   "u": "https://www.cnnbrasil.com.br/internacional/tres-pessoas-morrem-apos-predio-desabar-durante-tempestade-em-gaza/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T08:52:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Assista ao Bahia Meio Dia",
+   "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:21:00-03:00"
+  },
+  {
+   "t": "Adolescente baleado na boca inventou ataque de dupla em moto para proteger amigo que atirou sem querer, diz polícia",
+   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/10/adolescente-baleado-na-boca.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:20:00-03:00"
+  },
+  {
+   "t": "\"Saímos sem nada\", diz hóspede de hotel evacuado durante incêndio em Teresina; chamas atingiram lojas vizinhas",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/10/hospede-hotel-evacuado-incendio-teresina.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:19:00-03:00"
+  },
+  {
+   "t": "Polícia prende dupla suspeita de integrar facção criminosa e cumpre mais de 160 mandados na última fase de operação no PA",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/10/policia-prende-dupla-suspeita-de-integrar-faccao-criminosa-e-cumpre-mais-de-160-mandados-na-ultima-fase-de-operacao-no-pa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:16:00-03:00"
+  },
+  {
+   "t": "Bebê nasce no corredor de hospital em Santa Cruz do Capibaribe; VÍDEO",
+   "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/10/bebe-nasce-no-corredor-de-hospital-em-santa-cruz-do-capibaribe-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:15:00-03:00"
+  },
+  {
+   "t": "Mogi das Cruzes registra quase 40 mm de chuva e tem pontos de alagamento nesta quarta-feira",
+   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/10/mogi-das-cruzes-registra-quase-40-mm-de-chuva-e-tem-pontos-de-alagamento-nesta-quarta-feira.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:14:00-03:00"
+  },
+  {
+   "t": "Polícia identifica homens que fizeram live jogando ovos em pessoas em situação de rua em Brasília",
+   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/10/policia-identifica-homens-que-fizeram-live-jogando-ovos-em-pessoas-em-situacao-de-rua-em-brasilia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:13:00-03:00"
+  },
+  {
+   "t": "Ruas diz ser contra taxa para turistas no RJ: “Não será bem recebida”",
+   "u": "https://www.cnnbrasil.com.br/politica/ruas-diz-ser-contra-taxa-para-turistas-no-rj-nao-sera-bem-recebida/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T11:13:00-03:00"
+  },
+  {
+   "t": "Pai e madrasta de criança encontrada acorrentada em Manaus têm prisão preventiva decretada",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/10/pai-e-madrasta-de-crianca-encontrada-acorrentada-em-manaus-tem-prisao-preventiva-decretada.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:12:00-03:00"
+  },
   {
    "t": "Atividades no TRT-PI são suspensas temporariamente por risco de intoxicação com fumaça após incêndio em Teresina",
    "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/10/trt-suspende-atividades.ghtml",
@@ -784,10 +838,28 @@
    "dt": "2026-12-10T11:10:00-03:00"
   },
   {
+   "t": "VÍDEOS: AB 2 de quarta-feira, 9 de dezembro de 2026",
+   "u": "https://g1.globo.com/al/alagoas/edicao/2026/12/10/videos-ab-2-de-quarta-feira-9-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:09:00-03:00"
+  },
+  {
+   "t": "Veja como ficaram os confrontos da repescagem para a Copa Feminina 2027",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-mundo/veja-como-ficaram-os-confrontos-da-repescagem-para-a-copa-feminina-2027/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T11:09:00-03:00"
+  },
+  {
    "t": "Motociclista se choca contra carro e é arremessado da moto durante acidente em Altamira, no PA",
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/10/motociclista-se-choca-contra-carro-e-e-arremessado-da-moto-durante-acidente-em-altamira-no-pa.ghtml",
    "f": "g1",
    "dt": "2026-12-10T11:09:00-03:00"
+  },
+  {
+   "t": "Douglas Ruas anuncia cinco novos secretários no RJ; veja quem são",
+   "u": "https://www.cnnbrasil.com.br/politica/douglas-ruas-anuncia-cinco-novos-secretarios-no-rj-veja-quem-sao/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T11:07:00-03:00"
   },
   {
    "t": "Polícia Civil investiga causas do rompimento de torre que matou seis trabalhadores em MG",
@@ -832,10 +904,28 @@
    "dt": "2026-12-10T11:02:00-03:00"
   },
   {
+   "t": "Lula deve oficializar nomes de ministros em live com Janones no sábado",
+   "u": "https://www.cnnbrasil.com.br/politica/lula-deve-oficializar-nomes-de-ministros-em-live-com-janones-no-sabado/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T11:01:00-03:00"
+  },
+  {
    "t": "Câmara de Campinas aprova aumento da idade mínima para aposentadoria de servidores; veja o que muda",
    "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/camara-de-campinas-aprova-aumento-da-idade-minima-para-aposentadoria-de-servidores-veja-o-que-muda.ghtml",
    "f": "g1",
    "dt": "2026-12-10T11:01:00-03:00"
+  },
+  {
+   "t": "Refil, reciclagem e menos plástico: o que mudou nas embalagens de limpeza",
+   "u": "https://www.cnnbrasil.com.br/comportamento/casa-e-decoracao/refil-reciclagem-e-menos-plastico-o-que-mudou-nas-embalagens-de-limpeza/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T11:00:00-03:00"
+  },
+  {
+   "t": "ONS pede adiamento de modernização em usina da Engie para atender demanda",
+   "u": "https://www.cnnbrasil.com.br/infra/ons-pede-adiamento-de-modernizacao-em-usina-da-engie-para-atender-demanda/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T11:00:00-03:00"
   },
   {
    "t": "São Sebastião prepara Réveillon em 13 pontos e espera mais de 500 mil visitantes",
@@ -866,96 +956,6 @@
    "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/10/cidades-do-sul-de-minas-registram-furtos-e-vandalismo-em-decoracoes-de-natal.ghtml",
    "f": "g1",
    "dt": "2026-12-10T10:58:00-03:00"
-  },
-  {
-   "t": "Casa do Papai Noel abre para visitação neste domingo em Santarém; prefeitura faz alerta sobre fumaça",
-   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/10/casa-do-papai-noel-abre-para-visitacao-neste-domingo-em-santarem-prefeitura-faz-alerta-sobre-fumaca.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:57:00-03:00"
-  },
-  {
-   "t": "Homem de 18 anos é preso suspeito de espancar e estuprar idosa dentro de banco no AC; VÍDEO",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/10/homem-de-18-anos-e-preso-suspeito-de-espancar-e-estuprar-idosa-dentro-de-banco-no-ac-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:56:00-03:00"
-  },
-  {
-   "t": "Homem é preso pela quinta vez por suspeita de tráfico de drogas e posse ilegal de arma em Timon, no MA",
-   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/10/homem-e-preso-pela-quinta-vez-por-suspeita-de-trafico-de-drogas-e-posse-ilegal-de-arma-em-timon-no-ma.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:56:00-03:00"
-  },
-  {
-   "t": "Operação mira empresa de fachada suspeita de desviar dinheiro da iluminação pública de cidade em MS",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/10/operacao-mira-empresa-de-fachada-suspeita-de-desviar-dinheiro-da-iluminacao-publica-de-cidade-em-ms.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:56:00-03:00"
-  },
-  {
-   "t": "Adolescente agride idoso ao flagrar abuso contra irmã e suspeito é preso em Boa Vista",
-   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/10/adolescente-agride-idoso-ao-flagrar-abuso-contra-irma-e-suspeito-e-preso-em-boa-vista.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:55:00-03:00"
-  },
-  {
-   "t": "Pé de Café 2026: conheça as cafeterias vencedoras do festival em Juiz de Fora",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/10/pe-de-cafe-2026-conheca-as-cafeterias-vencedoras-do-festival-em-juiz-de-fora.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:55:00-03:00"
-  },
-  {
-   "t": "Clima natalino no sofá: veja lista de filmes para maratonar antes do Natal",
-   "u": "https://g1.globo.com/sp/campinas-regiao/especial-publicitario/cba-cestas-muito-alem-da-tradicao-cba-cestas/noticia/2026/12/10/clima-natalino-no-sofa-veja-lista-de-filmes-para-maratonar-antes-do-natal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:53:00-03:00"
-  },
-  {
-   "t": "É #FAKE que Atacadão adotou caixas de autoatendimento após aprovação da escala 5x2; sistema existe desde 2018",
-   "u": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/10/e-fake-que-atacadao-adotou-caixas-de-autoatendimento-apos-aprovacao-da-escala-5x2-sistema-existe-desde-2018.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:52:00-03:00"
-  },
-  {
-   "t": "Cobradores de ônibus de Salvador terão folgas fixas aos domingos; saiba como passageiros deverão validar as passagens",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/10/cobradores-de-onibus-de-salvador-terao-folgas-fixas-aos-domingos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:52:00-03:00"
-  },
-  {
-   "t": "Pedestre morre atropelado em rodovia de acesso à Raposo Tavares em São Roque",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/pedestre-morre-atropelado-em-rodovia-de-sao-roque.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:51:00-03:00"
-  },
-  {
-   "t": "Festas de fim de ano: veja como solicitar ligação provisória de energia para barracas e pontos de vendas no PA",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/10/festas-de-fim-de-ano-veja-como-solicitar-ligacao-provisoria-de-energia-para-barracas-e-pontos-de-vendas-no-pa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:50:00-03:00"
-  },
-  {
-   "t": "Brasil emite 4,5 bi de iuanes em títulos no mercado da China",
-   "u": "https://g1.globo.com/economia/noticia/2026/12/10/brasil-emite-45-bi-de-iuanes-em-titulos-no-mercado-da-china.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:50:00-03:00"
-  },
-  {
-   "t": "Soltura de mosquitos usados no combate à dengue começa em Porto Velho",
-   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/10/soltura-de-mosquitos-usados-no-combate-a-dengue-comeca-em-porto-velho.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:50:00-03:00"
-  },
-  {
-   "t": "Concurso da Saúde TO: veja quando sai o resultado final e as próximas etapas",
-   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/10/concurso-da-saude-to-veja-quando-sai-o-resultado-final-e-as-proximas-etapas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:49:00-03:00"
-  },
-  {
-   "t": "Trio é preso após furto de carga de fertilizantes avaliada em R$ 35 mil no interior de SP",
-   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/10/trio-e-preso-apos-furto-de-carga-de-fertilizantes-avaliada-em-r-35-mil-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:48:00-03:00"
   }
  ]
 }
