@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T12:05:00-03:00",
+ "atualizado": "2026-12-10T12:10:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -596,35 +596,35 @@
     26,
     37,
     "Garoa",
-    41
+    33
    ],
    [
     "2026-12-11",
     26,
     36,
     "Garoa",
-    37
+    41
    ],
    [
     "2026-12-12",
     26,
     37,
     "Garoa",
-    37
+    27
    ],
    [
     "2026-12-13",
     27,
     38,
     "Garoa",
-    41
+    51
    ],
    [
     "2026-12-14",
     25,
     38,
     "Garoa",
-    19
+    25
    ]
   ]
  },
@@ -778,6 +778,54 @@
  ],
  "nacional": [
   {
+   "t": "De supermercados a bancos: Top of Mind 2026 vai revelar marcas mais lembradas em Manaus",
+   "u": "https://g1.globo.com/am/amazonas/amazonia-negocios/noticia/2026/12/10/de-supermercados-a-bancos-top-of-mind-2026-vai-revelar-marcas-mais-lembradas-em-manaus.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T12:07:00-03:00"
+  },
+  {
+   "t": "Emissão de autorizações digitais de viagem para crianças e adolescentes cresce 19% no Maranhão",
+   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/10/emissao-de-autorizacoes-digitais-de-viagem-para-criancas-e-adolescentes-cresce-19percent-no-maranhao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T12:07:00-03:00"
+  },
+  {
+   "t": "Pai desaparece no Rio Paraguai após barco virar durante conserto de motor; filha consegue escapar",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/10/pai-desaparece-no-rio-paraguai-apos-barco-virar-durante-conserto-de-motor-filha-consegue-escapar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T12:06:00-03:00"
+  },
+  {
+   "t": "Espuma branca cobre trecho do Rio Jaguari entre Morungaba e Pedreira; Cetesb investiga causas",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/espuma-branca-cobre-trecho-do-rio-jaguari-entre-morungaba-e-pedreira-cetesb-investiga-causas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T12:06:00-03:00"
+  },
+  {
+   "t": "Como a falta de reconhecimento no fim de ano impacta o engajamento das equipes",
+   "u": "https://g1.globo.com/sp/campinas-regiao/especial-publicitario/cba-cestas-muito-alem-da-tradicao-cba-cestas/noticia/2026/12/10/como-a-falta-de-reconhecimento-no-fim-de-ano-impacta-o-engajamento-das-equipes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T12:05:00-03:00"
+  },
+  {
+   "t": "VÍDEO: câmera registra momento em que PM é morto a tiros em condomínio de Cuiabá",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/10/video-camera-registra-momento-em-que-pm-e-morto-a-tiros-em-condominio-de-cuiaba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T12:05:00-03:00"
+  },
+  {
+   "t": "Festival de Natal terá shows gratuitos de Gilsons, Roberta Sá e Geraldo Azevedo em São Luís",
+   "u": "https://g1.globo.com/ma/maranhao/cultura/noticia/2026/12/10/festival-de-natal-tera-shows-gratuitos-de-gilsons-roberta-sa-e-geraldo-azevedo-em-sao-luis.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T12:03:00-03:00"
+  },
+  {
+   "t": "Show de Ana Castela é liberado em Sidrolândia após ser suspenso pelo TCE",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/10/show-de-ana-castela-e-liberado-em-sidrolandia-apos-comprovacao-de-pagamento-de-r-870-mil.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T12:03:00-03:00"
+  },
+  {
    "t": "Vereadores aprovam criação de secretaria da Mulher, mas rejeitam emenda sobre atendimento a vítimas de violência em Rio Branco",
    "u": "https://g1.globo.com/ac/acre/noticia/2026/12/10/vereadores-aprovam-criacao-de-secretaria-da-mulher-mas-rejeitam-emenda-sobre-atendimento-a-vitimas-de-violencia-em-rio-branco.ghtml",
    "f": "g1",
@@ -892,6 +940,12 @@
    "dt": "2026-12-10T11:48:00-03:00"
   },
   {
+   "t": "EPTV 1 Piracicaba ao vivo",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/ao-vivo/eptv-1-piracicaba-ao-vivo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:47:00-03:00"
+  },
+  {
    "t": "Vídeo mostra início do incêndio que atingiu lojas e hotel em Teresina",
    "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/10/video-inicio-incendio-lojas-hotel-teresina.ghtml",
    "f": "g1",
@@ -902,60 +956,6 @@
    "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/10/motociclista-morre-apos-bater-em-blocos-de-concreto-no-centro-de-canta.ghtml",
    "f": "g1",
    "dt": "2026-12-10T11:46:00-03:00"
-  },
-  {
-   "t": "Assista ao Gazeta Meio Dia - edição regional",
-   "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-gazeta-meio-dia-edicao-regional.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:45:00-03:00"
-  },
-  {
-   "t": "Corpo de mulher grávida desaparecida durante as chuvas é encontrado no PR",
-   "u": "https://www.cnnbrasil.com.br/nacional/sul/pr/corpo-de-mulher-gravida-desaparecida-durante-as-chuvas-e-encontrado-no-pr/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T11:45:00-03:00"
-  },
-  {
-   "t": "Réveillon 2027: após seis anos, virada da Pampulha volta a ter shows e queima de fogos em BH; veja programação",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/10/reveillon-2027-apos-seis-anos-virada-da-pampulha-volta-a-ter-shows-e-queima-de-fogos-em-bh-veja-programacao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:44:00-03:00"
-  },
-  {
-   "t": "Passageiros passam mal após gás usado em instrução da PM invadir ônibus em Campinas",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/passageiros-passam-mal-apos-gas-usado-em-instrucao-da-pm-invadir-onibus-em-campinas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:44:00-03:00"
-  },
-  {
-   "t": "Caso Luigi Mangione: juiz nega pedido de arquivamento da acusação de homicídio doloso",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/10/caso-luigi-mangione-juiz-nega-pedido-de-arquivamento-da-acusacao-de-homicidio-doloso.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:43:00-03:00"
-  },
-  {
-   "t": "Santarém bate recorde com 76 atendimentos por intoxicação por fumaça em um dia",
-   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/10/santarem-bate-recorde-com-76-atendimentos-por-intoxicacao-por-fumaca-em-um-dia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:42:00-03:00"
-  },
-  {
-   "t": "FIA aprova retorno dos motores V8 à Fórmula 1 a partir de 2030",
-   "u": "https://www.cnnbrasil.com.br/esportes/automobilismo/fia-aprova-retorno-dos-motores-v8-a-formula-1-a-partir-de-2030/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T11:41:00-03:00"
-  },
-  {
-   "t": "Incêndio atinge galpão que guardava fumo e ração em Arapiraca, no Agreste de Alagoas",
-   "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/10/incendio-atinge-galpao-que-guardava-fumo-e-racao-em-arapiraca-no-agreste-de-alagoas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:41:00-03:00"
-  },
-  {
-   "t": "Senado retoma sessão para votar PEC que prevê corte de emendas e redução de gastos públicos",
-   "u": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:41:00-03:00"
   }
  ]
 }
