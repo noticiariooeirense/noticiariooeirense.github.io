@@ -720,6 +720,20 @@
  "voz_t": "ac627a1186",
  "urgente": [
   {
+   "t": "Ataque ucraniano na Rússia mata 14 e deixa mais de 70 feridos, diz governo",
+   "s": "Autoridades de Volodymyr Zelensky afirmam que realizaram operação contra fábrica de drones; operação foi registrada na cidade de Taganrog, sul do país",
+   "u": "https://www.cnnbrasil.com.br/internacional/ataque-ucraniano-na-russia-mata-e-deixa-feridos-diz-governo/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T16:22:00-03:00"
+  },
+  {
+   "t": "Onda de ataques de drones na Colômbia matou três e deixou 17 feridos",
+   "s": "Caso no município de El Tarra foi o terceiro registrado em dois dias; presidente do país, Abelardo de la Espriella, teria sido alvo de uma das operações",
+   "u": "https://www.cnnbrasil.com.br/internacional/onda-de-ataques-de-drones-na-colombia-matou-e-deixou-feridos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T16:21:00-03:00"
+  },
+  {
    "t": "Estação afetada por enchente volta a funcionar e abastecimento de água é retomado em Salto",
    "s": "Estação de tratamento João Jabour volta a funcionar após inundação em Salto A Estação de Tratamento de Água (ETA) João Jabour, em Salto (SP), voltou a...",
    "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/retoma-estacao-em-salto.ghtml",
@@ -760,23 +774,27 @@
    "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/criador-do-claude-dario-amodei-e-eleito-pessoa-do-ano-da-revista-time/",
    "f": "CNN Brasil",
    "dt": "2026-12-10T10:48:00-03:00"
-  },
-  {
-   "t": "Explosão em usina nuclear russa matou cientistas de projeto militar experimental, diz agência",
-   "s": "Uma imagem de satélite mostra Sarov, uma cidade fechada da era soviética, na região de Nizhny Novgorod, Rússia, em 18 de junho de 2026.",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/10/explosao-em-usina-nuclear-russa-matou-cientistas-de-projeto-militar-experimental-diz-agencia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:25:00-03:00"
-  },
-  {
-   "t": "Batida entre carreta e caminhonete deixa cinco mortos em rodovia de MT",
-   "s": "Com o impacto da colisão, a caminhonete saiu da pista e caiu em uma ribanceira Reprodução Cinco pessoas morreram em uma batida entre uma caminhonete uma...",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/10/batida-entre-carreta-e-caminhonete-deixa-cinco-mortos-em-rodovia-de-mt.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:24:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Ataque ucraniano na Rússia mata 14 e deixa mais de 70 feridos, diz governo",
+   "u": "https://www.cnnbrasil.com.br/internacional/ataque-ucraniano-na-russia-mata-e-deixa-feridos-diz-governo/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T16:22:00-03:00"
+  },
+  {
+   "t": "Onda de ataques de drones na Colômbia matou três e deixou 17 feridos",
+   "u": "https://www.cnnbrasil.com.br/internacional/onda-de-ataques-de-drones-na-colombia-matou-e-deixou-feridos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T16:21:00-03:00"
+  },
+  {
+   "t": "Leverkusen x Besiktas: assista ao vivo e com imagens pela Europa League",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/bayer-leverkusen-x-besiktas-assista-ao-vivo-e-com-imagens-a-europa-league/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T16:21:00-03:00"
+  },
   {
    "t": "Operação prende 15 por ligação com facção e ameaças a policiais na Zona da Mata",
    "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/10/operacao-prende-15-por-ligacao-com-faccao-e-ameacas-a-policiais-na-zona-da-mata.ghtml",
@@ -806,6 +824,12 @@
    "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/10/servidores-sao-investigados-por-suspeita-de-agredir-adolescentes-em-unidade-socioeducativa-de-ro.ghtml",
    "f": "g1",
    "dt": "2026-12-10T16:19:00-03:00"
+  },
+  {
+   "t": "Milei promulga reforma do Banco Central da Argentina",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/milei-promulga-reforma-do-banco-central-da-argentina/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T16:17:00-03:00"
   },
   {
    "t": "Parque das Dunas tem três dias de evento gratuito para idosos em Natal; veja programação",
@@ -844,10 +868,22 @@
    "dt": "2026-12-10T16:15:00-03:00"
   },
   {
+   "t": "Preso por pornografia infantil, pai de Meghan Markle terá audiência nos EUA",
+   "u": "https://www.cnnbrasil.com.br/internacional/preso-por-pornografia-infantil-pai-de-meghan-markle-tera-audiencia-nos-eua/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T16:14:00-03:00"
+  },
+  {
    "t": "Homem é preso suspeito de expulsar família de casa para vender drogas em Timon, no MA",
    "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/10/homem-e-preso-suspeito-de-expulsar-familia-de-casa-para-vender-drogas-em-timon-no-ma.ghtml",
    "f": "g1",
    "dt": "2026-12-10T16:14:00-03:00"
+  },
+  {
+   "t": "Netanyahu promete continuar lutando e ataca rival antes de votação crucial",
+   "u": "https://www.cnnbrasil.com.br/internacional/netanyahu-promete-continuar-lutando-e-ataca-rival-antes-de-votacao-crucial/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T16:13:00-03:00"
   },
   {
    "t": "Paraíba registra aumento de quase 30% na emissão de autorizações de viagem para menores em 2026",
@@ -898,6 +934,12 @@
    "dt": "2026-12-10T16:07:00-03:00"
   },
   {
+   "t": "Pirulito desenvolvido na USP pode ajudar a proteger os dentes",
+   "u": "https://www.cnnbrasil.com.br/saude/pirulito-desenvolvido-na-usp-pode-ajudar-a-proteger-os-dentes/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T16:06:00-03:00"
+  },
+  {
    "t": "'Aterrorizante', diz ex-prefeito agredido e feito refém com família durante assalto no Acre",
    "u": "https://g1.globo.com/ac/acre/noticia/2026/12/10/aterrorizante-diz-ex-prefeito-agredido-e-feito-refem-com-familia-durante-assalto-no-acre.ghtml",
    "f": "g1",
@@ -910,52 +952,10 @@
    "dt": "2026-12-10T16:06:00-03:00"
   },
   {
-   "t": "Regente Feijó decreta situação de emergência após temporal atingir 148 pessoas e danificar pontes",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/10/regente-feijo-decreta-situacao-de-emergencia-apos-temporal-atingir-148-pessoas-e-danificar-pontes.ghtml",
-   "f": "g1",
+   "t": "Estudo revela por que o coração não consegue se regenerar após um infarto",
+   "u": "https://www.cnnbrasil.com.br/saude/estudo-revela-por-que-o-coracao-nao-consegue-se-regenerar-apos-um-infarto/",
+   "f": "CNN Brasil",
    "dt": "2026-12-10T16:05:00-03:00"
-  },
-  {
-   "t": "Pastor é sequestrado e encontrado dentro de carro sob ameaça em Teresina, diz GCM",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/10/pastor-teresina.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T16:04:00-03:00"
-  },
-  {
-   "t": "Clientes que não receberam eletrodoméstico de programa da Equatorial podem pedir reembolso ou novo prazo; veja como",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/10/clientes-que-nao-receberam-eletrodomestico-de-programa-da-equatorial-podem-pedir-reembolso-ou-novo-prazo-veja-como.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T16:03:00-03:00"
-  },
-  {
-   "t": "Rogério Flausino, do Jota Quest, é entrevistado no g1 Ouviu ao vivo desta quinta-feira (10)",
-   "u": "https://g1.globo.com/pop-arte/musica/ao-vivo/rogerio-flausino-do-jota-quest-e-entrevistado-no-g1-ouviu-ao-vivo-desta-quinta-feira-10.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T16:01:00-03:00"
-  },
-  {
-   "t": "Dentista morre aos 27 anos com 48% do corpo queimado após acender fogueira no interior de SP",
-   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/10/dentista-morre-aos-27-anos-com-48percent-do-corpo-queimado-apos-acender-fogueira-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T16:01:00-03:00"
-  },
-  {
-   "t": "Empresa de internet abre 206 vagas de emprego em 32 cidades do Ceará; veja como participar",
-   "u": "https://g1.globo.com/ce/ceara/suachance/noticia/2026/12/10/empresa-de-internet-abre-206-vagas-de-emprego-em-32-cidades-do-ceara-veja-como-participar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T16:00:00-03:00"
-  },
-  {
-   "t": "Chefe de facção gaúcha, condenado a quase 50 anos de prisão e procurado pela Interpol é capturado na Bolívia",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/10/foragido-interpol-preso-bolivia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:57:00-03:00"
-  },
-  {
-   "t": "Pesquisadora destaca papel da educação contra violência à mulher, mas diz que patriarcado é desafio: ‘Enfrenta a própria sociedade’",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/pesquisadora-papel-educacao-violencia-mulher-patriarcado-desafio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:57:00-03:00"
   }
  ]
 }
