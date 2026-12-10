@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T11:35:00-03:00",
+ "atualizado": "2026-12-10T11:45:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -720,6 +720,13 @@
  "voz_t": "f06b724917",
  "urgente": [
   {
+   "t": "Quatro homens são presos em Manhuaçu após renderem reféns durante roubo",
+   "s": "Quatro homens são presos em Manhuaçu após renderem reféns durante roubo em MG Polícia Militar Quatro homens, de 19, 25, 34 e 39 anos, foram presos em Realeza,...",
+   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/10/quatro-homens-sao-presos-em-manhuacu-apos-renderem-refens-durante-roubo-em-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:36:00-03:00"
+  },
+  {
    "t": "Enchentes em Capivari: rio recua para 2,82 metros e parte dos moradores inicia limpeza das casas",
    "s": "Enchente em Capivari deixa mais de 200 pessoas em abrigos O nível do Rio Capivari baixou para 2,82 metros em medição mais atualizada às 9h33 desta quinta-feira...",
    "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/10/enchentes-em-capivari-rio-recua-para-282-metros-e-parte-dos-moradores-inicia-limpeza-das-casas.ghtml",
@@ -767,16 +774,87 @@
    "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/10/ciclone-chuva-no-rs-vento-de-quase-90-kmh-festival-uruguaiana.ghtml",
    "f": "g1",
    "dt": "2026-12-10T09:48:00-03:00"
-  },
-  {
-   "t": "Incêndio de grandes proporções atinge reserva ecológica em Salvaterra, no Marajó",
-   "s": "Um incêndio de grandes proporções atingiu a vegetação da Reserva Ecológica do Lago Caraparú, em Salvaterra, no arquipélago paraense do Marajó, nesta...",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/10/incendio-de-grandes-proporcoes-atinge-reserva-ecologica-em-salvaterra-no-marajo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T09:28:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Incêndio atinge galpão que guardava fumo e ração em Arapiraca, no Agreste de Alagoas",
+   "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/10/incendio-atinge-galpao-que-guardava-fumo-e-racao-em-arapiraca-no-agreste-de-alagoas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:41:00-03:00"
+  },
+  {
+   "t": "Senado retoma sessão para votar PEC que prevê corte de emendas e redução de gastos públicos",
+   "u": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:41:00-03:00"
+  },
+  {
+   "t": "Empresário suspeito de fraudes no RS fechava empresas logo após vencer licitações e é alvo de 2 mil ações trabalhistas, diz polícia",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/10/fraudes-empresario-licitacoes-empresa-acoes-trabalhistas-rs.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:40:00-03:00"
+  },
+  {
+   "t": "'Rainha do Sertanejo': Sula Miranda faz show em MS em comemoração aos 33 anos da UEMS",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/10/rainha-do-sertanejo-sula-miranda-faz-show-em-ms-em-comemoracao-aos-33-anos-da-uems.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:39:00-03:00"
+  },
+  {
+   "t": "Homem é preso por tentativa de feminicídio após atear fogo na esposa em Jaú",
+   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/10/homem-e-preso-por-tentativa-de-feminicidio-apos-atear-fogo-na-esposa-em-jau.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:38:00-03:00"
+  },
+  {
+   "t": "Quatro homens são presos em Manhuaçu após renderem reféns durante roubo",
+   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/10/quatro-homens-sao-presos-em-manhuacu-apos-renderem-refens-durante-roubo-em-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:36:00-03:00"
+  },
+  {
+   "t": "Dono de clínica de estética é preso após fiscalização encontrar botox falso em Campo Grande",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/10/dono-de-clinica-de-estetica-e-preso-apos-fiscalizacao-encontrar-botox-falso-em-campo-grande.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:36:00-03:00"
+  },
+  {
+   "t": "Três pessoas são investigadas por armazenar e compartilhar pornografia infantil em Mossoró",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/10/tres-pessoas-sao-investigadas-por-armazenar-e-compartilhar-pornografia-infantil-em-mossoro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:36:00-03:00"
+  },
+  {
+   "t": "EPTV 1 Campinas ao vivo",
+   "u": "https://g1.globo.com/sp/campinas-regiao/ao-vivo/veja-o-eptv-1-ao-vivo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:36:00-03:00"
+  },
+  {
+   "t": "Garota de programa agredida por casal no Ceará sofreu golpes na barriga operada de lipoaspiração",
+   "u": "https://g1.globo.com/ce/ceara/cariri/noticia/2026/12/10/garota-de-programa-agredida-por-casal-no-ceara-sofreu-golpes-na-barriga-operada-de-lipoaspiracao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:35:00-03:00"
+  },
+  {
+   "t": "Cinco mandados de prisão e seis de busca e apreensão são cumpridos durante operação na BA e no ES",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/10/operacao-vento-norte-ii.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:35:00-03:00"
+  },
+  {
+   "t": "Pai de Meghan Markle deve comparecer à Justiça nesta quinta por acusação de pornografia infantil",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/10/pai-de-meghan-markle-deve-comparecer-a-justica-nesta-quinta-por-acusacao-de-pornografia-infantil.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:34:00-03:00"
+  },
+  {
+   "t": "Carro da PM é flagrado em vaga preferencial no DF; entenda permissões para veículos oficiais",
+   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/10/carro-da-pm-vaga-preferencial-no-df-entenda-permissoes-para-veiculos-oficiais.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:33:00-03:00"
+  },
   {
    "t": "Trump diz que os EUA vão estender a trégua comercial com a China",
    "u": "https://g1.globo.com/economia/noticia/2026/12/10/trump-eua-china-tregua.ghtml",
@@ -878,84 +956,6 @@
    "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/10/hospede-hotel-evacuado-incendio-teresina.ghtml",
    "f": "g1",
    "dt": "2026-12-10T11:19:00-03:00"
-  },
-  {
-   "t": "Polícia prende dupla suspeita de integrar facção criminosa e cumpre mais de 160 mandados na última fase de operação no PA",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/10/policia-prende-dupla-suspeita-de-integrar-faccao-criminosa-e-cumpre-mais-de-160-mandados-na-ultima-fase-de-operacao-no-pa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:16:00-03:00"
-  },
-  {
-   "t": "Bebê nasce no corredor de hospital em Santa Cruz do Capibaribe; VÍDEO",
-   "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/10/bebe-nasce-no-corredor-de-hospital-em-santa-cruz-do-capibaribe-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:15:00-03:00"
-  },
-  {
-   "t": "Mogi das Cruzes registra quase 40 mm de chuva e tem pontos de alagamento nesta quarta-feira",
-   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/10/mogi-das-cruzes-registra-quase-40-mm-de-chuva-e-tem-pontos-de-alagamento-nesta-quarta-feira.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:14:00-03:00"
-  },
-  {
-   "t": "Polícia identifica homens que fizeram live jogando ovos em pessoas em situação de rua em Brasília",
-   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/10/policia-identifica-homens-que-fizeram-live-jogando-ovos-em-pessoas-em-situacao-de-rua-em-brasilia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:13:00-03:00"
-  },
-  {
-   "t": "Ruas diz ser contra taxa para turistas no RJ: “Não será bem recebida”",
-   "u": "https://www.cnnbrasil.com.br/politica/ruas-diz-ser-contra-taxa-para-turistas-no-rj-nao-sera-bem-recebida/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T11:13:00-03:00"
-  },
-  {
-   "t": "Pai e madrasta de criança encontrada acorrentada em Manaus têm prisão preventiva decretada",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/10/pai-e-madrasta-de-crianca-encontrada-acorrentada-em-manaus-tem-prisao-preventiva-decretada.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:12:00-03:00"
-  },
-  {
-   "t": "Atividades no TRT-PI são suspensas temporariamente por risco de intoxicação com fumaça após incêndio em Teresina",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/10/trt-suspende-atividades.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:10:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: AB 2 de quarta-feira, 9 de dezembro de 2026",
-   "u": "https://g1.globo.com/al/alagoas/edicao/2026/12/10/videos-ab-2-de-quarta-feira-9-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:09:00-03:00"
-  },
-  {
-   "t": "Veja como ficaram os confrontos da repescagem para a Copa Feminina 2027",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-mundo/veja-como-ficaram-os-confrontos-da-repescagem-para-a-copa-feminina-2027/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T11:09:00-03:00"
-  },
-  {
-   "t": "Motociclista se choca contra carro e é arremessado da moto durante acidente em Altamira, no PA",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/10/motociclista-se-choca-contra-carro-e-e-arremessado-da-moto-durante-acidente-em-altamira-no-pa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:09:00-03:00"
-  },
-  {
-   "t": "Douglas Ruas anuncia cinco novos secretários no RJ; veja quem são",
-   "u": "https://www.cnnbrasil.com.br/politica/douglas-ruas-anuncia-cinco-novos-secretarios-no-rj-veja-quem-sao/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T11:07:00-03:00"
-  },
-  {
-   "t": "Polícia Civil investiga causas do rompimento de torre que matou seis trabalhadores em MG",
-   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/10/policia-civil-investiga-causas-do-rompimento-de-torre-que-matou-seis-trabalhadores-em-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:07:00-03:00"
-  },
-  {
-   "t": "Corpo de grávida desaparecida após ponte cair no Paraná é encontrado",
-   "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/10/mulher-encontrada-ponte-parana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:06:00-03:00"
   }
  ]
 }
