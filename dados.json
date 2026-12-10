@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T22:23:00-03:00",
+ "atualizado": "2026-12-09T22:33:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,6 +778,12 @@
  ],
  "nacional": [
   {
+   "t": "Vereadores aprovam orçamento de quase R$ 3 bilhões para 2027 em Rio Branco",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/09/camara-municipal-orcamento-2027-rio-branco.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T22:25:00-03:00"
+  },
+  {
    "t": "Lotofácil 3850: seis apostas de MT acertam 14 números e ganham até R$ 4,3 mil",
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/09/lotofacil-3850-seis-apostas-de-mt-acertam-14-numeros-e-ganham-ate-r-43-mil.ghtml",
    "f": "g1",
@@ -950,12 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/politica/relator-da-pec-do-ajuste-fiscal-reduz-corte-em-emendas-de-30-para-10/",
    "f": "CNN Brasil",
    "dt": "2026-12-09T20:51:00-03:00"
-  },
-  {
-   "t": "Confira atrações e horários dos festejos de Natal no Centro Histórico de Salvador; programação começa nesta quinta-feira",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/09/festejos-de-natal-no-centro-historico-de-salvador.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T20:48:00-03:00"
   }
  ]
 }
