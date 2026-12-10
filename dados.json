@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T09:22:00-03:00",
+ "atualizado": "2026-12-10T09:32:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -593,36 +593,36 @@
   "dias": [
    [
     "2026-12-10",
-    27,
+    26,
     37,
     "Garoa",
     41
    ],
    [
     "2026-12-11",
-    25,
-    37,
+    26,
+    36,
     "Garoa",
     37
    ],
    [
     "2026-12-12",
-    25,
+    26,
     37,
-    "Sol com muitas nuvens",
+    "Garoa",
     37
    ],
    [
     "2026-12-13",
     27,
-    39,
+    38,
     "Garoa",
     41
    ],
    [
     "2026-12-14",
-    26,
-    39,
+    25,
+    38,
     "Garoa",
     19
    ]
@@ -720,6 +720,13 @@
  "voz_t": "8244795865",
  "urgente": [
   {
+   "t": "Incêndio de grandes proporções atinge reserva ecológica em Salvaterra, no Marajó",
+   "s": "Um incêndio de grandes proporções atingiu a vegetação da Reserva Ecológica do Lago Caraparú, em Salvaterra, no arquipélago paraense do Marajó, nesta...",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/10/incendio-de-grandes-proporcoes-atinge-reserva-ecologica-em-salvaterra-no-marajo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T09:28:00-03:00"
+  },
+  {
    "t": "Três pessoas morrem em Gaza após prédio desabar durante tempestade",
    "s": "Outras dezenas de milhares de tendas que abrigavam pessoas deslocadas foram inundadas; ao menos 13 morreram em decorrência das chuvas",
    "u": "https://www.cnnbrasil.com.br/internacional/tres-pessoas-morrem-apos-predio-desabar-durante-tempestade-em-gaza/",
@@ -767,16 +774,69 @@
    "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/10/ciclone-ventos-100-kmh-sul.ghtml",
    "f": "g1",
    "dt": "2026-12-10T00:00:00-03:00"
-  },
-  {
-   "t": "Enchente arrasta carros que ficaram empilhados no Capão Redondo (SP)",
-   "s": "Temporada de pancadas em São Paulo causou alagamentos na Avenida Ellis Maas próximo à obra de um piscinão",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/enchente-arrasta-carros-que-ficaram-empilhados-no-capao-redondo-sp/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T23:01:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Carretas com bovinos e argamassa tombam em rodovias do interior de SP durante chuvas",
+   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/10/carretas-com-bovinos-e-argamassa-tombam-em-rodovias-do-interior-de-sp-durante-chuvas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T09:30:00-03:00"
+  },
+  {
+   "t": "F2 da escala Fujita e 40 km de extensão: tornado de Chapecó foi o maior em 50 anos, diz Defesa Civil",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/10/tornado-chapeco-maior-em-50-anos-diz-defesa-civil.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T09:28:00-03:00"
+  },
+  {
+   "t": "Incêndio de grandes proporções atinge reserva ecológica em Salvaterra, no Marajó",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/10/incendio-de-grandes-proporcoes-atinge-reserva-ecologica-em-salvaterra-no-marajo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T09:28:00-03:00"
+  },
+  {
+   "t": "Após nove dias de buscas, corpo de pescador levado por cabeça d’água é encontrado na zona rural de Uberaba",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/10/apos-nove-dias-de-buscas-corpo-de-pescador-levado-por-cabeca-dagua-e-encontrado-na-zona-rural-de-uberaba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T09:27:00-03:00"
+  },
+  {
+   "t": "Sicoob 3 Colinas amplia apoio a projetos sociais em Franca",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/especial-publicitario/sicoob-3-colinas/noticia/2026/12/10/sicoob-3-colinas-amplia-apoio-a-projetos-sociais-em-franca.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T09:26:00-03:00"
+  },
+  {
+   "t": "Maranhense está entre os seis trabalhadores mortos em queda de torre de energia em MG",
+   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/10/maranhense-entre-seis-mortos-queda-torre-energia-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T09:26:00-03:00"
+  },
+  {
+   "t": "Vendedor de picolés morre prensado entre dois caminhões durante Pare e Siga na BR-135",
+   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/10/vendedor-de-picoles-morre-prensado-entre-dois-caminhoes-durante-pare-e-siga-na-br-135.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T09:26:00-03:00"
+  },
+  {
+   "t": "Justiça absolve homem acusado pela sobrinha de abusar da filha dela em Franca, SP",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/10/justica-absolve-homem-acusado-pela-sobrinha-de-abusar-da-filha-dela-em-franca-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T09:24:00-03:00"
+  },
+  {
+   "t": "Polícia apreende drogas e celular após fuga de suspeito em Angra dos Reis",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/10/policia-apreende-drogas-e-celular-apos-fuga-de-suspeito-em-angra-dos-reis.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T09:23:00-03:00"
+  },
+  {
+   "t": "PM é denunciado por assédio sexual contra estudantes em escola militar de Várzea Grande (MT)",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/10/pm-e-denunciado-por-assedio-sexual-contra-estudantes-em-escola-militar-de-varzea-grande-mt.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T09:20:00-03:00"
+  },
   {
    "t": "Contrato de R$ 270 milhões para obras em ruas e estradas é alvo de operação da PF em Roraima",
    "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/10/contrato-de-r-270-milhoes-para-obras-em-ruas-e-estradas-e-alvo-de-operacao-da-pf-em-roraima.ghtml",
@@ -818,6 +878,12 @@
    "u": "https://www.cnnbrasil.com.br/internacional/putin-diz-que-trump-pediu-para-nao-confiscar-ativos-da-coca-cola-na-russia/",
    "f": "CNN Brasil",
    "dt": "2026-12-10T09:16:00-03:00"
+  },
+  {
+   "t": "MP cumpre mandados em AL e outros 2 estados contra suspeitos de sonegar R$ 21 milhões em ICMS",
+   "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/10/mp-cumpre-mandados-em-al-e-outros-2-estados-contra-suspeitos-de-sonegar-r-21-milhoes-em-icms.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T09:15:00-03:00"
   },
   {
    "t": "Air France e KLM têm desempenho acima do esperado no Brasil e ampliam voos",
@@ -890,72 +956,6 @@
    "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/10/velorio-de-marcos-abrahao-reune-amigos-e-moradores-de-rio-bonito.ghtml",
    "f": "g1",
    "dt": "2026-12-10T09:06:00-03:00"
-  },
-  {
-   "t": "Corinthians: empresário de Breno Bidon determina postura em caso de saída",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-empresario-de-breno-bidon-determina-postura-em-caso-de-saida/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T09:05:00-03:00"
-  },
-  {
-   "t": "Elba Ramalho, Festival Coral e Ribeira Boêmia: veja agenda cultural do fim de semana em Natal",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/o-que-fazer-em-natal-e-regiao/noticia/2026/12/10/elba-ramalho-festival-coral-e-ribeira-boemia-veja-agenda-cultural-do-fim-de-semana-em-natal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T09:04:00-03:00"
-  },
-  {
-   "t": "Governo de SP assina aditivo de R$ 3 bilhões para concluir Rodoanel Norte; obra custará quatro vezes o valor previsto por Tarcísio",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/10/governo-de-sp-assina-aditivo-de-r-3-bilhoes-para-concluir-rodoanel-norte-obra-custara-quatro-vezes-o-valor-previsto-por-tarcisio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T09:04:00-03:00"
-  },
-  {
-   "t": "Lula vai contrapor EUA no G20 e Brasil não espera declaração de consenso",
-   "u": "https://www.cnnbrasil.com.br/politica/lula-vai-contrapor-eua-no-g20-e-brasil-nao-espera-declaracao-de-consenso/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T09:02:00-03:00"
-  },
-  {
-   "t": "Jovem acusado de atear fogo na namoradora em São Tomé das Letras é julgado nesta quinta-feira",
-   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/10/julgamento-namorado-ateou-fogo-namorada-sao-tome-das-letras.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T09:02:00-03:00"
-  },
-  {
-   "t": "Sorteio da Copa do Mundo Feminina 2027: tudo que você precisa saber",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-mundo/sorteio-da-copa-do-mundo-feminina-2027-tudo-que-voce-precisa-saber/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T09:01:00-03:00"
-  },
-  {
-   "t": "Dólar abre sessão desta quinta-feira, com inflação dos EUA e pacote fiscal no radar",
-   "u": "https://g1.globo.com/economia/noticia/2026/12/10/dolar-ibovespa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T09:00:00-03:00"
-  },
-  {
-   "t": "Justiça acata pedido de banca e adia provas de concurso da Prefeitura de Campina Grande",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/10/justica-acata-pedido-de-banca-e-adia-provas-de-concurso-da-prefeitura-de-campina-grande.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T08:57:00-03:00"
-  },
-  {
-   "t": "Segunda loja é consumida pelo fogo durante incêndio na Zona Leste de Teresina; bombeiros tentam controlar as chamas",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/10/segunda-loja-teresina.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T08:56:00-03:00"
-  },
-  {
-   "t": "Tentativa de homicídio deixa vítima ferida em Barra Mansa",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/10/tentativa-de-homicidio-deixa-vitima-ferida-em-barra-mansa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T08:56:00-03:00"
-  },
-  {
-   "t": "'Ainda não parece real': Robert Pattinson fala sobre James Bond — enquanto filma 'Batman' e lança 'Duna 3'",
-   "u": "https://g1.globo.com/pop-arte/cinema/noticia/2026/12/10/ainda-nao-parece-real-robert-pattinson-fala-sobre-james-bond-enquanto-filma-batman-e-lanca-duna-3.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T08:55:00-03:00"
   }
  ]
 }
