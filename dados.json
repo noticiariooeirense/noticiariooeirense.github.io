@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T23:45:00-03:00",
+ "atualizado": "2026-12-09T23:55:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -603,28 +603,28 @@
     27,
     38,
     "Garoa",
-    33
+    31
    ],
    [
     "2026-12-11",
     24,
     37,
     "Garoa",
-    51
+    61
    ],
    [
     "2026-12-12",
     24,
     38,
     "Garoa",
-    38
+    41
    ],
    [
     "2026-12-13",
     26,
     38,
     "Garoa",
-    31
+    45
    ]
   ]
  },
@@ -778,10 +778,28 @@
  ],
  "nacional": [
   {
+   "t": "Entenda o projeto do ajuste fiscal e o impacto das medidas na arrecadação",
+   "u": "https://www.cnnbrasil.com.br/economia/entenda-o-projeto-do-ajuste-fiscal-e-o-impacto-das-medidas-na-arrecadacao/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T23:42:00-03:00"
+  },
+  {
    "t": "Câmara rejeita legalização de cigarros eletrônicos após resistência de partidos",
    "u": "https://g1.globo.com/politica/noticia/2026/12/09/camara-rejeita-legalizacao-de-cigarros-eletronicos-apos-resistencia-de-partidos.ghtml",
    "f": "g1",
    "dt": "2026-12-09T23:41:00-03:00"
+  },
+  {
+   "t": "Saiba como votou cada deputado no projeto do ajuste que taxa big techs",
+   "u": "https://www.cnnbrasil.com.br/politica/saiba-como-votou-cada-deputado-no-projeto-do-ajuste-que-taxa-big-techs/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T23:29:00-03:00"
+  },
+  {
+   "t": "CNN Talks debate como enfrentar o crime organizado após a PEC da Segurança",
+   "u": "https://www.cnnbrasil.com.br/nacional/brasil/cnn-talks-debate-como-enfrentar-o-crime-organizado-apos-a-pec-da-seguranca/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T23:25:00-03:00"
   },
   {
    "t": "Escala 5×2 começa em uma semana; veja impactos na economia e nas empresas",
@@ -938,24 +956,6 @@
    "u": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
    "f": "g1",
    "dt": "2026-12-09T21:38:00-03:00"
-  },
-  {
-   "t": "Klabin reduz previsão de investimentos para 2026",
-   "u": "https://www.cnnbrasil.com.br/agro/klabin-reduz-previsao-de-investimentos-para-2026/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T21:37:00-03:00"
-  },
-  {
-   "t": "PF envia ao STF relatórios sobre a relação de Toffoli, Moraes e Nunes com Vorcaro e vê indícios de crimes",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/09/pf-envia-ao-stf-relatorios-sobre-a-relacao-de-toffoli-moraes-e-nunes-com-vorcaro-e-ve-indicios-de-crimes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T21:37:00-03:00"
-  },
-  {
-   "t": "Taxista é morto a tiros dentro do próprio carro na BR-010, em Mãe do Rio, no PA",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/09/taxista-e-morto-a-tiros-dentro-do-proprio-carro-na-br-010-em-mae-do-rio-no-pa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T21:37:00-03:00"
   }
  ]
 }
