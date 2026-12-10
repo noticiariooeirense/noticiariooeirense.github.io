@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T16:15:00-03:00",
+ "atualizado": "2026-12-10T16:25:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,72 @@
  ],
  "nacional": [
   {
+   "t": "Operação prende 15 por ligação com facção e ameaças a policiais na Zona da Mata",
+   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/10/operacao-prende-15-por-ligacao-com-faccao-e-ameacas-a-policiais-na-zona-da-mata.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:21:00-03:00"
+  },
+  {
+   "t": "Ataque cibernético contra Prodepa causa instabilidade em sistemas do governo do Pará",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/10/ataque-cibernetico-contra-prodepa-causa-instabilidade-em-sistemas-do-governo-do-para.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:21:00-03:00"
+  },
+  {
+   "t": "Pai de menino morto em acidente com outras cinco pessoas na Bahia relatou medo e arrependimento por não viajar com filho",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/10/relato-de-pai-de-menino-morto-em-acidente-com-outras-cinco-pessoas-na-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:21:00-03:00"
+  },
+  {
+   "t": "'Quero fazer o básico funcionar', diz deputada eleita Renata Fonseca ao estrear quadro no JT1",
+   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/10/quero-fazer-o-basico-funcionar-diz-deputada-eleita-renata-fonseca-ao-estrear-quadro-no-jt1.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:21:00-03:00"
+  },
+  {
+   "t": "Servidores são investigados por suspeita de agredir adolescentes em unidade socioeducativa de RO",
+   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/10/servidores-sao-investigados-por-suspeita-de-agredir-adolescentes-em-unidade-socioeducativa-de-ro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:19:00-03:00"
+  },
+  {
+   "t": "Parque das Dunas tem três dias de evento gratuito para idosos em Natal; veja programação",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/10/parque-das-dunas-evento-gratuito-idosos-natal-veja-programacao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:16:00-03:00"
+  },
+  {
+   "t": "Motorista de van escolar é preso suspeito de estuprar criança de 10 anos em Jundiaí",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/motorista-de-van-escolar-e-preso-suspeito-de-estuprar-crianca-em-jundiai.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:16:00-03:00"
+  },
+  {
+   "t": "IA da Pax ajuda polícia do Paraná a prender agressores de mulheres",
+   "u": "https://g1.globo.com/pr/parana/especial-publicitario/pax-ia-na-seguranca-publica/noticia/2026/12/10/ia-da-pax-ajuda-policia-do-parana-a-prender-agressores-de-mulheres.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:16:00-03:00"
+  },
+  {
+   "t": "Quase 30 pessoas desaparecem por dia em Minas Gerais, aponta Polícia Civil",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/10/quase-30-pessoas-desaparecem-por-dia-em-minas-gerais-aponta-policia-civil.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:16:00-03:00"
+  },
+  {
+   "t": "SES-MG confirma dois surtos de sarna humana em escolas de Ipatinga",
+   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/10/ses-mg-confirma-dois-surtos-de-sarna-humana-em-escolas-de-ipatinga.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:15:00-03:00"
+  },
+  {
+   "t": "Transparência Internacional critica corte tímido em emendas e alerta para risco de corrupção eleitoral",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/10/transparencia-internacional-critica-corte-timido-em-emendas-e-alerta-para-risco-de-corrupcao-eleitoral.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:15:00-03:00"
+  },
+  {
    "t": "Homem é preso suspeito de expulsar família de casa para vender drogas em Timon, no MA",
    "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/10/homem-e-preso-suspeito-de-expulsar-familia-de-casa-para-vender-drogas-em-timon-no-ma.ghtml",
    "f": "g1",
@@ -890,72 +956,6 @@
    "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/pesquisadora-papel-educacao-violencia-mulher-patriarcado-desafio.ghtml",
    "f": "g1",
    "dt": "2026-12-10T15:57:00-03:00"
-  },
-  {
-   "t": "Justiça solta ex-diretor de Hospital Municipal preso por suspeita de corrupção em Cacoal, RO",
-   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/10/justica-solta-ex-diretor-de-hospital-municipal-preso-por-suspeita-de-corrupcao-em-cacoal-ro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:55:00-03:00"
-  },
-  {
-   "t": "Frente do agro prioriza defesa da renda rural em pacote fiscal",
-   "u": "https://www.cnnbrasil.com.br/agro/frente-do-agro-prioriza-defesa-da-renda-rural-em-pacote-fiscal/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T15:55:00-03:00"
-  },
-  {
-   "t": "Reorganização de áreas do Porto de Santos prevê mudanças e investimento de R$ 3 bilhões; veja o projeto",
-   "u": "https://g1.globo.com/sp/santos-regiao/porto-mar/noticia/2026/12/10/reorganizacao-de-areas-do-porto-de-santos-preve-mudancas-e-investimento-de-r-3-bilhoes-veja-o-projeto.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:53:00-03:00"
-  },
-  {
-   "t": "Dois suspeitos de integrar a 'Gangue do Ouro' são presos em São Gonçalo",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/dois-suspeitos-de-integrar-a-gangue-do-ouro-sao-presos-em-sao-goncalo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:52:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: MG2 de quinta-feira, 10 de dezembro de 2026",
-   "u": "https://g1.globo.com/mg/minas-gerais/videos-mg2/playlist/videos-mg2-de-quinta-feira-10-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:51:00-03:00"
-  },
-  {
-   "t": "Idoso carregado por socorristas após ambulância atolar morre em UPA de Santa Isabel",
-   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/10/idoso-carregado-por-socorristas-apos-ambulancia-atolar-morre-em-upa-de-santa-isabel.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:51:00-03:00"
-  },
-  {
-   "t": "Prefeitura divulga detalhes de colônia de férias com 160 vagas para crianças em Montes Claros",
-   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/10/prefeitura-divulga-detalhes-de-colonia-de-ferias-com-160-vagas-para-criancas-em-montes-claros.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:50:00-03:00"
-  },
-  {
-   "t": "GPTW: Cresol é destaque entre as melhores para trabalhar no setor financeiro",
-   "u": "https://g1.globo.com/pr/parana/especial-publicitario/cresol/guia-de-solucoes-financeiras/noticia/2026/12/10/gptw-cresol-e-destaque-entre-as-melhores-para-trabalhar-no-setor-financeiro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:47:00-03:00"
-  },
-  {
-   "t": "Enquanto MT tem queda na duração de casamentos, município registra 8000% mais uniões que divórcios",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/10/enquanto-mt-tem-queda-na-duracao-de-casamentos-municipio-registra-8000percent-mais-unioes-que-divorcios.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:46:00-03:00"
-  },
-  {
-   "t": "Carnes e queijos são apreendidos em condições insalubres no Mercado do Porto em Cuiabá",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/10/carnes-e-queijos-sao-apreendidos-em-condicoes-insalubres-no-mercado-do-porto-em-cuiaba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:45:00-03:00"
-  },
-  {
-   "t": "MT cria refúgio de 44 mil hectares para proteger onça-pintada no Pantanal",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/10/mt-cria-refugio-de-44-mil-hectares-para-proteger-onca-pintada-no-pantanal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T15:45:00-03:00"
   }
  ]
 }
