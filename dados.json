@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T06:19:00-03:00",
+ "atualizado": "2026-12-10T06:20:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,6 +778,18 @@
  ],
  "nacional": [
   {
+   "t": "Bem-Estar #380 - Métodos anticoncepcionais: principais mitos e como escolher o melhor pra você",
+   "u": "https://g1.globo.com/bemestar/podcast/noticia/2026/12/10/bem-estar-380-metodos-anticoncepcionais-principais-mitos-e-como-escolher-o-melhor-pra-voce.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T06:16:00-03:00"
+  },
+  {
+   "t": "Deputado eleito é preso em Salvador em operação contra lavagem de dinheiro",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/10/politico-alvo-de-operacao-contra-lavagem-de-dinheiro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T06:15:00-03:00"
+  },
+  {
    "t": "PM do Paraná regulamenta uso de redes sociais por policiais e prevê punições para quem descumprir determinações",
    "u": "https://g1.globo.com/pr/parana/noticia/2026/12/10/pm-do-parana-regulamenta-uso-de-redes-sociais-por-policiais-e-preve-punicoes-para-quem-descumprir-determinacoes.ghtml",
    "f": "g1",
@@ -944,18 +956,6 @@
    "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/10/homem-morto-com-barra-de-ferro-em-academia-no-parana.ghtml",
    "f": "g1",
    "dt": "2026-12-10T04:31:00-03:00"
-  },
-  {
-   "t": "Conta de luz deve ter bandeira verde até outubro de 2027, prevê consultoria",
-   "u": "https://www.cnnbrasil.com.br/infra/conta-de-luz-deve-ter-bandeira-verde-ate-outubro-de-2027-preve-consultoria/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T04:30:00-03:00"
-  },
-  {
-   "t": "EDP avalia desinvestir em geração distribuída e mantém foco em redes",
-   "u": "https://www.cnnbrasil.com.br/infra/edp-avalia-desinvestir-em-geracao-distribuida-e-mantem-foco-em-redes/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T04:30:00-03:00"
   }
  ]
 }
