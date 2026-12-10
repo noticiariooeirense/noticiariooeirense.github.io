@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T11:55:00-03:00",
+ "atualizado": "2026-12-10T12:05:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,66 @@
  ],
  "nacional": [
   {
+   "t": "Vereadores aprovam criação de secretaria da Mulher, mas rejeitam emenda sobre atendimento a vítimas de violência em Rio Branco",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/10/vereadores-aprovam-criacao-de-secretaria-da-mulher-mas-rejeitam-emenda-sobre-atendimento-a-vitimas-de-violencia-em-rio-branco.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T12:02:00-03:00"
+  },
+  {
+   "t": "Cursinho gratuito da UFSCar oferece 220 vagas no interior de SP; saiba como participar",
+   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/10/cursinho-gratuito-da-ufscar-oferece-220-vagas-no-interior-de-sp-saiba-como-participar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T12:01:00-03:00"
+  },
+  {
+   "t": "Empresário chinês investigado por disparos em ataque a ocupação feminista alega legítima defesa",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/10/empresario-chines-investigado-por-disparos-em-ataque-a-ocupacao-feminista-alega-legitima-defesa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T12:00:00-03:00"
+  },
+  {
+   "t": "Natal em Guararema: celebre a data com ceia, hospedagem e lazer",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/guararema-acqua-thermas/noticia/2026/12/10/natal-em-guararema-celebre-a-data-com-ceia-hospedagem-e-lazer.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T12:00:00-03:00"
+  },
+  {
+   "t": "Como envolver a família do colaborador fortalece o vínculo com a empresa",
+   "u": "https://g1.globo.com/sp/campinas-regiao/especial-publicitario/cba-cestas-muito-alem-da-tradicao-cba-cestas/noticia/2026/12/10/como-envolver-a-familia-do-colaborador-fortalece-o-vinculo-com-a-empresa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:58:00-03:00"
+  },
+  {
+   "t": "Filha de idoso encontrado em estado de decomposição dentro de casa disse à polícia que corpo era um boneco",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/10/filha-de-idoso-encontrado-em-estado-de-decomposicao-corpo-era-um-boneco.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:57:00-03:00"
+  },
+  {
+   "t": "O que a IA não aprende por você",
+   "u": "https://g1.globo.com/sp/santos-regiao/especial-publicitario/wizard/noticia/2026/12/10/o-que-a-ia-nao-aprende-por-voce.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:57:00-03:00"
+  },
+  {
+   "t": "Relator anuncia ajustes na PEC do ajuste fiscal",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/10/relator-anuncia-ajustes-na-pec-do-ajuste-fiscal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:57:00-03:00"
+  },
+  {
+   "t": "Lista de exigências de Shakira para show em SC tem 50 páginas e pedido curioso envolvendo vodka",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/10/lista-exigencias-shakira-show-balneario-camboriu-pedido-curioso-vodka.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:56:00-03:00"
+  },
+  {
+   "t": "Ouro pode subir até 20% no próximo ano, prevê entidade do setor",
+   "u": "https://www.cnnbrasil.com.br/economia/money/mercado/ouro-pode-subir-ate-20-no-proximo-ano-preve-entidade-do-setor/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T11:54:00-03:00"
+  },
+  {
    "t": "Homem morre e outro fica gravemente ferido após acidente entre carro e moto na BR-230, na Paraíba",
    "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/10/homem-morre-e-outro-fica-gravemente-ferido-apos-acidente-entre-carro-e-moto-na-br-230-na-paraiba.ghtml",
    "f": "g1",
@@ -790,6 +850,12 @@
    "dt": "2026-12-10T11:52:00-03:00"
   },
   {
+   "t": "Banco Central da Suíça mantém juro básico em 0%, com inflação sob controle",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/banco-central-da-suica-mantem-juro-basico-em-0-com-inflacao-sob-controle/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T11:51:00-03:00"
+  },
+  {
    "t": "Venda de R$ 180 mil, tentativas de PIX e crime planejado: o que diz a investigação sobre morte de família em fazenda de Goiás",
    "u": "https://g1.globo.com/go/goias/noticia/2026/12/10/venda-de-r-180-mil-tentativas-de-pix-e-crime-planejado-o-que-diz-a-investigacao-sobre-morte-de-familia-em-fazenda-de-goias.ghtml",
    "f": "g1",
@@ -800,6 +866,18 @@
    "u": "https://g1.globo.com/ap/ao-vivo/assista-ao-bom-dia-amapa-desta-quinta-10.ghtml",
    "f": "g1",
    "dt": "2026-12-10T11:50:00-03:00"
+  },
+  {
+   "t": "Juiz rejeita tentativa de Luigi Mangione de evitar julgamento por homicídio",
+   "u": "https://www.cnnbrasil.com.br/noticias/juiz-rejeita-tentativa-de-luigi-mangione-de-evitar-julgamento-por-homicidio/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T11:49:00-03:00"
+  },
+  {
+   "t": "Nestlé confirma ataque hacker que acessou dados de clientes e funcionários",
+   "u": "https://www.cnnbrasil.com.br/economia/money/tecnologia/nestle-confirma-ataque-hacker-que-acessou-dados-de-clientes-e-funcionarios/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T11:49:00-03:00"
   },
   {
    "t": "Ônibus especial leva visitantes à Cidade do Natal em Campo Grande; veja horários e itinerário",
@@ -826,6 +904,18 @@
    "dt": "2026-12-10T11:46:00-03:00"
   },
   {
+   "t": "Assista ao Gazeta Meio Dia - edição regional",
+   "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-gazeta-meio-dia-edicao-regional.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:45:00-03:00"
+  },
+  {
+   "t": "Corpo de mulher grávida desaparecida durante as chuvas é encontrado no PR",
+   "u": "https://www.cnnbrasil.com.br/nacional/sul/pr/corpo-de-mulher-gravida-desaparecida-durante-as-chuvas-e-encontrado-no-pr/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T11:45:00-03:00"
+  },
+  {
    "t": "Réveillon 2027: após seis anos, virada da Pampulha volta a ter shows e queima de fogos em BH; veja programação",
    "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/10/reveillon-2027-apos-seis-anos-virada-da-pampulha-volta-a-ter-shows-e-queima-de-fogos-em-bh-veja-programacao.ghtml",
    "f": "g1",
@@ -850,6 +940,12 @@
    "dt": "2026-12-10T11:42:00-03:00"
   },
   {
+   "t": "FIA aprova retorno dos motores V8 à Fórmula 1 a partir de 2030",
+   "u": "https://www.cnnbrasil.com.br/esportes/automobilismo/fia-aprova-retorno-dos-motores-v8-a-formula-1-a-partir-de-2030/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T11:41:00-03:00"
+  },
+  {
    "t": "Incêndio atinge galpão que guardava fumo e ração em Arapiraca, no Agreste de Alagoas",
    "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/10/incendio-atinge-galpao-que-guardava-fumo-e-racao-em-arapiraca-no-agreste-de-alagoas.ghtml",
    "f": "g1",
@@ -860,102 +956,6 @@
    "u": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
    "f": "g1",
    "dt": "2026-12-10T11:41:00-03:00"
-  },
-  {
-   "t": "Empresário suspeito de fraudes no RS fechava empresas logo após vencer licitações e é alvo de 2 mil ações trabalhistas, diz polícia",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/10/fraudes-empresario-licitacoes-empresa-acoes-trabalhistas-rs.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:40:00-03:00"
-  },
-  {
-   "t": "'Rainha do Sertanejo': Sula Miranda faz show em MS em comemoração aos 33 anos da UEMS",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/10/rainha-do-sertanejo-sula-miranda-faz-show-em-ms-em-comemoracao-aos-33-anos-da-uems.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:39:00-03:00"
-  },
-  {
-   "t": "Homem é preso por tentativa de feminicídio após atear fogo na esposa em Jaú",
-   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/10/homem-e-preso-por-tentativa-de-feminicidio-apos-atear-fogo-na-esposa-em-jau.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:38:00-03:00"
-  },
-  {
-   "t": "Quatro homens são presos em Manhuaçu após renderem reféns durante roubo",
-   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/10/quatro-homens-sao-presos-em-manhuacu-apos-renderem-refens-durante-roubo-em-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:36:00-03:00"
-  },
-  {
-   "t": "Dono de clínica de estética é preso após fiscalização encontrar botox falso em Campo Grande",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/10/dono-de-clinica-de-estetica-e-preso-apos-fiscalizacao-encontrar-botox-falso-em-campo-grande.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:36:00-03:00"
-  },
-  {
-   "t": "Três pessoas são investigadas por armazenar e compartilhar pornografia infantil em Mossoró",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/10/tres-pessoas-sao-investigadas-por-armazenar-e-compartilhar-pornografia-infantil-em-mossoro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:36:00-03:00"
-  },
-  {
-   "t": "EPTV 1 Campinas ao vivo",
-   "u": "https://g1.globo.com/sp/campinas-regiao/ao-vivo/veja-o-eptv-1-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:36:00-03:00"
-  },
-  {
-   "t": "Garota de programa agredida por casal no Ceará sofreu golpes na barriga operada de lipoaspiração",
-   "u": "https://g1.globo.com/ce/ceara/cariri/noticia/2026/12/10/garota-de-programa-agredida-por-casal-no-ceara-sofreu-golpes-na-barriga-operada-de-lipoaspiracao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:35:00-03:00"
-  },
-  {
-   "t": "Cinco mandados de prisão e seis de busca e apreensão são cumpridos durante operação na BA e no ES",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/10/operacao-vento-norte-ii.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:35:00-03:00"
-  },
-  {
-   "t": "Pai de Meghan Markle deve comparecer à Justiça nesta quinta por acusação de pornografia infantil",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/10/pai-de-meghan-markle-deve-comparecer-a-justica-nesta-quinta-por-acusacao-de-pornografia-infantil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:34:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: BDP de quinta-feira, 10 de dezembro de 2026",
-   "u": "https://g1.globo.com/pa/para/playlist/videos-bdp-de-quinta-feira-10-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:33:00-03:00"
-  },
-  {
-   "t": "Carro da PM é flagrado em vaga preferencial no DF; entenda permissões para veículos oficiais",
-   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/10/carro-da-pm-vaga-preferencial-no-df-entenda-permissoes-para-veiculos-oficiais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:33:00-03:00"
-  },
-  {
-   "t": "Trump diz que os EUA vão estender a trégua comercial com a China",
-   "u": "https://g1.globo.com/economia/noticia/2026/12/10/trump-eua-china-tregua.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:32:00-03:00"
-  },
-  {
-   "t": "Suspeito de matar homem após discussão por jogo de sinuca é preso no TO",
-   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/10/suspeito-de-matar-homem-apos-discussao-por-jogo-de-sinuca-e-preso-no-to.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:32:00-03:00"
-  },
-  {
-   "t": "Projeto que taxa big techs e aumenta imposto sobre bancos: veja como votaram os deputados de Sergipe",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/10/projeto-que-taxa-big-techs-e-aumenta-imposto-sobre-bancos-veja-como-votaram-os-deputados-de-sergipe.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:29:00-03:00"
-  },
-  {
-   "t": "Mulher é alvo de busca e apreensão por suspeita de criar perfis falsos e ameaçar influenciadora na Bahia",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/10/mulher-e-alvo-de-busca-e-apreensao-por-suspeita-de-criar-perfis-falsos-e-ameacar-influenciadora-na-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:29:00-03:00"
   }
  ]
 }
