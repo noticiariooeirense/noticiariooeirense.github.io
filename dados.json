@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T00:56:00-03:00",
+ "atualizado": "2026-12-10T01:06:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -720,6 +720,13 @@
  "voz_t": "05dbb89d37",
  "urgente": [
   {
+   "t": "Português, inglês, espanhol e crioulo haitiano: cidade do RS instala placas em quatro idiomas para orientar sobre enchentes",
+   "s": "Lajeado (RS) instala placas em quatro idiomas para orientar sobre enchentes Quem circula por algumas ruas de Lajeado, na Regiãos dos Vales no RS, pode...",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/10/cidade-rs-placas-quatro-idiomas-orientar-enchentes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T01:00:00-03:00"
+  },
+  {
    "t": "Após mortes no Paraguai e estragos na Argentina, ciclone pode levar ventos de 100 km/h ao Sul",
    "s": "Pedestres enfrentam chuva e vento forte durante temporal no Rio de Janeiro (RJ).",
    "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/10/ciclone-ventos-100-kmh-sul.ghtml",
@@ -767,16 +774,27 @@
    "u": "https://g1.globo.com/mundo/noticia/2026/12/09/helicoptero-de-presidente-da-colombia-e-alvo-de-atentado-uma-pessoa-morreu.ghtml",
    "f": "g1",
    "dt": "2026-12-09T17:55:00-03:00"
-  },
-  {
-   "t": "Bombardeios militares matam 10 supostos integrantes de gangues na Colômbia",
-   "s": "Duas fontes informaram à Reuters que disparos realizados pelas Forças Armadas no departamento de Antioquia mataram possíveis integrantes do grupo Clan del Golfo",
-   "u": "https://www.cnnbrasil.com.br/internacional/bombardeios-militares-matam-supostos-integrantes-de-gangues-na-colombia/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T16:53:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Previsão do tempo hoje para Macapá (AP): sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "u": "https://g1.globo.com/ap/amapa/previsao-do-tempo/noticia/2026/12/10/previsao-do-tempo-hoje-para-macapa-ap-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T01:02:00-03:00"
+  },
+  {
+   "t": "Português, inglês, espanhol e crioulo haitiano: cidade do RS instala placas em quatro idiomas para orientar sobre enchentes",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/10/cidade-rs-placas-quatro-idiomas-orientar-enchentes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T01:00:00-03:00"
+  },
+  {
+   "t": "Influenciadora grávida rasga sapatos e quebra relógios do marido após descobrir traição; VÍDEO",
+   "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/10/influenciadora-gravida-rasga-sapatos-e-quebra-relogios-do-marido-apos-descobrir-traicao-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T01:00:00-03:00"
+  },
   {
    "t": "Governo mobiliza 3,8 mil agentes para combater incêndios no Norte",
    "u": "https://www.cnnbrasil.com.br/nacional/norte/pa/governo-mobiliza-38-mil-agentes-para-combater-incendios-no-norte/",
@@ -938,24 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/escala-5x2-comeca-em-uma-semana-veja-impactos-na-economia-e-nas-empresas/",
    "f": "CNN Brasil",
    "dt": "2026-12-09T23:05:00-03:00"
-  },
-  {
-   "t": "Polícia investiga sumiço de padre no Espírito Santos como assassinato",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/es/policia-investiga-sumico-de-padre-no-espirito-santos-como-assassinato/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T23:05:00-03:00"
-  },
-  {
-   "t": "Enchente arrasta carros que ficaram empilhados no Capão Redondo (SP)",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/enchente-arrasta-carros-que-ficaram-empilhados-no-capao-redondo-sp/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T23:01:00-03:00"
-  },
-  {
-   "t": "Suspeito de ataque contra ocupação de mulheres depõe em SP",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/suspeito-de-ataque-contra-ocupacao-de-mulheres-depoe-em-sp/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T22:59:00-03:00"
   }
  ]
 }
