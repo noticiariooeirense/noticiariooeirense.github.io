@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T22:13:00-03:00",
+ "atualizado": "2026-12-09T22:23:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -784,6 +784,12 @@
    "dt": "2026-12-09T22:09:00-03:00"
   },
   {
+   "t": "Waack: Relatório da PF aumenta a pressão sobre o Supremo",
+   "u": "https://www.cnnbrasil.com.br/politica/waack-relatorio-da-pf-aumenta-a-pressao-sobre-o-supremo/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-09T22:01:00-03:00"
+  },
+  {
    "t": "Quina 7182: aposta única de MT acerta quatro números e ganha R$ 5,1 mil",
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/09/quina-7182-aposta-unica-de-mt-acerta-quatro-numeros-e-ganha-r-51-mil.ghtml",
    "f": "g1",
@@ -946,15 +952,9 @@
    "dt": "2026-12-09T20:51:00-03:00"
   },
   {
-   "t": "Reforma tributária: Senado aprova CBS de 10,5% para 2027",
-   "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/reforma-tributaria-senado-aprova-cbs-de-105-para-2027",
-   "f": "Agência Brasil",
-   "dt": "2026-12-09T20:48:00-03:00"
-  },
-  {
-   "t": "TSE julgará recurso de Bolsonaro no caso da reunião com embaixadores",
-   "u": "https://www.cnnbrasil.com.br/politica/tse-julgara-recurso-de-bolsonaro-no-caso-da-reuniao-com-embaixadores/",
-   "f": "CNN Brasil",
+   "t": "Confira atrações e horários dos festejos de Natal no Centro Histórico de Salvador; programação começa nesta quinta-feira",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/09/festejos-de-natal-no-centro-historico-de-salvador.ghtml",
+   "f": "g1",
    "dt": "2026-12-09T20:48:00-03:00"
   }
  ]
