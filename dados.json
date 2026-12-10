@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T19:03:00-03:00",
+ "atualizado": "2026-12-10T19:13:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,18 @@
  ],
  "nacional": [
   {
+   "t": "Adolescente é apreendido por matar filho de 3 meses ao se irritar com o choro do bebê, diz polícia",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/10/adolescente-e-apreendido-por-matar-filho-de-3-meses-ao-se-irritar-com-o-choro-do-bebe-diz-policia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T19:08:00-03:00"
+  },
+  {
+   "t": "Após 120 dias, plano de contigenciamento de água é encerrado em Uberaba",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/10/apos-120-dias-plano-de-contigenciamento-de-agua-e-encerrado-em-uberaba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T19:04:00-03:00"
+  },
+  {
    "t": "Trânsito na Zona Sul de Aracaju ganha novos semáforos e passa por mudanças a partir desta sexta-feira",
    "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/10/transito-na-zona-sul-de-aracaju-ganha-novos-semaforos-e-passa-por-mudancas-a-partir-desta-sexta-feira.ghtml",
    "f": "g1",
@@ -824,6 +836,12 @@
    "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/10/focos-de-incendio-avancam-em-area-de-mata-de-santana-e-prefeitura-decreta-emergencia.ghtml",
    "f": "g1",
    "dt": "2026-12-10T18:54:00-03:00"
+  },
+  {
+   "t": "Assista ao BATV",
+   "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T18:51:00-03:00"
   },
   {
    "t": "Falta de água em Belém e Ananindeua: vazamento em adutora afeta dezenas de bairros; veja lista",
@@ -938,24 +956,6 @@
    "u": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/10/xande-de-pilares-canta-caetano-veloso-com-feats-com-o-proprio-caetano-em-album-ao-vivo-lancado-quase-dois-anos-depois-da-gravacao-do-show-no-rio.ghtml",
    "f": "g1",
    "dt": "2026-12-10T18:34:00-03:00"
-  },
-  {
-   "t": "Líderes mundiais parabenizam Eisenkot, que será novo premiê de Israel",
-   "u": "https://www.cnnbrasil.com.br/internacional/lideres-mundiais-parabenizam-eisenkot-que-sera-novo-premie-de-israel/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T18:34:00-03:00"
-  },
-  {
-   "t": "Especialista: Eisenkot cumpre principal promessa, que era trocar Netanyahu",
-   "u": "https://www.cnnbrasil.com.br/internacional/especialista-eisenkot-cumpre-principal-promessa-que-era-trocar-netanyahu/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T18:33:00-03:00"
-  },
-  {
-   "t": "Adolescente de 16 anos é internado suspeito de matar homem em briga após carreata pró-Bolsonaro em MS",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/10/adolescente-de-16-anos-e-internado-suspeito-de-matar-homem-em-briga-apos-carreata-pro-bolsonaro-em-ms.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T18:33:00-03:00"
   }
  ]
 }
