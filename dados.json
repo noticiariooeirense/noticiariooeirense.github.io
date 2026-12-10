@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T18:52:00-03:00",
+ "atualizado": "2026-12-10T18:57:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,18 @@
  ],
  "nacional": [
   {
+   "t": "Falta de água em Belém e Ananindeua: vazamento em adutora afeta dezenas de bairros; veja lista",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/10/falta-de-agua-em-belem-e-ananindeua-vazamento-em-adutora-afeta-dezenas-de-bairros-veja-lista.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T18:51:00-03:00"
+  },
+  {
+   "t": "Cratera se abre na BR-393 em Vassouras",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/10/cratera-se-abre-na-br-393-em-vassouras.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T18:51:00-03:00"
+  },
+  {
    "t": "AO VIVO: Assista ao GR2",
    "u": "https://g1.globo.com/pe/petrolina-regiao/ao-vivo/ao-vivo-assista-ao-gr2.ghtml",
    "f": "g1",
@@ -934,28 +946,16 @@
    "dt": "2026-12-10T18:23:00-03:00"
   },
   {
+   "t": "Organizações pedem audiência para denunciar ameaças em favelas",
+   "u": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/organizacoes-pedem-audiencia-para-denunciar-ameacas-em-favelas",
+   "f": "Agência Brasil",
+   "dt": "2026-12-10T18:21:00-03:00"
+  },
+  {
    "t": "Mulher morre e marido fica ferido em colisão entre carro e moto na Linha Vermelha",
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/mulher-morre-e-marido-fica-ferido-em-colisao-entre-carro-e-moto-na-linha-vermelha.ghtml",
    "f": "g1",
    "dt": "2026-12-10T18:21:00-03:00"
-  },
-  {
-   "t": "Líder de facção criminosa do RS foragido há um ano é preso na Bolívia",
-   "u": "https://www.cnnbrasil.com.br/nacional/sul/rs/lider-de-faccao-criminosa-do-rs-foragido-ha-um-ano-e-preso-na-bolivia/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T18:20:00-03:00"
-  },
-  {
-   "t": "Políticos ao redor do mundo parabenizam vitória de Eisenkot",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/10/politicos-ao-redor-do-mundo-parabenizam-vitoria-de-eisenkot.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T18:20:00-03:00"
-  },
-  {
-   "t": "Xuxa anuncia show da turnê de despedida em Belém; veja datas de venda dos ingressos",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/10/xuxa-anuncia-show-da-turne-de-despedida-em-belem-veja-datas-de-venda-dos-ingressos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T18:18:00-03:00"
   }
  ]
 }
