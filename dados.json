@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T12:56:00-03:00",
+ "atualizado": "2026-12-10T13:01:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,18 @@
  ],
  "nacional": [
   {
+   "t": "Quadrilha investigada por fraudes milionárias em licitações e contratos de duas prefeituras é alvo de operação da PF em PE e na PB",
+   "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/10/quadrilha-investigada-por-fraudes-milionarias-em-contratos-e-licitacoes-de-duas-prefeituras-e-alvo-de-operacao-da-pf-em-pe-e-na-pb.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T12:56:00-03:00"
+  },
+  {
+   "t": "Matrículas 2027: redes estadual e municipal do Amazonas terão mais de 350 mil vagas; veja calendários",
+   "u": "https://g1.globo.com/am/amazonas/utilidade-publica/noticia/2026/12/10/matriculas-2027-redes-estadual-e-municipal-do-amazonas-terao-mais-de-350-mil-vagas-veja-calendarios.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T12:54:00-03:00"
+  },
+  {
    "t": "SpaceX anuncia projeto de superinteligência artificial e prevê US$ 164 bilhões em investimentos",
    "u": "https://g1.globo.com/tecnologia/noticia/2026/12/10/spacex-anuncia-projeto-de-superinteligencia-artificial-e-preve-us-164-bilhoes-em-investimentos.ghtml",
    "f": "g1",
@@ -892,6 +904,12 @@
    "dt": "2026-12-10T12:25:00-03:00"
   },
   {
+   "t": "Novas reservas particulares naturais protegem 5,3 mil hectares",
+   "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/novas-reservas-particulares-naturais-protegem-53-mil-hectares",
+   "f": "Agência Brasil",
+   "dt": "2026-12-10T12:21:00-03:00"
+  },
+  {
    "t": "Projeto do reajuste de salários do governador recebe 17 emendas e votação é adiada",
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/projeto-reajuste-de-salarios-do-governador.ghtml",
    "f": "g1",
@@ -938,24 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/pop/tv/castelo-ra-tim-bum-volta-aos-palcos-em-2027-com-elenco-original/",
    "f": "CNN Brasil",
    "dt": "2026-12-10T12:13:00-03:00"
-  },
-  {
-   "t": "Por que Jesus pode ter nascido antes do ano 1 do nosso calendário",
-   "u": "https://g1.globo.com/ciencia/noticia/2026/12/10/por-que-jesus-pode-ter-nascido-antes-do-ano-1-do-nosso-calendario.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T12:12:00-03:00"
-  },
-  {
-   "t": "Motorista usa IA para falsificar documento de veículo e é preso na Grande SP",
-   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/10/motorista-usa-ia-para-falsificar-documento-de-veiculo-e-e-preso-em-aruja.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T12:12:00-03:00"
-  },
-  {
-   "t": "Moradores de 12 cidades do Paraná podem sacar até R$ 6,2 mil do FGTS após tempestades; veja quais e como pedir",
-   "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/10/moradores-de-12-cidades-do-parana-podem-sacar-fgts.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T12:11:00-03:00"
   }
  ]
 }
