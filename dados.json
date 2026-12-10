@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T12:26:00-03:00",
+ "atualizado": "2026-12-10T12:31:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,24 @@
  ],
  "nacional": [
   {
+   "t": "Van com 14 pacientes e acompanhantes é roubada por criminosos armados no RJ",
+   "u": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/10/van-com-14-pacientes-e-acompanhantes-e-roubada-por-criminosos-armados-no-rj.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T12:27:00-03:00"
+  },
+  {
+   "t": "Câmara de Sorocaba antecipa eleição da Mesa Diretora; oposição acusa presidência de 'golpe'",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/camara-de-sorocaba-antecipa-eleicao-da-mesa-diretora.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T12:25:00-03:00"
+  },
+  {
+   "t": "Incêndio destrói carros dentro de oficina mecânica em Guarujá; VÍDEO",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/10/incendio-destroi-carros-dentro-de-oficina-mecanica-em-guaruja-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T12:25:00-03:00"
+  },
+  {
    "t": "Projeto do reajuste de salários do governador recebe 17 emendas e votação é adiada",
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/projeto-reajuste-de-salarios-do-governador.ghtml",
    "f": "g1",
@@ -938,24 +956,6 @@
    "u": "https://g1.globo.com/sp/campinas-regiao/especial-publicitario/cba-cestas-muito-alem-da-tradicao-cba-cestas/noticia/2026/12/10/como-envolver-a-familia-do-colaborador-fortalece-o-vinculo-com-a-empresa.ghtml",
    "f": "g1",
    "dt": "2026-12-10T11:58:00-03:00"
-  },
-  {
-   "t": "Filha de idoso encontrado em estado de decomposição dentro de casa disse à polícia que corpo era um boneco",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/10/filha-de-idoso-encontrado-em-estado-de-decomposicao-corpo-era-um-boneco.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:57:00-03:00"
-  },
-  {
-   "t": "O que a IA não aprende por você",
-   "u": "https://g1.globo.com/sp/santos-regiao/especial-publicitario/wizard/noticia/2026/12/10/o-que-a-ia-nao-aprende-por-voce.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:57:00-03:00"
-  },
-  {
-   "t": "Relator anuncia ajustes na PEC do ajuste fiscal",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/10/relator-anuncia-ajustes-na-pec-do-ajuste-fiscal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:57:00-03:00"
   }
  ]
 }
