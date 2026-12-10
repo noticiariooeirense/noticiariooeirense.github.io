@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T14:13:00-03:00",
+ "atualizado": "2026-12-10T14:23:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,10 +778,88 @@
  ],
  "nacional": [
   {
+   "t": "Defesa de Daniel Alves comemora decisão que manteve absolvição por estupro",
+   "u": "https://www.cnnbrasil.com.br/nacional/brasil/defesa-de-daniel-alves-comemora-decisao-que-manteve-absolvicao-por-estupro/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T14:21:00-03:00"
+  },
+  {
+   "t": "Fifa suspende Prêmio da Paz após polêmica com Trump",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/fifa-suspende-premio-da-paz-apos-polemica-com-trump/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T14:18:00-03:00"
+  },
+  {
+   "t": "“Ia ser uma catástrofe”, diz morador que resgatou mais de 30 pessoas com o próprio barco em inundação em Piracicaba",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/10/ia-ser-uma-catastrofe-diz-morador-que-resgatou-mais-de-30-pessoas-com-o-proprio-barco-em-inundacao-em-piracicaba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T14:17:00-03:00"
+  },
+  {
+   "t": "Criança de 5 anos morre após cair de prédio em Águas Claras, no DF",
+   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/10/crianca-de-5-anos-morre-apos-cair-de-predio-em-aguas-claras-no-df.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T14:16:00-03:00"
+  },
+  {
+   "t": "Caso tire Netanyahu do poder, como Eisenkot deve mudar o governo de Israel",
+   "u": "https://www.cnnbrasil.com.br/internacional/como-eisenkot-deve-mudar-o-governo-de-israel/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T14:16:00-03:00"
+  },
+  {
+   "t": "Suspeito morre em troca de tiros com o Bope durante patrulhamento em Macapá",
+   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/10/suspeito-morre-em-troca-de-tiros-com-o-bope-durante-patrulhamento-em-macapa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T14:15:00-03:00"
+  },
+  {
+   "t": "Câmara deve votar ainda hoje PEC do ajuste fiscal aprovada pelo Senado",
+   "u": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T14:14:00-03:00"
+  },
+  {
+   "t": "Campo Grande abre inscrições para programa que paga R$ 500 de auxílio-moradia para indígenas",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/10/campo-grande-abre-inscricoes-para-programa-que-paga-r-500-de-auxilio-moradia-para-indigenas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T14:13:00-03:00"
+  },
+  {
+   "t": "Cobrança de IR pode afetar atratividade de títulos isentos frente aos CDBs",
+   "u": "https://www.cnnbrasil.com.br/economia/money/mercado/cobranca-de-ir-sobre-titulos-isentos-pode-afetar-atratividade-de-renda-fixa/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T14:13:00-03:00"
+  },
+  {
+   "t": "Uece abre inscrições para 676 vagas em cursos de idiomas em Fortaleza",
+   "u": "https://g1.globo.com/ce/ceara/suachance/noticia/2026/12/10/uece-abre-inscricoes-para-676-vagas-em-cursos-de-idiomas-em-fortaleza.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T14:12:00-03:00"
+  },
+  {
+   "t": "China mantém previsões para soja e milho 26/27; reduz importação de açúcar",
+   "u": "https://www.cnnbrasil.com.br/agro/china-mantem-previsoes-para/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T14:12:00-03:00"
+  },
+  {
+   "t": "Acidente com torre que causou morte de 6 trabalhadores é o mais trágico registrado em MG em 2026",
+   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/10/acidente-com-torre-que-causou-morte-de-6-trabalhadores-e-o-mais-tragico-registrado-em-mg-em-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T14:11:00-03:00"
+  },
+  {
    "t": "Bolo com rato morto: dona e gerente de loja de Porto Alegre são indiciados e polícia aponta irregularidades sanitárias",
    "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/10/bolo-com-rato-porto-alegre-indiciados-irregularidades-sanitarias.ghtml",
    "f": "g1",
    "dt": "2026-12-10T14:10:00-03:00"
+  },
+  {
+   "t": "Óculos de IA do Google chegaram para desafiar a Meta; CNN testou",
+   "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/oculos-de-ia-do-google-chegaram-para-desafiar-a-meta-cnn-testou/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T14:08:00-03:00"
   },
   {
    "t": "Cliente é condenado após pedir R$ 32 mil por cobrança de R$ 0,02 a mais em compra em MT",
@@ -850,112 +928,34 @@
    "dt": "2026-12-10T13:59:00-03:00"
   },
   {
+   "t": "Eisenkot, rival de Netanyahu, promete novo capítulo de unidade e reparação",
+   "u": "https://www.cnnbrasil.com.br/internacional/eisenkot-rival-de-netanyahu-promete-novo-capitulo-de-unidade-e-reparacao/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T13:58:00-03:00"
+  },
+  {
+   "t": "Mercado espera forte concorrência para leilão da Cagece",
+   "u": "https://www.cnnbrasil.com.br/infra/mercado-espera-forte-concorrencia-para-leilao-da-cagece/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T13:55:00-03:00"
+  },
+  {
    "t": "Justiça paralisa obras de clube de luxo na Ilha Rasa, em Búzios",
    "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/10/justica-paralisa-obras-de-clube-de-luxo-na-ilha-rasa-em-buzios.ghtml",
    "f": "g1",
    "dt": "2026-12-10T13:54:00-03:00"
   },
   {
+   "t": "Precisamos de “algo mais robusto” na economia, diz Eduardo Riedel à CNN",
+   "u": "https://www.cnnbrasil.com.br/politica/precisamos-de-algo-mais-robusto-na-economia-diz-eduardo-riedel-a-cnn/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T13:53:00-03:00"
+  },
+  {
    "t": "Cliente de loja de pneus diz que ficou com carro retido após serviço de R$ 836 saltar para R$ 9 mil em Ribeirão Preto, SP",
    "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/10/cliente-de-loja-de-pneus-diz-que-ficou-com-carro-retido-apos-servico-de-r-836-saltar-para-r-9-mil-em-ribeirao-preto-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-10T13:53:00-03:00"
-  },
-  {
-   "t": "Cobrança de IOF em LCI tira 1,4 mi do mercado, projeta Abrainc",
-   "u": "https://www.cnnbrasil.com.br/economia/money/mercado/cobranca-de-iof-em-lci-tira-14-mi-do-mercado-projeta-abrainc/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T13:52:00-03:00"
-  },
-  {
-   "t": "Ganhador de mais de R$ 700 mil na Lotofácil foi a agência horas após o resultado para resgatar prêmio, diz Caixa",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/10/ganhador-de-mais-de-r-700-mil-na-lotofacil-foi-a-agencia-horas-apos-o-resultado-para-resgatar-premio-diz-caixa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T13:49:00-03:00"
-  },
-  {
-   "t": "Governo de SP assina aditivo de R$ 3 bilhões para concluir Rodoanel Norte",
-   "u": "https://www.cnnbrasil.com.br/infra/governo-de-sp-assina-aditivo-de-r-3-bilhoes-para-concluir-rodoanel-norte/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T13:47:00-03:00"
-  },
-  {
-   "t": "Reino Unido proíbe entrada de cidadãos de um país inteiro pela 1ª vez",
-   "u": "https://www.cnnbrasil.com.br/internacional/reino-unido-proibe-entrada-de-cidadaos-de-um-pais-inteiro-pela-1a-vez/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T13:46:00-03:00"
-  },
-  {
-   "t": "Casal de onças-pintadas 'recepciona' fazendeiro na entrada de fazenda no Pantanal de MS; VÍDEO",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/10/casal-de-oncas-pintadas-recepciona-fazendeiro-na-entrada-de-fazenda-no-pantanal-de-ms-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T13:45:00-03:00"
-  },
-  {
-   "t": "Italac chega ao Nordeste e adquire ativos industriais da Laticínios Rezende",
-   "u": "https://www.cnnbrasil.com.br/agro/italac-chega-ao-nordeste-e-adquire-ativos-industriais-da-laticinios-rezende/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T13:45:00-03:00"
-  },
-  {
-   "t": "Armas, carros de alto padrão e cadeira de rodas: veja o que foi apreendido em operação contra suspeitos de tentar resgatar 'Pablo Escobar de Goiás'",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/10/armas-carros-de-alto-padrao-e-cadeira-de-rodas-veja-o-que-foi-apreendido-em-operacao-contra-suspeitos-de-tentar-resgatar-pablo-escobar-de-goias.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T13:44:00-03:00"
-  },
-  {
-   "t": "Técnico de enfermagem estupra paciente de câncer internada para tratamento em hospital de SC",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/10/tecnico-de-enfermagem-estupra-paciente-cancer-joinville.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T13:43:00-03:00"
-  },
-  {
-   "t": "Polícia apreende adolescente suspeito de exigir automutilação e suicídio após obter fotos íntimas de meninas no interior de SP",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/10/policia-apreende-adolescente-suspeito-de-exigir-automutilacao-e-suicidio-apos-obter-fotos-intimas-de-meninas-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T13:42:00-03:00"
-  },
-  {
-   "t": "Idoso é encontrado morto dentro de casa após latrocínio na zona rural de Novo Cruzeiro",
-   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/10/idoso-e-encontrado-morto-dentro-de-casa-apos-latrocinio-na-zona-rural-de-novo-cruzeiro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T13:41:00-03:00"
-  },
-  {
-   "t": "Passarela usada por funcionários do aeroporto de Guarulhos é interditada após queda de barreira causada pela chuva",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/10/passarela-usada-por-funcionarios-do-aeroporto-de-guarulhos-e-interditada-apos-queda-de-barreira-causada-pela-chuva.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T13:40:00-03:00"
-  },
-  {
-   "t": "Entenda como fica a escala 5×2 se STF não decidir antes da transição",
-   "u": "https://www.cnnbrasil.com.br/politica/entenda-como-fica-a-escala-5x2-se-stf-nao-decidir-antes-da-transicao/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T13:40:00-03:00"
-  },
-  {
-   "t": "Um mês após triplo feminicídio por atropelamento, suspeito continua foragido no TO",
-   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/10/um-mes-apos-triplo-feminicidio-por-atropelamento-suspeito-continua-foragido-no-to.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T13:35:00-03:00"
-  },
-  {
-   "t": "LEGO inaugura primeira loja em Brasília com experiências interativas e atividades para fãs",
-   "u": "https://g1.globo.com/especial-publicitario/lego/noticia/2026/12/10/lego-inaugura-primeira-loja-em-brasilia-com-experiencias-interativas-e-atividades-para-fas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T13:35:00-03:00"
-  },
-  {
-   "t": "Dois homens morrem baleados pela PM durante operação em Paraisópolis, na Zona Sul de SP",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/10/dois-homens-morrem-baleados-pela-pm-durante-operacao-em-paraisopolis-na-zona-sul-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T13:35:00-03:00"
-  },
-  {
-   "t": "Rogério Flausino, do Jota Quest, é entrevistado no g1 Ouviu ao vivo desta quinta-feira (10)",
-   "u": "https://g1.globo.com/pop-arte/musica/ao-vivo/rogerio-flausino-do-jota-quest-e-entrevistado-no-g1-ouviu-ao-vivo-desta-quinta-feira-10.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T13:34:00-03:00"
   }
  ]
 }
