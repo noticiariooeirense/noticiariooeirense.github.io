@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T14:23:00-03:00",
+ "atualizado": "2026-12-10T14:33:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,10 +778,34 @@
  ],
  "nacional": [
   {
+   "t": "Receita Federal e Polícia Civil fazem operação contra produtos falsificados em Caruaru",
+   "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/10/receita-federal-e-policia-civil-fazem-operacao-contra-produtos-falsificados-em-caruaru.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T14:24:00-03:00"
+  },
+  {
+   "t": "Morte de padre no ES: suspeito confessou crime e indicou localização do corpo por chamada de vídeo",
+   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/10/morte-de-padre-no-es-suspeito-confessou-crime-e-indicou-localizacao-do-corpo-por-chamada-de-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T14:22:00-03:00"
+  },
+  {
+   "t": "Dupla se passa por clientes e agride vendedor com taco de beisebol em assalto a loja de celulares; VÍDEO",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/10/dupla-se-passa-por-clientes-e-agride-vendedor-com-taco-de-beisebol-em-assalto-a-loja-de-celulares-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T14:21:00-03:00"
+  },
+  {
    "t": "Defesa de Daniel Alves comemora decisão que manteve absolvição por estupro",
    "u": "https://www.cnnbrasil.com.br/nacional/brasil/defesa-de-daniel-alves-comemora-decisao-que-manteve-absolvicao-por-estupro/",
    "f": "CNN Brasil",
    "dt": "2026-12-10T14:21:00-03:00"
+  },
+  {
+   "t": "Projeto que taxa big techs e aumenta imposto sobre bancos: veja como votaram os deputados do Acre",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/10/projeto-que-taxa-big-techs-e-aumenta-imposto-sobre-bancos-veja-como-votaram-os-deputados-do-acre.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T14:20:00-03:00"
   },
   {
    "t": "Fifa suspende Prêmio da Paz após polêmica com Trump",
@@ -932,30 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/internacional/eisenkot-rival-de-netanyahu-promete-novo-capitulo-de-unidade-e-reparacao/",
    "f": "CNN Brasil",
    "dt": "2026-12-10T13:58:00-03:00"
-  },
-  {
-   "t": "Mercado espera forte concorrência para leilão da Cagece",
-   "u": "https://www.cnnbrasil.com.br/infra/mercado-espera-forte-concorrencia-para-leilao-da-cagece/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T13:55:00-03:00"
-  },
-  {
-   "t": "Justiça paralisa obras de clube de luxo na Ilha Rasa, em Búzios",
-   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/10/justica-paralisa-obras-de-clube-de-luxo-na-ilha-rasa-em-buzios.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T13:54:00-03:00"
-  },
-  {
-   "t": "Precisamos de “algo mais robusto” na economia, diz Eduardo Riedel à CNN",
-   "u": "https://www.cnnbrasil.com.br/politica/precisamos-de-algo-mais-robusto-na-economia-diz-eduardo-riedel-a-cnn/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T13:53:00-03:00"
-  },
-  {
-   "t": "Cliente de loja de pneus diz que ficou com carro retido após serviço de R$ 836 saltar para R$ 9 mil em Ribeirão Preto, SP",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/10/cliente-de-loja-de-pneus-diz-que-ficou-com-carro-retido-apos-servico-de-r-836-saltar-para-r-9-mil-em-ribeirao-preto-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T13:53:00-03:00"
   }
  ]
 }
