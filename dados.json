@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T19:23:00-03:00",
+ "atualizado": "2026-12-10T19:33:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -720,6 +720,13 @@
  "voz_t": "ac627a1186",
  "urgente": [
   {
+   "t": "Terremoto de magnitude 4,6 atinge Venezuela, diz agência dos EUA",
+   "s": "Presidente interina Delcy Rodríguez afirmou que não houve relatos de danos significativos;",
+   "u": "https://www.cnnbrasil.com.br/internacional/terremoto-de-magnitude-46-atinge-venezuela-diz-agencia-dos-eua/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T19:16:00-03:00"
+  },
+  {
    "t": "Novo premiê de Israel promete criar comissão para investigar ataque terrorista do Hamas",
    "s": "Gadi Eisenkot é eleito primeiro-ministro de Israel e dá fim a 'Era Netanyahu' O novo primeiro-ministro de Israel, Gadi Eisenkot, prometeu nesta quinta-feira...",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/10/novo-premie-de-israel-promete-criar-comissao-para-investigar-ataque-terrorista-do-hamas.ghtml",
@@ -767,16 +774,51 @@
    "u": "https://www.cnnbrasil.com.br/infra/mme-cobra-medidas-da-aneel-apos-queda-de-torre-da-axia-deixar-seis-mortos/",
    "f": "CNN Brasil",
    "dt": "2026-12-10T16:32:00-03:00"
-  },
-  {
-   "t": "Ataque ucraniano na Rússia mata 14 e deixa mais de 70 feridos, diz governo",
-   "s": "Autoridades de Volodymyr Zelensky afirmam que realizaram operação contra fábrica de drones; operação foi registrada na cidade de Taganrog, sul do país",
-   "u": "https://www.cnnbrasil.com.br/internacional/ataque-ucraniano-na-russia-mata-e-deixa-feridos-diz-governo/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T16:22:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Presidente do TCE-SP promete ampliar uso de IA, reforçar fiscalização e alerta prefeitos para ano pré-eleitoral",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/presidente-do-tce-sp-promete-ampliar-uso-de-ia-reforcar-fiscalizacao-e-alerta-prefeitos-para-ano-pre-eleitoral.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T19:25:00-03:00"
+  },
+  {
+   "t": "Justiça determina bloqueio de R$ 1,6 milhão das contas do governo do TO para garantir abastecimento de hospital",
+   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/10/justica-determina-bloqueio-de-r-16-milhao-das-contas-do-governo-do-to-para-garantir-abastecimento-de-hospital.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T19:25:00-03:00"
+  },
+  {
+   "t": "Clientes denunciam empresário por golpes na venda de placas de energia solar no Ceará",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/10/clientes-denunciam-empresario-por-golpes-na-venda-de-placas-de-energia-solar-no-ceara.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T19:24:00-03:00"
+  },
+  {
+   "t": "Corpo esquartejado é encontrado em malas na beira de rodovia em Campo Limpo Paulista",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/corpo-em-malas-campo-limpo-paulista.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T19:24:00-03:00"
+  },
+  {
+   "t": "Rodovias Antônio Romano Schincariol e Castello Branco passam por obras até domingo; veja trechos",
+   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/10/rodovias-antonio-romano-schincariol-e-castello-branco-passam-por-obras-ate-domingo-veja-trechos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T19:23:00-03:00"
+  },
+  {
+   "t": "Movimento contrário a incinerador de lixo em Perus rebate Nunes e diz que protestos são baseados em estudos técnicos",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/10/movimento-contrario-a-incinerador-de-lixo-em-perus-rebate-nunes-e-diz-que-protestos-sao-baseados-em-estudos-tecnicos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T19:22:00-03:00"
+  },
+  {
+   "t": "Cerca de 160 crianças recebem presentes de Natal em escola de Manaus; veja como adotar cartinhas dos Correios",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/10/cerca-de-160-criancas-recebem-presentes-de-natal-em-escola-de-manaus-veja-como-adotar-cartinhas-dos-correios.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T19:19:00-03:00"
+  },
   {
    "t": "MP investiga compra de R$ 52 milhões em livros pelo governo do AM após cancelamento de verba da merenda",
    "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/10/mp-investiga-compra-de-r-52-milhoes-em-livros-pelo-governo-do-am-apos-cancelamento-de-verba-da-merenda.ghtml",
@@ -788,6 +830,12 @@
    "u": "https://g1.globo.com/ac/acre/noticia/2026/12/10/prisao-suspeita-de-matar-o-irmao-no-acre.ghtml",
    "f": "g1",
    "dt": "2026-12-10T19:17:00-03:00"
+  },
+  {
+   "t": "Terremoto de magnitude 4,6 atinge Venezuela, diz agência dos EUA",
+   "u": "https://www.cnnbrasil.com.br/internacional/terremoto-de-magnitude-46-atinge-venezuela-diz-agencia-dos-eua/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T19:16:00-03:00"
   },
   {
    "t": "Paraná confirma 20º tornado em 2026; fenômeno teve ventos entre 116 km/h e 180 km/h",
@@ -850,6 +898,18 @@
    "dt": "2026-12-10T19:08:00-03:00"
   },
   {
+   "t": "Bayer Leverkusen goleia Besiktas e segue na caça ao líder da Europa League",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/bayer-leverkusen-goleia-besiktas-e-segue-na-caca-ao-lider-da-europa-league/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T19:06:00-03:00"
+  },
+  {
+   "t": "Ações policiais terminam em prisão em 85,1% dos casos no Brasil",
+   "u": "https://www.cnnbrasil.com.br/nacional/brasil/acoes-policiais-terminam-em-prisao-em-851-dos-casos-no-brasil/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T19:06:00-03:00"
+  },
+  {
    "t": "Após 120 dias, plano de contigenciamento de água é encerrado em Uberaba",
    "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/10/apos-120-dias-plano-de-contigenciamento-de-agua-e-encerrado-em-uberaba.ghtml",
    "f": "g1",
@@ -886,76 +946,16 @@
    "dt": "2026-12-10T18:56:00-03:00"
   },
   {
+   "t": "Nunes Marques elogia Lula e defende diálogo em discurso na diplomação",
+   "u": "https://www.cnnbrasil.com.br/politica/nunes-marques-elogia-lula-e-defende-dialogo-em-discurso-na-diplomacao/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T18:55:00-03:00"
+  },
+  {
    "t": "Piauí registrou 514 incêndios em estabelecimentos comerciais desde 2021; Teresina concentra 80% dos casos",
    "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/10/piaui-incendios-estabelecimentos-comerciais.ghtml",
    "f": "g1",
    "dt": "2026-12-10T18:55:00-03:00"
-  },
-  {
-   "t": "Sesab anuncia fechamento do Hospital Lopes Rodrigues em Feira de Santana",
-   "u": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/10/fechamento-de-hospital-em-feira-de-santana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T18:55:00-03:00"
-  },
-  {
-   "t": "Focos de incêndio avançam em área de mata de Santana, e prefeitura decreta emergência",
-   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/10/focos-de-incendio-avancam-em-area-de-mata-de-santana-e-prefeitura-decreta-emergencia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T18:54:00-03:00"
-  },
-  {
-   "t": "Assista ao BATV",
-   "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T18:51:00-03:00"
-  },
-  {
-   "t": "Falta de água em Belém e Ananindeua: vazamento em adutora afeta dezenas de bairros; veja lista",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/10/falta-de-agua-em-belem-e-ananindeua-vazamento-em-adutora-afeta-dezenas-de-bairros-veja-lista.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T18:51:00-03:00"
-  },
-  {
-   "t": "Cratera se abre na BR-393 em Vassouras",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/10/cratera-se-abre-na-br-393-em-vassouras.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T18:51:00-03:00"
-  },
-  {
-   "t": "AO VIVO: Assista ao GR2",
-   "u": "https://g1.globo.com/pe/petrolina-regiao/ao-vivo/ao-vivo-assista-ao-gr2.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T18:49:00-03:00"
-  },
-  {
-   "t": "Motorista de uber é preso suspeito de estuprar enteada após fingir estar bêbado, em João Pessoa",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/10/motorista-de-uber-e-preso-suspeito-de-estuprar-enteada-apos-fingir-estar-bebado-em-joao-pessoa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T18:49:00-03:00"
-  },
-  {
-   "t": "Homem acusado de matar ex-namorada e amiga é condenado a 24 anos de prisão em Jacareí, SP",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/10/homem-acusado-de-matar-ex-namorada-e-amiga-e-condenado-a-24-anos-de-prisao-em-jacarei-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T18:48:00-03:00"
-  },
-  {
-   "t": "EPTV 2 Campinas ao vivo",
-   "u": "https://g1.globo.com/sp/campinas-regiao/ao-vivo/veja-o-eptv-2-campinas-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T18:45:00-03:00"
-  },
-  {
-   "t": "PEC do ajuste aprovada no Senado viabiliza doação de empresa para campanhas",
-   "u": "https://www.cnnbrasil.com.br/politica/pec-do-ajuste-aprovada-no-senado-viabiliza-doacao-de-empresa-para-campanhas/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T18:43:00-03:00"
-  },
-  {
-   "t": "Manutenção pode deixar bairros da região do Parque Morumbi sem água nesta sexta-feira, em Mogi das Cruzes",
-   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/10/manutencao-pode-deixar-bairros-da-regiao-do-parque-morumbi-sem-agua-nesta-sexta-feira-em-mogi-das-cruzes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T18:43:00-03:00"
   }
  ]
 }
