@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T12:16:00-03:00",
+ "atualizado": "2026-12-10T12:21:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,24 @@
  ],
  "nacional": [
   {
+   "t": "Calor intenso exige cuidados com a hidratação dos pets; veja principais orientações",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/tem-mais-pet/noticia/2026/12/10/calor-intenso-exige-cuidados-com-a-hidratacao-dos-pets-veja-principais-orientacoes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T12:15:00-03:00"
+  },
+  {
+   "t": "Incra fecha acordo de R$ 19,3 milhões para regularizar território quilombola em Cachoeira",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/10/incra-fecha-acordo-de-r-193-milhoes-para-regularizar-territorio-quilombola-em-cachoeira.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T12:15:00-03:00"
+  },
+  {
+   "t": "Morre paciente que estava internado com suspeita de mpox em Guaíra, SP",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/10/morre-paciente-que-estava-internado-com-suspeita-de-mpox-em-guaira-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T12:14:00-03:00"
+  },
+  {
    "t": "Por que Jesus pode ter nascido antes do ano 1 do nosso calendário",
    "u": "https://g1.globo.com/ciencia/noticia/2026/12/10/por-que-jesus-pode-ter-nascido-antes-do-ano-1-do-nosso-calendario.ghtml",
    "f": "g1",
@@ -938,24 +956,6 @@
    "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/caminhao-pega-fogo-e-interdita-anel-viario-de-campinas.ghtml",
    "f": "g1",
    "dt": "2026-12-10T11:52:00-03:00"
-  },
-  {
-   "t": "Banco Central da Suíça mantém juro básico em 0%, com inflação sob controle",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/banco-central-da-suica-mantem-juro-basico-em-0-com-inflacao-sob-controle/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T11:51:00-03:00"
-  },
-  {
-   "t": "Venda de R$ 180 mil, tentativas de PIX e crime planejado: o que diz a investigação sobre morte de família em fazenda de Goiás",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/10/venda-de-r-180-mil-tentativas-de-pix-e-crime-planejado-o-que-diz-a-investigacao-sobre-morte-de-familia-em-fazenda-de-goias.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:51:00-03:00"
-  },
-  {
-   "t": "Assista ao JAP1 desta quinta (10)",
-   "u": "https://g1.globo.com/ap/ao-vivo/assista-ao-bom-dia-amapa-desta-quinta-10.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T11:50:00-03:00"
   }
  ]
 }
