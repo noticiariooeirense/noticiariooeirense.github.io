@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T13:22:00-03:00",
+ "atualizado": "2026-12-10T13:32:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,48 @@
  ],
  "nacional": [
   {
+   "t": "Homem é preso suspeito de tentar roubar caminhão em Itatiba; comparsa fugiu",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/homem-e-preso-suspeito-de-tentar-roubar-caminhao-em-itatiba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T13:28:00-03:00"
+  },
+  {
+   "t": "Governador eleito anuncia advogado como chefe da Comunicação de Roraima",
+   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/10/governador-eleito-anuncia-advogado-como-chefe-da-comunicacao-de-roraima.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T13:28:00-03:00"
+  },
+  {
+   "t": "Homem é preso por estupro de vulnerável após engravidar adolescente de 13 anos em RO",
+   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/10/homem-e-preso-por-estupro-de-vulneravel-apos-engravidar-adolescente-de-13-anos-em-ro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T13:27:00-03:00"
+  },
+  {
+   "t": "ASSISTA: Senado discute projeto que taxa big techs e aumenta imposto sobre bancos",
+   "u": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T13:24:00-03:00"
+  },
+  {
+   "t": "Homem que morreu atropelado por ônibus ao ser empurrado por assaltante era PM aposentado",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/10/homem-que-morreu-atropelado-por-onibus-ao-ser-empurrado-por-assaltante-era-pm-aposentado.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T13:24:00-03:00"
+  },
+  {
+   "t": "Ataques hackers atingem sistemas nos EUA, dados de passageiros em Singapura e arquivos da Nestlé",
+   "u": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/10/hacker-onda-nestle-singapura.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T13:23:00-03:00"
+  },
+  {
+   "t": "Operação mira grupo suspeito de furtar R$ 1 milhão em cabos de energia em Natal",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/10/operacao-mira-grupo-suspeito-de-furtar-r-1-milhao-em-cabos-de-energia-em-natal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T13:21:00-03:00"
+  },
+  {
    "t": "Juiz rejeita tentativa de Luigi Mangione de evitar julgamento estadual",
    "u": "https://www.cnnbrasil.com.br/internacional/juiz-rejeita-tentativa-de-luigi-mangione-de-evitar-julgamento-estadual/",
    "f": "CNN Brasil",
@@ -914,48 +956,6 @@
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/depoimentos-juri-produtor-morte-jeff-machado.ghtml",
    "f": "g1",
    "dt": "2026-12-10T12:59:00-03:00"
-  },
-  {
-   "t": "Corpo de homem é encontrado em represa no Rio Preto, no Noroeste de Minas",
-   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/10/corpo-de-homem-e-encontrado-em-represa-no-rio-preto-no-noroeste-de-minas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T12:58:00-03:00"
-  },
-  {
-   "t": "Quadrilha investigada por fraudes milionárias em licitações e contratos de duas prefeituras é alvo de operação da PF em PE e na PB",
-   "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/10/quadrilha-investigada-por-fraudes-milionarias-em-contratos-e-licitacoes-de-duas-prefeituras-e-alvo-de-operacao-da-pf-em-pe-e-na-pb.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T12:56:00-03:00"
-  },
-  {
-   "t": "Matrículas 2027: redes estadual e municipal do Amazonas terão mais de 350 mil vagas; veja calendários",
-   "u": "https://g1.globo.com/am/amazonas/utilidade-publica/noticia/2026/12/10/matriculas-2027-redes-estadual-e-municipal-do-amazonas-terao-mais-de-350-mil-vagas-veja-calendarios.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T12:54:00-03:00"
-  },
-  {
-   "t": "SpaceX anuncia projeto de superinteligência artificial e prevê US$ 164 bilhões em investimentos",
-   "u": "https://g1.globo.com/tecnologia/noticia/2026/12/10/spacex-anuncia-projeto-de-superinteligencia-artificial-e-preve-us-164-bilhoes-em-investimentos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T12:52:00-03:00"
-  },
-  {
-   "t": "Morre José de Lima Téia, fundador do Torneio Arimatéia de Futsal no DF",
-   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/10/morre-jose-de-lima-teia-fundador-torneio-arimateia-futsal-df.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T12:51:00-03:00"
-  },
-  {
-   "t": "Concurso em Juiz de Fora elege o melhor Queijo Minas Meia Cura",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/10/concurso-em-juiz-de-fora-elege-o-melhor-queijo-minas-meia-cura.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T12:50:00-03:00"
-  },
-  {
-   "t": "Homem é preso apontado como mandante do ataque contra dono de páginas de notícias no Ceará",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/10/homem-e-preso-apontado-como-mandante-do-ataque-contra-dono-de-paginas-de-noticias-no-ceara.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T12:47:00-03:00"
   }
  ]
 }
