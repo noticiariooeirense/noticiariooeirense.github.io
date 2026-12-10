@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T07:51:00-03:00",
+ "atualizado": "2026-12-10T08:00:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,10 +778,70 @@
  ],
  "nacional": [
   {
+   "t": "Jiboia é resgatada de árvore em chamas durante combate a incêndio no Pará",
+   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/10/jiboia-e-resgatada-de-arvore-em-chamas-durante-combate-a-incendio-no-para.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:56:00-03:00"
+  },
+  {
+   "t": "Coreia do Norte dispara mísseis balísticos pelo 2º dia seguido; Coreia do Sul fica em alerta",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/10/coreia-do-norte-dispara-misseis-balisticos-2o-dia-seguido.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:54:00-03:00"
+  },
+  {
+   "t": "Homem é detido após ação de grupo armado contra moradores de ocupação no Gapara, em São Luís",
+   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/10/homem-e-detido-apos-acao-de-grupo-armado-contra-moradores-de-ocupacao-no-gapara-em-sao-luis.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:54:00-03:00"
+  },
+  {
+   "t": "Congresso enfraquece ajuste fiscal e aumenta desafio de Trabuco na Fazenda",
+   "u": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/10/congresso-enfraquece-ajuste-fiscal-e-aumenta-desafio-de-trabuco-na-fazenda.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:54:00-03:00"
+  },
+  {
+   "t": "Incêndio de grandes proporções atinge loja em Teresina; moradores relatam explosões",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/10/incendio-teresina.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:52:00-03:00"
+  },
+  {
+   "t": "Vítima de feminicídio no Lago Norte era servidora do Tribunal Regional do Trabalho; Justiça mantém prisão do filho",
+   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/10/vitima-feminicidio-lago-norte-servidora-tribunal-regional-trabalho-justica-mantem-prisao-filho.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:50:00-03:00"
+  },
+  {
+   "t": "Duas pessoas morrem após carro sair da pista, bater contra estrutura e pegar fogo na BR-277, em Curitiba",
+   "u": "https://g1.globo.com/pr/parana/noticia/2026/12/10/duas-pessoas-morrem-br-277-curitiba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:50:00-03:00"
+  },
+  {
+   "t": "Polícia faz operação contra esquema de lavagem de dinheiro do PCC com ramificações no Brasil e em Portugal",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/10/policia-faz-operacao-contra-esquema-de-lavagem-de-dinheiro-do-pcc-com-ramificacoes-no-brasil-e-em-portugal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T07:48:00-03:00"
+  },
+  {
+   "t": "Stabile deve pedir licença, e vice assumirá presidência do Corinthians",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/stabile-deve-pedir-licenca-e-vice-assumira-presidencia-do-corinthians/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T07:47:00-03:00"
+  },
+  {
    "t": "Assista ao Bom Dia Vanguarda ao vivo no g1",
    "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/ao-vivo/assista-ao-bom-dia-vanguarda-ao-vivo-no-g1.ghtml",
    "f": "g1",
    "dt": "2026-12-10T07:46:00-03:00"
+  },
+  {
+   "t": "Putin diz que Rússia vai ampliar corredor terrestre até a Crimeia ocupada",
+   "u": "https://www.cnnbrasil.com.br/internacional/putin-diz-que-russia-vai-ampliar-corredor-terrestre-ate-a-crimeia-ocupada/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T07:44:00-03:00"
   },
   {
    "t": "Duas pessoas morrem e uma fica ferida em acidente entre dois caminhões e caminhonete na BR-163, no Paraná",
@@ -896,66 +956,6 @@
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/10/gestao-tarcisio-escolhe-consorcio-do-banco-do-brasil-para-tomar-emprestimo-de-r-34-bi-e-construir-o-novo-centro-administrativo-em-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-10T07:27:00-03:00"
-  },
-  {
-   "t": "Homem é empurrado em tentativa de assalto e morre atropelado por ônibus em Fortaleza",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/10/homem-e-empurrado-em-tentativa-de-assalto-e-morre-atropelado-por-onibus-em-fortaleza.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:27:00-03:00"
-  },
-  {
-   "t": "Coletor de lixo vence corrida com uniforme de trabalho: 'Planos de chegar à seleção brasileira'",
-   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/10/coletor-de-lixo-vence-corrida-com-uniforme-de-trabalho-planos-de-chegar-a-selecao-brasileira.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:26:00-03:00"
-  },
-  {
-   "t": "Esquema de golpes com uso de contas fraudulentas é alvo de operação na Bahia; prejuízo estimado é de mais de R$ 11 mi",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/10/esquema-de-golpes-com-uso-de-contas-fraudulentas-e-alvo-de-operacao-na-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:26:00-03:00"
-  },
-  {
-   "t": "MP faz operação contra auditores fiscais suspeitos de beneficiar a Refit e empresas do grupo de Ricardo Magro",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/mp-faz-operacao-contra-auditores-fiscais-suspeitos-de-beneficiar-a-refit.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:26:00-03:00"
-  },
-  {
-   "t": "Congadas em Sorocaba: como festa afro-brasileira do século 19 foi reprimida e apagada da história",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/congadas-em-sorocaba-como-festa-afro-brasileira-do-seculo-19-foi-reprimida-e-apagada-da-historia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:26:00-03:00"
-  },
-  {
-   "t": "Bom Dia Cidade",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/bom-dia-cidade-ribeirao-preto.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:25:00-03:00"
-  },
-  {
-   "t": "Dia do Palhaço: formado em direito, morador de Bauru se especializa em palhaçaria e conquista doutorado na França",
-   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/10/dia-do-palhaco-formado-em-direito-morador-de-bauru-se-especializa-em-palhacaria-e-conquista-doutorado-na-franca.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:24:00-03:00"
-  },
-  {
-   "t": "SP tem rodovia parcialmente interditada, asfalto arrancado e estragos após dia de chuva",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/10/sp-tem-rodovia-parcialmente-interditada-asfalto-arrancado-e-estragos-apos-dia-de-chuva.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:24:00-03:00"
-  },
-  {
-   "t": "Câmara de Vereadores de Petrolina prorroga as inscrições do concurso até 11 de janeiro de 2027",
-   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/10/camara-de-vereadores-de-petrolina-prorroga-as-inscricoes-do-concurso-ate-11-de-janeiro-de-2027.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:24:00-03:00"
-  },
-  {
-   "t": "PEC do ajuste fiscal prevê fundo que funciona como super ministério e pode receber até R$ 20 bi em 2027",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/10/pec-do-ajuste-fiscal-preve-fundo-que-funciona-como-super-ministerio-e-pode-receber-ate-r-20-bi-em-2027.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T07:24:00-03:00"
   }
  ]
 }
