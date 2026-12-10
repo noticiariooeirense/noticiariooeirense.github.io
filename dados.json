@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T22:33:00-03:00",
+ "atualizado": "2026-12-09T22:43:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,6 +778,24 @@
  ],
  "nacional": [
   {
+   "t": "Câmara de Campinas aprova em definitivo orçamento para 2027; veja valores previstos por pastas",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/09/camara-de-campinas-aprova-em-definitivo-orcamento-para-2027-veja-valores-previstos-por-pastas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T22:41:00-03:00"
+  },
+  {
+   "t": "Quanta água e energia o ChatGPT gasta? OpenAI divulga dados sobre impacto ambiental de sua IA",
+   "u": "https://g1.globo.com/tecnologia/noticia/2026/12/09/openai-chatgpt-consumo-agua-energia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T22:38:00-03:00"
+  },
+  {
+   "t": "Menino de 3 anos morre atropelado por motorista sem CNH na Região Metropolitana de Porto Alegre",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/09/menino-morre-atropelado-motorista-cnh-regiao-metropolitana-porto-alegre.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T22:30:00-03:00"
+  },
+  {
    "t": "Vereadores aprovam orçamento de quase R$ 3 bilhões para 2027 em Rio Branco",
    "u": "https://g1.globo.com/ac/acre/noticia/2026/12/09/camara-municipal-orcamento-2027-rio-branco.ghtml",
    "f": "g1",
@@ -868,6 +886,12 @@
    "dt": "2026-12-09T21:30:00-03:00"
   },
   {
+   "t": "Setor produtivo e centrais sindicais criticam manutenção da Taxa Selic",
+   "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-e-centrais-sindicais-criticam-manutencao-da-taxa-selic",
+   "f": "Agência Brasil",
+   "dt": "2026-12-09T21:28:00-03:00"
+  },
+  {
    "t": "Relator da PEC do Ajuste Fiscal retoma doações de pessoas físicas e jurídicas para campanhas eleitorais",
    "u": "https://g1.globo.com/politica/noticia/2026/12/09/relator-da-pec-do-ajuste-fiscal-retoma-doacoes-de-pessoas-fisicas-e-juridicas-para-campanhas-eleitorais.ghtml",
    "f": "g1",
@@ -890,6 +914,12 @@
    "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/09/prefeito-policial-militar-e-bicheiro-sao-mortos-a-tiros-no-rj-em-menos-de-24-horas.ghtml",
    "f": "g1",
    "dt": "2026-12-09T21:20:00-03:00"
+  },
+  {
+   "t": "Aline Rocha leva medalha inédita para o país no Mundial do parabiatlo",
+   "u": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/aline-rocha-leva-medalha-inedita-para-o-pais-no-mundial-do-parabiatlo",
+   "f": "Agência Brasil",
+   "dt": "2026-12-09T21:15:00-03:00"
   },
   {
    "t": "Chuva provoca queda de árvores, alagamentos e deixa moradores sem energia no Sul de MG",
@@ -926,36 +956,6 @@
    "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/09/roraima-tem-maior-perda-de-superficie-de-agua-do-brasil-em-2026-aponta-mapbiomas.ghtml",
    "f": "g1",
    "dt": "2026-12-09T21:01:00-03:00"
-  },
-  {
-   "t": "Amigos fazem homenagem a adolescente de 17 anos que morreu ao bater em elevado no AC; VÍDEO",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/09/amigos-fazem-homenagem-a-adolescente-de-17-anos-que-morreu-ao-bater-em-elevado-no-ac-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T21:00:00-03:00"
-  },
-  {
-   "t": "Inmet emite alerta vermelho para cinco estados por onda de calor",
-   "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-emite-alerta-vermelho-para-cinco-estados-por-onda-de-calor",
-   "f": "Agência Brasil",
-   "dt": "2026-12-09T20:59:00-03:00"
-  },
-  {
-   "t": "Senado discute PEC que prevê corte de emendas parlamentares e redução de gastos públicos",
-   "u": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T20:53:00-03:00"
-  },
-  {
-   "t": "Futuro porta-voz da Casa Branca já chamou Trump de inapto e aliado de Putin",
-   "u": "https://www.cnnbrasil.com.br/internacional/futuro-porta-voz-da-casa-branca-ja-chamou-trump-de-inapto-e-aliado-de-putin/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T20:52:00-03:00"
-  },
-  {
-   "t": "Relator da PEC do ajuste fiscal reduz corte em emendas de 30% para 10%",
-   "u": "https://www.cnnbrasil.com.br/politica/relator-da-pec-do-ajuste-fiscal-reduz-corte-em-emendas-de-30-para-10/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T20:51:00-03:00"
   }
  ]
 }
