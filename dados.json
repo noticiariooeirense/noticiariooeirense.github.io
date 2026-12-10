@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T10:53:00-03:00",
+ "atualizado": "2026-12-10T11:03:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,6 +778,60 @@
  ],
  "nacional": [
   {
+   "t": "Homem de 18 anos é preso suspeito de espancar e estuprar idosa dentro de banco no AC; VÍDEO",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/10/homem-de-18-anos-e-preso-suspeito-de-espancar-e-estuprar-idosa-dentro-de-banco-no-ac-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T10:56:00-03:00"
+  },
+  {
+   "t": "Homem é preso pela quinta vez por suspeita de tráfico de drogas e posse ilegal de arma em Timon, no MA",
+   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/10/homem-e-preso-pela-quinta-vez-por-suspeita-de-trafico-de-drogas-e-posse-ilegal-de-arma-em-timon-no-ma.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T10:56:00-03:00"
+  },
+  {
+   "t": "Operação mira empresa de fachada suspeita de desviar dinheiro da iluminação pública de cidade em MS",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/10/operacao-mira-empresa-de-fachada-suspeita-de-desviar-dinheiro-da-iluminacao-publica-de-cidade-em-ms.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T10:56:00-03:00"
+  },
+  {
+   "t": "Adolescente agride idoso ao flagrar abuso contra irmã e suspeito é preso em Boa Vista",
+   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/10/adolescente-agride-idoso-ao-flagrar-abuso-contra-irma-e-suspeito-e-preso-em-boa-vista.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T10:55:00-03:00"
+  },
+  {
+   "t": "Pé de Café 2026: conheça as cafeterias vencedoras do festival em Juiz de Fora",
+   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/10/pe-de-cafe-2026-conheca-as-cafeterias-vencedoras-do-festival-em-juiz-de-fora.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T10:55:00-03:00"
+  },
+  {
+   "t": "Clima natalino no sofá: veja lista de filmes para maratonar antes do Natal",
+   "u": "https://g1.globo.com/sp/campinas-regiao/especial-publicitario/cba-cestas-muito-alem-da-tradicao-cba-cestas/noticia/2026/12/10/clima-natalino-no-sofa-veja-lista-de-filmes-para-maratonar-antes-do-natal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T10:53:00-03:00"
+  },
+  {
+   "t": "É #FAKE que Atacadão adotou caixas de autoatendimento após aprovação da escala 5x2; sistema existe desde 2018",
+   "u": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/10/e-fake-que-atacadao-adotou-caixas-de-autoatendimento-apos-aprovacao-da-escala-5x2-sistema-existe-desde-2018.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T10:52:00-03:00"
+  },
+  {
+   "t": "Cobradores de ônibus de Salvador terão folgas fixas aos domingos; saiba como passageiros deverão validar as passagens",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/10/cobradores-de-onibus-de-salvador-terao-folgas-fixas-aos-domingos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T10:52:00-03:00"
+  },
+  {
+   "t": "Pedestre morre atropelado em rodovia de acesso à Raposo Tavares em São Roque",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/pedestre-morre-atropelado-em-rodovia-de-sao-roque.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T10:51:00-03:00"
+  },
+  {
    "t": "Festas de fim de ano: veja como solicitar ligação provisória de energia para barracas e pontos de vendas no PA",
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/10/festas-de-fim-de-ano-veja-como-solicitar-ligacao-provisoria-de-energia-para-barracas-e-pontos-de-vendas-no-pa.ghtml",
    "f": "g1",
@@ -902,60 +956,6 @@
    "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/10/resultado-sorteio-nota-parana-dezembro-2026.ghtml",
    "f": "g1",
    "dt": "2026-12-10T10:36:00-03:00"
-  },
-  {
-   "t": "Cabo da PM é expulso após desviar Pix de presos em Petrolina",
-   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/10/pm-expulso-pix-presos-pe.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:35:00-03:00"
-  },
-  {
-   "t": "Homem é preso após roubar celular de adolescente e ameaçá-lo com pedra em Boa Vista",
-   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/10/homem-e-preso-apos-roubar-celular-de-adolescente-e-ameaca-lo-com-pedra-em-boa-vista.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:34:00-03:00"
-  },
-  {
-   "t": "Paciente será indenizada em R$ 23 mil após queimaduras em procedimento nas sobrancelhas em Natal",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/10/paciente-sera-indenizada-em-r-23-mil-apos-queimaduras-em-procedimento-nas-sobrancelhas-em-natal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:34:00-03:00"
-  },
-  {
-   "t": "Programação da Festa da Luz 2027, em Guarabira, é divulgada; confira",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/10/programacao-da-festa-da-luz-2027-em-guarabira-e-divulgada-confira.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:33:00-03:00"
-  },
-  {
-   "t": "Mutirão de limpeza percorre a Trilha dos Cardeiros em São Pedro da Aldeia nesta sexta-feira",
-   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/10/mutirao-de-limpeza-percorre-a-trilha-dos-cardeiros-em-sao-pedro-da-aldeia-nesta-sexta-feira.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:33:00-03:00"
-  },
-  {
-   "t": "Navi Pillay recebe prêmio Nobel da Paz 2026 em Oslo",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/10/navi-pillay-recebe-premio-nobel-da-paz-2026-oslo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:33:00-03:00"
-  },
-  {
-   "t": "Imagens sacras furtadas há cerca de 30 anos são recuperadas em Minas Gerais",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/10/imagens-sacras-furtadas-ha-cerca-de-30-anos-sao-recuperadas-em-minas-gerais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:30:00-03:00"
-  },
-  {
-   "t": "Lei assegura prioridade a pais solo em programas sociais e matrículas na rede estadual da PB",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/10/lei-assegura-prioridade-a-pais-solo-em-programas-sociais-e-matriculas-na-rede-estadual-da-pb.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:30:00-03:00"
-  },
-  {
-   "t": "Carro suspeito de clonagem é apreendido e motorista é detido com drogas em Volta Redonda",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/10/carro-suspeito-de-clonagem-e-apreendido-e-motorista-e-detido-com-drogas-em-volta-redonda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:30:00-03:00"
   }
  ]
 }
