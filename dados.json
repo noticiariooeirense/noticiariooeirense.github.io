@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T12:51:00-03:00",
+ "atualizado": "2026-12-10T12:56:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,24 @@
  ],
  "nacional": [
   {
+   "t": "SpaceX anuncia projeto de superinteligência artificial e prevê US$ 164 bilhões em investimentos",
+   "u": "https://g1.globo.com/tecnologia/noticia/2026/12/10/spacex-anuncia-projeto-de-superinteligencia-artificial-e-preve-us-164-bilhoes-em-investimentos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T12:52:00-03:00"
+  },
+  {
+   "t": "Morre José de Lima Téia, fundador do Torneio Arimatéia de Futsal no DF",
+   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/10/morre-jose-de-lima-teia-fundador-torneio-arimateia-futsal-df.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T12:51:00-03:00"
+  },
+  {
+   "t": "Concurso em Juiz de Fora elege o melhor Queijo Minas Meia Cura",
+   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/10/concurso-em-juiz-de-fora-elege-o-melhor-queijo-minas-meia-cura.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T12:50:00-03:00"
+  },
+  {
    "t": "Homem é preso apontado como mandante do ataque contra dono de páginas de notícias no Ceará",
    "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/10/homem-e-preso-apontado-como-mandante-do-ataque-contra-dono-de-paginas-de-noticias-no-ceara.ghtml",
    "f": "g1",
@@ -938,24 +956,6 @@
    "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/10/moradores-de-12-cidades-do-parana-podem-sacar-fgts.ghtml",
    "f": "g1",
    "dt": "2026-12-10T12:11:00-03:00"
-  },
-  {
-   "t": "O Nobel 'brasileiro' que tornou possível os transplantes",
-   "u": "https://g1.globo.com/saude/noticia/2026/12/10/o-nobel-brasileiro-que-tornou-possivel-os-transplantes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T12:10:00-03:00"
-  },
-  {
-   "t": "Alemanha: CPI anual desacelera a 2,6% em novembro conforme esperado",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/alemanha-cpi-anual-desacelera-a-26-em-novembro-conforme-esperado/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T12:09:00-03:00"
-  },
-  {
-   "t": "Desoneração dos combustíveis terá impacto de R$ 1,8 bi, diz Fazenda",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/desoneracao-dos-combustiveis-tera-impacto-de-r-18-bi-diz-fazenda/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T12:09:00-03:00"
   }
  ]
 }
