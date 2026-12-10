@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T21:23:00-03:00",
+ "atualizado": "2026-12-09T21:33:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,6 +778,18 @@
  ],
  "nacional": [
   {
+   "t": "Relator da PEC do Ajuste Fiscal retoma doações de pessoas físicas e jurídicas para campanhas eleitorais",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/09/relator-da-pec-do-ajuste-fiscal-retoma-doacoes-de-pessoas-fisicas-e-juridicas-para-campanhas-eleitorais.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T21:26:00-03:00"
+  },
+  {
+   "t": "Senado dos EUA rejeita pacote para evitar paralisação do governo",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/09/senado-dos-eua-rejeita-pacote-para-evitar-paralisacao-do-governo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T21:23:00-03:00"
+  },
+  {
    "t": "Prefeito, policial militar e bicheiro são mortos a tiros no RJ em menos de 24 horas",
    "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/09/prefeito-policial-militar-e-bicheiro-sao-mortos-a-tiros-no-rj-em-menos-de-24-horas.ghtml",
    "f": "g1",
@@ -944,18 +956,6 @@
    "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/09/video-homem-e-mulher-sao-arremessados-de-moto-em-batida-com-carro-no-interior-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-09T20:30:00-03:00"
-  },
-  {
-   "t": "Comerciante de MS perde mais de R$ 600 mil em apostas e tenta reconstruir a vida após 9 meses longe dos jogos",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/09/comerciante-de-ms-perde-mais-de-r-600-mil-em-apostas-e-tenta-reconstruir-a-vida-apos-9-meses-longe-dos-jogos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T20:29:00-03:00"
-  },
-  {
-   "t": "Senado discute PEC que prevê corte de emendas parlamentares e redução de gastos públicos",
-   "u": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T20:27:00-03:00"
   }
  ]
 }
