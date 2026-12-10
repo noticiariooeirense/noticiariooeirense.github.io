@@ -1,6 +1,20 @@
 {
- "atualizado": "2026-12-10T09:32:00-03:00",
+ "atualizado": "2026-12-10T09:42:00-03:00",
  "noticias": [
+  {
+   "c": "Cidade",
+   "lo": 1,
+   "d": "2026-12-10",
+   "h": "09h38",
+   "t": "Oeiras conquista três premiações estaduais da Undime Piauí",
+   "s": "Município levou o IV Prêmio Gestor Educador nos Anos Iniciais e nos Anos Finais, além do Selo VAAR 2026",
+   "f": "O Oeirense",
+   "u": "https://ooeirense.com.br/educacao/oeiras-conquista-tres-premiacoes-estaduais-da-undime-piaui",
+   "k": "build",
+   "id": 69,
+   "p": "n/69-oeiras-conquista-tres-premiacoes-estaduais-da-undime-piaui.html",
+   "pi": "n/69.jpg"
+  },
   {
    "c": "Polícia",
    "lo": 0,
@@ -551,20 +565,6 @@
    "id": 23,
    "p": "n/23-suspeito-de-matar-cadela-a-pauladas-e-levado-a-delegacia-em-pio-ix.html",
    "pi": "n/23.jpg"
-  },
-  {
-   "c": "Cidade",
-   "lo": 1,
-   "d": "2026-12-05",
-   "h": "",
-   "t": "Açude Municipal Tanque Velho, no Buriti do Rei, recebe melhorias",
-   "s": "Secretaria de Obras executa serviços na estrutura do açude.",
-   "f": "Prefeitura de Oeiras",
-   "u": "https://oeiras.pi.gov.br/oeiras/portalnoticias/noticia/05-12-2026/prefeitura-de-oeiras-executa-melhorias-no-acude-municipal-tanque-velho",
-   "k": "water",
-   "id": 6,
-   "p": "n/6-acude-municipal-tanque-velho-no-buriti-do-rei-recebe-melhorias.html",
-   "pi": "n/6.jpg"
   }
  ],
  "agenda": [
@@ -716,8 +716,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612100911",
- "voz_t": "8244795865",
+ "voz": "202612100942",
+ "voz_t": "ace38f9e85",
  "urgente": [
   {
    "t": "Incêndio de grandes proporções atinge reserva ecológica em Salvaterra, no Marajó",
@@ -777,6 +777,54 @@
   }
  ],
  "nacional": [
+  {
+   "t": "Coreia do Norte recorre a 'vaquinha' para construir navios de guerra",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/10/coreia-do-norte-recorre-a-vaquinha-para-construir-navios-de-guerra.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T09:38:00-03:00"
+  },
+  {
+   "t": "Gameleiras começam a ser retiradas da Praça da Cirrose, e galho atinge uma pessoa, em Goiânia",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/10/gameleiras-comecam-a-ser-retiradas-da-praca-da-cirrose-e-galho-atinge-uma-pessoa-em-goiania.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T09:37:00-03:00"
+  },
+  {
+   "t": "De olho nas negociações por vagas no Lula 4, Centrão e Frente Ampla votam em peso a favor de ajuste fiscal na Câmara",
+   "u": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/10/de-olho-nas-negociacoes-por-vagas-no-lula-4-centrao-e-frente-ampla-votam-em-peso-a-favor-de-ajuste-fiscal-na-camara.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T09:36:00-03:00"
+  },
+  {
+   "t": "Upaon-Açu sai na frente ao ensinar estudantes a usar, questionar e criar com IA",
+   "u": "https://g1.globo.com/ma/maranhao/especial-publicitario/escola-upaon-acu/noticia/2026/12/10/upaon-acu-sai-na-frente-ao-ensinar-estudantes-a-usar-questionar-e-criar-com-ia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T09:35:00-03:00"
+  },
+  {
+   "t": "IBGE: Alto Tietê tem mais de 4,3 mil divórcios em 2025; veja dados por cidade",
+   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/10/ibge-alto-tiete-tem-mais-de-43-mil-divorcios-em-2025-veja-dados-por-cidade.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T09:35:00-03:00"
+  },
+  {
+   "t": "Empresa oferece 35 vagas de emprego em Fortaleza e Aquiraz",
+   "u": "https://g1.globo.com/ce/ceara/suachance/noticia/2026/12/10/empresa-oferece-35-vagas-de-emprego-em-fortaleza-e-aquiraz.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T09:33:00-03:00"
+  },
+  {
+   "t": "Como a classe média ganha dinheiro com os juros altos no Brasil (e também sofre com eles)",
+   "u": "https://g1.globo.com/economia/noticia/2026/12/10/classe-media-juros-brasil.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T09:32:00-03:00"
+  },
+  {
+   "t": "Ciro Nogueira é nomeado secretário de Relações Institucionais da Prefeitura de Teresina",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/10/ciro-secretario-de-relacoes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T09:30:00-03:00"
+  },
   {
    "t": "Carretas com bovinos e argamassa tombam em rodovias do interior de SP durante chuvas",
    "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/10/carretas-com-bovinos-e-argamassa-tombam-em-rodovias-do-interior-de-sp-durante-chuvas.ghtml",
@@ -908,54 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/nvidia-admite-risco-de-sofrer-multas-por-violar-regras-de-exportacao/",
    "f": "CNN Brasil",
    "dt": "2026-12-10T09:12:00-03:00"
-  },
-  {
-   "t": "VÍDEO: drone mostra cratera que bloqueou SP-147 entre Piracicaba e Anhembi após chuvas",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/10/video-drone-mostra-cratera-que-bloqueou-sp-147-entre-piracicaba-e-anhembi-apos-chuvas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T09:11:00-03:00"
-  },
-  {
-   "t": "Coreia do Sul aprova impeachment do presidente da Suprema Corte",
-   "u": "https://www.cnnbrasil.com.br/internacional/coreia-do-sul-aprova-impeachment-de-chefe-da-suprema-corte-por-lei-marcial/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T09:11:00-03:00"
-  },
-  {
-   "t": "Rodovias do oeste paulista têm acúmulo de água e risco de aquaplanagem; veja trechos de atenção",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/10/rodovias-do-oeste-paulista-tem-acumulo-de-agua-e-risco-de-aquaplanagem-veja-trechos-de-atencao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T09:10:00-03:00"
-  },
-  {
-   "t": "RN cria política industrial com plano de dez anos e foco em data centers e energia renovável",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/10/rn-cria-politica-industrial-com-plano-de-dez-anos-e-foco-em-data-centers-e-energia-renovavel.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T09:09:00-03:00"
-  },
-  {
-   "t": "População ajuda a retirar mercadorias de loja vizinha à atingida por incêndio em Teresina; vídeo",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/10/populacao-retira-objetos-de-segunda-loja-consumida-pelo-fogo-durante-incendio-na-zona-leste-de-teresina.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T09:09:00-03:00"
-  },
-  {
-   "t": "Homem desaparece após entrar no mar para fugir de abordagem policial em Olinda; VÍDEO",
-   "u": "https://g1.globo.com/pe/pernambuco/bom-dia-pe/noticia/2026/12/10/homem-desaparece-apos-entrar-no-mar-para-fugir-de-abordagem-policial-em-olinda-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T09:07:00-03:00"
-  },
-  {
-   "t": "Aeroporto de Guarujá entra no plano federal para expansão da aviação até 2056",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/10/aeroporto-de-guaruja-entra-no-plano-federal-para-expansao-da-aviacao-ate-2056.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T09:07:00-03:00"
-  },
-  {
-   "t": "Velório de Marcos Abrahão reúne amigos e moradores de Rio Bonito",
-   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/10/velorio-de-marcos-abrahao-reune-amigos-e-moradores-de-rio-bonito.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T09:06:00-03:00"
   }
  ]
 }
