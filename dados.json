@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T06:20:00-03:00",
+ "atualizado": "2026-12-10T06:30:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,6 +778,18 @@
  ],
  "nacional": [
   {
+   "t": "Diretor do FBI fez visita não anunciada a Moscou, diz governo Trump",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/10/diretor-fbi-visita-nao-anunciada-a-moscou.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T06:24:00-03:00"
+  },
+  {
+   "t": "2027 deverá ser o ano mais quente já registrado no mundo",
+   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/10/2027-devera-ser-o-ano-mais-quente-ja-registrado-no-mundo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T06:20:00-03:00"
+  },
+  {
    "t": "Bem-Estar #380 - Métodos anticoncepcionais: principais mitos e como escolher o melhor pra você",
    "u": "https://g1.globo.com/bemestar/podcast/noticia/2026/12/10/bem-estar-380-metodos-anticoncepcionais-principais-mitos-e-como-escolher-o-melhor-pra-voce.ghtml",
    "f": "g1",
@@ -874,6 +886,12 @@
    "dt": "2026-12-10T05:52:00-03:00"
   },
   {
+   "t": "Estudo aponta padrão de atuação policial baseado em prisões",
+   "u": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/estudo-aponta-padrao-de-atuacao-policial-baseado-em-prisoes",
+   "f": "Agência Brasil",
+   "dt": "2026-12-10T05:40:00-03:00"
+  },
+  {
    "t": "Fuga de tigre na Índia: buscas são feitas com elefantes, cabras e drones",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/10/fuga-de-tigre-na-india-buscas-sao-feitas-com-elefantes-cabras-e-drones.ghtml",
    "f": "g1",
@@ -938,24 +956,6 @@
    "u": "https://g1.globo.com/saude/noticia/2026/12/10/coccix-apendice-e-musculos-das-orelhas-ciencia-revela-funcoes-de-partes-do-corpo-antes-consideradas-inuteis.ghtml",
    "f": "g1",
    "dt": "2026-12-10T05:00:00-03:00"
-  },
-  {
-   "t": "Número de vítimas atendidas em acidentes com motos mais que triplica no Rio, apontam bombeiros",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/numero-de-vitimas-atendidas-em-acidentes-no-rio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T05:00:00-03:00"
-  },
-  {
-   "t": "Três em cada quatro bebês do Amapá nascem em Macapá e Santana, aponta IBGE",
-   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/10/tres-em-cada-quatro-bebes-do-amapa-nascem-em-macapa-e-santana-aponta-ibge.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T05:00:00-03:00"
-  },
-  {
-   "t": "Homem morto com barra de ferro em academia no Paraná contou a amigo que suspeito havia descoberto traição de esposa; ÁUDIO",
-   "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/10/homem-morto-com-barra-de-ferro-em-academia-no-parana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T04:31:00-03:00"
   }
  ]
 }
