@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T00:15:00-03:00",
+ "atualizado": "2026-12-10T00:25:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,6 +778,12 @@
  ],
  "nacional": [
   {
+   "t": "Governo mobiliza 3,8 mil agentes para combater incêndios no Norte",
+   "u": "https://www.cnnbrasil.com.br/nacional/norte/pa/governo-mobiliza-38-mil-agentes-para-combater-incendios-no-norte/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T00:08:00-03:00"
+  },
+  {
    "t": "Ladrões acabam com iluminação de Natal feita por moradores no interior de SP: 'Não tem condição de montar mais'",
    "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/10/ladroes-acabam-com-iluminacao-de-natal-feita-por-moradores-no-interior-de-sp-nao-tem-condicao-de-montar-mais.ghtml",
    "f": "g1",
@@ -794,6 +800,12 @@
    "u": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/prefeitura-de-macae/capital-de-energia-e-do-orgulho-de-ser-macaense/noticia/2026/12/10/programa-benedito-lacerda-levara-musica-a-mais-de-10-mil-estudantes-em-macae.ghtml",
    "f": "g1",
    "dt": "2026-12-10T00:03:00-03:00"
+  },
+  {
+   "t": "Queimadas: Santarém tem nova piora e Itaituba volta a ter ar bom",
+   "u": "https://www.cnnbrasil.com.br/nacional/norte/pa/queimadas-santarem-tem-nova-piora-e-itaituba-volta-a-ter-ar-bom/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T00:02:00-03:00"
   },
   {
    "t": "Bolsa Família 2026: pagamentos de dezembro são realizados nesta quinta",
@@ -944,18 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/suspeito-de-ataque-contra-ocupacao-de-mulheres-depoe-em-sp/",
    "f": "CNN Brasil",
    "dt": "2026-12-09T22:59:00-03:00"
-  },
-  {
-   "t": "Câmara do Distrito Federal aprova federalização do BRB",
-   "u": "https://www.cnnbrasil.com.br/politica/camara-do-distrito-federal-aprova-federalizacao-do-brb/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T22:57:00-03:00"
-  },
-  {
-   "t": "Fuvest anuncia mudanças para a segunda fase do vestibular de 2028",
-   "u": "https://www.cnnbrasil.com.br/educacao/fuvest-anuncia-mudancas-para-a-segunda-fase-do-vestibular-de-2028/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-09T22:51:00-03:00"
   }
  ]
 }
