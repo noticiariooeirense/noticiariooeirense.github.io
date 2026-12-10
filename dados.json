@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T13:52:00-03:00",
+ "atualizado": "2026-12-10T14:02:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,30 @@
  ],
  "nacional": [
   {
+   "t": "São Sebastião entrega primeiros óculos do Programa Olhos do Futuro a alunos",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/prefeitura-de-sao-sebastiao-sao-sebastiao-bem-cuidada/noticia/2026/12/10/sao-sebastiao-entrega-primeiros-oculos-do-programa-olhos-do-futuro-a-alunos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T14:00:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: EPTV 1 Sul de Minas de quinta-feira, 10 de dezembro de 2026",
+   "u": "https://g1.globo.com/mg/sul-de-minas/edicao/2026/12/10/videos-eptv-1-sul-de-minas-de-quinta-feira-10-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T13:59:00-03:00"
+  },
+  {
+   "t": "Justiça paralisa obras de clube de luxo na Ilha Rasa, em Búzios",
+   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/10/justica-paralisa-obras-de-clube-de-luxo-na-ilha-rasa-em-buzios.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T13:54:00-03:00"
+  },
+  {
+   "t": "Cliente de loja de pneus diz que ficou com carro retido após serviço de R$ 836 saltar para R$ 9 mil em Ribeirão Preto, SP",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/10/cliente-de-loja-de-pneus-diz-que-ficou-com-carro-retido-apos-servico-de-r-836-saltar-para-r-9-mil-em-ribeirao-preto-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T13:53:00-03:00"
+  },
+  {
    "t": "Cobrança de IOF em LCI tira 1,4 mi do mercado, projeta Abrainc",
    "u": "https://www.cnnbrasil.com.br/economia/money/mercado/cobranca-de-iof-em-lci-tira-14-mi-do-mercado-projeta-abrainc/",
    "f": "CNN Brasil",
@@ -932,30 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-ingles/premier-league-exalta-igor-thiago-por-mais-de-20-gols-em-temporada/",
    "f": "CNN Brasil",
    "dt": "2026-12-10T13:23:00-03:00"
-  },
-  {
-   "t": "Ataques hackers atingem sistemas nos EUA, dados de passageiros em Singapura e arquivos da Nestlé",
-   "u": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/10/hacker-onda-nestle-singapura.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T13:23:00-03:00"
-  },
-  {
-   "t": "Operação mira grupo suspeito de furtar R$ 1 milhão em cabos de energia em Natal",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/10/operacao-mira-grupo-suspeito-de-furtar-r-1-milhao-em-cabos-de-energia-em-natal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T13:21:00-03:00"
-  },
-  {
-   "t": "Juiz rejeita tentativa de Luigi Mangione de evitar julgamento estadual",
-   "u": "https://www.cnnbrasil.com.br/internacional/juiz-rejeita-tentativa-de-luigi-mangione-de-evitar-julgamento-estadual/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T13:19:00-03:00"
-  },
-  {
-   "t": "Liminar suspende decreto que liberou garimpo em trecho do rio Madeira protegido há mais de 30 anos",
-   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/10/liminar-suspende-decreto-que-liberou-garimpo-em-trecho-do-rio-madeira.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T13:18:00-03:00"
   }
  ]
 }
