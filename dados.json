@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T08:51:00-03:00",
+ "atualizado": "2026-12-10T09:01:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,6 +778,66 @@
  ],
  "nacional": [
   {
+   "t": "Dólar abre sessão desta quinta-feira, com inflação dos EUA e pacote fiscal no radar",
+   "u": "https://g1.globo.com/economia/noticia/2026/12/10/dolar-ibovespa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T09:00:00-03:00"
+  },
+  {
+   "t": "Justiça acata pedido de banca e adia provas de concurso da Prefeitura de Campina Grande",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/10/justica-acata-pedido-de-banca-e-adia-provas-de-concurso-da-prefeitura-de-campina-grande.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T08:57:00-03:00"
+  },
+  {
+   "t": "Segunda loja é consumida pelo fogo durante incêndio na Zona Leste de Teresina; bombeiros tentam controlar as chamas",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/10/segunda-loja-teresina.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T08:56:00-03:00"
+  },
+  {
+   "t": "Tentativa de homicídio deixa vítima ferida em Barra Mansa",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/10/tentativa-de-homicidio-deixa-vitima-ferida-em-barra-mansa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T08:56:00-03:00"
+  },
+  {
+   "t": "'Ainda não parece real': Robert Pattinson fala sobre James Bond — enquanto filma 'Batman' e lança 'Duna 3'",
+   "u": "https://g1.globo.com/pop-arte/cinema/noticia/2026/12/10/ainda-nao-parece-real-robert-pattinson-fala-sobre-james-bond-enquanto-filma-batman-e-lanca-duna-3.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T08:55:00-03:00"
+  },
+  {
+   "t": "VÍDEO: motorista é preso por dirigir caminhonete com cachorro amarrado pela coleira do lado de fora, no Paraná",
+   "u": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/10/video-cachorro-preso-caminhonete-parana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T08:55:00-03:00"
+  },
+  {
+   "t": "Suspeitos de tráfico internacional de drogas são alvo de operação da PF no Amazonas",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/10/suspeitos-de-trafico-internacional-de-drogas-sao-alvo-de-operacao-da-pf-no-amazonas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T08:54:00-03:00"
+  },
+  {
+   "t": "Cinco são presos no RJ por golpe do falso sequestro que movimentou R$ 100 milhões",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/presos-no-rj-por-golpe-do-falso-sequestro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T08:53:00-03:00"
+  },
+  {
+   "t": "IPVA e IPTU 2027: Câmara Legislativa aprova projetos que estabelecem valores de referência para impostos",
+   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/10/ipva-e-iptu-2027-camara-legislativa-aprova-projetos-que-estabelecem-valores-de-referencia-para-impostos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T08:49:00-03:00"
+  },
+  {
+   "t": "Alerj inicia votação de projeto que reajusta salário do governador e secretários em mais de 60%",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/alerj-votacao-projeto-salario-governador-secretarios.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T08:49:00-03:00"
+  },
+  {
    "t": "ChatGPT foi o app gratuito mais baixado no iPhone no Brasil; veja a lista completa",
    "u": "https://g1.globo.com/tecnologia/noticia/2026/12/10/chatgpt-foi-o-app-gratuito-mais-baixado-no-iphone-no-brasil-veja-a-lista-completa.ghtml",
    "f": "g1",
@@ -896,66 +956,6 @@
    "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/10/legislativo-em-uberaba-acaba-com-exigencia-de-renuncia-para-vereador-assumir-cargo-de-deputado.ghtml",
    "f": "g1",
    "dt": "2026-12-10T08:19:00-03:00"
-  },
-  {
-   "t": "Debêntures de infraestrutura escapam de taxação em projeto do ajuste fiscal",
-   "u": "https://www.cnnbrasil.com.br/infra/debentures-de-infraestrutura-escapam-de-taxacao-em-projeto-do-ajuste-fiscal/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T08:17:00-03:00"
-  },
-  {
-   "t": "Homem que tentou matar jovem com mais de 50 facadas é condenado no RJ",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/homem-que-tentou-matar-jovem-com-mais-de-50-facadas-e-condenado-no-rj/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T08:17:00-03:00"
-  },
-  {
-   "t": "Inscrições para sorteio de vagas em colégios da Polícia Militar abrem na próxima segunda-feira (14)",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/10/inscricoes-para-sorteio-de-vagas-em-colegios-da-policia-militar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T08:15:00-03:00"
-  },
-  {
-   "t": "Incêndio destrói central que guarda todos os medicamentos distribuídos em Londrina",
-   "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/10/incedio-central-medicamentos-londrina.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T08:15:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: Bom Dia Goiás desta quinta-feira, 10 de dezembro de 2026",
-   "u": "https://g1.globo.com/go/goias/edicao/2026/12/10/videos-bom-dia-goias-desta-quinta-feira-10-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T08:15:00-03:00"
-  },
-  {
-   "t": "Operação contra organização criminosa ligada ao tráfico de drogas em BH cumpre mandados em quatro estados",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/10/operacao-contra-organizacao-criminosa-ligada-ao-trafico-de-drogas-em-bh-cumpre-mandados-em-quatro-estados.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T08:14:00-03:00"
-  },
-  {
-   "t": "Festival Fyre volta uma década depois de fiasco e golpe milionário",
-   "u": "https://www.cnnbrasil.com.br/internacional/festival-fyre-volta-uma-decada-depois-de-fiasco-e-golpe-milionario/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T08:12:00-03:00"
-  },
-  {
-   "t": "Governo de SP decreta situação de emergência em 10 cidades após fortes chuvas",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/governo-de-sp-decreta-situacao-de-emergencia-em-10-cidades-apos-fortes-chuvas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T08:12:00-03:00"
-  },
-  {
-   "t": "Agrotóxicos contrabandeados do Paraguai abasteciam esquema de distribuição em MS e MT",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/10/agrotoxicos-contrabandeados-do-paraguai-abasteciam-esquema-de-distribuicao-em-ms-e-mt.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T08:11:00-03:00"
-  },
-  {
-   "t": "VÍDEO: Motorista pula de caminhão em movimento após cabine se desprender e tombar para frente no RS",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/10/cabine-caminhao-desprende-motorista-pula-veiculo-erechim.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T08:08:00-03:00"
   }
  ]
 }
