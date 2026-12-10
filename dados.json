@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T04:18:00-03:00",
+ "atualizado": "2026-12-10T04:28:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,6 +778,60 @@
  ],
  "nacional": [
   {
+   "t": "Análise: Kevin Warsh e a corda bamba na condução do maior BC do mundo",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/analise-kevin-warsh-e-a-corda-bamba-na-conducao-do-maior-bc-do-mundo/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T04:15:00-03:00"
+  },
+  {
+   "t": "Valor pago em ataques com vírus sobem 167% no 3º trimestre, diz relatório",
+   "u": "https://www.cnnbrasil.com.br/economia/money/tecnologia/valor-pago-em-ataques-com-virus-sobem-167-no-3o-trimestre-diz-relatorio/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T04:10:00-03:00"
+  },
+  {
+   "t": "Mega-Sena 3097: Sorteio desta quinta (10) pode pagar R$ 7 milhões",
+   "u": "https://www.cnnbrasil.com.br/economia/seu-bolso/loterias/mega-sena-3097/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T04:05:00-03:00"
+  },
+  {
+   "t": "Quem é Ella, filha de bicampeão da Fórmula 1 que vai correr pela McLaren",
+   "u": "https://www.cnnbrasil.com.br/esportes/automobilismo/quem-e-ella-filha-de-bicampeao-da-formula-1-que-vai-correr-pela-mclaren/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T04:00:00-03:00"
+  },
+  {
+   "t": "Juros: 2026 seria ano de cortes, mas virou “tragédia”, diz economista",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/juros-2026-seria-ano-de-cortes-mas-virou-tragedia-diz-economista/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T04:00:00-03:00"
+  },
+  {
+   "t": "Os desafios que aguardam Eisenkot caso ele derrube Netanyahu em Israel",
+   "u": "https://www.cnnbrasil.com.br/internacional/os-desafios-que-aguardam-eisenkot-caso-ele-derrube-netanyahu-em-israel/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T04:00:00-03:00"
+  },
+  {
+   "t": "ABPA espera retomada das compras de carne suína pelas Filipinas em 60 dias",
+   "u": "https://www.cnnbrasil.com.br/agro/abpa-espera-retomada-das-compras-de-carne-suina-pelas-filipinas-em-60-dias/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T04:00:00-03:00"
+  },
+  {
+   "t": "Justiça Eleitoral tem até 18 de dezembro para diplomar eleitos em 2026",
+   "u": "https://www.cnnbrasil.com.br/politica/justica-eleitoral-tem-ate-18-de-dezembro-para-diplomar-eleitos-em-2026/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T04:00:00-03:00"
+  },
+  {
+   "t": "Após Copom, mercado vê juros em 13,75% por tempo prolongado",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/apos-copom-mercado-ve-juros-em-1375-por-tempo-prolongado/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T04:00:00-03:00"
+  },
+  {
    "t": "Após pressão, relator altera projeto que proíbe bancos de recusar conta e crédito a políticos só pelo cargo",
    "u": "https://g1.globo.com/politica/noticia/2026/12/10/apos-pressao-relator-altera-projeto-que-proibe-bancos-de-recusar-conta-e-credito-a-politicos-so-pelo-cargo.ghtml",
    "f": "g1",
@@ -830,6 +884,18 @@
    "u": "https://g1.globo.com/pr/parana/noticia/2026/12/10/dos-324-km-de-rotas-para-bicicletas-em-curitiba-apenas-11percent-sao-ciclovias-cidade-construiu-menos-de-1-km-por-ano-nos-ultimos-7-anos.ghtml",
    "f": "g1",
    "dt": "2026-12-10T04:00:00-03:00"
+  },
+  {
+   "t": "UE fecha acordo para agilizar a movimentação de tropas pelo bloco",
+   "u": "https://www.cnnbrasil.com.br/internacional/ue-fecha-acordo-para-agilizar-a-movimentacao-de-tropas-pelo-bloco/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T03:51:00-03:00"
+  },
+  {
+   "t": "Congresso deve concluir hoje votação da segunda etapa do ajuste fiscal",
+   "u": "https://www.cnnbrasil.com.br/politica/congresso-deve-concluir-hoje-votacao-da-segunda-etapa-do-ajuste-fiscal/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T03:50:00-03:00"
   },
   {
    "t": "Desdobramentos do caso Master são imprevisíveis, diz advogada",
@@ -890,72 +956,6 @@
    "u": "https://g1.globo.com/ce/ceara/cariri/noticia/2026/12/10/garota-de-programa-acredita-que-foi-espancada-em-pousada-no-ceara-por-nao-seguir-ordens-de-cafetao.ghtml",
    "f": "g1",
    "dt": "2026-12-10T03:01:00-03:00"
-  },
-  {
-   "t": "Festa da firma: pode beber, flertar e dançar? Veja como evitar gafes",
-   "u": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/10/festa-da-firma-como-evitar-gafes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T03:00:00-03:00"
-  },
-  {
-   "t": "Criticada por confinar foliões, gestão Nunes diz à Justiça que abrirá gradis em caso de superlotação no carnaval de SP",
-   "u": "https://g1.globo.com/sp/sao-paulo/carnaval/2027/noticia/2026/12/10/criticada-por-confinar-folioes-gestao-nunes-diz-a-justica-que-abrira-gradis-em-caso-de-superlotacao-no-carnaval-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T03:00:00-03:00"
-  },
-  {
-   "t": "Corretor ganha apartamento de R$ 750 mil de construtora em cidade com um dos m² mais caros do país, em SC",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/10/corretor-ganha-apartamento-r-750-mil-construtora-itajai-sc.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T03:00:00-03:00"
-  },
-  {
-   "t": "Uberlândia tem 4 divórcios para cada 10 casamentos; veja os números do Triângulo e Alto Paranaíba",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/10/uberlandia-tem-4-divorcios-para-cada-10-casamentos-veja-os-numeros-do-triangulo-e-alto-paranaiba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T03:00:00-03:00"
-  },
-  {
-   "t": "Buraco vira armadilha, e motociclista cai em 'piscina' de água em Juiz de Fora; VÍDEO",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/10/buraco-vira-armadilha-e-motociclista-cai-em-piscina-de-agua-em-juiz-de-fora-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T03:00:00-03:00"
-  },
-  {
-   "t": "R$ 20 para estrangeiro e R$ 10 para turista brasileiro: taxa para visitantes no Rio ainda precisa passar por uma segunda votação na Câmara",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/r-20-para-estrangeiro-e-r-10-para-turista-brasileiro-taxa-para-visitantes-no-rio-ainda-precisa-passar-por-uma-segunda-votacao-na-camara.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T03:00:00-03:00"
-  },
-  {
-   "t": "Delegado pede perdão judicial à mãe que causou morte da filha de 5 anos após usar inseticida agrícola para combater piolhos",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/10/delegado-pede-perdao-judicial-a-mae-que-causou-morte-da-filha-de-5-anos-apos-usar-inseticida-agricola-para-combater-piolhos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T03:00:00-03:00"
-  },
-  {
-   "t": "Bruno e Marrone chegam aos 40 anos de carreira desacelerando: 'Faremos só shows pontuais'",
-   "u": "https://g1.globo.com/pop-arte/sertanejo/noticia/2026/12/10/bruno-e-marrone-chegam-aos-40-anos-de-carreira-desacelerando-faremos-so-shows-pontuais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T03:00:00-03:00"
-  },
-  {
-   "t": "Nova regra dos EUA pode afetar tratamento de brasileiros que usam cannabis medicinal, alertam especialistas",
-   "u": "https://g1.globo.com/saude/noticia/2026/12/10/nova-regra-dos-eua-pode-afetar-tratamento-de-brasileiros-que-usam-cannabis-medicinal-alertam-especialistas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T03:00:00-03:00"
-  },
-  {
-   "t": "Julgamento sobre nepotismo em cargos políticos no STF pode impactar nomeação de Rosangela Moro como secretária estadual do Paraná; entenda",
-   "u": "https://g1.globo.com/pr/parana/noticia/2026/12/10/nomeacao-rosangela-moro-secretaria-parana-nepotismo-entenda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T03:00:00-03:00"
-  },
-  {
-   "t": "'Sem comer desde ontem': áudios mostram sofrimento de brasileiros em travessia clandestina para os EUA",
-   "u": "https://g1.globo.com/fantastico/noticia/2026/12/10/sem-comer-desde-ontem-audios-mostram-sofrimento-de-brasileiros-em-travessia-clandestina-para-os-eua.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T03:00:00-03:00"
   }
  ]
 }
