@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T18:58:00-03:00",
+ "atualizado": "2026-12-10T19:03:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,54 @@
  ],
  "nacional": [
   {
+   "t": "Trânsito na Zona Sul de Aracaju ganha novos semáforos e passa por mudanças a partir desta sexta-feira",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/10/transito-na-zona-sul-de-aracaju-ganha-novos-semaforos-e-passa-por-mudancas-a-partir-desta-sexta-feira.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T19:01:00-03:00"
+  },
+  {
+   "t": "Siga o EPTV 2 Ribeirão e Franca",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T19:00:00-03:00"
+  },
+  {
+   "t": "Temporal e ventos derrubam árvores e provocam estragos em Palmas",
+   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/10/temporal-e-ventos-derrubam-arvores-e-provocam-estragos-em-palmas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T18:59:00-03:00"
+  },
+  {
+   "t": "Senai abre inscrições para curso de inteligência artificial de graça em Goiânia; saiba como participar",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/10/senai-abre-inscricoes-para-curso-de-inteligencia-artificial-de-graca-em-goiania-saiba-como-participar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T18:57:00-03:00"
+  },
+  {
+   "t": "Covid-19: Doses chegam ao Norte de MG para atualização de esquemas vacinais; veja quem deve tomar",
+   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/10/covid-19-doses-chegam-ao-norte-de-mg-para-atualizacao-de-esquemas-vacinais-veja-quem-deve-tomar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T18:56:00-03:00"
+  },
+  {
+   "t": "Piauí registrou 514 incêndios em estabelecimentos comerciais desde 2021; Teresina concentra 80% dos casos",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/10/piaui-incendios-estabelecimentos-comerciais.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T18:55:00-03:00"
+  },
+  {
+   "t": "Sesab anuncia fechamento do Hospital Lopes Rodrigues em Feira de Santana",
+   "u": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/10/fechamento-de-hospital-em-feira-de-santana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T18:55:00-03:00"
+  },
+  {
+   "t": "Focos de incêndio avançam em área de mata de Santana, e prefeitura decreta emergência",
+   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/10/focos-de-incendio-avancam-em-area-de-mata-de-santana-e-prefeitura-decreta-emergencia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T18:54:00-03:00"
+  },
+  {
    "t": "Falta de água em Belém e Ananindeua: vazamento em adutora afeta dezenas de bairros; veja lista",
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/10/falta-de-agua-em-belem-e-ananindeua-vazamento-em-adutora-afeta-dezenas-de-bairros-veja-lista.ghtml",
    "f": "g1",
@@ -908,54 +956,6 @@
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/10/adolescente-de-16-anos-e-internado-suspeito-de-matar-homem-em-briga-apos-carreata-pro-bolsonaro-em-ms.ghtml",
    "f": "g1",
    "dt": "2026-12-10T18:33:00-03:00"
-  },
-  {
-   "t": "Assista ao BATV da TV Subaé",
-   "u": "https://g1.globo.com/ba/feira-de-santana-regiao/ao-vivo/assista-aos-telejornais-da-tv-subae.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T18:31:00-03:00"
-  },
-  {
-   "t": "Ale-RR aprova orçamento de R$ 11,3 bilhões para 2027, o maior da história",
-   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/10/ale-rr-aprova-orcamento-de-r-113-bilhoes-para-2027-o-maior-da-historia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T18:31:00-03:00"
-  },
-  {
-   "t": "Don McLean, cantor e compositor de 'American pie', morre aos 81 anos",
-   "u": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/10/don-mclean-cantor-e-compositor-de-american-pie-morre-aos-81-anos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T18:30:00-03:00"
-  },
-  {
-   "t": "Lula anuncia envio de projeto sobre supersalários ao Congresso nesta semana",
-   "u": "https://www.cnnbrasil.com.br/politica/lula-anuncia-envio-de-projeto-sobre-supersalarios-ao-congresso-nesta-semana/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T18:29:00-03:00"
-  },
-  {
-   "t": "Condenado por matar ex-companheira com 50 facadas em Alagoas é preso em Jundiaí",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/condenado-por-matar-ex-companheira-a-facadas-em-alagoas-e-preso-em-jundiai.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T18:28:00-03:00"
-  },
-  {
-   "t": "Veja como votaram os senadores de SE no projeto que taxa big techs e aumenta imposto sobre bancos",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/10/veja-como-votaram-os-senadores-de-se-no-projeto-que-taxa-big-techs-e-aumenta-imposto-sobre-bancos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T18:24:00-03:00"
-  },
-  {
-   "t": "Limite de gastos, cortes de emendas, investimentos e mudanças no Fundeb; veja ponto a ponto da PEC do ajuste fiscal",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/10/limite-de-gastos-cortes-de-emendas-investimentos-e-mudancas-no-fundeb-veja-ponto-a-ponto-da-pec-do-ajuste-fiscal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T18:24:00-03:00"
-  },
-  {
-   "t": "Lula fala em “promiscuidade” e diz que é preciso “moralizar” a política",
-   "u": "https://www.cnnbrasil.com.br/politica/lula-fala-em-promiscuidade-e-diz-que-e-preciso-moralizar-a-politica/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T18:23:00-03:00"
   }
  ]
 }
