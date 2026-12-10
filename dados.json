@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T20:52:00-03:00",
+ "atualizado": "2026-12-09T21:02:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,6 +778,30 @@
  ],
  "nacional": [
   {
+   "t": "Roraima tem maior perda de superfície de água do Brasil em 2026, aponta MapBiomas",
+   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/09/roraima-tem-maior-perda-de-superficie-de-agua-do-brasil-em-2026-aponta-mapbiomas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T21:01:00-03:00"
+  },
+  {
+   "t": "Amigos fazem homenagem a adolescente de 17 anos que morreu ao bater em elevado no AC; VÍDEO",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/09/amigos-fazem-homenagem-a-adolescente-de-17-anos-que-morreu-ao-bater-em-elevado-no-ac-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T21:00:00-03:00"
+  },
+  {
+   "t": "Confira atrações e horários dos festejos de Natal no Centro Histórico de Salvador; programação começa nesta quinta-feira",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/09/festejos-de-natal-no-centro-historico-de-salvador.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T20:48:00-03:00"
+  },
+  {
+   "t": "Senado aprova proposta que fixa alíquota da CBS em 10,5% em 2027",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/09/senado-aprova-proposta-que-fixa-aliquota-da-cbs-em-105percent-em-2027.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T20:47:00-03:00"
+  },
+  {
    "t": "Homens arrombam pátio de veículos para furtar bicicletas elétricas e são detidos em Pirapora",
    "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/09/homens-arrombam-patio-de-veiculos-para-furtar-bicicletas-eletricas-e-sao-detidos-em-pirapora.ghtml",
    "f": "g1",
@@ -892,6 +916,12 @@
    "dt": "2026-12-09T20:19:00-03:00"
   },
   {
+   "t": "Governo reconhece mais oito cidades do Pará afetadas por desastres",
+   "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-reconhece-mais-oito-cidades-do-para-afetadas-por-desastres",
+   "f": "Agência Brasil",
+   "dt": "2026-12-09T20:16:00-03:00"
+  },
+  {
    "t": "Alagamento interdita trecho da SP-127 em Tatuí e provoca congestionamento",
    "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/09/alagamento-interdita-trecho-da-rodovia-sp-127-em-tatui-e-provoca-congestionamento.ghtml",
    "f": "g1",
@@ -926,36 +956,6 @@
    "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/09/piaui-selo-unicef.ghtml",
    "f": "g1",
    "dt": "2026-12-09T20:09:00-03:00"
-  },
-  {
-   "t": "Homem é flagrado com adolescente de 13 anos em hotel no Acre e acaba preso",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/09/homem-e-flagrado-com-adolescente-de-13-anos-em-hotel-no-acre-e-acaba-preso.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T20:04:00-03:00"
-  },
-  {
-   "t": "Três mulheres são vítimas de feminicídio em intervalo de poucas horas na Grande SP",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/09/tres-mulheres-sao-vitimas-de-feminicidio-em-intervalo-de-poucas-horas-na-grande-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T20:03:00-03:00"
-  },
-  {
-   "t": "Homem é preso com mais de 800 porções de drogas em imóvel em Sapucaia",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/09/homem-e-preso-com-mais-de-800-porcoes-de-drogas-em-imovel-em-sapucaia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T20:02:00-03:00"
-  },
-  {
-   "t": "Dono de escola fictícia preso no interior de SP emitiu ao menos 5 mil certificados e cobrava R$ 700 por documento, aponta Gaeco",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/09/dono-de-escola-ficticia-preso-no-interior-de-sp-emitiu-ao-menos-5-mil-certificados-e-cobrava-r-700-por-documento-aponta-gaeco.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T20:01:00-03:00"
-  },
-  {
-   "t": "Assista aos telejornais da TV Liberal",
-   "u": "https://g1.globo.com/pa/para/ao-vivo/assista-aos-telejornais-da-tv-liberal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T20:00:00-03:00"
   }
  ]
 }
