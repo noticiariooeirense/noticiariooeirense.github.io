@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T12:41:00-03:00",
+ "atualizado": "2026-12-10T12:46:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,24 @@
  ],
  "nacional": [
   {
+   "t": "Pedreiro deixa casa acima do nível da rua para escapar de inundações em Capivari: 'Cansei de enchentes'",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/10/pedreiro-deixa-casa-acima-do-nivel-da-rua-para-escapar-de-inundacoes-em-capivari-cansei-de-enchentes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T12:41:00-03:00"
+  },
+  {
+   "t": "Senado aprova PEC do ajuste fiscal em primeiro turno após mudanças no texto",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/10/senado-aprova-pec-do-ajuste-fiscal-em-primeiro-turno-apos-recuo-sobre-5x2-e-financiamento-de-fundo-de-investimentos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T12:41:00-03:00"
+  },
+  {
+   "t": "Quem era o padre Paulo Régis, encontrado morto após desaparecer no ES",
+   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/10/quem-era-o-padre-paulo-regis-encontrado-morto-apos-desaparecer-no-es.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T12:38:00-03:00"
+  },
+  {
    "t": "Justiça condena Banco do Brasil a pagar mais de R$ 2 milhões por falhas em residencial de Porto Velho",
    "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/10/justica-condena-banco-do-brasil-a-pagar-mais-de-r-2-milhoes-por-falhas-em-residencial-de-porto-velho.ghtml",
    "f": "g1",
@@ -938,24 +956,6 @@
    "u": "https://g1.globo.com/sp/campinas-regiao/especial-publicitario/cba-cestas-muito-alem-da-tradicao-cba-cestas/noticia/2026/12/10/presentear-clientes-e-parceiros-guia-de-etiqueta-corporativa-e-nao-errar-o-tom.ghtml",
    "f": "g1",
    "dt": "2026-12-10T12:09:00-03:00"
-  },
-  {
-   "t": "Trump acredita que Eisenkot fará um ótimo trabalho: “Conversei com ele”",
-   "u": "https://www.cnnbrasil.com.br/internacional/trump-acredita-que-eisenkot-fara-um-otimo-trabalho-conversei-com-ele/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T12:08:00-03:00"
-  },
-  {
-   "t": "ASSISTA: Relator de PEC muda texto e retira trecho sobre receitas do petróleo que iriam para fundo",
-   "u": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T12:08:00-03:00"
-  },
-  {
-   "t": "PF investiga russos por fraudar registros migratórios no RS",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/10/pf-investiga-russos-por-fraudar-registros-migratorios-no-rs.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T12:08:00-03:00"
   }
  ]
 }
