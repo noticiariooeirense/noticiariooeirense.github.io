@@ -1,6 +1,21 @@
 {
- "atualizado": "2026-12-10T11:03:00-03:00",
+ "atualizado": "2026-12-10T11:14:00-03:00",
  "noticias": [
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-10",
+   "h": "11h02",
+   "t": "Estudante de Jardinópolis conquista o segundo lugar no xadrez",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "MUNICÍPIO de Jardinópolis",
+   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQXN4V2hVTFRXbjlTMlVHNVdXb3ZHRVI2YVVnUGh3bWNIRFNpSVVrTHkwbEx2THczQ2xCWXdQRmdKOVdMQm1JOHREOWx4NkRxMEgxN3h4bzRoellkOG5fYkFwbWk1c0MtTEktbk41RExfZHBGNUQ0NWhPbVdtSU0tS1UyWjhGdlRXVnBRREtQUWpzSThlTTF6Mw?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 70,
+   "p": "n/70-estudante-de-jardinopolis-conquista-o-segundo-lugar-no-xadrez.html",
+   "pi": "n/70.jpg"
+  },
   {
    "c": "Cidade",
    "lo": 1,
@@ -157,21 +172,6 @@
    "id": 51,
    "p": "n/51-ze-da-pisadinha-marcelo-rayane-e-caviar-com-rapadura-vao-animar-os-31.html",
    "pi": "n/51.jpg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-09",
-   "h": "11h07",
-   "t": "Dione Rech conquista prata no xadrez e leva Ituporanga ao pódio dos Jasc",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "Rádio Sintonia FM",
-   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd1NPemxXdklrYzNXUmNjV1lRbVVOYkpmeXpCelBpdUw4cG5CS0lIbUk1c3JNbkgyT3BrcTlsbkN0eE1VVVdpV0FZTFZ0SkMwM1p3NlhxUnJNdWx0a0EzcExsTHllVmtHLTk5MXlkcVRUSExPR0JaeDJRRE5wYVc3R3RoOTN3WW96dTFTems4VVVqWXRKLXpnSllBOTBMOEVDRkJlY2Jnb21FVHVmMUlZQXlOUzExUQ?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 59,
-   "p": "n/59-dione-rech-conquista-prata-no-xadrez-e-leva-ituporanga-ao-podio-dos-ja.html",
-   "pi": "n/59.jpg"
   },
   {
    "c": "Polícia",
@@ -716,9 +716,16 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612100942",
- "voz_t": "ace38f9e85",
+ "voz": "202612101114",
+ "voz_t": "819371f1cc",
  "urgente": [
+  {
+   "t": "Enchentes em Capivari: rio recua para 2,82 metros e parte dos moradores inicia limpeza das casas",
+   "s": "Enchente em Capivari deixa mais de 200 pessoas em abrigos O nível do Rio Capivari baixou para 2,82 metros em medição mais atualizada às 9h33 desta quinta-feira...",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/10/enchentes-em-capivari-rio-recua-para-282-metros-e-parte-dos-moradores-inicia-limpeza-das-casas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T10:58:00-03:00"
+  },
   {
    "t": "Explosão em usina nuclear russa matou cientistas de projeto militar experimental, diz agência",
    "s": "Uma imagem de satélite mostra Sarov, uma cidade fechada da era soviética, na região de Nizhny Novgorod, Rússia, em 18 de junho de 2026.",
@@ -767,16 +774,105 @@
    "u": "https://www.cnnbrasil.com.br/internacional/tres-pessoas-morrem-apos-predio-desabar-durante-tempestade-em-gaza/",
    "f": "CNN Brasil",
    "dt": "2026-12-10T08:52:00-03:00"
-  },
-  {
-   "t": "Explosão mata cientistas em centro nuclear russo, diz Reuters",
-   "s": "Caso aconteceu no Centro Nuclear Federal Russo, em Sarov, a cerca de 400 quilômetros a sudeste de Moscou",
-   "u": "https://www.cnnbrasil.com.br/internacional/explosao-mata-cientistas-em-centro-nuclear-russo-diz-reuters/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T08:41:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Atividades no TRT-PI são suspensas temporariamente por risco de intoxicação com fumaça após incêndio em Teresina",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/10/trt-suspende-atividades.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:10:00-03:00"
+  },
+  {
+   "t": "Motociclista se choca contra carro e é arremessado da moto durante acidente em Altamira, no PA",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/10/motociclista-se-choca-contra-carro-e-e-arremessado-da-moto-durante-acidente-em-altamira-no-pa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:09:00-03:00"
+  },
+  {
+   "t": "Polícia Civil investiga causas do rompimento de torre que matou seis trabalhadores em MG",
+   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/10/policia-civil-investiga-causas-do-rompimento-de-torre-que-matou-seis-trabalhadores-em-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:07:00-03:00"
+  },
+  {
+   "t": "Corpo de grávida desaparecida após ponte cair no Paraná é encontrado",
+   "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/10/mulher-encontrada-ponte-parana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:06:00-03:00"
+  },
+  {
+   "t": "Defesa de Daniel Alves se pronuncia após fim de processo por estupro: 'Presunção de inocência deve ser respeitada'",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/10/defesa-de-daniel-alves-se-pronuncia-apos-fim-de-processo-por-estupro-presuncao-de-inocencia-deve-ser-respeitada.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:05:00-03:00"
+  },
+  {
+   "t": "El Niño deve atingir seu pico em janeiro e se manter muito forte até março, diz agência climática dos EUA",
+   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/10/el-nino-dezembro-noaa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:05:00-03:00"
+  },
+  {
+   "t": "Acusado de matar ex-companheira com faca e martelo vai a júri popular no litoral de SP",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/10/acusado-de-matar-ex-companheira-com-faca-e-martelo-vai-a-juri-popular-no-litoral-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:05:00-03:00"
+  },
+  {
+   "t": "Saiba quais são os bairros de Itabaiana que terão abastecimento de água afetado nesta quinta-feira",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/10/bairros-itabaiana-abastecimento-quinta.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:02:00-03:00"
+  },
+  {
+   "t": "Justiça afasta superintendente do DNIT em MG; PF aponta que servidor do órgão recebeu R$ 1 milhão em dinheiro vivo",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/10/operaca-pf-dnit-mg-pa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:02:00-03:00"
+  },
+  {
+   "t": "Câmara de Campinas aprova aumento da idade mínima para aposentadoria de servidores; veja o que muda",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/camara-de-campinas-aprova-aumento-da-idade-minima-para-aposentadoria-de-servidores-veja-o-que-muda.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:01:00-03:00"
+  },
+  {
+   "t": "São Sebastião prepara Réveillon em 13 pontos e espera mais de 500 mil visitantes",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/prefeitura-de-sao-sebastiao-sao-sebastiao-bem-cuidada/noticia/2026/12/10/sao-sebastiao-prepara-reveillon-em-13-pontos-e-espera-mais-de-500-mil-visitantes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:00:00-03:00"
+  },
+  {
+   "t": "22 estados e o DF têm leis que obrigam condomínios a denunciarem violência conta a mulher",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/10/22-estados-e-o-df-tem-leis-que-obrigam-condominios-a-denunciarem-violencia-conta-a-mulher.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T11:00:00-03:00"
+  },
+  {
+   "t": "Enchentes em Capivari: rio recua para 2,82 metros e parte dos moradores inicia limpeza das casas",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/10/enchentes-em-capivari-rio-recua-para-282-metros-e-parte-dos-moradores-inicia-limpeza-das-casas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T10:58:00-03:00"
+  },
+  {
+   "t": "Pai é condenado a mais de 30 anos por matar filho com tiro na cabeça após jovem sair de casa em MT",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/10/pai-e-condenado-a-mais-de-30-anos-por-matar-filho-com-tiro-na-cabeca-apos-jovem-sair-de-casa-em-mt.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T10:58:00-03:00"
+  },
+  {
+   "t": "Cidades do Sul de Minas registram furtos e vandalismo em decorações de Natal",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/10/cidades-do-sul-de-minas-registram-furtos-e-vandalismo-em-decoracoes-de-natal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T10:58:00-03:00"
+  },
+  {
+   "t": "Casa do Papai Noel abre para visitação neste domingo em Santarém; prefeitura faz alerta sobre fumaça",
+   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/10/casa-do-papai-noel-abre-para-visitacao-neste-domingo-em-santarem-prefeitura-faz-alerta-sobre-fumaca.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T10:57:00-03:00"
+  },
   {
    "t": "Homem de 18 anos é preso suspeito de espancar e estuprar idosa dentro de banco no AC; VÍDEO",
    "u": "https://g1.globo.com/ac/acre/noticia/2026/12/10/homem-de-18-anos-e-preso-suspeito-de-espancar-e-estuprar-idosa-dentro-de-banco-no-ac-video.ghtml",
@@ -860,102 +956,6 @@
    "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/10/trio-e-preso-apos-furto-de-carga-de-fertilizantes-avaliada-em-r-35-mil-no-interior-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-10T10:48:00-03:00"
-  },
-  {
-   "t": "Sebrae apresenta resultados de sua atuação nos municípios do Sertão de Crateús",
-   "u": "https://g1.globo.com/ce/ceara/especial-publicitario/especial-publicitario-sebrae-ceara/inovacao-e-negocios/noticia/2026/12/10/sebrae-apresenta-resultados-de-sua-atuacao-nos-municipios-do-sertao-de-crateus.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:48:00-03:00"
-  },
-  {
-   "t": "Resumão diário #2262: As votações sobre o ajuste fiscal na Câmara e no Senado; Parlamento de Israel vota nesta quinta para formar novo governo; 2027 deverá ser o ano mais quente já registrado no mundo; e mais",
-   "u": "https://g1.globo.com/podcast/resumao-diario/noticia/2026/12/10/resumao-diario-2262-as-votacoes-sobre-o-ajuste-fiscal-na-camara-e-no-senado-parlamento-de-israel-vota-nesta-quinta-para-formar-novo-governo-2027-devera-ser-o-ano-mais-quente-ja-registrado-no-mundo-e-mais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:48:00-03:00"
-  },
-  {
-   "t": "O tempero de uma vida inteira dedicada à cozinha",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/sabores-do-tiao/noticia/2026/12/10/o-tempero-de-uma-vida-inteira-dedicada-a-cozinha.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:48:00-03:00"
-  },
-  {
-   "t": "Novo governo em Israel: os desafios de Eisenkot após tirar Netanyahu do poder",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/10/novo-governo-em-israel-os-desafios-de-eisenkot-apos-tirar-netanyahu-do-poder.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:47:00-03:00"
-  },
-  {
-   "t": "Homem é preso após furtar dois anjos de 1,5 metro da decoração de Natal em MG",
-   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/10/homem-e-preso-apos-furtar-dois-anjos-de-15-metro-da-decoracao-de-natal-em-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:46:00-03:00"
-  },
-  {
-   "t": "Mãe é extorquida por valor de arma usada em feminicídio da filha no RS, diz polícia",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/10/mae-e-extorquida-por-valor-de-arma-usada-em-feminicidio-da-filha-no-rs-diz-policia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:46:00-03:00"
-  },
-  {
-   "t": "Saíra-militar com alteração rara na plumagem é registrada em SC",
-   "u": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2026/12/10/saira-militar-com-alteracao-rara-na-plumagem-e-registrada-em-sc.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:45:00-03:00"
-  },
-  {
-   "t": "Mapa interativo mapeia brigadas voluntárias e comunitárias combatendo incêndios na Amazônia",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/10/mapa-interativo-mapeia-brigadas-voluntarias-e-comunitarias-combatendo-incendios-na-amazonia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:43:00-03:00"
-  },
-  {
-   "t": "MC Mirella lidera ranking de perfil mais acessados da Privacy pelo segundo ano consecutivo",
-   "u": "https://g1.globo.com/pop-arte/noticia/2026/12/10/mc-mirella-lidera-ranking-de-perfil-mais-acessados-da-privacy-pelo-segundo-ano-consecutivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:43:00-03:00"
-  },
-  {
-   "t": "Osmar Stabile pede licença da presidência do Corinthians",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/osmar-stabile-pede-licenca-da-presidencia-do-corinthians/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T10:43:00-03:00"
-  },
-  {
-   "t": "Homem suspeito de matar empresário no Paraná é preso em Campo Grande",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/10/homem-suspeito-de-matar-empresario-no-parana-e-preso-em-campo-grande.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:41:00-03:00"
-  },
-  {
-   "t": "Ex-senadora Rose de Freitas é alvo de operação da Polícia Federal por suposto desvio de Fundo Partidário",
-   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/10/ex-senadora-rose-de-freitas-e-alvo-de-operacao-da-policia-federal-por-suposto-desvio-de-fundo-partidario.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:41:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: Bom Dia Amazônia de quinta-feira, 10 de dezembro de 2026",
-   "u": "https://g1.globo.com/am/amazonas/playlist/videos-bom-dia-amazonia-de-quinta-feira-10-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:40:00-03:00"
-  },
-  {
-   "t": "Petiscos para a ceia: como montar uma mesa de entradas usando itens da cesta",
-   "u": "https://g1.globo.com/sp/campinas-regiao/especial-publicitario/cba-cestas-muito-alem-da-tradicao-cba-cestas/noticia/2026/12/10/petiscos-para-a-ceia-como-montar-uma-mesa-de-entradas-usando-itens-da-cesta.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:37:00-03:00"
-  },
-  {
-   "t": "Previsão do Tempo no undefined",
-   "u": "https://g1.globo.com/pb/paraiba/previsao-do-tempo/pr/4o-centenario.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:36:00-03:00"
-  },
-  {
-   "t": "Morador de Uraí ganha prêmio de R$ 1 milhão no Nota Paraná; veja ganhadores de R$ 50 mil e R$ 100 mil",
-   "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/10/resultado-sorteio-nota-parana-dezembro-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T10:36:00-03:00"
   }
  ]
 }
