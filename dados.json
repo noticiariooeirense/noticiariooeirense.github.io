@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T09:42:00-03:00",
+ "atualizado": "2026-12-10T09:52:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -720,6 +720,13 @@
  "voz_t": "ace38f9e85",
  "urgente": [
   {
+   "t": "Ciclone mantém risco de chuva no RS após vento de quase 90 km/h arrancar telhado de escola e adiar festival",
+   "s": "Forte temporal atinge estrutura de evento em município gaúcho na fronteira com a Argentina A passagem de um ciclone extratropical na costa do Uruguai deve...",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/10/ciclone-chuva-no-rs-vento-de-quase-90-kmh-festival-uruguaiana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T09:48:00-03:00"
+  },
+  {
    "t": "Incêndio de grandes proporções atinge reserva ecológica em Salvaterra, no Marajó",
    "s": "Um incêndio de grandes proporções atingiu a vegetação da Reserva Ecológica do Lago Caraparú, em Salvaterra, no arquipélago paraense do Marajó, nesta...",
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/10/incendio-de-grandes-proporcoes-atinge-reserva-ecologica-em-salvaterra-no-marajo.ghtml",
@@ -767,16 +774,51 @@
    "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/10/cidade-rs-placas-quatro-idiomas-orientar-enchentes.ghtml",
    "f": "g1",
    "dt": "2026-12-10T01:00:00-03:00"
-  },
-  {
-   "t": "Após mortes no Paraguai e estragos na Argentina, ciclone pode levar ventos de 100 km/h ao Sul",
-   "s": "Pedestres enfrentam chuva e vento forte durante temporal no Rio de Janeiro (RJ).",
-   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/10/ciclone-ventos-100-kmh-sul.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T00:00:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Homem é preso por aplicar golpe da falsa vaga de emprego com salários de até R$ 78 mil em Piracicaba, diz PM",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/10/homem-e-preso-por-aplicar-golpe-da-falsa-vaga-de-emprego-com-salarios-de-ate-r-78-mil-em-piracicaba-diz-pm.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T09:50:00-03:00"
+  },
+  {
+   "t": "Três crianças e adolescente são resgatadas após suspeita de abandono por quatro dias em São Luís",
+   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/10/tres-criancas-e-adolescente-sao-resgatadas-apos-suspeita-de-abandono-por-quatro-dias-em-sao-luis.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T09:49:00-03:00"
+  },
+  {
+   "t": "Ciclone mantém risco de chuva no RS após vento de quase 90 km/h arrancar telhado de escola e adiar festival",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/10/ciclone-chuva-no-rs-vento-de-quase-90-kmh-festival-uruguaiana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T09:48:00-03:00"
+  },
+  {
+   "t": "Três homens são presos com 53 barras de maconha e haxixe em Coronel Fabriciano",
+   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/10/tres-homens-sao-presos-com-53-barras-de-maconha-e-haxixe-em-coronel-fabriciano.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T09:48:00-03:00"
+  },
+  {
+   "t": "Influenciadora denuncia racismo após diretora de escola particular no ES enviar áudio sobre seu cabelo: 'Vai assustar as crianças'",
+   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/10/influenciadora-denuncia-racismo-apos-diretora-de-escola-particular-no-es-enviar-audio-sobre-seu-cabelo-vai-assustar-as-criancas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T09:45:00-03:00"
+  },
+  {
+   "t": "Homem acusado de matar a ex e a amiga dela a tiros vai a júri popular nesta quinta-feira (10), em Jacareí",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/10/homem-acusado-de-matar-a-ex-e-a-amiga-dela-a-tiros-vai-a-juri-popular-nesta-quinta-feira-10.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T09:45:00-03:00"
+  },
+  {
+   "t": "Aracaju passa a exigir audiência pública para abrir cemitérios e aterros",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/10/aracaju-passa-a-exigir-audiencia-publica-para-abrir-cemiterios-e-aterros.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T09:43:00-03:00"
+  },
   {
    "t": "Campanha 'Natal sem Fome' do Rotary Club prepara entrega de presentes e cestas básicas em Salto",
    "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/campanha-natal-sem-fome-do-rotary-club-prepara-entrega-de-presentes-e-cestas-basicas-em-salto.ghtml",
@@ -914,48 +956,6 @@
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/investigacao-morte-prefeito-de-rio-bonito.ghtml",
    "f": "g1",
    "dt": "2026-12-10T09:17:00-03:00"
-  },
-  {
-   "t": "Casal, filhos, irmão e avó: saiba quem eram os seis familiares que morreram em acidente na Bahia",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/10/saiba-quem-eram-os-seis-familiares-que-morreram-em-acidente-na-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T09:17:00-03:00"
-  },
-  {
-   "t": "Morte de goleiro em acidente: motorista foi preso suspeito de dirigir bêbado, diz polícia",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/10/morte-de-goleiro-em-acidente-motorista-foi-preso-suspeito-de-dirigir-bebado-diz-policia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T09:16:00-03:00"
-  },
-  {
-   "t": "Operação mira esquema interestadual milionário de extorsão de idosos no PR",
-   "u": "https://www.cnnbrasil.com.br/nacional/sul/pr/operacao-mira-esquema-interestadual-milionario-de-extorsao-de-idosos-no-pr/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T09:16:00-03:00"
-  },
-  {
-   "t": "Putin diz que Trump pediu para não confiscar ativos da Coca-Cola na Rússia",
-   "u": "https://www.cnnbrasil.com.br/internacional/putin-diz-que-trump-pediu-para-nao-confiscar-ativos-da-coca-cola-na-russia/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T09:16:00-03:00"
-  },
-  {
-   "t": "MP cumpre mandados em AL e outros 2 estados contra suspeitos de sonegar R$ 21 milhões em ICMS",
-   "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/10/mp-cumpre-mandados-em-al-e-outros-2-estados-contra-suspeitos-de-sonegar-r-21-milhoes-em-icms.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T09:15:00-03:00"
-  },
-  {
-   "t": "Air France e KLM têm desempenho acima do esperado no Brasil e ampliam voos",
-   "u": "https://www.cnnbrasil.com.br/infra/air-france-e-klm-tem-desempenho-acima-do-esperado-no-brasil-e-ampliam-voos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T09:15:00-03:00"
-  },
-  {
-   "t": "RJ: Polícia prende suspeitos de matar torcedor após Santos x Botafogo",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/rj-policia-prende-suspeitos-de-matar-torcedor-apos-santos-x-botafogo/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T09:15:00-03:00"
   }
  ]
 }
