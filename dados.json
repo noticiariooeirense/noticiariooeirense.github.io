@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-09T22:54:00-03:00",
+ "atualizado": "2026-12-09T23:04:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -778,6 +778,12 @@
  ],
  "nacional": [
   {
+   "t": "Manu Bahtidão chega a Manaus para gravar DVD e pede dicas de barzinhos para fazer esquenta",
+   "u": "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/12/09/manu-bahtidao-chega-a-manaus-para-gravar-dvd-e-pede-dicas-de-barzinhos-para-fazer-esquenta.ghtml",
+   "f": "g1",
+   "dt": "2026-12-09T22:49:00-03:00"
+  },
+  {
    "t": "Câmara de Campinas aprova em definitivo orçamento para 2027; veja valores previstos por pastas",
    "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/09/camara-de-campinas-aprova-em-definitivo-orcamento-para-2027-veja-valores-previstos-por-pastas.ghtml",
    "f": "g1",
@@ -950,12 +956,6 @@
    "u": "https://g1.globo.com/politica/noticia/2026/12/09/relator-da-pec-do-ajuste-fiscal-retoma-doacoes-de-pessoas-fisicas-e-juridicas-para-campanhas-eleitorais.ghtml",
    "f": "g1",
    "dt": "2026-12-09T21:26:00-03:00"
-  },
-  {
-   "t": "Senado dos EUA rejeita pacote para evitar paralisação do governo",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/09/senado-dos-eua-rejeita-pacote-para-evitar-paralisacao-do-governo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-09T21:23:00-03:00"
   }
  ]
 }
