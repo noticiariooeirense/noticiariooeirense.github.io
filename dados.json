@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T17:16:00-03:00",
+ "atualizado": "2026-12-10T17:26:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -720,6 +720,13 @@
  "voz_t": "ac627a1186",
  "urgente": [
   {
+   "t": "Gadi Eisenkot, rival de Netanyahu, é eleito primeiro-ministro de Israel",
+   "s": "O ex-chefe das Forças Armadas Gadi Eisenkot, líder do partido Yashar, faz sinal de positivo após a divulgação das pesquisas de boca de urna, na sede de seu...",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/10/gadi-eisenkot-rival-de-netanyahu-e-eleito-primeiro-ministro-de-israel.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T17:17:00-03:00"
+  },
+  {
    "t": "Com risco de explosão, incêndio atinge caminhão e caldeira de usina em MG",
    "s": "Caminhão e caldeira de usina em chamas no Distrito industrial em Araxá.",
    "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/10/com-risco-de-explosao-incendio-atinge-caminhao-e-caldeira-de-usina-em-mg.ghtml",
@@ -767,16 +774,51 @@
    "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/retoma-estacao-em-salto.ghtml",
    "f": "g1",
    "dt": "2026-12-10T14:56:00-03:00"
-  },
-  {
-   "t": "Constellation adquire Foresea e forma gigante global de perfuração offshore",
-   "s": "Operação formará a terceira maior empresa mundial do segmento, com carteira de contratos de US$ 4 bilhões e sinergias anuais projetadas em US$ 50 milhões",
-   "u": "https://www.cnnbrasil.com.br/infra/constellation-adquire-foresea-e-forma-gigante-global-de-perfuracao-offshore/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T12:39:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Homem suspeito de participar de homicídio é preso durante operação em Itaperuna",
+   "u": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/10/homem-suspeito-de-participar-de-homicidio-e-preso-durante-operacao-em-itaperuna.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T17:19:00-03:00"
+  },
+  {
+   "t": "Fim da 'Era Netanyahu': primeiro-ministro de Israel deixa o poder após quase 20 anos",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/10/fim-da-era-netanyahu-primeiro-ministro-de-israel-deixa-o-poder-apos-quase-20-anos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T17:19:00-03:00"
+  },
+  {
+   "t": "EPTV 2 Piracicaba ao vivo",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/ao-vivo/eptv-2-piracicaba-ao-vivo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T17:18:00-03:00"
+  },
+  {
+   "t": "Homem é indiciado por tentar matar ex com 7 tiros em MG: 'Tinha ciúme excessivo e comportamento controlador'",
+   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/10/homem-e-indiciado-por-tentar-matar-ex-com-7-tiros-em-mg-tinha-ciume-excessivo-e-comportamento-controlador.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T17:18:00-03:00"
+  },
+  {
+   "t": "Gadi Eisenkot, rival de Netanyahu, é eleito primeiro-ministro de Israel",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/10/gadi-eisenkot-rival-de-netanyahu-e-eleito-primeiro-ministro-de-israel.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T17:17:00-03:00"
+  },
+  {
+   "t": "Suspeito de gerenciar finanças de organização criminosa do PA morre em Sergipe",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/10/suspeito-de-gerenciar-financas-de-organizacao-criminosa-do-pa-morre-em-sergipe.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T17:15:00-03:00"
+  },
+  {
+   "t": "PT de MG oficializa 'oposição firme' a Cleitinho e descarta participação no novo governo",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/10/pt-de-mg-oficializa-oposicao-firme-a-cleitinho.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T17:14:00-03:00"
+  },
   {
    "t": "Loja onde começou incêndio em Teresina tem seguro, mas ainda calcula prejuízos, diz representante",
    "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/10/loja-incendio-em-teresina.ghtml",
@@ -914,48 +956,6 @@
    "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/prefeitura-de-sao-sebastiao-sao-sebastiao-bem-cuidada/noticia/2026/12/10/sao-sebastiao-prepara-programacao-cultural-para-o-natal-iluminado-2026.ghtml",
    "f": "g1",
    "dt": "2026-12-10T17:00:00-03:00"
-  },
-  {
-   "t": "Casa do 'BBB 27' terá decoração inspirada na natureza e nos quatro elementos",
-   "u": "https://g1.globo.com/pop-arte/tv-e-series/noticia/2026/12/10/casa-do-bbb-27-tera-decoracao-inspirada-na-natureza-e-nos-quatro-elementos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T16:59:00-03:00"
-  },
-  {
-   "t": "VÍDEO: Lobo-guará é resgatado perto da Papuda, no DF",
-   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/10/video-lobo-guara-e-resgatado-perto-da-papuda-no-df.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T16:59:00-03:00"
-  },
-  {
-   "t": "Brasil tem “tempestade perfeita” com consequências nos negócios, diz Roscoe",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/brasil-tem-tempestade-perfeita-com-consequencias-nos-negocios-diz-roscoe/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T16:57:00-03:00"
-  },
-  {
-   "t": "Aeronaves e navio da Marinha fazem buscas por barco de pesca desaparecido há mais de um dia no litoral do RS",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/10/marinha-buscas-barco-de-pesca-desaparecido-litoral-rs.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T16:57:00-03:00"
-  },
-  {
-   "t": "Com risco de explosão, incêndio atinge caminhão e caldeira de usina em MG",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/10/com-risco-de-explosao-incendio-atinge-caminhao-e-caldeira-de-usina-em-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T16:56:00-03:00"
-  },
-  {
-   "t": "Mulher morre após acidente entre moto e carro em rodovia de Nossa Senhora da Glória",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/10/mulher-morre-apos-acidente-entre-moto-e-carro-em-rodovia-de-nossa-senhora-da-gloria.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T16:55:00-03:00"
-  },
-  {
-   "t": "MP pede júri popular para empresário acusado de incendiar apartamento da ex na Ponta Verde",
-   "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/10/mp-pede-juri-popular-para-empresario-acusado-de-incendiar-apartamento-da-ex-na-ponta-verde.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T16:54:00-03:00"
   }
  ]
 }
