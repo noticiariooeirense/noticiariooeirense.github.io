@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T18:27:00-03:00",
+ "atualizado": "2026-12-10T18:32:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,24 @@
  ],
  "nacional": [
   {
+   "t": "Condenado por matar ex-companheira com 50 facadas em Alagoas é preso em Jundiaí",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/condenado-por-matar-ex-companheira-a-facadas-em-alagoas-e-preso-em-jundiai.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T18:28:00-03:00"
+  },
+  {
+   "t": "Veja como votaram os senadores de SE no projeto que taxa big techs e aumenta imposto sobre bancos",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/10/veja-como-votaram-os-senadores-de-se-no-projeto-que-taxa-big-techs-e-aumenta-imposto-sobre-bancos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T18:24:00-03:00"
+  },
+  {
+   "t": "Limite de gastos, cortes de emendas, investimentos e mudanças no Fundeb; veja ponto a ponto da PEC do ajuste fiscal",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/10/limite-de-gastos-cortes-de-emendas-investimentos-e-mudancas-no-fundeb-veja-ponto-a-ponto-da-pec-do-ajuste-fiscal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T18:24:00-03:00"
+  },
+  {
    "t": "Mulher morre e marido fica ferido em colisão entre carro e moto na Linha Vermelha",
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/mulher-morre-e-marido-fica-ferido-em-colisao-entre-carro-e-moto-na-linha-vermelha.ghtml",
    "f": "g1",
@@ -898,6 +916,12 @@
    "dt": "2026-12-10T17:55:00-03:00"
   },
   {
+   "t": "INSS alerta para golpes relacionados à prova de vida",
+   "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inss-alerta-para-golpes-relacionados-prova-de-vida",
+   "f": "Agência Brasil",
+   "dt": "2026-12-10T17:54:00-03:00"
+  },
+  {
    "t": "Sobe para 37 o número de casos suspeitos de leptospirose após corrida em Atibaia; governo de SP fará treinamento estadual",
    "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/10/sobe-para-37-o-numero-de-casos-suspeitos-de-leptospirose-apos-corrida-em-atibaia-governo-de-sp-fara-treinamento-estadual.ghtml",
    "f": "g1",
@@ -932,30 +956,6 @@
    "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/10/tres-pessoas-sao-detidas-apos-queimada-em-terreno-em-alenquer-no-para.ghtml",
    "f": "g1",
    "dt": "2026-12-10T17:48:00-03:00"
-  },
-  {
-   "t": "Itaú recebe aval nos EUA para abrir banco e aguarda última autorização para operar no país",
-   "u": "https://g1.globo.com/economia/noticia/2026/12/10/itau-recebe-aval-nos-eua-para-abrir-banco-e-aguarda-ultima-autorizacao-para-operar-no-pais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T17:47:00-03:00"
-  },
-  {
-   "t": "CNS aciona STF contra cobrança da CBS em janeiro de 2027",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/cns-aciona-stf-contra-cobranca-da-cbs-em-janeiro-de-2027/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T17:45:00-03:00"
-  },
-  {
-   "t": "OCDE: Arrecadação tributária bate recorde em 2025 com impostos de renda",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/ocde-impostos-sobre-renda-e-contribuicoes-levam-arrecadacao-tributaria-a-recorde-em-2025/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T17:45:00-03:00"
-  },
-  {
-   "t": "Ministério da Saúde recebe 25 mil doses de vacina contra Mpox",
-   "u": "https://www.cnnbrasil.com.br/saude/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T17:44:00-03:00"
   }
  ]
 }
