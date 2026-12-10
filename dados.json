@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T04:48:00-03:00",
+ "atualizado": "2026-12-10T04:58:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -784,6 +784,18 @@
    "dt": "2026-12-10T04:31:00-03:00"
   },
   {
+   "t": "Conta de luz deve ter bandeira verde até outubro de 2027, prevê consultoria",
+   "u": "https://www.cnnbrasil.com.br/infra/conta-de-luz-deve-ter-bandeira-verde-ate-outubro-de-2027-preve-consultoria/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T04:30:00-03:00"
+  },
+  {
+   "t": "EDP avalia desinvestir em geração distribuída e mantém foco em redes",
+   "u": "https://www.cnnbrasil.com.br/infra/edp-avalia-desinvestir-em-geracao-distribuida-e-mantem-foco-em-redes/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T04:30:00-03:00"
+  },
+  {
    "t": "Análise: Kevin Warsh e a corda bamba na condução do maior BC do mundo",
    "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/analise-kevin-warsh-e-a-corda-bamba-na-conducao-do-maior-bc-do-mundo/",
    "f": "CNN Brasil",
@@ -944,18 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/politica/lula-e-alckmin-sao-diplomados-nesta-quinta-10-em-cerimonia-no-tse/",
    "f": "CNN Brasil",
    "dt": "2026-12-10T03:30:00-03:00"
-  },
-  {
-   "t": "O Grande Debate: STF será capaz de julgar eventuais crimes de ministros?",
-   "u": "https://www.cnnbrasil.com.br/politica/o-grande-debate-stf-sera-capaz-de-julgar-eventuais-crimes-de-ministros/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T03:07:00-03:00"
-  },
-  {
-   "t": "Aprovada no ITA diz que tempo para lazer e saúde mental foi diferencial na aprovação",
-   "u": "https://g1.globo.com/ce/ceara/educacao/noticia/2026/12/10/aprovada-no-ita-diz-que-tempo-para-lazer-e-saude-mental-foi-diferencial-na-aprovacao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T03:03:00-03:00"
   }
  ]
 }
