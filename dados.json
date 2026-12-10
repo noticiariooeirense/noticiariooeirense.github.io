@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T16:35:00-03:00",
+ "atualizado": "2026-12-10T16:45:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -720,6 +720,13 @@
  "voz_t": "ac627a1186",
  "urgente": [
   {
+   "t": "Após 13 mortes em acidentes, Câmara do Rio aprova regras mais rígidas para fiscalização de helicópteros",
+   "s": "Helicóptero cai na Praia da Barra Reprodução/TV Globo A Câmara Municipal do Rio aprovou nesta quinta-feira (10) um projeto de lei complementar que endurece as...",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/camara-do-rio-aprova-regras-mais-rigidas-para-fiscalizacao-de-helicopteros.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:35:00-03:00"
+  },
+  {
    "t": "Ataque ucraniano na Rússia mata 14 e deixa mais de 70 feridos, diz governo",
    "s": "Autoridades de Volodymyr Zelensky afirmam que realizaram operação contra fábrica de drones; operação foi registrada na cidade de Taganrog, sul do país",
    "u": "https://www.cnnbrasil.com.br/internacional/ataque-ucraniano-na-russia-mata-e-deixa-feridos-diz-governo/",
@@ -767,16 +774,51 @@
    "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/10/enchentes-em-capivari-rio-recua-para-282-metros-e-parte-dos-moradores-inicia-limpeza-das-casas.ghtml",
    "f": "g1",
    "dt": "2026-12-10T10:58:00-03:00"
-  },
-  {
-   "t": "Criador do Claude, Dario Amodei é eleito Pessoa do Ano da revista Time",
-   "s": "Executivo é cofundador e CEO da Anthropic, que recentemente estreou na bolsa de valores com valor recorde",
-   "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/criador-do-claude-dario-amodei-e-eleito-pessoa-do-ano-da-revista-time/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T10:48:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "STF decide que militar com HIV só terá direito a aposentadoria se demonstrar incapacidade definitiva",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/10/stf-decide-que-militar-com-hiv-so-tera-direito-a-aposentadoria-se-demonstrar-incapacidade-definitiva.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:41:00-03:00"
+  },
+  {
+   "t": "Quase 9 mil cartinhas do Papai Noel dos Correios aguardam adoção na Baixada Santista",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/10/quase-9-mil-cartinhas-do-papai-noel-dos-correios-aguardam-adocao-na-baixada-santista.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:41:00-03:00"
+  },
+  {
+   "t": "MP recomenda medidas imediatas após laudo apontar risco de choque elétrico em decoração de Natal no Centro de SP",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/10/mp-recomenda-medidas-imediatas-apos-laudo-apontar-risco-de-choque-eletrico-em-decoracao-de-natal-no-centro-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:41:00-03:00"
+  },
+  {
+   "t": "Com 37ºC, SC tem maior temperatura da primavera nesta quinta-feira; veja previsão",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/10/com-37oc-sc-maior-temperatura-primavera-nesta-quinta-feira-veja-previsao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:39:00-03:00"
+  },
+  {
+   "t": "ASSISTA: Senado aprova projeto que taxa big techs e aumenta imposto sobre bancos",
+   "u": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:39:00-03:00"
+  },
+  {
+   "t": "Cantata de Natal e ações de saúde marcam encerramento anual do Viver Bem",
+   "u": "https://g1.globo.com/mt/mato-grosso/especial-publicitario/unimed-cuiaba-unimed-cuiaba-ha-50-anos-cuidando-de-geracoes/noticia/2026/12/10/cantata-de-natal-e-acoes-de-saude-marcam-encerramento-anual-do-viver-bem.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:36:00-03:00"
+  },
+  {
+   "t": "Após 13 mortes em acidentes, Câmara do Rio aprova regras mais rígidas para fiscalização de helicópteros",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/camara-do-rio-aprova-regras-mais-rigidas-para-fiscalizacao-de-helicopteros.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T16:35:00-03:00"
+  },
   {
    "t": "VÍDEO: Câmeras registram cadela sendo arrastada por motociclista em Alegrete, no RS",
    "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/10/cachorro-arrastado-motocicleta-alegrete.ghtml",
@@ -914,48 +956,6 @@
    "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/motorista-de-van-escolar-e-preso-suspeito-de-estuprar-crianca-em-jundiai.ghtml",
    "f": "g1",
    "dt": "2026-12-10T16:16:00-03:00"
-  },
-  {
-   "t": "IA da Pax ajuda polícia do Paraná a prender agressores de mulheres",
-   "u": "https://g1.globo.com/pr/parana/especial-publicitario/pax-ia-na-seguranca-publica/noticia/2026/12/10/ia-da-pax-ajuda-policia-do-parana-a-prender-agressores-de-mulheres.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T16:16:00-03:00"
-  },
-  {
-   "t": "Quase 30 pessoas desaparecem por dia em Minas Gerais, aponta Polícia Civil",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/10/quase-30-pessoas-desaparecem-por-dia-em-minas-gerais-aponta-policia-civil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T16:16:00-03:00"
-  },
-  {
-   "t": "SES-MG confirma dois surtos de sarna humana em escolas de Ipatinga",
-   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/10/ses-mg-confirma-dois-surtos-de-sarna-humana-em-escolas-de-ipatinga.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T16:15:00-03:00"
-  },
-  {
-   "t": "Transparência Internacional critica corte tímido em emendas e alerta para risco de corrupção eleitoral",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/10/transparencia-internacional-critica-corte-timido-em-emendas-e-alerta-para-risco-de-corrupcao-eleitoral.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T16:15:00-03:00"
-  },
-  {
-   "t": "Preso por pornografia infantil, pai de Meghan Markle terá audiência nos EUA",
-   "u": "https://www.cnnbrasil.com.br/internacional/preso-por-pornografia-infantil-pai-de-meghan-markle-tera-audiencia-nos-eua/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T16:14:00-03:00"
-  },
-  {
-   "t": "Homem é preso suspeito de expulsar família de casa para vender drogas em Timon, no MA",
-   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/10/homem-e-preso-suspeito-de-expulsar-familia-de-casa-para-vender-drogas-em-timon-no-ma.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T16:14:00-03:00"
-  },
-  {
-   "t": "Netanyahu promete continuar lutando e ataca rival antes de votação crucial",
-   "u": "https://www.cnnbrasil.com.br/internacional/netanyahu-promete-continuar-lutando-e-ataca-rival-antes-de-votacao-crucial/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T16:13:00-03:00"
   }
  ]
 }
