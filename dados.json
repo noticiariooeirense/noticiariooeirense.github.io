@@ -1,6 +1,20 @@
 {
- "atualizado": "2026-12-11T11:35:00-03:00",
+ "atualizado": "2026-12-11T11:45:00-03:00",
  "noticias": [
+  {
+   "c": "Região",
+   "lo": 0,
+   "d": "2026-12-11",
+   "h": "11h09",
+   "t": "Prefeitura de Colônia do Piauí proporciona dias de alegria, inclusão e novas descobertas a pessoas com deficiência no litoral piauiense",
+   "s": "Viagem promovida pela SEMAS a Parnaíba e Luís Correia valoriza a convivência, a acessibilidade e o direito de todos a momentos de lazer e felicidade",
+   "f": "Mural da Vila",
+   "u": "https://www.muraldavila.com.br/noticias/prefeitura-de-colonia-do-piaui-proporciona-dias-de-alegria-inclusao-e-novas-descobertas-a-pessoas-com-deficiencia-no-litoral-piauiense-89266.html",
+   "k": "build",
+   "id": 83,
+   "p": "n/83-prefeitura-de-colonia-do-piaui-proporciona-dias-de-alegria-inclusao-e.html",
+   "pi": "n/83.jpg"
+  },
   {
    "c": "Região",
    "lo": 0,
@@ -551,20 +565,6 @@
    "id": 13,
    "p": "n/13-alunos-de-escola-municipal-conhecem-o-patrimonio-historico-de-oeiras-e.html",
    "pi": "n/13.jpg"
-  },
-  {
-   "c": "Polícia",
-   "lo": 1,
-   "d": "2026-12-06",
-   "h": "10h04",
-   "t": "Homem de 70 anos morre após cair de moto em frente à Praça Assis Carvalho",
-   "s": "Acidente aconteceu no Centro da cidade.",
-   "f": "O Oeirense",
-   "u": "https://ooeirense.com.br/cidades/homem-de-70-anos-morre-apos-cair-de-moto-em-frente-a-praca-assis-carvalho-em-oeiras",
-   "k": "praca",
-   "id": 4,
-   "p": "n/4-homem-de-70-anos-morre-apos-cair-de-moto-em-frente-a-praca-assis-carva.html",
-   "pi": "n/4.jpg"
   }
  ],
  "agenda": [
@@ -716,8 +716,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612111104",
- "voz_t": "44a0e070e6",
+ "voz": "202612111145",
+ "voz_t": "79dedc90b4",
  "urgente": [
   {
    "t": "Incêndio destrói casa após explosão em tomada de TV no interior do Acre; VÍDEO",
@@ -777,6 +777,72 @@
   }
  ],
  "nacional": [
+  {
+   "t": "VÍDEO: Acidente entre moto e carro deixa motociclista em estado grave em Uberlândia",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/11/video-acidente-entre-moto-e-carro-deixa-motociclista-em-estado-grave-em-uberlandia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:42:00-03:00"
+  },
+  {
+   "t": "Assista ao Bahia Meio Dia",
+   "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:42:00-03:00"
+  },
+  {
+   "t": "Colômbia prende quatro suspeitos de ataque com drone a presidente",
+   "u": "https://www.cnnbrasil.com.br/internacional/colombia-prende-quatro-suspeitos-de-ataque-com-drone-a-presidente/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T11:41:00-03:00"
+  },
+  {
+   "t": "Causa da morte de macaco Punch foi infecção intestinal, diz prefeito",
+   "u": "https://www.cnnbrasil.com.br/internacional/causa-da-morte-de-macaco-punch-foi-infeccao-intestinal-diz-prefeito/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T11:40:00-03:00"
+  },
+  {
+   "t": "Governo desbloqueia R$ 243,5 milhões para o seguro rural em dezembro",
+   "u": "https://www.cnnbrasil.com.br/agro/governo-desbloqueia-r-2435-milhoes-para-o-seguro-rural-em-dezembro/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T11:39:00-03:00"
+  },
+  {
+   "t": "Empresário é preso suspeito de torturar funcionário com alicate e arma de fogo em Manaus",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/11/empresario-e-preso-suspeito-de-torturar-funcionario-com-alicate-e-arma-de-fogo-em-manaus.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:37:00-03:00"
+  },
+  {
+   "t": "Ajuste fiscal: Câmara aprova financiamento privado de campanhas sem limite de valor e segue com análise de destaques da PEC; ASSISTA",
+   "u": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:37:00-03:00"
+  },
+  {
+   "t": "PEC do ajuste: Câmara retira teto de doação de empresas para campanhas",
+   "u": "https://www.cnnbrasil.com.br/politica/pec-do-ajuste-camara-retira-teto-de-doacao-de-empresas-para-campanhas/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T11:37:00-03:00"
+  },
+  {
+   "t": "Fachin vai consultar ministros para decidir se retoma julgamento de questão de ordem sobre Master",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/11/fachin-vai-consultar-ministros-para-decidir-se-retoma-julgamento-de-questao-de-ordem-sobre-master.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:35:00-03:00"
+  },
+  {
+   "t": "Assista ao Link Vanguarda ao vivo no g1",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/ao-vivo/assista-ao-link-vanguarda-ao-vivo-no-g1.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:34:00-03:00"
+  },
+  {
+   "t": "Impasses travam escolha de próximo chefe da ONU; conheça os candidatos",
+   "u": "https://www.cnnbrasil.com.br/internacional/onu-secretaria-geral-decisao-adiada/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T11:32:00-03:00"
+  },
   {
    "t": "TV Integração de Divinópolis ao vivo: assista aos telejornais",
    "u": "https://g1.globo.com/mg/centro-oeste/ao-vivo/tv-integracao-de-divinopolis-ao-vivo-assista-aos-telejornais.ghtml",
@@ -890,72 +956,6 @@
    "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/11/gerdau-suspende-contratos-dos-trabalhadores-do-setor-de-laminacao-em-divinopolis.ghtml",
    "f": "g1",
    "dt": "2026-12-11T11:15:00-03:00"
-  },
-  {
-   "t": "FAVOO realiza colação de grau e celebra trajetória de seus acadêmicos",
-   "u": "https://g1.globo.com/ro/rondonia/especial-publicitario/cooperativa-educacional-de-vilhena-favoo-divulga-novidades-e-programacao-de-2026/noticia/2026/12/11/favoo-realiza-colacao-de-grau-e-celebra-trajetoria-de-seus-academicos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:14:00-03:00"
-  },
-  {
-   "t": "Carreta arrasta veículo de passeio ao entrar em rotatória de Itaperuna; VÍDEO",
-   "u": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/11/carreta-arrasta-veiculo-de-passeio-ao-entrar-em-rotatoria-de-itaperuna-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:11:00-03:00"
-  },
-  {
-   "t": "Mega-Sena 3097: aposta de Aracaju acerta a quina e ganha mais de R$ 23 mil",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/11/mega-sena-3097-aracaju.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:10:00-03:00"
-  },
-  {
-   "t": "Nível do Rio Capivari baixa para 2,28 metros e sai da cota de extravasamento",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/11/nivel-do-rio-capivari-baixa-para-228-metros-e-sai-da-cota-de-extravasamento.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:09:00-03:00"
-  },
-  {
-   "t": "Incêndio destrói casa após explosão em tomada de TV no interior do Acre; VÍDEO",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/11/incendio-destroi-casa-apos-explosao-em-tomada-de-tv-no-interior-do-acre-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:08:00-03:00"
-  },
-  {
-   "t": "Cidade do Natal terá 910 vagas em cursos gratuitos de beleza e gastronomia em Campo Grande",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/11/cidade-do-natal-tera-910-vagas-em-cursos-gratuitos-de-beleza-e-gastronomia-em-campo-grande.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:08:00-03:00"
-  },
-  {
-   "t": "Mercado Municipal de Cuiabá inaugura com expectativa de 3 mil visitantes por dia e novos investimentos no Centro Histórico",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/11/mercado-municipal-de-cuiaba-inaugura-com-expectativa-de-3-mil-visitantes-por-dia-e-novos-investimentos-no-centro-historico.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:08:00-03:00"
-  },
-  {
-   "t": "'Só pendurado no estresse': mãe relata drama de pescador resgatado após 36 horas à deriva no RS",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/11/so-pendurado-no-estresse-mae-relata-drama-de-pescador-resgatado-apos-36-horas-a-deriva-no-rs.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:08:00-03:00"
-  },
-  {
-   "t": "Avião que caiu em rodovia no PI: polícia investiga se era usado para transporte de drogas",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/aviao-caiu-policia-investiga.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:08:00-03:00"
-  },
-  {
-   "t": "Araxá faz aniversário e o presente é pra todo mundo: festa será no dia 19",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/especial-publicitario/tv-integracao-viva-araxa/noticia/2026/12/11/araxa-faz-aniversario-e-o-presente-e-pra-todo-mundo-festa-sera-no-dia-19.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:08:00-03:00"
-  },
-  {
-   "t": "Corpo em avançado estado de decomposição é encontrado em avenida de Manaus",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/11/corpo-em-avancado-estado-de-decomposicao-e-encontrado-em-avenida-de-manaus.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:07:00-03:00"
   }
  ]
 }
