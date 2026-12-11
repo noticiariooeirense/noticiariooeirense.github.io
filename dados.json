@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T09:53:00-03:00",
+ "atualizado": "2026-12-11T10:03:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,96 @@
  ],
  "nacional": [
   {
+   "t": "'A gente achou que ia morrer', diz sobrevivente de naufrágio de barco no RS; 15 seguem desaparecidos",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/11/entrevista-sobrevivente-naufragio-barco-rio-grande-do-sul.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T10:01:00-03:00"
+  },
+  {
+   "t": "Mais de 40 cães e gatos são resgatados em situação de maus-tratos em chácara do interior de SP",
+   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/11/caes-e-gatos-sao-resgatados-em-situacao-de-maus-tratos-em-chacara-do-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T10:00:00-03:00"
+  },
+  {
+   "t": "Pedágio eletrônico começa a ser cobrado dia 1º de janeiro em cinco pontos das regiões de Sorocaba e Itapetininga",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/11/pedagio-eletronico-cobrado-dia-1o-de-janeiro-em-sorocaba-e-itapetininga.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T10:00:00-03:00"
+  },
+  {
+   "t": "CAC suspeito de matar sargento da PM em Cuiabá é solto após audiência de custódia",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/11/cac-suspeito-de-matar-sargento-da-pm-em-cuiaba-e-solto-apos-audiencia-de-custodia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:59:00-03:00"
+  },
+  {
+   "t": "Cerca de 28 bairros podem ficar sem água devido a manutenção em estação de tratamento em Teresina; veja quais",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/agua-teresina.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:59:00-03:00"
+  },
+  {
+   "t": "Réu pela morte de Jeff Machado diz em júri que miliciano matou ator e que polícia não quis periciar seu celular",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/depoimento-bruno-morte-jeff-machado.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:58:00-03:00"
+  },
+  {
+   "t": "Uma pessoa morre e outra é socorrida após suposto vazamento de gás em usina no interior de SP",
+   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/11/acidente-usina-em-narandiba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:58:00-03:00"
+  },
+  {
+   "t": "Trabalhador morre atropelado enquanto atuava no sistema Pare e Siga de obra na BR-423, em Cachoeirinha",
+   "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/11/trabalhador-morre-atropelado-enquanto-atuava-no-sistema-pare-e-siga-de-obra-na-br-423-em-cachoeirinha.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:57:00-03:00"
+  },
+  {
+   "t": "Motorista desvia de buraco, bate carro em poste e deixa rua interditada em Campo Grande",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/11/motorista-desvia-de-buraco-bate-carro-em-poste-e-deixa-rua-interditada-em-campo-grande.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:57:00-03:00"
+  },
+  {
+   "t": "Rota do Pequi: trecho de 211 km com previsão de investimento de R$ 7,8 bilhões deve ser leiloado nesta sexta-feira",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/11/rota-do-pequi-trecho-de-211-km-com-previsao-de-investimento-de-r-78-bilhoes-deve-ser-leiloado-nesta-sexta-feira.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:57:00-03:00"
+  },
+  {
+   "t": "Veja quem são autoridades e ex-deputado alvo de operação contra suposto desvio de recursos públicos no DF",
+   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/11/investigados-operacao-contra-suposto-desvio-de-recursos-publicos-no-df.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:55:00-03:00"
+  },
+  {
+   "t": "Palmas deve ter céu nublado e chuva isolada no fim de semana; confira a previsão",
+   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/11/palmas-deve-ter-ceu-nublado-e-chuva-isolada-no-fim-de-semana-confira-a-previsao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:53:00-03:00"
+  },
+  {
+   "t": "Adolescente de 14 anos é atropelado e arrastado por caminhonete em SC; motorista é preso",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/11/adolescente-atropelado-arrastado-caminhonete-sc-motorista-preso.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:53:00-03:00"
+  },
+  {
+   "t": "Homem tem pulseira de ouro roubada durante assalto em estacionamento de supermercado de Belém",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/11/homem-tem-pulseira-de-ouro-roubada-durante-assalto-em-supermercado-de-belem.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:52:00-03:00"
+  },
+  {
+   "t": "Tomate, cebola e carnes puxam maior alta no preço dos alimentos desde 2022; veja o que subiu e caiu",
+   "u": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/11/alimentos-preco-carne.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:52:00-03:00"
+  },
+  {
    "t": "Dois irmãos mototaxistas são assassinados a tiros em ponto de passageiros no Ceará",
    "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/11/dois-irmaos-mototaxistas-sao-assassinados-a-tiros-em-ponto-de-passageiros-no-ceara.ghtml",
    "f": "g1",
@@ -866,96 +956,6 @@
    "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/incendio-mata-parque-encontro-dos-rios-teresina.ghtml",
    "f": "g1",
    "dt": "2026-12-11T09:30:00-03:00"
-  },
-  {
-   "t": "Mega-Sena 3097: aposta de Maceió acerta cinco números e ganha prêmio de R$ 23 mil; confira",
-   "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/11/mega-sena-3097-aposta-de-maceio-acerta-cinco-numeros-e-ganha-premio-de-r-23-mil-confira.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:29:00-03:00"
-  },
-  {
-   "t": "Motorista é preso dirigindo caminhão roubado que carregava R$ 4 milhões em remédios em MG",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/11/motorista-e-preso-dirigindo-caminhao-roubado-que-carregava-r-4-milhoes-em-remedios-em-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:29:00-03:00"
-  },
-  {
-   "t": "Grupo de Moraes reage e quer Mendonça fora da relatoria do Master",
-   "u": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/11/grupo-de-moraes-reage-e-quer-mendonca-fora-da-relatoria-do-master.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:28:00-03:00"
-  },
-  {
-   "t": "Homem é preso durante operação da Polícia Civil contra furto e adulteração de veículos, em Jacareí",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/11/homem-e-preso-durante-operacao-da-policia-civil-contra-furto-e-adulteracao-de-veiculos-em-jacarei.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:27:00-03:00"
-  },
-  {
-   "t": "Mark Zuckerberg, CEO da Meta, anuncia que será pai pela quarta vez",
-   "u": "https://g1.globo.com/tecnologia/noticia/2026/12/11/mark-zuckerberg-ceo-da-meta-anuncia-que-sera-pai-pela-quarta-vez.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:26:00-03:00"
-  },
-  {
-   "t": "São Paulo não registra transmissão de HIV de gestantes para bebês pela primeira vez desde 1985",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/sao-paulo-nao-registra-transmissao-de-hiv-de-gestantes-para-bebes-pela-primeira-vez-desde-1985.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:26:00-03:00"
-  },
-  {
-   "t": "Passageiros enfrentam terminal lotado e longas esperas por ônibus no 5º dia de greve dos rodoviários no ES",
-   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/11/video-passageiros-enfrentam-terminal-lotado-e-longas-esperas-por-onibus-no-5o-dia-de-greve-dos-rodoviarios-no-es.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:25:00-03:00"
-  },
-  {
-   "t": "Força-tarefa com Exército e Força Nacional combate incêndio de 10 km no oeste do Pará",
-   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/11/forca-tarefa-com-exercito-e-forca-nacional-combate-incendio-de-10-km-no-oeste-do-para.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:24:00-03:00"
-  },
-  {
-   "t": "Avaré decreta situação de emergência por 180 dias após estragos causados pelas chuvas",
-   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/11/avare-decreta-situacao-de-emergencia-por-180-dias-apos-estragos-causados-pelas-chuvas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:24:00-03:00"
-  },
-  {
-   "t": "Bailarina é pedida em casamento durante espetáculo de dança; vídeo",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/11/bailarina-e-pedida-em-casamento-durante-espetaculo-de-danca-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:21:00-03:00"
-  },
-  {
-   "t": "Técnico de clube argentino diz que trocaria Papai Noel por Leila Pereira",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/tecnico-de-clube-argentino-diz-que-trocaria-papai-noel-por-leila-pereira/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T09:21:00-03:00"
-  },
-  {
-   "t": "Casos confirmados de Mpox chegam a 35 e doença já atinge quatro cidades de Mato Grosso do Sul",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/11/casos-confirmados-de-mpox-chegam-a-35-e-doenca-ja-atinge-quatro-cidades-de-mato-grosso-do-sul.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:18:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: Bom Dia Cidade Sul de Minas de sexta-feira, 11 de dezembro de 2026",
-   "u": "https://g1.globo.com/mg/sul-de-minas/edicao/2026/12/11/videos-bom-dia-cidade-sul-de-minas-de-sexta-feira-11-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:16:00-03:00"
-  },
-  {
-   "t": "Com déficit de R$ 13 bi no Camprev, Campinas sanciona reforma que eleva idade para aposentar servidores",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/11/com-deficit-de-r-13-bi-no-camprev-campinas-sanciona-reforma-que-eleva-idade-para-aposentar-servidores.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:15:00-03:00"
-  },
-  {
-   "t": "Mega-Sena: aposta feita no Grande Recife ganha prêmio de mais de R$ 23 mil na quina",
-   "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/11/mega-sena-aposta-feita-no-grande-recife-ganha-premio-de-mais-de-r-23-mil-na-quina.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:15:00-03:00"
   }
  ]
 }
