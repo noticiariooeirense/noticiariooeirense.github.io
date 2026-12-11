@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T23:57:00-03:00",
+ "atualizado": "2026-12-11T00:08:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -592,13 +592,6 @@
   "u": "https://open-meteo.com/",
   "dias": [
    [
-    "2026-12-10",
-    26,
-    38,
-    "Garoa",
-    33
-   ],
-   [
     "2026-12-11",
     26,
     37,
@@ -625,6 +618,13 @@
     38,
     "Garoa",
     27
+   ],
+   [
+    "2026-12-15",
+    26,
+    37,
+    "Garoa",
+    41
    ]
   ]
  },
@@ -720,6 +720,13 @@
  "voz_t": "f952cab314",
  "urgente": [
   {
+   "t": "Pai de vítima de acidente com 6 mortes na Bahia apontou tensão antes da tragédia por motorista ser habilitado há pouco tempo",
+   "s": "Pai de vítima de acidente relatou medo por motorista recém-habilitado O motorista do carro onde viajavam as seis pessoas da mesma família que morreram em um...",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/11/pai-de-vitima-de-acidente-com-6-mortes-na-bahia-apontou-tensao-antes-da-tragedia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T00:00:00-03:00"
+  },
+  {
    "t": "Queimada no Norte do país causou apagão em Roraima, Amazonas e Pará",
    "s": "A suspeita é de queimada na rede elétrica Cemig O apagão de energia que atingiu Roraima, Amazonas e Pará foi causado por uma queimada, segundo o Operador...",
    "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/10/queimada-no-norte-do-pais-causou-apagao-em-roraima-amazonas-e-para.ghtml",
@@ -767,16 +774,87 @@
    "u": "https://g1.globo.com/tecnologia/noticia/2026/12/10/qual-foi-o-papel-do-chatgpt-na-chacina-em-uma-escola-do-canada.ghtml",
    "f": "g1",
    "dt": "2026-12-10T16:44:00-03:00"
-  },
-  {
-   "t": "Após 13 mortes em acidentes, Câmara do Rio aprova regras mais rígidas para fiscalização de helicópteros",
-   "s": "Helicóptero cai na Praia da Barra Reprodução/TV Globo A Câmara Municipal do Rio aprovou nesta quinta-feira (10) um projeto de lei complementar que endurece as...",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/camara-do-rio-aprova-regras-mais-rigidas-para-fiscalizacao-de-helicopteros.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T16:35:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Natal Magia de Macaé tem sessão inclusiva na Lagoa de Imboassica",
+   "u": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/prefeitura-de-macae/capital-de-energia-e-do-orgulho-de-ser-macaense/noticia/2026/12/11/natal-magia-de-macae-tem-sessao-inclusiva-na-lagoa-de-imboassica.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T00:04:00-03:00"
+  },
+  {
+   "t": "Suspeito de matar padre no ES fugiu para área de mata e vigiou policiais antes de ser preso",
+   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/11/suspeito-de-matar-padre-no-es-fugiu-para-area-de-mata-e-vigiou-policiais-antes-de-ser-preso.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T00:00:00-03:00"
+  },
+  {
+   "t": "Amazonas lidera ranking de ações policiais feitas durante patrulhamento de rotina, aponta estudo",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/11/amazonas-lidera-ranking-de-acoes-policiais-feitas-durante-patrulhamento-de-rotina-aponta-estudo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T00:00:00-03:00"
+  },
+  {
+   "t": "Pitty, Padre Patrick, forró, corais de Natal: o que fazer no fim de semana na região de Ribeirão e Franca",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/em-cena/noticia/2026/12/11/pitty-padre-patrick-forro-corais-de-natal-o-que-fazer-no-fim-de-semana-na-regiao-de-ribeirao-e-franca.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T00:00:00-03:00"
+  },
+  {
+   "t": "Festival Psica começa nesta sexta, 11, em Belém; veja programação de shows por dia e horários",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/11/festival-psica-comeca-nesta-sexta-11-em-belem-veja-programacao-de-shows-por-dia-e-horarios.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T00:00:00-03:00"
+  },
+  {
+   "t": "O que se sabe e o que falta saber sobre o desaparecimento de barco pesqueiro com 25 tripulantes no litoral do RS",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/11/desaparecimento-barco-pesqueiro-tripulantes-litoral-rs.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T00:00:00-03:00"
+  },
+  {
+   "t": "Pernambuco tem quase quatro vezes mais patrulhamentos que operações policiais, diz estudo",
+   "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/11/pernambuco-tem-quase-quatro-vezes-mais-patrulhamentos-que-operacoes-policiais-diz-estudo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T00:00:00-03:00"
+  },
+  {
+   "t": "Após governo Tarcísio dizer que acabou com a Cracolândia, usuários de drogas se espalham por diferentes pontos de SP",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/apos-governo-tarcisio-dizer-que-acabou-com-a-cracolandia-usuarios-de-drogas-se-espalham-por-diferentes-pontos-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T00:00:00-03:00"
+  },
+  {
+   "t": "Pai de vítima de acidente com 6 mortes na Bahia apontou tensão antes da tragédia por motorista ser habilitado há pouco tempo",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/11/pai-de-vitima-de-acidente-com-6-mortes-na-bahia-apontou-tensao-antes-da-tragedia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T00:00:00-03:00"
+  },
+  {
+   "t": "Grávida de 6 meses, engenheira de SC que morreu arrastada em temporal estava no PR a trabalho",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/11/gravida-6-meses-engenheira-sc-morreu-arrastada-temporal-estava-pr-trabalho.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T00:00:00-03:00"
+  },
+  {
+   "t": "Netanyahu pode ser preso? Ex-premiê enfrenta na Justiça três processos por corrupção em Israel",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/netanyahu-enfrenta-na-justica-tres-processos-por-corrupcao-em-israel.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T00:00:00-03:00"
+  },
+  {
+   "t": "Advogada e defensora de direitos das pessoas com deficiência: qual a trajetória de Rosangela Moro, escolhida pelo marido para assumir secretaria no PR",
+   "u": "https://g1.globo.com/pr/parana/noticia/2026/12/11/advogada-e-defensora-de-direitos-das-pessoas-com-deficiencia-qual-a-trajetoria-de-rosangela-moro-escolhida-pelo-marido-para-assumir-secretaria-no-pr.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T00:00:00-03:00"
+  },
+  {
+   "t": "Júri de Jeff Machado: polícia detalha identidades falsas usadas por réu",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/juri-de-jeff-machado-policia-detalha-identidades-falsas-usadas-por-reu.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T00:00:00-03:00"
+  },
   {
    "t": "CNN Talks: autoridades defendem uso de tecnologia contra o crime organizado",
    "u": "https://www.cnnbrasil.com.br/nacional/cnn-talks-autoridades-defendem-uso-de-tecnologia-contra-o-crime-organizado/",
@@ -878,84 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/politica/ipsos-ipec-49-dizem-nao-confiar-em-lula-48-confiam-no-presidente/",
    "f": "CNN Brasil",
    "dt": "2026-12-10T22:23:00-03:00"
-  },
-  {
-   "t": "Mulher é presa por matar homem parecido com o assassino do sobrinho no interior de Roraima",
-   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/10/mulher-e-presa-por-matar-homem-parecido-com-o-assassino-do-sobrinho-no-interior-de-roraima.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T22:17:00-03:00"
-  },
-  {
-   "t": "Recuo da 6×1 no ajuste: saiba bastidores da pressão contra Camilo Santana",
-   "u": "https://www.cnnbrasil.com.br/politica/recuo-da-6x1-no-ajuste-saiba-bastidores-da-pressao-contra-camilo-santana/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T22:15:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: Jornal do Acre 2ª Edição desta quinta-feira, 10 de dezembro de 2026",
-   "u": "https://g1.globo.com/ac/acre/playlist/videos-jornal-do-acre-2-edicao-desta-quinta-feira-10-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T22:14:00-03:00"
-  },
-  {
-   "t": "Ipsos: 40% veem piora da economia em 6 meses; 41% esperam melhora",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/ipsos-40-veem-piora-da-economia-em-6-meses-41-esperam-melhora/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T22:09:00-03:00"
-  },
-  {
-   "t": "Combate ao crime precisa considerar tecnologia, diz delegado ao CNN Talks",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/combate-ao-crime-precisa-considerar-tecnologia-diz-delegado-ao-cnn-talks/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T22:05:00-03:00"
-  },
-  {
-   "t": "Waack: Eisenkot herda um país fraturado por Netanyahu",
-   "u": "https://www.cnnbrasil.com.br/internacional/waack-eisenkot-herda-um-pais-fraturado-por-netanyahu/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T22:04:00-03:00"
-  },
-  {
-   "t": "Marinha resgata 10 de 25 tripulantes de barco desaparecido; buscas seguem",
-   "u": "https://www.cnnbrasil.com.br/nacional/sul/rs/marinha-resgata-10-de-25-tripulantes-de-barco-desaparecido-buscas-seguem/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T22:03:00-03:00"
-  },
-  {
-   "t": "Fachin marca sessão para discutir proposta de proibir policiais e militares como funcionários de gabinetes de ministros do STF",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/10/fachin-marca-sessao-para-discutir-proposta-de-proibir-policiais-e-militares-como-funcionarios-de-gabinetes-de-ministros-do-stf.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T22:00:00-03:00"
-  },
-  {
-   "t": "Alckmin ouve entidades e ex-auxiliares sobre estrutura da Segurança",
-   "u": "https://www.cnnbrasil.com.br/politica/alckmin-ouve-entidades-e-ex-auxiliares-sobre-estrutura-da-seguranca/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T21:54:00-03:00"
-  },
-  {
-   "t": "Agência climática dos EUA confirma El Niño intenso até março de 2027",
-   "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/agencia-climatica-dos-eua-confirma-el-nino-intenso-ate-marco-de-2027",
-   "f": "Agência Brasil",
-   "dt": "2026-12-10T21:51:00-03:00"
-  },
-  {
-   "t": "Homem morre após acidente entre três carros na BR-393, em Volta Redonda",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/10/homem-morre-apos-acidente-entre-tres-carros-na-br-393-em-volta-redonda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T21:48:00-03:00"
-  },
-  {
-   "t": "Briga entre vizinhos por dívida de R$ 20 mil termina com dono de bar morto no Acre",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/10/briga-entre-vizinhos-por-divida-de-r-20-mil-termina-com-dono-de-bar-morto-no-acre.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T21:47:00-03:00"
-  },
-  {
-   "t": "Segurança exige articulação nacional contra crime, diz Cardozo ao CNN Talks",
-   "u": "https://www.cnnbrasil.com.br/nacional/brasil/seguranca-exige-articulacao-nacional-contra-crime-diz-cardozo-ao-cnn-talks/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T21:47:00-03:00"
   }
  ]
 }
