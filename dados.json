@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T06:04:00-03:00",
+ "atualizado": "2026-12-11T06:15:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,12 @@
  ],
  "nacional": [
   {
+   "t": "Inscrições para o CFO 2027 do Corpo de Bombeiros da Paraíba terminam nesta sexta-feira (11)",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/11/inscricoes-para-o-cfo-2027-do-corpo-de-bombeiros-da-paraiba-terminam-nesta-sexta-feira-11.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T06:10:00-03:00"
+  },
+  {
    "t": "Hospital Universitário do AP oferece testes gratuitos de HIV, sífilis e hepatites em shopping",
    "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/11/hospital-universitario-do-ap-oferece-testes-gratuitos-de-hiv-sifilis-e-hepatites-em-shopping.ghtml",
    "f": "g1",
@@ -868,6 +874,18 @@
    "dt": "2026-12-11T05:06:00-03:00"
   },
   {
+   "t": "Aniversário de BH tem programação gratuita por toda a cidade; saiba onde aproveitar",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/11/aniversario-de-bh-tem-programacao-gratuita-por-toda-a-cidade-saiba-onde-aproveitar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T05:00:00-03:00"
+  },
+  {
+   "t": "Cachorro-do-mato cai em piscina vazia e é resgatado por bombeiros em MG; família da espécie é vista no local",
+   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/11/cachorro-do-mato-cai-em-piscina-vazia-e-e-resgatado-por-bombeiros-em-mg-familia-da-especie-e-vista-no-local.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T05:00:00-03:00"
+  },
+  {
    "t": "Os atletas que se preparam para a guerra no leste da Europa",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/11/os-atletas-que-se-preparam-para-a-guerra-no-leste-da-europa.ghtml",
    "f": "g1",
@@ -936,24 +954,6 @@
   {
    "t": "VÍDEO de noivo sacando ‘pistola’ durante renovação de votos em MG repercute nas redes",
    "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/11/video-de-noivo-sacando-pistola-durante-renovacao-de-votos-em-mg-repercute-nas-redes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T05:00:00-03:00"
-  },
-  {
-   "t": "Câmara de cidade de 11 mil habitantes em MG desiste de pagar R$ 2,9 mil a servidores como 'cesta de Natal'",
-   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/11/camara-de-cidade-de-11-mil-habitantes-em-mg-desiste-de-pagar-r-29-mil-a-servidores-como-cesta-de-natal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T05:00:00-03:00"
-  },
-  {
-   "t": "Por que a maconha pode provocar ansiedade em vez de relaxamento? Estudo identifica mecanismo no cérebro",
-   "u": "https://g1.globo.com/saude/noticia/2026/12/11/maconha-ansiedade-estudo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T05:00:00-03:00"
-  },
-  {
-   "t": "Daniel, Sorriso Maroto e Detonautas são atrações do fim de semana no Vale do Paraíba e região; veja a agenda cultural",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/agenda-cultural/noticia/2026/12/11/daniel-sorriso-maroto-e-detonautas-sao-atracoes-do-fim-de-semana-no-vale-do-paraiba-e-regiao-veja-a-agenda-cultural.ghtml",
    "f": "g1",
    "dt": "2026-12-11T05:00:00-03:00"
   }
