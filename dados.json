@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T08:41:00-03:00",
+ "atualizado": "2026-12-11T08:42:00-03:00",
  "noticias": [
   {
    "c": "Região",
@@ -796,6 +796,12 @@
    "dt": "2026-12-11T08:32:00-03:00"
   },
   {
+   "t": "Assista ao Bom Dia ES",
+   "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/assista-bdes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T08:31:00-03:00"
+  },
+  {
    "t": "Produtor de carvão é multado em R$ 11,2 mil por usar árvores nativas como lenha pela 2ª vez no ano, no Paraná",
    "u": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/11/produtor-de-carvao-e-multado-em-r-112-mil-por-usar-arvores-nativas-como-lenha-pela-2a-vez-no-ano-no-parana.ghtml",
    "f": "g1",
@@ -830,6 +836,12 @@
    "u": "https://www.cnnbrasil.com.br/esportes/outros-esportes/sls-super-crown-entenda-como-sera-a-competicao-em-sao-paulo/",
    "f": "CNN Brasil",
    "dt": "2026-12-11T08:28:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: Bom Dia Rio de sexta, 11 de dezembro de 2026",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/videos-bom-dia-rio/playlist/videos-bom-dia-rio-de-sexta-11-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T08:27:00-03:00"
   },
   {
    "t": "Motorista de carro morre em batida com caminhão na BR-354, em MG",
@@ -944,18 +956,6 @@
    "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/11/policia-prende-suspeitos-em-operacao-contra-trafico-de-armas-no-es.ghtml",
    "f": "g1",
    "dt": "2026-12-11T08:08:00-03:00"
-  },
-  {
-   "t": "Carreta cegonha atinge limitador de altura e derruba carros na Anhanguera, em Campinas",
-   "u": "https://g1.globo.com/sp/campinas-regiao/transito/noticia/2026/12/11/carreta-cegonha-atinge-limitador-de-altura-e-derruba-carros-na-anhanguera-em-campinas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T08:07:00-03:00"
-  },
-  {
-   "t": "UFCA tem concurso público para professores com salário de até R$ 14,9 mil",
-   "u": "https://g1.globo.com/ce/ceara/suachance/noticia/2026/12/11/ufca-tem-concurso-publico-para-professores-com-salario-de-ate-r-149-mil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T08:07:00-03:00"
   }
  ]
 }
