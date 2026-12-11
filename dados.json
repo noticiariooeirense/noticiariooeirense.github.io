@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T18:49:00-03:00",
+ "atualizado": "2026-12-11T18:55:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,10 +778,40 @@
  ],
  "nacional": [
   {
+   "t": "Homem é detido após ameaçar manifestantes contrários a Milei com motosserra",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/homem-e-detido-apos-ameacar-manifestantes-contrarios-a-milei-com-motosserra.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:52:00-03:00"
+  },
+  {
+   "t": "Assista ao BATV",
+   "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:49:00-03:00"
+  },
+  {
+   "t": "Kauan, da dupla com Matheus, perde carro por dívida em ação de R$ 1,6 milhão",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/11/kauan-da-dupla-com-matheus-perde-carro-por-divida-em-acao-de-r-16-milhao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:49:00-03:00"
+  },
+  {
    "t": "Bolsas da Europa fecham em queda com temores sobre juros, IA e petróleo",
    "u": "https://www.cnnbrasil.com.br/economia/money/mercado/bolsas-da-europa-fecham-em-queda-com-temores-sobre-juros-e-ia-e-tombo-do-petroleo/",
    "f": "CNN Brasil",
    "dt": "2026-12-11T18:48:00-03:00"
+  },
+  {
+   "t": "AO VIVO: Assista ao GR2",
+   "u": "https://g1.globo.com/pe/petrolina-regiao/ao-vivo/ao-vivo-assista-ao-gr2.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:47:00-03:00"
+  },
+  {
+   "t": "Caso Jeff Machado: produtor é condenado por assassinato do ator",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/caso-jeff-machado-produtor-e-condenado-assassinato-do-ator.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:46:00-03:00"
   },
   {
    "t": "Homem é preso após tentar agredir agente do Ibama durante operação contra crimes ambientais em Santarém",
@@ -926,36 +956,6 @@
    "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/11/sobreviventes-barco-rabdomiolise-tramandai.ghtml",
    "f": "g1",
    "dt": "2026-12-11T18:20:00-03:00"
-  },
-  {
-   "t": "Complexo Hospitalar Samuel Libânio conquista acreditação da ONA",
-   "u": "https://g1.globo.com/mg/sul-de-minas/especial-publicitario/fuvs/noticia/2026/12/11/complexo-hospitalar-samuel-libanio-conquista-acreditacao-da-ona.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T18:19:00-03:00"
-  },
-  {
-   "t": "Siga o EPTV 2 Ribeirão e Franca",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T18:18:00-03:00"
-  },
-  {
-   "t": "Aplicativo do Banco do Brasil apresenta instabilidade nesta sexta-feira",
-   "u": "https://g1.globo.com/economia/noticia/2026/12/11/aplicativo-do-banco-do-brasil-apresenta-instabilidade-nesta-sexta-feira.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T18:17:00-03:00"
-  },
-  {
-   "t": "Entenda como funcionava esquema que cobrava R$ 15 mil para retirar restrições fiscais de veículos no Detran-AM",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/11/entenda-esquema-detran-amazonas-prisao-funcionaria.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T18:17:00-03:00"
-  },
-  {
-   "t": "Aneel aprova tarifa por horário para unidades com alto consumo",
-   "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo",
-   "f": "Agência Brasil",
-   "dt": "2026-12-11T18:16:00-03:00"
   }
  ]
 }
