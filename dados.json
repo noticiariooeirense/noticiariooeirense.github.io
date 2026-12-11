@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T10:03:00-03:00",
+ "atualizado": "2026-12-11T10:13:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -593,14 +593,14 @@
   "dias": [
    [
     "2026-12-11",
-    27,
-    37,
+    25,
+    38,
     "Garoa",
     51
    ],
    [
     "2026-12-12",
-    26,
+    27,
     38,
     "Garoa",
     42
@@ -609,20 +609,20 @@
     "2026-12-13",
     26,
     38,
-    "Sol e pancadas de chuva",
+    "Garoa",
     53
    ],
    [
     "2026-12-14",
-    26,
+    25,
     38,
-    "Garoa",
+    "Sol com poucas nuvens",
     25
    ],
    [
     "2026-12-15",
-    27,
-    38,
+    28,
+    39,
     "Garoa",
     29
    ]
@@ -778,6 +778,72 @@
  ],
  "nacional": [
   {
+   "t": "Qualidade do ar em Monte Alegre atinge nível 'péssimo' e é a pior registrada no oeste do Pará",
+   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/11/qualidade-do-ar-em-monte-alegre-atinge-nivel-pessimo-e-e-a-pior-registrada-no-oeste-do-para.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T10:11:00-03:00"
+  },
+  {
+   "t": "Suspeito de assaltar relojoaria e agredir dono de 78 anos é preso em Ribeirão Preto, SP",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/11/suspeito-de-assaltar-relojoaria-e-agredir-dono-de-78-anos-e-preso-em-ribeirao-preto-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T10:10:00-03:00"
+  },
+  {
+   "t": "PF faz operação contra família suspeita de lavar dinheiro com lojas de armas e clubes de tiro na Baixada Fluminense",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/pf-faz-operacao-contra-lavagem-de-dinheiro-no-rj.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T10:10:00-03:00"
+  },
+  {
+   "t": "Moradores cobram transparência sobre projetos de mineração de terras raras em Poços de Caldas, MG",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/11/moradores-cobram-transparencia-sobre-projetos-de-mineracao-de-terras-raras-em-pocos-de-caldas-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T10:09:00-03:00"
+  },
+  {
+   "t": "Governo Trump acaba com reunificação de famílias imigrantes de 7 países latinos",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/governo-trump-acaba-com-reunificacao-de-familias-imigrantes-de-7-paises-latinos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T10:08:00-03:00"
+  },
+  {
+   "t": "Segurança Presente apreende mais de 300 porções de drogas em Miguel Pereira",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/11/seguranca-presente-apreende-mais-de-300-porcoes-de-droga-em-miguel-pereira.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T10:05:00-03:00"
+  },
+  {
+   "t": "Ajuste fiscal: Câmara vota destaques da PEC do corte de gastos nesta sexta-feira",
+   "u": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T10:05:00-03:00"
+  },
+  {
+   "t": "Primos são presos por assassinato de fisioterapeuta em Vila Velha; suspeito foi localizado em casa de pai de santo e confessou o crime",
+   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/11/primos-sao-presos-por-assassinato-de-fisioterapeuta-em-vila-velha-suspeito-foi-localizado-em-casa-de-pai-de-santo-e-confessou-o-crime.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T10:03:00-03:00"
+  },
+  {
+   "t": "4 anos - Promessas de Rafael Fonteles: governador do Piauí mais do que dobrou escolas em tempo integral, mas não criou 80 mil vagas de emprego",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/4-anos-promessas-de-rafael-fonteles-governador-do-piaui-mais-do-que-dobrou-escolas-em-tempo-integral-mas-nao-criou-80-mil-vagas-de-emprego.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T10:03:00-03:00"
+  },
+  {
+   "t": "Chuva de mais de 150 mm interdita duas rodovias em Porto Murtinho; veja rotas alternativas",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/11/chuva-de-mais-de-150-mm-interdita-duas-rodovias-em-porto-murtinho-veja-rotas-alternativas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T10:03:00-03:00"
+  },
+  {
+   "t": "Motociclista fica ferido após bater em cavalo solto na Avenida Quarto Centenário, em São Luís",
+   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/11/motociclista-fica-ferido-apos-bater-em-cavalo-solto-na-avenida-quarto-centenario-em-sao-luis.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T10:01:00-03:00"
+  },
+  {
    "t": "'A gente achou que ia morrer', diz sobrevivente de naufrágio de barco no RS; 15 seguem desaparecidos",
    "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/11/entrevista-sobrevivente-naufragio-barco-rio-grande-do-sul.ghtml",
    "f": "g1",
@@ -868,6 +934,12 @@
    "dt": "2026-12-11T09:52:00-03:00"
   },
   {
+   "t": "Área técnica da Aneel propõe US$ 12,76 por kW na tarifa de Itaipu em 2027",
+   "u": "https://www.cnnbrasil.com.br/infra/area-tecnica-da-aneel-propoe-us-1276-por-kw-na-tarifa-de-itaipu-em-2027/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T09:48:00-03:00"
+  },
+  {
    "t": "Dois irmãos mototaxistas são assassinados a tiros em ponto de passageiros no Ceará",
    "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/11/dois-irmaos-mototaxistas-sao-assassinados-a-tiros-em-ponto-de-passageiros-no-ceara.ghtml",
    "f": "g1",
@@ -880,82 +952,10 @@
    "dt": "2026-12-11T09:48:00-03:00"
   },
   {
-   "t": "Telhado de pátio de escola municipal desaba em Petrolina",
-   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/11/telhado-de-patio-de-escola-municipal-desaba-em-petrolina.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:43:00-03:00"
-  },
-  {
-   "t": "Prévia do PIB do Banco Central registra alta de 0,1% em outubro",
-   "u": "https://g1.globo.com/economia/noticia/2026/12/11/previa-do-pib-do-banco-central-registra-alta-de-01percent-em-outubro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:43:00-03:00"
-  },
-  {
-   "t": "Morte em Águas Claras: janela de onde criança de 5 anos caiu é única do apartamento sem rede de proteção",
-   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/11/aguas-claras-janela-de-onde-crianca-de-5-anos-caiu-e-unica-do-apartamento-sem-rede-de-protecao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:42:00-03:00"
-  },
-  {
-   "t": "Veja quem era a vítima do acidente entre três carros na BR-393, em Volta Redonda",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/11/veja-quem-era-a-vitima-do-acidente-entre-tres-carros-na-br-393-em-volta-redonda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:41:00-03:00"
-  },
-  {
-   "t": "AO VIVO: Assista ao BDAC com Murilo Lima",
-   "u": "https://g1.globo.com/ac/acre/ao-vivo/ao-vivo-assista-ao-bdac-com-murilo-lima.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:39:00-03:00"
-  },
-  {
-   "t": "Ataque russo contra micro-ônibus e explosão de carro em Kiev deixam 9 mortos na Ucrânia",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/ataque-russo-contra-micro-onibus-e-explosao-de-carro-em-kiev-deixam-9-mortos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:37:00-03:00"
-  },
-  {
-   "t": "Império de Casa Verde faz ensaio de rua gratuito neste domingo em SP",
-   "u": "https://g1.globo.com/sp/sao-paulo/carnaval/2027/noticia/2026/12/11/imperio-de-casa-verde-faz-ensaio-de-rua-gratuito-neste-domingo-em-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:37:00-03:00"
-  },
-  {
-   "t": "OAB na Praça: evento terá serviços gratuitos, música ao vivo e atividades infantis neste sábado, 12, em Belém",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/11/oab-na-praca-evento-tera-servicos-gratuitos-musica-ao-vivo-e-atividades-infantis-neste-sabado-em-belem.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:35:00-03:00"
-  },
-  {
-   "t": "Rogério Flausino, do Jota Quest, é entrevistado no g1 Ouviu ao vivo desta quinta-feira (10)",
-   "u": "https://g1.globo.com/pop-arte/musica/ao-vivo/rogerio-flausino-do-jota-quest-e-entrevistado-no-g1-ouviu-ao-vivo-desta-quinta-feira-10.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:35:00-03:00"
-  },
-  {
-   "t": "Última Feira do Pirarucu do ano tem 6,7 toneladas de peixe fresco e preços a partir de R$ 8 em Manaus",
-   "u": "https://g1.globo.com/am/amazonas/utilidade-publica/noticia/2026/12/11/ultima-feira-do-pirarucu-do-ano-tem-67-toneladas-de-peixe-fresco-e-precos-a-partir-de-r-8-em-manaus.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:35:00-03:00"
-  },
-  {
-   "t": "Intenção de comprar presentes e usar cartão de crédito cresce para o Natal de 2026 em São Luís",
-   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/11/intencao-de-comprar-presentes-e-usar-cartao-de-credito-cresce-para-o-natal-de-2026-em-sao-luis.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:34:00-03:00"
-  },
-  {
-   "t": "Inscrições para processo seletivo do TCE-RO com salário de até R$ 12,6 mil terminam nesta sexta-feira (11)",
-   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/11/inscricoes-para-processo-seletivo-do-tce-ro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:31:00-03:00"
-  },
-  {
-   "t": "Incêndio atinge mata próxima ao Parque Encontro dos Rios, no bairro Poty Velho",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/incendio-mata-parque-encontro-dos-rios-teresina.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:30:00-03:00"
+   "t": "Operação mira lavagem de dinheiro ligada ao comércio de armas no Rio",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/operacao-mira-lavagem-de-dinheiro-ligada-ao-comercio-de-armas-no-rio/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T09:46:00-03:00"
   }
  ]
 }
