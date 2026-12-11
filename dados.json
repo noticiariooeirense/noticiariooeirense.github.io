@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T16:37:00-03:00",
+ "atualizado": "2026-12-11T16:48:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -720,6 +720,13 @@
  "voz_t": "b318212dc7",
  "urgente": [
   {
+   "t": "Tempestade deixa três feridos em praia de SP; homem morreu após ser atingido por raio",
+   "s": "Homem morre após ser atingido por raio em praia do litoral de SP Três pessoas ficaram feridas durante a tempestade desta sexta-feira (11), em Praia Grande, no...",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/11/tempestade-deixa-tres-feridos-em-praia-de-sp-homem-morreu-apos-ser-atingido-por-raio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T16:40:00-03:00"
+  },
+  {
    "t": "Acidente entre caminhão e van deixa sete feridos em Bangu, na Zona Oeste do Rio",
    "s": "Acidente entre caminhão e van deixou sete feridos em Bangu Reprodução Sete pessoas, entre elas uma criança, ficaram feridas em um acidente envolvendo um...",
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/acidente-entre-caminhao-e-van-deixa-feridos-em-bangu-na-zona-oeste-do-rio.ghtml",
@@ -767,16 +774,33 @@
    "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/11/explosao-em-lanchonete-deixa-mulher-gravemente-ferida-em-mossoro.ghtml",
    "f": "g1",
    "dt": "2026-12-11T09:04:00-03:00"
-  },
-  {
-   "t": "Marcelo Portugal Gouvêa é eleito presidente do São Paulo até 2029",
-   "s": "Novo mandatário integra a chapa de oposição (\"São Paulo de Volta\") ao ex-presidente Julio Casares e ao atual mandatário, Harry Massis Júnior;",
-   "u": "https://www.cnnbrasil.com.br/esportes/marcelo-portugal-gouvea-e-eleito-presidente-do-sao-paulo-ate-2029/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T06:54:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "MP-SP investiga lavagem de dinheiro ligada ao PCC e transações de mais de R$ 100 milhões no Alto Tietê",
+   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/11/mp-sp-investiga-lavagem-de-dinheiro-ligada-ao-pcc-e-transacoes-de-mais-de-r-100-milhoes-no-alto-tiete.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T16:44:00-03:00"
+  },
+  {
+   "t": "Polícia encontra carro que pode ter sido plano de fuga no ataque ao vice-prefeito de Italva",
+   "u": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/11/policia-encontra-carro-que-pode-ter-sido-plano-de-fuga-no-ataque-ao-vice-prefeito-de-italva.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T16:42:00-03:00"
+  },
+  {
+   "t": "RJ-143 é liberada em meia pista após cinco dias de interdição em Valença",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/11/rj-143-e-liberada-em-meia-pista-apos-cinco-dias-de-interdicao-em-valenca.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T16:38:00-03:00"
+  },
+  {
+   "t": "Empresário que desapareceu em shopping e voltou para casa depois de 15 dias é preso por estelionato no ES",
+   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/11/empresario-que-desapareceu-em-shopping-e-voltou-para-casa-depois-de-15-dias-e-preso-por-estelionato-no-es.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T16:37:00-03:00"
+  },
   {
    "t": "Montes Claros realiza último Dia D de combate ao Aedes aegypti do ano neste sábado (12)",
    "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/11/montes-claros-realiza-ultimo-dia-d-de-combate-ao-aedes-aegypti-do-ano-neste-sabado-12.ghtml",
@@ -886,6 +910,12 @@
    "dt": "2026-12-11T16:14:00-03:00"
   },
   {
+   "t": "RJ: suspeito de executar prefeito de Rio Bonito é preso em flagrante",
+   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/rj-suspeito-de-executar-prefeito-de-rio-bonito-e-preso-em-flagrante",
+   "f": "Agência Brasil",
+   "dt": "2026-12-11T16:11:00-03:00"
+  },
+  {
    "t": "Falso motociclista de aplicativo é preso após furtar moto de acompanhante de paciente próximo a hospital de Fortaleza",
    "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/11/falso-motociclista-de-aplicativo-preso-apos-furtar-moto.ghtml",
    "f": "g1",
@@ -926,36 +956,6 @@
    "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/11/operacao-rodovida-comeca-com-prisao-em-flagrante-e-motos-apreendidas-no-es-acao-da-prf-reforca-a-fiscalizacao-durante-as-ferias.ghtml",
    "f": "g1",
    "dt": "2026-12-11T16:06:00-03:00"
-  },
-  {
-   "t": "Menu Sublime: Cedro Restaurante repensa o almoço executivo no Stiep",
-   "u": "https://g1.globo.com/ba/bahia/especial-publicitario/cedro-restaurante/noticia/2026/12/11/menu-sublime-cedro-restaurante-repensa-o-almoco-executivo-no-stiep.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T16:06:00-03:00"
-  },
-  {
-   "t": "Vasco se acerta com Mosquera e negocia termos com RB Bragantino por reforço",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/vasco-da-gama/vasco-se-acerta-com-mosquera-e-negocia-termos-com-rb-bragantino-por-reforco/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T16:06:00-03:00"
-  },
-  {
-   "t": "Mogi-Dutra recebe obras até quinta-feira; veja pontos de interdição",
-   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/11/mogi-dutra-recebe-obras-ate-quinta-feira-veja-pontos-de-interdicao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T16:04:00-03:00"
-  },
-  {
-   "t": "Flávio: centrão embarcou na reeleição de Hugo e é difícil reverter cenário",
-   "u": "https://www.cnnbrasil.com.br/politica/flavio-centrao-embarcou-na-reeleicao-de-hugo-e-e-dificil-reverter-cenario/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T16:03:00-03:00"
-  },
-  {
-   "t": "Ator pernambucano Bruno Goya integra núcleo de vilões de 'Vida Dupla', nova novela da Globo com estreia prevista para 2027",
-   "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/11/ator-pernambucano-bruno-goya-integra-nucleo-de-viloes-de-vida-dupla-nova-novela-da-globo-com-estreia-prevista-para-2027.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T16:02:00-03:00"
   }
  ]
 }
