@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T02:43:00-03:00",
+ "atualizado": "2026-12-11T02:54:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -778,6 +778,12 @@
  ],
  "nacional": [
   {
+   "t": "Trump parabeniza o novo primeiro-ministro de Israel, Gadi Eisenkot",
+   "u": "https://www.cnnbrasil.com.br/internacional/trump-parabeniza-o-novo-primeiro-ministro-de-israel-gadi-eisenkot/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T02:40:00-03:00"
+  },
+  {
    "t": "Dona de confecção que fatura até R$ 100 mil por mês usa inteligência artificial para organizar as finanças",
    "u": "https://g1.globo.com/empreendedorismo/pegn/noticia/2026/12/11/dona-de-confeccao-que-fatura-ate-r-100-mil-por-mes-usa-inteligencia-artificial-para-organizar-as-financas.ghtml",
    "f": "g1",
@@ -940,20 +946,14 @@
    "dt": "2026-12-11T00:04:00-03:00"
   },
   {
-   "t": "Suspeito de matar padre no ES fugiu para área de mata e vigiou policiais antes de ser preso",
-   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/11/suspeito-de-matar-padre-no-es-fugiu-para-area-de-mata-e-vigiou-policiais-antes-de-ser-preso.ghtml",
+   "t": "Festival Psica começa nesta sexta, 11, em Belém; veja programação de shows por dia e horários",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/11/festival-psica-comeca-nesta-sexta-11-em-belem-veja-programacao-de-shows-por-dia-e-horarios.ghtml",
    "f": "g1",
    "dt": "2026-12-11T00:00:00-03:00"
   },
   {
-   "t": "Amazonas lidera ranking de ações policiais feitas durante patrulhamento de rotina, aponta estudo",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/11/amazonas-lidera-ranking-de-acoes-policiais-feitas-durante-patrulhamento-de-rotina-aponta-estudo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T00:00:00-03:00"
-  },
-  {
-   "t": "Pitty, Padre Patrick, forró, corais de Natal: o que fazer no fim de semana na região de Ribeirão e Franca",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/em-cena/noticia/2026/12/11/pitty-padre-patrick-forro-corais-de-natal-o-que-fazer-no-fim-de-semana-na-regiao-de-ribeirao-e-franca.ghtml",
+   "t": "O que se sabe e o que falta saber sobre o desaparecimento de barco pesqueiro com 25 tripulantes no litoral do RS",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/11/desaparecimento-barco-pesqueiro-tripulantes-litoral-rs.ghtml",
    "f": "g1",
    "dt": "2026-12-11T00:00:00-03:00"
   }
