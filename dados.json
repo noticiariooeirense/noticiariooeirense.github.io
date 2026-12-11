@@ -778,6 +778,12 @@
  ],
  "nacional": [
   {
+   "t": "Bolsas da Europa fecham em queda com temores sobre juros, IA e petróleo",
+   "u": "https://www.cnnbrasil.com.br/economia/money/mercado/bolsas-da-europa-fecham-em-queda-com-temores-sobre-juros-e-ia-e-tombo-do-petroleo/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T18:48:00-03:00"
+  },
+  {
    "t": "Homem é preso após tentar agredir agente do Ibama durante operação contra crimes ambientais em Santarém",
    "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/11/homem-e-preso-apos-tentar-agredir-agente-do-ibama-durante-operacao-contra-crimes-ambientais-em-santarem.ghtml",
    "f": "g1",
@@ -820,10 +826,22 @@
    "dt": "2026-12-11T18:38:00-03:00"
   },
   {
+   "t": "CBF anuncia saídas de Rodrigo Caetano e Cícero Souza",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/selecao-brasileira/cbf-anuncia-saidas-de-rodrigo-caetano-e-cicero-souza/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T18:36:00-03:00"
+  },
+  {
    "t": "RJ-145 é totalmente interditada após erosão avançar em Valença",
    "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/11/rj-145-e-totalmente-interditada-apos-erosao-avancar-em-valenca.ghtml",
    "f": "g1",
    "dt": "2026-12-11T18:36:00-03:00"
+  },
+  {
+   "t": "Auxerre busca empate contra o Toulouse, mas segue ameaçado na Ligue 1",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/auxerre-busca-empate-contra-o-toulouse-mas-segue-ameacado-na-ligue-1/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T18:35:00-03:00"
   },
   {
    "t": "Rabdomiólise: entenda a lesão muscular que atingiu cinco sobreviventes de naufrágio no RS",
@@ -938,24 +956,6 @@
    "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo",
    "f": "Agência Brasil",
    "dt": "2026-12-11T18:16:00-03:00"
-  },
-  {
-   "t": "Dono de avião que caiu em cidade no Piauí é identificado pela polícia",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/aviao-caiu-em-cidade-no-piaui.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T18:16:00-03:00"
-  },
-  {
-   "t": "Polícia descobre nova plantação de maconha de 3 hectares na Região Oeste do RN",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/11/policia-descobre-nova-plantacao-maconha-oeste-rn.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T18:16:00-03:00"
-  },
-  {
-   "t": "Dois bares são autuados em João Pessoa por irregularidades na segurança alimentar",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/11/dois-bares-sao-autuados-em-joao-pessoa-por-irregularidades-na-seguranca-alimentar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T18:15:00-03:00"
   }
  ]
 }
