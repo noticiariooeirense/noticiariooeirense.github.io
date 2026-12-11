@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T12:32:00-03:00",
+ "atualizado": "2026-12-11T12:37:00-03:00",
  "noticias": [
   {
    "c": "Cultura",
@@ -778,6 +778,30 @@
  ],
  "nacional": [
   {
+   "t": "Homem é esfaqueado por segurança em supermercado de São Gonçalo",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/homem-esfaqueado-supermercado-de-sao-goncalo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:31:00-03:00"
+  },
+  {
+   "t": "Joias e pedras preciosas são apreendidas na BR-153 e podem valer mais de R$ 1 milhão, diz PM",
+   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/11/joias-e-pedras-preciosas-sao-apreendidas-na-br-153-e-podem-valer-mais-de-r-1-milhao-diz-pm.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:31:00-03:00"
+  },
+  {
+   "t": "Marinha abre quatro navios para visitação gratuita neste fim de semana em Belém; veja como participar",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/11/marinha-abre-quatro-navios-para-visitacao-gratuita-neste-fim-de-semana-em-belem.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:30:00-03:00"
+  },
+  {
+   "t": "Governo de SP repassa R$ 53,9 milhões ao litoral de SP para reforçar o SUS durante o verão",
+   "u": "https://g1.globo.com/sp/santos-regiao/mais-saude/noticia/2026/12/11/governo-de-sp-repassa-r-539-milhoes-ao-litoral-de-sp-para-reforcar-o-sus-durante-o-verao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:25:00-03:00"
+  },
+  {
    "t": "Jovem é encontrada morta após ser torturada em ‘tribunal do crime’ em Primavera do Leste (MT)",
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/11/jovem-e-encontrada-morta-apos-ser-torturada-em-tribunal-do-crime-em-primavera-do-leste-mt.ghtml",
    "f": "g1",
@@ -932,30 +956,6 @@
    "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/tre-analise-contas-eleitos-diplomacao.ghtml",
    "f": "g1",
    "dt": "2026-12-11T12:00:00-03:00"
-  },
-  {
-   "t": "Djavan, Raça Negra, Virada Indígena, Palhapalooza: veja o que fazer em SP",
-   "u": "https://g1.globo.com/guia/guia-sp/noticia/2026/12/11/djavan-raca-negra-virada-indigena-palhapalooza-veja-o-que-fazer-em-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T12:00:00-03:00"
-  },
-  {
-   "t": "OCDE aponta que uso de IA se dissemina, mas ainda é limitado no trabalho",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/ocde-aponta-que-uso-de-ia-se-dissemina-mas-ainda-e-limitado-no-trabalho/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T11:57:00-03:00"
-  },
-  {
-   "t": "Câmara aprova financiamento privado de campanhas sem limite de valor e segue com análise de destaques da PEC do ajuste fiscal; ASSISTA",
-   "u": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:57:00-03:00"
-  },
-  {
-   "t": "Dois homens são presos por suspeita de envolvimento em homicídio no TO",
-   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/11/dois-homens-sao-presos-por-suspeita-de-envolvimento-em-homicidio-no-to.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:57:00-03:00"
   }
  ]
 }
