@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T21:55:00-03:00",
+ "atualizado": "2026-12-10T22:05:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -778,6 +778,12 @@
  ],
  "nacional": [
   {
+   "t": "Fachin marca sessão para discutir proposta de proibir policiais e militares como funcionários de gabinetes de ministros do STF",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/10/fachin-marca-sessao-para-discutir-proposta-de-proibir-policiais-e-militares-como-funcionarios-de-gabinetes-de-ministros-do-stf.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T22:00:00-03:00"
+  },
+  {
    "t": "Briga entre vizinhos por dívida de R$ 20 mil termina com dono de bar morto no Acre",
    "u": "https://g1.globo.com/ac/acre/noticia/2026/12/10/briga-entre-vizinhos-por-divida-de-r-20-mil-termina-com-dono-de-bar-morto-no-acre.ghtml",
    "f": "g1",
@@ -836,6 +842,12 @@
    "u": "https://g1.globo.com/pop-arte/games/noticia/2026/12/10/game-awards-2026-veja-lista-de-vencedores.ghtml",
    "f": "g1",
    "dt": "2026-12-10T21:34:00-03:00"
+  },
+  {
+   "t": "Resultados das Loterias Caixa",
+   "u": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T21:32:00-03:00"
   },
   {
    "t": "Renovação automática da CNH chega ao fim e exame médico volta a ser obrigatório; BA não cobrará emissão do laudo",
@@ -944,18 +956,6 @@
    "u": "https://g1.globo.com/sc/santa-catarina/edicao/2026/12/10/videos-nsc-noticias-de-quinta-feira-10-de-dezembro-de-2026.ghtml",
    "f": "g1",
    "dt": "2026-12-10T21:01:00-03:00"
-  },
-  {
-   "t": "Monitorado por tornozeleira eletrônica é morto a tiros no quintal de casa em Rio Branco",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/10/monitorado-por-tornozeleira-eletronica-e-morto-a-tiros-no-quintal-de-casa-em-rio-branco.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T20:58:00-03:00"
-  },
-  {
-   "t": "Gadi Eisenkot assume Israel após saída de Netanyahu e promete investigar falhas de segurança",
-   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/10/gadi-eisenkot-assume-israel-apos-saida-de-netanyahu-e-promete-investigar-falhas-de-seguranca.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T20:56:00-03:00"
   }
  ]
 }
