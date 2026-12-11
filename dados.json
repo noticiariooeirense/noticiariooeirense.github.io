@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T18:55:00-03:00",
+ "atualizado": "2026-12-11T19:00:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,12 @@
  ],
  "nacional": [
   {
+   "t": "VÍDEO: Touro de meia tonelada invade arquibancadas em leilão no RS, persegue funcionário e deixa feridos",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/11/video-touro-invade-arquibancadas-leilao-bage-rs.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:54:00-03:00"
+  },
+  {
    "t": "Homem é detido após ameaçar manifestantes contrários a Milei com motosserra",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/11/homem-e-detido-apos-ameacar-manifestantes-contrarios-a-milei-com-motosserra.ghtml",
    "f": "g1",
@@ -950,12 +956,6 @@
    "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/11/vacinacao-contra-covid-aumenta-em-ribeirao-preto-e-supera-numero-de-doses-aplicadas-em-2025-diz-saude.ghtml",
    "f": "g1",
    "dt": "2026-12-11T18:21:00-03:00"
-  },
-  {
-   "t": "Cinco sobreviventes de naufrágio que ficaram 36 horas à deriva estão com rabdomiólise, diz diretor-técnico de hospital",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/11/sobreviventes-barco-rabdomiolise-tramandai.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T18:20:00-03:00"
   }
  ]
 }
