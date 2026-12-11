@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T06:57:00-03:00",
+ "atualizado": "2026-12-11T07:07:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -720,6 +720,13 @@
  "voz_t": "b5d0a20dbe",
  "urgente": [
   {
+   "t": "Marcelo Portugal Gouvêa é eleito presidente do São Paulo até 2029",
+   "s": "Novo mandatário integra a chapa de oposição (\"São Paulo de Volta\") ao ex-presidente Julio Casares e ao atual mandatário, Harry Massis Júnior;",
+   "u": "https://www.cnnbrasil.com.br/esportes/marcelo-portugal-gouvea-e-eleito-presidente-do-sao-paulo-ate-2029/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T06:54:00-03:00"
+  },
+  {
    "t": "Avião cai em rodovia no interior do PI; nenhum ocupante é encontrado no local",
    "s": "Avião cai em rodovia no interior do PI; nenhum ocupante é encontrado no local Reprodução/PM Um avião caiu nas proximidades da Rodovia Transcerrados, na região...",
    "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/aviao-cai-pi.ghtml",
@@ -767,16 +774,75 @@
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/10/baiano-esta-mortos-em-mg.ghtml",
    "f": "g1",
    "dt": "2026-12-10T18:38:00-03:00"
-  },
-  {
-   "t": "Gadi Eisenkot, rival de Netanyahu, é eleito primeiro-ministro de Israel",
-   "s": "O ex-chefe das Forças Armadas Gadi Eisenkot, líder do partido Yashar, faz sinal de positivo após a divulgação das pesquisas de boca de urna, na sede de seu...",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/10/gadi-eisenkot-rival-de-netanyahu-e-eleito-primeiro-ministro-de-israel.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T17:17:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Alcione, Circo Celestia, Mostra de Teatro e mais: veja a agenda cultural do fim de semana na Paraíba",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/11/alcione-circo-celestia-mostra-de-teatro-e-mais-veja-a-agenda-cultural-do-fim-de-semana-na-paraiba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T07:00:00-03:00"
+  },
+  {
+   "t": "Mãe de mulher morta relata alívio após prisão de genro em MG: 'Estava escondida'",
+   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/11/mae-de-mulher-morta-relata-alivio-apos-prisao-de-genro-em-mg-estava-escondida.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T07:00:00-03:00"
+  },
+  {
+   "t": "Jacaré é resgatado de saco arremessado por motorista de carro em movimento durante fuga em MG",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/11/jacare-e-resgatado-de-saco-arremessado-por-motorista-de-carro-em-movimento-durante-fuga-em-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T07:00:00-03:00"
+  },
+  {
+   "t": "Acre tem mais de 200 comunidades indígenas sem postos de saúde, diz IBGE",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/11/acre-tem-mais-de-200-comunidades-indigenas-sem-postos-de-saude-diz-ibge.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T07:00:00-03:00"
+  },
+  {
+   "t": "Planeta Atlântida 2027 divulga atrações por dia; veja quando Anitta, Luan Santana, Jão e outros artistas sobem ao palco",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/planeta-atlantida/noticia/2026/12/11/planeta-atlantida-2027-divulga-atracoes-por-dia-confira.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T07:00:00-03:00"
+  },
+  {
+   "t": "Fundos eleitorais e emendas fortaleceram Congresso e reduziram poder do Executivo",
+   "u": "https://g1.globo.com/politica/blog/julia-duailibi/post/2026/12/11/fundos-eleitorais-e-emendas-fortaleceram-congresso-e-reduziram-poder-do-executivo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T06:58:00-03:00"
+  },
+  {
+   "t": "Operação contra lavagem de dinheiro do Comando Vermelho em 8 estados mira esquema articulado por Abelha",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/operacao-contra-lavagem-de-dinheiro-do-comando-vermelho-em-8-estados-mira-esquema-articulado-por-abelha.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T06:57:00-03:00"
+  },
+  {
+   "t": "Cachorro vai todos os dias à padaria em SP para ganhar baguete; VÍDEO",
+   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/11/cachorro-vai-todos-os-dias-a-padaria-em-sp-para-ganhar-baguete-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T06:55:00-03:00"
+  },
+  {
+   "t": "Morre Punch, macaco japonês que foi “adotado” por orangotango de pelúcia",
+   "u": "https://www.cnnbrasil.com.br/internacional/morre-punch-macaco-japones-que-foi-adotado-por-orangotango-de-pelucia/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T06:54:00-03:00"
+  },
+  {
+   "t": "Marcelo Portugal Gouvêa é eleito presidente do São Paulo até 2029",
+   "u": "https://www.cnnbrasil.com.br/esportes/marcelo-portugal-gouvea-e-eleito-presidente-do-sao-paulo-ate-2029/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T06:54:00-03:00"
+  },
+  {
+   "t": "Assista ao Bom Dia Cidade Campinas",
+   "u": "https://g1.globo.com/sp/campinas-regiao/ao-vivo/assista-ao-bom-dia-cidade-campinas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T06:53:00-03:00"
+  },
   {
    "t": "Vídeos do g1 Bahia e TV Bahia – sexta-feira, 11 de dezembro de 2026",
    "u": "https://g1.globo.com/ba/bahia/edicao/2026/12/11/videos-do-g1-bahia-e-tv-bahia-sexta-feira-11-de-dezembro-de-2026.ghtml",
@@ -824,6 +890,12 @@
    "u": "https://g1.globo.com/saude/noticia/2026/12/11/anvisa-proibe-lote-de-coxinha-contaminado-por-bacterias-e-suspende-suplementos.ghtml",
    "f": "g1",
    "dt": "2026-12-11T06:41:00-03:00"
+  },
+  {
+   "t": "ONU adia votação para secretário-geral a 20 dias da saída de Guterres",
+   "u": "https://www.cnnbrasil.com.br/internacional/onu-adia-votacao-para-secretario-geral-a-20-dias-da-saida-de-guterres/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T06:38:00-03:00"
   },
   {
    "t": "Pai de Meghan Markle nega acusações de posse de pornografia infantil nos EUA",
@@ -884,78 +956,6 @@
    "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/resultado-mega-sena-3097.ghtml",
    "f": "g1",
    "dt": "2026-12-11T06:12:00-03:00"
-  },
-  {
-   "t": "AO VIVO: assista à programação da NSC TV",
-   "u": "https://g1.globo.com/sc/santa-catarina/ao-vivo/assista-ao-vivo-aos-telejornais-da-nsc.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T06:12:00-03:00"
-  },
-  {
-   "t": "Inscrições para o CFO 2027 do Corpo de Bombeiros da Paraíba terminam nesta sexta-feira (11)",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/11/inscricoes-para-o-cfo-2027-do-corpo-de-bombeiros-da-paraiba-terminam-nesta-sexta-feira-11.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T06:10:00-03:00"
-  },
-  {
-   "t": "Após onda de investimentos, Ultracargo foca em ganho de eficiência, diz CEO",
-   "u": "https://www.cnnbrasil.com.br/infra/apos-onda-de-investimentos-ultracargo-foca-em-ganho-de-eficiencia-diz-ceo/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T06:00:00-03:00"
-  },
-  {
-   "t": "Hospital Universitário do AP oferece testes gratuitos de HIV, sífilis e hepatites em shopping",
-   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/11/hospital-universitario-do-ap-oferece-testes-gratuitos-de-hiv-sifilis-e-hepatites-em-shopping.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T06:00:00-03:00"
-  },
-  {
-   "t": "Com papelão e criatividade, artesã transforma materiais recicláveis em decoração de Natal no Acre",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/11/com-papelao-e-criatividade-artesa-transforma-materiais-reciclaveis-em-decoracao-de-natal-no-acre.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T06:00:00-03:00"
-  },
-  {
-   "t": "UFSJ anuncia curso de terapia ocupacional em Divinópolis para 2027",
-   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/11/ufsj-anuncia-curso-de-terapia-ocupacional-em-divinopolis-para-2027.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T06:00:00-03:00"
-  },
-  {
-   "t": "Tá na Mente, Bruno Diegues, Swing & Simpatia e MC Maneirinho: veja a agenda cultural de Juiz de Fora e região",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/11/ta-na-mente-bruno-diegues-swing-and-simpatia-e-mc-maneirinho-veja-a-agenda-cultural-de-juiz-de-fora-e-regiao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T06:00:00-03:00"
-  },
-  {
-   "t": "Carnaguari, festival gospel e mais: o que o g1 recomenda para o fim de semana no AP",
-   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/11/carnaguari-festival-gospel-e-mais-o-que-o-g1-recomenda-para-o-fim-de-semana-no-ap.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T06:00:00-03:00"
-  },
-  {
-   "t": "Influenciador César Rincón é inocentado de vandalismo durante 'caça ao tesouro' em MG",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/11/influenciador-cesar-rincon-e-inocentado-de-vandalismo-durante-caca-ao-tesouro-em-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T06:00:00-03:00"
-  },
-  {
-   "t": "Prefeitura de Palmas prepara leilão de 25 imóveis com lances a partir de R$ 69 mil",
-   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/11/prefeitura-de-palmas-prepara-leilao-de-25-imoveis-com-lances-a-partir-de-r-69-mil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T06:00:00-03:00"
-  },
-  {
-   "t": "Morador sem água em casa recebe conta 6 vezes mais cara no interior de Roraima: 'pagando por vento'",
-   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/11/morador-sem-agua-em-casa-recebe-conta-6-vezes-mais-cara-no-interior-de-roraima-pagando-por-vento.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T06:00:00-03:00"
-  },
-  {
-   "t": "China confirma ida de Xi Jinping a cúpula do G20 nos EUA",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/china-confirma-ida-xi-jinping-g20-eua.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T05:59:00-03:00"
   }
  ]
 }
