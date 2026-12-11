@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T19:20:00-03:00",
+ "atualizado": "2026-12-11T19:30:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,36 @@
  ],
  "nacional": [
   {
+   "t": "Secretaria de Saúde municipal emite alerta após surto de Covid-19 em Cerqueira César",
+   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/11/secretaria-de-saude-municipal-emite-alerta-apos-surto-de-covid-19-em-cerqueira-cesar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T19:22:00-03:00"
+  },
+  {
+   "t": "Homem armado rouba moto em avenida, foge e é atropelado por micro-ônibus ao tentar 2º crime",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/11/homem-armado-rouba-moto-em-avenida-foge-e-e-atropelado-por-micro-onibus-ao-tentar-2o-crime.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T19:19:00-03:00"
+  },
+  {
+   "t": "Greve dos rodoviários é encerrada no ES; Justiça aprovou reajuste salarial de 5,49% e jornada diária de 8h",
+   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/11/greve-dos-rodoviarios-e-encerrada-no-es-justica-aprovou-reajuste-salarial-de-549percent-e-jornada-diaria-de-8h.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T19:19:00-03:00"
+  },
+  {
+   "t": "Vítimas querem R$ 1 milhão por danos morais de padre investigado por abusos no interior de SP",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/11/vitimas-querem-r-1-milhao-por-danos-morais-de-padre-investigado-por-abusos-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T19:18:00-03:00"
+  },
+  {
+   "t": "VÍDEO mostra momento após o resgate de tripulantes que ficaram 36 horas à deriva no mar do RS",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/11/video-resgate-tripulantes-deriva-mar-rs.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T19:17:00-03:00"
+  },
+  {
    "t": "Homem come 1,37 kg de carne de sol em 10 minutos durante concurso na Paraíba; VÍDEO",
    "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/11/homem-come-137-kg-de-carne-de-sol-em-10-minutos-durante-concurso-na-paraiba-video.ghtml",
    "f": "g1",
@@ -926,36 +956,6 @@
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/caso-jeff-machado-produtor-e-condenado-assassinato-do-ator.ghtml",
    "f": "g1",
    "dt": "2026-12-11T18:46:00-03:00"
-  },
-  {
-   "t": "Brasil luta, mas é eliminado nas quartas do Mundial de Vela no RJ",
-   "u": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brasil-luta-mas-e-eliminado-nas-quartas-do-mundial-de-vela-no-rj",
-   "f": "Agência Brasil",
-   "dt": "2026-12-11T18:44:00-03:00"
-  },
-  {
-   "t": "Homem é preso após tentar agredir agente do Ibama durante operação contra crimes ambientais em Santarém",
-   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/11/homem-e-preso-apos-tentar-agredir-agente-do-ibama-durante-operacao-contra-crimes-ambientais-em-santarem.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T18:44:00-03:00"
-  },
-  {
-   "t": "20 deputados e 8 senadores do PL votaram a favor do pacote de ajuste fiscal; veja quem são",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/11/deputados-e-senadores-do-pl-votaram-a-favor-do-pacote-de-ajuste-fiscal-veja-quem-sao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T18:42:00-03:00"
-  },
-  {
-   "t": "Tarifa hora certa: conta de luz terá cobrança por horário de consumo, decide Aneel",
-   "u": "https://g1.globo.com/economia/noticia/2026/12/11/tarifa-hora-certa-conta-de-luz-tera-cobranca-por-horario-de-consumo-decide-aneel.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T18:42:00-03:00"
-  },
-  {
-   "t": "Goiânia tem escola destelhada, alagamento e até granizo durante temporal; vídeo",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/11/goiania-tem-escola-destelhada-alagamento-e-ate-granizo-durante-temporal-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T18:41:00-03:00"
   }
  ]
 }
