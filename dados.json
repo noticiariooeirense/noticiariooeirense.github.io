@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T20:21:00-03:00",
+ "atualizado": "2026-12-11T20:31:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -777,6 +777,30 @@
  ],
  "nacional": [
   {
+   "t": "Cleitinho anuncia Daiana Castilho para Cultura e Daniel Nepomuceno para Turismo de Minas",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/11/cleitinho-anuncia-daiana-castilho-para-cultura-e-daniel-nepomuceno-para-turismo-de-minas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T20:26:00-03:00"
+  },
+  {
+   "t": "Turista japonês de 76 anos sofre traumatismo craniano após queda em cruzeiro e é resgatado em Cabo Frio",
+   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/11/turista-japones-de-76-anos-sofre-traumatismo-craniano-apos-queda-em-cruzeiro-e-e-resgatado-em-cabo-frio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T20:24:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: NE2 de sexta-feira, 11 de dezembro de 2025",
+   "u": "https://g1.globo.com/pe/pernambuco/videos-ne2/playlist/videos-ne2-de-sexta-feira-11-de-dezembro-de-2025.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T20:23:00-03:00"
+  },
+  {
+   "t": "Rio Apa sobe mais de 6 metros e coloca aldeia em risco de isolamento em Bela Vista; veja vídeo",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/11/rio-apa-sobe-mais-de-6-metros-e-coloca-aldeia-em-risco-de-isolamento-em-bela-vista-veja-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T20:19:00-03:00"
+  },
+  {
    "t": "Defesa de Flávio Bolsonaro pede ao STF troca de relator de investigação e derrubada de bloqueio de emendas parlamentares",
    "u": "https://g1.globo.com/politica/noticia/2026/12/11/defesa-de-flavio-bolsonaro-pede-ao-stf-troca-de-relator-de-investigacao-e-derrubada-de-bloqueio-de-emendas-parlamentares.ghtml",
    "f": "g1",
@@ -891,6 +915,12 @@
    "dt": "2026-12-11T19:51:00-03:00"
   },
   {
+   "t": "Dólar cai para R$ 5,75 nesta sexta-feira, mas sobe 0,74% na semana",
+   "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana",
+   "f": "Agência Brasil",
+   "dt": "2026-12-11T19:49:00-03:00"
+  },
+  {
    "t": "Assista ao Boa Noite Espírito Santo",
    "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-boa-noite-espirito-santo.ghtml",
    "f": "g1",
@@ -925,36 +955,6 @@
    "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/11/video-mostra-forca-de-tempestade-que-atingiu-litoral-de-sp-veja.ghtml",
    "f": "g1",
    "dt": "2026-12-11T19:46:00-03:00"
-  },
-  {
-   "t": "Britânica que substituiu brasileira como pessoa mais velha do mundo morre aos 117 anos",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/britanica-que-substituiu-brasileira-como-pessoa-mais-velha-do-mundo-morre-aos-117-anos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T19:45:00-03:00"
-  },
-  {
-   "t": "Mecânico morre prensado por micro-ônibus durante manutenção em Açailândia",
-   "u": "https://g1.globo.com/ma/maranhao/regiao-tocantina/noticia/2026/12/11/mecanico-morre-prensado-por-micro-onibus-durante-manutencao-em-acailandia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T19:44:00-03:00"
-  },
-  {
-   "t": "Prefeitura de Teresina anuncia calendário de matrículas para novos alunos da rede municipal em 2027; veja datas",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/prefeitura-calendario-de-matriculas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T19:44:00-03:00"
-  },
-  {
-   "t": "Jiló que seria perdido na roça vira doce e geleia em projeto de Cuiabá",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/11/jilo-que-seria-perdido-na-roca-vira-doce-e-geleia-em-projeto-de-cuiaba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T19:42:00-03:00"
-  },
-  {
-   "t": "Assista aos telejornais da TV Liberal",
-   "u": "https://g1.globo.com/pa/para/ao-vivo/assista-aos-telejornais-da-tv-liberal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T19:40:00-03:00"
   }
  ]
 }
