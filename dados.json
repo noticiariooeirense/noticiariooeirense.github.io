@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T06:56:00-03:00",
+ "atualizado": "2026-12-11T06:57:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,12 @@
  ],
  "nacional": [
   {
+   "t": "Vídeos do g1 Bahia e TV Bahia – sexta-feira, 11 de dezembro de 2026",
+   "u": "https://g1.globo.com/ba/bahia/edicao/2026/12/11/videos-do-g1-bahia-e-tv-bahia-sexta-feira-11-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T06:52:00-03:00"
+  },
+  {
    "t": "Netanyahu convoca protesto contra governo Eisenkot após perder cargo de premiê de Israel",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/11/netanyahu-convoca-protesto-contra-governo-eisenkot-apos-perder-cargo-de-premie-de-israel.ghtml",
    "f": "g1",
@@ -950,12 +956,6 @@
    "u": "https://g1.globo.com/mundo/noticia/2026/12/11/china-confirma-ida-xi-jinping-g20-eua.ghtml",
    "f": "g1",
    "dt": "2026-12-11T05:59:00-03:00"
-  },
-  {
-   "t": "Assista ao Jornal da Manhã",
-   "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T05:50:00-03:00"
   }
  ]
 }
