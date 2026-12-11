@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T21:25:00-03:00",
+ "atualizado": "2026-12-10T21:35:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -720,6 +720,13 @@
  "voz_t": "f952cab314",
  "urgente": [
   {
+   "t": "Queimada no Norte do país causou apagão em Roraima, Amazonas e Pará",
+   "s": "A suspeita é de queimada na rede elétrica Cemig O apagão de energia que atingiu Roraima, Amazonas e Pará foi causado por uma queimada, segundo o Operador...",
+   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/10/queimada-no-norte-do-pais-causou-apagao-em-roraima-amazonas-e-para.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T21:21:00-03:00"
+  },
+  {
    "t": "Terremoto de magnitude 4,6 atinge Venezuela, diz agência dos EUA",
    "s": "Presidente interina Delcy Rodríguez afirmou que não houve relatos de danos significativos;",
    "u": "https://www.cnnbrasil.com.br/internacional/terremoto-de-magnitude-46-atinge-venezuela-diz-agencia-dos-eua/",
@@ -767,21 +774,44 @@
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/camara-do-rio-aprova-regras-mais-rigidas-para-fiscalizacao-de-helicopteros.ghtml",
    "f": "g1",
    "dt": "2026-12-10T16:35:00-03:00"
-  },
-  {
-   "t": "MME cobra medidas da Aneel após queda de torre da Axia deixar seis mortos",
-   "s": "Silveira cobra fiscalização e apoio às famílias; Axia suspende obras de transmissão no país e consórcio CCEE diz organizar traslados e sepultamentos das vítimas",
-   "u": "https://www.cnnbrasil.com.br/infra/mme-cobra-medidas-da-aneel-apos-queda-de-torre-da-axia-deixar-seis-mortos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T16:32:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Homem morre após acidente entre carro e carreta na BR-393, em Três Rios",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/10/homem-morre-apos-acidente-entre-carro-e-carreta-na-br-393-em-tres-rios.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T21:27:00-03:00"
+  },
+  {
+   "t": "Veja momento em que contêiner atinge carros em avenida de Manaus; VIDEO",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/10/veja-momento-em-que-conteiner-atinge-carros-em-avenida-de-manaus-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T21:26:00-03:00"
+  },
+  {
+   "t": "Criança relembra resgate em rio após ser levada pela correnteza e se segurar em árvore: 'Estava ficando sem força'",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/crianca-relembra-resgate-rio-levada-correnteza-segurar-arvore.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T21:23:00-03:00"
+  },
+  {
+   "t": "Queimada no Norte do país causou apagão em Roraima, Amazonas e Pará",
+   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/10/queimada-no-norte-do-pais-causou-apagao-em-roraima-amazonas-e-para.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T21:21:00-03:00"
+  },
   {
    "t": "The Town 2027 anuncia Calvin Harris",
    "u": "https://g1.globo.com/pop-arte/musica/the-town/noticia/2026/12/10/the-town-2027-anuncia-calvin-harris.ghtml",
    "f": "g1",
    "dt": "2026-12-10T21:21:00-03:00"
+  },
+  {
+   "t": "Segurança pública é o tema mais relevante do momento, diz CEO da CNN Brasil",
+   "u": "https://www.cnnbrasil.com.br/nacional/brasil/seguranca-publica-e-o-tema-mais-relevante-do-momento-diz-ceo-da-cnn-brasil/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T21:18:00-03:00"
   },
   {
    "t": "Mega-Sena, concurso 3.097: veja os números sorteados",
@@ -794,6 +824,12 @@
    "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/10/camara-de-bh-aprova-ensino-obrigatorio-do-hino-nacional-nas-escolas.ghtml",
    "f": "g1",
    "dt": "2026-12-10T21:11:00-03:00"
+  },
+  {
+   "t": "Academia Brasileira de Letras escolhe a palavra do ano de 2026",
+   "u": "https://www.cnnbrasil.com.br/nacional/brasil/academia-brasileira-de-letras-escolhe-a-palavra-do-ano-de-2026/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T21:10:00-03:00"
   },
   {
    "t": "Posse presidencial: Senacon diz que encontrou diárias em Brasília até 8.000% acima do valor de mercado",
@@ -920,42 +956,6 @@
    "u": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
    "f": "g1",
    "dt": "2026-12-10T20:38:00-03:00"
-  },
-  {
-   "t": "Lula tem fé inabalável na democracia, diz Nunes Marques em diplomação",
-   "u": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/lula-tem-fe-inabalavel-na-democracia-diz-nunes-marques-em-diplomacao",
-   "f": "Agência Brasil",
-   "dt": "2026-12-10T20:33:00-03:00"
-  },
-  {
-   "t": "Enade: 81% dos alunos de EAD e tecnológicos são 1º da família no curso",
-   "u": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enade-81-dos-alunos-de-ead-e-tecnologicos-sao-1o-da-familia-no-curso",
-   "f": "Agência Brasil",
-   "dt": "2026-12-10T20:29:00-03:00"
-  },
-  {
-   "t": "Investigado pela PF por fraudes em licitações do Dnit tem coleção de arte que pode valer mais de R$ 6 milhões; veja peças apreendidas",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/10/investigado-pela-pf-por-fraudes-em-licitacoes-do-dnit-tem-colecao-de-arte-que-pode-valer-mais-de-r-6-milhoes-veja-pecas-apreendidas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T20:26:00-03:00"
-  },
-  {
-   "t": "É cedo para decretar o fim da “Era Netanyahu” em Israel, diz especialista",
-   "u": "https://www.cnnbrasil.com.br/internacional/e-cedo-para-decretar-o-fim-da-era-netanyahu-em-israel-diz-especialista/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T20:26:00-03:00"
-  },
-  {
-   "t": "Escola de Santarém conquista 2º lugar no Prêmio Nacional de Educação Fiscal",
-   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/10/escola-de-santarem-conquista-2o-lugar-no-premio-nacional-de-educacao-fiscal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T20:25:00-03:00"
-  },
-  {
-   "t": "Don McLean, autor da obra-prima otomana “American Pie”, morre aos 81 anos",
-   "u": "https://www.cnnbrasil.com.br/pop/musica/don-mclean-autor-da-obra-prima-otomana-american-pie-morre-aos-81-anos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T20:22:00-03:00"
   }
  ]
 }
