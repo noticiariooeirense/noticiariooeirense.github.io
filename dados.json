@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T15:57:00-03:00",
+ "atualizado": "2026-12-11T16:07:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -616,7 +616,7 @@
     "2026-12-14",
     25,
     38,
-    "Sol com poucas nuvens",
+    "Garoa",
     25
    ],
    [
@@ -778,6 +778,42 @@
  ],
  "nacional": [
   {
+   "t": "Mogi-Dutra recebe obras até quinta-feira; veja pontos de interdição",
+   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/11/mogi-dutra-recebe-obras-ate-quinta-feira-veja-pontos-de-interdicao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T16:04:00-03:00"
+  },
+  {
+   "t": "Ator pernambucano Bruno Goya integra núcleo de vilões de 'Vida Dupla', nova novela da Globo com estreia prevista para 2027",
+   "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/11/ator-pernambucano-bruno-goya-integra-nucleo-de-viloes-de-vida-dupla-nova-novela-da-globo-com-estreia-prevista-para-2027.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T16:02:00-03:00"
+  },
+  {
+   "t": "Acesso à Serra da Tormenta, em Carmo do Rio Claro, segue interditado até segunda-feira",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/11/interdicao-acesso-serra-da-tormenta-carmo-do-rio-claro-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T16:01:00-03:00"
+  },
+  {
+   "t": "Custo do m² sobe em novembro e RN tem quarta maior alta do Brasil em 2026",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/11/custo-metro-quadrado-novembro-rn-brasil-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T15:59:00-03:00"
+  },
+  {
+   "t": "VÍDEO: Idoso perde controle de carro e bate contra semáforo em Volta Redonda",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/11/video-idoso-perde-controle-de-carro-e-bate-contra-poste-em-volta-redonda.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T15:57:00-03:00"
+  },
+  {
+   "t": "Antitranspirantes para hiperidrose: quando usar?",
+   "u": "https://g1.globo.com/sp/campinas-regiao/especial-publicitario/rede-drogal/noticia/2026/12/11/antitranspirantes-para-hiperidrose-quando-usar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T15:57:00-03:00"
+  },
+  {
    "t": "Lula faz segunda blefaroplastia em três anos; entenda por que cirurgia pode ser repetida",
    "u": "https://g1.globo.com/saude/noticia/2026/12/11/lula-faz-segunda-blefaroplastia-em-tres-anos-entenda-por-que-cirurgia-pode-ser-repetida.ghtml",
    "f": "g1",
@@ -910,52 +946,16 @@
    "dt": "2026-12-11T15:22:00-03:00"
   },
   {
+   "t": "Brasil tem 8,3 milhões de hectares de vegetação em recuperação",
+   "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/brasil-tem-83-milhoes-de-hectares-de-vegetacao-em-recuperacao",
+   "f": "Agência Brasil",
+   "dt": "2026-12-11T15:21:00-03:00"
+  },
+  {
    "t": "Operação Rodovida da PRF começa nesta sexta e vai até 14 de fevereiro",
    "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-rodovida-da-prf-comeca-nesta-sexta-e-vai-ate-14-de-fevereiro",
    "f": "Agência Brasil",
    "dt": "2026-12-11T15:20:00-03:00"
-  },
-  {
-   "t": "Anvisa interdita um dos maiores laboratórios de implantes hormonais do país por irregularidades",
-   "u": "https://g1.globo.com/saude/noticia/2026/12/11/anvisa-interdita-um-dos-maiores-laboratorios-de-implantes-hormonais-do-pais-por-irregularidades.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T15:18:00-03:00"
-  },
-  {
-   "t": "Reunião de conciliação entre Corinthians e Yuri Alberto termina sem acordo",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/reuniao-de-conciliacao-entre-corinthians-e-yuri-alberto-termina-sem-acordo/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T15:17:00-03:00"
-  },
-  {
-   "t": "Após 20 anos, relógio de Estação Ferroviária volta a funcionar na cidade histórica de São João del Rei",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/11/apos-20-anos-relogio-de-estacao-ferroviaria-volta-a-funcionar-na-cidade-historica-de-sao-joao-del-rei.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T15:17:00-03:00"
-  },
-  {
-   "t": "Fazenda Rio Grande amplia estrutura tecnológica da Rede Municipal de Ensino",
-   "u": "https://g1.globo.com/pr/parana/especial-publicitario/prefeitura-de-fazenda-rio-grande/fazenda-bem-cuidada/noticia/2026/12/11/fazenda-rio-grande-amplia-estrutura-tecnologica-da-rede-municipal-de-ensino.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T15:16:00-03:00"
-  },
-  {
-   "t": "Polícia investiga golpe do seguro-viagem que usava documentos médicos falsos para obter reembolsos milionários",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/policia-investiga-golpe-do-seguro-viagem-que-usava-documentos-medicos-falsos-para-obter-reembolsos-milionarios.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T15:16:00-03:00"
-  },
-  {
-   "t": "CrediSIS Primacredi já capacitou mais de 2,5 mil pessoas com Programa Raízes",
-   "u": "https://g1.globo.com/ro/rondonia/especial-publicitario/credisis/credisis-nos-somos-cooperativa/noticia/2026/12/11/credisis-primacredi-ja-capacitou-mais-de-25-mil-pessoas-com-programa-raizes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T15:16:00-03:00"
-  },
-  {
-   "t": "Gas Bridge prevê fábrica de fertilizantes de R$ 12 bilhões no RS",
-   "u": "https://www.cnnbrasil.com.br/agro/gas-bridge-preve-fabrica-de-fertilizantes-de-r-12-bilhoes-no-rs/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T15:15:00-03:00"
   }
  ]
 }
