@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T20:11:00-03:00",
+ "atualizado": "2026-12-11T20:21:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -602,28 +602,28 @@
     26,
     38,
     "Garoa",
-    33
+    24
    ],
    [
     "2026-12-13",
     26,
     37,
     "Garoa",
-    61
+    57
    ],
    [
     "2026-12-14",
     25,
     38,
     "Garoa",
-    25
+    27
    ],
    [
     "2026-12-15",
     26,
     38,
     "Garoa",
-    39
+    35
    ]
   ]
  },
@@ -719,6 +719,13 @@
  "voz_t": "ae5f2c0e2b",
  "urgente": [
   {
+   "t": "Deslizamento de terra atinge três carros e interdita duas casas em Serra Negra",
+   "s": "Deslizamento de terra atinge três carros e interdita duas casas em Serra Negra Um deslizamento de terra atingiu três carros e provocou a interdição de duas...",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/11/deslizamento-de-terra-atinge-tres-carros-e-interdita-duas-casas-em-serra-negra.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T20:06:00-03:00"
+  },
+  {
    "t": "Tiroteio deixa jovem ferido e faz clientes se esconderem em banheiro de salão em Cabo Frio",
    "s": "Jovem de 19 anos é baleado durante tiroteio que atingiu lojas em Cabo Frio Um jovem de 19 anos ficou ferido durante um tiroteio no bairro Jardim Esperança, em...",
    "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/11/tiroteio-deixa-jovem-ferido-e-faz-clientes-se-esconderem-em-banheiro-de-salao-em-cabo-frio.ghtml",
@@ -766,16 +773,45 @@
    "u": "https://g1.globo.com/ac/acre/noticia/2026/12/11/incendio-destroi-casa-apos-explosao-em-tomada-de-tv-no-interior-do-acre-video.ghtml",
    "f": "g1",
    "dt": "2026-12-11T11:08:00-03:00"
-  },
-  {
-   "t": "Ciclone se afasta, mas Mato Grosso do Sul segue com risco de temporais e calor de até 38°C",
-   "s": "Ciclone começa a se afastar de Mato Grosso do Sul Ana Karla Flores/g1 MS O ciclone extratropical se afasta para o oceano nesta sexta-feira (11), mas Mato...",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/11/ciclone-se-afasta-mas-mato-grosso-do-sul-segue-com-risco-de-temporais-e-calor-de-ate-38c.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T10:56:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Defesa de Flávio Bolsonaro pede ao STF troca de relator de investigação e derrubada de bloqueio de emendas parlamentares",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/11/defesa-de-flavio-bolsonaro-pede-ao-stf-troca-de-relator-de-investigacao-e-derrubada-de-bloqueio-de-emendas-parlamentares.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T20:18:00-03:00"
+  },
+  {
+   "t": "Adolescente de 17 anos morre após quadriciclo conduzido pelo pai sair da pista em SC",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/11/adolescente-morre-quadriciclo-conduzido-pai-sair-pista-sc.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T20:17:00-03:00"
+  },
+  {
+   "t": "Prefeito inclui nomes de deputados que só assumem em 2027 em placa de inauguração de escola no interior de Roraima",
+   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/11/prefeito-inclui-nomes-de-deputados-que-so-assumem-em-2027-em-placa-de-inauguracao-de-escola-no-interior-de-roraima.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T20:15:00-03:00"
+  },
+  {
+   "t": "Operação contra pesca ilegal termina com cinco presos no Sul de Minas",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/11/operacao-contra-pesca-ilegal-no-sul-de-minas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T20:15:00-03:00"
+  },
+  {
+   "t": "Batida entre caminhões deixa um morto e outro ferido na MGC-497, em Prata",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/11/batida-entre-caminhoes-deixa-um-morto-e-outro-ferido-na-mgc-497-em-prata.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T20:11:00-03:00"
+  },
+  {
+   "t": "Poste cai após ser atingido por carro e interdita parcialmente Avenida Jóquei Clube em Teresina",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/poste-cai-teresina.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T20:11:00-03:00"
+  },
   {
    "t": "Homem morre e polícia apreende explosivos em SP",
    "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/homem-morre-e-policia-apreende-explosivos-em-sao-paulo/",
@@ -787,6 +823,12 @@
    "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/queda-na-criacao-de-empregos-mostra-sinal-de-desaceleracao-da-economia/",
    "f": "CNN Brasil",
    "dt": "2026-12-11T20:09:00-03:00"
+  },
+  {
+   "t": "Deslizamento de terra atinge três carros e interdita duas casas em Serra Negra",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/11/deslizamento-de-terra-atinge-tres-carros-e-interdita-duas-casas-em-serra-negra.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T20:06:00-03:00"
   },
   {
    "t": "Efeito China: Renault vai vender mais duas marcas chinesas no Brasil",
@@ -913,48 +955,6 @@
    "u": "https://g1.globo.com/pa/para/ao-vivo/assista-aos-telejornais-da-tv-liberal.ghtml",
    "f": "g1",
    "dt": "2026-12-11T19:40:00-03:00"
-  },
-  {
-   "t": "Bazar vende eletrônicos e produtos importados da Receita Federal em Campo Grande",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/11/bazar-vende-eletronicos-e-produtos-importados-da-receita-federal-em-campo-grande.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T19:40:00-03:00"
-  },
-  {
-   "t": "PL diz que reunião de Valdemar com Flávio tratou de reorganização da sigla",
-   "u": "https://www.cnnbrasil.com.br/politica/pl-diz-que-reuniao-de-valdemar-com-flavio-tratou-de-reorganizacao-da-sigla/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T19:38:00-03:00"
-  },
-  {
-   "t": "AO VIVO: assista à programação da NSC TV",
-   "u": "https://g1.globo.com/sc/santa-catarina/ao-vivo/assista-ao-vivo-aos-telejornais-da-nsc.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T19:38:00-03:00"
-  },
-  {
-   "t": "Siga o EPTV 2 Ribeirão e Franca",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T19:37:00-03:00"
-  },
-  {
-   "t": "Dr. Furlan se torna o primeiro governador diplomado no Brasil após as eleições de outubro",
-   "u": "https://g1.globo.com/ap/amapa/eleicoes/2026/noticia/2026/12/11/dr-furlan-se-torna-o-primeiro-governador-diplomado-no-brasil-apos-as-eleicoes-de-outubro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T19:37:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: Jornal do Almoço Florianópolis de sexta-feira, 11 de dezembro de 2026",
-   "u": "https://g1.globo.com/sc/santa-catarina/edicao/2026/12/11/videos-jornal-do-almoco-florianopolis-de-sexta-feira-11-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T19:36:00-03:00"
-  },
-  {
-   "t": "Fachin diz que vaga aberta no STF faz falta e defende preenchimento o mais breve possível",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/fachin-diz-que-vaga-aberta-no-stf-faz-falta-e-defende-preenchimento-o-mais-breve-possivel.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T19:34:00-03:00"
   }
  ]
 }
