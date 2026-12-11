@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T05:43:00-03:00",
+ "atualizado": "2026-12-11T05:53:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,12 @@
  ],
  "nacional": [
   {
+   "t": "Assista ao Jornal da Manhã",
+   "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T05:50:00-03:00"
+  },
+  {
    "t": "Dia do Engenheiro: até as férias merecem um bom planejamento",
    "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/atibaia-e-regiao-convention-e-visitors-bureau/turismo-atibaia-e-regiao/noticia/2026/12/11/dia-do-engenheiro-ate-as-ferias-merecem-um-bom-planejamento.ghtml",
    "f": "g1",
@@ -934,26 +940,20 @@
    "dt": "2026-12-11T04:10:00-03:00"
   },
   {
-   "t": "Chuva e raios: saiba como proteger os eletrônicos sem precisar tirar da tomada",
-   "u": "https://g1.globo.com/guia/guia-de-compras/casa/chuva-e-raios-saiba-como-proteger-os-eletronicos-sem-precisar-tirar-da-tomada.ghtml",
+   "t": "Pai viraliza com vídeo de surpresa para a filha no último dia de aula dela: 'Nem foi tão vergonhoso assim'",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/11/pai-viraliza-com-video-de-surpresa-para-a-filha-no-ultimo-dia-de-aula-dela-nem-foi-tao-vergonhoso-assim.ghtml",
    "f": "g1",
    "dt": "2026-12-11T04:00:00-03:00"
   },
   {
-   "t": "'Um limoncello envenenado matou minha filha. Dois anos depois, sigo lutando por justiça'",
-   "u": "https://g1.globo.com/saude/noticia/2026/12/11/um-limoncello-envenenado-matou-minha-filha-dois-anos-depois-sigo-lutando-por-justica.ghtml",
+   "t": "Emprego: confira as 90 vagas em Petrolina e Salgueiro",
+   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/11/emprego-confira-as-90-vagas-em-petrolina-e-salgueiro.ghtml",
    "f": "g1",
    "dt": "2026-12-11T04:00:00-03:00"
   },
   {
-   "t": "Homem tem crise de ciúmes ao encontrar a ex deitada na cama com mulher e ameaça as duas com faca em MG",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/11/homem-tem-crise-de-ciumes-ao-encontrar-a-ex-deitada-na-cama-com-mulher-e-ameaca-as-duas-com-faca-em-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T04:00:00-03:00"
-  },
-  {
-   "t": "31 toneladas de trilhos furtados: Polícia Civil investiga 'cadeia criminosa' que levou material da Ferrovia Transnordestina, no Ceará, ao Rio Grande do Sul",
-   "u": "https://g1.globo.com/ce/ceara/cariri/noticia/2026/12/11/31-toneladas-de-trilhos-furtados-policia-civil-investiga-cadeia-criminosa-que-levou-material-da-ferrovia-transnordestina-no-ceara-ao-rio-grande-do-sul.ghtml",
+   "t": "Após ciclone, Paraná continua sob alerta de tempestades com ventos de até 100 km/h em 275 cidades; veja lista e a previsão do tempo",
+   "u": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/11/apos-ciclone-parana-continua-sob-alerta-de-tempestades.ghtml",
    "f": "g1",
    "dt": "2026-12-11T04:00:00-03:00"
   }
