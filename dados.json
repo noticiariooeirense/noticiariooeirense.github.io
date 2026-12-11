@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T21:45:00-03:00",
+ "atualizado": "2026-12-10T21:55:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -778,6 +778,36 @@
  ],
  "nacional": [
   {
+   "t": "Briga entre vizinhos por dívida de R$ 20 mil termina com dono de bar morto no Acre",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/10/briga-entre-vizinhos-por-divida-de-r-20-mil-termina-com-dono-de-bar-morto-no-acre.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T21:47:00-03:00"
+  },
+  {
+   "t": "Segurança exige articulação nacional contra crime, diz Cardozo ao CNN Talks",
+   "u": "https://www.cnnbrasil.com.br/nacional/brasil/seguranca-exige-articulacao-nacional-contra-crime-diz-cardozo-ao-cnn-talks/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T21:47:00-03:00"
+  },
+  {
+   "t": "Câmara do Rio aprova projeto para reforçar fiscalização de helicópteros",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/camara-do-rio-aprova-projeto-para-reforcar-fiscalizacao-de-helicopteros/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T21:46:00-03:00"
+  },
+  {
+   "t": "Fachin envia relatório da PF sobre o ministro André Mendonça para Procuradoria-Geral da República",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/10/fachin-envia-relatorio-da-pf-sobre-o-ministro-andre-mendonca-para-procuradora-geral-da-republica.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T21:45:00-03:00"
+  },
+  {
+   "t": "Fachin devolve caso Master ao ministro André Mendonça",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/10/fachin-devolve-caso-master-ao-ministro-andre-mendonca.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T21:44:00-03:00"
+  },
+  {
    "t": "Mega-Sena 3097: três apostas simples de SC ficam a um número de prêmio milionário e levam R$ 23 mil",
    "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/10/mega-sena-3097-resultado-santa-catarina.ghtml",
    "f": "g1",
@@ -794,6 +824,12 @@
    "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/10/cadeirante-e-preso-com-simulacro-de-arma-de-fogo-em-agencia-bancaria-na-grande-fortaleza.ghtml",
    "f": "g1",
    "dt": "2026-12-10T21:36:00-03:00"
+  },
+  {
+   "t": "Ipsos/Ipec: 51% aprovam gestão Lula; desaprovação é de 44%",
+   "u": "https://www.cnnbrasil.com.br/politica/ipsos-ipec-51-aprovam-gestao-lula-desaprovacao-e-de-44/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T21:34:00-03:00"
   },
   {
    "t": "Game Awards 2026: veja lista de vencedores",
@@ -832,6 +868,12 @@
    "dt": "2026-12-10T21:23:00-03:00"
   },
   {
+   "t": "PEC abre nova perspectiva para segurança pública no Brasil, diz senador",
+   "u": "https://www.cnnbrasil.com.br/nacional/brasil/pec-abre-nova-perspectiva-para-seguranca-publica-no-brasil-diz-senador/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T21:21:00-03:00"
+  },
+  {
    "t": "Queimada no Norte do país causou apagão em Roraima, Amazonas e Pará",
    "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/10/queimada-no-norte-do-pais-causou-apagao-em-roraima-amazonas-e-para.ghtml",
    "f": "g1",
@@ -854,6 +896,12 @@
    "u": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/10/mega-sena-concurso-3097-veja-os-numeros-sorteados.ghtml",
    "f": "g1",
    "dt": "2026-12-10T21:17:00-03:00"
+  },
+  {
+   "t": "Paraná confirma duas mortes em acidentes relacionados às chuvas",
+   "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/parana-confirma-duas-mortes-em-acidentes-relacionados-chuvas",
+   "f": "Agência Brasil",
+   "dt": "2026-12-10T21:12:00-03:00"
   },
   {
    "t": "Câmara de BH aprova ensino obrigatório do Hino Nacional nas escolas",
@@ -908,54 +956,6 @@
    "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/10/gadi-eisenkot-assume-israel-apos-saida-de-netanyahu-e-promete-investigar-falhas-de-seguranca.ghtml",
    "f": "g1",
    "dt": "2026-12-10T20:56:00-03:00"
-  },
-  {
-   "t": "CNN Talks – Segurança Pública: veja fotos do evento",
-   "u": "https://www.cnnbrasil.com.br/nacional/brasil/cnn-talks-seguranca-publica-veja-fotos-do-evento/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T20:54:00-03:00"
-  },
-  {
-   "t": "Tempo segue instável em Piracicaba e Capivari, com alerta laranja para chuva intensa, aponta Inmet",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/10/tempo-segue-instavel-em-piracicaba-e-capivari-com-alerta-laranja-para-chuva-intensa-aponta-inmet.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T20:51:00-03:00"
-  },
-  {
-   "t": "Reportagem da EPTV vence categoria do 26º Prêmio Feac de Jornalismo",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/reportagem-da-eptv-vence-categoria-do-26o-premio-feac-de-jornalismo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T20:50:00-03:00"
-  },
-  {
-   "t": "Pai do ex-jogador Zé Elias morre após caminhão tombar na Serra de Ubatuba",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/10/pai-do-ex-jogador-ze-elias-morre-apos-caminhao-tombar-na-serra-de-ubatuba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T20:49:00-03:00"
-  },
-  {
-   "t": "Resultados das Loterias Caixa",
-   "u": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T20:46:00-03:00"
-  },
-  {
-   "t": "Transferência internacional: como enviar dinheiro para outros países pelo celular?",
-   "u": "https://g1.globo.com/economia/especial-publicitario/western-union/noticia/2026/12/10/transferencia-internacional-como-enviar-dinheiro-para-outros-paises-pelo-celular.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T20:45:00-03:00"
-  },
-  {
-   "t": "Rock Sertão tem Angra, Dead Fish e mais: veja programação completa do festival em Nossa Senhora da Glória",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/10/rock-sertao-veja-programacao-completa-de-festival-em-nossa-senhora-da-gloria.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T20:44:00-03:00"
-  },
-  {
-   "t": "TV Sergipe recebe medalha Amigo da Marinha em Aracaju",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/10/tv-sergipe-marinha.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T20:43:00-03:00"
   }
  ]
 }
