@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T12:06:00-03:00",
+ "atualizado": "2026-12-11T12:07:00-03:00",
  "noticias": [
   {
    "c": "Cultura",
@@ -596,21 +596,21 @@
     25,
     38,
     "Garoa",
-    51
+    43
    ],
    [
     "2026-12-12",
     27,
     38,
     "Garoa",
-    42
+    33
    ],
    [
     "2026-12-13",
     26,
     38,
     "Garoa",
-    53
+    61
    ],
    [
     "2026-12-14",
@@ -624,7 +624,7 @@
     28,
     39,
     "Garoa",
-    29
+    39
    ]
   ]
  },
@@ -820,6 +820,12 @@
    "dt": "2026-12-11T12:00:00-03:00"
   },
   {
+   "t": "Câmara aprova financiamento privado de campanhas sem limite de valor e segue com análise de destaques da PEC do ajuste fiscal; ASSISTA",
+   "u": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:57:00-03:00"
+  },
+  {
    "t": "Dois homens são presos por suspeita de envolvimento em homicídio no TO",
    "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/11/dois-homens-sao-presos-por-suspeita-de-envolvimento-em-homicidio-no-to.ghtml",
    "f": "g1",
@@ -910,6 +916,12 @@
    "dt": "2026-12-11T11:48:00-03:00"
   },
   {
+   "t": "EPTV 1 Piracicaba ao vivo",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/ao-vivo/eptv-1-piracicaba-ao-vivo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:47:00-03:00"
+  },
+  {
    "t": "Suspeito de matar enfermeira em São Joaquim da Barra, SP, confessa crime, diz delegado",
    "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/11/suspeito-de-matar-enfermeira-em-sao-joaquim-da-barra-sp-confessa-crime-diz-delegado.ghtml",
    "f": "g1",
@@ -920,6 +932,12 @@
    "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/11/juri-absolve-homem-acusado-de-participar-da-morte-de-casal-na-frente-de-crianca-em-boa-vista.ghtml",
    "f": "g1",
    "dt": "2026-12-11T11:47:00-03:00"
+  },
+  {
+   "t": "Assista aos telejornais da TV Liberal",
+   "u": "https://g1.globo.com/pa/para/ao-vivo/assista-aos-telejornais-da-tv-liberal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:46:00-03:00"
   },
   {
    "t": "Casal é morto a tiros enquanto entrava em carro de aplicativo em Maceió; polícia investiga o caso",
@@ -938,24 +956,6 @@
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/11/video-caminhao-atola-na-ms-180-e-defesa-civil-interdita-rovodia-apos-lama-invadir-asfalto.ghtml",
    "f": "g1",
    "dt": "2026-12-11T11:44:00-03:00"
-  },
-  {
-   "t": "Seguro Viagem é obrigatório?",
-   "u": "https://g1.globo.com/sp/campinas-regiao/especial-publicitario/coris-seguro-viagem/noticia/2026/12/11/seguro-viagem-e-obrigatorio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:44:00-03:00"
-  },
-  {
-   "t": "VÍDEO: Acidente entre moto e carro deixa motociclista em estado grave em Uberlândia",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/11/video-acidente-entre-moto-e-carro-deixa-motociclista-em-estado-grave-em-uberlandia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:42:00-03:00"
-  },
-  {
-   "t": "Assista ao Bahia Meio Dia",
-   "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:42:00-03:00"
   }
  ]
 }
