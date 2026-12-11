@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T08:10:00-03:00",
+ "atualizado": "2026-12-11T08:20:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,78 @@
  ],
  "nacional": [
   {
+   "t": "Acusado de matar ex com facada e marteladas é condenado a 41 anos de prisão",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/11/acusado-de-matar-ex-com-facada-e-marteladas-e-condenado-a-41-anos-de-prisao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T08:17:00-03:00"
+  },
+  {
+   "t": "Fachin marca julgamento da escala 5x2",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/11/fachin-marca-julgamento-da-escala-5x2.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T08:16:00-03:00"
+  },
+  {
+   "t": "Filho procura pai após demora para voltar para casa e o encontra morto no PI; polícia suspeita de descarga elétrica",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/homem-morto-piaui.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T08:15:00-03:00"
+  },
+  {
+   "t": "Barco que desapareceu com 25 tripulantes no RS é de SC e usado na pesca de atum",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/11/barco-desaparece-rs-25-tripulantes-itajai-usado-pesca-atum.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T08:13:00-03:00"
+  },
+  {
+   "t": "Manu Bahtidão reúne multidão em 'resenha' na Praça do Eldorado e aquece gravação de DVD em Manaus",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/11/manu-bahtidao-reune-multidao-em-resenha-na-praca-do-eldorado-e-aquece-gravacao-de-dvd-em-manaus.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T08:13:00-03:00"
+  },
+  {
+   "t": "MPT pede indenização para mulheres resgatadas de exploração sexual no DF",
+   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/11/mpt-pede-indenizacao-para-mulheres-resgatadas-de-exploracao-sexual-no-df.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T08:12:00-03:00"
+  },
+  {
+   "t": "Shows de Wesley Safadão, Xand Avião e Revelação, cantatas de natal, cinema ao ar livre e mais: veja agenda cultural",
+   "u": "https://g1.globo.com/pe/pernambuco/o-que-fazer-no-recife/noticia/2026/12/11/shows-de-wesley-safadao-xand-aviao-e-revelacao-cantatas-de-natal-cinema-ao-ar-livre-e-mais-veja-agenda-cultural.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T08:12:00-03:00"
+  },
+  {
+   "t": "Internautas lamentam morte de macaquinho Punch em zoológico no Japão",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/morte-macaco-punch-internautas-lamentam-repercussao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T08:11:00-03:00"
+  },
+  {
+   "t": "Criança de 1 ano e 8 meses morre após sofrer choque elétrico em casa no interior do RN",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/11/crianca-morre-apos-sofrer-choque-eletrico-em-casa-no-interior-do-rn.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T08:10:00-03:00"
+  },
+  {
+   "t": "Polícia prende 7 suspeitos em operação contra tráfico de armas no ES",
+   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/11/policia-prende-suspeitos-em-operacao-contra-trafico-de-armas-no-es.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T08:08:00-03:00"
+  },
+  {
+   "t": "Carreta cegonha atinge limitador de altura e derruba carros na Anhanguera, em Campinas",
+   "u": "https://g1.globo.com/sp/campinas-regiao/transito/noticia/2026/12/11/carreta-cegonha-atinge-limitador-de-altura-e-derruba-carros-na-anhanguera-em-campinas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T08:07:00-03:00"
+  },
+  {
+   "t": "UFCA tem concurso público para professores com salário de até R$ 14,9 mil",
+   "u": "https://g1.globo.com/ce/ceara/suachance/noticia/2026/12/11/ufca-tem-concurso-publico-para-professores-com-salario-de-ate-r-149-mil.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T08:07:00-03:00"
+  },
+  {
    "t": "Apostas da região acertam 5 das 6 dezenas da Mega-Sena e ganham, juntas, R$ 46,7 mil; veja os números sorteados",
    "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/11/apostas-da-regiao-acertam-5-das-6-dezenas-da-mega-sena-e-ganham-juntas-r-467-mil-veja-os-numeros-sorteados.ghtml",
    "f": "g1",
@@ -884,78 +956,6 @@
    "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/11/pastor-e-baleado-durante-ataque-a-tiros-em-arena-de-futebol-em-sao-luis.ghtml",
    "f": "g1",
    "dt": "2026-12-11T07:29:00-03:00"
-  },
-  {
-   "t": "“A gente luta para que não precise mais lutar”, diz jovem ativista",
-   "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/gente-luta-para-que-nao-precise-mais-lutar-diz-jovem-ativista",
-   "f": "Agência Brasil",
-   "dt": "2026-12-11T07:28:00-03:00"
-  },
-  {
-   "t": "Homem é preso suspeito de agredir companheira e dar soco na filha em Piraí",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/11/homem-e-preso-suspeito-de-agredir-companheira-e-dar-soco-na-filha-em-pirai.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T07:28:00-03:00"
-  },
-  {
-   "t": "Vídeos revelam treinamento de suspeitos de invadir hospital na Bolívia para tentar resgatar ‘Pablo Escobar de Goiás’, diz comandante",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/11/videos-revelam-treinamento-de-suspeitos-de-invadir-hospital-na-bolivia-para-tentar-resgatar-pablo-escobar-de-goias-diz-comandante.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T07:25:00-03:00"
-  },
-  {
-   "t": "MP abre inquérito para investigar medidas da Anvisa sobre a manipulação de canetas emagrecedoras",
-   "u": "https://g1.globo.com/saude/noticia/2026/12/11/mp-inquerito-anvisa-canetas-emagrecedoras.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T07:25:00-03:00"
-  },
-  {
-   "t": "Após 9 anos de estudos e rotina intensa, sorocabano é aprovado em concurso público para diplomata",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/11/apos-9-anos-de-estudos-e-rotina-intensa-sorocabano-e-aprovado-em-concurso-publico-para-diplomata.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T07:24:00-03:00"
-  },
-  {
-   "t": "Bombeiros capturam jacaré de 1 metro em calçada de casa em Bocaiuva; VÍDEO",
-   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/11/bombeiros-capturam-jacare-de-1-metro-em-calcada-de-casa-em-bocaiuva-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T07:24:00-03:00"
-  },
-  {
-   "t": "Em menos de 24 horas, voluntários fazem mais de 100 figurinos e salvam espetáculo de balé no interior de SP",
-   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/11/em-menos-de-24-horas-voluntarios-fazem-mais-de-100-figurinos-e-salvam-espetaculo-de-bale-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T07:23:00-03:00"
-  },
-  {
-   "t": "EUA proíbem gomas e bebidas com THC derivado do cânhamo em meio a preocupações com a saúde",
-   "u": "https://g1.globo.com/saude/noticia/2026/12/11/eua-proibem-gomas-e-bebidas-com-thc-derivado-do-canhamo-em-meio-a-preocupacoes-com-a-saude.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T07:22:00-03:00"
-  },
-  {
-   "t": "Jovem de 22 anos é morto a facadas em praça no PI; suspeito está foragido",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/jovem-morto-pi.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T07:20:00-03:00"
-  },
-  {
-   "t": "Mega-Sena 3097: 8 apostas do oeste do PA acertam a quadra; prêmio vai a R$ 12 milhões",
-   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/11/mega-sena-3097-8-apostas-do-oeste-do-pa-acertam-a-quadra-premio-vai-a-r-12-milhoes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T07:20:00-03:00"
-  },
-  {
-   "t": "PM faz operação na Cidade de Deus",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/operacao-da-policia-militar-na-cidade-de-deus.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T07:19:00-03:00"
-  },
-  {
-   "t": "VÍDEO: tutor reencontra cão desaparecido há sete meses ao ver anúncio de feira de adoção",
-   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/11/video-tutor-reencontra-cao-desaparecido-ao-ver-anuncio-de-feira-de-adocao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T07:18:00-03:00"
   }
  ]
 }
