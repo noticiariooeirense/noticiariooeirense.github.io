@@ -1,6 +1,20 @@
 {
- "atualizado": "2026-12-11T11:45:00-03:00",
+ "atualizado": "2026-12-11T11:55:00-03:00",
  "noticias": [
+  {
+   "c": "Polícia",
+   "lo": 0,
+   "d": "2026-12-11",
+   "h": "11h49",
+   "t": "Polícia prende suspeito de agredir companheira em Pio IX",
+   "s": "Um homem de 51 anos foi preso em flagrante na tarde desta quinta-feira (10), em Pio IX, no Piauí, após ser denunciado pela própria companheira por suspeita de",
+   "f": "Portal Integração",
+   "u": "https://portalintegracao.com.br/policia-prende-suspeito-de-agredir-companheira-em-pio-ix/",
+   "k": "police",
+   "id": 84,
+   "p": "n/84-policia-prende-suspeito-de-agredir-companheira-em-pio-ix.html",
+   "pi": "n/84.jpg"
+  },
   {
    "c": "Região",
    "lo": 0,
@@ -551,20 +565,6 @@
    "id": 18,
    "p": "n/18-colonia-do-piaui-encerra-mais-uma-edicao-do-campeonato-estudantil-maur.html",
    "pi": "n/18.jpg"
-  },
-  {
-   "c": "Educação",
-   "lo": 1,
-   "d": "2026-12-06",
-   "h": "10h53",
-   "t": "Alunos de escola municipal conhecem o patrimônio histórico de Oeiras em passeio educativo",
-   "s": "Estudantes da Escola Municipal Inácio Vieira de Sá visitaram pontos históricos da cidade.",
-   "f": "Mural da Vila",
-   "u": "https://www.muraldavila.com.br/noticias/alunos-da-escola-municipal-inacio-vieira-de-sa-conhecem-patrimonio-historico-de-oeiras-durante-passeio-educativo-89254.html",
-   "k": "heritage",
-   "id": 13,
-   "p": "n/13-alunos-de-escola-municipal-conhecem-o-patrimonio-historico-de-oeiras-e.html",
-   "pi": "n/13.jpg"
   }
  ],
  "agenda": [
@@ -716,8 +716,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612111145",
- "voz_t": "79dedc90b4",
+ "voz": "202612111155",
+ "voz_t": "5fb3ca9fd6",
  "urgente": [
   {
    "t": "Incêndio destrói casa após explosão em tomada de TV no interior do Acre; VÍDEO",
@@ -777,6 +777,84 @@
   }
  ],
  "nacional": [
+  {
+   "t": "Suspeitos forjaram assalto para matar terapeuta ocupacional na Bahia; seis envolvidos foram presos",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/11/suspeitos-forjaram-assalto-para-matar-terapeuta-ocupacional.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:52:00-03:00"
+  },
+  {
+   "t": "Assista ao Bom Dia Amapá desta sexta (11)",
+   "u": "https://g1.globo.com/ap/ao-vivo/assista-ao-bom-dia-amapa-desta-quinta-10.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:51:00-03:00"
+  },
+  {
+   "t": "Papai Noel dos Correios: mais de 5 mil cartinhas aguardam adoção em MG; prazo termina nesta sexta",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/11/papai-noel-dos-correios-cartinhas-aguardam-adocao-em-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:50:00-03:00"
+  },
+  {
+   "t": "MP abre inquérito para apurar supostas irregularidades ambientais na obra do Polo Turístico do Cabo Branco, na Paraíba",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/11/mp-inquerito-supostas-irregularidades-ambientais-polo-turistico-cabo-branco-paraiba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:49:00-03:00"
+  },
+  {
+   "t": "Mulher morre carbonizada e filha fica ferida após homem atear fogo em casa em Feira de Santana",
+   "u": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/11/mulher-morre-carbonizada-e-filha-fica-ferida-apos-homem-atear-fogo-em-casa-em-feira-de-santana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:49:00-03:00"
+  },
+  {
+   "t": "Polícia cumpre cinco mandados de prisão durante operação na Grande Ilha de São Luís",
+   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/11/policia-cumpre-cinco-mandados-de-prisao-durante-operacao-na-grande-ilha-de-sao-luis.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:48:00-03:00"
+  },
+  {
+   "t": "Cidades do oeste do Pará e Baixo Amazonas lideram ranking de queimadas no Brasil em novembro",
+   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/11/cidades-do-oeste-do-para-e-baixo-amazonas-lideram-ranking-de-queimadas-no-brasil-em-novembro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:48:00-03:00"
+  },
+  {
+   "t": "Suspeito de matar enfermeira em São Joaquim da Barra, SP, confessa crime, diz delegado",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/11/suspeito-de-matar-enfermeira-em-sao-joaquim-da-barra-sp-confessa-crime-diz-delegado.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:47:00-03:00"
+  },
+  {
+   "t": "Júri absolve homem acusado de participar da morte de casal na frente de criança em Boa Vista",
+   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/11/juri-absolve-homem-acusado-de-participar-da-morte-de-casal-na-frente-de-crianca-em-boa-vista.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:47:00-03:00"
+  },
+  {
+   "t": "Casal é morto a tiros enquanto entrava em carro de aplicativo em Maceió; polícia investiga o caso",
+   "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/11/casal-e-morto-a-tiros-enquanto-entrava-em-carro-de-aplicativo-em-maceio-policia-investiga-o-caso.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:46:00-03:00"
+  },
+  {
+   "t": "Moradores cobram recapeamento após reparos na RJ-194 entre Cambuci e São Fidélis",
+   "u": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/11/moradores-cobram-recapeamento-apos-reparos-na-rj-194-entre-cambuci-e-sao-fidelis.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:46:00-03:00"
+  },
+  {
+   "t": "VÍDEO: Caminhão atola na MS-180 e defesa civil interdita rodovia após lama invadir asfalto",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/11/video-caminhao-atola-na-ms-180-e-defesa-civil-interdita-rovodia-apos-lama-invadir-asfalto.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:44:00-03:00"
+  },
+  {
+   "t": "Seguro Viagem é obrigatório?",
+   "u": "https://g1.globo.com/sp/campinas-regiao/especial-publicitario/coris-seguro-viagem/noticia/2026/12/11/seguro-viagem-e-obrigatorio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:44:00-03:00"
+  },
   {
    "t": "VÍDEO: Acidente entre moto e carro deixa motociclista em estado grave em Uberlândia",
    "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/11/video-acidente-entre-moto-e-carro-deixa-motociclista-em-estado-grave-em-uberlandia.ghtml",
@@ -878,84 +956,6 @@
    "u": "https://g1.globo.com/go/goias/noticia/2026/12/11/desaparecimento-de-biologo-na-chapada-dos-veadeiros-completa-um-ano-e-amigos-pedem-ajuda.ghtml",
    "f": "g1",
    "dt": "2026-12-11T11:28:00-03:00"
-  },
-  {
-   "t": "Jovem que ajudava motociclistas na BR-116 foi atropelada por mulher com CNH cassada, diz polícia; veja momento do acidente",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/11/policia-identifica-mulher-atropelou-jovem-br-116.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:27:00-03:00"
-  },
-  {
-   "t": "Mulher de 20 anos é esfaqueada pelo ex-namorado em Indaiatuba",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/11/mulher-de-20-anos-e-esfaqueada-pelo-ex-namorado-em-indaiatuba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:26:00-03:00"
-  },
-  {
-   "t": "Bolsa Família: beneficiários podem atualizar acompanhamento de saúde neste sábado em Salvador",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/11/beneficiarios-do-bolsa-familia-podem-atualizar-acompanhamento-de-saude-neste-sabado-em-salvador.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:26:00-03:00"
-  },
-  {
-   "t": "Brasil lidera oposição a propostas dos EUA sobre energia e comércio no G20",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/brasil-g2-eua.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:24:00-03:00"
-  },
-  {
-   "t": "Eleições 2026 no Amapá: diplomação dos eleitos acontece nesta sexta-feira (11) em Macapá",
-   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/11/eleicoes-2026-no-amapa-diplomacao-dos-eleitos-acontece-nesta-sexta-feira-11-em-macapa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:23:00-03:00"
-  },
-  {
-   "t": "Onze estações aderem à paralisação em BH e região metropolitana nesta sexta-feira; veja quais",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/11/estacoes-aderem-a-paralisacao-em-bh-e-regiao-metropolitana-nesta-sexta-feira-veja-quais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:21:00-03:00"
-  },
-  {
-   "t": "'Evidências preliminares apontam fatalidade', diz polícia sobre queda de criança de 12º andar no DF; inquérito foi aberto",
-   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/11/evidencias-preliminares-apontam-para-fatalidade-diz-policia-civil-sobre-queda-de-crianca-de-12o-andar-no-df-inquerito-foi-aberto.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:20:00-03:00"
-  },
-  {
-   "t": "Expominério 2026 movimenta R$ 240 milhões em negócios e atrai 15 mil pessoas",
-   "u": "https://g1.globo.com/mt/mato-grosso/especial-publicitario/iel/noticia/2026/12/11/expominerio-2026-movimenta-r-240-milhoes-em-negocios-e-atrai-15-mil-pessoas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:20:00-03:00"
-  },
-  {
-   "t": "Mega-Sena 3097: 11 apostas do interior de PE são premiadas; veja cidades",
-   "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/11/mega-sena-3097-11-apostas-do-interior-de-pe-sao-premiadas-veja-cidades.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:18:00-03:00"
-  },
-  {
-   "t": "EPTV faz campanha para arrecadar doações a famílias atingidas pelas chuvas; veja como ajudar",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/11/eptv-campinas-faz-campanha-para-arrecadar-doacoes-a-familias-atingidas-pelas-chuvas-veja-como-ajudar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:16:00-03:00"
-  },
-  {
-   "t": "Pescado é apreendido escondido em terreno atrás de mercado em Cuiabá",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/11/pescado-e-apreendido-escondido-em-terreno-atras-de-mercado-em-cuiaba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:16:00-03:00"
-  },
-  {
-   "t": "Homem investigado por violência doméstica é preso após tentar fugir pelo telhado no Sertão da PB",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/11/homem-investigado-por-violencia-domestica-e-preso-apos-tentar-fugir-pelo-telhado-no-sertao-da-pb.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:15:00-03:00"
-  },
-  {
-   "t": "Gerdau suspende contratos dos trabalhadores do setor de laminação em Divinópolis",
-   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/11/gerdau-suspende-contratos-dos-trabalhadores-do-setor-de-laminacao-em-divinopolis.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:15:00-03:00"
   }
  ]
 }
