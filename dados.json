@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T06:03:00-03:00",
+ "atualizado": "2026-12-11T06:04:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -868,6 +868,18 @@
    "dt": "2026-12-11T05:06:00-03:00"
   },
   {
+   "t": "Os atletas que se preparam para a guerra no leste da Europa",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/os-atletas-que-se-preparam-para-a-guerra-no-leste-da-europa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T05:00:00-03:00"
+  },
+  {
+   "t": "Centenas de buracos negros estão ajudando a revelar os segredos do Universo",
+   "u": "https://g1.globo.com/ciencia/noticia/2026/12/11/centenas-de-buracos-negros-estao-ajudando-a-revelar-os-segredos-do-universo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T05:00:00-03:00"
+  },
+  {
    "t": "Gás da Venezuela pode abastecer agro brasileiro com ureia mais barata",
    "u": "https://www.cnnbrasil.com.br/agro/gas-da-venezuela-pode-abastecer-agro-brasileiro-com-ureia-mais-barata/",
    "f": "CNN Brasil",
@@ -942,18 +954,6 @@
   {
    "t": "Daniel, Sorriso Maroto e Detonautas são atrações do fim de semana no Vale do Paraíba e região; veja a agenda cultural",
    "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/agenda-cultural/noticia/2026/12/11/daniel-sorriso-maroto-e-detonautas-sao-atracoes-do-fim-de-semana-no-vale-do-paraiba-e-regiao-veja-a-agenda-cultural.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T05:00:00-03:00"
-  },
-  {
-   "t": "Aniversário de BH tem programação gratuita por toda a cidade; saiba onde aproveitar",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/11/aniversario-de-bh-tem-programacao-gratuita-por-toda-a-cidade-saiba-onde-aproveitar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T05:00:00-03:00"
-  },
-  {
-   "t": "Cachorro-do-mato cai em piscina vazia e é resgatado por bombeiros em MG; família da espécie é vista no local",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/11/cachorro-do-mato-cai-em-piscina-vazia-e-e-resgatado-por-bombeiros-em-mg-familia-da-especie-e-vista-no-local.ghtml",
    "f": "g1",
    "dt": "2026-12-11T05:00:00-03:00"
   }
