@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T14:15:00-03:00",
+ "atualizado": "2026-12-11T14:25:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -720,6 +720,13 @@
  "voz_t": "b2e966fd52",
  "urgente": [
   {
+   "t": "Acidente entre caminhão e van deixa sete feridos em Bangu, na Zona Oeste do Rio",
+   "s": "Acidente entre caminhão e van deixou sete feridos em Bangu Reprodução Sete pessoas, entre elas uma criança, ficaram feridas em um acidente envolvendo um...",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/acidente-entre-caminhao-e-van-deixa-feridos-em-bangu-na-zona-oeste-do-rio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:05:00-03:00"
+  },
+  {
    "t": "Perfuração de poços e bombas flutuantes estão entre as medidas para evitar rodízio de água na Grande Aracaju",
    "s": "Barragem do Poxim em nível de alerta Clécio Martins/Governo de Sergipe Uma reunião com membros da Câmara Técnica de Enfrentamento ao El Niño, coordenada pelo...",
    "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/11/el-nino-sergipe.ghtml",
@@ -767,16 +774,87 @@
    "u": "https://www.cnnbrasil.com.br/esportes/marcelo-portugal-gouvea-e-eleito-presidente-do-sao-paulo-ate-2029/",
    "f": "CNN Brasil",
    "dt": "2026-12-11T06:54:00-03:00"
-  },
-  {
-   "t": "Avião cai em rodovia no interior do PI; nenhum ocupante é encontrado no local",
-   "s": "Avião cai em rodovia no interior do PI; nenhum ocupante é encontrado no local Reprodução/PM Um avião caiu nas proximidades da Rodovia Transcerrados, na região...",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/aviao-cai-pi.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T06:42:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Suspeitos roubam moto em 28 segundos e são presos com revólver na Zona Norte de Manaus; VÍDEO",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/11/suspeitos-roubam-moto-em-28-segundos-e-sao-presos-com-revolver-na-zona-norte-de-manaus-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:20:00-03:00"
+  },
+  {
+   "t": "Inscrições para concurso da Polícia Civil do Acre são prorrogadas até janeiro de 2027",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/11/inscricoes-para-concurso-da-policia-civil-do-acre-sao-prorrogadas-ate-janeiro-de-2027.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:18:00-03:00"
+  },
+  {
+   "t": "VÍDEO: Incêndio em caminhão interdita totalmente a Rodovia Dom Pedro I em Nazaré Paulista, SP",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/11/incendio-em-caminhao-interdita-totalmente-a-rodovia-dom-pedro-i-em-nazare-paulista-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:17:00-03:00"
+  },
+  {
+   "t": "'Pablo Escobar de Goiás' é transferido para presídio federal; vídeo",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/11/pablo-escobar-de-goias-e-transferido-para-presidio-federal-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:15:00-03:00"
+  },
+  {
+   "t": "Com pedidos em cartinhas e visita do Papai Noel, crianças em tratamento contra o câncer celebram o Natal no Hospital da Esperança em Prudente",
+   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/11/com-pedidos-em-cartinhas-e-visita-do-papai-noel-criancas-em-tratamento-contra-o-cancer-celebram-o-natal-no-hospital-da-esperanca-em-prudente.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:15:00-03:00"
+  },
+  {
+   "t": "Polícia Penal do RS compra jet ski para patrulhar presídios cercados por rios",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/11/policia-penal-jet-ski-presidios-rios.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:14:00-03:00"
+  },
+  {
+   "t": "Trump diz que Putin concordou com dois cessar-fogo de 3 dias nas festas de fim de ano",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/trump-diz-que-putin-concordou-com-dois-cessar-fogo-de-3-dias-nas-festas-de-fim-de-ano.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:12:00-03:00"
+  },
+  {
+   "t": "Polêmica sobre eleição da Mesa Diretora da Câmara de Sorocaba adia votação de redação final do orçamento 2027",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/11/polemica-sobre-eleicao-da-mesa-diretora-da-camara-de-sorocaba-adia-votacao-de-redacao-final-do-orcamento-2027.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:10:00-03:00"
+  },
+  {
+   "t": "Moinho, sorvete de flor e tradições holandesas: conheça cidade brasileira na lista da ONU de melhores vilas turísticas do mundo",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/11/moinho-sorvete-de-flor-e-tradicoes-holandesas-conheca-cidade-brasileira-na-lista-da-onu-de-melhores-vilas-turisticas-do-mundo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:10:00-03:00"
+  },
+  {
+   "t": "Ajuste fiscal: Câmara aprova em 2º turno a PEC do corte de gastos",
+   "u": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:08:00-03:00"
+  },
+  {
+   "t": "Com apenas 20% dos homicídios esclarecidos, DHPP terá novo comando em SP",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/com-apenas-20percent-dos-homicidios-esclarecidos-dhpp-tera-novo-comando-em-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:07:00-03:00"
+  },
+  {
+   "t": "Brasil recebe 25 mil doses da vacina contra a mpox; veja quem pode se vacinar pelo SUS",
+   "u": "https://g1.globo.com/saude/noticia/2026/12/11/brasil-recebe-25-mil-doses-da-vacina-contra-a-mpox-veja-quem-pode-se-vacinar-pelo-sus.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:06:00-03:00"
+  },
+  {
+   "t": "Acidente entre caminhão e van deixa sete feridos em Bangu, na Zona Oeste do Rio",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/acidente-entre-caminhao-e-van-deixa-feridos-em-bangu-na-zona-oeste-do-rio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:05:00-03:00"
+  },
   {
    "t": "“A Praça é Nossa” chega ao fim após decisão de Carlos Alberto de Nóbrega",
    "u": "https://www.cnnbrasil.com.br/pop/tv/a-praca-e-nossa-chega-ao-fim-apos-decisao-de-carlos-alberto-de-nobrega/",
@@ -878,84 +956,6 @@
    "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/11/adolescente-de-15-anos-e-morta-com-um-tiro-dentro-de-casa-em-sao-romao.ghtml",
    "f": "g1",
    "dt": "2026-12-11T13:47:00-03:00"
-  },
-  {
-   "t": "Prefeitura de SP desliga enfeites de Natal no Centro após MP apontar risco de choques elétricos",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/prefeitura-de-sp-desliga-enfeites-de-natal-no-centro-apos-mp-apontar-risco-de-choques-eletricos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T13:46:00-03:00"
-  },
-  {
-   "t": "Crise hídrica em Estância: prefeitura cancela eventos públicos",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/11/crise-hidrica-em-estancia-prefeitura-cancela-eventos-publicos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T13:45:00-03:00"
-  },
-  {
-   "t": "Motociclista fica ferido após derrapar em trecho de obra inacabada e sem sinalização em Ribeirão Preto, SP",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/11/motociclista-fica-ferido-apos-derrapar-em-trecho-de-obra-inacabada-e-sem-sinalizacao-em-ribeirao-preto-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T13:42:00-03:00"
-  },
-  {
-   "t": "Professora suspeita de dar clonazepam a bebê de creche do Paraná cometeu tentativa de homicídio, conclui polícia",
-   "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/11/investigacao-professora-medicamento-creche-parana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T13:41:00-03:00"
-  },
-  {
-   "t": "Ufac prevê concurso em 2027 após autorização para cargos efetivos; VEJA detalhes",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/11/ufac-preve-concurso-em-2027-apos-autorizacao-para-cargos-efetivos-veja-detalhes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T13:39:00-03:00"
-  },
-  {
-   "t": "Suspeito de matar homem enquanto deixava filhas na escola é preso em Pouso Alegre, MG",
-   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/11/suspeito-de-matar-homem-enquanto-deixava-filhas-na-escola-e-preso-em-pouso-alegre-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T13:36:00-03:00"
-  },
-  {
-   "t": "“Quilos Mortais”: Paul, que chegou a pesar 343 kg, teve morte trágica",
-   "u": "https://www.cnnbrasil.com.br/pop/realities/quilos-mortais-paul-que-chegou-a-pesar-343-kg-teve-morte-tragica/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T13:29:00-03:00"
-  },
-  {
-   "t": "Maternidade do Satélite perde leitos e opera com mofo e macas quebradas em Teresina, diz CRM-PI",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/maternidade-fiscalizacao-crm.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T13:29:00-03:00"
-  },
-  {
-   "t": "Prefeitura de Capivari propõe isenção de IPTU e conta de água mínima após enchentes e anuncia plano para áreas de risco",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/11/prefeitura-de-capivari-propoe-isencao-de-iptu-e-conta-de-agua-minima-apos-enchentes-e-anuncia-plano-para-areas-de-risco.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T13:29:00-03:00"
-  },
-  {
-   "t": "Irã anuncia 2ª paralisação nacional por falta de gás e propagação de gripe",
-   "u": "https://www.cnnbrasil.com.br/internacional/ira-anuncia-2a-paralisacao-nacional-por-falta-de-gas-e-propagacao-de-gripe/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T13:27:00-03:00"
-  },
-  {
-   "t": "Escala 2x2 e 2x2x3: Ypê muda jornada em Amparo e prevê 197 dias de descanso por ano",
-   "u": "https://g1.globo.com/sp/campinas-regiao/concursos-e-emprego/noticia/2026/12/11/escala-2x2-e-2x2x3-ype-muda-jornada-em-amparo-e-preve-197-dias-de-descanso-por-ano.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T13:27:00-03:00"
-  },
-  {
-   "t": "Justiça concede liberdade a motorista embriagado que matou menino de 5 anos atropelado em Nova Odessa",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/11/justica-concede-liberdade-a-motorista-embriagado-que-matou-menino-de-5-anos-atropelado-em-nova-odessa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T13:26:00-03:00"
-  },
-  {
-   "t": "Servidor do STF investigado em esquema sobre venda de sentenças recebeu R$ 256 mil",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/11/servidor-do-stf-investigado-em-esquema-sobre-venda-de-sentencas-recebeu-r-256-mil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T13:25:00-03:00"
   }
  ]
 }
