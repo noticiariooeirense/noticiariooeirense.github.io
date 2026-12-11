@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T23:06:00-03:00",
+ "atualizado": "2026-12-10T23:07:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -802,6 +802,12 @@
    "dt": "2026-12-10T22:34:00-03:00"
   },
   {
+   "t": "Agora: Câmara começa a discutir PEC do ajuste fiscal aprovada pelo Senado",
+   "u": "https://www.cnnbrasil.com.br/politica/agora-camara-analise-propostas-fiscais/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T22:28:00-03:00"
+  },
+  {
    "t": "Helicóptero que caiu em Nova York se desintegrou após bater em aves; 6 pessoas morreram",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/10/helicoptero-que-caiu-em-nova-york-se-desintegrou-apos-bater-em-aves-6-pessoas-morreram.ghtml",
    "f": "g1",
@@ -950,12 +956,6 @@
    "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/10/homem-morre-apos-acidente-entre-carro-e-carreta-na-br-393-em-tres-rios.ghtml",
    "f": "g1",
    "dt": "2026-12-10T21:27:00-03:00"
-  },
-  {
-   "t": "Veja momento em que contêiner atinge carros em avenida de Manaus; VIDEO",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/10/veja-momento-em-que-conteiner-atinge-carros-em-avenida-de-manaus-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T21:26:00-03:00"
   }
  ]
 }
