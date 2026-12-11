@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T18:24:00-03:00",
+ "atualizado": "2026-12-11T18:29:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,36 @@
  ],
  "nacional": [
   {
+   "t": "Cuidador é preso por furtar R$ 2 milhões em joias dos patrões, diz polícia",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/11/cuidador-e-preso-por-furtar-milhoes-em-joias-dos-patroes-diz-policia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:21:00-03:00"
+  },
+  {
+   "t": "Vacinação contra Covid aumenta em Ribeirão Preto e supera número de doses aplicadas em 2025, diz Saúde",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/11/vacinacao-contra-covid-aumenta-em-ribeirao-preto-e-supera-numero-de-doses-aplicadas-em-2025-diz-saude.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:21:00-03:00"
+  },
+  {
+   "t": "Cinco sobreviventes de naufrágio que ficaram 36 horas à deriva estão com rabdomiólise, diz diretor-técnico de hospital",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/11/sobreviventes-barco-rabdomiolise-tramandai.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:20:00-03:00"
+  },
+  {
+   "t": "Complexo Hospitalar Samuel Libânio conquista acreditação da ONA",
+   "u": "https://g1.globo.com/mg/sul-de-minas/especial-publicitario/fuvs/noticia/2026/12/11/complexo-hospitalar-samuel-libanio-conquista-acreditacao-da-ona.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:19:00-03:00"
+  },
+  {
+   "t": "Siga o EPTV 2 Ribeirão e Franca",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:18:00-03:00"
+  },
+  {
    "t": "Aplicativo do Banco do Brasil apresenta instabilidade nesta sexta-feira",
    "u": "https://g1.globo.com/economia/noticia/2026/12/11/aplicativo-do-banco-do-brasil-apresenta-instabilidade-nesta-sexta-feira.ghtml",
    "f": "g1",
@@ -926,36 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/saude/postura-ideal-e-aquela-que-traz-conforto-diz-medico-a-kalil/",
    "f": "CNN Brasil",
    "dt": "2026-12-11T17:53:00-03:00"
-  },
-  {
-   "t": "VÍDEO: van com mercadorias pega fogo na BR-367 e gravação registra forte estrondo",
-   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/11/video-van-com-mercadorias-pega-fogo-na-br-367-e-gravacao-registra-forte-estrondo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T17:53:00-03:00"
-  },
-  {
-   "t": "Congresso promulga PEC do ajuste fiscal proposta pelo governo Lula",
-   "u": "https://www.cnnbrasil.com.br/politica/congresso-promulga-pec-do-ajuste-fiscal-proposta-pelo-governo-lula/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T17:52:00-03:00"
-  },
-  {
-   "t": "Governo amplia exceções às regras de concessão de folgas na escala 5×2",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-amplia-excecoes-as-regras-de-concessao-de-folgas-na-escala-5x2/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T17:52:00-03:00"
-  },
-  {
-   "t": "Rodovias do interior de SP são interditadas após tempestades; veja rotas alternativas",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/11/rodovias-do-interior-de-sp-sao-interditadas-apos-tempestades-veja-rotas-alternativas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T17:51:00-03:00"
-  },
-  {
-   "t": "Agenda cultural: fim de semana em Manaus tem espetáculo de luzes, balé inspirado em lendas amazônicas e programação natalina",
-   "u": "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/12/11/agenda-cultural-fim-de-semana-em-manaus-tem-espetaculo-de-luzes-bale-inspirado-em-lendas-amazonicas-e-programacao-natalina.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T17:49:00-03:00"
   }
  ]
 }
