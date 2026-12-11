@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T22:46:00-03:00",
+ "atualizado": "2026-12-10T22:56:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -790,6 +790,12 @@
    "dt": "2026-12-10T22:41:00-03:00"
   },
   {
+   "t": "Suspeito de abastecer facção criminosa no RJ, “Gordão” é preso em Cabo Frio",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/suspeito-de-abastecer-faccao-criminosa-no-rj-gordao-e-preso-em-cabo-frio/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T22:37:00-03:00"
+  },
+  {
    "t": "Fachin se reúne com Trabuco e diz que fiscal precisa respeitar equilibrio institucional",
    "u": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/10/fachin-se-reune-com-trabuco-e-diz-que-fiscal-precisa-respeitar-equilibrio-institucional.ghtml",
    "f": "g1",
@@ -950,12 +956,6 @@
    "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/10/veja-momento-em-que-conteiner-atinge-carros-em-avenida-de-manaus-video.ghtml",
    "f": "g1",
    "dt": "2026-12-10T21:26:00-03:00"
-  },
-  {
-   "t": "Criança relembra resgate em rio após ser levada pela correnteza e se segurar em árvore: 'Estava ficando sem força'",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/crianca-relembra-resgate-rio-levada-correnteza-segurar-arvore.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T21:23:00-03:00"
   }
  ]
 }
