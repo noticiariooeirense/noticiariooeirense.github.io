@@ -1,6 +1,21 @@
 {
- "atualizado": "2026-12-11T05:11:00-03:00",
+ "atualizado": "2026-12-11T05:22:00-03:00",
  "noticias": [
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-11",
+   "h": "05h00",
+   "t": "Intercolegial revela novos prodígios no xadrez, no atletismo e no skate",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "O GLOBO",
+   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbHhYVUZIM3NSaVV6b2JJZ1pBa2NiMHM5cGdiaG1VNVRyOXYzVWYza1ZBVGlqbHYxbGVXbmRLY25FamJna2p5T0RoTlFad1pBZHZXYUdZSkdCNGFORnVVanhUc0FtSlp0VllHY2tmXzc1US12NDJJUHZDajRqUVVNUjdZMHB1ZGRuamZ4em1qZnNZc25UV3RyU2g2MGFUc2h3Z1NXX2NkUXdIR1FNcVBXdy1STEFENWlwSGxVYkFPeU9ubjJNYkdhMXk5MVlmQUFjM2lncl92V3k5OW8?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 75,
+   "p": "n/75-intercolegial-revela-novos-prodigios-no-xadrez-no-atletismo-e-no-skate.html",
+   "pi": "n/75.jpg"
+  },
   {
    "c": "Educação",
    "lo": 1,
@@ -59,21 +74,6 @@
    "id": 70,
    "p": "n/70-estudante-de-jardinopolis-conquista-o-segundo-lugar-no-xadrez.html",
    "pi": "n/70.jpg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-10",
-   "h": "10h59",
-   "t": "Cinco jovens estrelas do xadrez que podem destronar Magnus Carlsen",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "DAZN",
-   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONDBBNVZRX1Nmeld4ellqc1FtNFlILUJLdXMwaVlGVng4SXNZWlZIelJDZGlvRUNLX0p5eVNDNXk3YUg4cW5raFF4SENELVhJU09Ia19UQnE2TGMwLVJ6WDJVZnN3Q2pKQldpQVNseGZ0WnItOWVfWHJBNk90ak81ajJZeVZqUXV3b2JRZl9oWkNvX0QwTnVTS2tPZExXOFpueHFjREVYX3NaeTJVQkpTYW81MXVJWGN0MDdhZzg0YkV1a214LXlKQw?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 71,
-   "p": "n/71-cinco-jovens-estrelas-do-xadrez-que-podem-destronar-magnus-carlsen.html",
-   "pi": "n/71.jpg"
   },
   {
    "c": "Cidade",
@@ -716,8 +716,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612102114",
- "voz_t": "f952cab314",
+ "voz": "202612110522",
+ "voz_t": "b5d0a20dbe",
  "urgente": [
   {
    "t": "Pai de vítima de acidente com 6 mortes na Bahia apontou tensão antes da tragédia por motorista ser habilitado há pouco tempo",
@@ -892,69 +892,69 @@
    "dt": "2026-12-11T04:10:00-03:00"
   },
   {
-   "t": "Matuê, Filipe Ret e Veigh: Rap in Cena reúne mais de 50 atrações em Porto Alegre neste fim de semana; confira",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/11/rap-in-cena-atracoes-porto-alegre-fim-de-semana-confira-programacao.ghtml",
+   "t": "Chuva e raios: saiba como proteger os eletrônicos sem precisar tirar da tomada",
+   "u": "https://g1.globo.com/guia/guia-de-compras/casa/chuva-e-raios-saiba-como-proteger-os-eletronicos-sem-precisar-tirar-da-tomada.ghtml",
    "f": "g1",
    "dt": "2026-12-11T04:00:00-03:00"
   },
   {
-   "t": "Sesc inaugura unidade com piscina no topo, teatro e arquitetura triangular no terreno do antigo Treme-Treme, no Centro de SP",
-   "u": "https://g1.globo.com/guia/guia-sp/noticia/2026/12/11/sesc-inaugura-unidade-com-piscina-no-topo-teatro-e-arquitetura-triangular-no-terreno-do-antigo-treme-treme-no-centro-de-sp.ghtml",
+   "t": "'Um limoncello envenenado matou minha filha. Dois anos depois, sigo lutando por justiça'",
+   "u": "https://g1.globo.com/saude/noticia/2026/12/11/um-limoncello-envenenado-matou-minha-filha-dois-anos-depois-sigo-lutando-por-justica.ghtml",
    "f": "g1",
    "dt": "2026-12-11T04:00:00-03:00"
   },
   {
-   "t": "Kit de emergência: para que serve, onde guardar e por que não é tudo",
-   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/11/kit-de-emergencia-para-que-serve-onde-guardar-e-por-que-nao-e-tudo.ghtml",
+   "t": "Homem tem crise de ciúmes ao encontrar a ex deitada na cama com mulher e ameaça as duas com faca em MG",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/11/homem-tem-crise-de-ciumes-ao-encontrar-a-ex-deitada-na-cama-com-mulher-e-ameaca-as-duas-com-faca-em-mg.ghtml",
    "f": "g1",
    "dt": "2026-12-11T04:00:00-03:00"
   },
   {
-   "t": "Fortaleza concentra quase 40% dos aprovados no ITA 2027; entenda por que o Ceará se destaca",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/11/fortaleza-concentra-quase-40percent-dos-aprovados-no-ita-2027-entenda-por-que-o-ceara-se-destaca.ghtml",
+   "t": "31 toneladas de trilhos furtados: Polícia Civil investiga 'cadeia criminosa' que levou material da Ferrovia Transnordestina, no Ceará, ao Rio Grande do Sul",
+   "u": "https://g1.globo.com/ce/ceara/cariri/noticia/2026/12/11/31-toneladas-de-trilhos-furtados-policia-civil-investiga-cadeia-criminosa-que-levou-material-da-ferrovia-transnordestina-no-ceara-ao-rio-grande-do-sul.ghtml",
    "f": "g1",
    "dt": "2026-12-11T04:00:00-03:00"
   },
   {
-   "t": "Descoberta na Etiópia revela que ancestrais humanos comiam elefantes há 2,6 milhões de anos",
-   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/11/descoberta-na-etiopia-revela-que-ancestrais-humanos-comiam-elefantes-ha-26-milhoes-de-anos.ghtml",
+   "t": "Pai viraliza com vídeo de surpresa para a filha no último dia de aula dela: 'Nem foi tão vergonhoso assim'",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/11/pai-viraliza-com-video-de-surpresa-para-a-filha-no-ultimo-dia-de-aula-dela-nem-foi-tao-vergonhoso-assim.ghtml",
    "f": "g1",
    "dt": "2026-12-11T04:00:00-03:00"
   },
   {
-   "t": "Uma em cada cinco ações policiais resultou em morte na Bahia; índice é o maior entre nove estados, diz estudo",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/11/estudo-acoes-policiais-na-bahia.ghtml",
+   "t": "Emprego: confira as 90 vagas em Petrolina e Salgueiro",
+   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/11/emprego-confira-as-90-vagas-em-petrolina-e-salgueiro.ghtml",
    "f": "g1",
    "dt": "2026-12-11T04:00:00-03:00"
   },
   {
-   "t": "Veja lista dos melhores e piores cursos de direito em MG, segundo o Enade",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/11/veja-lista-dos-melhores-e-piores-cursos-de-direito-em-mg-segundo-o-enade.ghtml",
+   "t": "Após ciclone, Paraná continua sob alerta de tempestades com ventos de até 100 km/h em 275 cidades; veja lista e a previsão do tempo",
+   "u": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/11/apos-ciclone-parana-continua-sob-alerta-de-tempestades.ghtml",
    "f": "g1",
    "dt": "2026-12-11T04:00:00-03:00"
   },
   {
-   "t": "Matemáticos em choque: IA vai levá-los à extinção?",
-   "u": "https://g1.globo.com/educacao/noticia/2026/12/11/matematicos-em-choque-ia-vai-leva-los-a-extincao.ghtml",
-   "f": "g1",
+   "t": "Conheça Larissa Machado, ginasta que se aposentou aos 17 para ser delegada",
+   "u": "https://www.cnnbrasil.com.br/esportes/outros-esportes/conheca-larissa-machado-ginasta-que-se-aposentou-aos-17-para-ser-delegada/",
+   "f": "CNN Brasil",
    "dt": "2026-12-11T04:00:00-03:00"
   },
   {
-   "t": "CNH para dirigir aos 16 anos? Entenda como seria a permissão e o que falta para virar lei",
-   "u": "https://g1.globo.com/carros/noticia/2026/12/11/cnh-para-dirigir-aos-16-anos-entenda-como-seria-a-permissao-e-o-que-falta-para-virar-lei.ghtml",
-   "f": "g1",
+   "t": "STF começa a julgar proposta para barrar “pautas-bomba” nesta sexta (11)",
+   "u": "https://www.cnnbrasil.com.br/politica/stf-comeca-a-julgar-proposta-para-barrar-pautas-bomba-nesta-sexta-11/",
+   "f": "CNN Brasil",
    "dt": "2026-12-11T04:00:00-03:00"
   },
   {
-   "t": "Fraudes no DNIT: entenda esquema em contratos e licitações que virou alvo de operação da PF",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/11/fraudes-no-dnit-entenda-esquema-em-contratos-e-licitacoes-que-virou-alvo-de-operacao-da-pf.ghtml",
-   "f": "g1",
+   "t": "O que as imagens falsas de Mbappé e Haaland expuseram no futebol em 2026",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/o-que-as-imagens-falsas-de-mbappe-e-haaland-expuseram-no-futebol-em-2026/",
+   "f": "CNN Brasil",
    "dt": "2026-12-11T04:00:00-03:00"
   },
   {
-   "t": "Como o Justice fez a trilha de 'GTA 6' sem nunca ter jogado 'GTA'",
-   "u": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/11/como-o-justice-fez-a-trilha-de-gta-6-sem-nunca-ter-jogado-gta.ghtml",
-   "f": "g1",
+   "t": "Omterra (ex-Siemens Energy) fecha acordo de R$ 2,5bi em turbinas para Arxen",
+   "u": "https://www.cnnbrasil.com.br/infra/omterra-ex-siemens-energy-fecha-acordo-de-r-25bi-em-turbinas-para-arxen/",
+   "f": "CNN Brasil",
    "dt": "2026-12-11T04:00:00-03:00"
   }
  ]
