@@ -1,6 +1,21 @@
 {
- "atualizado": "2026-12-11T13:33:00-03:00",
+ "atualizado": "2026-12-11T13:43:00-03:00",
  "noticias": [
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-11",
+   "h": "13h20",
+   "t": "Xadrez: torneio Xeque nas Águas será realizado em Corumbá no dia 12 de dezembro",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "Município de Corumbá",
+   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQndXbXp3RVVqS0lMVmJDOW00Q21JZjR4SVN6NE01dEtTNFZwbnJMbmtscnRYdnQ1VmtRSk1wMjZ0MjlDdmRYWEJfaDRXRTlmQ0FRbUd2bWlGZnY1N2RDd24zRjZIN0tHaEVPNlZEQnQ3alBNS0xUN3lYWVpxSzJ6MHF5T2ZxbUFKa2VBTm51SDc4YVFjZ2Q5MEpRMV9mQk41UURQZXZvY2dYZkFBYTdibUQyOA?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 90,
+   "p": "n/90-xadrez-torneio-xeque-nas-aguas-sera-realizado-em-corumba-no-dia-12-de.html",
+   "pi": "n/90.jpg"
+  },
   {
    "c": "Esporte",
    "lo": 0,
@@ -157,21 +172,6 @@
    "id": 76,
    "p": "n/76-aeronave-cai-perto-da-rodovia-transcerrados-em-urucui-e-e-encontrada-s.html",
    "pi": "n/76.jpg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-11",
-   "h": "05h00",
-   "t": "Intercolegial revela novos prodígios no xadrez, no atletismo e no skate",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "O GLOBO",
-   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbHhYVUZIM3NSaVV6b2JJZ1pBa2NiMHM5cGdiaG1VNVRyOXYzVWYza1ZBVGlqbHYxbGVXbmRLY25FamJna2p5T0RoTlFad1pBZHZXYUdZSkdCNGFORnVVanhUc0FtSlp0VllHY2tmXzc1US12NDJJUHZDajRqUVVNUjdZMHB1ZGRuamZ4em1qZnNZc25UV3RyU2g2MGFUc2h3Z1NXX2NkUXdIR1FNcVBXdy1STEFENWlwSGxVYkFPeU9ubjJNYkdhMXk5MVlmQUFjM2lncl92V3k5OW8?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 75,
-   "p": "n/75-intercolegial-revela-novos-prodigios-no-xadrez-no-atletismo-e-no-skate.html",
-   "pi": "n/75.jpg"
   },
   {
    "c": "Educação",
@@ -716,8 +716,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612111323",
- "voz_t": "1dfcda5c09",
+ "voz": "202612111343",
+ "voz_t": "b2e966fd52",
  "urgente": [
   {
    "t": "Perfuração de poços e bombas flutuantes estão entre as medidas para evitar rodízio de água na Grande Aracaju",
@@ -778,6 +778,18 @@
  ],
  "nacional": [
   {
+   "t": "Ufac prevê concurso em 2027 após autorização para cargos efetivos; VEJA detalhes",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/11/ufac-preve-concurso-em-2027-apos-autorizacao-para-cargos-efetivos-veja-detalhes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T13:39:00-03:00"
+  },
+  {
+   "t": "Suspeito de matar homem enquanto deixava filhas na escola é preso em Pouso Alegre, MG",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/11/suspeito-de-matar-homem-enquanto-deixava-filhas-na-escola-e-preso-em-pouso-alegre-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T13:36:00-03:00"
+  },
+  {
    "t": "Maternidade do Satélite perde leitos e opera com mofo e macas quebradas em Teresina, diz CRM-PI",
    "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/maternidade-fiscalizacao-crm.ghtml",
    "f": "g1",
@@ -812,6 +824,12 @@
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/11/agendao-tem-cidade-do-natal-feiras-especiais-teatro-e-shows-em-campo-grande-veja-programacao.ghtml",
    "f": "g1",
    "dt": "2026-12-11T13:24:00-03:00"
+  },
+  {
+   "t": "Ajuste fiscal: Câmara aprova em 2º turno a PEC do corte de gastos; ASSISTA",
+   "u": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T13:20:00-03:00"
   },
   {
    "t": "Análise: escândalo de Jensen Huang dificulta equilíbrio entre EUA e China",
@@ -938,24 +956,6 @@
    "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/11/homem-e-morto-a-tiros-em-estrada-de-terra-no-interior-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-11T13:01:00-03:00"
-  },
-  {
-   "t": "Sebrae apresenta resultados e conquistas do empreendedorismo na Ibiapaba em 2026",
-   "u": "https://g1.globo.com/ce/ceara/especial-publicitario/especial-publicitario-sebrae-ceara/inovacao-e-negocios/noticia/2026/12/11/sebrae-apresenta-resultados-e-conquistas-do-empreendedorismo-na-ibiapaba-em-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T13:01:00-03:00"
-  },
-  {
-   "t": "Quais documentos guardar depois de comprar um apartamento na planta",
-   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/quais-documentos-guardar-depois-de-comprar-um-apartamento-na-planta/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T13:00:00-03:00"
-  },
-  {
-   "t": "Corpo de idoso encontrado morto em casa da filha vai ficar por tempo indeterminado com o IML, na PB",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/11/corpo-de-idoso-encontrado-morto-em-casa-da-filha-vai-ficar-por-tempo-indeterminado-com-o-iml-em-joao-pessoa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T13:00:00-03:00"
   }
  ]
 }
