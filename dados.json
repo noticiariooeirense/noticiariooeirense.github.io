@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T07:59:00-03:00",
+ "atualizado": "2026-12-11T08:10:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -596,28 +596,28 @@
     27,
     37,
     "Garoa",
-    41
+    51
    ],
    [
     "2026-12-12",
     26,
     38,
     "Garoa",
-    55
+    42
    ],
    [
     "2026-12-13",
     26,
     38,
     "Sol e pancadas de chuva",
-    47
+    53
    ],
    [
     "2026-12-14",
     26,
     38,
     "Garoa",
-    31
+    25
    ],
    [
     "2026-12-15",
@@ -778,6 +778,24 @@
  ],
  "nacional": [
   {
+   "t": "Apostas da região acertam 5 das 6 dezenas da Mega-Sena e ganham, juntas, R$ 46,7 mil; veja os números sorteados",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/11/apostas-da-regiao-acertam-5-das-6-dezenas-da-mega-sena-e-ganham-juntas-r-467-mil-veja-os-numeros-sorteados.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T08:00:00-03:00"
+  },
+  {
+   "t": "Ufopa abre concurso para professores no oeste do Pará; inscrições vão até 10 de janeiro",
+   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/11/ufopa-abre-concurso-para-professores-no-oeste-do-para-inscricoes-vao-ate-10-de-janeiro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T08:00:00-03:00"
+  },
+  {
+   "t": "Prefeitura do Rio anuncia operação de reforço da segurança nas praias para o verão",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/prefeitura-do-rio-anuncia-operacao-de-reforco-da-seguranca-nas-praias-para-o-verao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T07:58:00-03:00"
+  },
+  {
    "t": "TV Integração de Divinópolis ao vivo: assista aos telejornais",
    "u": "https://g1.globo.com/mg/centro-oeste/ao-vivo/tv-integracao-de-divinopolis-ao-vivo-assista-aos-telejornais.ghtml",
    "f": "g1",
@@ -868,6 +886,12 @@
    "dt": "2026-12-11T07:29:00-03:00"
   },
   {
+   "t": "“A gente luta para que não precise mais lutar”, diz jovem ativista",
+   "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/gente-luta-para-que-nao-precise-mais-lutar-diz-jovem-ativista",
+   "f": "Agência Brasil",
+   "dt": "2026-12-11T07:28:00-03:00"
+  },
+  {
    "t": "Homem é preso suspeito de agredir companheira e dar soco na filha em Piraí",
    "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/11/homem-e-preso-suspeito-de-agredir-companheira-e-dar-soco-na-filha-em-pirai.ghtml",
    "f": "g1",
@@ -932,30 +956,6 @@
    "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/11/video-tutor-reencontra-cao-desaparecido-ao-ver-anuncio-de-feira-de-adocao.ghtml",
    "f": "g1",
    "dt": "2026-12-11T07:18:00-03:00"
-  },
-  {
-   "t": "Morte de goleiro em acidente: caminhão em que ele estava bateu na traseira de veículo parado, diz polícia",
-   "u": "https://g1.globo.com/go/goias/transito/noticia/2026/12/11/morte-de-goleiro-em-acidente-caminhao-em-que-ele-estava-bateu-na-traseira-de-caminhao-parado-diz-policia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T07:17:00-03:00"
-  },
-  {
-   "t": "Operação investiga jovem suspeito de armazenar vídeos de abuso sexual infantil em João Pessoa",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/11/operacao-investiga-jovem-suspeito-de-armazenar-videos-de-abuso-sexual-infantil-em-joao-pessoa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T07:16:00-03:00"
-  },
-  {
-   "t": "Governo do TO divulga calendário de matrículas da rede estadual para 2027; veja datas",
-   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/11/governo-do-to-divulga-calendario-de-matriculas-da-rede-estadual-para-2027-veja-datas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T07:14:00-03:00"
-  },
-  {
-   "t": "Papa Leão XIV pede que líderes católicos cooperem com autoridades em casos de abuso sexual",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/papa-leao-xiv-pede-que-lideres-da-igreja-catolica-cooperem-com-as-autoridades-civis-em-casos-de-abuso-sexual.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T07:13:00-03:00"
   }
  ]
 }
