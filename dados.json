@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T06:46:00-03:00",
+ "atualizado": "2026-12-11T06:56:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,36 @@
  ],
  "nacional": [
   {
+   "t": "Netanyahu convoca protesto contra governo Eisenkot após perder cargo de premiê de Israel",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/netanyahu-convoca-protesto-contra-governo-eisenkot-apos-perder-cargo-de-premie-de-israel.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T06:51:00-03:00"
+  },
+  {
+   "t": "Funcionários do transporte público fazem paralisação em estações de BH e região metropolitana nesta sexta-feira",
+   "u": "https://g1.globo.com/mg/minas-gerais/bom-dia-minas/noticia/2026/12/11/funcionarios-do-transporte-publico-fazem-paralisacao-em-estacoes-de-bh-e-regiao-metropolitana-nesta-sexta-feira.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T06:46:00-03:00"
+  },
+  {
+   "t": "Obras na Avenida Francisco Ribeiro Nogueira incluem dois retornos e novo semáforo em Mogi das Cruzes",
+   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/11/obras-na-avenida-francisco-ribeiro-nogueira-incluem-dois-retornos-e-novo-semaforo-em-mogi-das-cruzes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T06:45:00-03:00"
+  },
+  {
+   "t": "Rio tem previsão de fim de semana de calor, tempo abafado e pancadas de chuva, diz Climatempo",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/rio-tem-previsao-de-fim-de-semana-de-calor-tempo-abafado-e-pancadas-de-chuva-diz-climatempo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T06:44:00-03:00"
+  },
+  {
+   "t": "Caminhão-caçamba tomba na Avenida Francisco Morato, na Zona Sul de SP",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/caminhao-cacamba-tomba-na-avenida-francisco-morato-na-zona-sul-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T06:43:00-03:00"
+  },
+  {
    "t": "Avião cai em rodovia no interior do PI; nenhum ocupante é encontrado no local",
    "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/aviao-cai-pi.ghtml",
    "f": "g1",
@@ -926,36 +956,6 @@
    "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
    "f": "g1",
    "dt": "2026-12-11T05:50:00-03:00"
-  },
-  {
-   "t": "Dia do Engenheiro: até as férias merecem um bom planejamento",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/atibaia-e-regiao-convention-e-visitors-bureau/turismo-atibaia-e-regiao/noticia/2026/12/11/dia-do-engenheiro-ate-as-ferias-merecem-um-bom-planejamento.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T05:30:00-03:00"
-  },
-  {
-   "t": "Estudantes criam bicicletas que transformam pedaladas em energia elétrica no litoral de SP",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/11/estudantes-criam-bicicletas-que-transformam-pedaladas-em-energia-eletrica-no-litoral-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T05:25:00-03:00"
-  },
-  {
-   "t": "Menino chora e viraliza após ganhar camisa autografada por Neymar e outros jogadores do Santos; VÍDEO",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/11/menino-chora-e-viraliza-apos-ganhar-camisa-autografada-por-neymar-e-outros-jogadores-do-santos-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T05:24:00-03:00"
-  },
-  {
-   "t": "Vídeo mostra torcedores do Botafogo comemorando após briga que terminou com morte de santista na Imigrantes",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/11/video-mostra-torcedores-do-botafogo-comemorando-apos-briga-que-terminou-com-morte-de-santista-na-imigrantes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T05:23:00-03:00"
-  },
-  {
-   "t": "Bombardeio militar na Colômbia mata 20 membros de facção, diz presidente",
-   "u": "https://www.cnnbrasil.com.br/internacional/bombardeio-militar-na-colombia-mata-membros-de-faccao-diz-presidente/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T05:06:00-03:00"
   }
  ]
 }
