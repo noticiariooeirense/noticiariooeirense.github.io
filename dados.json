@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T00:59:00-03:00",
+ "atualizado": "2026-12-11T01:09:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -778,6 +778,36 @@
  ],
  "nacional": [
   {
+   "t": "Previsão do tempo hoje para Palmas (TO): sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "u": "https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/11/previsao-do-tempo-hoje-para-palmas-to-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T01:03:00-03:00"
+  },
+  {
+   "t": "Previsão do tempo hoje para Boa Vista (RR): sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "u": "https://g1.globo.com/rr/roraima/previsao-do-tempo/noticia/2026/12/11/previsao-do-tempo-hoje-para-boa-vista-rr-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T01:02:00-03:00"
+  },
+  {
+   "t": "Aprovada na Câmara, taxa para turista no Rio pode parar na Justiça após críticas de vereadores e entidades",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/taxa-para-turista-no-rio-pode-parar-na-justica.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T01:00:00-03:00"
+  },
+  {
+   "t": "MP denuncia médica por morte de criança de 9 anos após atendimento hospitalar",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/11/mp-denuncia-medica-morte-crianca-atendimento-hospitalar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T01:00:00-03:00"
+  },
+  {
+   "t": "Saúde mental x psicopatia: defesa e MP divergem sobre carta em que mulher diz que pode ter matado nora após surto",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/11/saude-mental-x-psicopatia-defesa-e-mp-divergem-sobre-carta-em-que-mulher-diz-que-pode-ter-matado-nora-apos-surto.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T01:00:00-03:00"
+  },
+  {
    "t": "Mercado ilícito movimenta bilhões para o crime, diz Vismona ao CNN Talks",
    "u": "https://www.cnnbrasil.com.br/nacional/mercado-ilicito-movimenta-bilhoes-para-o-crime-diz-vismona-ao-cnn-talks/",
    "f": "CNN Brasil",
@@ -926,36 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/nacional/brasil/combate-as-faccoes-deve-atingir-o-topo-e-as-financas-do-crime-diz-sarrubbo/",
    "f": "CNN Brasil",
    "dt": "2026-12-10T23:54:00-03:00"
-  },
-  {
-   "t": "Tecnologia ajuda a reduzir impunidade, diz secretário do CE ao CNN Talks",
-   "u": "https://www.cnnbrasil.com.br/nacional/nordeste/ce/tecnologia-ajuda-a-reduzir-impunidade-diz-secretario-do-ce-ao-cnn-talks/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T23:41:00-03:00"
-  },
-  {
-   "t": "CNN Talks: autoridades defendem uso de tecnologia contra o crime organizado",
-   "u": "https://www.cnnbrasil.com.br/nacional/cnn-talks-autoridades-defendem-uso-de-tecnologia-contra-o-crime-organizado/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T23:37:00-03:00"
-  },
-  {
-   "t": "Como o Brasil ficou tão dependente do potássio importado e o que Autazes pode mudar",
-   "u": "https://g1.globo.com/am/amazonas/amazonia-negocios/noticia/2026/12/10/como-o-brasil-ficou-tao-dependente-do-potassio-importado-e-o-que-autazes-pode-mudar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T23:34:00-03:00"
-  },
-  {
-   "t": "Segurança pública vai além das polícias, diz Melina Risso ao CNN Talks",
-   "u": "https://www.cnnbrasil.com.br/nacional/brasil/seguranca-publica-vai-alem-das-policias-diz-melina-risso-ao-cnn-talks/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T23:31:00-03:00"
-  },
-  {
-   "t": "Ajuste fiscal: Câmara dos Deputados aprova texto-base da PEC do corte de gastos em primeiro turno",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/10/ajuste-fiscal-camara-dos-deputados-aprova-pec-do-corte-de-gastos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T23:28:00-03:00"
   }
  ]
 }
