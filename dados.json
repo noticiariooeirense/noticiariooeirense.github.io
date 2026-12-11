@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T18:29:00-03:00",
+ "atualizado": "2026-12-11T18:34:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,60 @@
  ],
  "nacional": [
   {
+   "t": "Bicho-preguiça é resgatado após circular entre carros em via de João Pessoa; VÍDEO",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/11/bicho-preguica-e-resgatado-apos-circular-entre-carros-em-via-de-joao-pessoa-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:30:00-03:00"
+  },
+  {
+   "t": "Operação cumpre 11 mandados de prisão contra investigados por homicídios, tráfico de drogas e roubos na Bahia",
+   "u": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/11/operacao-prende-suspeitos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:30:00-03:00"
+  },
+  {
+   "t": "Nove policiais civis são denunciados por esquema de venda ilegal de veículos apreendidos em delegacias do Paraná",
+   "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/11/nove-policiais-civis-sao-denunciados-por-esquema-venda-ilegal-de-veiculos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:29:00-03:00"
+  },
+  {
+   "t": "Quadrilha disfarçada de técnicos de telefonia troca tiros com a PM durante furto de cabos em Jundiaí",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/11/quadrilha-disfarcada-de-tecnicos-de-telefonia-troca-tiros-com-a-pm-durante-furto-de-cabos-em-jundiai.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:28:00-03:00"
+  },
+  {
+   "t": "Polícia Civil desarticula quadrilha suspeita de aplicar o golpe do falso advogado; entenda como eles agiam",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/11/policia-civil-desarticula-quadrilha-suspeita-de-aplicar-o-golpe-do-falso-advogado-entenda-como-eles-agiam.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:27:00-03:00"
+  },
+  {
+   "t": "VÍDEO: cliente é assalto em estacionamento de churrascaria em Belém",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/11/video-cliente-e-assalto-em-estacionamento-de-churrascaria-em-belem.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:27:00-03:00"
+  },
+  {
+   "t": "Ponto de leitura vira biblioteca comunitária com mais de 3.000 obras de temática afrodescendente no interior de SP; veja como funciona",
+   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/11/ponto-de-leitura-vira-biblioteca-comunitaria-com-mais-de-3000-obras-de-tematica-afrodescendente-no-interior-de-sp-entenda-o-servico.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:26:00-03:00"
+  },
+  {
+   "t": "PRF apreende 192 cigarros eletrônicos e 79 celulares sem nota fiscal em Salgueiro",
+   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/11/prf-apreende-192-cigarros-eletronicos-e-79-celulares-sem-nota-fiscal-em-salgueiro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:22:00-03:00"
+  },
+  {
+   "t": "Roubos caem na antiga Cracolândia, mas usuários se espalham por São Paulo",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/roubos-caem-na-antiga-cracolandia-mas-usuarios-se-espalham-por-sao-paulo/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T18:21:00-03:00"
+  },
+  {
    "t": "Cuidador é preso por furtar R$ 2 milhões em joias dos patrões, diz polícia",
    "u": "https://g1.globo.com/go/goias/noticia/2026/12/11/cuidador-e-preso-por-furtar-milhoes-em-joias-dos-patroes-diz-policia.ghtml",
    "f": "g1",
@@ -856,6 +910,12 @@
    "dt": "2026-12-11T18:13:00-03:00"
   },
   {
+   "t": "Após Putin, Zelensky também apoia proposta de trégua de fim de ano de Trump",
+   "u": "https://www.cnnbrasil.com.br/internacional/zelensky-diz-apoiar-proposta-de-trump-para-tregua-de-fim-de-ano-com-russia/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T18:11:00-03:00"
+  },
+  {
    "t": "PM lança operação com 1,5 mil policiais por dia para combater conflitos entre grupos criminosos em BH",
    "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/11/pm-lanca-operacao-com-15-mil-policiais-por-dia-para-combater-conflitos-entre-grupos-criminosos-em-bh.ghtml",
    "f": "g1",
@@ -896,66 +956,6 @@
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/11/carro-deixa-cair-27-kg-de-maconha-em-rua-de-cuiaba-e-motorista-foge-do-local.ghtml",
    "f": "g1",
    "dt": "2026-12-11T18:01:00-03:00"
-  },
-  {
-   "t": "Peixes são encontrados mortos em rio no Acre e caso é investigado; VÍDEO",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/11/peixes-sao-encontrados-mortos-em-rio-no-acre-e-caso-e-investigado-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T18:01:00-03:00"
-  },
-  {
-   "t": "FATO OU FAKE: o que sabemos sobre os alertas de golpes envolvendo figurinhas com áudio no WhatsApp",
-   "u": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/11/fato-ou-fake-o-que-sabemos-sobre-os-alertas-de-golpes-envolvendo-figurinhas-com-audio-no-whatsapp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T17:59:00-03:00"
-  },
-  {
-   "t": "Desidratada em relação ao texto original, PEC do ajuste fiscal é promulgada pelo Congresso",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/11/desidratada-em-relacao-ao-texto-original-pec-do-ajuste-fiscal-e-promulgada-pelo-congresso.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T17:58:00-03:00"
-  },
-  {
-   "t": "Alfândega de Santos retém mais de 300 t de produtos falsos; apreensões de importados devem bater recorde",
-   "u": "https://g1.globo.com/sp/santos-regiao/porto-mar/noticia/2026/12/11/alfandega-de-santos-retem-mais-de-300-toneladas-de-produtos-falsos-apreensoes-de-importados-devem-bater-recorde.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T17:58:00-03:00"
-  },
-  {
-   "t": "Ometto fica fora do conselho da Raízen depois de 15 anos",
-   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/ometto-fica-fora-do-conselho-da-raizen-depois-de-15-anos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T17:56:00-03:00"
-  },
-  {
-   "t": "Pelo segundo ano seguido, Prefeitura de Uberlândia pode parcelar dívida com Ipremu em até 60 vezes sem valor definido",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/11/pelo-segundo-ano-seguido-prefeitura-de-uberlandia-pode-parcelar-divida-com-ipremu-em-ate-60-vezes-sem-valor-definido.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T17:56:00-03:00"
-  },
-  {
-   "t": "EPTV 2 Campinas ao vivo",
-   "u": "https://g1.globo.com/sp/campinas-regiao/ao-vivo/veja-o-eptv-2-campinas-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T17:55:00-03:00"
-  },
-  {
-   "t": "Advogado acusado de agredir ex-noiva grávida no DF é indiciado pela Polícia Civil",
-   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/11/advogado-acusado-de-agredir-ex-noiva-gravida-no-df-e-indiciado-pela-policia-civil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T17:55:00-03:00"
-  },
-  {
-   "t": "Nunes prevê impacto da reforma tributária e do fim da escala 6x1 na tarifa de ônibus de 2027; anúncio será na 2ª quinzena",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/nunes-preve-impacto-da-reforma-tributaria-e-do-fim-da-escala-6x1-na-tarifa-de-onibus-de-2027-anuncio-sera-na-2a-quinzena.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T17:54:00-03:00"
-  },
-  {
-   "t": "Postura ideal é aquela que traz conforto, diz médico a Kalil",
-   "u": "https://www.cnnbrasil.com.br/saude/postura-ideal-e-aquela-que-traz-conforto-diz-medico-a-kalil/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T17:53:00-03:00"
   }
  ]
 }
