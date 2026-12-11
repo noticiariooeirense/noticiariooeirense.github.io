@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T14:25:00-03:00",
+ "atualizado": "2026-12-11T14:35:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,30 @@
  ],
  "nacional": [
   {
+   "t": "Salada de lagosta: irmã de Paris Hilton é criticada após reclamar que babá pediu iguaria, e restaurante aproveita a onda",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/salada-de-lagosta-irma-de-paris-hilton-e-criticada-apos-reclamar-que-baba-pediu-iguaria-e-restaurante-aproveita-a-onda.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:27:00-03:00"
+  },
+  {
+   "t": "Tarcísio pede desculpas à população por problemas no abastecimento de água na Baixada Santista: 'Coragem para enfrentar isso'",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/tarcisio-pede-desculpas-a-populacao-por-problemas-no-abastecimento-de-agua-na-baixada-santista-coragem-para-enfrentar-isso.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:26:00-03:00"
+  },
+  {
+   "t": "Fim da escala 6x1: portaria define regras para manter salários e compensar folgas",
+   "u": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/11/fim-da-escala-6x1-portaria-detalha-regras-para-manter-salario-e-compensar-folgas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:23:00-03:00"
+  },
+  {
+   "t": "Venezuelana se muda para o interior de SP e perde tudo em enchente: 'Para onde vamos?'",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/11/venezuelana-se-muda-para-o-interior-de-sp-e-perde-tudo-em-enchente-para-onde-vamos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:22:00-03:00"
+  },
+  {
    "t": "Suspeitos roubam moto em 28 segundos e são presos com revólver na Zona Norte de Manaus; VÍDEO",
    "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/11/suspeitos-roubam-moto-em-28-segundos-e-sao-presos-com-revolver-na-zona-norte-de-manaus-video.ghtml",
    "f": "g1",
@@ -932,30 +956,6 @@
    "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/11/homem-morre-apos-ser-atingido-por-raio-em-praia-de-sp-video.ghtml",
    "f": "g1",
    "dt": "2026-12-11T13:55:00-03:00"
-  },
-  {
-   "t": "Ciclone, ondas altas e temporais: como estavam as condições do tempo no momento do naufrágio de barco com 25 tripulantes no RS",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/11/condicoes-tempo-momento-naufragio-rs-temporal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T13:50:00-03:00"
-  },
-  {
-   "t": "Paraíba abre 370 vagas para castração gratuita de cães e gatos em quatro municípios; veja quais",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/11/paraiba-abre-370-vagas-para-castracao-gratuita-de-caes-e-gatos-em-quatro-municipios-veja-quais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T13:49:00-03:00"
-  },
-  {
-   "t": "Dino vê indícios contra Mendonça e envia para Fachin caso sobre investigação de instituto",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/11/dino-ve-indicios-contra-mendonca-e-envia-para-fachin-caso-sobre-investigacao-de-instituto.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T13:49:00-03:00"
-  },
-  {
-   "t": "Adolescente de 15 anos é morta com um tiro dentro de casa em São Romão",
-   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/11/adolescente-de-15-anos-e-morta-com-um-tiro-dentro-de-casa-em-sao-romao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T13:47:00-03:00"
   }
  ]
 }
