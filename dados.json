@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T14:55:00-03:00",
+ "atualizado": "2026-12-11T15:05:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,10 +778,100 @@
  ],
  "nacional": [
   {
+   "t": "Dr. Daniel anuncia advogada Tatyane Amaral como nova diretora do Detran-PA",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/11/dr-daniel-anuncia-advogada-tatyane-amaral-como-nova-diretora-do-detran-pa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T15:03:00-03:00"
+  },
+  {
+   "t": "Carlos Alberto de Nóbrega se aposenta e SBT anuncia que 'A Praça é Nossa' seguirá apenas com reprises",
+   "u": "https://g1.globo.com/pop-arte/tv-e-series/noticia/2026/12/11/carlos-alberto-de-nobrega-se-aposenta-e-sbt-anuncia-que-a-praca-e-nossa-seguira-apenas-com-reprises.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T15:02:00-03:00"
+  },
+  {
+   "t": "Mulher de 63 anos morre após cair da janela de apartamento no Centro de SP; filha relata luta corporal antes da queda",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/mulher-de-63-anos-morre-apos-cair-da-janela-de-apartamento-no-centro-de-sp-filha-relata-luta-corporal-antes-da-queda.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T15:02:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: Jornal Anhanguera 1ª Edição Regiões desta sexta-feira, 11 de dezembro de 2026",
+   "u": "https://g1.globo.com/go/goias/edicao/2026/12/11/videos-jornal-anhanguera-1-edicao-regioes-desta-sexta-feira-11-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T15:02:00-03:00"
+  },
+  {
+   "t": "Temporais e chuva intensa podem atingir o interior de SP durante o fim de semana, alerta Defesa Civil",
+   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/11/temporais-e-chuva-intensa-podem-atingir-o-interior-de-sp-durante-o-fim-de-semana-alerta-defesa-civil.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T15:00:00-03:00"
+  },
+  {
+   "t": "'Me leva para casa': animal sem pata, vítima de atropelamento e abandono; veja cães esperando adoção no PI",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/caes-adocao-no-pi.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:58:00-03:00"
+  },
+  {
+   "t": "Teto de supermercado desaba e deixa feridos em Goiânia; vídeo",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/11/teto-de-supermercado-desaba-em-goiania-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:58:00-03:00"
+  },
+  {
+   "t": "Ufam divulga resultado final do Processo Seletivo do Interior 2027; veja lista de aprovados",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/11/ufam-divulga-resultado-final-do-processo-seletivo-do-interior-2027-veja-lista-de-aprovados.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:57:00-03:00"
+  },
+  {
+   "t": "Megaoperação marca retorno de periquitos-cara-suja à Chapada do Araripe após décadas",
+   "u": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2026/12/11/megaoperacao-marca-retorno-de-periquitos-cara-suja-a-chapada-do-araripe-apos-decadas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:54:00-03:00"
+  },
+  {
+   "t": "Argentinos suspeitos de invadir contas de empresas e causar prejuízo de R$ 2,7 milhões são presos em Florianópolis",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/11/argentinos-suspeitos-invadir-contas-empresas-causar-prejuizo-milionario-presos-florianopolis.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:54:00-03:00"
+  },
+  {
+   "t": "Após ficar a menos de 1 metro da cota de alerta, Rio Juruá apresenta vazante no interior do Acre",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/11/apos-ficar-a-menos-de-1-metro-da-cota-de-alerta-rio-jurua-apresenta-vazante-no-interior-do-acre.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:53:00-03:00"
+  },
+  {
+   "t": "Acidente entre carro e moto deixa homem ferido em Barra Mansa",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/11/acidente-entre-carro-e-moto-deixa-homem-ferido-em-barra-mansa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:52:00-03:00"
+  },
+  {
+   "t": "Partidos de esquerda avaliam judicializar financiamento privado de campanha",
+   "u": "https://www.cnnbrasil.com.br/politica/partidos-de-esquerda-avaliam-judicializar-financiamento-privado-de-campanha/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T14:52:00-03:00"
+  },
+  {
+   "t": "Enade 2025: desempenho no presencial é o dobro do registrado na EaD",
+   "u": "https://www.cnnbrasil.com.br/educacao/enade-2025-desempenho-no-presencial-e-o-dobro-do-registrado-na-ead/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T14:52:00-03:00"
+  },
+  {
    "t": "Idoso é encontrado morto com sinais de violência perto de ponto turístico no litoral de SP",
    "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/11/idoso-e-encontrado-morto-com-sinais-de-violencia-perto-de-ponto-turistico-no-litoral-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-11T14:49:00-03:00"
+  },
+  {
+   "t": "Veja quando será estreia do Brasil contra Nova Zelândia na Copa Feminina",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/selecao-brasileira/veja-quando-sera-estreia-do-brasil-contra-nova-zelandia-na-copa-feminina/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T14:47:00-03:00"
   },
   {
    "t": "PF investiga incêndios criminosos no Vale do Jari e monta base no Sul do Amapá",
@@ -866,96 +956,6 @@
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/-preso-na-avenida-brasil.ghtml",
    "f": "g1",
    "dt": "2026-12-11T14:30:00-03:00"
-  },
-  {
-   "t": "Salada de lagosta: irmã de Paris Hilton é criticada após reclamar que babá pediu iguaria, e restaurante aproveita a onda",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/salada-de-lagosta-irma-de-paris-hilton-e-criticada-apos-reclamar-que-baba-pediu-iguaria-e-restaurante-aproveita-a-onda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T14:27:00-03:00"
-  },
-  {
-   "t": "Tarcísio pede desculpas à população por problemas no abastecimento de água na Baixada Santista: 'Coragem para enfrentar isso'",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/tarcisio-pede-desculpas-a-populacao-por-problemas-no-abastecimento-de-agua-na-baixada-santista-coragem-para-enfrentar-isso.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T14:26:00-03:00"
-  },
-  {
-   "t": "Brasil conhece caminho na Copa do Mundo Feminina 2027; veja jogos",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/selecao-brasileira/brasil-conhece-caminho-na-copa-do-mundo-feminina-2027-veja-jogos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T14:24:00-03:00"
-  },
-  {
-   "t": "Fim da escala 6x1: portaria define regras para manter salários e compensar folgas",
-   "u": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/11/fim-da-escala-6x1-portaria-detalha-regras-para-manter-salario-e-compensar-folgas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T14:23:00-03:00"
-  },
-  {
-   "t": "Venezuelana se muda para o interior de SP e perde tudo em enchente: 'Para onde vamos?'",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/11/venezuelana-se-muda-para-o-interior-de-sp-e-perde-tudo-em-enchente-para-onde-vamos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T14:22:00-03:00"
-  },
-  {
-   "t": "Suspeitos roubam moto em 28 segundos e são presos com revólver na Zona Norte de Manaus; VÍDEO",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/11/suspeitos-roubam-moto-em-28-segundos-e-sao-presos-com-revolver-na-zona-norte-de-manaus-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T14:20:00-03:00"
-  },
-  {
-   "t": "Master: STF adia análise da prisão de Augusto Lima após troca de relatoria",
-   "u": "https://www.cnnbrasil.com.br/politica/master-stf-adia-analise-da-prisao-de-augusto-lima-apos-troca-de-relatoria/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T14:19:00-03:00"
-  },
-  {
-   "t": "Inscrições para concurso da Polícia Civil do Acre são prorrogadas até janeiro de 2027",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/11/inscricoes-para-concurso-da-policia-civil-do-acre-sao-prorrogadas-ate-janeiro-de-2027.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T14:18:00-03:00"
-  },
-  {
-   "t": "Houthis ameaçam torres na capital saudita e o porto de Jidá",
-   "u": "https://www.cnnbrasil.com.br/internacional/houthis-ameacam-torres-na-capital-saudita-e-o-porto-de-jida/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T14:17:00-03:00"
-  },
-  {
-   "t": "Copa do Mundo Feminina 2027: veja os grupos definidos no sorteio da Fifa",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-mundo/copa-do-mundo-feminina-2027-veja-os-grupos-definidos-no-sorteio-da-fifa/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T14:17:00-03:00"
-  },
-  {
-   "t": "VÍDEO: Incêndio em caminhão interdita totalmente a Rodovia Dom Pedro I em Nazaré Paulista, SP",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/11/incendio-em-caminhao-interdita-totalmente-a-rodovia-dom-pedro-i-em-nazare-paulista-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T14:17:00-03:00"
-  },
-  {
-   "t": "Saiba como votaram os deputados no segundo turno da PEC do ajuste",
-   "u": "https://www.cnnbrasil.com.br/politica/saiba-como-votaram-os-deputados-no-segundo-turno-na-pec-do-ajuste/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T14:15:00-03:00"
-  },
-  {
-   "t": "'Pablo Escobar de Goiás' é transferido para presídio federal; vídeo",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/11/pablo-escobar-de-goias-e-transferido-para-presidio-federal-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T14:15:00-03:00"
-  },
-  {
-   "t": "Com pedidos em cartinhas e visita do Papai Noel, crianças em tratamento contra o câncer celebram o Natal no Hospital da Esperança em Prudente",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/11/com-pedidos-em-cartinhas-e-visita-do-papai-noel-criancas-em-tratamento-contra-o-cancer-celebram-o-natal-no-hospital-da-esperanca-em-prudente.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T14:15:00-03:00"
-  },
-  {
-   "t": "Polícia Penal do RS compra jet ski para patrulhar presídios cercados por rios",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/11/policia-penal-jet-ski-presidios-rios.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T14:14:00-03:00"
   }
  ]
 }
