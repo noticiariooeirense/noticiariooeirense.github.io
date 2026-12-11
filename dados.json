@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T12:52:00-03:00",
+ "atualizado": "2026-12-11T12:57:00-03:00",
  "noticias": [
   {
    "c": "Cultura",
@@ -778,6 +778,36 @@
  ],
  "nacional": [
   {
+   "t": "Sexta terá temporais no Sul e chuva forte à tarde em áreas do Sudeste; veja previsão",
+   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/11/sexta-temporais-previsao-do-tempo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:51:00-03:00"
+  },
+  {
+   "t": "UFPB vai abrir mais de 8 mil vagas no Sisu 2027",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/11/ufpb-vai-abrir-mais-de-8-mil-vagas-no-sisu-2027.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:51:00-03:00"
+  },
+  {
+   "t": "Assista ao Gazeta Meio Dia - edição regional",
+   "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-gazeta-meio-dia-edicao-regional.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:49:00-03:00"
+  },
+  {
+   "t": "Bicho-preguiça é resgatado de cima de poste após fugir de incêndio em área de mangue; VÍDEO",
+   "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/11/bicho-preguica-e-resgatado-de-cima-de-poste-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:49:00-03:00"
+  },
+  {
+   "t": "Espuma no Rio Jaguari chega a Jaguariúna; Pedreira suspende tratamento de água e aguarda laudo",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/11/espuma-no-rio-jaguari-chega-a-jaguariuna-pedreira-suspende-tratamento-de-agua-e-aguarda-laudo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:49:00-03:00"
+  },
+  {
    "t": "Assista aos telejornais da TV Liberal",
    "u": "https://g1.globo.com/pa/para/ao-vivo/assista-aos-telejornais-da-tv-liberal.ghtml",
    "f": "g1",
@@ -926,36 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/anthropic-eleva-alerta-de-risco-para-uso-de-ia-em-pesquisas-automatizadas/",
    "f": "CNN Brasil",
    "dt": "2026-12-11T12:23:00-03:00"
-  },
-  {
-   "t": "Jovem é encontrada morta após ser torturada em ‘tribunal do crime’ em Primavera do Leste (MT)",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/11/jovem-e-encontrada-morta-apos-ser-torturada-em-tribunal-do-crime-em-primavera-do-leste-mt.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T12:23:00-03:00"
-  },
-  {
-   "t": "Câmara exclui da PEC do ajuste limite de repasses federais a estados",
-   "u": "https://www.cnnbrasil.com.br/politica/camara-exclui-da-pec-do-ajuste-limite-de-repasses-federais-a-estados/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T12:21:00-03:00"
-  },
-  {
-   "t": "Polícia investiga mortes de mãe encontrada carbonizada e bebê colocado em saco de lixo em Ourinhos",
-   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/11/policia-investiga-mortes-de-mae-encontrada-carbonizada-e-bebe-colocado-em-saco-de-lixo-em-ourinhos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T12:21:00-03:00"
-  },
-  {
-   "t": "Kauan, da dupla sertaneja com Matheus, perde Cadillac por dívida milionária",
-   "u": "https://www.cnnbrasil.com.br/pop/celebridades/kauan-da-dupla-sertaneja-com-matheus-perde-cadillac-por-divida-milionaria/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T12:18:00-03:00"
-  },
-  {
-   "t": "Fachin e Gilmar votam a favor de proposta para barrar “pautas-bomba”",
-   "u": "https://www.cnnbrasil.com.br/politica/fachin-e-gilmar-votam-a-favor-de-proposta-para-barrar-pautas-bomba/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T12:17:00-03:00"
   }
  ]
 }
