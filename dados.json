@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T03:04:00-03:00",
+ "atualizado": "2026-12-11T03:15:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -778,6 +778,30 @@
  ],
  "nacional": [
   {
+   "t": "Ter duas mães e um pai é diferente? Trisal do RS conta como filho de 3 anos vê família que teve união estável poliafetiva reconhecida",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/11/duas-maes-pai-trisal-rs-filho-familia-uniao-estavel-poliafetiva.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T03:00:00-03:00"
+  },
+  {
+   "t": "Indicado ao 'Nobel da Educação', professor criou cursinho online gratuito para alunos das classes C e D",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/11/indicado-nobel-educacao-professor-cursinho-online-grautuito-alunos-classes-c-d.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T03:00:00-03:00"
+  },
+  {
+   "t": "Festa da firma: qual é o seu perfil no rolê corporativo? Faça o QUIZ e descubra",
+   "u": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/11/festa-da-firma-quiz.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T03:00:00-03:00"
+  },
+  {
+   "t": "Em meio a ataques hackers, Nova Zelândia recomenda ter conta em mais de um banco",
+   "u": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/11/em-meio-a-ataques-hackers-nova-zelandia-recomenda-ter-conta-em-mais-de-um-banco.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T03:00:00-03:00"
+  },
+  {
    "t": "Influenciadores do 'ram dam dam': PM monitorou perfis que publicavam manobras perigosas com motos em Uberlândia; VÍDEO",
    "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/11/influenciadores-do-ram-dam-dam-pm-monitorou-perfis-que-publicavam-manobras-perigosas-com-motos-em-uberlandia-video.ghtml",
    "f": "g1",
@@ -932,30 +956,6 @@
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/11/homem-e-preso-apos-tentar-matar-a-irma-em-muana-no-para.ghtml",
    "f": "g1",
    "dt": "2026-12-11T00:21:00-03:00"
-  },
-  {
-   "t": "Setor privado está mais exposto à infiltração do crime, diz Dorlhiac",
-   "u": "https://www.cnnbrasil.com.br/nacional/brasil/setor-privado-esta-mais-exposto-a-infiltracao-do-crime-diz-dorlhiac/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T00:19:00-03:00"
-  },
-  {
-   "t": "CNN Talks: especialistas defendem integração de dados no combate ao crime",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/cnn-talks-especialistas-defendem-integracao-de-dados-no-combate-ao-crime/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T00:15:00-03:00"
-  },
-  {
-   "t": "Após mudanças no Senado, Câmara aprova projeto taxação das big techs com receita de R$ 18 bilhões para o governo",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/11/apos-mudancas-no-senado-camara-aprova-texto-base-do-projeto-taxacao-das-big-techs-com-receita-de-r-18-bilhoes-para-o-governo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T00:09:00-03:00"
-  },
-  {
-   "t": "Indiretas, articulação e recados: os bastidores da diplomação de Lula",
-   "u": "https://www.cnnbrasil.com.br/politica/indiretas-articulacao-e-recados-os-bastidores-da-diplomacao-de-lula/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T00:05:00-03:00"
   }
  ]
 }
