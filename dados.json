@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T12:17:00-03:00",
+ "atualizado": "2026-12-11T12:22:00-03:00",
  "noticias": [
   {
    "c": "Cultura",
@@ -778,6 +778,42 @@
  ],
  "nacional": [
   {
+   "t": "Festival do Rock: Capital Inicial e bandas regionais se apresentam em evento gratuito em Cuiabá",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/11/festival-do-rock-capital-inicial-e-bandas-regionais-se-apresentam-em-evento-gratuito-em-cuiaba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:17:00-03:00"
+  },
+  {
+   "t": "Nas últimas eleições em que foram permitidas, doações de empresas foram 84% do total",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/11/doacoes-empresas-congresso-eleicoes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:16:00-03:00"
+  },
+  {
+   "t": "AO VIVO: Assista ao JAC1 com Murilo Lima",
+   "u": "https://g1.globo.com/ac/acre/ao-vivo/ao-vivo-assista-ao-jac1-com-murilo-lima.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:15:00-03:00"
+  },
+  {
+   "t": "'Vivia sua melhor fase', diz amiga de grávida de SC morta após carro cair de ponte e ser arrastado no Paraná",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/11/vivia-melhor-fase-amiga-gravida-sc-morta-carro-cair-ponte-parana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:15:00-03:00"
+  },
+  {
+   "t": "Com dívidas, projetos sociais de Votorantim fecham as portas por falta de repasses",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/11/com-dividas-projetos-sociais-de-votorantim-fecham-as-portas-por-falta-de-repasses.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:14:00-03:00"
+  },
+  {
+   "t": "Casal é preso suspeito de agredir e tentar extorquir idoso para compra de drogas em Paranapanema",
+   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/11/casal-e-preso-suspeito-de-agredir-e-tentar-extorquir-idoso-para-compra-de-drogas-em-paranapanema.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:14:00-03:00"
+  },
+  {
    "t": "Filmagem secreta de MrBeast no Coliseu irrita prefeitura de Roma",
    "u": "https://www.cnnbrasil.com.br/internacional/filmagem-secreta-de-mrbeast-no-coliseu-irrita-prefeitura-de-roma/",
    "f": "CNN Brasil",
@@ -920,42 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/nacional/sul/pr/parana-registra-ventos-de-ate-180-km-h-em-20-tornado-de-2026/",
    "f": "CNN Brasil",
    "dt": "2026-12-11T11:56:00-03:00"
-  },
-  {
-   "t": "Empresas acionam Justiça após paralisação de ônibus na Grande BH; rodoviários contestam acusações e mantém movimento nesta sexta",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/11/empresas-acionam-justica-apos-paralisacao-de-onibus-na-grande-bh-rodoviarios-contestam-acusacoes-e-mantem-movimento-nesta-sexta.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:56:00-03:00"
-  },
-  {
-   "t": "Proibido de se aproximar de Alessandra Campêlo, Sargento Salazar tem diplomação antecipada pelo TRE-AM",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/11/proibido-de-se-aproximar-de-alessandra-campelo-sargento-salazar-tem-diplomacao-antecipada-pelo-tre-am.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:56:00-03:00"
-  },
-  {
-   "t": "Operação Verão terá 3,5 mil policiais no litoral de SP e viaturas com câmeras para identificar veículos roubados",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/11/operacao-verao-tera-35-mil-policiais-no-litoral-de-sp-e-viaturas-com-cameras-para-identificar-veiculos-roubados.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:56:00-03:00"
-  },
-  {
-   "t": "Ataque hacker com IA derruba sites do governo dos EUA",
-   "u": "https://www.cnnbrasil.com.br/internacional/ataque-hacker-com-ia-derruba-sites-do-governo-dos-eua/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T11:55:00-03:00"
-  },
-  {
-   "t": "VÍDEO mostra macaquinho Punch cabisbaixo antes da morte",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/video-mostra-macaquinho-punch-cabisbaixo-dias-antes-da-morte.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:55:00-03:00"
-  },
-  {
-   "t": "Juros têm viés de baixa após IPCA, em meio à quedas no dólar e petróleo",
-   "u": "https://www.cnnbrasil.com.br/economia/money/mercado/taxas-de-juros-tem-vies-de-baixa-apos-ipca-em-meio-as-quedas-de-dolar-e-petroleo/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T11:54:00-03:00"
   }
  ]
 }
