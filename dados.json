@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T18:39:00-03:00",
+ "atualizado": "2026-12-11T18:44:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,12 @@
  ],
  "nacional": [
   {
+   "t": "Zona Azul terá cobrança suspensa nos dias 12, 19 e 26 de dezembro em Petrolina",
+   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/11/zona-azul-tera-cobranca-suspensa-nos-dias-12-19-e-26-de-dezembro-em-petrolina.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:38:00-03:00"
+  },
+  {
    "t": "RJ-145 é totalmente interditada após erosão avançar em Valença",
    "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/11/rj-145-e-totalmente-interditada-apos-erosao-avancar-em-valenca.ghtml",
    "f": "g1",
@@ -948,12 +954,6 @@
   {
    "t": "MPPE apresenta denúncia contra homem que matou mulher e tentou ocultar cadáver em Lajedo",
    "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/11/mppe-apresenta-denuncia-contra-homem-que-matou-mulher-e-tentou-ocultar-cadaver-em-lajedo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T18:05:00-03:00"
-  },
-  {
-   "t": "Empresário preso em Manaus usou alicate e 'roleta-russa' para torturar funcionário",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/11/empresario-preso-em-manaus-usou-alicate-e-roleta-russa-para-torturar-funcionarios.ghtml",
    "f": "g1",
    "dt": "2026-12-11T18:05:00-03:00"
   }
