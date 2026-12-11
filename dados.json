@@ -1,6 +1,20 @@
 {
- "atualizado": "2026-12-11T08:20:00-03:00",
+ "atualizado": "2026-12-11T08:31:00-03:00",
  "noticias": [
+  {
+   "c": "Região",
+   "lo": 0,
+   "d": "2026-12-11",
+   "h": "08h20",
+   "t": "Aeronave cai perto da Rodovia Transcerrados, em Uruçuí, e é encontrada sem ocupantes",
+   "s": "O avião caiu por volta das 20h20 de quinta-feira (10), perto da localidade Nova Santa Rosa, no Sul do Piauí.",
+   "f": "O Oeirense",
+   "u": "https://ooeirense.com.br/cidades/aeronave-cai-perto-da-rodovia-transcerrados-em-urucui-e-e-encontrada-sem-ocupantes",
+   "k": "road",
+   "id": 76,
+   "p": "n/76-aeronave-cai-perto-da-rodovia-transcerrados-em-urucui-e-e-encontrada-s.html",
+   "pi": "n/76.jpg"
+  },
   {
    "c": "Esporte",
    "lo": 0,
@@ -551,20 +565,6 @@
    "id": 14,
    "p": "n/14-colegio-paulo-freire-celebra-34-anos-com-o-espetaculo-re-viver-na-xxix.html",
    "pi": "n/14.jpg"
-  },
-  {
-   "c": "Região",
-   "lo": 0,
-   "d": "2026-12-05",
-   "h": "10h43",
-   "t": "Povoado Luís, em São Miguel do Fidalgo, recebe curso de doces, salgados, pães e bolos",
-   "s": "Moradores da zona rural tiveram aulas de produção de alimentos para gerar renda.",
-   "f": "Mural da Vila",
-   "u": "https://www.muraldavila.com.br/noticias/curso-de-producao-de-doces-salgados-paes-e-bolos-leva-qualificacao-profissional-ao-povoado-luis-em-sao-miguel-do-fidalgo-89251.html",
-   "k": "school",
-   "id": 19,
-   "p": "n/19-povoado-luis-em-sao-miguel-do-fidalgo-recebe-curso-de-doces-salgados-p.html",
-   "pi": "n/19.jpg"
   }
  ],
  "agenda": [
@@ -716,8 +716,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612110522",
- "voz_t": "b5d0a20dbe",
+ "voz": "202612110831",
+ "voz_t": "0c0e4775af",
  "urgente": [
   {
    "t": "Marcelo Portugal Gouvêa é eleito presidente do São Paulo até 2029",
@@ -777,6 +777,48 @@
   }
  ],
  "nacional": [
+  {
+   "t": "Menino de 5 anos morre após cair de bicicleta e ser atropelado por motorista embriagado em Nova Odessa",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/11/menino-de-5-anos-morre-apos-cair-de-bicicleta-e-ser-atropelado-por-motorista-embriagado-em-nova-odessa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T08:26:00-03:00"
+  },
+  {
+   "t": "Motorista de aplicativo morre esfaqueado no DF; adolescente de 14 anos confessa",
+   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/11/motorista-de-aplicativo-morre-esfaqueado-durante-corrida-no-df-adolescente-de-14-anos-confessa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T08:25:00-03:00"
+  },
+  {
+   "t": "Mário Moraes, sambista e produtor cultural maranhense, morre aos 66 anos",
+   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/11/morre-mario-moraes-sambista-e-produtor-cultural-do-ma.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T08:25:00-03:00"
+  },
+  {
+   "t": "Com itens vencidos há até 7 anos, loja tem mais de 1,5 tonelada de produtos apreendidos, diz Procon",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/11/com-itens-vencidos-ha-ate-7-anos-loja-tem-mais-de-15-tonelada-de-produtos-apreendidos-diz-procon.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T08:24:00-03:00"
+  },
+  {
+   "t": "Amigos e familiares pedem doações de sangue para jovem baleada em tentativa de feminicídio em São Gonçalo",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/amigos-e-familiares-pedem-doacoes-de-sangue-para-jovem-baleada-em-tentativa-de-feminicidio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T08:22:00-03:00"
+  },
+  {
+   "t": "Fundação Sara realiza bazar de Natal com mais de mil produtos em Montes Claros",
+   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/11/fundacao-sara-realiza-bazar-de-natal-com-mais-de-mil-produtos-em-montes-claros.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T08:22:00-03:00"
+  },
+  {
+   "t": "Justiça determina estudos de segurança para o carnaval de rua em SP antes da autorização dos desfiles de 2027",
+   "u": "https://g1.globo.com/sp/sao-paulo/carnaval/2027/noticia/2026/12/11/justica-determina-estudos-de-seguranca-para-o-carnaval-de-rua-em-sp-antes-da-autorizacao-dos-desfiles-de-2027.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T08:18:00-03:00"
+  },
   {
    "t": "Acusado de matar ex com facada e marteladas é condenado a 41 anos de prisão",
    "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/11/acusado-de-matar-ex-com-facada-e-marteladas-e-condenado-a-41-anos-de-prisao.ghtml",
@@ -886,6 +928,12 @@
    "dt": "2026-12-11T07:49:00-03:00"
   },
   {
+   "t": "Sala de Concerto recebe o Sexteto FESO Pro Arte nesta sexta-feira",
+   "u": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/sala-de-concerto-recebe-o-sexteto-feso-pro-arte-nesta-sexta-feira",
+   "f": "Agência Brasil",
+   "dt": "2026-12-11T07:48:00-03:00"
+  },
+  {
    "t": "Três apostas do Paraná acertam a quina da Mega-Sena e levam R$ 23 mil; veja cidades",
    "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/11/tres-apostas-do-parana-acertam-a-quina-da-mega-sena-e-levam-r-23-mil-veja-cidades.ghtml",
    "f": "g1",
@@ -908,54 +956,6 @@
    "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/11/dupla-e-presa-transportando-25kg-de-maconha-na-via-dutra-em-pirai.ghtml",
    "f": "g1",
    "dt": "2026-12-11T07:42:00-03:00"
-  },
-  {
-   "t": "Número de argentinos morando no Brasil mais que dobra no governo Milei",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/numero-de-argentinos-morando-no-brasil-mais-que-dobra-no-governo-milei.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T07:41:00-03:00"
-  },
-  {
-   "t": "Caminhão derruba fiação e bloqueia avenida em Ribeirão Preto, SP",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/11/caminhao-derruba-fiacao-e-bloqueia-avenida-em-ribeirao-preto-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T07:39:00-03:00"
-  },
-  {
-   "t": "Prefeitura abre concurso com 46 vagas e salários de até R$ 4,6 mil no interior de SP",
-   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/11/prefeitura-abre-concurso-com-46-vagas-e-salarios-de-ate-r-46-mil-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T07:38:00-03:00"
-  },
-  {
-   "t": "PM resgata 4 crianças e 1 adolescente vítimas de maus-tratos em casa no Recanto das Emas, no DF",
-   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/11/pm-resgata-4-criancas-e-1-adolescente-vitimas-de-maus-tratos-em-casa-no-recanto-das-emas-no-df.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T07:36:00-03:00"
-  },
-  {
-   "t": "Harry, Meghan, Bill Gates: Megavazamento expõe passaportes de famosos",
-   "u": "https://www.cnnbrasil.com.br/internacional/harry-meghan-bill-gates-megavazamento-expoe-passaportes-de-famosos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T07:30:00-03:00"
-  },
-  {
-   "t": "Empresário é assassinado a tiros em Petrolina",
-   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/11/empresario-e-assassinado-a-tiros-em-petrolina.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T07:30:00-03:00"
-  },
-  {
-   "t": "Assista ao Bom Dia Cidade Piracicaba",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/ao-vivo/bom-dia-cidade-piracicaba-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T07:29:00-03:00"
-  },
-  {
-   "t": "Pastor e outros dois homens são baleados durante jogo de futebol em São Luís; VÍDEO",
-   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/11/pastor-e-baleado-durante-ataque-a-tiros-em-arena-de-futebol-em-sao-luis.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T07:29:00-03:00"
   }
  ]
 }
