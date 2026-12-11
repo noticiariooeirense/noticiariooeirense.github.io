@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T12:07:00-03:00",
+ "atualizado": "2026-12-11T12:12:00-03:00",
  "noticias": [
   {
    "c": "Cultura",
@@ -778,6 +778,30 @@
  ],
  "nacional": [
   {
+   "t": "'Que nenhuma mulher seja silenciada pelo medo', diz modelo agredida por Brennand após decisão do STJ",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/que-nenhuma-mulher-seja-silenciada-pelo-medo-diz-modelo-agredida-por-brennand-apos-decisao-do-stj.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:03:00-03:00"
+  },
+  {
+   "t": "MrBeast paga mais de 12 milhões de reais para gravar reality show no Coliseu de Roma",
+   "u": "https://g1.globo.com/pop-arte/noticia/2026/12/11/mrbeast-paga-mais-de-12-milhoes-de-reais-para-gravar-reality-show-no-coliseu-de-roma.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:03:00-03:00"
+  },
+  {
+   "t": "Concurso unificado de Nova Mamoré abre mais de 80 vagas com salários de até R$ 6,5 mil",
+   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/11/concurso-nova-mamore-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:03:00-03:00"
+  },
+  {
+   "t": "Governo assina novos contratos para expandir acesso a luz elétrica em 6 estados",
+   "u": "https://g1.globo.com/economia/noticia/2026/12/11/governo-assina-novos-contratos-para-expandir-acesso-a-luz-eletrica-em-6-estados.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:03:00-03:00"
+  },
+  {
    "t": "Prefeitura anuncia troca de secretários e mudanças no comando do Dmae e da Procuradoria",
    "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/11/prefeitura-anuncia-troca-de-secretarios-e-mudancas-no-comando-do-dmae-e-da-procuradoria.ghtml",
    "f": "g1",
@@ -916,6 +940,12 @@
    "dt": "2026-12-11T11:48:00-03:00"
   },
   {
+   "t": "Assista ao Gazeta Meio Dia - edição regional",
+   "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-gazeta-meio-dia-edicao-regional.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:47:00-03:00"
+  },
+  {
    "t": "EPTV 1 Piracicaba ao vivo",
    "u": "https://g1.globo.com/sp/piracicaba-regiao/ao-vivo/eptv-1-piracicaba-ao-vivo.ghtml",
    "f": "g1",
@@ -926,36 +956,6 @@
    "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/11/suspeito-de-matar-enfermeira-em-sao-joaquim-da-barra-sp-confessa-crime-diz-delegado.ghtml",
    "f": "g1",
    "dt": "2026-12-11T11:47:00-03:00"
-  },
-  {
-   "t": "Júri absolve homem acusado de participar da morte de casal na frente de criança em Boa Vista",
-   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/11/juri-absolve-homem-acusado-de-participar-da-morte-de-casal-na-frente-de-crianca-em-boa-vista.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:47:00-03:00"
-  },
-  {
-   "t": "Assista aos telejornais da TV Liberal",
-   "u": "https://g1.globo.com/pa/para/ao-vivo/assista-aos-telejornais-da-tv-liberal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:46:00-03:00"
-  },
-  {
-   "t": "Casal é morto a tiros enquanto entrava em carro de aplicativo em Maceió; polícia investiga o caso",
-   "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/11/casal-e-morto-a-tiros-enquanto-entrava-em-carro-de-aplicativo-em-maceio-policia-investiga-o-caso.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:46:00-03:00"
-  },
-  {
-   "t": "Moradores cobram recapeamento após reparos na RJ-194 entre Cambuci e São Fidélis",
-   "u": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/11/moradores-cobram-recapeamento-apos-reparos-na-rj-194-entre-cambuci-e-sao-fidelis.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:46:00-03:00"
-  },
-  {
-   "t": "VÍDEO: Caminhão atola na MS-180 e defesa civil interdita rodovia após lama invadir asfalto",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/11/video-caminhao-atola-na-ms-180-e-defesa-civil-interdita-rovodia-apos-lama-invadir-asfalto.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:44:00-03:00"
   }
  ]
 }
