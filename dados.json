@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T06:25:00-03:00",
+ "atualizado": "2026-12-11T06:35:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,36 @@
  ],
  "nacional": [
   {
+   "t": "Reino Unido investiga possível vazamento de passaportes da família real na internet",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/reino-unido-investiga-possivel-vazamento-passaportes-familia-real.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T06:30:00-03:00"
+  },
+  {
+   "t": "Greve de ônibus: rodoviários chegam ao 5º dia de paralisação à espera de decisão sobre dissídio coletivo",
+   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/11/greve-de-onibus-rodoviarios-chegam-ao-5o-dia-de-paralisacao-a-espera-de-decisao-sobre-dissidio-coletivo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T06:30:00-03:00"
+  },
+  {
+   "t": "Homem é morto a tiros dentro de padaria em Copacabana; criminosos fugiram de moto",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/homem-e-morto-a-tiros-em-copacabana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T06:24:00-03:00"
+  },
+  {
+   "t": "Japão instala mísseis de longo alcance perto da Rússia",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/japao-instala-misseis-de-longo-alcance-perto-da-russia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T06:22:00-03:00"
+  },
+  {
+   "t": "Punch, macaco que viralizou abraçado a um brinquedo, morre em zoológico no Japão",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/punch-macaco-que-viralizou-abracado-a-um-brinquedo-morre-em-zoologico-no-japao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T06:22:00-03:00"
+  },
+  {
    "t": "Salvador amanhece sem ônibus após paralisação de rodoviários; saída dos coletivos está prevista para 8h",
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/11/paralisacao-de-rodoviarios-em-salvador.ghtml",
    "f": "g1",
@@ -800,6 +830,12 @@
    "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/11/inscricoes-para-o-cfo-2027-do-corpo-de-bombeiros-da-paraiba-terminam-nesta-sexta-feira-11.ghtml",
    "f": "g1",
    "dt": "2026-12-11T06:10:00-03:00"
+  },
+  {
+   "t": "Após onda de investimentos, Ultracargo foca em ganho de eficiência, diz CEO",
+   "u": "https://www.cnnbrasil.com.br/infra/apos-onda-de-investimentos-ultracargo-foca-em-ganho-de-eficiencia-diz-ceo/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T06:00:00-03:00"
   },
   {
    "t": "Hospital Universitário do AP oferece testes gratuitos de HIV, sífilis e hepatites em shopping",
@@ -892,68 +928,32 @@
    "dt": "2026-12-11T05:06:00-03:00"
   },
   {
-   "t": "Câmara de cidade de 11 mil habitantes em MG desiste de pagar R$ 2,9 mil a servidores como 'cesta de Natal'",
-   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/11/camara-de-cidade-de-11-mil-habitantes-em-mg-desiste-de-pagar-r-29-mil-a-servidores-como-cesta-de-natal.ghtml",
+   "t": "Professor do Acre emociona ao lembrar trajetória de infância humilde ao pós-doutorado",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/11/professor-do-acre-emociona-ao-lembrar-trajetoria-de-infancia-humilde-ao-pos-doutorado.ghtml",
    "f": "g1",
    "dt": "2026-12-11T05:00:00-03:00"
   },
   {
-   "t": "Por que a maconha pode provocar ansiedade em vez de relaxamento? Estudo identifica mecanismo no cérebro",
-   "u": "https://g1.globo.com/saude/noticia/2026/12/11/maconha-ansiedade-estudo.ghtml",
+   "t": "Taxação e regulação das big techs: entenda o que pode mudar para usuários e consumidores",
+   "u": "https://g1.globo.com/tecnologia/noticia/2026/12/11/taxacao-e-regulacao-das-big-techs-entenda-o-que-pode-mudar-para-usuarios-e-consumidores.ghtml",
    "f": "g1",
    "dt": "2026-12-11T05:00:00-03:00"
   },
   {
-   "t": "Daniel, Sorriso Maroto e Detonautas são atrações do fim de semana no Vale do Paraíba e região; veja a agenda cultural",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/agenda-cultural/noticia/2026/12/11/daniel-sorriso-maroto-e-detonautas-sao-atracoes-do-fim-de-semana-no-vale-do-paraiba-e-regiao-veja-a-agenda-cultural.ghtml",
+   "t": "Concursos de 30 prefeituras do PI terão mais de 3,5 mil vagas em 2027; veja cronograma",
+   "u": "https://g1.globo.com/pi/piaui/trabalho-e-carreira/concursos/noticia/2026/12/11/concursos-de-prefeituras-do-piaui.ghtml",
    "f": "g1",
    "dt": "2026-12-11T05:00:00-03:00"
   },
   {
-   "t": "Aniversário de BH tem programação gratuita por toda a cidade; saiba onde aproveitar",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/11/aniversario-de-bh-tem-programacao-gratuita-por-toda-a-cidade-saiba-onde-aproveitar.ghtml",
+   "t": "Teve a casa atingida pela enchente? Veja como receber auxílio jurídico de forma gratuita",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/11/teve-a-casa-atingida-pela-enchente-veja-como-receber-auxilio-juridico-de-forma-gratuita.ghtml",
    "f": "g1",
    "dt": "2026-12-11T05:00:00-03:00"
   },
   {
-   "t": "Cachorro-do-mato cai em piscina vazia e é resgatado por bombeiros em MG; família da espécie é vista no local",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/11/cachorro-do-mato-cai-em-piscina-vazia-e-e-resgatado-por-bombeiros-em-mg-familia-da-especie-e-vista-no-local.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T05:00:00-03:00"
-  },
-  {
-   "t": "Os atletas que se preparam para a guerra no leste da Europa",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/os-atletas-que-se-preparam-para-a-guerra-no-leste-da-europa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T05:00:00-03:00"
-  },
-  {
-   "t": "Centenas de buracos negros estão ajudando a revelar os segredos do Universo",
-   "u": "https://g1.globo.com/ciencia/noticia/2026/12/11/centenas-de-buracos-negros-estao-ajudando-a-revelar-os-segredos-do-universo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T05:00:00-03:00"
-  },
-  {
-   "t": "Gás da Venezuela pode abastecer agro brasileiro com ureia mais barata",
-   "u": "https://www.cnnbrasil.com.br/agro/gas-da-venezuela-pode-abastecer-agro-brasileiro-com-ureia-mais-barata/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T05:00:00-03:00"
-  },
-  {
-   "t": "Ídolo do Flamengo, Sávio compara nova fase do clube ao Real Madrid",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/flamengo/idolo-do-flamengo-savio-compara-nova-fase-do-clube-ao-real-madrid/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T05:00:00-03:00"
-  },
-  {
-   "t": "Refit ficou fora de listas de fiscalização da Fazenda do RJ entre 2024 e 2026, aponta corregedoria",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/refit-fiscalizacao-corregedoria.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T05:00:00-03:00"
-  },
-  {
-   "t": "STF confirma dispensa de alvará para negócios de baixo risco; veja quais atividades se enquadram",
-   "u": "https://g1.globo.com/empreendedorismo/noticia/2026/12/11/stf-confirma-dispensa-de-alvara-para-negocios-de-baixo-risco-veja-quais-atividades-se-enquadram.ghtml",
+   "t": "Dona do Ozempic pede à Anvisa registro de caneta para competir com o Mounjaro; pacientes perderam em média 23% do peso em estudo",
+   "u": "https://g1.globo.com/saude/noticia/2026/12/11/dona-do-ozempic-pede-a-anvisa-registro-de-caneta-para-competir-com-o-mounjaro-pacientes-perderam-em-media-23percent-do-peso-em-estudo.ghtml",
    "f": "g1",
    "dt": "2026-12-11T05:00:00-03:00"
   }
