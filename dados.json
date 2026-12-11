@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T15:26:00-03:00",
+ "atualizado": "2026-12-11T15:36:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,30 @@
  ],
  "nacional": [
   {
+   "t": "Prefeitura divulga novo prazo para recadastramento do Conjunto Janary Nunes; veja onde fazer",
+   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/11/prefeitura-divulga-novo-prazo-para-recadastramento-do-conjunto-janary-nunes-veja-onde-fazer.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T15:28:00-03:00"
+  },
+  {
+   "t": "Vereador é impedido de frequentar Câmara após chamar colega de 'moleca' e 'maloqueira' em AL",
+   "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/11/vereador-e-impedido-de-frequentar-camara-apos-chamar-colega-de-moleca-e-maloqueira-em-al.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T15:26:00-03:00"
+  },
+  {
+   "t": "Homem é baleado no Porto da Barra, praia turística de Salvador",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/11/homem-e-baleado-em-salvador.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T15:25:00-03:00"
+  },
+  {
+   "t": "Desembargadoras Basiliça Alves e Liana Ferraz tomam posse na direção do TRT-PI",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/desembargadoras-posse-trt-pi.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T15:24:00-03:00"
+  },
+  {
    "t": "Empresas devem seguir regras para garantir a destinação correta de resíduos em SC",
    "u": "https://g1.globo.com/sc/santa-catarina/especial-publicitario/vt-engenharia/noticia/2026/12/11/empresas-devem-seguir-regras-para-garantir-a-destinacao-correta-de-residuos-em-sc.ghtml",
    "f": "g1",
@@ -932,30 +956,6 @@
    "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/11/temporais-e-chuva-intensa-podem-atingir-o-interior-de-sp-durante-o-fim-de-semana-alerta-defesa-civil.ghtml",
    "f": "g1",
    "dt": "2026-12-11T15:00:00-03:00"
-  },
-  {
-   "t": "'Me leva para casa': animal sem pata, vítima de atropelamento e abandono; veja cães esperando adoção no PI",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/caes-adocao-no-pi.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T14:58:00-03:00"
-  },
-  {
-   "t": "Teto de supermercado desaba e deixa feridos em Goiânia; vídeo",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/11/teto-de-supermercado-desaba-em-goiania-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T14:58:00-03:00"
-  },
-  {
-   "t": "Ufam divulga resultado final do Processo Seletivo do Interior 2027; veja lista de aprovados",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/11/ufam-divulga-resultado-final-do-processo-seletivo-do-interior-2027-veja-lista-de-aprovados.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T14:57:00-03:00"
-  },
-  {
-   "t": "Megaoperação marca retorno de periquitos-cara-suja à Chapada do Araripe após décadas",
-   "u": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2026/12/11/megaoperacao-marca-retorno-de-periquitos-cara-suja-a-chapada-do-araripe-apos-decadas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T14:54:00-03:00"
   }
  ]
 }
