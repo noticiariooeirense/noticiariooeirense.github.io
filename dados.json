@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T23:37:00-03:00",
+ "atualizado": "2026-12-10T23:47:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -778,6 +778,24 @@
  ],
  "nacional": [
   {
+   "t": "CNN Talks: autoridades defendem uso de tecnologia contra o crime organizado",
+   "u": "https://www.cnnbrasil.com.br/nacional/cnn-talks-autoridades-defendem-uso-de-tecnologia-contra-o-crime-organizado/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T23:37:00-03:00"
+  },
+  {
+   "t": "Como o Brasil ficou tão dependente do potássio importado e o que Autazes pode mudar",
+   "u": "https://g1.globo.com/am/amazonas/amazonia-negocios/noticia/2026/12/10/como-o-brasil-ficou-tao-dependente-do-potassio-importado-e-o-que-autazes-pode-mudar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T23:34:00-03:00"
+  },
+  {
+   "t": "Segurança pública vai além das polícias, diz Melina Risso ao CNN Talks",
+   "u": "https://www.cnnbrasil.com.br/nacional/brasil/seguranca-publica-vai-alem-das-policias-diz-melina-risso-ao-cnn-talks/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T23:31:00-03:00"
+  },
+  {
    "t": "Ajuste fiscal: Câmara dos Deputados aprova texto-base da PEC do corte de gastos em primeiro turno",
    "u": "https://g1.globo.com/politica/noticia/2026/12/10/ajuste-fiscal-camara-dos-deputados-aprova-pec-do-corte-de-gastos.ghtml",
    "f": "g1",
@@ -790,10 +808,22 @@
    "dt": "2026-12-10T23:20:00-03:00"
   },
   {
+   "t": "Uso de dados reduziu criminalidade em 30%, diz sócio da Pax ao CNN Talks",
+   "u": "https://www.cnnbrasil.com.br/nacional/brasil/uso-de-dados-reduziu-criminalidade-em-30-diz-socio-da-pax-ao-cnn-talks/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T23:14:00-03:00"
+  },
+  {
    "t": "Centrão faz manobra para liberar financiamento de campanha por empresas sem limites",
    "u": "https://g1.globo.com/politica/noticia/2026/12/10/centrao-faz-manobra-e-libera-financiamento-de-campanha-por-empresas-sem-limites.ghtml",
    "f": "g1",
    "dt": "2026-12-10T23:12:00-03:00"
+  },
+  {
+   "t": "Venezuela propõe orçamento de US$ 27,68 bilhões para 2027",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/venezuela-propoe-orcamento-de-us-2768-bilhoes-para-2027/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T23:09:00-03:00"
   },
   {
    "t": "Integração é principal avanço do Smart Sampa, diz secretária ao CNN Talks",
@@ -926,36 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/nacional/brasil/seguranca-exige-articulacao-nacional-contra-crime-diz-cardozo-ao-cnn-talks/",
    "f": "CNN Brasil",
    "dt": "2026-12-10T21:47:00-03:00"
-  },
-  {
-   "t": "Câmara do Rio aprova projeto para reforçar fiscalização de helicópteros",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/camara-do-rio-aprova-projeto-para-reforcar-fiscalizacao-de-helicopteros/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T21:46:00-03:00"
-  },
-  {
-   "t": "Fachin envia relatório da PF sobre o ministro André Mendonça para Procuradoria-Geral da República",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/10/fachin-envia-relatorio-da-pf-sobre-o-ministro-andre-mendonca-para-procuradora-geral-da-republica.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T21:45:00-03:00"
-  },
-  {
-   "t": "Fachin devolve caso Master ao ministro André Mendonça",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/10/fachin-devolve-caso-master-ao-ministro-andre-mendonca.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T21:44:00-03:00"
-  },
-  {
-   "t": "Mega-Sena 3097: três apostas simples de SC ficam a um número de prêmio milionário e levam R$ 23 mil",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/10/mega-sena-3097-resultado-santa-catarina.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T21:40:00-03:00"
-  },
-  {
-   "t": "Homem é encontrado morto com marcas de tiros em Salvador",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/10/homem-e-encontrado-morto-em-salvador.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T21:39:00-03:00"
   }
  ]
 }
