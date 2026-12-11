@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T16:48:00-03:00",
+ "atualizado": "2026-12-11T16:58:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,66 @@
  ],
  "nacional": [
   {
+   "t": "Programa gratuito de Ensino Médio com formação profissional abre 110 vagas no Piauí; confira",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/gratuito-formacao-profissional.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T16:54:00-03:00"
+  },
+  {
+   "t": "Três crianças são resgatadas de corrente de retorno em praia de Saquarema",
+   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/11/tres-criancas-sao-resgatadas-de-corrente-de-retorno-em-praia-de-saquarema.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T16:53:00-03:00"
+  },
+  {
+   "t": "Alvo de críticas por declarações transfóbicas, J.K. Rowling não irá à estreia da série 'Harry Potter'",
+   "u": "https://g1.globo.com/pop-arte/noticia/2026/12/11/alvo-de-criticas-por-declaracoes-transfobicas-jk-rowling-nao-ira-a-estreia-de-harry-potter.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T16:53:00-03:00"
+  },
+  {
+   "t": "Papatinho agrega artistas da cena urbana no EP 'Papatunes & friends 1'",
+   "u": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/11/papatinho-agrega-artistas-da-cena-urbana-no-ep-papatunes-and-friends-1.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T16:52:00-03:00"
+  },
+  {
+   "t": "Deputada do PL propõe liberar porte de armas para polícias municipais sem exigir autorização da PF",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/11/deputada-do-pl-propoe-liberar-porte-de-armas-para-policias-municipais-sem-exigir-autorizacao-da-pf.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T16:51:00-03:00"
+  },
+  {
+   "t": "Centro de SP registra chuva todos os dias desde 1º de outubro, aponta levantamento",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/centro-de-sp-registra-chuva-todos-os-dias-desde-1o-de-outubro-aponta-levantamento.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T16:51:00-03:00"
+  },
+  {
+   "t": "Homem é indiciado por matar cachorro da própria mãe a facadas em Maceió",
+   "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/11/homem-e-indiciado-por-matar-cachorro-da-propria-mae-a-facadas-em-maceio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T16:51:00-03:00"
+  },
+  {
+   "t": "Campo impulsiona mercado imobiliário e 'cidade do agro' em MT terá prédio com cobertura de R$ 18 milhões",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/11/campo-impulsiona-mercado-imobiliario-e-cidade-do-agro-em-mt-tera-predio-com-cobertura-de-r-18-milhoes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T16:49:00-03:00"
+  },
+  {
+   "t": "TCE suspende licenciamento de mineração de terras raras no Sul de MG",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/11/tce-suspende-licenciamento-de-projetos-de-mineracao-de-terras-raras-no-sul-de-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T16:46:00-03:00"
+  },
+  {
+   "t": "Detento do regime semiaberto é morto a tiros em MG; suspeitos confessam crime e são presos",
+   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/11/detento-do-regime-semiaberto-e-morto-a-tiros-em-mg-suspeitos-confessam-crime-e-sao-presos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T16:46:00-03:00"
+  },
+  {
    "t": "MP-SP investiga lavagem de dinheiro ligada ao PCC e transações de mais de R$ 100 milhões no Alto Tietê",
    "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/11/mp-sp-investiga-lavagem-de-dinheiro-ligada-ao-pcc-e-transacoes-de-mais-de-r-100-milhoes-no-alto-tiete.ghtml",
    "f": "g1",
@@ -856,6 +916,12 @@
    "dt": "2026-12-11T16:20:00-03:00"
   },
   {
+   "t": "Governo do Rio devolverá prédio do antigo Dops para a União",
+   "u": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-do-rio-devolvera-predio-do-antigo-dops-para-uniao",
+   "f": "Agência Brasil",
+   "dt": "2026-12-11T16:18:00-03:00"
+  },
+  {
    "t": "Ataques russos contra dois ônibus matam 25 na Ucrânia, diz governo local",
    "u": "https://www.cnnbrasil.com.br/internacional/ataques-russos-contra-dois-onibus-matam-pessoas-na-ucrania-diz-governo-local/",
    "f": "CNN Brasil",
@@ -890,72 +956,6 @@
    "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/11/cadela-vitima-de-maus-tratos-e-resgatada-em-boa-vista.ghtml",
    "f": "g1",
    "dt": "2026-12-11T16:16:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: Jornal do Acre 1ª Edição desta sexta-feira, 11 de dezembro de 2026",
-   "u": "https://g1.globo.com/ac/acre/playlist/videos-jornal-do-acre-1-edicao-desta-sexta-feira-11-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T16:14:00-03:00"
-  },
-  {
-   "t": "'Se não fosse isso, ninguém estava vivo': tripulante conta como construiu jangada improvisada para sobreviver a naufrágio no RS",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/11/tripulante-sobrevivente-jangada-naufragio-rs.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T16:14:00-03:00"
-  },
-  {
-   "t": "Ganhador que levou mais de R$ 700 mil na Lotofácil fez aposta única de R$ 3,50",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/11/ganhador-que-levou-mais-de-r-700-mil-na-lotofacil-fez-aposta-unica-de-r-350.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T16:14:00-03:00"
-  },
-  {
-   "t": "RJ: suspeito de executar prefeito de Rio Bonito é preso em flagrante",
-   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/rj-suspeito-de-executar-prefeito-de-rio-bonito-e-preso-em-flagrante",
-   "f": "Agência Brasil",
-   "dt": "2026-12-11T16:11:00-03:00"
-  },
-  {
-   "t": "Falso motociclista de aplicativo é preso após furtar moto de acompanhante de paciente próximo a hospital de Fortaleza",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/11/falso-motociclista-de-aplicativo-preso-apos-furtar-moto.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T16:11:00-03:00"
-  },
-  {
-   "t": "Pai morre na frente do filho ao levar choque durante reparo em casa, em Anápolis",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/11/pai-morre-na-frente-do-filho-ao-levar-choque-durante-reparo-em-casa-em-anapolis.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T16:10:00-03:00"
-  },
-  {
-   "t": "Veja como cultivar uvas, do plantio à colheita",
-   "u": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/12/11/veja-como-cultivar-uvas-do-plantio-a-colheita.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T16:09:00-03:00"
-  },
-  {
-   "t": "Covid-19 em Sergipe: casos graves voltam a crescer, diz Fiocruz",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/11/covid-19-em-sergipe-casos-graves-voltam-a-crescer-diz-fiocruz.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T16:09:00-03:00"
-  },
-  {
-   "t": "Prefeitura de Salvador aprova auxílio para cobradores após protesto com atraso na saída de ônibus",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/11/aprova-auxilio-para-cobradores.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T16:08:00-03:00"
-  },
-  {
-   "t": "Antes de pegar a estrada: conheça o componente que faz a diferença na sua viagem",
-   "u": "https://g1.globo.com/especial-publicitario/texaco/noticia/2026/12/11/antes-de-pegar-a-estrada-conheca-o-componente-que-faz-a-diferenca-na-sua-viagem.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T16:07:00-03:00"
-  },
-  {
-   "t": "Operação Rodovida começa com prisão em flagrante e motos apreendidas no ES; ação da PRF reforça a fiscalização durante as férias",
-   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/11/operacao-rodovida-comeca-com-prisao-em-flagrante-e-motos-apreendidas-no-es-acao-da-prf-reforca-a-fiscalizacao-durante-as-ferias.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T16:06:00-03:00"
   }
  ]
 }
