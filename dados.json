@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T22:26:00-03:00",
+ "atualizado": "2026-12-10T22:36:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -778,6 +778,12 @@
  ],
  "nacional": [
   {
+   "t": "Helicóptero que caiu em Nova York se desintegrou após bater em aves; 6 pessoas morreram",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/10/helicoptero-que-caiu-em-nova-york-se-desintegrou-apos-bater-em-aves-6-pessoas-morreram.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T22:24:00-03:00"
+  },
+  {
    "t": "Ipsos/Ipec: 49% dizem não confiar em Lula; 48% confiam no presidente",
    "u": "https://www.cnnbrasil.com.br/politica/ipsos-ipec-49-dizem-nao-confiar-em-lula-48-confiam-no-presidente/",
    "f": "CNN Brasil",
@@ -794,6 +800,12 @@
    "u": "https://www.cnnbrasil.com.br/politica/recuo-da-6x1-no-ajuste-saiba-bastidores-da-pressao-contra-camilo-santana/",
    "f": "CNN Brasil",
    "dt": "2026-12-10T22:15:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: Jornal do Acre 2ª Edição desta quinta-feira, 10 de dezembro de 2026",
+   "u": "https://g1.globo.com/ac/acre/playlist/videos-jornal-do-acre-2-edicao-desta-quinta-feira-10-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T22:14:00-03:00"
   },
   {
    "t": "Ipsos: 40% veem piora da economia em 6 meses; 41% esperam melhora",
@@ -944,18 +956,6 @@
    "u": "https://g1.globo.com/pop-arte/musica/the-town/noticia/2026/12/10/the-town-2027-anuncia-calvin-harris.ghtml",
    "f": "g1",
    "dt": "2026-12-10T21:21:00-03:00"
-  },
-  {
-   "t": "Segurança pública é o tema mais relevante do momento, diz CEO da CNN Brasil",
-   "u": "https://www.cnnbrasil.com.br/nacional/brasil/seguranca-publica-e-o-tema-mais-relevante-do-momento-diz-ceo-da-cnn-brasil/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T21:18:00-03:00"
-  },
-  {
-   "t": "Mega-Sena, concurso 3.097: veja os números sorteados",
-   "u": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/10/mega-sena-concurso-3097-veja-os-numeros-sorteados.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T21:17:00-03:00"
   }
  ]
 }
