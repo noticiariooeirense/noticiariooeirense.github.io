@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T18:44:00-03:00",
+ "atualizado": "2026-12-11T18:49:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,42 @@
  ],
  "nacional": [
   {
+   "t": "Homem é preso após tentar agredir agente do Ibama durante operação contra crimes ambientais em Santarém",
+   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/11/homem-e-preso-apos-tentar-agredir-agente-do-ibama-durante-operacao-contra-crimes-ambientais-em-santarem.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:44:00-03:00"
+  },
+  {
+   "t": "20 deputados e 8 senadores do PL votaram a favor do pacote de ajuste fiscal; veja quem são",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/11/deputados-e-senadores-do-pl-votaram-a-favor-do-pacote-de-ajuste-fiscal-veja-quem-sao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:42:00-03:00"
+  },
+  {
+   "t": "Tarifa hora certa: conta de luz terá cobrança por horário de consumo, decide Aneel",
+   "u": "https://g1.globo.com/economia/noticia/2026/12/11/tarifa-hora-certa-conta-de-luz-tera-cobranca-por-horario-de-consumo-decide-aneel.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:42:00-03:00"
+  },
+  {
+   "t": "Goiânia tem escola destelhada, alagamento e até granizo durante temporal; vídeo",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/11/goiania-tem-escola-destelhada-alagamento-e-ate-granizo-durante-temporal-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:41:00-03:00"
+  },
+  {
+   "t": "Um Natal feito à mão: artesanato e sabores em Monteiro Lobato",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/prefeitura-de-monteiro-lobato-monteiro-lobato/noticia/2026/12/11/um-natal-feito-a-mao-artesanato-e-sabores-em-monteiro-lobato.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:41:00-03:00"
+  },
+  {
+   "t": "Ação oferece serviços de saúde em Feira de Santana; saiba como participar",
+   "u": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/11/servicos-de-saude-em-feira-de-santana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:40:00-03:00"
+  },
+  {
    "t": "Zona Azul terá cobrança suspensa nos dias 12, 19 e 26 de dezembro em Petrolina",
    "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/11/zona-azul-tera-cobranca-suspensa-nos-dias-12-19-e-26-de-dezembro-em-petrolina.ghtml",
    "f": "g1",
@@ -898,6 +934,12 @@
    "dt": "2026-12-11T18:17:00-03:00"
   },
   {
+   "t": "Aneel aprova tarifa por horário para unidades com alto consumo",
+   "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo",
+   "f": "Agência Brasil",
+   "dt": "2026-12-11T18:16:00-03:00"
+  },
+  {
    "t": "Dono de avião que caiu em cidade no Piauí é identificado pela polícia",
    "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/aviao-caiu-em-cidade-no-piaui.ghtml",
    "f": "g1",
@@ -914,48 +956,6 @@
    "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/11/dois-bares-sao-autuados-em-joao-pessoa-por-irregularidades-na-seguranca-alimentar.ghtml",
    "f": "g1",
    "dt": "2026-12-11T18:15:00-03:00"
-  },
-  {
-   "t": "Homem suspeito de furtar comércios é preso em flagrante em Sapucaia",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/11/homem-suspeito-de-furtar-comercios-e-preso-em-flagrante-em-sapucaia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T18:14:00-03:00"
-  },
-  {
-   "t": "São Paulo entra em estado de atenção para alagamentos em todas as regiões após chuva forte",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/sao-paulo-entra-em-estado-de-atencao-para-alagamentos-em-todas-as-regioes-apos-chuva-forte.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T18:14:00-03:00"
-  },
-  {
-   "t": "Homem invade casa, tenta estuprar adolescente e agarrar bebê de 1 ano em Sidrolândia",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/11/homem-invade-casa-tenta-estuprar-adolescente-e-agarrar-bebe-de-1-ano-em-sidrolandia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T18:13:00-03:00"
-  },
-  {
-   "t": "Após Putin, Zelensky também apoia proposta de trégua de fim de ano de Trump",
-   "u": "https://www.cnnbrasil.com.br/internacional/zelensky-diz-apoiar-proposta-de-trump-para-tregua-de-fim-de-ano-com-russia/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T18:11:00-03:00"
-  },
-  {
-   "t": "PM lança operação com 1,5 mil policiais por dia para combater conflitos entre grupos criminosos em BH",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/11/pm-lanca-operacao-com-15-mil-policiais-por-dia-para-combater-conflitos-entre-grupos-criminosos-em-bh.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T18:11:00-03:00"
-  },
-  {
-   "t": "Taubaté registra pontos de alagamento após temporal; Defesa Civil emite alerta de chuva severa na cidade",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/11/taubate-registra-pontos-de-alagamento-apos-temporal-defesa-civil-emite-alerta-de-chuva-severa-na-cidade.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T18:08:00-03:00"
-  },
-  {
-   "t": "MPPE apresenta denúncia contra homem que matou mulher e tentou ocultar cadáver em Lajedo",
-   "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/11/mppe-apresenta-denuncia-contra-homem-que-matou-mulher-e-tentou-ocultar-cadaver-em-lajedo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T18:05:00-03:00"
   }
  ]
 }
