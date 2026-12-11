@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T15:36:00-03:00",
+ "atualizado": "2026-12-11T15:46:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,60 @@
  ],
  "nacional": [
   {
+   "t": "Ana Castela ganha coelho e até uniforme da época da escola em show em MS: 'não sei mais o que esperar'",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/11/ana-castela-ganha-coelho-e-ate-uniforme-da-epoca-da-escola-em-show-em-ms-nao-sei-mais-o-que-esperar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T15:41:00-03:00"
+  },
+  {
+   "t": "Arthur Elias analisa grupo do Brasil na Copa: “Obrigação classificar”",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/selecao-brasileira/arthur-elias-analisa-grupo-do-brasil-na-copa-obrigacao-classificar/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T15:40:00-03:00"
+  },
+  {
+   "t": "SP terá novo diretor do DHPP após queda no esclarecimento de homicídios",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/sp-tera-novo-diretor-do-dhpp-apos-queda-no-esclarecimento-de-homicidios/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T15:39:00-03:00"
+  },
+  {
+   "t": "Taxações, revisão de benefícios e mais: veja pontos do novo ajuste fiscal",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/taxacoes-revisao-de-beneficios-e-mais-veja-pontos-do-novo-ajuste-fiscal/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T15:38:00-03:00"
+  },
+  {
+   "t": "Pode tomar ibuprofeno e dipirona juntos para a dor de dente?",
+   "u": "https://g1.globo.com/sp/campinas-regiao/especial-publicitario/rede-drogal/noticia/2026/12/11/pode-tomar-ibuprofeno-e-dipirona-juntos-para-a-dor-de-dente.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T15:36:00-03:00"
+  },
+  {
+   "t": "'Chorei a madrugada toda': família de SC vive angústia 50 horas após sumiço de pai e primo em naufrágio no RS",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/11/chorei-madrugada-toda-familia-sc-vive-angustia-sumico-pai-primo-naufragio-rs.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T15:33:00-03:00"
+  },
+  {
+   "t": "Justiça toma decisão favorável ao Corinthians em processo envolvendo André",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/justica-toma-decisao-favoravel-ao-corinthians-em-processo-envolvendo-andre/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T15:33:00-03:00"
+  },
+  {
+   "t": "Motorista morre após bater carro na traseira de caminhão na SP-294 em Tupã",
+   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/11/motorista-morre-apos-bater-carro-na-traseira-de-caminhao-na-sp-294-em-tupa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T15:30:00-03:00"
+  },
+  {
+   "t": "Moradores fazem corrente humana para atravessar caixas de cerveja por trecho destruído pela chuva na BR-267",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/11/moradores-fazem-corrente-humana-para-atravessar-engradados-de-cerveja-por-desvio-alagado-em-ms.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T15:30:00-03:00"
+  },
+  {
    "t": "Prefeitura divulga novo prazo para recadastramento do Conjunto Janary Nunes; veja onde fazer",
    "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/11/prefeitura-divulga-novo-prazo-para-recadastramento-do-conjunto-janary-nunes-veja-onde-fazer.ghtml",
    "f": "g1",
@@ -794,6 +848,12 @@
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/11/homem-e-baleado-em-salvador.ghtml",
    "f": "g1",
    "dt": "2026-12-11T15:25:00-03:00"
+  },
+  {
+   "t": "Bebê de 11 dias morre de hiportermia em Gaza em meio a onda de frio extremo",
+   "u": "https://www.cnnbrasil.com.br/internacional/bebe-morre-de-hipertermia-em-gaza-em-meio-a-onda-de-frio-extremo/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T15:24:00-03:00"
   },
   {
    "t": "Desembargadoras Basiliça Alves e Liana Ferraz tomam posse na direção do TRT-PI",
@@ -826,6 +886,12 @@
    "dt": "2026-12-11T15:18:00-03:00"
   },
   {
+   "t": "Reunião de conciliação entre Corinthians e Yuri Alberto termina sem acordo",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/reuniao-de-conciliacao-entre-corinthians-e-yuri-alberto-termina-sem-acordo/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T15:17:00-03:00"
+  },
+  {
    "t": "Após 20 anos, relógio de Estação Ferroviária volta a funcionar na cidade histórica de São João del Rei",
    "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/11/apos-20-anos-relogio-de-estacao-ferroviaria-volta-a-funcionar-na-cidade-historica-de-sao-joao-del-rei.ghtml",
    "f": "g1",
@@ -848,6 +914,12 @@
    "u": "https://g1.globo.com/ro/rondonia/especial-publicitario/credisis/credisis-nos-somos-cooperativa/noticia/2026/12/11/credisis-primacredi-ja-capacitou-mais-de-25-mil-pessoas-com-programa-raizes.ghtml",
    "f": "g1",
    "dt": "2026-12-11T15:16:00-03:00"
+  },
+  {
+   "t": "Gas Bridge prevê fábrica de fertilizantes de R$ 12 bilhões no RS",
+   "u": "https://www.cnnbrasil.com.br/agro/gas-bridge-preve-fabrica-de-fertilizantes-de-r-12-bilhoes-no-rs/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T15:15:00-03:00"
   },
   {
    "t": "VÍDEO: Bandido finge ser cliente, distrai funcionárias e furta mais de R$ 100 mil em joias em São José dos Campos, SP",
@@ -880,82 +952,10 @@
    "dt": "2026-12-11T15:13:00-03:00"
   },
   {
-   "t": "'Não dá para querer resultado de uma concessão que está começando agora', diz Tarcísio sobre falhas nas linhas da Trivia Trens em SP",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/nao-da-para-querer-resultado-de-uma-concessao-que-esta-comecando-agora-diz-tarcisio-sobre-falhas-nas-linhas-da-trivia-trens-em-sp.ghtml",
-   "f": "g1",
+   "t": "Americanos têm visão negativa da IA e do CEO da Nvidia, mostra pesquisa",
+   "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/americanos-tem-visao-negativa-da-ia-e-do-ceo-da-nvidia-mostra-pesquisa/",
+   "f": "CNN Brasil",
    "dt": "2026-12-11T15:11:00-03:00"
-  },
-  {
-   "t": "Eisenkot dá primeiros passos como premiê de Israel e ordena medidas contra colonos violentos",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/eisenkot-da-primeiros-passos-como-premie-de-israel-e-ordena-medidas-contra-colonos-violentos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T15:10:00-03:00"
-  },
-  {
-   "t": "É #FAKE vídeo de captura de pombos na Argentina; cena ocorreu no México",
-   "u": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/11/e-fake-video-de-captura-de-pombos-na-argentina-cena-ocorreu-no-mexico.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T15:07:00-03:00"
-  },
-  {
-   "t": "Veja a provável escalação do Palmeiras para enfrentar o Mamelodi Sundonws",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/veja-a-provavel-escalacao-do-palmeiras-para-enfrentar-o-mamelodi-sundonws/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T15:06:00-03:00"
-  },
-  {
-   "t": "Riedel sanciona aumento do ICMS para 19% em MS; veja o que muda",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/11/riedel-sanciona-aumento-do-icms-para-19percent-em-ms-veja-o-que-muda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T15:05:00-03:00"
-  },
-  {
-   "t": "RN se mantém como estado com menor proporção de mortes violentas do Nordeste em 2025, diz IBGE",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/11/rn-mortes-violentas-nordeste-2025-ibge.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T15:05:00-03:00"
-  },
-  {
-   "t": "Estações da Região Metropolitana voltam a funcionar, diz sindicato; as de BH continuam paralisadas",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/11/atualizacao-paralisacao-onibus-bh-grande-bh-sexta-feira.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T15:04:00-03:00"
-  },
-  {
-   "t": "Dr. Daniel anuncia advogada Tatyane Amaral como nova diretora do Detran-PA",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/11/dr-daniel-anuncia-advogada-tatyane-amaral-como-nova-diretora-do-detran-pa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T15:03:00-03:00"
-  },
-  {
-   "t": "Flamengo anuncia Joaquín Papa como substituto de Leonardo Jardim",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/flamengo/flamengo-anuncia-joaquin-papa-como-substituto-de-leonardo-jardim/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T15:02:00-03:00"
-  },
-  {
-   "t": "Carlos Alberto de Nóbrega se aposenta e SBT anuncia que 'A Praça é Nossa' seguirá apenas com reprises",
-   "u": "https://g1.globo.com/pop-arte/tv-e-series/noticia/2026/12/11/carlos-alberto-de-nobrega-se-aposenta-e-sbt-anuncia-que-a-praca-e-nossa-seguira-apenas-com-reprises.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T15:02:00-03:00"
-  },
-  {
-   "t": "Mulher de 63 anos morre após cair da janela de apartamento no Centro de SP; filha relata luta corporal antes da queda",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/mulher-de-63-anos-morre-apos-cair-da-janela-de-apartamento-no-centro-de-sp-filha-relata-luta-corporal-antes-da-queda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T15:02:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: Jornal Anhanguera 1ª Edição Regiões desta sexta-feira, 11 de dezembro de 2026",
-   "u": "https://g1.globo.com/go/goias/edicao/2026/12/11/videos-jornal-anhanguera-1-edicao-regioes-desta-sexta-feira-11-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T15:02:00-03:00"
-  },
-  {
-   "t": "Temporais e chuva intensa podem atingir o interior de SP durante o fim de semana, alerta Defesa Civil",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/11/temporais-e-chuva-intensa-podem-atingir-o-interior-de-sp-durante-o-fim-de-semana-alerta-defesa-civil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T15:00:00-03:00"
   }
  ]
 }
