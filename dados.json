@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T18:09:00-03:00",
+ "atualizado": "2026-12-11T18:14:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,12 @@
  ],
  "nacional": [
   {
+   "t": "Taubaté registra pontos de alagamento após temporal; Defesa Civil emite alerta de chuva severa na cidade",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/11/taubate-registra-pontos-de-alagamento-apos-temporal-defesa-civil-emite-alerta-de-chuva-severa-na-cidade.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:08:00-03:00"
+  },
+  {
    "t": "MPPE apresenta denúncia contra homem que matou mulher e tentou ocultar cadáver em Lajedo",
    "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/11/mppe-apresenta-denuncia-contra-homem-que-matou-mulher-e-tentou-ocultar-cadaver-em-lajedo.ghtml",
    "f": "g1",
@@ -842,6 +848,12 @@
    "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/11/pelo-segundo-ano-seguido-prefeitura-de-uberlandia-pode-parcelar-divida-com-ipremu-em-ate-60-vezes-sem-valor-definido.ghtml",
    "f": "g1",
    "dt": "2026-12-11T17:56:00-03:00"
+  },
+  {
+   "t": "EPTV 2 Campinas ao vivo",
+   "u": "https://g1.globo.com/sp/campinas-regiao/ao-vivo/veja-o-eptv-2-campinas-ao-vivo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T17:55:00-03:00"
   },
   {
    "t": "Advogado acusado de agredir ex-noiva grávida no DF é indiciado pela Polícia Civil",
@@ -944,18 +956,6 @@
    "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/11/chuva-derruba-arvores-e-destelha-casas-em-bairros-de-belo-horizonte.ghtml",
    "f": "g1",
    "dt": "2026-12-11T17:39:00-03:00"
-  },
-  {
-   "t": "Nuvens em forma de funil são registradas por morador de Santo André",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/nuvens-em-forma-de-funil-sao-registradas-por-morador-de-santo-andre/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T17:38:00-03:00"
-  },
-  {
-   "t": "É #FAKE foto de Javier Milei rindo de Lula durante Mercosul; imagem foi feita com IA",
-   "u": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/11/e-fake-foto-de-javier-milei-rindo-de-lula-durante-mercosul-imagem-foi-feita-com-ia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T17:37:00-03:00"
   }
  ]
 }
