@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T15:25:00-03:00",
+ "atualizado": "2026-12-11T15:26:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,30 @@
  ],
  "nacional": [
   {
+   "t": "Empresas devem seguir regras para garantir a destinação correta de resíduos em SC",
+   "u": "https://g1.globo.com/sc/santa-catarina/especial-publicitario/vt-engenharia/noticia/2026/12/11/empresas-devem-seguir-regras-para-garantir-a-destinacao-correta-de-residuos-em-sc.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T15:23:00-03:00"
+  },
+  {
+   "t": "Fim do carnê do IPTU em Florianópolis: entenda o que muda em 2027",
+   "u": "https://g1.globo.com/sc/santa-catarina/especial-publicitario/prefeitura-municipal-de-florianopolis/florianopolis-uma-cidade-para-todos/noticia/2026/12/11/fim-do-carne-do-iptu-em-florianopolis-entenda-o-que-muda-em-2027.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T15:22:00-03:00"
+  },
+  {
+   "t": "PF mira esquema de entrada ilegal de canetas emagrecedoras no Brasil por Roraima",
+   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/11/pf-mira-esquema-de-entrada-ilegal-de-canetas-emagrecedoras-no-brasil-por-roraima.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T15:22:00-03:00"
+  },
+  {
+   "t": "Anvisa interdita um dos maiores laboratórios de implantes hormonais do país por irregularidades",
+   "u": "https://g1.globo.com/saude/noticia/2026/12/11/anvisa-interdita-um-dos-maiores-laboratorios-de-implantes-hormonais-do-pais-por-irregularidades.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T15:18:00-03:00"
+  },
+  {
    "t": "Após 20 anos, relógio de Estação Ferroviária volta a funcionar na cidade histórica de São João del Rei",
    "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/11/apos-20-anos-relogio-de-estacao-ferroviaria-volta-a-funcionar-na-cidade-historica-de-sao-joao-del-rei.ghtml",
    "f": "g1",
@@ -850,6 +874,12 @@
    "dt": "2026-12-11T15:07:00-03:00"
   },
   {
+   "t": "Veja a provável escalação do Palmeiras para enfrentar o Mamelodi Sundonws",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/veja-a-provavel-escalacao-do-palmeiras-para-enfrentar-o-mamelodi-sundonws/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T15:06:00-03:00"
+  },
+  {
    "t": "Riedel sanciona aumento do ICMS para 19% em MS; veja o que muda",
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/11/riedel-sanciona-aumento-do-icms-para-19percent-em-ms-veja-o-que-muda.ghtml",
    "f": "g1",
@@ -872,6 +902,12 @@
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/11/dr-daniel-anuncia-advogada-tatyane-amaral-como-nova-diretora-do-detran-pa.ghtml",
    "f": "g1",
    "dt": "2026-12-11T15:03:00-03:00"
+  },
+  {
+   "t": "Flamengo anuncia Joaquín Papa como substituto de Leonardo Jardim",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/flamengo/flamengo-anuncia-joaquin-papa-como-substituto-de-leonardo-jardim/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T15:02:00-03:00"
   },
   {
    "t": "Carlos Alberto de Nóbrega se aposenta e SBT anuncia que 'A Praça é Nossa' seguirá apenas com reprises",
@@ -920,42 +956,6 @@
    "u": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2026/12/11/megaoperacao-marca-retorno-de-periquitos-cara-suja-a-chapada-do-araripe-apos-decadas.ghtml",
    "f": "g1",
    "dt": "2026-12-11T14:54:00-03:00"
-  },
-  {
-   "t": "Argentinos suspeitos de invadir contas de empresas e causar prejuízo de R$ 2,7 milhões são presos em Florianópolis",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/11/argentinos-suspeitos-invadir-contas-empresas-causar-prejuizo-milionario-presos-florianopolis.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T14:54:00-03:00"
-  },
-  {
-   "t": "Após ficar a menos de 1 metro da cota de alerta, Rio Juruá apresenta vazante no interior do Acre",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/11/apos-ficar-a-menos-de-1-metro-da-cota-de-alerta-rio-jurua-apresenta-vazante-no-interior-do-acre.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T14:53:00-03:00"
-  },
-  {
-   "t": "Acidente entre carro e moto deixa homem ferido em Barra Mansa",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/11/acidente-entre-carro-e-moto-deixa-homem-ferido-em-barra-mansa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T14:52:00-03:00"
-  },
-  {
-   "t": "Partidos de esquerda avaliam judicializar financiamento privado de campanha",
-   "u": "https://www.cnnbrasil.com.br/politica/partidos-de-esquerda-avaliam-judicializar-financiamento-privado-de-campanha/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T14:52:00-03:00"
-  },
-  {
-   "t": "Enade 2025: desempenho no presencial é o dobro do registrado na EaD",
-   "u": "https://www.cnnbrasil.com.br/educacao/enade-2025-desempenho-no-presencial-e-o-dobro-do-registrado-na-ead/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T14:52:00-03:00"
-  },
-  {
-   "t": "Idoso é encontrado morto com sinais de violência perto de ponto turístico no litoral de SP",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/11/idoso-e-encontrado-morto-com-sinais-de-violencia-perto-de-ponto-turistico-no-litoral-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T14:49:00-03:00"
   }
  ]
 }
