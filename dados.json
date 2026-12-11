@@ -1,6 +1,21 @@
 {
- "atualizado": "2026-12-11T13:13:00-03:00",
+ "atualizado": "2026-12-11T13:23:00-03:00",
  "noticias": [
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-11",
+   "h": "13h08",
+   "t": "Corumbá tem torneio de xadrez neste sábado (12); inscrição é um quilo de alimento",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "A Crítica de Campo Grande",
+   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc1ltZUN0Q1BYUEJOTVk4cmxwblRpVm5XdzdwZ2hIZUhMbmU3aXZ2X3pLQVhqY3JrcnU4MnBJc25BYXMtSTRGa2N3aDB3TUwxZU5pY3AtQ0MyTDZwdEhnNnBZaTl2VHRQTVd0LWhlNkpodlRnWDhKdC1SY19zRmpFZkQ4SzhEc2lD?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 89,
+   "p": "n/89-corumba-tem-torneio-de-xadrez-neste-sabado-12-inscricao-e-um-quilo-de.html",
+   "pi": "n/89.jpg"
+  },
   {
    "c": "Cultura",
    "lo": 0,
@@ -171,21 +186,6 @@
    "id": 74,
    "p": "n/74-oeiras-recebe-tres-premiacoes-estaduais-na-area-da-educacao-em-cerimon.html",
    "pi": "n/74.jpg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-10",
-   "h": "14h30",
-   "t": "Com Nicolas Prattes, Sabrina Sato transforma camisa xadrez em peça-chave de look casual chic",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "FFW",
-   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZUkydk5mcW1RQ2pxdXdIeDNVcEM1bzR6Z0F0bTBCVVViUzFTeU5kM1U5S1VhRHpFT0syN1lIcTFiRFhBT2hMb3c1Q1pLcEwyckVUUWRUUkh2WWRUOFVWNkNRdUtwNGRJSTRjbEcyVVZBekZwT21mYnhqaFdiNEJUYWFZTTYyOW5qV2t3WE5JZmFFTXZDYUZ6RFRscGxuWWdWUnRtM0xHTnRJcVV5blc2cWRZdkVmSEFsODA3Q1pYM2IxR1E?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 73,
-   "p": "n/73-com-nicolas-prattes-sabrina-sato-transforma-camisa-xadrez-em-peca-chav.html",
-   "pi": "n/73.jpg"
   },
   {
    "c": "Cidade",
@@ -716,8 +716,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612111206",
- "voz_t": "81662af4ee",
+ "voz": "202612111323",
+ "voz_t": "1dfcda5c09",
  "urgente": [
   {
    "t": "Perfuração de poços e bombas flutuantes estão entre as medidas para evitar rodízio de água na Grande Aracaju",
@@ -777,6 +777,48 @@
   }
  ],
  "nacional": [
+  {
+   "t": "Rafael Fonteles define chefias do Detran e do Iaspi e anuncia mais seis nomes para gestão",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/rafael-fonteles-detran-iaspi-nomes-para-gestao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T13:19:00-03:00"
+  },
+  {
+   "t": "Empresário é preso após apreensão de mais de 2 mil peças automotivas irregulares em Campinas",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/11/empresario-e-preso-apos-apreensao-de-mais-de-2-mil-pecas-automotivas-irregulares-em-campinas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T13:18:00-03:00"
+  },
+  {
+   "t": "Corpo de bombeiros faz buscas por homem desaparecido no Rio Grande em Miguelópolis, SP",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/11/corpo-de-bombeiros-faz-buscas-por-homem-desaparecido-no-rio-grande-em-miguelopolis-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T13:17:00-03:00"
+  },
+  {
+   "t": "Marinha foi avisada sobre naufrágio cerca de um dia após barco sumir; 15 pessoas estão desaparecidas",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/11/marinha-naufragio-desaparecidos-rs.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T13:16:00-03:00"
+  },
+  {
+   "t": "Casal é morto a tiros dentro de casa na Bahia; irmão de uma das vítimas fica ferido",
+   "u": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/11/casal-e-morto-a-tiros-dentro-de-casa-na-bahia-irmao-de-uma-das-vitimas-fica-ferido.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T13:13:00-03:00"
+  },
+  {
+   "t": "Setor de serviços recua 1,7% e turismo fica estável no RN em outubro",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/11/setor-de-servicos-recua-17percent-e-turismo-fica-estavel-no-rn-em-outubro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T13:11:00-03:00"
+  },
+  {
+   "t": "Caminhão da coleta de lixo atola na rua após o asfalto afundar em Bady Bassitt",
+   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/11/caminhao-da-coleta-de-lixo-atola-na-rua-apos-o-asfalto-afundar-em-bady-bassitt.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T13:11:00-03:00"
+  },
   {
    "t": "Homem de 59 anos é encontrado morto enterrado em área de mata em Piracaia",
    "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/11/homem-de-59-anos-e-encontrado-morto-enterrado-em-area-de-mata-em-piracaia.ghtml",
@@ -868,6 +910,12 @@
    "dt": "2026-12-11T12:57:00-03:00"
   },
   {
+   "t": "Assista ao EPTV1",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv1.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:56:00-03:00"
+  },
+  {
    "t": "Justiça mantém prisão de deputado eleito Neto Coelho na Bahia",
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/11/justica-mantem-prisao-de-deputado-eleito-neto-coelho-na-bahia.ghtml",
    "f": "g1",
@@ -908,54 +956,6 @@
    "u": "https://g1.globo.com/pa/para/ao-vivo/assista-aos-telejornais-da-tv-liberal.ghtml",
    "f": "g1",
    "dt": "2026-12-11T12:48:00-03:00"
-  },
-  {
-   "t": "Polícia Federal incinera mais de 200 kg de 'supermaconha' apreendidos na BR-222, em Marabá",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/11/policia-federal-incinera-mais-de-200-kg-de-supermaconha-apreendidos-na-br-222-em-maraba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T12:47:00-03:00"
-  },
-  {
-   "t": "Bombeiros encontram corpo de homem que desapareceu após caiaque virar em represa em Itumirim, MG",
-   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/11/bombeiros-encontram-corpo-de-homem-que-desapareceu-apos-caiaque-virar-em-represa-em-itumirim-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T12:47:00-03:00"
-  },
-  {
-   "t": "Flávio diz que encontrará Valdemar nesta sexta e não voltará ao Brasil",
-   "u": "https://www.cnnbrasil.com.br/politica/flavio-diz-que-encontrara-valdemar-nesta-sexta-e-nao-voltara-ao-brasil/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T12:45:00-03:00"
-  },
-  {
-   "t": "Governador eleito de RR anuncia esposa como secretária de Desenvolvimento Humano e Social",
-   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/11/governador-eleito-de-rr-anuncia-esposa-como-secretaria-de-desenvolvimento-humano-e-social.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T12:44:00-03:00"
-  },
-  {
-   "t": "O que pode causar prisão de ventre? Veja as mais comuns",
-   "u": "https://g1.globo.com/sp/campinas-regiao/especial-publicitario/rede-drogal/noticia/2026/12/11/o-que-pode-causar-prisao-de-ventre-veja-as-mais-comuns.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T12:39:00-03:00"
-  },
-  {
-   "t": "Democratas investigam uso de R$ 1,7 bilhão de acordo com TikTok para arco do triunfo de Trump",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/democratas-investigam-uso-de-r-17-bilhao-de-acordo-com-tiktok-para-arco-do-triunfo-de-trump.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T12:38:00-03:00"
-  },
-  {
-   "t": "Empresa alvo da PF por receber R$ 270 milhões do governo de Roraima tem só três funcionários",
-   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/11/empresa-alvo-da-pf-por-receber-r-270-milhoes-do-governo-de-roraima-tem-so-tres-funcionarios.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T12:38:00-03:00"
-  },
-  {
-   "t": "Mesmo com restrições, China habilita mais três plantas bovinas brasileiras",
-   "u": "https://www.cnnbrasil.com.br/agro/mesmo-com-restricoes-china-habilita-mais-tres-plantas-bovinas-brasileiras/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T12:37:00-03:00"
   }
  ]
 }
