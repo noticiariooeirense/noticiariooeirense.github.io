@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T19:40:00-03:00",
+ "atualizado": "2026-12-11T19:41:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "AO VIVO: assista à programação da NSC TV",
+   "u": "https://g1.globo.com/sc/santa-catarina/ao-vivo/assista-ao-vivo-aos-telejornais-da-nsc.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T19:38:00-03:00"
+  },
+  {
    "t": "Dr. Furlan se torna o primeiro governador diplomado no Brasil após as eleições de outubro",
    "u": "https://g1.globo.com/ap/amapa/eleicoes/2026/noticia/2026/12/11/dr-furlan-se-torna-o-primeiro-governador-diplomado-no-brasil-apos-as-eleicoes-de-outubro.ghtml",
    "f": "g1",
@@ -829,6 +835,18 @@
    "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/11/mesa-diretora-sorocaba.ghtml",
    "f": "g1",
    "dt": "2026-12-11T19:28:00-03:00"
+  },
+  {
+   "t": "Ipsos/Ipec: educação é única área do governo Lula com saldo positivo",
+   "u": "https://www.cnnbrasil.com.br/politica/ipsos-ipec-educacao-e-unica-area-do-governo-lula-com-saldo-positivo/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T19:27:00-03:00"
+  },
+  {
+   "t": "Axia Energia (ex-Eletobras) aprova resgate de R$ 4 bilhões em ações PNC",
+   "u": "https://www.cnnbrasil.com.br/infra/axia-energia-ex-eletobras-aprova-resgate-de-r-4-bilhoes-em-acoes-pnc/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T19:26:00-03:00"
   },
   {
    "t": "Água com sapos mortos e alojamento precário de trabalhadores levam à condenação por trabalho escravo no TO",
@@ -933,28 +951,10 @@
    "dt": "2026-12-11T19:06:00-03:00"
   },
   {
-   "t": "Assista ao JRO2 desta sexta-feira, 11",
-   "u": "https://g1.globo.com/ro/rondonia/ao-vivo/assista-ao-jro2-desta-sexta-feira-11.ghtml",
-   "f": "g1",
+   "t": "Presença de negros na pós-graduação chega a 35%; brancos são maioria",
+   "u": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/presenca-de-negros-na-pos-graduacao-chega-35-brancos-sao-maioria",
+   "f": "Agência Brasil",
    "dt": "2026-12-11T19:04:00-03:00"
-  },
-  {
-   "t": "Assista ao Boa Noite Espírito Santo",
-   "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-boa-noite-espirito-santo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T19:03:00-03:00"
-  },
-  {
-   "t": "Petróleo cai após votação nos EUA para conter guerra e queda de Netanyahu",
-   "u": "https://www.cnnbrasil.com.br/economia/money/mercado/petroleo-cai-apos-votacao-nos-eua-para-conter-guerra-e-queda-de-netanyahu/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T18:59:00-03:00"
-  },
-  {
-   "t": "Siga o EPTV 2 Ribeirão e Franca",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T18:59:00-03:00"
   }
  ]
 }
