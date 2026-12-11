@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T20:54:00-03:00",
+ "atualizado": "2026-12-10T21:04:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,36 @@
  ],
  "nacional": [
   {
+   "t": "Monitorado por tornozeleira eletrônica é morto a tiros no quintal de casa em Rio Branco",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/10/monitorado-por-tornozeleira-eletronica-e-morto-a-tiros-no-quintal-de-casa-em-rio-branco.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T20:58:00-03:00"
+  },
+  {
+   "t": "Gadi Eisenkot assume Israel após saída de Netanyahu e promete investigar falhas de segurança",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/10/gadi-eisenkot-assume-israel-apos-saida-de-netanyahu-e-promete-investigar-falhas-de-seguranca.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T20:56:00-03:00"
+  },
+  {
+   "t": "CNN Talks – Segurança Pública: veja fotos do evento",
+   "u": "https://www.cnnbrasil.com.br/nacional/brasil/cnn-talks-seguranca-publica-veja-fotos-do-evento/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T20:54:00-03:00"
+  },
+  {
+   "t": "Tempo segue instável em Piracicaba e Capivari, com alerta laranja para chuva intensa, aponta Inmet",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/10/tempo-segue-instavel-em-piracicaba-e-capivari-com-alerta-laranja-para-chuva-intensa-aponta-inmet.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T20:51:00-03:00"
+  },
+  {
+   "t": "Reportagem da EPTV vence categoria do 26º Prêmio Feac de Jornalismo",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/10/reportagem-da-eptv-vence-categoria-do-26o-premio-feac-de-jornalismo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T20:50:00-03:00"
+  },
+  {
    "t": "Pai do ex-jogador Zé Elias morre após caminhão tombar na Serra de Ubatuba",
    "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/10/pai-do-ex-jogador-ze-elias-morre-apos-caminhao-tombar-na-serra-de-ubatuba.ghtml",
    "f": "g1",
@@ -806,6 +836,18 @@
    "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/10/tv-sergipe-marinha.ghtml",
    "f": "g1",
    "dt": "2026-12-10T20:43:00-03:00"
+  },
+  {
+   "t": "Copa do Brasil 2027: veja todos os confrontos da primeira fase",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/copa-do-brasil-2027-veja-todos-os-confrontos-da-primeira-fase/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T20:42:00-03:00"
+  },
+  {
+   "t": "Ministro diz que não foi consultado sobre “jabuti” da 6×1 em PEC do ajuste",
+   "u": "https://www.cnnbrasil.com.br/politica/ministro-diz-que-nao-foi-consultado-sobre-jabuti-da-6x1-em-pec-do-ajuste/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T20:40:00-03:00"
   },
   {
    "t": "Salva-vidas morre afogado em piscina de clube em Penápolis",
@@ -868,6 +910,12 @@
    "dt": "2026-12-10T20:16:00-03:00"
   },
   {
+   "t": "Dólar sobe 1,71% e fecha próximo de R$ 5,80 em dia de aversão ao risco",
+   "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-171-e-fecha-proximo-de-r-580-em-dia-de-aversao-ao-risco",
+   "f": "Agência Brasil",
+   "dt": "2026-12-10T20:15:00-03:00"
+  },
+  {
    "t": "Hotéis e pousadas no litoral de SP têm diárias de R$ 333 a R$ 631 na temporada de verão; confira",
    "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/10/hoteis-e-pousadas-no-litoral-de-sp-tem-diarias-de-r-333-a-r-631-na-temporada-de-verao-confira.ghtml",
    "f": "g1",
@@ -908,54 +956,6 @@
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/10/rainha-das-rainhas-2027-conheca-as-19-candidatas-que-disputam-o-titulo-em-belem.ghtml",
    "f": "g1",
    "dt": "2026-12-10T20:02:00-03:00"
-  },
-  {
-   "t": "Dois homens são presos transportando 400 kg de maconha em rodovia de Regente Feijó",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/10/dois-homens-sao-presos-transportando-400-kg-de-maconha-em-rodovia-de-regente-feijo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T20:00:00-03:00"
-  },
-  {
-   "t": "Tubarão 'invade' o Rio Capibaribe e é filmado nadando entre pontes no Recife; VÍDEO",
-   "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/10/tubarao-invade-o-rio-capibaribe-e-e-filmado-nadando-entre-pontes-no-recife-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T20:00:00-03:00"
-  },
-  {
-   "t": "Prefeitura entrega Praça da Vela com novos espaços de lazer e esporte",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/prefeitura-de-sao-sebastiao-sao-sebastiao-bem-cuidada/noticia/2026/12/10/prefeitura-entrega-praca-da-vela-com-novos-espacos-de-lazer-e-esporte.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T20:00:00-03:00"
-  },
-  {
-   "t": "Cidade de SP prevê destinar 11% dos resíduos à reciclagem até 2040 e instalar usinas para queimar 4 mil toneladas de lixo por dia",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/10/cidade-de-sp-preve-destinar-11percent-dos-residuos-a-reciclagem-ate-2040-e-instalar-usinas-para-queimar-4-mil-toneladas-de-lixo-por-dia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T19:59:00-03:00"
-  },
-  {
-   "t": "Wall Street cai com preocupações sobre IA e expectativa de juros mais altos",
-   "u": "https://www.cnnbrasil.com.br/economia/money/mercado/wall-street-cai-com-preocupacoes-sobre-ia-e-expectativa-de-juros-mais-altos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T19:58:00-03:00"
-  },
-  {
-   "t": "Desoneração de gasolina e etanol é prorrogada até fim do ano",
-   "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desoneracao-de-gasolina-e-etanol-e-prorrogada-ate-fim-do-ano",
-   "f": "Agência Brasil",
-   "dt": "2026-12-10T19:56:00-03:00"
-  },
-  {
-   "t": "Investidores chineses têm cerca de R$ 60 mil furtados durante viagem a negócios em Goiás, diz polícia",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/10/investidores-chineses-tem-cerca-de-r-60-mil-furtados-durante-viagem-a-negocios-em-goias-diz-policia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T19:56:00-03:00"
-  },
-  {
-   "t": "Ensaio de Carnaval da Sucata, Cantata Doce e Semana Viva Gonzaga; confira agenda cultural do g1 em Caruaru",
-   "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/10/ensaio-de-carnaval-da-sucata-cantata-doce-e-semana-viva-gonzaga-confira-agenda-cultural-do-g1-em-caruaru.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T19:54:00-03:00"
   }
  ]
 }
