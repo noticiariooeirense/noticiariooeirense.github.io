@@ -1,6 +1,20 @@
 {
- "atualizado": "2026-12-11T08:52:00-03:00",
+ "atualizado": "2026-12-11T09:02:00-03:00",
  "noticias": [
+  {
+   "c": "Polícia",
+   "lo": 0,
+   "d": "2026-12-11",
+   "h": "08h55",
+   "t": "Suspeito de ameaçar a própria mãe é detido em Elesbão Veloso",
+   "s": "Um homem identificado pelas iniciais F.D.S.",
+   "f": "Portal Integração",
+   "u": "https://portalintegracao.com.br/suspeito-de-ameacar-a-propria-mae-e-detido-em-elesbao-veloso/",
+   "k": "police",
+   "id": 77,
+   "p": "n/77-suspeito-de-ameacar-a-propria-mae-e-detido-em-elesbao-veloso.html",
+   "pi": "n/77.jpg"
+  },
   {
    "c": "Região",
    "lo": 0,
@@ -551,20 +565,6 @@
    "id": 33,
    "p": "n/33-piaui-tem-r-5-3-bilhoes-em-projetos-de-agroindustria-previstos-com-pro.html",
    "pi": "n/33.jpg"
-  },
-  {
-   "c": "Cultura",
-   "lo": 1,
-   "d": "2026-12-05",
-   "h": "15h50",
-   "t": "Colégio Paulo Freire celebra 34 anos com o espetáculo (RE)VIVER na XXIX Mostra Cultural",
-   "s": "Escola comemorou o aniversário com apresentação dos alunos.",
-   "f": "Mural da Vila",
-   "u": "https://www.muraldavila.com.br/noticias/colegio-paulo-freire-celebra-34-anos-de-historia-com-espetaculo-reviver-na-xxix-mostra-cultural-89252.html",
-   "k": "stage",
-   "id": 14,
-   "p": "n/14-colegio-paulo-freire-celebra-34-anos-com-o-espetaculo-re-viver-na-xxix.html",
-   "pi": "n/14.jpg"
   }
  ],
  "agenda": [
@@ -716,8 +716,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612110831",
- "voz_t": "0c0e4775af",
+ "voz": "202612110902",
+ "voz_t": "82fea0ddd4",
  "urgente": [
   {
    "t": "Marcelo Portugal Gouvêa é eleito presidente do São Paulo até 2029",
@@ -777,6 +777,72 @@
   }
  ],
  "nacional": [
+  {
+   "t": "Bombeiros resgatam idosa de poço de 12 metros em Mosqueiro, em Belém",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/11/bombeiros-resgatam-idosa-de-poco-de-12-metros-em-mosqueiro-em-belem.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T08:58:00-03:00"
+  },
+  {
+   "t": "Metrô BH amplia viagens devido a paralisação de funcionários em estações de BH e região",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/11/metro-bh-amplia-viagens-devido-a-paralisacao-de-funcionarios-em-estacoes-de-bh-e-regiao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T08:57:00-03:00"
+  },
+  {
+   "t": "Parada da Diversidade tem oficinas gratuitas e shows na Rua Chile em Natal",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/11/parada-da-diversidade-tem-oficinas-gratuitas-e-shows-na-rua-chile-em-natal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T08:53:00-03:00"
+  },
+  {
+   "t": "Colisão entre moto e caminhonete deixa duas pessoas feridas e trânsito lento na Zona Sul de Aracaju",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/11/colisao-entre-moto-e-caminhonete-na-zona-sul-de-aracaju.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T08:53:00-03:00"
+  },
+  {
+   "t": "Departamento do Trabalho dos EUA suspende pedidos de green card da Kroger e abre investigação",
+   "u": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/11/departamento-do-trabalho-dos-eua-suspende-pedidos-de-green-card-da-kroger-e-abre-investigacao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T08:52:00-03:00"
+  },
+  {
+   "t": "'Eu sentia dores insuportáveis por anos, mas os médicos perguntavam se aquilo era só coisa da minha cabeça'",
+   "u": "https://g1.globo.com/saude/noticia/2026/12/11/eu-sentia-dores-insuportaveis-por-anos-mas-os-medicos-perguntavam-se-aquilo-era-so-coisa-da-minha-cabeca.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T08:52:00-03:00"
+  },
+  {
+   "t": "Tripulante desaparece após ser baleado e jogado no Rio Solimões durante ataque de piratas no AM",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/11/tripulante-desaparece-apos-ser-baleado-e-jogado-no-rio-solimoes-durante-ataque-de-piratas-no-am.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T08:51:00-03:00"
+  },
+  {
+   "t": "TJ-RJ reduz penas de 2 condenados pelo assassinato de Fernando Iggnacio",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/tj-rj-penas-condenados-assassinato-fernando-iggnacio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T08:51:00-03:00"
+  },
+  {
+   "t": "VÍDEO: Empresário que caiu em cratera na Zona Norte de SP relata desespero dele e da esposa durante acidente: 'foram momentos terríveis'",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/video-empresario-que-caiu-em-cratera-na-zona-norte-de-sp-relata-desespero-dele-e-da-esposa-durante-acidente-foram-momentos-terriveis.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T08:51:00-03:00"
+  },
+  {
+   "t": "'Vai fazer muita falta': fiéis participam de velório e missas após morte de padre no ES",
+   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/11/vai-fazer-muita-falta-fieis-participam-de-velorio-e-missas-apos-morte-de-padre-no-es.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T08:50:00-03:00"
+  },
+  {
+   "t": "Colisão entre três carretas e um carro deixa dois mortos e dois feridos na BR-101, em Pilar",
+   "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/11/colisao-entre-tres-carretas-e-um-carro-deixa-dois-mortos-e-dois-feridos-na-br-101-em-pilar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T08:49:00-03:00"
+  },
   {
    "t": "Bombeiros resgatam corpo de homem que desapareceu após pular no mar para fugir da PM em Olinda; VÍDEO",
    "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/11/bombeiros-resgatam-corpo-de-homem-que-desapareceu-apos-pular-no-mar-para-fugir-da-pm-em-olinda-video.ghtml",
@@ -890,72 +956,6 @@
    "u": "https://g1.globo.com/rj/rio-de-janeiro/videos-bom-dia-rio/playlist/videos-bom-dia-rio-de-sexta-11-de-dezembro-de-2026.ghtml",
    "f": "g1",
    "dt": "2026-12-11T08:27:00-03:00"
-  },
-  {
-   "t": "Motorista de carro morre em batida com caminhão na BR-354, em MG",
-   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/11/motorista-de-carro-morre-em-batida-com-caminhao-na-br-354-em-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T08:27:00-03:00"
-  },
-  {
-   "t": "Menino de 5 anos morre após cair de bicicleta e ser atropelado por motorista embriagado em Nova Odessa",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/11/menino-de-5-anos-morre-apos-cair-de-bicicleta-e-ser-atropelado-por-motorista-embriagado-em-nova-odessa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T08:26:00-03:00"
-  },
-  {
-   "t": "Motorista de aplicativo morre esfaqueado no DF; adolescente de 14 anos confessa",
-   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/11/motorista-de-aplicativo-morre-esfaqueado-durante-corrida-no-df-adolescente-de-14-anos-confessa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T08:25:00-03:00"
-  },
-  {
-   "t": "Mário Moraes, sambista e produtor cultural maranhense, morre aos 66 anos",
-   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/11/morre-mario-moraes-sambista-e-produtor-cultural-do-ma.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T08:25:00-03:00"
-  },
-  {
-   "t": "Com itens vencidos há até 7 anos, loja tem mais de 1,5 tonelada de produtos apreendidos, diz Procon",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/11/com-itens-vencidos-ha-ate-7-anos-loja-tem-mais-de-15-tonelada-de-produtos-apreendidos-diz-procon.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T08:24:00-03:00"
-  },
-  {
-   "t": "Amigos e familiares pedem doações de sangue para jovem baleada em tentativa de feminicídio em São Gonçalo",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/amigos-e-familiares-pedem-doacoes-de-sangue-para-jovem-baleada-em-tentativa-de-feminicidio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T08:22:00-03:00"
-  },
-  {
-   "t": "Fundação Sara realiza bazar de Natal com mais de mil produtos em Montes Claros",
-   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/11/fundacao-sara-realiza-bazar-de-natal-com-mais-de-mil-produtos-em-montes-claros.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T08:22:00-03:00"
-  },
-  {
-   "t": "Agora ex-Cruzeiro, Fagner revela mágoa com saída do Corinthians: “Chateou”",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/agora-ex-cruzeiro-fagner-revela-magoa-com-saida-do-corinthians-chateou/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T08:19:00-03:00"
-  },
-  {
-   "t": "Justiça determina estudos de segurança para o carnaval de rua em SP antes da autorização dos desfiles de 2027",
-   "u": "https://g1.globo.com/sp/sao-paulo/carnaval/2027/noticia/2026/12/11/justica-determina-estudos-de-seguranca-para-o-carnaval-de-rua-em-sp-antes-da-autorizacao-dos-desfiles-de-2027.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T08:18:00-03:00"
-  },
-  {
-   "t": "Acusado de matar ex com facada e marteladas é condenado a 41 anos de prisão",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/11/acusado-de-matar-ex-com-facada-e-marteladas-e-condenado-a-41-anos-de-prisao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T08:17:00-03:00"
-  },
-  {
-   "t": "Fachin marca julgamento da escala 5x2",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/11/fachin-marca-julgamento-da-escala-5x2.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T08:16:00-03:00"
   }
  ]
 }
