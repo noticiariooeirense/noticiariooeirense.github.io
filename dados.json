@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T10:23:00-03:00",
+ "atualizado": "2026-12-11T10:33:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -720,6 +720,13 @@
  "voz_t": "b09bccb3e3",
  "urgente": [
   {
+   "t": "General ucraniano morre em explosão de carro em Kiev",
+   "s": "Serhii Sirchenko era vice-comandante do Comando Operacional Norte e atuava no conflito contra a Rússia",
+   "u": "https://www.cnnbrasil.com.br/internacional/general-ucraniano-morre-em-explosao-de-carro-em-kiev/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T10:24:00-03:00"
+  },
+  {
    "t": "Ataque russo contra micro-ônibus e explosão de carro em Kiev deixam 9 mortos na Ucrânia",
    "s": "Nove pessoas morreram na Ucrânia nesta sexta-feira (11) em um ataque russo contra um micro-ônibus no sul do país e na explosão de um veículo em Kiev,...",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/11/ataque-russo-contra-micro-onibus-e-explosao-de-carro-em-kiev-deixam-9-mortos.ghtml",
@@ -767,16 +774,81 @@
    "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/10/queimada-no-norte-do-pais-causou-apagao-em-roraima-amazonas-e-para.ghtml",
    "f": "g1",
    "dt": "2026-12-10T21:21:00-03:00"
-  },
-  {
-   "t": "Terremoto de magnitude 4,6 atinge Venezuela, diz agência dos EUA",
-   "s": "Presidente interina Delcy Rodríguez afirmou que não houve relatos de danos significativos;",
-   "u": "https://www.cnnbrasil.com.br/internacional/terremoto-de-magnitude-46-atinge-venezuela-diz-agencia-dos-eua/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T19:16:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Matrículas em escolas da rede municipal de Fortaleza abrem na segunda-feira (14)",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/11/matriculas-em-escolas-da-rede-municipal-de-fortaleza-abrem-na-segunda-feira-14.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T10:32:00-03:00"
+  },
+  {
+   "t": "Dois homens são presos na mesma rua por maus-tratos a cachorros, no Paraná: 'Ambientes insalubres'",
+   "u": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/11/presos-mesma-rua-maus-tratos-cachorros-parana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T10:29:00-03:00"
+  },
+  {
+   "t": "Vídeo mostra duelo de facas no meio da rua que termina com um morto e outro ferido em Petrolina",
+   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/11/video-mostra-duelo-de-facas-no-meio-da-rua-que-termina-com-um-morto-e-outro-ferido-em-petrolina.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T10:27:00-03:00"
+  },
+  {
+   "t": "Águas de Manaus usa IA para prever nível do rio Negro e apoiar abastecimento",
+   "u": "https://g1.globo.com/am/amazonas/especial-publicitario/aguas-de-manaus/aguas-de-manaus/noticia/2026/12/11/aguas-de-manaus-usa-ia-para-prever-nivel-do-rio-negro-e-apoiar-abastecimento.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T10:27:00-03:00"
+  },
+  {
+   "t": "Capotamento de caminhão deixa um morto e dois feridos na MGC-146, em MG",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/11/capotamento-de-caminhao-deixa-um-morto-e-dois-feridos-na-mgc-146-em-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T10:25:00-03:00"
+  },
+  {
+   "t": "Homem que chutou e quebrou imagem de Jesus é preso em MG; veja VÍDEO",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/11/homem-que-chutou-e-quebrou-imagem-de-jesus-e-preso-em-lavras-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T10:24:00-03:00"
+  },
+  {
+   "t": "Sebrae investe R$ 2,4 milhões no desenvolvimento econômico dos Inhamuns",
+   "u": "https://g1.globo.com/ce/ceara/especial-publicitario/especial-publicitario-sebrae-ceara/inovacao-e-negocios/noticia/2026/12/11/sebrae-investe-r-24-milhoes-no-desenvolvimento-economico-dos-inhamuns.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T10:24:00-03:00"
+  },
+  {
+   "t": "General ucraniano morre em explosão de carro em Kiev",
+   "u": "https://www.cnnbrasil.com.br/internacional/general-ucraniano-morre-em-explosao-de-carro-em-kiev/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T10:24:00-03:00"
+  },
+  {
+   "t": "Homem é espancado após suspeita de atear fogo em casa na Santa Lúcia, em Maceió",
+   "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/11/homem-e-espancado-apos-suspeita-de-atear-fogo-em-casa-na-santa-lucia-em-maceio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T10:23:00-03:00"
+  },
+  {
+   "t": "Juiz de Fora tem queda de nascimentos, mortes e divórcios em 2025, aponta IBGE",
+   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/11/juiz-de-fora-tem-queda-de-nascimentos-mortes-e-divorcios-em-2025-aponta-ibge.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T10:22:00-03:00"
+  },
+  {
+   "t": "IFPB vai abrir mais de 2 mil vagas no Sisu 2027",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/11/ifpb-vai-abrir-mais-de-2-mil-vagas-no-sisu-2027.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T10:22:00-03:00"
+  },
+  {
+   "t": "Polícia investiga ex-presidente da Gaviões por vídeo de ameaça a jogadores",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/policia-investiga-ex-presidente-da-gavioes-por-video-de-ameaca-a-jogadores/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T10:22:00-03:00"
+  },
   {
    "t": "Devinho Novaes, Luiz Lins, programação natalina e mais: o que fazer em SE neste fim de semana",
    "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/11/devinho-novaes-luiz-lins-programacao-natalina-e-mais-o-que-fazer-em-se-neste-fim-de-semana.ghtml",
@@ -838,6 +910,12 @@
    "dt": "2026-12-11T10:11:00-03:00"
   },
   {
+   "t": "Veste amplia vendas com estratégia que integra lojas físicas e e-commerce",
+   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/veste-amplia-vendas-com-estrategia-que-integra-lojas-fisicas-e-e-commerce/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T10:10:00-03:00"
+  },
+  {
    "t": "Suspeito de assaltar relojoaria e agredir dono de 78 anos é preso em Ribeirão Preto, SP",
    "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/11/suspeito-de-assaltar-relojoaria-e-agredir-dono-de-78-anos-e-preso-em-ribeirao-preto-sp.ghtml",
    "f": "g1",
@@ -878,84 +956,6 @@
    "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/11/primos-sao-presos-por-assassinato-de-fisioterapeuta-em-vila-velha-suspeito-foi-localizado-em-casa-de-pai-de-santo-e-confessou-o-crime.ghtml",
    "f": "g1",
    "dt": "2026-12-11T10:03:00-03:00"
-  },
-  {
-   "t": "4 anos - Promessas de Rafael Fonteles: governador do Piauí mais do que dobrou escolas em tempo integral, mas não criou 80 mil vagas de emprego",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/4-anos-promessas-de-rafael-fonteles-governador-do-piaui-mais-do-que-dobrou-escolas-em-tempo-integral-mas-nao-criou-80-mil-vagas-de-emprego.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T10:03:00-03:00"
-  },
-  {
-   "t": "Chuva de mais de 150 mm interdita duas rodovias em Porto Murtinho; veja rotas alternativas",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/11/chuva-de-mais-de-150-mm-interdita-duas-rodovias-em-porto-murtinho-veja-rotas-alternativas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T10:03:00-03:00"
-  },
-  {
-   "t": "Motociclista fica ferido após bater em cavalo solto na Avenida Quarto Centenário, em São Luís",
-   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/11/motociclista-fica-ferido-apos-bater-em-cavalo-solto-na-avenida-quarto-centenario-em-sao-luis.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T10:01:00-03:00"
-  },
-  {
-   "t": "'A gente achou que ia morrer', diz sobrevivente de naufrágio de barco no RS; 15 seguem desaparecidos",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/11/entrevista-sobrevivente-naufragio-barco-rio-grande-do-sul.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T10:01:00-03:00"
-  },
-  {
-   "t": "Mais de 40 cães e gatos são resgatados em situação de maus-tratos em chácara do interior de SP",
-   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/11/caes-e-gatos-sao-resgatados-em-situacao-de-maus-tratos-em-chacara-do-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T10:00:00-03:00"
-  },
-  {
-   "t": "Pedágio eletrônico começa a ser cobrado dia 1º de janeiro em cinco pontos das regiões de Sorocaba e Itapetininga",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/11/pedagio-eletronico-cobrado-dia-1o-de-janeiro-em-sorocaba-e-itapetininga.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T10:00:00-03:00"
-  },
-  {
-   "t": "CAC suspeito de matar sargento da PM em Cuiabá é solto após audiência de custódia",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/11/cac-suspeito-de-matar-sargento-da-pm-em-cuiaba-e-solto-apos-audiencia-de-custodia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:59:00-03:00"
-  },
-  {
-   "t": "Cerca de 28 bairros podem ficar sem água devido a manutenção em estação de tratamento em Teresina; veja quais",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/agua-teresina.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:59:00-03:00"
-  },
-  {
-   "t": "Réu pela morte de Jeff Machado diz em júri que miliciano matou ator e que polícia não quis periciar seu celular",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/depoimento-bruno-morte-jeff-machado.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:58:00-03:00"
-  },
-  {
-   "t": "Uma pessoa morre e outra é socorrida após suposto vazamento de gás em usina no interior de SP",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/11/acidente-usina-em-narandiba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:58:00-03:00"
-  },
-  {
-   "t": "Trabalhador morre atropelado enquanto atuava no sistema Pare e Siga de obra na BR-423, em Cachoeirinha",
-   "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/11/trabalhador-morre-atropelado-enquanto-atuava-no-sistema-pare-e-siga-de-obra-na-br-423-em-cachoeirinha.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:57:00-03:00"
-  },
-  {
-   "t": "Motorista desvia de buraco, bate carro em poste e deixa rua interditada em Campo Grande",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/11/motorista-desvia-de-buraco-bate-carro-em-poste-e-deixa-rua-interditada-em-campo-grande.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:57:00-03:00"
-  },
-  {
-   "t": "Rota do Pequi: trecho de 211 km com previsão de investimento de R$ 7,8 bilhões deve ser leiloado nesta sexta-feira",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/11/rota-do-pequi-trecho-de-211-km-com-previsao-de-investimento-de-r-78-bilhoes-deve-ser-leiloado-nesta-sexta-feira.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:57:00-03:00"
   }
  ]
 }
