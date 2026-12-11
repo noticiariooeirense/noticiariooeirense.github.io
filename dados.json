@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T07:07:00-03:00",
+ "atualizado": "2026-12-11T07:17:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,54 @@
  ],
  "nacional": [
   {
+   "t": "Cidade Ocidental é o município com mais divórcios do que casamentos do país, diz IBGE",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/11/cidade-ocidental-e-o-municipio-com-mais-divorcios-do-que-casamentos-do-pais-diz-ibge.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T07:10:00-03:00"
+  },
+  {
+   "t": "Aluna da Unesp de Itapeva vence prêmio com dispositivo para reduzir tremores do Parkinson: 'Propósito'",
+   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/11/aluna-da-unesp-de-itapeva-vence-premio-com-dispositivo-para-reduzir-tremores-do-parkinson-proposito.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T07:10:00-03:00"
+  },
+  {
+   "t": "Jovem de 21 anos pedala mais de 4 mil km do interior de SP até o 'fim do mundo': 'Aproveitar cada quilômetro'",
+   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/11/jovem-de-21-anos-pedala-mais-de-4-mil-km-do-interior-de-sp-ate-o-fim-do-mundo-aproveitar-cada-quilometro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T07:09:00-03:00"
+  },
+  {
+   "t": "Sobreviventes de barco que sumiu no RS ficam 36 horas à deriva; 15 seguem desaparecidos",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/11/barco-pesqueiro-desaparecidos-resgate-litoral-rs.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T07:07:00-03:00"
+  },
+  {
+   "t": "Programação natalina e música à luz de velas estão entre as atrações do fim de semana no Sul de Minas; confira agenda",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/11/agenda-cultural.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T07:06:00-03:00"
+  },
+  {
+   "t": "Prefeitura de Três Corações e Hospital São Sebastião fecham acordo para manter pronto atendimento",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/11/prefeitura-de-tres-coracoes-e-hospital-sao-sebastiao-fecham-acordo-para-manter-pronto-atendimento.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T07:06:00-03:00"
+  },
+  {
+   "t": "Cidadania espanhola ficará mais distante para brasileiros com novo governo de direita?",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/cidadania-espanhola-ficara-mais-distante-para-brasileiros-com-novo-governo-de-direita.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T07:06:00-03:00"
+  },
+  {
+   "t": "Assista ao Bom Dia Amapá desta sexta (11)",
+   "u": "https://g1.globo.com/ap/ao-vivo/assista-ao-bom-dia-amapa-desta-quinta-10.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T07:05:00-03:00"
+  },
+  {
    "t": "Alcione, Circo Celestia, Mostra de Teatro e mais: veja a agenda cultural do fim de semana na Paraíba",
    "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/11/alcione-circo-celestia-mostra-de-teatro-e-mais-veja-a-agenda-cultural-do-fim-de-semana-na-paraiba.ghtml",
    "f": "g1",
@@ -908,54 +956,6 @@
    "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/11/jovem-e-morto-a-tiros-apos-ter-casa-invadida-na-grande-joao-pessoa.ghtml",
    "f": "g1",
    "dt": "2026-12-11T06:32:00-03:00"
-  },
-  {
-   "t": "Homem é executado em estacionamento de parque aquático na Grande Fortaleza; vídeo",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/11/homem-e-executado-em-estacionamento-de-parque-aquatico-na-grande-fortaleza-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T06:32:00-03:00"
-  },
-  {
-   "t": "Reino Unido investiga possível vazamento de passaportes da família real na internet",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/reino-unido-investiga-possivel-vazamento-passaportes-familia-real.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T06:30:00-03:00"
-  },
-  {
-   "t": "Greve de ônibus: rodoviários chegam ao 5º dia de paralisação à espera de decisão sobre dissídio coletivo",
-   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/11/greve-de-onibus-rodoviarios-chegam-ao-5o-dia-de-paralisacao-a-espera-de-decisao-sobre-dissidio-coletivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T06:30:00-03:00"
-  },
-  {
-   "t": "Homem é morto a tiros dentro de padaria em Copacabana; criminosos fugiram de moto",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/homem-e-morto-a-tiros-em-copacabana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T06:24:00-03:00"
-  },
-  {
-   "t": "Japão instala mísseis de longo alcance perto da Rússia",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/japao-instala-misseis-de-longo-alcance-perto-da-russia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T06:22:00-03:00"
-  },
-  {
-   "t": "Punch, macaco que viralizou abraçado a um brinquedo, morre em zoológico no Japão",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/punch-macaco-que-viralizou-abracado-a-um-brinquedo-morre-em-zoologico-no-japao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T06:22:00-03:00"
-  },
-  {
-   "t": "Salvador amanhece sem ônibus após paralisação de rodoviários; saída dos coletivos está prevista para 8h",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/11/paralisacao-de-rodoviarios-em-salvador.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T06:18:00-03:00"
-  },
-  {
-   "t": "Resultado Mega-Sena 3097: 18 apostas do PI acertam a quadra; veja cidades",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/resultado-mega-sena-3097.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T06:12:00-03:00"
   }
  ]
 }
