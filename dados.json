@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T13:44:00-03:00",
+ "atualizado": "2026-12-11T13:54:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,48 @@
  ],
  "nacional": [
   {
+   "t": "Paraíba abre 370 vagas para castração gratuita de cães e gatos em quatro municípios; veja quais",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/11/paraiba-abre-370-vagas-para-castracao-gratuita-de-caes-e-gatos-em-quatro-municipios-veja-quais.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T13:49:00-03:00"
+  },
+  {
+   "t": "Dino vê indícios contra Mendonça e envia para Fachin caso sobre investigação de instituto",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/11/dino-ve-indicios-contra-mendonca-e-envia-para-fachin-caso-sobre-investigacao-de-instituto.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T13:49:00-03:00"
+  },
+  {
+   "t": "Adolescente de 15 anos é morta com um tiro dentro de casa em São Romão",
+   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/11/adolescente-de-15-anos-e-morta-com-um-tiro-dentro-de-casa-em-sao-romao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T13:47:00-03:00"
+  },
+  {
+   "t": "Prefeitura de SP desliga enfeites de Natal no Centro após MP apontar risco de choques elétricos",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/prefeitura-de-sp-desliga-enfeites-de-natal-no-centro-apos-mp-apontar-risco-de-choques-eletricos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T13:46:00-03:00"
+  },
+  {
+   "t": "Crise hídrica em Estância: prefeitura cancela eventos públicos",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/11/crise-hidrica-em-estancia-prefeitura-cancela-eventos-publicos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T13:45:00-03:00"
+  },
+  {
+   "t": "Motociclista fica ferido após derrapar em trecho de obra inacabada e sem sinalização em Ribeirão Preto, SP",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/11/motociclista-fica-ferido-apos-derrapar-em-trecho-de-obra-inacabada-e-sem-sinalizacao-em-ribeirao-preto-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T13:42:00-03:00"
+  },
+  {
+   "t": "Professora suspeita de dar clonazepam a bebê de creche do Paraná cometeu tentativa de homicídio, conclui polícia",
+   "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/11/investigacao-professora-medicamento-creche-parana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T13:41:00-03:00"
+  },
+  {
    "t": "Ufac prevê concurso em 2027 após autorização para cargos efetivos; VEJA detalhes",
    "u": "https://g1.globo.com/ac/acre/noticia/2026/12/11/ufac-preve-concurso-em-2027-apos-autorizacao-para-cargos-efetivos-veja-detalhes.ghtml",
    "f": "g1",
@@ -914,48 +956,6 @@
    "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/11/policial-militar-reage-a-assalto-e-mata-suspeito-a-tiros-na-serra.ghtml",
    "f": "g1",
    "dt": "2026-12-11T13:09:00-03:00"
-  },
-  {
-   "t": "Polícia investiga suspeita de fraude em contrato de R$ 12,4 milhões para serviços médicos em cidade da Grande Curitiba",
-   "u": "https://g1.globo.com/pr/parana/noticia/2026/12/11/policia-investiga-suspeita-de-fraude-cidade-da-grande-curitiba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T13:08:00-03:00"
-  },
-  {
-   "t": "Dos 50 melhores discos latinos de 2026, RollingStone elege só um brasileiro",
-   "u": "https://www.cnnbrasil.com.br/pop/musica/dos-50-melhores-discos-latinos-de-2026-rollingstone-elege-so-um-brasileiro/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T13:06:00-03:00"
-  },
-  {
-   "t": "STJ nega recurso em habeas corpus e pedido de perícia de Thiago Brennand",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/stj-nega-recurso-em-habeas-corpus-e-pedido-de-pericia-de-thiago-brennand/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T13:05:00-03:00"
-  },
-  {
-   "t": "MS-040 terá interdições totais neste fim de semana para obras em duas pontes",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/11/ms-040-tera-interdicoes-totais-neste-fim-de-semana-para-obras-em-duas-pontes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T13:04:00-03:00"
-  },
-  {
-   "t": "Gestantes denunciam filas e demora para marcar consultas na Maternidade Evangelina Rosa em Teresina",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/gestantes-denunciam-filas-e-demora-maternidade-teresina.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T13:03:00-03:00"
-  },
-  {
-   "t": "O que causa brotoeja no bebê? Veja alguns cuidados a se ter",
-   "u": "https://g1.globo.com/sp/campinas-regiao/especial-publicitario/rede-drogal/noticia/2026/12/11/o-que-causa-brotoeja-no-bebe-veja-alguns-cuidados-a-se-ter.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T13:02:00-03:00"
-  },
-  {
-   "t": "Sebrae apresenta resultados e conquistas do empreendedorismo na Ibiapaba em 2026",
-   "u": "https://g1.globo.com/ce/ceara/especial-publicitario/especial-publicitario-sebrae-ceara/inovacao-e-negocios/noticia/2026/12/11/sebrae-apresenta-resultados-e-conquistas-do-empreendedorismo-na-ibiapaba-em-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T13:01:00-03:00"
   }
  ]
 }
