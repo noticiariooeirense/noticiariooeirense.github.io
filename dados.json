@@ -16,6 +16,21 @@
    "pi": "n/78.jpg"
   },
   {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-11",
+   "h": "09h09",
+   "t": "Torneio de xadrez reúne mais de 200 competidores neste domingo em Lond",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "jornaluniao.com.br",
+   "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaXh6ZnBoZ2ZJZ1dpRnd6X1VXMEw2eDlQVVlxeV9wLVc2WEZJZ2l5R21pd2t4RTVuSm5KWm9DQWxXS3NQWVk0a0ZWR1JrLWMtN1k5S2ljT19meUJEUmV5VnJoWjBIODlJaThUOFBhNHUtOE1CbTRiQ2RZUDU4Vm40SnZ2NVpKTWx0dGZpdEExMEl0VGNQdEhmWG5Ta0lSY3B5MEhuSjR0NnNDaE5pZDl0ZUFpdGl4RmlHQjROUzB4cU12Z3FYU3c?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 79,
+   "p": "n/79-torneio-de-xadrez-reune-mais-de-200-competidores-neste-domingo-em-lond.html",
+   "pi": "n/79.jpg"
+  },
+  {
    "c": "Polícia",
    "lo": 0,
    "d": "2026-12-11",
@@ -101,21 +116,6 @@
    "id": 72,
    "p": "n/72-estudantes-da-rede-municipal-de-curitiba-se-destacam-na-etapa-dos-camp.html",
    "pi": "n/72.jpg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-10",
-   "h": "11h02",
-   "t": "Estudante de Jardinópolis conquista o segundo lugar no xadrez",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "MUNICÍPIO de Jardinópolis",
-   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQXN4V2hVTFRXbjlTMlVHNVdXb3ZHRVI2YVVnUGh3bWNIRFNpSVVrTHkwbEx2THczQ2xCWXdQRmdKOVdMQm1JOHREOWx4NkRxMEgxN3h4bzRoellkOG5fYkFwbWk1c0MtTEktbk41RExfZHBGNUQ0NWhPbVdtSU0tS1UyWjhGdlRXVnBRREtQUWpzSThlTTF6Mw?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 70,
-   "p": "n/70-estudante-de-jardinopolis-conquista-o-segundo-lugar-no-xadrez.html",
-   "pi": "n/70.jpg"
   },
   {
    "c": "Cidade",
@@ -716,8 +716,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612110922",
- "voz_t": "28cd8ed77e",
+ "voz": "202612110932",
+ "voz_t": "2ea2cdcec5",
  "urgente": [
   {
    "t": "Explosão em lanchonete deixa mulher gravemente ferida em Mossoró",
