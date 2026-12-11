@@ -1,6 +1,21 @@
 {
- "atualizado": "2026-12-11T09:32:00-03:00",
+ "atualizado": "2026-12-11T09:43:00-03:00",
  "noticias": [
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-11",
+   "h": "09h30",
+   "t": "Terno xadrez escultural e salto bico fino: o look Courrèges de Deborah Secco para entrevista",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "FFW",
+   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOR29fd1F2YllyYVY5S0kxVTQ3bDRGOUZEdzlJZ0hQeXlJTjVLclpkR3hqR3hERWFKX3lTY1N2SE9pOUt5aE5YWG41MS00d2NiQ1BTeFQzdFBVZGplb01NOTQ5RTdLU2dQVjdST2p5NDEtU0FUUXRQYUVaaGt3WUgxY1hNVnlZdzVnZ3pRTUVzckw4MXZjZENmZzFQMUxfMlBvWF9ZZERVeE5JSWpMRDVQQUpFWmpvSlJ5NllDaHNISE15MDA?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 80,
+   "p": "n/80-terno-xadrez-escultural-e-salto-bico-fino-o-look-courreges-de-deborah.html",
+   "pi": "n/80.jpg"
+  },
   {
    "c": "Educação",
    "lo": 1,
@@ -101,21 +116,6 @@
    "id": 73,
    "p": "n/73-com-nicolas-prattes-sabrina-sato-transforma-camisa-xadrez-em-peca-chav.html",
    "pi": "n/73.jpg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-10",
-   "h": "11h18",
-   "t": "Estudantes da Rede Municipal de Curitiba se destacam na Etapa dos Campeões de Xadrez",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "Prefeitura de Curitiba",
-   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcWhzc182NzRZbzFHR2pXbGd1TlR1cVlMZkhDUE9aRjl2bU5RcjBudnVOM0ExVUdIbmJ0TkhSYmZickx3S19TcDJYd1NaUXJiT2FZLWlhV0tra3dDTkoydTA0Y1dQYjNyV2ExV0w2U1dZZG94eXlFSHNLSzFLemtjMW5NQVpURTBOd2Z6Mk5hSGtBY2k3d0FSR29yY2d1WWdMdkNkc0p5anRhNGlrSHVGUzBpRkluYmY4RFpMT2lLbG5lQkkyVnI5QU1n?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 72,
-   "p": "n/72-estudantes-da-rede-municipal-de-curitiba-se-destacam-na-etapa-dos-camp.html",
-   "pi": "n/72.jpg"
   },
   {
    "c": "Cidade",
@@ -716,8 +716,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612110932",
- "voz_t": "2ea2cdcec5",
+ "voz": "202612110943",
+ "voz_t": "b09bccb3e3",
  "urgente": [
   {
    "t": "Explosão em lanchonete deixa mulher gravemente ferida em Mossoró",
@@ -777,6 +777,30 @@
   }
  ],
  "nacional": [
+  {
+   "t": "Rogério Flausino, do Jota Quest, é entrevistado no g1 Ouviu ao vivo desta quinta-feira (10)",
+   "u": "https://g1.globo.com/pop-arte/musica/ao-vivo/rogerio-flausino-do-jota-quest-e-entrevistado-no-g1-ouviu-ao-vivo-desta-quinta-feira-10.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:35:00-03:00"
+  },
+  {
+   "t": "Última Feira do Pirarucu do ano tem 6,7 toneladas de peixe fresco e preços a partir de R$ 8 em Manaus",
+   "u": "https://g1.globo.com/am/amazonas/utilidade-publica/noticia/2026/12/11/ultima-feira-do-pirarucu-do-ano-tem-67-toneladas-de-peixe-fresco-e-precos-a-partir-de-r-8-em-manaus.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:35:00-03:00"
+  },
+  {
+   "t": "Intenção de comprar presentes e usar cartão de crédito cresce para o Natal de 2026 em São Luís",
+   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/11/intencao-de-comprar-presentes-e-usar-cartao-de-credito-cresce-para-o-natal-de-2026-em-sao-luis.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:34:00-03:00"
+  },
+  {
+   "t": "Inscrições para processo seletivo do TCE-RO com salário de até R$ 12,6 mil terminam nesta sexta-feira (11)",
+   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/11/inscricoes-para-processo-seletivo-do-tce-ro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:31:00-03:00"
+  },
   {
    "t": "Incêndio atinge mata próxima ao Parque Encontro dos Rios, no bairro Poty Velho",
    "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/incendio-mata-parque-encontro-dos-rios-teresina.ghtml",
@@ -932,30 +956,6 @@
    "u": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/11/livro-sobre-doces-barbaros-compila-com-fluencia-tudo-o-que-ja-foi-escrito-e-dito-sobre-o-grupo-que-invadiu-o-brasil-ha-50-anos-com-desbunde-e-liberdade.ghtml",
    "f": "g1",
    "dt": "2026-12-11T09:08:00-03:00"
-  },
-  {
-   "t": "Explosão em lanchonete deixa mulher gravemente ferida em Mossoró",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/11/explosao-em-lanchonete-deixa-mulher-gravemente-ferida-em-mossoro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:04:00-03:00"
-  },
-  {
-   "t": "Prefeitura abre processo para definir modelo de concessão do Piscinão em Uberaba",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/11/prefeitura-abre-processo-para-definir-modelo-de-concessao-do-piscinao-em-uberaba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:03:00-03:00"
-  },
-  {
-   "t": "Polícia Militar apreende drogas e pistola em área de mata em Angra dos Reis",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/11/policia-militar-apreende-drogas-e-pistola-em-area-de-mata-em-angra-dos-reis.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:03:00-03:00"
-  },
-  {
-   "t": "Alimentos puxam IPCA e preços sobem 0,36% em novembro",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/inflacao-ipca-novembro-2026/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T09:01:00-03:00"
   }
  ]
 }
