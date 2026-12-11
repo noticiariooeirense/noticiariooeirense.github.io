@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T07:38:00-03:00",
+ "atualizado": "2026-12-11T07:48:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,30 @@
  ],
  "nacional": [
   {
+   "t": "Dupla é presa transportando 25 kg de maconha na Via Dutra, em Piraí",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/11/dupla-e-presa-transportando-25kg-de-maconha-na-via-dutra-em-pirai.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T07:42:00-03:00"
+  },
+  {
+   "t": "Número de argentinos morando no Brasil mais que dobra no governo Milei",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/numero-de-argentinos-morando-no-brasil-mais-que-dobra-no-governo-milei.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T07:41:00-03:00"
+  },
+  {
+   "t": "Caminhão derruba fiação e bloqueia avenida em Ribeirão Preto, SP",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/11/caminhao-derruba-fiacao-e-bloqueia-avenida-em-ribeirao-preto-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T07:39:00-03:00"
+  },
+  {
+   "t": "Prefeitura abre concurso com 46 vagas e salários de até R$ 4,6 mil no interior de SP",
+   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/11/prefeitura-abre-concurso-com-46-vagas-e-salarios-de-ate-r-46-mil-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T07:38:00-03:00"
+  },
+  {
    "t": "PM resgata 4 crianças e 1 adolescente vítimas de maus-tratos em casa no Recanto das Emas, no DF",
    "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/11/pm-resgata-4-criancas-e-1-adolescente-vitimas-de-maus-tratos-em-casa-no-recanto-das-emas-no-df.ghtml",
    "f": "g1",
@@ -788,6 +812,12 @@
    "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/11/empresario-e-assassinado-a-tiros-em-petrolina.ghtml",
    "f": "g1",
    "dt": "2026-12-11T07:30:00-03:00"
+  },
+  {
+   "t": "Assista ao Bom Dia Cidade Piracicaba",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/ao-vivo/bom-dia-cidade-piracicaba-ao-vivo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T07:29:00-03:00"
   },
   {
    "t": "Pastor e outros dois homens são baleados durante jogo de futebol em São Luís; VÍDEO",
@@ -926,36 +956,6 @@
    "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/11/barco-pesqueiro-desaparecidos-resgate-litoral-rs.ghtml",
    "f": "g1",
    "dt": "2026-12-11T07:07:00-03:00"
-  },
-  {
-   "t": "Programação natalina e música à luz de velas estão entre as atrações do fim de semana no Sul de Minas; confira agenda",
-   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/11/agenda-cultural.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T07:06:00-03:00"
-  },
-  {
-   "t": "Prefeitura de Três Corações e Hospital São Sebastião fecham acordo para manter pronto atendimento",
-   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/11/prefeitura-de-tres-coracoes-e-hospital-sao-sebastiao-fecham-acordo-para-manter-pronto-atendimento.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T07:06:00-03:00"
-  },
-  {
-   "t": "Cidadania espanhola ficará mais distante para brasileiros com novo governo de direita?",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/cidadania-espanhola-ficara-mais-distante-para-brasileiros-com-novo-governo-de-direita.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T07:06:00-03:00"
-  },
-  {
-   "t": "Assista ao Bom Dia Amapá desta sexta (11)",
-   "u": "https://g1.globo.com/ap/ao-vivo/assista-ao-bom-dia-amapa-desta-quinta-10.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T07:05:00-03:00"
-  },
-  {
-   "t": "Fachin devolve a André Mendonça relatoria do Caso Master no STF",
-   "u": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-devolve-andre-mendonca-relatoria-do-caso-master-no-stf",
-   "f": "Agência Brasil",
-   "dt": "2026-12-11T07:02:00-03:00"
   }
  ]
 }
