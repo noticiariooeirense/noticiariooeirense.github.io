@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T20:01:00-03:00",
+ "atualizado": "2026-12-11T20:11:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -777,6 +777,42 @@
  ],
  "nacional": [
   {
+   "t": "Homem morre e polícia apreende explosivos em SP",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/homem-morre-e-policia-apreende-explosivos-em-sao-paulo/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T20:09:00-03:00"
+  },
+  {
+   "t": "Queda na criação de empregos mostra sinal de desaceleração da economia",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/queda-na-criacao-de-empregos-mostra-sinal-de-desaceleracao-da-economia/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T20:09:00-03:00"
+  },
+  {
+   "t": "Efeito China: Renault vai vender mais duas marcas chinesas no Brasil",
+   "u": "https://g1.globo.com/carros/noticia/2026/12/11/renault-zeekr-lynk-co-brasil.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T20:00:00-03:00"
+  },
+  {
+   "t": "Adamantina confirma caso de esporotricose humana; doença é causada por fungos",
+   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/11/adamantina-confirma-caso-de-esporotricose-humana-doenca-e-causada-por-fungos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T19:59:00-03:00"
+  },
+  {
+   "t": "Gonet vê prazo insuficiente e pede que STF adie início da escala 5×2",
+   "u": "https://www.cnnbrasil.com.br/politica/gonet-ve-prazo-insuficiente-e-pede-que-stf-adie-inicio-da-escala-5x2/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T19:59:00-03:00"
+  },
+  {
+   "t": "Momento é de ser seletivo com títulos de crédito privado, diz economista",
+   "u": "https://www.cnnbrasil.com.br/economia/investimentos/momento-e-de-ser-seletivo-com-titulos-de-credito-privado-diz-economista/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T19:56:00-03:00"
+  },
+  {
    "t": "Um ano após lançamento, plataforma de compensação ambiental da Prefeitura do Rio segue incompleta",
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/um-ano-apos-lancamento-plataforma-de-compensacao-ambiental-da-prefeitura-do-rio-segue-incompleta.ghtml",
    "f": "g1",
@@ -789,10 +825,22 @@
    "dt": "2026-12-11T19:55:00-03:00"
   },
   {
+   "t": "Dólar elevado pode ofuscar investimentos em títulos do Tesouro Americano",
+   "u": "https://www.cnnbrasil.com.br/economia/investimentos/dolar-elevado-pode-ofuscar-investimentos-em-titulos-do-tesouro-americano/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T19:53:00-03:00"
+  },
+  {
    "t": "Segurança é condenado a 16 anos de prisão por matar homem negro dentro de supermercado em Santo André",
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/seguranca-e-condenado-a-16-anos-de-prisao-por-matar-homem-negro-dentro-de-supermercado-em-santo-andre.ghtml",
    "f": "g1",
    "dt": "2026-12-11T19:53:00-03:00"
+  },
+  {
+   "t": "São Paulo recebe atendimento nutricional gratuito neste sábado (12)",
+   "u": "https://www.cnnbrasil.com.br/saude/sao-paulo-recebe-atendimento-nutricional-gratuito-neste-sabado-12/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T19:51:00-03:00"
   },
   {
    "t": "Chuvas fazem rios da região de Campinas subirem a níveis quatro vezes maiores em relação a 2025",
@@ -873,6 +921,12 @@
    "dt": "2026-12-11T19:40:00-03:00"
   },
   {
+   "t": "PL diz que reunião de Valdemar com Flávio tratou de reorganização da sigla",
+   "u": "https://www.cnnbrasil.com.br/politica/pl-diz-que-reuniao-de-valdemar-com-flavio-tratou-de-reorganizacao-da-sigla/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T19:38:00-03:00"
+  },
+  {
    "t": "AO VIVO: assista à programação da NSC TV",
    "u": "https://g1.globo.com/sc/santa-catarina/ao-vivo/assista-ao-vivo-aos-telejornais-da-nsc.ghtml",
    "f": "g1",
@@ -901,60 +955,6 @@
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/fachin-diz-que-vaga-aberta-no-stf-faz-falta-e-defende-preenchimento-o-mais-breve-possivel.ghtml",
    "f": "g1",
    "dt": "2026-12-11T19:34:00-03:00"
-  },
-  {
-   "t": "Loja de bebidas, compras no Paraguai e cartões bancários: investigação revela como traficante Abelha lavava dinheiro do CV",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/loja-de-bebidas-compras-no-paraguai-e-cartoes-bancarios-investigacao-revela-como-traficante-abelha-lavava-dinheiro-do-cv.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T19:33:00-03:00"
-  },
-  {
-   "t": "Ministério Público investiga denúncia sobre câmera instalada em banheiro de escola municipal de Rosana",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/11/ministerio-publico-investiga-denuncia-sobre-camera-instalada-em-banheiro-de-escola-municipal-de-rosana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T19:32:00-03:00"
-  },
-  {
-   "t": "EUA pressionam líderes de Cuba a deixar ilha e se exilar na Turquia, diz jornal",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/eua-pressionam-lideres-de-cuba-a-deixar-ilha-e-se-exilar-diz-jornal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T19:31:00-03:00"
-  },
-  {
-   "t": "Carro invade academia enquanto alunos treinavam e causa prejuízo de R$ 100 mil; VÍDEO",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/11/carro-invade-academia-enquanto-alunos-treinavam-e-causa-prejuizo-de-r-100-mil-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T19:31:00-03:00"
-  },
-  {
-   "t": "Empresa realiza mutirão com 50 vagas de empregos na Grande Fortaleza; veja cargos",
-   "u": "https://g1.globo.com/ce/ceara/suachance/noticia/2026/12/11/empresa-realiza-mutirao-com-50-vagas-de-empregos-na-grande-fortaleza-veja-cargos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T19:29:00-03:00"
-  },
-  {
-   "t": "Sob críticas da oposição, Câmara de Sorocaba vota nova Mesa Diretora em sessão extraordinária",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/11/mesa-diretora-sorocaba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T19:28:00-03:00"
-  },
-  {
-   "t": "Ipsos/Ipec: educação é única área do governo Lula com saldo positivo",
-   "u": "https://www.cnnbrasil.com.br/politica/ipsos-ipec-educacao-e-unica-area-do-governo-lula-com-saldo-positivo/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T19:27:00-03:00"
-  },
-  {
-   "t": "Axia Energia (ex-Eletobras) aprova resgate de R$ 4 bilhões em ações PNC",
-   "u": "https://www.cnnbrasil.com.br/infra/axia-energia-ex-eletobras-aprova-resgate-de-r-4-bilhoes-em-acoes-pnc/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T19:26:00-03:00"
-  },
-  {
-   "t": "Água com sapos mortos e alojamento precário de trabalhadores levam à condenação por trabalho escravo no TO",
-   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/11/agua-com-sapos-mortos-e-alojamento-precario-de-trabalhadores-levam-a-condenacao-por-trabalho-escravo-no-to.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T19:26:00-03:00"
   }
  ]
 }
