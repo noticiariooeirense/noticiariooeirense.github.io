@@ -1,6 +1,21 @@
 {
- "atualizado": "2026-12-11T17:59:00-03:00",
+ "atualizado": "2026-12-11T18:09:00-03:00",
  "noticias": [
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-11",
+   "h": "17h22",
+   "t": "Prefeitura de Sorocaba abre inscrições para curso de férias de xadrez no CEU das Artes do Laranjeiras",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "Agenda Sorocaba",
+   "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUGJ0M245SjBGdC0xWF83Ujd2TmxoRmhvZHNfTS1ycGUtN3dhcUhMb1NZRzh2Z2VoeXZXcjQ1Q1ZFM3R5eHdmMnRRdlNDcFM3X1BnWEJFaGk2aWxHQW9VTmd4UnhyeVJvUURmajFZbHBYM3JFcWc1Ynl1RVBSY0hWRTRCVzI0MXhRRHNiTkdBMFZVN2hncXFQZHJlcXgzOTg1MW13bkdtNG5TQUZsVHRDRkRHdFdHck9lMDRnWUZSR1Rlbml1ZWhIS3lBMEJtS3dZa2l6Q2R5a1lTQ1VueUVwcHQ5NA?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 92,
+   "p": "n/92-prefeitura-de-sorocaba-abre-inscricoes-para-curso-de-ferias-de-xadrez.html",
+   "pi": "n/92.jpg"
+  },
   {
    "c": "Esporte",
    "lo": 0,
@@ -115,21 +130,6 @@
    "id": 81,
    "p": "n/81-cajazeiras-do-piaui-reune-comunidade-em-celebracao-aos-31-anos.html",
    "pi": "n/81.jpg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-11",
-   "h": "09h30",
-   "t": "Terno xadrez escultural e salto bico fino: o look Courrèges de Deborah Secco para entrevista",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "FFW",
-   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOR29fd1F2YllyYVY5S0kxVTQ3bDRGOUZEdzlJZ0hQeXlJTjVLclpkR3hqR3hERWFKX3lTY1N2SE9pOUt5aE5YWG41MS00d2NiQ1BTeFQzdFBVZGplb01NOTQ5RTdLU2dQVjdST2p5NDEtU0FUUXRQYUVaaGt3WUgxY1hNVnlZdzVnZ3pRTUVzckw4MXZjZENmZzFQMUxfMlBvWF9ZZERVeE5JSWpMRDVQQUpFWmpvSlJ5NllDaHNISE15MDA?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 80,
-   "p": "n/80-terno-xadrez-escultural-e-salto-bico-fino-o-look-courreges-de-deborah.html",
-   "pi": "n/80.jpg"
   },
   {
    "c": "Educação",
@@ -716,8 +716,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612111525",
- "voz_t": "b318212dc7",
+ "voz": "202612111809",
+ "voz_t": "a894cf48a7",
  "urgente": [
   {
    "t": "Paraíba registra aumento de quase 14% nos casos de dengue em dois meses e 15 mortes em 2026, aponta boletim epidemiológico",
@@ -778,6 +778,66 @@
  ],
  "nacional": [
   {
+   "t": "MPPE apresenta denúncia contra homem que matou mulher e tentou ocultar cadáver em Lajedo",
+   "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/11/mppe-apresenta-denuncia-contra-homem-que-matou-mulher-e-tentou-ocultar-cadaver-em-lajedo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:05:00-03:00"
+  },
+  {
+   "t": "Empresário preso em Manaus usou alicate e 'roleta-russa' para torturar funcionário",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/11/empresario-preso-em-manaus-usou-alicate-e-roleta-russa-para-torturar-funcionarios.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:05:00-03:00"
+  },
+  {
+   "t": "Deputado federal eleito pelo PL suspeito de criar milícia em RR é investigado por comprar votos",
+   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/11/deputado-federal-eleito-pelo-pl-suspeito-de-criar-milicia-em-rr-e-investigado-por-comprar-votos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:04:00-03:00"
+  },
+  {
+   "t": "Gotye processa Doechii por sample em 'Anxiety' e pede indenização de R$ 50 milhões",
+   "u": "https://g1.globo.com/pop-arte/noticia/2026/12/11/gotye-processa-doechii-por-sample-em-anxiety-e-pede-indenizacao-de-r-50-milhoes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:02:00-03:00"
+  },
+  {
+   "t": "Carro deixa cair 27 kg de maconha em rua de Cuiabá e motorista foge do local",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/11/carro-deixa-cair-27-kg-de-maconha-em-rua-de-cuiaba-e-motorista-foge-do-local.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:01:00-03:00"
+  },
+  {
+   "t": "Peixes são encontrados mortos em rio no Acre e caso é investigado; VÍDEO",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/11/peixes-sao-encontrados-mortos-em-rio-no-acre-e-caso-e-investigado-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:01:00-03:00"
+  },
+  {
+   "t": "FATO OU FAKE: o que sabemos sobre os alertas de golpes envolvendo figurinhas com áudio no WhatsApp",
+   "u": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/11/fato-ou-fake-o-que-sabemos-sobre-os-alertas-de-golpes-envolvendo-figurinhas-com-audio-no-whatsapp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T17:59:00-03:00"
+  },
+  {
+   "t": "Desidratada em relação ao texto original, PEC do ajuste fiscal é promulgada pelo Congresso",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/11/desidratada-em-relacao-ao-texto-original-pec-do-ajuste-fiscal-e-promulgada-pelo-congresso.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T17:58:00-03:00"
+  },
+  {
+   "t": "Alfândega de Santos retém mais de 300 t de produtos falsos; apreensões de importados devem bater recorde",
+   "u": "https://g1.globo.com/sp/santos-regiao/porto-mar/noticia/2026/12/11/alfandega-de-santos-retem-mais-de-300-toneladas-de-produtos-falsos-apreensoes-de-importados-devem-bater-recorde.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T17:58:00-03:00"
+  },
+  {
+   "t": "Ometto fica fora do conselho da Raízen depois de 15 anos",
+   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/ometto-fica-fora-do-conselho-da-raizen-depois-de-15-anos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T17:56:00-03:00"
+  },
+  {
    "t": "Pelo segundo ano seguido, Prefeitura de Uberlândia pode parcelar dívida com Ipremu em até 60 vezes sem valor definido",
    "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/11/pelo-segundo-ano-seguido-prefeitura-de-uberlandia-pode-parcelar-divida-com-ipremu-em-ate-60-vezes-sem-valor-definido.ghtml",
    "f": "g1",
@@ -796,10 +856,28 @@
    "dt": "2026-12-11T17:54:00-03:00"
   },
   {
+   "t": "Postura ideal é aquela que traz conforto, diz médico a Kalil",
+   "u": "https://www.cnnbrasil.com.br/saude/postura-ideal-e-aquela-que-traz-conforto-diz-medico-a-kalil/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T17:53:00-03:00"
+  },
+  {
    "t": "VÍDEO: van com mercadorias pega fogo na BR-367 e gravação registra forte estrondo",
    "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/11/video-van-com-mercadorias-pega-fogo-na-br-367-e-gravacao-registra-forte-estrondo.ghtml",
    "f": "g1",
    "dt": "2026-12-11T17:53:00-03:00"
+  },
+  {
+   "t": "Congresso promulga PEC do ajuste fiscal proposta pelo governo Lula",
+   "u": "https://www.cnnbrasil.com.br/politica/congresso-promulga-pec-do-ajuste-fiscal-proposta-pelo-governo-lula/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T17:52:00-03:00"
+  },
+  {
+   "t": "Governo amplia exceções às regras de concessão de folgas na escala 5×2",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-amplia-excecoes-as-regras-de-concessao-de-folgas-na-escala-5x2/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T17:52:00-03:00"
   },
   {
    "t": "Rodovias do interior de SP são interditadas após tempestades; veja rotas alternativas",
@@ -814,10 +892,22 @@
    "dt": "2026-12-11T17:49:00-03:00"
   },
   {
+   "t": "Atirador invade centro islâmico e deixa “múltiplas vítimas” nos EUA",
+   "u": "https://www.cnnbrasil.com.br/internacional/atirador-invade-centro-islamico-em-milwaukee-eua/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T17:48:00-03:00"
+  },
+  {
    "t": "Congresso conclui votação do pacote fiscal; veja como ficaram a PEC do corte de gastos e o projeto que aumenta impostos",
    "u": "https://g1.globo.com/politica/noticia/2026/12/11/congresso-conclui-votacao-do-pacote-fiscal-veja-como-ficaram-a-pec-do-corte-de-gastos-e-o-projeto-que-aumenta-impostos.ghtml",
    "f": "g1",
    "dt": "2026-12-11T17:45:00-03:00"
+  },
+  {
+   "t": "Biotecnologia agrícola entra no radar de investidores franceses no Brasil",
+   "u": "https://www.cnnbrasil.com.br/agro/biotecnologia-agricola-entra-no-radar-de-investidores-franceses-no-brasil/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T17:44:00-03:00"
   },
   {
    "t": "Corpo é encontrado em Carmo da Mata um dia após vítima sofrer ataque a tiros",
@@ -838,6 +928,12 @@
    "dt": "2026-12-11T17:41:00-03:00"
   },
   {
+   "t": "Mendonça: Enfrentar os poderosos implica arriscar a própria vida",
+   "u": "https://www.cnnbrasil.com.br/politica/mendonca-enfrentar-os-poderosos-implica-arriscar-a-propria-vida/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T17:40:00-03:00"
+  },
+  {
    "t": "Casal é morto em confronto com o Choque durante tentativa de fuga em cidade turística de MS",
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/11/casal-e-morto-em-confronto-com-o-choque-durante-tentativa-de-fuga-em-cidade-turistica-de-ms.ghtml",
    "f": "g1",
@@ -850,112 +946,16 @@
    "dt": "2026-12-11T17:39:00-03:00"
   },
   {
+   "t": "Nuvens em forma de funil são registradas por morador de Santo André",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/nuvens-em-forma-de-funil-sao-registradas-por-morador-de-santo-andre/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T17:38:00-03:00"
+  },
+  {
    "t": "É #FAKE foto de Javier Milei rindo de Lula durante Mercosul; imagem foi feita com IA",
    "u": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/11/e-fake-foto-de-javier-milei-rindo-de-lula-durante-mercosul-imagem-foi-feita-com-ia.ghtml",
    "f": "g1",
    "dt": "2026-12-11T17:37:00-03:00"
-  },
-  {
-   "t": "Ferrugem fará participação especial no show de Xande de Pilares e Revelação no réveillon de Copacabana",
-   "u": "https://g1.globo.com/guia/guia-rj/noticia/2026/12/11/ferrugem-fara-participacao-especial-no-show-de-xande-de-pilares-e-revelacao-no-reveillon-de-copacabana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T17:37:00-03:00"
-  },
-  {
-   "t": "EPTV 2 Piracicaba ao vivo",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/ao-vivo/eptv-2-piracicaba-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T17:36:00-03:00"
-  },
-  {
-   "t": "Paraíba registra aumento de quase 14% nos casos de dengue em dois meses e 15 mortes em 2026, aponta boletim epidemiológico",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/11/paraiba-registra-aumento-de-quase-14percent-nos-casos-de-dengue-em-dois-meses-e-15-mortes-em-2026-aponta-boletim-epidemiologico.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T17:35:00-03:00"
-  },
-  {
-   "t": "Homem é denunciado pelo MP por matar o próprio filho e tentar matar a ex-companheira em Fortaleza",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/11/homem-e-denunciado-pelo-mp-por-matar-o-proprio-filho-e-tentar-matar-a-ex-companheira-em-fortaleza.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T17:33:00-03:00"
-  },
-  {
-   "t": "Delegado de homicídios de Palmas é afastado após investigação por violência doméstica contra ex-mulher",
-   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/11/delegado-de-homicidios-de-palmas-e-afastado-apos-investigacao-por-violencia-domestica-contra-ex-mulher.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T17:33:00-03:00"
-  },
-  {
-   "t": "VÍDEO: dono de lava-jato e funcionário são mortos a tiros em Cuiabá",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/11/video-dono-de-lava-jato-e-funcionario-sao-mortos-a-tiros-em-cuiaba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T17:31:00-03:00"
-  },
-  {
-   "t": "Sebrae investe mais de R$ 20 milhões no empreendedorismo da Grande Fortaleza",
-   "u": "https://g1.globo.com/ce/ceara/especial-publicitario/especial-publicitario-sebrae-ceara/inovacao-e-negocios/noticia/2026/12/11/sebrae-investe-mais-de-r-20-milhoes-no-empreendedorismo-da-grande-fortaleza.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T17:29:00-03:00"
-  },
-  {
-   "t": "Cidade de SP participa pela primeira vez da Contagem Anual de Morcegos no Parque Ibirapuera",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/cidade-de-sp-participa-pela-primeira-vez-da-contagem-anual-de-morcegos-no-parque-ibirapuera.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T17:28:00-03:00"
-  },
-  {
-   "t": "Festival Iluminado, encontro com o Grinch e neve artificial: veja a agenda cultural natalina do centro-oeste de SP",
-   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/11/veja-a-agenda-cultural-natalina-do-centro-oeste-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T17:28:00-03:00"
-  },
-  {
-   "t": "Obra do Centro de Queimados do Hospital Walfredo Gurgel volta a ser paralisada",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/11/obra-centro-queimados-walfredo-gurgel-paralisada.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T17:26:00-03:00"
-  },
-  {
-   "t": "Homem é preso com 200 kg de 'maconha do Papai Noel' na BR-050, em Uberlândia",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/11/homem-e-preso-com-200-kg-de-maconha-do-papai-noel-na-br-050-em-uberlandia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T17:26:00-03:00"
-  },
-  {
-   "t": "Soja livre de desmatamento avança após projeto-piloto de comercialização",
-   "u": "https://www.cnnbrasil.com.br/agro/soja-livre-de-desmatamento-avanca-apos-projeto-piloto-de-comercializacao/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T17:26:00-03:00"
-  },
-  {
-   "t": "Preso na Papuda, ex-CEO do Master Augusto Lima é internado em Brasília após mal-estar",
-   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/11/augusto-lima-ex-ceo-do-banco-master-e-internado-em-brasilia-apos-mal-estar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T17:25:00-03:00"
-  },
-  {
-   "t": "Café arábica perde força em Nova York e fecha com queda de 0,89%",
-   "u": "https://www.cnnbrasil.com.br/agro/cafe-arabica-perde-forca-em-nova-york-e-fecha-com-queda-de-089/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T17:24:00-03:00"
-  },
-  {
-   "t": "Polícia responde a incidente com tiros em Centro Islâmico em Wisconsin, nos EUA",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/policia-responde-a-incidente-com-tiros-em-centro-islamico-em-wisconsin-nos-eua.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T17:24:00-03:00"
-  },
-  {
-   "t": "Análise preliminar aponta que trabalhador morreu durante descarte de biometano em usina no interior de SP",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/11/analise-preliminar-aponta-que-trabalhador-morreu-durante-descarte-de-biometano-em-usina-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T17:24:00-03:00"
-  },
-  {
-   "t": "Deputada estadual Ediane Maria anuncia saída do PSOL e filiação ao PT",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/deputada-estadual-ediane-maria-anuncia-saida-do-psol-e-filiacao-ao-pt.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T17:22:00-03:00"
   }
  ]
 }
