@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T06:35:00-03:00",
+ "atualizado": "2026-12-11T06:46:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -720,6 +720,13 @@
  "voz_t": "b5d0a20dbe",
  "urgente": [
   {
+   "t": "Avião cai em rodovia no interior do PI; nenhum ocupante é encontrado no local",
+   "s": "Avião cai em rodovia no interior do PI; nenhum ocupante é encontrado no local Reprodução/PM Um avião caiu nas proximidades da Rodovia Transcerrados, na região...",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/aviao-cai-pi.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T06:42:00-03:00"
+  },
+  {
    "t": "Bombardeio militar na Colômbia mata 20 membros de facção, diz presidente",
    "s": "Abelardo De la Espriella afirmou que operação teve como alvo membros de grupo armado ligado a dissidentes das Farc ao norte do departamento de Antioquia",
    "u": "https://www.cnnbrasil.com.br/internacional/bombardeio-militar-na-colombia-mata-membros-de-faccao-diz-presidente/",
@@ -767,16 +774,39 @@
    "u": "https://g1.globo.com/mundo/noticia/2026/12/10/gadi-eisenkot-rival-de-netanyahu-e-eleito-primeiro-ministro-de-israel.ghtml",
    "f": "g1",
    "dt": "2026-12-10T17:17:00-03:00"
-  },
-  {
-   "t": "Com risco de explosão, incêndio atinge caminhão e caldeira de usina em MG",
-   "s": "Caminhão e caldeira de usina em chamas no Distrito industrial em Araxá.",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/10/com-risco-de-explosao-incendio-atinge-caminhao-e-caldeira-de-usina-em-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T16:56:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Avião cai em rodovia no interior do PI; nenhum ocupante é encontrado no local",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/aviao-cai-pi.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T06:42:00-03:00"
+  },
+  {
+   "t": "Anvisa proíbe lote de coxinha contaminado por bactérias e suspende suplementos",
+   "u": "https://g1.globo.com/saude/noticia/2026/12/11/anvisa-proibe-lote-de-coxinha-contaminado-por-bacterias-e-suspende-suplementos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T06:41:00-03:00"
+  },
+  {
+   "t": "Pai de Meghan Markle nega acusações de posse de pornografia infantil nos EUA",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/pai-de-meghan-markle-nega-acusacoes-de-posse-de-pornografia-infantil.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T06:36:00-03:00"
+  },
+  {
+   "t": "Jovem é morto a tiros após ter casa invadida, na Grande João Pessoa",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/11/jovem-e-morto-a-tiros-apos-ter-casa-invadida-na-grande-joao-pessoa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T06:32:00-03:00"
+  },
+  {
+   "t": "Homem é executado em estacionamento de parque aquático na Grande Fortaleza; vídeo",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/11/homem-e-executado-em-estacionamento-de-parque-aquatico-na-grande-fortaleza-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T06:32:00-03:00"
+  },
   {
    "t": "Reino Unido investiga possível vazamento de passaportes da família real na internet",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/11/reino-unido-investiga-possivel-vazamento-passaportes-familia-real.ghtml",
@@ -926,36 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/internacional/bombardeio-militar-na-colombia-mata-membros-de-faccao-diz-presidente/",
    "f": "CNN Brasil",
    "dt": "2026-12-11T05:06:00-03:00"
-  },
-  {
-   "t": "Professor do Acre emociona ao lembrar trajetória de infância humilde ao pós-doutorado",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/11/professor-do-acre-emociona-ao-lembrar-trajetoria-de-infancia-humilde-ao-pos-doutorado.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T05:00:00-03:00"
-  },
-  {
-   "t": "Taxação e regulação das big techs: entenda o que pode mudar para usuários e consumidores",
-   "u": "https://g1.globo.com/tecnologia/noticia/2026/12/11/taxacao-e-regulacao-das-big-techs-entenda-o-que-pode-mudar-para-usuarios-e-consumidores.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T05:00:00-03:00"
-  },
-  {
-   "t": "Concursos de 30 prefeituras do PI terão mais de 3,5 mil vagas em 2027; veja cronograma",
-   "u": "https://g1.globo.com/pi/piaui/trabalho-e-carreira/concursos/noticia/2026/12/11/concursos-de-prefeituras-do-piaui.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T05:00:00-03:00"
-  },
-  {
-   "t": "Teve a casa atingida pela enchente? Veja como receber auxílio jurídico de forma gratuita",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/11/teve-a-casa-atingida-pela-enchente-veja-como-receber-auxilio-juridico-de-forma-gratuita.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T05:00:00-03:00"
-  },
-  {
-   "t": "Dona do Ozempic pede à Anvisa registro de caneta para competir com o Mounjaro; pacientes perderam em média 23% do peso em estudo",
-   "u": "https://g1.globo.com/saude/noticia/2026/12/11/dona-do-ozempic-pede-a-anvisa-registro-de-caneta-para-competir-com-o-mounjaro-pacientes-perderam-em-media-23percent-do-peso-em-estudo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T05:00:00-03:00"
   }
  ]
 }
