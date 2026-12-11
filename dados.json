@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T14:35:00-03:00",
+ "atualizado": "2026-12-11T14:45:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,24 @@
  ],
  "nacional": [
   {
+   "t": "Mulher é flagrada com 640 ampolas de emagrecedores do Paraguai escondidas em caixas de chocolate no Paraná",
+   "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/11/mulher-e-flagrada-com-emagrecedores-do-paraguai.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:35:00-03:00"
+  },
+  {
+   "t": "Três homens viram réus por invadir casa, queimar e matar idoso acamado em SC",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/11/tres-homens-reus-invadir-casa-queimar-matar-idoso-acamado-sc.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:35:00-03:00"
+  },
+  {
+   "t": "'Quem manda aqui sou eu': policial civil é preso após desacatar e agredir PM em tabacaria badalada de MS",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/11/quem-manda-aqui-sou-eu-policial-civil-e-preso-apos-desacatar-e-agredir-pm-em-tabacaria-badalada-de-ms.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:34:00-03:00"
+  },
+  {
    "t": "Maria Fumaça entre São João del Rei e Tiradentes terá viagens especiais de Natal; veja horários",
    "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/11/maria-fumaca-entre-sao-joao-del-rei-e-tiradentes-tera-viagens-especiais-de-natal-veja-horarios.ghtml",
    "f": "g1",
@@ -910,6 +928,12 @@
    "dt": "2026-12-11T14:08:00-03:00"
   },
   {
+   "t": "VÍDEOS: Bom Dia Amazonas de sexta-feira, 11 de dezembro de 2026.",
+   "u": "https://g1.globo.com/am/amazonas/playlist/videos-bom-dia-amazonas-de-sexta-feira-11-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:07:00-03:00"
+  },
+  {
    "t": "Com apenas 20% dos homicídios esclarecidos, DHPP terá novo comando em SP",
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/com-apenas-20percent-dos-homicidios-esclarecidos-dhpp-tera-novo-comando-em-sp.ghtml",
    "f": "g1",
@@ -932,30 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/pop/tv/a-praca-e-nossa-chega-ao-fim-apos-decisao-de-carlos-alberto-de-nobrega/",
    "f": "CNN Brasil",
    "dt": "2026-12-11T14:01:00-03:00"
-  },
-  {
-   "t": "Motoristas de ônibus paralisam atividades em Franca, SP, por atraso nos salários",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/11/motoristas-de-onibus-paralisam-atividades-em-franca-sp-por-atraso-nos-salarios.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T14:01:00-03:00"
-  },
-  {
-   "t": "Grupo que discute reforma do Judiciário adia apresentação de proposta para abril",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/11/grupo-que-discute-reforma-do-judiciario-adia-apresentacao-de-proposta-para-abril.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T14:01:00-03:00"
-  },
-  {
-   "t": "Dia D contra a raiva é realizado em Governador Valadares neste sábado (12); veja locais",
-   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/11/dia-d-contra-a-raiva-e-realizado-em-governador-valadares-neste-sabado-12-veja-locais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T14:01:00-03:00"
-  },
-  {
-   "t": "Novo premiê de Israel promete fortalecer Exército e se reúne com Netanyahu",
-   "u": "https://www.cnnbrasil.com.br/internacional/novo-premie-de-israel-promete-fortalecer-exercito-e-se-reune-com-netanyahu/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T14:00:00-03:00"
   }
  ]
 }
