@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T23:07:00-03:00",
+ "atualizado": "2026-12-10T23:17:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -778,6 +778,24 @@
  ],
  "nacional": [
   {
+   "t": "Centrão faz manobra para liberar financiamento de campanha por empresas sem limites",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/10/centrao-faz-manobra-e-libera-financiamento-de-campanha-por-empresas-sem-limites.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T23:12:00-03:00"
+  },
+  {
+   "t": "Integração é principal avanço do Smart Sampa, diz secretária ao CNN Talks",
+   "u": "https://www.cnnbrasil.com.br/nacional/brasil/integracao-e-principal-avanco-do-smart-sampa-diz-secretaria-ao-cnn-talks/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T22:57:00-03:00"
+  },
+  {
+   "t": "Vontade de tirar Netanyahu do poder uniu partidos em Israel, diz professor",
+   "u": "https://www.cnnbrasil.com.br/internacional/vontade-de-tirar-netanyahu-do-poder-uniu-partidos-em-israel-diz-professor/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T22:55:00-03:00"
+  },
+  {
    "t": "Contratos de R$ 118 milhões sem licitação são parcialmente liberados pelo TCE-AM, mas seguem sob investigação",
    "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/10/contratos-de-r-118-milhoes-sem-licitacao-sao-parcialmente-liberados-pelo-tce-am-mas-seguem-sob-investigacao.ghtml",
    "f": "g1",
@@ -874,6 +892,12 @@
    "dt": "2026-12-10T21:54:00-03:00"
   },
   {
+   "t": "Agência climática dos EUA confirma El Niño intenso até março de 2027",
+   "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/agencia-climatica-dos-eua-confirma-el-nino-intenso-ate-marco-de-2027",
+   "f": "Agência Brasil",
+   "dt": "2026-12-10T21:51:00-03:00"
+  },
+  {
    "t": "Briga entre vizinhos por dívida de R$ 20 mil termina com dono de bar morto no Acre",
    "u": "https://g1.globo.com/ac/acre/noticia/2026/12/10/briga-entre-vizinhos-por-divida-de-r-20-mil-termina-com-dono-de-bar-morto-no-acre.ghtml",
    "f": "g1",
@@ -922,40 +946,16 @@
    "dt": "2026-12-10T21:36:00-03:00"
   },
   {
+   "t": "Mega-Sena acumula para R$ 12 milhões; confira os números sorteados",
+   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-12-milhoes-confira-os-numeros-sorteados",
+   "f": "Agência Brasil",
+   "dt": "2026-12-10T21:34:00-03:00"
+  },
+  {
    "t": "Ipsos/Ipec: 51% aprovam gestão Lula; desaprovação é de 44%",
    "u": "https://www.cnnbrasil.com.br/politica/ipsos-ipec-51-aprovam-gestao-lula-desaprovacao-e-de-44/",
    "f": "CNN Brasil",
    "dt": "2026-12-10T21:34:00-03:00"
-  },
-  {
-   "t": "Game Awards 2026: veja lista de vencedores",
-   "u": "https://g1.globo.com/pop-arte/games/noticia/2026/12/10/game-awards-2026-veja-lista-de-vencedores.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T21:34:00-03:00"
-  },
-  {
-   "t": "Resultados das Loterias Caixa",
-   "u": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T21:32:00-03:00"
-  },
-  {
-   "t": "Renovação automática da CNH chega ao fim e exame médico volta a ser obrigatório; BA não cobrará emissão do laudo",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/10/renovacao-automatica-da-cnh-chega-ao-fim-na-ba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T21:32:00-03:00"
-  },
-  {
-   "t": "Resumão diário do JN: Senado aprova com mudanças a PEC do Ajuste Fiscal; Lula e Alckmin são diplomados pelo TSE; Gadi Eisenkot é eleito primeiro-ministro de Israel",
-   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/10/resumao-diario-do-jn-senado-aprova-com-mudancas-a-pec-do-ajuste-fiscal-lula-e-alckmin-sao-diplomados-pelo-tse-gadi-eisenkot-e-eleito-primeiro-ministro-de-israel.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T21:32:00-03:00"
-  },
-  {
-   "t": "Homem morre após acidente entre carro e carreta na BR-393, em Três Rios",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/10/homem-morre-apos-acidente-entre-carro-e-carreta-na-br-393-em-tres-rios.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T21:27:00-03:00"
   }
  ]
 }
