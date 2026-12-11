@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T23:17:00-03:00",
+ "atualizado": "2026-12-10T23:27:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -778,6 +778,12 @@
  ],
  "nacional": [
   {
+   "t": "Veja o que fazer em Belém: Festival Psica, shows de K-pop, Nosso Tom e exposição de Michelangelo",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/10/veja-o-que-fazer-em-belem-festival-psica-shows-de-k-pop-nosso-tom-e-exposicao-de-michelangelo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T23:20:00-03:00"
+  },
+  {
    "t": "Centrão faz manobra para liberar financiamento de campanha por empresas sem limites",
    "u": "https://g1.globo.com/politica/noticia/2026/12/10/centrao-faz-manobra-e-libera-financiamento-de-campanha-por-empresas-sem-limites.ghtml",
    "f": "g1",
@@ -898,6 +904,12 @@
    "dt": "2026-12-10T21:51:00-03:00"
   },
   {
+   "t": "Homem morre após acidente entre três carros na BR-393, em Volta Redonda",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/10/homem-morre-apos-acidente-entre-tres-carros-na-br-393-em-volta-redonda.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T21:48:00-03:00"
+  },
+  {
    "t": "Briga entre vizinhos por dívida de R$ 20 mil termina com dono de bar morto no Acre",
    "u": "https://g1.globo.com/ac/acre/noticia/2026/12/10/briga-entre-vizinhos-por-divida-de-r-20-mil-termina-com-dono-de-bar-morto-no-acre.ghtml",
    "f": "g1",
@@ -944,18 +956,6 @@
    "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/10/cadeirante-e-preso-com-simulacro-de-arma-de-fogo-em-agencia-bancaria-na-grande-fortaleza.ghtml",
    "f": "g1",
    "dt": "2026-12-10T21:36:00-03:00"
-  },
-  {
-   "t": "Mega-Sena acumula para R$ 12 milhões; confira os números sorteados",
-   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-12-milhoes-confira-os-numeros-sorteados",
-   "f": "Agência Brasil",
-   "dt": "2026-12-10T21:34:00-03:00"
-  },
-  {
-   "t": "Ipsos/Ipec: 51% aprovam gestão Lula; desaprovação é de 44%",
-   "u": "https://www.cnnbrasil.com.br/politica/ipsos-ipec-51-aprovam-gestao-lula-desaprovacao-e-de-44/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T21:34:00-03:00"
   }
  ]
 }
