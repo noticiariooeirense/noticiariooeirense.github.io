@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T20:31:00-03:00",
+ "atualizado": "2026-12-11T20:41:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "Mutirão para emitir nova identidade terá 4,4 mil vagas em seis cidades de RO; veja o cronograma",
+   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/11/mutirao-para-emitir-nova-identidade-em-ro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T20:35:00-03:00"
+  },
+  {
    "t": "Deslizamento de terra derruba casa na Grande SP; bombeiros fazem buscas por duas pessoas da mesma família",
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/deslizamento-de-terra-derruba-casa-na-grande-sp-bombeiros-fazem-buscas-por-duas-pessoas-da-mesma-familia.ghtml",
    "f": "g1",
@@ -948,12 +954,6 @@
    "t": "Dólar cai para R$ 5,75 nesta sexta-feira, mas sobe 0,74% na semana",
    "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana",
    "f": "Agência Brasil",
-   "dt": "2026-12-11T19:49:00-03:00"
-  },
-  {
-   "t": "Assista ao Boa Noite Espírito Santo",
-   "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-boa-noite-espirito-santo.ghtml",
-   "f": "g1",
    "dt": "2026-12-11T19:49:00-03:00"
   }
  ]
