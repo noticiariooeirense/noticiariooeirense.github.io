@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T14:04:00-03:00",
+ "atualizado": "2026-12-11T14:15:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,12 @@
  ],
  "nacional": [
   {
+   "t": "“A Praça é Nossa” chega ao fim após decisão de Carlos Alberto de Nóbrega",
+   "u": "https://www.cnnbrasil.com.br/pop/tv/a-praca-e-nossa-chega-ao-fim-apos-decisao-de-carlos-alberto-de-nobrega/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T14:01:00-03:00"
+  },
+  {
    "t": "Motoristas de ônibus paralisam atividades em Franca, SP, por atraso nos salários",
    "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/11/motoristas-de-onibus-paralisam-atividades-em-franca-sp-por-atraso-nos-salarios.ghtml",
    "f": "g1",
@@ -794,6 +800,18 @@
    "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/11/dia-d-contra-a-raiva-e-realizado-em-governador-valadares-neste-sabado-12-veja-locais.ghtml",
    "f": "g1",
    "dt": "2026-12-11T14:01:00-03:00"
+  },
+  {
+   "t": "Novo premiê de Israel promete fortalecer Exército e se reúne com Netanyahu",
+   "u": "https://www.cnnbrasil.com.br/internacional/novo-premie-de-israel-promete-fortalecer-exercito-e-se-reune-com-netanyahu/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T14:00:00-03:00"
+  },
+  {
+   "t": "Naufrágio no RS: sobreviventes foram resgatados após mais de 24h à deriva",
+   "u": "https://www.cnnbrasil.com.br/nacional/sul/rs/naufragio-no-rs-sobreviventes-foram-resgatados-apos-mais-de-24h-a-deriva/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T13:59:00-03:00"
   },
   {
    "t": "Rituais à mesa: por que cozinhar também é uma forma de criar memórias?",
@@ -824,6 +842,12 @@
    "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/11/mulher-de-20-anos-e-presa-no-es-suspeita-de-ameacar-e-extorquir-de-comerciantes-no-ceara.ghtml",
    "f": "g1",
    "dt": "2026-12-11T13:56:00-03:00"
+  },
+  {
+   "t": "Verão no Rio terá revistas e controle de acesso às praias",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/verao-no-rio-tera-revistas-e-controle-de-acesso-as-praias/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T13:55:00-03:00"
   },
   {
    "t": "Homem morre após ser atingido por raio em praia durante tempestade em SP; VÍDEO",
@@ -932,30 +956,6 @@
    "u": "https://g1.globo.com/politica/noticia/2026/12/11/servidor-do-stf-investigado-em-esquema-sobre-venda-de-sentencas-recebeu-r-256-mil.ghtml",
    "f": "g1",
    "dt": "2026-12-11T13:25:00-03:00"
-  },
-  {
-   "t": "Agendão tem Cidade do Natal, feiras especiais, teatro e shows em Campo Grande; veja programação",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/11/agendao-tem-cidade-do-natal-feiras-especiais-teatro-e-shows-em-campo-grande-veja-programacao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T13:24:00-03:00"
-  },
-  {
-   "t": "Ajuste fiscal: Câmara aprova em 2º turno a PEC do corte de gastos; ASSISTA",
-   "u": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T13:20:00-03:00"
-  },
-  {
-   "t": "Análise: escândalo de Jensen Huang dificulta equilíbrio entre EUA e China",
-   "u": "https://www.cnnbrasil.com.br/economia/money/tecnologia/analise-escandalo-de-jensen-huang-dificulta-o-equilibrio-entre-eua-e-china/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T13:20:00-03:00"
-  },
-  {
-   "t": "Governo identifica aumento de até 8.000% em diárias durante a posse de Lula",
-   "u": "https://www.cnnbrasil.com.br/politica/governo-identifica-aumento-de-ate-8-000-em-diarias-durante-a-posse-de-lula/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T13:19:00-03:00"
   }
  ]
 }
