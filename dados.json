@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T00:38:00-03:00",
+ "atualizado": "2026-12-11T00:48:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -778,16 +778,40 @@
  ],
  "nacional": [
   {
+   "t": "Consumidor paga conta do furto de energia, afirma diretora da Cemig",
+   "u": "https://www.cnnbrasil.com.br/nacional/brasil/consumidor-paga-conta-do-furto-de-energia-afirma-diretora-da-cemig/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T00:36:00-03:00"
+  },
+  {
    "t": "A vitória dos extremistas e a sombra do nazismo na Alemanha - O Assunto #1864",
    "u": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/11/a-vitoria-dos-extremistas-e-a-sombra-do-nazismo-na-alemanha-o-assunto-1864.ghtml",
    "f": "g1",
    "dt": "2026-12-11T00:30:00-03:00"
   },
   {
+   "t": "Autoridades defendem união de esforços para combater crime organizado",
+   "u": "https://www.cnnbrasil.com.br/nacional/autoridades-defendem-uniao-de-esforcos-para-combater-crime-organizado/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T00:23:00-03:00"
+  },
+  {
    "t": "Homem é preso após tentar matar a irmã em Muaná, no Pará",
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/11/homem-e-preso-apos-tentar-matar-a-irma-em-muana-no-para.ghtml",
    "f": "g1",
    "dt": "2026-12-11T00:21:00-03:00"
+  },
+  {
+   "t": "Setor privado está mais exposto à infiltração do crime, diz Dorlhiac",
+   "u": "https://www.cnnbrasil.com.br/nacional/brasil/setor-privado-esta-mais-exposto-a-infiltracao-do-crime-diz-dorlhiac/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T00:19:00-03:00"
+  },
+  {
+   "t": "CNN Talks: especialistas defendem integração de dados no combate ao crime",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/cnn-talks-especialistas-defendem-integracao-de-dados-no-combate-ao-crime/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T00:15:00-03:00"
   },
   {
    "t": "Após mudanças no Senado, Câmara aprova projeto taxação das big techs com receita de R$ 18 bilhões para o governo",
@@ -932,30 +956,6 @@
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/10/veja-o-que-fazer-em-belem-festival-psica-shows-de-k-pop-nosso-tom-e-exposicao-de-michelangelo.ghtml",
    "f": "g1",
    "dt": "2026-12-10T23:20:00-03:00"
-  },
-  {
-   "t": "Uso de dados reduziu criminalidade em 30%, diz sócio da Pax ao CNN Talks",
-   "u": "https://www.cnnbrasil.com.br/nacional/brasil/uso-de-dados-reduziu-criminalidade-em-30-diz-socio-da-pax-ao-cnn-talks/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T23:14:00-03:00"
-  },
-  {
-   "t": "Centrão faz manobra para liberar financiamento de campanha por empresas sem limites",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/10/centrao-faz-manobra-e-libera-financiamento-de-campanha-por-empresas-sem-limites.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T23:12:00-03:00"
-  },
-  {
-   "t": "Venezuela propõe orçamento de US$ 27,68 bilhões para 2027",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/venezuela-propoe-orcamento-de-us-2768-bilhoes-para-2027/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T23:09:00-03:00"
-  },
-  {
-   "t": "Integração é principal avanço do Smart Sampa, diz secretária ao CNN Talks",
-   "u": "https://www.cnnbrasil.com.br/nacional/brasil/integracao-e-principal-avanco-do-smart-sampa-diz-secretaria-ao-cnn-talks/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T22:57:00-03:00"
   }
  ]
 }
