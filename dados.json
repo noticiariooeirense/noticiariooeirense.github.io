@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T00:28:00-03:00",
+ "atualizado": "2026-12-11T00:38:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -778,6 +778,12 @@
  ],
  "nacional": [
   {
+   "t": "A vitória dos extremistas e a sombra do nazismo na Alemanha - O Assunto #1864",
+   "u": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/11/a-vitoria-dos-extremistas-e-a-sombra-do-nazismo-na-alemanha-o-assunto-1864.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T00:30:00-03:00"
+  },
+  {
    "t": "Homem é preso após tentar matar a irmã em Muaná, no Pará",
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/11/homem-e-preso-apos-tentar-matar-a-irma-em-muana-no-para.ghtml",
    "f": "g1",
@@ -950,12 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/nacional/brasil/integracao-e-principal-avanco-do-smart-sampa-diz-secretaria-ao-cnn-talks/",
    "f": "CNN Brasil",
    "dt": "2026-12-10T22:57:00-03:00"
-  },
-  {
-   "t": "Vontade de tirar Netanyahu do poder uniu partidos em Israel, diz professor",
-   "u": "https://www.cnnbrasil.com.br/internacional/vontade-de-tirar-netanyahu-do-poder-uniu-partidos-em-israel-diz-professor/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T22:55:00-03:00"
   }
  ]
 }
