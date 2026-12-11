@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T09:43:00-03:00",
+ "atualizado": "2026-12-11T09:53:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -720,6 +720,13 @@
  "voz_t": "b09bccb3e3",
  "urgente": [
   {
+   "t": "Ataque russo contra micro-ônibus e explosão de carro em Kiev deixam 9 mortos na Ucrânia",
+   "s": "Nove pessoas morreram na Ucrânia nesta sexta-feira (11) em um ataque russo contra um micro-ônibus no sul do país e na explosão de um veículo em Kiev,...",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/ataque-russo-contra-micro-onibus-e-explosao-de-carro-em-kiev-deixam-9-mortos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:37:00-03:00"
+  },
+  {
    "t": "Explosão em lanchonete deixa mulher gravemente ferida em Mossoró",
    "s": "Explosão em lanchonete deixa mulher ferida em Mossoró Uma mulher de 45 anos ficou gravemente ferida após uma explosão em uma lanchonete na manhã desta...",
    "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/11/explosao-em-lanchonete-deixa-mulher-gravemente-ferida-em-mossoro.ghtml",
@@ -767,16 +774,69 @@
    "u": "https://www.cnnbrasil.com.br/internacional/terremoto-de-magnitude-46-atinge-venezuela-diz-agencia-dos-eua/",
    "f": "CNN Brasil",
    "dt": "2026-12-10T19:16:00-03:00"
-  },
-  {
-   "t": "Novo premiê de Israel promete criar comissão para investigar ataque terrorista do Hamas",
-   "s": "Gadi Eisenkot é eleito primeiro-ministro de Israel e dá fim a 'Era Netanyahu' O novo primeiro-ministro de Israel, Gadi Eisenkot, prometeu nesta quinta-feira...",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/10/novo-premie-de-israel-promete-criar-comissao-para-investigar-ataque-terrorista-do-hamas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T18:39:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Dois irmãos mototaxistas são assassinados a tiros em ponto de passageiros no Ceará",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/11/dois-irmaos-mototaxistas-sao-assassinados-a-tiros-em-ponto-de-passageiros-no-ceara.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:48:00-03:00"
+  },
+  {
+   "t": "VÍDEO: invasor vasculha caixas de farmácia em pouco mais de um minuto e leva R$ 2 mil em Uberlândia",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/11/video-invasor-vasculha-caixas-de-farmacia-em-pouco-mais-de-um-minuto-e-leva-r-2-mil-em-uberlandia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:48:00-03:00"
+  },
+  {
+   "t": "Telhado de pátio de escola municipal desaba em Petrolina",
+   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/11/telhado-de-patio-de-escola-municipal-desaba-em-petrolina.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:43:00-03:00"
+  },
+  {
+   "t": "Prévia do PIB do Banco Central registra alta de 0,1% em outubro",
+   "u": "https://g1.globo.com/economia/noticia/2026/12/11/previa-do-pib-do-banco-central-registra-alta-de-01percent-em-outubro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:43:00-03:00"
+  },
+  {
+   "t": "Morte em Águas Claras: janela de onde criança de 5 anos caiu é única do apartamento sem rede de proteção",
+   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/11/aguas-claras-janela-de-onde-crianca-de-5-anos-caiu-e-unica-do-apartamento-sem-rede-de-protecao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:42:00-03:00"
+  },
+  {
+   "t": "Veja quem era a vítima do acidente entre três carros na BR-393, em Volta Redonda",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/11/veja-quem-era-a-vitima-do-acidente-entre-tres-carros-na-br-393-em-volta-redonda.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:41:00-03:00"
+  },
+  {
+   "t": "AO VIVO: Assista ao BDAC com Murilo Lima",
+   "u": "https://g1.globo.com/ac/acre/ao-vivo/ao-vivo-assista-ao-bdac-com-murilo-lima.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:39:00-03:00"
+  },
+  {
+   "t": "Ataque russo contra micro-ônibus e explosão de carro em Kiev deixam 9 mortos na Ucrânia",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/ataque-russo-contra-micro-onibus-e-explosao-de-carro-em-kiev-deixam-9-mortos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:37:00-03:00"
+  },
+  {
+   "t": "Império de Casa Verde faz ensaio de rua gratuito neste domingo em SP",
+   "u": "https://g1.globo.com/sp/sao-paulo/carnaval/2027/noticia/2026/12/11/imperio-de-casa-verde-faz-ensaio-de-rua-gratuito-neste-domingo-em-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:37:00-03:00"
+  },
+  {
+   "t": "OAB na Praça: evento terá serviços gratuitos, música ao vivo e atividades infantis neste sábado, 12, em Belém",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/11/oab-na-praca-evento-tera-servicos-gratuitos-musica-ao-vivo-e-atividades-infantis-neste-sabado-em-belem.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:35:00-03:00"
+  },
   {
    "t": "Rogério Flausino, do Jota Quest, é entrevistado no g1 Ouviu ao vivo desta quinta-feira (10)",
    "u": "https://g1.globo.com/pop-arte/musica/ao-vivo/rogerio-flausino-do-jota-quest-e-entrevistado-no-g1-ouviu-ao-vivo-desta-quinta-feira-10.ghtml",
@@ -896,66 +956,6 @@
    "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/11/mega-sena-aposta-feita-no-grande-recife-ganha-premio-de-mais-de-r-23-mil-na-quina.ghtml",
    "f": "g1",
    "dt": "2026-12-11T09:15:00-03:00"
-  },
-  {
-   "t": "Veículo bate em poste, interdita faixas e provoca lentidão na Rodovia Geraldo de Barros em Piracicaba; veja imagens",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/11/veiculo-bate-em-poste-interdita-faixas-e-provoca-lentidao-na-rodovia-geraldo-de-barros-em-piracicaba-veja-imagens.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:15:00-03:00"
-  },
-  {
-   "t": "Fim de ano em Atibaia: veja dicas de passeios e experiências para aproveitar",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/atibaia-e-regiao-convention-e-visitors-bureau/turismo-atibaia-e-regiao/noticia/2026/12/11/fim-de-ano-em-atibaia-veja-dicas-de-passeios-e-experiencias-para-aproveitar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:13:00-03:00"
-  },
-  {
-   "t": "Ônibus em Juiz de Fora: consórcio cita dívida de R$ 136 milhões da Prefeitura, que contesta valor",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/11/onibus-em-juiz-de-fora-consorcio-cita-divida-de-r-136-milhoes-da-prefeitura-que-contesta-valor.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:13:00-03:00"
-  },
-  {
-   "t": "VÍDEO: pedra é arremessada e destrói vidro que protege imagem de Nossa Senhora de Guadalupe em Cuiabá",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/11/video-pedra-e-arremessada-e-destroi-vidro-que-protege-imagem-de-nossa-senhora-de-guadalupe-em-cuiaba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:12:00-03:00"
-  },
-  {
-   "t": "“Prévia do PIB”: IBC-Br sobe 0,1% em outubro, aponta BC",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/previa-do-pib-ibc-br-sobe-01-em-outubro-aponta-bc/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T09:10:00-03:00"
-  },
-  {
-   "t": "Empresário leva ao MPF indícios de que dono de laboratório fez norma da Anvisa para emagrecedores: 'Fui vítima do esquema'",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/11/empresario-leva-ao-mpf-indicios-de-que-dono-de-laboratorio-fez-norma-da-anvisa-para-emagrecedores-fui-vitima-do-esquema.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:10:00-03:00"
-  },
-  {
-   "t": "Defesa Civil alerta para chuvas fortes em grande parte do estado de SP",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/defesa-civil-alerta-para-chuvas-fortes-em-grande-parte-do-estado-de-sp/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T09:09:00-03:00"
-  },
-  {
-   "t": "Homem é morto com golpe de estilete no peito após briga com vizinho, em João Pessoa",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/11/homem-e-morto-com-golpe-de-estilete-no-peito-apos-briga-com-vizinho-em-joao-pessoa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:09:00-03:00"
-  },
-  {
-   "t": "Litoral de SP tem 71 praias impróprias para banho neste fim de semana; veja a lista",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/11/litoral-de-sp-tem-71-praias-improprias-para-banho-neste-fim-de-semana-veja-a-lista.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:08:00-03:00"
-  },
-  {
-   "t": "Livro sobre Doces Bárbaros compila com fluência tudo o que já foi escrito e dito sobre o grupo que 'invadiu' o Brasil há 50 anos com desbunde e liberdade",
-   "u": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/11/livro-sobre-doces-barbaros-compila-com-fluencia-tudo-o-que-ja-foi-escrito-e-dito-sobre-o-grupo-que-invadiu-o-brasil-ha-50-anos-com-desbunde-e-liberdade.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T09:08:00-03:00"
   }
  ]
 }
