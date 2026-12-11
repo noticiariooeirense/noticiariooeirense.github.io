@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T12:12:00-03:00",
+ "atualizado": "2026-12-11T12:17:00-03:00",
  "noticias": [
   {
    "c": "Cultura",
@@ -778,6 +778,48 @@
  ],
  "nacional": [
   {
+   "t": "Filmagem secreta de MrBeast no Coliseu irrita prefeitura de Roma",
+   "u": "https://www.cnnbrasil.com.br/internacional/filmagem-secreta-de-mrbeast-no-coliseu-irrita-prefeitura-de-roma/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T12:12:00-03:00"
+  },
+  {
+   "t": "Milei critica medição da pobreza na Argentina e compara com Brasil; entenda",
+   "u": "https://www.cnnbrasil.com.br/internacional/milei-critica-medicao-da-pobreza-na-argentina-e-compara-com-brasil-entenda/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T12:11:00-03:00"
+  },
+  {
+   "t": "Carga de 31 toneladas de trilhos furtados da Transnordestina no Ceará cruzou o Brasil em 52 horas",
+   "u": "https://g1.globo.com/ce/ceara/cariri/noticia/2026/12/11/carga-de-31-toneladas-de-trilhos-furtados-da-transnordestina-no-ceara-cruzou-o-brasil-em-52-horas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:10:00-03:00"
+  },
+  {
+   "t": "STF tem dois votos para barrar votação de 'pautas-bomba' pelo Congresso",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/11/stf-tem-dois-votos-para-barrar-votacao-de-pautas-bomba-pelo-congresso.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:08:00-03:00"
+  },
+  {
+   "t": "VÍDEO: Erosão aumenta e deixa trecho da RJ-145 em meia pista, em Valença",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/11/video-erosao-aumenta-e-deixa-trecho-da-rj-145-em-meia-pista-em-valenca.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:08:00-03:00"
+  },
+  {
+   "t": "Justiça do Rio reduz penas de PMs condenados por morte de Fernando Iggnacio",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/justica-do-rio-reduz-penas-de-pms-condenados-por-morte-de-fernando-iggnacio/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T12:08:00-03:00"
+  },
+  {
+   "t": "Caso Rubinho: audiência de instrução de réus por morte de engenheiro é marcada para janeiro de 2027",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/11/caso-rubinho-audiencia-de-instrucao-de-reus-por-morte-de-engenheiro-e-marcada-para-janeiro-de-2027.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:06:00-03:00"
+  },
+  {
    "t": "'Que nenhuma mulher seja silenciada pelo medo', diz modelo agredida por Brennand após decisão do STJ",
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/que-nenhuma-mulher-seja-silenciada-pelo-medo-diz-modelo-agredida-por-brennand-apos-decisao-do-stj.ghtml",
    "f": "g1",
@@ -806,6 +848,12 @@
    "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/11/prefeitura-anuncia-troca-de-secretarios-e-mudancas-no-comando-do-dmae-e-da-procuradoria.ghtml",
    "f": "g1",
    "dt": "2026-12-11T12:03:00-03:00"
+  },
+  {
+   "t": "Barragem Horizontes, da Vale, sofre carreamento após fortes chuvas em MG",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/barragem-horizontes-da-vale-sofre-carreamento-apos-fortes-chuvas-em-mg/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T12:02:00-03:00"
   },
   {
    "t": "Tablets, cigarros e brinquedos sem nota fiscal são apreendidos em Presidente Epitácio",
@@ -844,6 +892,12 @@
    "dt": "2026-12-11T12:00:00-03:00"
   },
   {
+   "t": "OCDE aponta que uso de IA se dissemina, mas ainda é limitado no trabalho",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/ocde-aponta-que-uso-de-ia-se-dissemina-mas-ainda-e-limitado-no-trabalho/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T11:57:00-03:00"
+  },
+  {
    "t": "Câmara aprova financiamento privado de campanhas sem limite de valor e segue com análise de destaques da PEC do ajuste fiscal; ASSISTA",
    "u": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
    "f": "g1",
@@ -860,6 +914,12 @@
    "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/11/incendio-em-area-de-mata-mobiliza-bombeiros-por-mais-de-5-horas-em-laranjal-do-jari.ghtml",
    "f": "g1",
    "dt": "2026-12-11T11:57:00-03:00"
+  },
+  {
+   "t": "Paraná registra ventos de até 180 km/h em 20° tornado de 2026",
+   "u": "https://www.cnnbrasil.com.br/nacional/sul/pr/parana-registra-ventos-de-ate-180-km-h-em-20-tornado-de-2026/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T11:56:00-03:00"
   },
   {
    "t": "Empresas acionam Justiça após paralisação de ônibus na Grande BH; rodoviários contestam acusações e mantém movimento nesta sexta",
@@ -880,82 +940,22 @@
    "dt": "2026-12-11T11:56:00-03:00"
   },
   {
+   "t": "Ataque hacker com IA derruba sites do governo dos EUA",
+   "u": "https://www.cnnbrasil.com.br/internacional/ataque-hacker-com-ia-derruba-sites-do-governo-dos-eua/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T11:55:00-03:00"
+  },
+  {
    "t": "VÍDEO mostra macaquinho Punch cabisbaixo antes da morte",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/11/video-mostra-macaquinho-punch-cabisbaixo-dias-antes-da-morte.ghtml",
    "f": "g1",
    "dt": "2026-12-11T11:55:00-03:00"
   },
   {
-   "t": "Motociclista perde controle em rotatória e atinge loja em Búzios",
-   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/11/motociclista-perde-controle-em-rotatoria-e-atinge-loja-em-buzios.ghtml",
-   "f": "g1",
+   "t": "Juros têm viés de baixa após IPCA, em meio à quedas no dólar e petróleo",
+   "u": "https://www.cnnbrasil.com.br/economia/money/mercado/taxas-de-juros-tem-vies-de-baixa-apos-ipca-em-meio-as-quedas-de-dolar-e-petroleo/",
+   "f": "CNN Brasil",
    "dt": "2026-12-11T11:54:00-03:00"
-  },
-  {
-   "t": "TV TEM organiza 'Dia D' da Árvore Solidária neste sábado; confira os locais e como colaborar",
-   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/11/tv-tem-organiza-dia-d-da-arvore-solidaria-neste-sabado-confira-os-locais-e-como-colaborar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:54:00-03:00"
-  },
-  {
-   "t": "Suspeitos forjaram assalto para matar terapeuta ocupacional na Bahia; seis envolvidos foram presos",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/11/suspeitos-forjaram-assalto-para-matar-terapeuta-ocupacional.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:52:00-03:00"
-  },
-  {
-   "t": "Assista ao Bom Dia Amapá desta sexta (11)",
-   "u": "https://g1.globo.com/ap/ao-vivo/assista-ao-bom-dia-amapa-desta-quinta-10.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:51:00-03:00"
-  },
-  {
-   "t": "Papai Noel dos Correios: mais de 5 mil cartinhas aguardam adoção em MG; prazo termina nesta sexta",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/11/papai-noel-dos-correios-cartinhas-aguardam-adocao-em-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:50:00-03:00"
-  },
-  {
-   "t": "MP abre inquérito para apurar supostas irregularidades ambientais na obra do Polo Turístico do Cabo Branco, na Paraíba",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/11/mp-inquerito-supostas-irregularidades-ambientais-polo-turistico-cabo-branco-paraiba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:49:00-03:00"
-  },
-  {
-   "t": "Mulher morre carbonizada e filha fica ferida após homem atear fogo em casa em Feira de Santana",
-   "u": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/11/mulher-morre-carbonizada-e-filha-fica-ferida-apos-homem-atear-fogo-em-casa-em-feira-de-santana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:49:00-03:00"
-  },
-  {
-   "t": "Polícia cumpre cinco mandados de prisão durante operação na Grande Ilha de São Luís",
-   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/11/policia-cumpre-cinco-mandados-de-prisao-durante-operacao-na-grande-ilha-de-sao-luis.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:48:00-03:00"
-  },
-  {
-   "t": "Cidades do oeste do Pará e Baixo Amazonas lideram ranking de queimadas no Brasil em novembro",
-   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/11/cidades-do-oeste-do-para-e-baixo-amazonas-lideram-ranking-de-queimadas-no-brasil-em-novembro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:48:00-03:00"
-  },
-  {
-   "t": "Assista ao Gazeta Meio Dia - edição regional",
-   "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-gazeta-meio-dia-edicao-regional.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:47:00-03:00"
-  },
-  {
-   "t": "EPTV 1 Piracicaba ao vivo",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/ao-vivo/eptv-1-piracicaba-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:47:00-03:00"
-  },
-  {
-   "t": "Suspeito de matar enfermeira em São Joaquim da Barra, SP, confessa crime, diz delegado",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/11/suspeito-de-matar-enfermeira-em-sao-joaquim-da-barra-sp-confessa-crime-diz-delegado.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:47:00-03:00"
   }
  ]
 }
