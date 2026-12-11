@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T10:44:00-03:00",
+ "atualizado": "2026-12-11T10:54:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,60 @@
  ],
  "nacional": [
   {
+   "t": "Inmet emite alerta de tempestade para as 24 cidades do Sul do Rio e Costa Verde",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/11/inmet-emite-alerta-de-tempestade-para-as-24-cidades-do-sul-do-rio-e-costa-verde.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T10:47:00-03:00"
+  },
+  {
+   "t": "Ajuste fiscal: Câmara analisa destaques da PEC do corte de gastos nesta sexta-feira; ASSISTA",
+   "u": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T10:47:00-03:00"
+  },
+  {
+   "t": "Jockey Plaza Shopping terá horário estendido para as compras de Natal",
+   "u": "https://g1.globo.com/pr/parana/especial-publicitario/jockey-plaza-shopping/jockey-plaza-shopping/noticia/2026/12/11/jockey-plaza-shopping-tera-horario-estendido-para-as-compras-de-natal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T10:44:00-03:00"
+  },
+  {
+   "t": "Diretora da Artesp afirma que revisão que quadruplicou aporte da gestão Tarcísio no Rodoanel Norte já estava previsto em contrato",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/diretora-da-artesp-afirma-que-revisao-que-quadruplicou-aporte-da-gestao-tarcisio-no-rodoanel-norte-ja-estava-previsto-em-contrato.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T10:44:00-03:00"
+  },
+  {
+   "t": "Homem é condenado a 30 anos de prisão por feminicídio em Hortolândia; filho do casal receberá R$ 50 mil",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/11/homem-e-condenado-a-30-anos-de-prisao-por-feminicidio-em-hortolandia-filho-do-casal-recebera-r-50-mil.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T10:41:00-03:00"
+  },
+  {
+   "t": "Homem é preso por tráfico de drogas em Barra Mansa",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/11/homem-e-preso-por-trafico-de-drogas-em-barra-mansa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T10:40:00-03:00"
+  },
+  {
+   "t": "Polícia apreende maconha e cocaína que seriam levadas para reunião de facção em Macapá",
+   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/11/policia-apreende-maconha-e-cocaina-que-seriam-levadas-para-reuniao-de-faccao-em-macapa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T10:40:00-03:00"
+  },
+  {
+   "t": "Homem suspeito de incendiar carros e casa da ex-companheira é preso em Piancó, na PB",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/11/homem-suspeito-de-incendiar-carros-e-casa-da-ex-companheira-e-preso-em-pianco-na-pb.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T10:39:00-03:00"
+  },
+  {
+   "t": "Apesar da desidratação, pacote fiscal inclui Judiciário e Legislativo na trava de aumento de despesas e proíbe criar gasto sem receita",
+   "u": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/11/apesar-da-desidratacao-pacote-fiscal-inclui-judiciario-e-legislativo-na-trava-de-aumento-de-despesas-e-proibe-criar-gasto-sem-receita.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T10:38:00-03:00"
+  },
+  {
    "t": "Ciee oferece mais de 70 vagas de estágio e jovem aprendiz no Alto Tietê; veja lista",
    "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/concursos-e-emprego/noticia/2026/12/11/ciee-oferece-mais-de-70-vagas-de-estagio-e-jovem-aprendiz-no-alto-tiete-veja-lista.ghtml",
    "f": "g1",
@@ -902,60 +956,6 @@
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/11/natal-encantado-no-parque-da-cidade-e-inaugurado-nesta-sexta-feira-11-em-belem-veja-a-programacao.ghtml",
    "f": "g1",
    "dt": "2026-12-11T10:18:00-03:00"
-  },
-  {
-   "t": "Queda de poste bloqueia estrada e pedestres desviam de fios energizados em Santa Isabel",
-   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/11/queda-de-poste-bloqueia-estrada-e-pedestres-desviam-de-fios-energizados-em-santa-isabel.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T10:17:00-03:00"
-  },
-  {
-   "t": "Unimed Teresina realiza procedimento inédito de biópsia de coluna sem cirurgia aberta",
-   "u": "https://g1.globo.com/pi/piaui/especial-publicitario/unimed-teresina/sos-unimed/noticia/2026/12/11/unimed-teresina-realiza-procedimento-inedito-de-biopsia-de-coluna-sem-cirurgia-aberta.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T10:16:00-03:00"
-  },
-  {
-   "t": "História do Crime Cíntia Mariano: a madrasta que envenenou os enteados com chumbinho na comida",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/historia-do-crime-cintia-mariano.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T10:15:00-03:00"
-  },
-  {
-   "t": "Câmara de Rio Branco inaugura nova sede e elege mesa diretora; VEJA composição",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/11/camara-de-rio-branco-inaugura-nova-sede-e-elege-mesa-diretora-veja-composicao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T10:12:00-03:00"
-  },
-  {
-   "t": "Qualidade do ar em Monte Alegre atinge nível 'péssimo' e é a pior registrada no oeste do Pará",
-   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/11/qualidade-do-ar-em-monte-alegre-atinge-nivel-pessimo-e-e-a-pior-registrada-no-oeste-do-para.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T10:11:00-03:00"
-  },
-  {
-   "t": "Veste amplia vendas com estratégia que integra lojas físicas e e-commerce",
-   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/veste-amplia-vendas-com-estrategia-que-integra-lojas-fisicas-e-e-commerce/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T10:10:00-03:00"
-  },
-  {
-   "t": "Suspeito de assaltar relojoaria e agredir dono de 78 anos é preso em Ribeirão Preto, SP",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/11/suspeito-de-assaltar-relojoaria-e-agredir-dono-de-78-anos-e-preso-em-ribeirao-preto-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T10:10:00-03:00"
-  },
-  {
-   "t": "PF faz operação contra família suspeita de lavar dinheiro com lojas de armas e clubes de tiro na Baixada Fluminense",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/pf-faz-operacao-contra-lavagem-de-dinheiro-no-rj.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T10:10:00-03:00"
-  },
-  {
-   "t": "Moradores cobram transparência sobre projetos de mineração de terras raras em Poços de Caldas, MG",
-   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/11/moradores-cobram-transparencia-sobre-projetos-de-mineracao-de-terras-raras-em-pocos-de-caldas-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T10:09:00-03:00"
   }
  ]
 }
