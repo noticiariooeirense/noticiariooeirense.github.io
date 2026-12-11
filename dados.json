@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T13:03:00-03:00",
+ "atualizado": "2026-12-11T13:13:00-03:00",
  "noticias": [
   {
    "c": "Cultura",
@@ -778,6 +778,102 @@
  ],
  "nacional": [
   {
+   "t": "Homem de 59 anos é encontrado morto enterrado em área de mata em Piracaia",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/11/homem-de-59-anos-e-encontrado-morto-enterrado-em-area-de-mata-em-piracaia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T13:10:00-03:00"
+  },
+  {
+   "t": "Suspeito de tráfico é preso no Urumari com pasta base em tijolos do quintal e 15 celulares; casa acumula flagrantes desde 2021",
+   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/11/suspeito-de-trafico-e-preso-no-urumari-com-pasta-base-em-tijolos-do-quintal-e-15-celulares-casa-acumula-flagrantes-desde-2021.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T13:09:00-03:00"
+  },
+  {
+   "t": "Policial militar reage a assalto e mata suspeito a tiros na Serra",
+   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/11/policial-militar-reage-a-assalto-e-mata-suspeito-a-tiros-na-serra.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T13:09:00-03:00"
+  },
+  {
+   "t": "Polícia investiga suspeita de fraude em contrato de R$ 12,4 milhões para serviços médicos em cidade da Grande Curitiba",
+   "u": "https://g1.globo.com/pr/parana/noticia/2026/12/11/policia-investiga-suspeita-de-fraude-cidade-da-grande-curitiba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T13:08:00-03:00"
+  },
+  {
+   "t": "MS-040 terá interdições totais neste fim de semana para obras em duas pontes",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/11/ms-040-tera-interdicoes-totais-neste-fim-de-semana-para-obras-em-duas-pontes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T13:04:00-03:00"
+  },
+  {
+   "t": "Gestantes denunciam filas e demora para marcar consultas na Maternidade Evangelina Rosa em Teresina",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/gestantes-denunciam-filas-e-demora-maternidade-teresina.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T13:03:00-03:00"
+  },
+  {
+   "t": "O que causa brotoeja no bebê? Veja alguns cuidados a se ter",
+   "u": "https://g1.globo.com/sp/campinas-regiao/especial-publicitario/rede-drogal/noticia/2026/12/11/o-que-causa-brotoeja-no-bebe-veja-alguns-cuidados-a-se-ter.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T13:02:00-03:00"
+  },
+  {
+   "t": "Influenciadora é internada após complicações de dengue hemorrágica: 'Estou lutando'",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/11/influenciadora-e-internada-apos-complicacoes-de-dengue-hemorragica-estou-lutando.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T13:01:00-03:00"
+  },
+  {
+   "t": "Homem é morto a tiros em estrada de terra no interior de SP",
+   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/11/homem-e-morto-a-tiros-em-estrada-de-terra-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T13:01:00-03:00"
+  },
+  {
+   "t": "Sebrae apresenta resultados e conquistas do empreendedorismo na Ibiapaba em 2026",
+   "u": "https://g1.globo.com/ce/ceara/especial-publicitario/especial-publicitario-sebrae-ceara/inovacao-e-negocios/noticia/2026/12/11/sebrae-apresenta-resultados-e-conquistas-do-empreendedorismo-na-ibiapaba-em-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T13:01:00-03:00"
+  },
+  {
+   "t": "Corpo de idoso encontrado morto em casa da filha vai ficar por tempo indeterminado com o IML, na PB",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/11/corpo-de-idoso-encontrado-morto-em-casa-da-filha-vai-ficar-por-tempo-indeterminado-com-o-iml-em-joao-pessoa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T13:00:00-03:00"
+  },
+  {
+   "t": "VÍDEO: Batida entre carro e ambulância deixa três feridos em Uberlândia",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/11/video-batida-entre-carro-e-ambulancia-deixa-tres-feridos-em-uberlandia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:59:00-03:00"
+  },
+  {
+   "t": "Ajuste fiscal: Câmara aprova em 2º turno a PEC do corte de gastos; ASSISTA",
+   "u": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:59:00-03:00"
+  },
+  {
+   "t": "Caminhão com produto perigoso tomba e interdita totalmente a Rodovia D. Pedro I, em Campinas",
+   "u": "https://g1.globo.com/sp/campinas-regiao/transito/noticia/2026/12/11/caminhao-com-produto-perigoso-tomba-e-interdita-totalmente-a-rodovia-d-pedro-i-em-campinas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:58:00-03:00"
+  },
+  {
+   "t": "Paciente dorme no chão de UPA enquanto aguarda vaga em hospital de Campo Grande",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/11/apos-passar-a-noite-no-chao-de-upa-paciente-aguarda-transferencia-em-campo-grande.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:57:00-03:00"
+  },
+  {
+   "t": "Justiça mantém prisão de deputado eleito Neto Coelho na Bahia",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/11/justica-mantem-prisao-de-deputado-eleito-neto-coelho-na-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:56:00-03:00"
+  },
+  {
    "t": "Sexta terá temporais no Sul e chuva forte à tarde em áreas do Sudeste; veja previsão",
    "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/11/sexta-temporais-previsao-do-tempo.ghtml",
    "f": "g1",
@@ -860,102 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/agro/mesmo-com-restricoes-china-habilita-mais-tres-plantas-bovinas-brasileiras/",
    "f": "CNN Brasil",
    "dt": "2026-12-11T12:37:00-03:00"
-  },
-  {
-   "t": "Lula convida Autoridade Palestina para posse e adota cautela sobre Israel",
-   "u": "https://www.cnnbrasil.com.br/internacional/lula-convida-autoridade-palestina-para-posse-e-adota-cautela-sobre-israel/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T12:36:00-03:00"
-  },
-  {
-   "t": "Após 4 décadas, SP não registra casos de transmissão vertical de HIV",
-   "u": "https://www.cnnbrasil.com.br/saude/apos-4-decadas-sp-nao-registra-casos-de-transmissao-vertical-de-hiv/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T12:36:00-03:00"
-  },
-  {
-   "t": "Mônica Salmaso, Roberta Oliveira e Eduardo Gudin 'sacodem a poeira' da obra de Paulo Vanzolini em álbum ao vivo em tributo aos 100 anos do artista",
-   "u": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/11/monica-salmaso-roberta-oliveira-e-eduardo-gudin-sacodem-a-poeira-da-obra-de-paulo-vanzolini-em-album-ao-vivo-em-tributo-aos-100-anos-do-artista.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T12:36:00-03:00"
-  },
-  {
-   "t": "Perfuração de poços e bombas flutuantes estão entre as medidas para evitar rodízio de água na Grande Aracaju",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/11/el-nino-sergipe.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T12:35:00-03:00"
-  },
-  {
-   "t": "Assista ao EPTV1",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv1.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T12:35:00-03:00"
-  },
-  {
-   "t": "Hospital Regional de Guajará-Mirim, RO, suspende cirurgias e cobra dívida de R$ 27 milhões do governo",
-   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/11/hospital-regional-de-guajara-cobra-governo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T12:34:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: GR1 de sexta-feira, 11 de dezembro de 2026",
-   "u": "https://g1.globo.com/pe/petrolina-regiao/edicao/2026/12/11/videos-gr1-de-sexta-feira-11-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T12:33:00-03:00"
-  },
-  {
-   "t": "Uberlândia cria dois novos Conselhos Tutelares após determinação judicial",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/11/uberlandia-cria-dois-novos-conselhos-tutelares-apos-determinacao-judicial.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T12:33:00-03:00"
-  },
-  {
-   "t": "Homem é esfaqueado por segurança em supermercado de São Gonçalo",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/homem-esfaqueado-supermercado-de-sao-goncalo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T12:31:00-03:00"
-  },
-  {
-   "t": "Joias e pedras preciosas são apreendidas na BR-153 e podem valer mais de R$ 1 milhão, diz PM",
-   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/11/joias-e-pedras-preciosas-sao-apreendidas-na-br-153-e-podem-valer-mais-de-r-1-milhao-diz-pm.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T12:31:00-03:00"
-  },
-  {
-   "t": "Marinha abre quatro navios para visitação gratuita neste fim de semana em Belém; veja como participar",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/11/marinha-abre-quatro-navios-para-visitacao-gratuita-neste-fim-de-semana-em-belem.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T12:30:00-03:00"
-  },
-  {
-   "t": "Veja como foi entrevista coletiva sobre naufrágio no RS",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/ao-vivo/ao-vivo-entrevista-coletiva-naufragio-litoral-rs.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T12:27:00-03:00"
-  },
-  {
-   "t": "Com Javier Bardem, “O Ser Querido” aborda feridas entre pai e filha",
-   "u": "https://www.cnnbrasil.com.br/pop/cinema/com-javier-bardem-o-ser-querido-aborda-feridas-entre-pai-e-filha/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T12:26:00-03:00"
-  },
-  {
-   "t": "Chuva de meteoros Geminídeas atinge pico neste fim de semana com mais de 100 meteoros por hora e bolas de fogo verdes; veja como observar no céu",
-   "u": "https://www.cnnbrasil.com.br/ciencia/chuva-de-meteoros-geminideas-atinge-pico-neste-fim-de-semana-com-mais-de-100-meteoros-por-hora-e-bolas-de-fogo-verdes-veja-como-observar-no-ceu/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T12:26:00-03:00"
-  },
-  {
-   "t": "Governo de SP repassa R$ 53,9 milhões ao litoral de SP para reforçar o SUS durante o verão",
-   "u": "https://g1.globo.com/sp/santos-regiao/mais-saude/noticia/2026/12/11/governo-de-sp-repassa-r-539-milhoes-ao-litoral-de-sp-para-reforcar-o-sus-durante-o-verao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T12:25:00-03:00"
-  },
-  {
-   "t": "Anthropic eleva alerta de risco para uso de IA em pesquisas automatizadas",
-   "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/anthropic-eleva-alerta-de-risco-para-uso-de-ia-em-pesquisas-automatizadas/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T12:23:00-03:00"
   }
  ]
 }
