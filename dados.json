@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T21:35:00-03:00",
+ "atualizado": "2026-12-10T21:45:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -778,6 +778,42 @@
  ],
  "nacional": [
   {
+   "t": "Mega-Sena 3097: três apostas simples de SC ficam a um número de prêmio milionário e levam R$ 23 mil",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/10/mega-sena-3097-resultado-santa-catarina.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T21:40:00-03:00"
+  },
+  {
+   "t": "Homem é encontrado morto com marcas de tiros em Salvador",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/10/homem-e-encontrado-morto-em-salvador.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T21:39:00-03:00"
+  },
+  {
+   "t": "Cadeirante é preso com simulacro de arma de fogo em agência bancária na Grande Fortaleza",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/10/cadeirante-e-preso-com-simulacro-de-arma-de-fogo-em-agencia-bancaria-na-grande-fortaleza.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T21:36:00-03:00"
+  },
+  {
+   "t": "Game Awards 2026: veja lista de vencedores",
+   "u": "https://g1.globo.com/pop-arte/games/noticia/2026/12/10/game-awards-2026-veja-lista-de-vencedores.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T21:34:00-03:00"
+  },
+  {
+   "t": "Renovação automática da CNH chega ao fim e exame médico volta a ser obrigatório; BA não cobrará emissão do laudo",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/10/renovacao-automatica-da-cnh-chega-ao-fim-na-ba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T21:32:00-03:00"
+  },
+  {
+   "t": "Resumão diário do JN: Senado aprova com mudanças a PEC do Ajuste Fiscal; Lula e Alckmin são diplomados pelo TSE; Gadi Eisenkot é eleito primeiro-ministro de Israel",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/10/resumao-diario-do-jn-senado-aprova-com-mudancas-a-pec-do-ajuste-fiscal-lula-e-alckmin-sao-diplomados-pelo-tse-gadi-eisenkot-e-eleito-primeiro-ministro-de-israel.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T21:32:00-03:00"
+  },
+  {
    "t": "Homem morre após acidente entre carro e carreta na BR-393, em Três Rios",
    "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/10/homem-morre-apos-acidente-entre-carro-e-carreta-na-br-393-em-tres-rios.ghtml",
    "f": "g1",
@@ -920,42 +956,6 @@
    "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/10/tv-sergipe-marinha.ghtml",
    "f": "g1",
    "dt": "2026-12-10T20:43:00-03:00"
-  },
-  {
-   "t": "Copa do Brasil 2027: veja todos os confrontos da primeira fase",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-brasil/copa-do-brasil-2027-veja-todos-os-confrontos-da-primeira-fase/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T20:42:00-03:00"
-  },
-  {
-   "t": "Ministro diz que não foi consultado sobre “jabuti” da 6×1 em PEC do ajuste",
-   "u": "https://www.cnnbrasil.com.br/politica/ministro-diz-que-nao-foi-consultado-sobre-jabuti-da-6x1-em-pec-do-ajuste/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T20:40:00-03:00"
-  },
-  {
-   "t": "Salva-vidas morre afogado em piscina de clube em Penápolis",
-   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/10/morte-em-penapolis.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T20:40:00-03:00"
-  },
-  {
-   "t": "MP pede que prefeitura retome coleta de lixo em Macapá em 72 horas e apresente plano emergencial",
-   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/10/mp-pede-que-prefeitura-retome-coleta-de-lixo-em-macapa-em-72-horas-e-apresente-plano-emergencial.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T20:40:00-03:00"
-  },
-  {
-   "t": "Câmara do Rio aprova taxa para turistas que se hospedarem na cidade",
-   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/camara-do-rio-aprova-taxa-para-turistas-que-se-hospedarem-na-cidade",
-   "f": "Agência Brasil",
-   "dt": "2026-12-10T20:38:00-03:00"
-  },
-  {
-   "t": "Câmara começa a discutir PEC do ajuste fiscal aprovada pelo Senado",
-   "u": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T20:38:00-03:00"
   }
  ]
 }
