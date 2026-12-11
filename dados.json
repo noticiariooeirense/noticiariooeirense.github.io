@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T05:00:00-03:00",
+ "atualizado": "2026-12-11T05:10:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -778,6 +778,96 @@
  ],
  "nacional": [
   {
+   "t": "Refit ficou fora de listas de fiscalização da Fazenda do RJ entre 2024 e 2026, aponta corregedoria",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/refit-fiscalizacao-corregedoria.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T05:00:00-03:00"
+  },
+  {
+   "t": "STF confirma dispensa de alvará para negócios de baixo risco; veja quais atividades se enquadram",
+   "u": "https://g1.globo.com/empreendedorismo/noticia/2026/12/11/stf-confirma-dispensa-de-alvara-para-negocios-de-baixo-risco-veja-quais-atividades-se-enquadram.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T05:00:00-03:00"
+  },
+  {
+   "t": "Professor do Acre emociona ao lembrar trajetória de infância humilde ao pós-doutorado",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/11/professor-do-acre-emociona-ao-lembrar-trajetoria-de-infancia-humilde-ao-pos-doutorado.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T05:00:00-03:00"
+  },
+  {
+   "t": "Taxação e regulação das big techs: entenda o que pode mudar para usuários e consumidores",
+   "u": "https://g1.globo.com/tecnologia/noticia/2026/12/11/taxacao-e-regulacao-das-big-techs-entenda-o-que-pode-mudar-para-usuarios-e-consumidores.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T05:00:00-03:00"
+  },
+  {
+   "t": "Concursos de 30 prefeituras do PI terão mais de 3,5 mil vagas em 2027; veja cronograma",
+   "u": "https://g1.globo.com/pi/piaui/trabalho-e-carreira/concursos/noticia/2026/12/11/concursos-de-prefeituras-do-piaui.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T05:00:00-03:00"
+  },
+  {
+   "t": "Teve a casa atingida pela enchente? Veja como receber auxílio jurídico de forma gratuita",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/11/teve-a-casa-atingida-pela-enchente-veja-como-receber-auxilio-juridico-de-forma-gratuita.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T05:00:00-03:00"
+  },
+  {
+   "t": "Dona do Ozempic pede à Anvisa registro de caneta para competir com o Mounjaro; pacientes perderam em média 23% do peso em estudo",
+   "u": "https://g1.globo.com/saude/noticia/2026/12/11/dona-do-ozempic-pede-a-anvisa-registro-de-caneta-para-competir-com-o-mounjaro-pacientes-perderam-em-media-23percent-do-peso-em-estudo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T05:00:00-03:00"
+  },
+  {
+   "t": "VÍDEO de noivo sacando ‘pistola’ durante renovação de votos em MG repercute nas redes",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/11/video-de-noivo-sacando-pistola-durante-renovacao-de-votos-em-mg-repercute-nas-redes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T05:00:00-03:00"
+  },
+  {
+   "t": "Câmara de cidade de 11 mil habitantes em MG desiste de pagar R$ 2,9 mil a servidores como 'cesta de Natal'",
+   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/11/camara-de-cidade-de-11-mil-habitantes-em-mg-desiste-de-pagar-r-29-mil-a-servidores-como-cesta-de-natal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T05:00:00-03:00"
+  },
+  {
+   "t": "Por que a maconha pode provocar ansiedade em vez de relaxamento? Estudo identifica mecanismo no cérebro",
+   "u": "https://g1.globo.com/saude/noticia/2026/12/11/maconha-ansiedade-estudo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T05:00:00-03:00"
+  },
+  {
+   "t": "Daniel, Sorriso Maroto e Detonautas são atrações do fim de semana no Vale do Paraíba e região; veja a agenda cultural",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/agenda-cultural/noticia/2026/12/11/daniel-sorriso-maroto-e-detonautas-sao-atracoes-do-fim-de-semana-no-vale-do-paraiba-e-regiao-veja-a-agenda-cultural.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T05:00:00-03:00"
+  },
+  {
+   "t": "Aniversário de BH tem programação gratuita por toda a cidade; saiba onde aproveitar",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/11/aniversario-de-bh-tem-programacao-gratuita-por-toda-a-cidade-saiba-onde-aproveitar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T05:00:00-03:00"
+  },
+  {
+   "t": "Cachorro-do-mato cai em piscina vazia e é resgatado por bombeiros em MG; família da espécie é vista no local",
+   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/11/cachorro-do-mato-cai-em-piscina-vazia-e-e-resgatado-por-bombeiros-em-mg-familia-da-especie-e-vista-no-local.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T05:00:00-03:00"
+  },
+  {
+   "t": "Os atletas que se preparam para a guerra no leste da Europa",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/os-atletas-que-se-preparam-para-a-guerra-no-leste-da-europa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T05:00:00-03:00"
+  },
+  {
+   "t": "Centenas de buracos negros estão ajudando a revelar os segredos do Universo",
+   "u": "https://g1.globo.com/ciencia/noticia/2026/12/11/centenas-de-buracos-negros-estao-ajudando-a-revelar-os-segredos-do-universo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T05:00:00-03:00"
+  },
+  {
    "t": "Preços ao consumidor caem nos EUA em novembro, mas inflação persiste",
    "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/precos-ao-consumidor-caem-nos-eua-em-novembro-mas-inflacao-persiste/",
    "f": "CNN Brasil",
@@ -866,96 +956,6 @@
    "u": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/11/apos-ciclone-parana-continua-sob-alerta-de-tempestades.ghtml",
    "f": "g1",
    "dt": "2026-12-11T04:00:00-03:00"
-  },
-  {
-   "t": "Matuê, Filipe Ret e Veigh: Rap in Cena reúne mais de 50 atrações em Porto Alegre neste fim de semana; confira",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/11/rap-in-cena-atracoes-porto-alegre-fim-de-semana-confira-programacao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T04:00:00-03:00"
-  },
-  {
-   "t": "Sesc inaugura unidade com piscina no topo, teatro e arquitetura triangular no terreno do antigo Treme-Treme, no Centro de SP",
-   "u": "https://g1.globo.com/guia/guia-sp/noticia/2026/12/11/sesc-inaugura-unidade-com-piscina-no-topo-teatro-e-arquitetura-triangular-no-terreno-do-antigo-treme-treme-no-centro-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T04:00:00-03:00"
-  },
-  {
-   "t": "Kit de emergência: para que serve, onde guardar e por que não é tudo",
-   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/11/kit-de-emergencia-para-que-serve-onde-guardar-e-por-que-nao-e-tudo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T04:00:00-03:00"
-  },
-  {
-   "t": "Fortaleza concentra quase 40% dos aprovados no ITA 2027; entenda por que o Ceará se destaca",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/11/fortaleza-concentra-quase-40percent-dos-aprovados-no-ita-2027-entenda-por-que-o-ceara-se-destaca.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T04:00:00-03:00"
-  },
-  {
-   "t": "Descoberta na Etiópia revela que ancestrais humanos comiam elefantes há 2,6 milhões de anos",
-   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/11/descoberta-na-etiopia-revela-que-ancestrais-humanos-comiam-elefantes-ha-26-milhoes-de-anos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T04:00:00-03:00"
-  },
-  {
-   "t": "Uma em cada cinco ações policiais resultou em morte na Bahia; índice é o maior entre nove estados, diz estudo",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/11/estudo-acoes-policiais-na-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T04:00:00-03:00"
-  },
-  {
-   "t": "Veja lista dos melhores e piores cursos de direito em MG, segundo o Enade",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/11/veja-lista-dos-melhores-e-piores-cursos-de-direito-em-mg-segundo-o-enade.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T04:00:00-03:00"
-  },
-  {
-   "t": "Matemáticos em choque: IA vai levá-los à extinção?",
-   "u": "https://g1.globo.com/educacao/noticia/2026/12/11/matematicos-em-choque-ia-vai-leva-los-a-extincao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T04:00:00-03:00"
-  },
-  {
-   "t": "CNH para dirigir aos 16 anos? Entenda como seria a permissão e o que falta para virar lei",
-   "u": "https://g1.globo.com/carros/noticia/2026/12/11/cnh-para-dirigir-aos-16-anos-entenda-como-seria-a-permissao-e-o-que-falta-para-virar-lei.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T04:00:00-03:00"
-  },
-  {
-   "t": "Fraudes no DNIT: entenda esquema em contratos e licitações que virou alvo de operação da PF",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/11/fraudes-no-dnit-entenda-esquema-em-contratos-e-licitacoes-que-virou-alvo-de-operacao-da-pf.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T04:00:00-03:00"
-  },
-  {
-   "t": "Como o Justice fez a trilha de 'GTA 6' sem nunca ter jogado 'GTA'",
-   "u": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/11/como-o-justice-fez-a-trilha-de-gta-6-sem-nunca-ter-jogado-gta.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T04:00:00-03:00"
-  },
-  {
-   "t": "Partidos árabes esperam políticas públicas de Eisenkot, diz professor",
-   "u": "https://www.cnnbrasil.com.br/internacional/partidos-arabes-esperam-politicas-publicas-de-eisenkot-diz-professor/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T03:41:00-03:00"
-  },
-  {
-   "t": "Governo não parece interessado em cortar gastos, avalia analista político",
-   "u": "https://www.cnnbrasil.com.br/politica/governo-nao-parece-interessado-em-cortar-gastos-avalia-analista-politico/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T03:39:00-03:00"
-  },
-  {
-   "t": "Saiba quando eleitos serão diplomados em cada estado",
-   "u": "https://www.cnnbrasil.com.br/politica/saiba-quando-eleitos-serao-diplomados-em-cada-estado/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T03:35:00-03:00"
-  },
-  {
-   "t": "Mpox: conheça os sintomas e saiba como prevenir a doença",
-   "u": "https://www.cnnbrasil.com.br/saude/mpox-conheca-os-sintomas-e-saiba-como-prevenir-a-doenca/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T03:31:00-03:00"
   }
  ]
 }
