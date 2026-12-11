@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T20:41:00-03:00",
+ "atualizado": "2026-12-11T20:52:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -777,6 +777,18 @@
  ],
  "nacional": [
   {
+   "t": "Polícia prende suspeita de participação em morte de mulher trans encontrada esquartejada em malas",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/11/policia-prende-suspeita-de-participacao-em-morte-de-mulher-trans-encontrada-esquartejada-em-malas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T20:42:00-03:00"
+  },
+  {
+   "t": "Barco de pesca naufraga no litoral gaúcho; dez sobreviventes são resgatados, e 15 seguem desaparecidos",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/barco-de-pesca-naufraga-no-litoral-gaucho-dez-sobreviventes-sao-resgatados-e-15-seguem-desaparecidos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T20:42:00-03:00"
+  },
+  {
    "t": "Mutirão para emitir nova identidade terá 4,4 mil vagas em seis cidades de RO; veja o cronograma",
    "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/11/mutirao-para-emitir-nova-identidade-em-ro.ghtml",
    "f": "g1",
@@ -885,6 +897,12 @@
    "dt": "2026-12-11T20:09:00-03:00"
   },
   {
+   "t": "Congresso promulga emenda constitucional do ajuste fiscal",
+   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-do-ajuste-fiscal-0",
+   "f": "Agência Brasil",
+   "dt": "2026-12-11T20:08:00-03:00"
+  },
+  {
    "t": "Deslizamento de terra atinge três carros e interdita duas casas em Serra Negra",
    "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/11/deslizamento-de-terra-atinge-tres-carros-e-interdita-duas-casas-em-serra-negra.ghtml",
    "f": "g1",
@@ -937,24 +955,6 @@
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/seguranca-e-condenado-a-16-anos-de-prisao-por-matar-homem-negro-dentro-de-supermercado-em-santo-andre.ghtml",
    "f": "g1",
    "dt": "2026-12-11T19:53:00-03:00"
-  },
-  {
-   "t": "São Paulo recebe atendimento nutricional gratuito neste sábado (12)",
-   "u": "https://www.cnnbrasil.com.br/saude/sao-paulo-recebe-atendimento-nutricional-gratuito-neste-sabado-12/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T19:51:00-03:00"
-  },
-  {
-   "t": "Chuvas fazem rios da região de Campinas subirem a níveis quatro vezes maiores em relação a 2025",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/11/chuvas-fazem-rios-regiao-campinas-subirem-niveis-maiores.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T19:51:00-03:00"
-  },
-  {
-   "t": "Dólar cai para R$ 5,75 nesta sexta-feira, mas sobe 0,74% na semana",
-   "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-575-nesta-sexta-feira-mas-sobe-074-na-semana",
-   "f": "Agência Brasil",
-   "dt": "2026-12-11T19:49:00-03:00"
   }
  ]
 }
