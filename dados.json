@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T14:45:00-03:00",
+ "atualizado": "2026-12-11T14:55:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,66 @@
  ],
  "nacional": [
   {
+   "t": "Idoso é encontrado morto com sinais de violência perto de ponto turístico no litoral de SP",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/11/idoso-e-encontrado-morto-com-sinais-de-violencia-perto-de-ponto-turistico-no-litoral-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:49:00-03:00"
+  },
+  {
+   "t": "PF investiga incêndios criminosos no Vale do Jari e monta base no Sul do Amapá",
+   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/11/pf-investiga-incendios-criminosos-no-vale-do-jari-e-monta-base-no-sul-do-amapa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:47:00-03:00"
+  },
+  {
+   "t": "Paralisação dos motoristas de ônibus na Grande BH impacta cerca de 83 mil passageiros, diz Seinfra",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/11/paralisacao-dos-motoristas-de-onibus-na-grande-bh-impacta-cerca-de-83-mil-passageiros-diz-seinfra.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:47:00-03:00"
+  },
+  {
+   "t": "Sebrae investe mais de R$ 6,5 milhões no Vale do Jaguaribe ao longo de 2026",
+   "u": "https://g1.globo.com/ce/ceara/especial-publicitario/especial-publicitario-sebrae-ceara/inovacao-e-negocios/noticia/2026/12/11/sebrae-investe-mais-de-r-65-milhoes-no-vale-do-jaguaribe-ao-longo-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:47:00-03:00"
+  },
+  {
+   "t": "Florianópolis cumpre critérios do MEC e terá mais recursos para a educação",
+   "u": "https://g1.globo.com/sc/santa-catarina/especial-publicitario/prefeitura-municipal-de-florianopolis/florianopolis-uma-cidade-para-todos/noticia/2026/12/11/florianopolis-cumpre-criterios-do-mec-e-tera-mais-recursos-para-a-educacao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:46:00-03:00"
+  },
+  {
+   "t": "Putin diz Trump concordou em liberar jornalista preso nos EUA, diz agência",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/putin-diz-trump-concordou-em-liberar-jornalista-preso-nos-eua.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:43:00-03:00"
+  },
+  {
+   "t": "Polícia investiga grupo suspeito de impor controle e intimidar moradores em Itaperuna; dois são presos",
+   "u": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/11/policia-investiga-grupo-acusado-de-impor-controle-e-intimidar-moradores-em-itaperuna-dois-sao-presos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:43:00-03:00"
+  },
+  {
+   "t": "Padre assassinado no ES: o que se sabe e o que falta esclarecer",
+   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/11/padre-assassinado-no-es-o-que-se-sabe-e-o-que-falta-esclarecer.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:42:00-03:00"
+  },
+  {
+   "t": "Rio transborda pela terceira vez em menos de um ano e invade casas em Guareí",
+   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/11/rio-transborda-pela-terceira-vez-em-menos-de-um-ano-e-invade-casas-em-guarei.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:41:00-03:00"
+  },
+  {
+   "t": "TCE-MA suspende concursos do governo do Maranhão com mais de 2,7 mil vagas",
+   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/11/tce-ma-suspende-concursos-do-governo-do-maranhao-com-mais-de-27-mil-vagas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T14:40:00-03:00"
+  },
+  {
    "t": "Mulher é flagrada com 640 ampolas de emagrecedores do Paraguai escondidas em caixas de chocolate no Paraná",
    "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/11/mulher-e-flagrada-com-emagrecedores-do-paraguai.ghtml",
    "f": "g1",
@@ -896,66 +956,6 @@
    "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/11/policia-penal-jet-ski-presidios-rios.ghtml",
    "f": "g1",
    "dt": "2026-12-11T14:14:00-03:00"
-  },
-  {
-   "t": "Governo propõe incluir Desenrola, Pé-de-Meia e Pix MEI no Orçamento de 2027",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-propoe-incluir-desenrola-pe-de-meia-e-pix-mei-no-orcamento-de-2027/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T14:12:00-03:00"
-  },
-  {
-   "t": "Trump diz que Putin concordou com dois cessar-fogo de 3 dias nas festas de fim de ano",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/trump-diz-que-putin-concordou-com-dois-cessar-fogo-de-3-dias-nas-festas-de-fim-de-ano.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T14:12:00-03:00"
-  },
-  {
-   "t": "Polêmica sobre eleição da Mesa Diretora da Câmara de Sorocaba adia votação de redação final do orçamento 2027",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/11/polemica-sobre-eleicao-da-mesa-diretora-da-camara-de-sorocaba-adia-votacao-de-redacao-final-do-orcamento-2027.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T14:10:00-03:00"
-  },
-  {
-   "t": "Moinho, sorvete de flor e tradições holandesas: conheça cidade brasileira na lista da ONU de melhores vilas turísticas do mundo",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/11/moinho-sorvete-de-flor-e-tradicoes-holandesas-conheca-cidade-brasileira-na-lista-da-onu-de-melhores-vilas-turisticas-do-mundo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T14:10:00-03:00"
-  },
-  {
-   "t": "Ajuste fiscal: Câmara aprova em 2º turno a PEC do corte de gastos",
-   "u": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T14:08:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: Bom Dia Amazonas de sexta-feira, 11 de dezembro de 2026.",
-   "u": "https://g1.globo.com/am/amazonas/playlist/videos-bom-dia-amazonas-de-sexta-feira-11-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T14:07:00-03:00"
-  },
-  {
-   "t": "Com apenas 20% dos homicídios esclarecidos, DHPP terá novo comando em SP",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/com-apenas-20percent-dos-homicidios-esclarecidos-dhpp-tera-novo-comando-em-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T14:07:00-03:00"
-  },
-  {
-   "t": "Brasil recebe 25 mil doses da vacina contra a mpox; veja quem pode se vacinar pelo SUS",
-   "u": "https://g1.globo.com/saude/noticia/2026/12/11/brasil-recebe-25-mil-doses-da-vacina-contra-a-mpox-veja-quem-pode-se-vacinar-pelo-sus.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T14:06:00-03:00"
-  },
-  {
-   "t": "Acidente entre caminhão e van deixa sete feridos em Bangu, na Zona Oeste do Rio",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/acidente-entre-caminhao-e-van-deixa-feridos-em-bangu-na-zona-oeste-do-rio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T14:05:00-03:00"
-  },
-  {
-   "t": "“A Praça é Nossa” chega ao fim após decisão de Carlos Alberto de Nóbrega",
-   "u": "https://www.cnnbrasil.com.br/pop/tv/a-praca-e-nossa-chega-ao-fim-apos-decisao-de-carlos-alberto-de-nobrega/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T14:01:00-03:00"
   }
  ]
 }
