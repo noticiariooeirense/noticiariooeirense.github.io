@@ -1,6 +1,20 @@
 {
- "atualizado": "2026-12-11T09:12:00-03:00",
+ "atualizado": "2026-12-11T09:22:00-03:00",
  "noticias": [
+  {
+   "c": "Educação",
+   "lo": 1,
+   "d": "2026-12-11",
+   "h": "09h13",
+   "t": "Oeiras recebe reconhecimento estadual na educação pública",
+   "s": "A rede municipal de ensino de Oeiras conquistou três premiações estaduais durante cerimônia realizada na quarta-feira (9), em Teresina.",
+   "f": "Portal Integração",
+   "u": "https://portalintegracao.com.br/oeiras-recebe-reconhecimento-estadual-na-educacao-publica/",
+   "k": "school",
+   "id": 78,
+   "p": "n/78-oeiras-recebe-reconhecimento-estadual-na-educacao-publica.html",
+   "pi": "n/78.jpg"
+  },
   {
    "c": "Polícia",
    "lo": 0,
@@ -551,20 +565,6 @@
    "id": 5,
    "p": "n/5-semeart-2026-leva-musica-teatro-e-literatura-as-escolas-municipais.html",
    "pi": "n/5.jpg"
-  },
-  {
-   "c": "Economia",
-   "lo": 0,
-   "d": "2026-12-05",
-   "h": "19h37",
-   "t": "Piauí tem R$ 5,3 bilhões em projetos de agroindústria previstos, com promessa de 9,4 mil empregos",
-   "s": "Levantamento da Investe Piauí lista 31 empreendimentos em 13 municípios, dos quais cerca de R$ 609 milhões já foram aplicados e 841 vagas diretas já estão...",
-   "f": "O Oeirense",
-   "u": "https://ooeirense.com.br/economia-agro/agroindustria-do-piaui-soma-r-53-bilhoes-em-investimentos-previstos-e-projeta-94-mil-empregos",
-   "k": "agro",
-   "id": 33,
-   "p": "n/33-piaui-tem-r-5-3-bilhoes-em-projetos-de-agroindustria-previstos-com-pro.html",
-   "pi": "n/33.jpg"
   }
  ],
  "agenda": [
@@ -716,8 +716,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612110902",
- "voz_t": "82fea0ddd4",
+ "voz": "202612110922",
+ "voz_t": "28cd8ed77e",
  "urgente": [
   {
    "t": "Explosão em lanchonete deixa mulher gravemente ferida em Mossoró",
@@ -777,6 +777,72 @@
   }
  ],
  "nacional": [
+  {
+   "t": "Casos confirmados de Mpox chegam a 35 e doença já atinge quatro cidades de Mato Grosso do Sul",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/11/casos-confirmados-de-mpox-chegam-a-35-e-doenca-ja-atinge-quatro-cidades-de-mato-grosso-do-sul.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:18:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: Bom Dia Cidade Sul de Minas de sexta-feira, 11 de dezembro de 2026",
+   "u": "https://g1.globo.com/mg/sul-de-minas/edicao/2026/12/11/videos-bom-dia-cidade-sul-de-minas-de-sexta-feira-11-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:16:00-03:00"
+  },
+  {
+   "t": "Com déficit de R$ 13 bi no Camprev, Campinas sanciona reforma que eleva idade para aposentar servidores",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/11/com-deficit-de-r-13-bi-no-camprev-campinas-sanciona-reforma-que-eleva-idade-para-aposentar-servidores.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:15:00-03:00"
+  },
+  {
+   "t": "Mega-Sena: aposta feita no Grande Recife ganha prêmio de mais de R$ 23 mil na quina",
+   "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/11/mega-sena-aposta-feita-no-grande-recife-ganha-premio-de-mais-de-r-23-mil-na-quina.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:15:00-03:00"
+  },
+  {
+   "t": "Veículo bate em poste, interdita faixas e provoca lentidão na Rodovia Geraldo de Barros em Piracicaba; veja imagens",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/11/veiculo-bate-em-poste-interdita-faixas-e-provoca-lentidao-na-rodovia-geraldo-de-barros-em-piracicaba-veja-imagens.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:15:00-03:00"
+  },
+  {
+   "t": "Fim de ano em Atibaia: veja dicas de passeios e experiências para aproveitar",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/atibaia-e-regiao-convention-e-visitors-bureau/turismo-atibaia-e-regiao/noticia/2026/12/11/fim-de-ano-em-atibaia-veja-dicas-de-passeios-e-experiencias-para-aproveitar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:13:00-03:00"
+  },
+  {
+   "t": "Ônibus em Juiz de Fora: consórcio cita dívida de R$ 136 milhões da Prefeitura, que contesta valor",
+   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/11/onibus-em-juiz-de-fora-consorcio-cita-divida-de-r-136-milhoes-da-prefeitura-que-contesta-valor.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:13:00-03:00"
+  },
+  {
+   "t": "VÍDEO: pedra é arremessada e destrói vidro que protege imagem de Nossa Senhora de Guadalupe em Cuiabá",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/11/video-pedra-e-arremessada-e-destroi-vidro-que-protege-imagem-de-nossa-senhora-de-guadalupe-em-cuiaba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:12:00-03:00"
+  },
+  {
+   "t": "Empresário leva ao MPF indícios de que dono de laboratório fez norma da Anvisa para emagrecedores: 'Fui vítima do esquema'",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/11/empresario-leva-ao-mpf-indicios-de-que-dono-de-laboratorio-fez-norma-da-anvisa-para-emagrecedores-fui-vitima-do-esquema.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:10:00-03:00"
+  },
+  {
+   "t": "Homem é morto com golpe de estilete no peito após briga com vizinho, em João Pessoa",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/11/homem-e-morto-com-golpe-de-estilete-no-peito-apos-briga-com-vizinho-em-joao-pessoa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:09:00-03:00"
+  },
+  {
+   "t": "Litoral de SP tem 71 praias impróprias para banho neste fim de semana; veja a lista",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/11/litoral-de-sp-tem-71-praias-improprias-para-banho-neste-fim-de-semana-veja-a-lista.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T09:08:00-03:00"
+  },
   {
    "t": "Livro sobre Doces Bárbaros compila com fluência tudo o que já foi escrito e dito sobre o grupo que 'invadiu' o Brasil há 50 anos com desbunde e liberdade",
    "u": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/11/livro-sobre-doces-barbaros-compila-com-fluencia-tudo-o-que-ja-foi-escrito-e-dito-sobre-o-grupo-que-invadiu-o-brasil-ha-50-anos-com-desbunde-e-liberdade.ghtml",
@@ -838,6 +904,12 @@
    "dt": "2026-12-11T08:57:00-03:00"
   },
   {
+   "t": "TV Integração de Divinópolis ao vivo: assista aos telejornais",
+   "u": "https://g1.globo.com/mg/centro-oeste/ao-vivo/tv-integracao-de-divinopolis-ao-vivo-assista-aos-telejornais.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T08:55:00-03:00"
+  },
+  {
    "t": "Parada da Diversidade tem oficinas gratuitas e shows na Rua Chile em Natal",
    "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/11/parada-da-diversidade-tem-oficinas-gratuitas-e-shows-na-rua-chile-em-natal.ghtml",
    "f": "g1",
@@ -884,78 +956,6 @@
    "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/11/vai-fazer-muita-falta-fieis-participam-de-velorio-e-missas-apos-morte-de-padre-no-es.ghtml",
    "f": "g1",
    "dt": "2026-12-11T08:50:00-03:00"
-  },
-  {
-   "t": "Colisão entre três carretas e um carro deixa dois mortos e dois feridos na BR-101, em Pilar",
-   "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/11/colisao-entre-tres-carretas-e-um-carro-deixa-dois-mortos-e-dois-feridos-na-br-101-em-pilar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T08:49:00-03:00"
-  },
-  {
-   "t": "Bombeiros resgatam corpo de homem que desapareceu após pular no mar para fugir da PM em Olinda; VÍDEO",
-   "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/11/bombeiros-resgatam-corpo-de-homem-que-desapareceu-apos-pular-no-mar-para-fugir-da-pm-em-olinda-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T08:46:00-03:00"
-  },
-  {
-   "t": "'Caravana do Vinho': EPTV exibe programa especial sobre a produção de vinhos de inverno",
-   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/11/caravana-do-vinho-eptv-exibe-programa-especial-sobre-a-producao-de-vinhos-de-inverno.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T08:45:00-03:00"
-  },
-  {
-   "t": "Distritais, secretário e ex-deputado são alvo de operação contra suposto desvio de verba para projetos sociais",
-   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/11/distritais-secretario-e-ex-deputado-sao-alvo-de-operacao-contra-desvio-de-verba-para-projetos-sociais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T08:42:00-03:00"
-  },
-  {
-   "t": "Ex-presidente da Gaviões da Fiel ameaça jogadores Yuri Alberto e André do Corinthians: 'Vamos pôr terror em cima da família de vocês'",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/ex-presidente-da-gavioes-da-fiel-ameaca-jogadores-yuri-alberto-e-andre-do-corinthians-vamos-por-terror-em-cima-da-familia-de-voces.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T08:41:00-03:00"
-  },
-  {
-   "t": "Homem é autuado com carro roubado e clonado em Três Rios",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/11/homem-e-autuado-com-carro-roubado-e-clonado-em-tres-rios.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T08:39:00-03:00"
-  },
-  {
-   "t": "Bombeiros dizem que chegaram 5 minutos após chamado para incêndio que destruiu lojas em Teresina",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/bombeiros-chegaram-5-minutos-incendio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T08:38:00-03:00"
-  },
-  {
-   "t": "'Pessoal pulou antes de afundar': sobrevivente de barco desparecido relatou à família que usou botijão de gás para permanecer na água",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/11/resgate-naufragio-litoral-norte-rs.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T08:37:00-03:00"
-  },
-  {
-   "t": "Zé Elias, ex-jogador do Corinthians, lamenta morte do pai em acidente na serra de Ubatuba: ‘Uma fatalidade’",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/11/ze-elias-ex-jogador-do-corinthians-lamenta-morte-do-pai-em-acidente-na-serra-de-ubatuba-uma-fatalidade.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T08:36:00-03:00"
-  },
-  {
-   "t": "Grupo é investigado por usar IA para fraudar chips e alterar linhas em Cuiabá",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/11/grupo-e-investigado-por-usar-ia-para-fraudar-chips-e-alterar-linhas-em-cuiaba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T08:34:00-03:00"
-  },
-  {
-   "t": "Falso policial preso ostentava armas, agredia em abordagens e chegou a quebrar dente de homem, diz polícia",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/11/falso-policial-preso-ostentava-armas-agredia-em-abordagens-e-chegou-a-quebrar-dente-de-homem-diz-policia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T08:33:00-03:00"
-  },
-  {
-   "t": "Paraíba registra mais de 950 casos de HIV em 2026; saiba onde fazer teste no estado",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/11/paraiba-registra-mais-de-950-casos-de-hiv-em-2026-saiba-onde-fazer-teste-no-estado.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T08:32:00-03:00"
   }
  ]
 }
