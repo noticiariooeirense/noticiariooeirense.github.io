@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T11:14:00-03:00",
+ "atualizado": "2026-12-11T11:15:00-03:00",
  "noticias": [
   {
    "c": "Região",
@@ -838,6 +838,12 @@
    "dt": "2026-12-11T11:07:00-03:00"
   },
   {
+   "t": "Bill Gates prevê ataques cibernéticos toda semana com avanço da IA",
+   "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/bill-gates-preve-ataques-ciberneticos-toda-semana-com-avanco-da-ia/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T11:06:00-03:00"
+  },
+  {
    "t": "Após reajuste de 60% na tarifa, licitação dos ônibus em Juiz de Fora é suspensa",
    "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/11/apos-reajuste-de-60percent-na-tarifa-licitacao-dos-onibus-em-juiz-de-fora-e-suspensa.ghtml",
    "f": "g1",
@@ -860,6 +866,12 @@
    "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/11/operacao-cumpre-oito-mandados-contra-suspeitos-de-invadir-casa-e-atirar-em-idoso-no-rn.ghtml",
    "f": "g1",
    "dt": "2026-12-11T11:04:00-03:00"
+  },
+  {
+   "t": "Microsoft lança correção de emergência para falha que estava sob ataque",
+   "u": "https://www.cnnbrasil.com.br/economia/money/tecnologia/microsoft-lanca-correcao-de-emergencia-para-falha-que-estava-sob-ataque/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T11:00:00-03:00"
   },
   {
    "t": "Justiça condena Estado a pagar R$ 120 mil a casal após morte de bebê por falhas em maternidade",
@@ -944,18 +956,6 @@
    "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/11/oiapoque-e-laranjal-do-jari-saem-do-alerta-critico-de-incendios-no-amapa.ghtml",
    "f": "g1",
    "dt": "2026-12-11T10:51:00-03:00"
-  },
-  {
-   "t": "Famosa por arte rupestre e produção de limão, Monte Alegre sofre com ar 'péssimo' e falta de bombeiros",
-   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/11/famosa-por-arte-rupestre-e-producao-de-limao-monte-alegre-sofre-com-ar-pessimo-e-falta-de-bombeiros.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T10:48:00-03:00"
-  },
-  {
-   "t": "Ruivinha de Marte lança DVD com Bonde do Arrocha e exalta cultura do Norte: 'Tenho muito orgulho de ser amazonense'",
-   "u": "https://g1.globo.com/am/amazonas/role-amazonas/2026/ruivinha-de-marte-lanca-dvd-com-bonde-do-arrocha-e-exalta-cultura-do-norte-tenho-muito-orgulho-de-ser-amazonense.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T10:48:00-03:00"
   }
  ]
 }
