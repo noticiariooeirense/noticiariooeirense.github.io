@@ -1,6 +1,20 @@
 {
- "atualizado": "2026-12-11T11:55:00-03:00",
+ "atualizado": "2026-12-11T12:06:00-03:00",
  "noticias": [
+  {
+   "c": "Cultura",
+   "lo": 0,
+   "d": "2026-12-11",
+   "h": "11h49",
+   "t": "Piauí tem 338 mil viagens em 2025, alta de 4,3%, mas segue abaixo do nível de 2020",
+   "s": "Dados da PNAD Contínua, do IBGE, mostram que o Piauí é o único estado do país que ainda não recuperou o volume de viagens do primeiro ano da pandemia.",
+   "f": "O Oeirense",
+   "u": "https://ooeirense.com.br/economia-agro/piaui-tem-338-mil-viagens-em-2025-alta-de-43-mas-segue-abaixo-do-nivel-de-2020",
+   "k": "stage",
+   "id": 85,
+   "p": "n/85-piaui-tem-338-mil-viagens-em-2025-alta-de-4-3-mas-segue-abaixo-do-nive.html",
+   "pi": "n/85.jpg"
+  },
   {
    "c": "Polícia",
    "lo": 0,
@@ -14,6 +28,20 @@
    "id": 84,
    "p": "n/84-policia-prende-suspeito-de-agredir-companheira-em-pio-ix.html",
    "pi": "n/84.jpg"
+  },
+  {
+   "c": "Educação",
+   "lo": 0,
+   "d": "2026-12-11",
+   "h": "11h48",
+   "t": "I Festival Literário de Colônia do Piauí celebra a leitura e a criatividade dos estudantes da rede municipal",
+   "s": "Iniciado nesta quinta-feira (10), I FLICOP prossegue nesta sexta-feira (11), com participação dos alunos do CRAS",
+   "f": "Mural da Vila",
+   "u": "https://www.muraldavila.com.br/noticias/i-festival-literario-de-colonia-do-piaui-celebra-a-leitura-e-a-criatividade-dos-estudantes-da-rede-municipal-89267.html",
+   "k": "school",
+   "id": 88,
+   "p": "n/88-i-festival-literario-de-colonia-do-piaui-celebra-a-leitura-e-a-criativ.html",
+   "pi": "n/88.jpg"
   },
   {
    "c": "Região",
@@ -537,34 +565,6 @@
    "dest": 1,
    "p": "n/1-mpf-denuncia-quatro-pessoas-por-fraudes-em-licitacoes-de-informatica-d.html",
    "pi": "n/1.jpg"
-  },
-  {
-   "c": "Cidade",
-   "lo": 1,
-   "d": "2026-12-07",
-   "h": "",
-   "t": "Paredes da nova creche ao lado do Morro do Leme sobem; obra do PAC vai ampliar vagas",
-   "s": "Prefeitura diz que a unidade vai ampliar o atendimento na educação infantil.",
-   "f": "Prefeitura de Oeiras",
-   "u": "https://oeiras.pi.gov.br/oeiras/portalnoticias/noticia/07-12-2026/prefeitura-de-oeiras-ergue-paredes-da-nova-creche-ao-lado-do-morro-do-leme",
-   "k": "build",
-   "id": 2,
-   "p": "n/2-paredes-da-nova-creche-ao-lado-do-morro-do-leme-sobem-obra-do-pac-vai.html",
-   "pi": "n/2.jpg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-06",
-   "h": "11h07",
-   "t": "Colônia do Piauí encerra mais uma edição do Campeonato Estudantil Maurício Tapeti",
-   "s": "Torneio entre estudantes chegou ao fim no município vizinho.",
-   "f": "Mural da Vila",
-   "u": "https://www.muraldavila.com.br/noticias/campeonato-estudantil-mauricio-tapeti-encerra-mais-uma-edicao-em-colonia-do-piaui-89255.html",
-   "k": "sport",
-   "id": 18,
-   "p": "n/18-colonia-do-piaui-encerra-mais-uma-edicao-do-campeonato-estudantil-maur.html",
-   "pi": "n/18.jpg"
   }
  ],
  "agenda": [
@@ -716,8 +716,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612111155",
- "voz_t": "5fb3ca9fd6",
+ "voz": "202612111206",
+ "voz_t": "81662af4ee",
  "urgente": [
   {
    "t": "Incêndio destrói casa após explosão em tomada de TV no interior do Acre; VÍDEO",
@@ -777,6 +777,96 @@
   }
  ],
  "nacional": [
+  {
+   "t": "Prefeitura anuncia troca de secretários e mudanças no comando do Dmae e da Procuradoria",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/11/prefeitura-anuncia-troca-de-secretarios-e-mudancas-no-comando-do-dmae-e-da-procuradoria.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:03:00-03:00"
+  },
+  {
+   "t": "Tablets, cigarros e brinquedos sem nota fiscal são apreendidos em Presidente Epitácio",
+   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/11/tablets-cigarros-e-brinquedos-sem-nota-fiscal-sao-apreendidos-em-presidente-epitacio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:02:00-03:00"
+  },
+  {
+   "t": "Operação Boas-Festas reforça segurança no Centro de Campina Grande durante o fim de ano",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/11/operacao-boas-festas-reforca-seguranca-no-centro-de-campina-grande-durante-o-fim-de-ano.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:02:00-03:00"
+  },
+  {
+   "t": "Motociclista morre após perder o controle da direção e bater em mureta em Aracaju",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/11/motociclista-controle-direcao-em-aracaju.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:01:00-03:00"
+  },
+  {
+   "t": "Acompanhe entrevista coletiva sobre naufrágio no litoral do RS",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/ao-vivo/ao-vivo-entrevista-coletiva-naufragio-litoral-rs.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:01:00-03:00"
+  },
+  {
+   "t": "Eleições 2026: TRE conclui análise das contas dos eleitos e suplentes; diplomação será na quarta (16)",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/tre-analise-contas-eleitos-diplomacao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:00:00-03:00"
+  },
+  {
+   "t": "Djavan, Raça Negra, Virada Indígena, Palhapalooza: veja o que fazer em SP",
+   "u": "https://g1.globo.com/guia/guia-sp/noticia/2026/12/11/djavan-raca-negra-virada-indigena-palhapalooza-veja-o-que-fazer-em-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:00:00-03:00"
+  },
+  {
+   "t": "Dois homens são presos por suspeita de envolvimento em homicídio no TO",
+   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/11/dois-homens-sao-presos-por-suspeita-de-envolvimento-em-homicidio-no-to.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:57:00-03:00"
+  },
+  {
+   "t": "Incêndio em área de mata mobiliza bombeiros por mais de 5 horas em Laranjal do Jari",
+   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/11/incendio-em-area-de-mata-mobiliza-bombeiros-por-mais-de-5-horas-em-laranjal-do-jari.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:57:00-03:00"
+  },
+  {
+   "t": "Empresas acionam Justiça após paralisação de ônibus na Grande BH; rodoviários contestam acusações e mantém movimento nesta sexta",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/11/empresas-acionam-justica-apos-paralisacao-de-onibus-na-grande-bh-rodoviarios-contestam-acusacoes-e-mantem-movimento-nesta-sexta.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:56:00-03:00"
+  },
+  {
+   "t": "Proibido de se aproximar de Alessandra Campêlo, Sargento Salazar tem diplomação antecipada pelo TRE-AM",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/11/proibido-de-se-aproximar-de-alessandra-campelo-sargento-salazar-tem-diplomacao-antecipada-pelo-tre-am.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:56:00-03:00"
+  },
+  {
+   "t": "Operação Verão terá 3,5 mil policiais no litoral de SP e viaturas com câmeras para identificar veículos roubados",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/11/operacao-verao-tera-35-mil-policiais-no-litoral-de-sp-e-viaturas-com-cameras-para-identificar-veiculos-roubados.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:56:00-03:00"
+  },
+  {
+   "t": "VÍDEO mostra macaquinho Punch cabisbaixo antes da morte",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/video-mostra-macaquinho-punch-cabisbaixo-dias-antes-da-morte.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:55:00-03:00"
+  },
+  {
+   "t": "Motociclista perde controle em rotatória e atinge loja em Búzios",
+   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/11/motociclista-perde-controle-em-rotatoria-e-atinge-loja-em-buzios.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:54:00-03:00"
+  },
+  {
+   "t": "TV TEM organiza 'Dia D' da Árvore Solidária neste sábado; confira os locais e como colaborar",
+   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/11/tv-tem-organiza-dia-d-da-arvore-solidaria-neste-sabado-confira-os-locais-e-como-colaborar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:54:00-03:00"
+  },
   {
    "t": "Suspeitos forjaram assalto para matar terapeuta ocupacional na Bahia; seis envolvidos foram presos",
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/11/suspeitos-forjaram-assalto-para-matar-terapeuta-ocupacional.ghtml",
@@ -866,96 +956,6 @@
    "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
    "f": "g1",
    "dt": "2026-12-11T11:42:00-03:00"
-  },
-  {
-   "t": "Colômbia prende quatro suspeitos de ataque com drone a presidente",
-   "u": "https://www.cnnbrasil.com.br/internacional/colombia-prende-quatro-suspeitos-de-ataque-com-drone-a-presidente/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T11:41:00-03:00"
-  },
-  {
-   "t": "Causa da morte de macaco Punch foi infecção intestinal, diz prefeito",
-   "u": "https://www.cnnbrasil.com.br/internacional/causa-da-morte-de-macaco-punch-foi-infeccao-intestinal-diz-prefeito/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T11:40:00-03:00"
-  },
-  {
-   "t": "Governo desbloqueia R$ 243,5 milhões para o seguro rural em dezembro",
-   "u": "https://www.cnnbrasil.com.br/agro/governo-desbloqueia-r-2435-milhoes-para-o-seguro-rural-em-dezembro/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T11:39:00-03:00"
-  },
-  {
-   "t": "Empresário é preso suspeito de torturar funcionário com alicate e arma de fogo em Manaus",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/11/empresario-e-preso-suspeito-de-torturar-funcionario-com-alicate-e-arma-de-fogo-em-manaus.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:37:00-03:00"
-  },
-  {
-   "t": "Ajuste fiscal: Câmara aprova financiamento privado de campanhas sem limite de valor e segue com análise de destaques da PEC; ASSISTA",
-   "u": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:37:00-03:00"
-  },
-  {
-   "t": "PEC do ajuste: Câmara retira teto de doação de empresas para campanhas",
-   "u": "https://www.cnnbrasil.com.br/politica/pec-do-ajuste-camara-retira-teto-de-doacao-de-empresas-para-campanhas/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T11:37:00-03:00"
-  },
-  {
-   "t": "Fachin vai consultar ministros para decidir se retoma julgamento de questão de ordem sobre Master",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/11/fachin-vai-consultar-ministros-para-decidir-se-retoma-julgamento-de-questao-de-ordem-sobre-master.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:35:00-03:00"
-  },
-  {
-   "t": "Assista ao Link Vanguarda ao vivo no g1",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/ao-vivo/assista-ao-link-vanguarda-ao-vivo-no-g1.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:34:00-03:00"
-  },
-  {
-   "t": "Impasses travam escolha de próximo chefe da ONU; conheça os candidatos",
-   "u": "https://www.cnnbrasil.com.br/internacional/onu-secretaria-geral-decisao-adiada/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T11:32:00-03:00"
-  },
-  {
-   "t": "TV Integração de Divinópolis ao vivo: assista aos telejornais",
-   "u": "https://g1.globo.com/mg/centro-oeste/ao-vivo/tv-integracao-de-divinopolis-ao-vivo-assista-aos-telejornais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:32:00-03:00"
-  },
-  {
-   "t": "Financiamento privado de campanha sem limites é aprovado, em vitória para o Centrão",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/11/financiamento-privado-de-campanha-sem-limites-e-aprovado-em-vitoria-para-o-centrao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:31:00-03:00"
-  },
-  {
-   "t": "Réus acusados de agredir PMs e levar armas na Orla de Santarém são soltos após julgamento",
-   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/11/reus-acusados-de-agredir-pms-e-levar-armas-na-orla-de-santarem-sao-soltos-apos-julgamento.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:31:00-03:00"
-  },
-  {
-   "t": "EPTV 1 Campinas ao vivo",
-   "u": "https://g1.globo.com/sp/campinas-regiao/ao-vivo/veja-o-eptv-1-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:30:00-03:00"
-  },
-  {
-   "t": "IFPE abre 235 vagas gratuitas para cursos técnicos e de Pedagogia em Bezerros e Santa Cruz do Capibaribe",
-   "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/11/ifpe-abre-vagas-gratuitas-para-cursos-tecnicos-e-de-pedagogia-em-bezerros-e-santa-cruz-do-capibaribe.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:29:00-03:00"
-  },
-  {
-   "t": "Desaparecimento de biólogo na Chapada dos Veadeiros completa um ano, e amigos pedem ajuda",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/11/desaparecimento-de-biologo-na-chapada-dos-veadeiros-completa-um-ano-e-amigos-pedem-ajuda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:28:00-03:00"
   }
  ]
 }
