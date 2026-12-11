@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T05:22:00-03:00",
+ "atualizado": "2026-12-11T05:32:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -720,6 +720,13 @@
  "voz_t": "b5d0a20dbe",
  "urgente": [
   {
+   "t": "Bombardeio militar na Colômbia mata 20 membros de facção, diz presidente",
+   "s": "Abelardo De la Espriella afirmou que operação teve como alvo membros de grupo armado ligado a dissidentes das Farc ao norte do departamento de Antioquia",
+   "u": "https://www.cnnbrasil.com.br/internacional/bombardeio-militar-na-colombia-mata-membros-de-faccao-diz-presidente/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T05:06:00-03:00"
+  },
+  {
    "t": "Pai de vítima de acidente com 6 mortes na Bahia apontou tensão antes da tragédia por motorista ser habilitado há pouco tempo",
    "s": "Pai de vítima de acidente relatou medo por motorista recém-habilitado O motorista do carro onde viajavam as seis pessoas da mesma família que morreram em um...",
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/11/pai-de-vitima-de-acidente-com-6-mortes-na-bahia-apontou-tensao-antes-da-tragedia.ghtml",
@@ -767,16 +774,51 @@
    "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/10/com-risco-de-explosao-incendio-atinge-caminhao-e-caldeira-de-usina-em-mg.ghtml",
    "f": "g1",
    "dt": "2026-12-10T16:56:00-03:00"
-  },
-  {
-   "t": "Qual foi o papel do ChatGPT na chacina em uma escola do Canadá?",
-   "s": "Escola Secundária Tumbler Ridge em Tumbler Ridge, na província de Colúmbia Britânica, no Canadá, foi alvo de ataque a tiros no dia 10 de fevereiro de 2026...",
-   "u": "https://g1.globo.com/tecnologia/noticia/2026/12/10/qual-foi-o-papel-do-chatgpt-na-chacina-em-uma-escola-do-canada.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T16:44:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Dia do Engenheiro: até as férias merecem um bom planejamento",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/atibaia-e-regiao-convention-e-visitors-bureau/turismo-atibaia-e-regiao/noticia/2026/12/11/dia-do-engenheiro-ate-as-ferias-merecem-um-bom-planejamento.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T05:30:00-03:00"
+  },
+  {
+   "t": "Estudantes criam bicicletas que transformam pedaladas em energia elétrica no litoral de SP",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/11/estudantes-criam-bicicletas-que-transformam-pedaladas-em-energia-eletrica-no-litoral-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T05:25:00-03:00"
+  },
+  {
+   "t": "Menino chora e viraliza após ganhar camisa autografada por Neymar e outros jogadores do Santos; VÍDEO",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/11/menino-chora-e-viraliza-apos-ganhar-camisa-autografada-por-neymar-e-outros-jogadores-do-santos-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T05:24:00-03:00"
+  },
+  {
+   "t": "Vídeo mostra torcedores do Botafogo comemorando após briga que terminou com morte de santista na Imigrantes",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/11/video-mostra-torcedores-do-botafogo-comemorando-apos-briga-que-terminou-com-morte-de-santista-na-imigrantes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T05:23:00-03:00"
+  },
+  {
+   "t": "Bombardeio militar na Colômbia mata 20 membros de facção, diz presidente",
+   "u": "https://www.cnnbrasil.com.br/internacional/bombardeio-militar-na-colombia-mata-membros-de-faccao-diz-presidente/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T05:06:00-03:00"
+  },
+  {
+   "t": "Gás da Venezuela pode abastecer agro brasileiro com ureia mais barata",
+   "u": "https://www.cnnbrasil.com.br/agro/gas-da-venezuela-pode-abastecer-agro-brasileiro-com-ureia-mais-barata/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T05:00:00-03:00"
+  },
+  {
+   "t": "Ídolo do Flamengo, Sávio compara nova fase do clube ao Real Madrid",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/flamengo/idolo-do-flamengo-savio-compara-nova-fase-do-clube-ao-real-madrid/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T05:00:00-03:00"
+  },
   {
    "t": "Refit ficou fora de listas de fiscalização da Fazenda do RJ entre 2024 e 2026, aponta corregedoria",
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/refit-fiscalizacao-corregedoria.ghtml",
@@ -892,69 +934,27 @@
    "dt": "2026-12-11T04:10:00-03:00"
   },
   {
-   "t": "Chuva e raios: saiba como proteger os eletrônicos sem precisar tirar da tomada",
-   "u": "https://g1.globo.com/guia/guia-de-compras/casa/chuva-e-raios-saiba-como-proteger-os-eletronicos-sem-precisar-tirar-da-tomada.ghtml",
+   "t": "Matuê, Filipe Ret e Veigh: Rap in Cena reúne mais de 50 atrações em Porto Alegre neste fim de semana; confira",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/11/rap-in-cena-atracoes-porto-alegre-fim-de-semana-confira-programacao.ghtml",
    "f": "g1",
    "dt": "2026-12-11T04:00:00-03:00"
   },
   {
-   "t": "'Um limoncello envenenado matou minha filha. Dois anos depois, sigo lutando por justiça'",
-   "u": "https://g1.globo.com/saude/noticia/2026/12/11/um-limoncello-envenenado-matou-minha-filha-dois-anos-depois-sigo-lutando-por-justica.ghtml",
+   "t": "Sesc inaugura unidade com piscina no topo, teatro e arquitetura triangular no terreno do antigo Treme-Treme, no Centro de SP",
+   "u": "https://g1.globo.com/guia/guia-sp/noticia/2026/12/11/sesc-inaugura-unidade-com-piscina-no-topo-teatro-e-arquitetura-triangular-no-terreno-do-antigo-treme-treme-no-centro-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-11T04:00:00-03:00"
   },
   {
-   "t": "Homem tem crise de ciúmes ao encontrar a ex deitada na cama com mulher e ameaça as duas com faca em MG",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/11/homem-tem-crise-de-ciumes-ao-encontrar-a-ex-deitada-na-cama-com-mulher-e-ameaca-as-duas-com-faca-em-mg.ghtml",
+   "t": "Kit de emergência: para que serve, onde guardar e por que não é tudo",
+   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/11/kit-de-emergencia-para-que-serve-onde-guardar-e-por-que-nao-e-tudo.ghtml",
    "f": "g1",
    "dt": "2026-12-11T04:00:00-03:00"
   },
   {
-   "t": "31 toneladas de trilhos furtados: Polícia Civil investiga 'cadeia criminosa' que levou material da Ferrovia Transnordestina, no Ceará, ao Rio Grande do Sul",
-   "u": "https://g1.globo.com/ce/ceara/cariri/noticia/2026/12/11/31-toneladas-de-trilhos-furtados-policia-civil-investiga-cadeia-criminosa-que-levou-material-da-ferrovia-transnordestina-no-ceara-ao-rio-grande-do-sul.ghtml",
+   "t": "Fortaleza concentra quase 40% dos aprovados no ITA 2027; entenda por que o Ceará se destaca",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/11/fortaleza-concentra-quase-40percent-dos-aprovados-no-ita-2027-entenda-por-que-o-ceara-se-destaca.ghtml",
    "f": "g1",
-   "dt": "2026-12-11T04:00:00-03:00"
-  },
-  {
-   "t": "Pai viraliza com vídeo de surpresa para a filha no último dia de aula dela: 'Nem foi tão vergonhoso assim'",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/11/pai-viraliza-com-video-de-surpresa-para-a-filha-no-ultimo-dia-de-aula-dela-nem-foi-tao-vergonhoso-assim.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T04:00:00-03:00"
-  },
-  {
-   "t": "Emprego: confira as 90 vagas em Petrolina e Salgueiro",
-   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/11/emprego-confira-as-90-vagas-em-petrolina-e-salgueiro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T04:00:00-03:00"
-  },
-  {
-   "t": "Após ciclone, Paraná continua sob alerta de tempestades com ventos de até 100 km/h em 275 cidades; veja lista e a previsão do tempo",
-   "u": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/11/apos-ciclone-parana-continua-sob-alerta-de-tempestades.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T04:00:00-03:00"
-  },
-  {
-   "t": "Conheça Larissa Machado, ginasta que se aposentou aos 17 para ser delegada",
-   "u": "https://www.cnnbrasil.com.br/esportes/outros-esportes/conheca-larissa-machado-ginasta-que-se-aposentou-aos-17-para-ser-delegada/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T04:00:00-03:00"
-  },
-  {
-   "t": "STF começa a julgar proposta para barrar “pautas-bomba” nesta sexta (11)",
-   "u": "https://www.cnnbrasil.com.br/politica/stf-comeca-a-julgar-proposta-para-barrar-pautas-bomba-nesta-sexta-11/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T04:00:00-03:00"
-  },
-  {
-   "t": "O que as imagens falsas de Mbappé e Haaland expuseram no futebol em 2026",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/o-que-as-imagens-falsas-de-mbappe-e-haaland-expuseram-no-futebol-em-2026/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T04:00:00-03:00"
-  },
-  {
-   "t": "Omterra (ex-Siemens Energy) fecha acordo de R$ 2,5bi em turbinas para Arxen",
-   "u": "https://www.cnnbrasil.com.br/infra/omterra-ex-siemens-energy-fecha-acordo-de-r-25bi-em-turbinas-para-arxen/",
-   "f": "CNN Brasil",
    "dt": "2026-12-11T04:00:00-03:00"
   }
  ]
