@@ -1,6 +1,20 @@
 {
- "atualizado": "2026-12-10T21:04:00-03:00",
+ "atualizado": "2026-12-10T21:14:00-03:00",
  "noticias": [
+  {
+   "c": "Educação",
+   "lo": 1,
+   "d": "2026-12-10",
+   "h": "21h06",
+   "t": "Oeiras recebe três premiações estaduais na área da educação em cerimônia realizada em Teresina",
+   "s": "Município foi contemplado em duas categorias do Prêmio Gestor Educador e com o Selo VAAR 2026, concedidos pela Undime Piauí",
+   "f": "Mural da Vila",
+   "u": "https://www.muraldavila.com.br/noticias/oeiras-recebe-tres-premiacoes-estaduais-na-area-da-educacao-em-cerimonia-realizada-em-teresina-89265.html",
+   "k": "school",
+   "id": 74,
+   "p": "n/74-oeiras-recebe-tres-premiacoes-estaduais-na-area-da-educacao-em-cerimon.html",
+   "pi": "n/74.jpg"
+  },
   {
    "c": "Esporte",
    "lo": 0,
@@ -551,20 +565,6 @@
    "id": 19,
    "p": "n/19-povoado-luis-em-sao-miguel-do-fidalgo-recebe-curso-de-doces-salgados-p.html",
    "pi": "n/19.jpg"
-  },
-  {
-   "c": "Polícia",
-   "lo": 0,
-   "d": "2026-12-05",
-   "h": "09h58",
-   "t": "Suspeito de matar cadela a pauladas é levado à delegacia em Pio IX",
-   "s": "Após denúncia, a PM localizou o idoso na zona rural, que admitiu o ato; os policiais também recolheram uma espingarda artesanal e material para munição.",
-   "f": "O Oeirense",
-   "u": "https://ooeirense.com.br/seguranca/idoso-de-73-anos-confessa-ter-matado-cadela-a-pauladas-na-zona-rural-de-pio-ix",
-   "k": "police",
-   "id": 23,
-   "p": "n/23-suspeito-de-matar-cadela-a-pauladas-e-levado-a-delegacia-em-pio-ix.html",
-   "pi": "n/23.jpg"
   }
  ],
  "agenda": [
@@ -716,8 +716,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612101443",
- "voz_t": "ac627a1186",
+ "voz": "202612102114",
+ "voz_t": "f952cab314",
  "urgente": [
   {
    "t": "Terremoto de magnitude 4,6 atinge Venezuela, diz agência dos EUA",
@@ -777,6 +777,30 @@
   }
  ],
  "nacional": [
+  {
+   "t": "Posse presidencial: Senacon diz que encontrou diárias em Brasília até 8.000% acima do valor de mercado",
+   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/10/posse-presidencial-senacon-diz-que-encontrou-diarias-em-brasilia-ate-8000percent-acima-do-valor-de-mercado.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T21:09:00-03:00"
+  },
+  {
+   "t": "MP afasta oito servidores da Receita do RJ suspeitos de favorecer Ricardo Magro, que deve R$ 50 bilhões em impostos no Brasil",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/10/mp-afasta-oito-servidores-da-receita-do-rj-suspeitos-de-favorecer-ricardo-magro-que-deve-r-50-bilhoes-em-impostos-no-brasil.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T21:08:00-03:00"
+  },
+  {
+   "t": "Amazonas tem a 2ª maior proporção de filhos de mães adolescentes do país, aponta IBGE",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/10/amazonas-tem-a-2a-maior-proporcao-de-filhos-de-maes-adolescentes-do-pais-aponta-ibge.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T21:05:00-03:00"
+  },
+  {
+   "t": "Putin exige retirada de tropas ucranianas e rejeita cessar-fogo temporário",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/10/putin-exige-retirada-de-tropas-ucranianas-e-rejeita-cessar-fogo-temporario.ghtml",
+   "f": "g1",
+   "dt": "2026-12-10T21:03:00-03:00"
+  },
   {
    "t": "Monitorado por tornozeleira eletrônica é morto a tiros no quintal de casa em Rio Branco",
    "u": "https://g1.globo.com/ac/acre/noticia/2026/12/10/monitorado-por-tornozeleira-eletronica-e-morto-a-tiros-no-quintal-de-casa-em-rio-branco.ghtml",
@@ -862,10 +886,28 @@
    "dt": "2026-12-10T20:40:00-03:00"
   },
   {
+   "t": "Câmara do Rio aprova taxa para turistas que se hospedarem na cidade",
+   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/camara-do-rio-aprova-taxa-para-turistas-que-se-hospedarem-na-cidade",
+   "f": "Agência Brasil",
+   "dt": "2026-12-10T20:38:00-03:00"
+  },
+  {
    "t": "Câmara começa a discutir PEC do ajuste fiscal aprovada pelo Senado",
    "u": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
    "f": "g1",
    "dt": "2026-12-10T20:38:00-03:00"
+  },
+  {
+   "t": "Lula tem fé inabalável na democracia, diz Nunes Marques em diplomação",
+   "u": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/lula-tem-fe-inabalavel-na-democracia-diz-nunes-marques-em-diplomacao",
+   "f": "Agência Brasil",
+   "dt": "2026-12-10T20:33:00-03:00"
+  },
+  {
+   "t": "Enade: 81% dos alunos de EAD e tecnológicos são 1º da família no curso",
+   "u": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-12/enade-81-dos-alunos-de-ead-e-tecnologicos-sao-1o-da-familia-no-curso",
+   "f": "Agência Brasil",
+   "dt": "2026-12-10T20:29:00-03:00"
   },
   {
    "t": "Investigado pela PF por fraudes em licitações do Dnit tem coleção de arte que pode valer mais de R$ 6 milhões; veja peças apreendidas",
@@ -884,6 +926,12 @@
    "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/10/escola-de-santarem-conquista-2o-lugar-no-premio-nacional-de-educacao-fiscal.ghtml",
    "f": "g1",
    "dt": "2026-12-10T20:25:00-03:00"
+  },
+  {
+   "t": "Don McLean, autor da obra-prima otomana “American Pie”, morre aos 81 anos",
+   "u": "https://www.cnnbrasil.com.br/pop/musica/don-mclean-autor-da-obra-prima-otomana-american-pie-morre-aos-81-anos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-10T20:22:00-03:00"
   },
   {
    "t": "MP vai multar loja de pneus após relatos de cobranças abusivas de até R$ 21,5 mil por serviços não autorizados",
@@ -908,54 +956,6 @@
    "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/10/vereador-de-sorocaba-rogerio-marques-tem-mandato-cassado-pelo-tse.ghtml",
    "f": "g1",
    "dt": "2026-12-10T20:16:00-03:00"
-  },
-  {
-   "t": "Dólar sobe 1,71% e fecha próximo de R$ 5,80 em dia de aversão ao risco",
-   "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-sobe-171-e-fecha-proximo-de-r-580-em-dia-de-aversao-ao-risco",
-   "f": "Agência Brasil",
-   "dt": "2026-12-10T20:15:00-03:00"
-  },
-  {
-   "t": "Hotéis e pousadas no litoral de SP têm diárias de R$ 333 a R$ 631 na temporada de verão; confira",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/10/hoteis-e-pousadas-no-litoral-de-sp-tem-diarias-de-r-333-a-r-631-na-temporada-de-verao-confira.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T20:09:00-03:00"
-  },
-  {
-   "t": "Câmara dos EUA aprova resolução que busca encerrar guerra com o Irã",
-   "u": "https://www.cnnbrasil.com.br/internacional/camara-dos-eua-aprova-resolucao-que-busca-encerrar-guerra-com-o-ira/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T20:08:00-03:00"
-  },
-  {
-   "t": "Manu Bahtidão anuncia encontro com fãs na Praça do Eldorado, em Manaus, nesta quinta-feira: 'fazer um som na rua'",
-   "u": "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/12/10/manu-bahtidao-anuncia-encontro-com-fas-na-praca-do-eldorado-em-manaus-nesta-quinta-feira-fazer-um-som-na-rua.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T20:07:00-03:00"
-  },
-  {
-   "t": "Mulher é arrastada por carro de ex ao tentar recuperar bebê e homem é preso em SC; VÍDEO",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/10/mulher-arrastada-carro-ex-recuperar-bebe-homem-preso-sc-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T20:04:00-03:00"
-  },
-  {
-   "t": "UEPB vai abrir quase 6 mil vagas no Sisu 2027",
-   "u": "https://g1.globo.com/pb/paraiba/la-vem-o-enem/noticia/2026/12/10/uepb-vai-abrir-quase-6-mil-vagas-no-sisu-2027.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T20:04:00-03:00"
-  },
-  {
-   "t": "Coletor de castanha de 36 anos morre após passar mal enquanto trabalhava no interior do Acre",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/10/coletor-de-castanha-de-36-anos-enquanto-trabalhava-no-interior-do-acre.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T20:02:00-03:00"
-  },
-  {
-   "t": "Rainha das Rainhas 2027: conheça as 19 candidatas que disputam o título em Belém",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/10/rainha-das-rainhas-2027-conheca-as-19-candidatas-que-disputam-o-titulo-em-belem.ghtml",
-   "f": "g1",
-   "dt": "2026-12-10T20:02:00-03:00"
   }
  ]
 }
