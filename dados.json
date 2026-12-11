@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T18:19:00-03:00",
+ "atualizado": "2026-12-11T18:24:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,18 @@
  ],
  "nacional": [
   {
+   "t": "Aplicativo do Banco do Brasil apresenta instabilidade nesta sexta-feira",
+   "u": "https://g1.globo.com/economia/noticia/2026/12/11/aplicativo-do-banco-do-brasil-apresenta-instabilidade-nesta-sexta-feira.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:17:00-03:00"
+  },
+  {
+   "t": "Entenda como funcionava esquema que cobrava R$ 15 mil para retirar restrições fiscais de veículos no Detran-AM",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/11/entenda-esquema-detran-amazonas-prisao-funcionaria.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:17:00-03:00"
+  },
+  {
    "t": "Dono de avião que caiu em cidade no Piauí é identificado pela polícia",
    "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/aviao-caiu-em-cidade-no-piaui.ghtml",
    "f": "g1",
@@ -944,18 +956,6 @@
    "u": "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/12/11/agenda-cultural-fim-de-semana-em-manaus-tem-espetaculo-de-luzes-bale-inspirado-em-lendas-amazonicas-e-programacao-natalina.ghtml",
    "f": "g1",
    "dt": "2026-12-11T17:49:00-03:00"
-  },
-  {
-   "t": "Atirador invade centro islâmico e deixa “múltiplas vítimas” nos EUA",
-   "u": "https://www.cnnbrasil.com.br/internacional/atirador-invade-centro-islamico-em-milwaukee-eua/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T17:48:00-03:00"
-  },
-  {
-   "t": "Congresso conclui votação do pacote fiscal; veja como ficaram a PEC do corte de gastos e o projeto que aumenta impostos",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/11/congresso-conclui-votacao-do-pacote-fiscal-veja-como-ficaram-a-pec-do-corte-de-gastos-e-o-projeto-que-aumenta-impostos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T17:45:00-03:00"
   }
  ]
 }
