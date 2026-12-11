@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T03:57:00-03:00",
+ "atualizado": "2026-12-11T04:07:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -593,23 +593,23 @@
   "dias": [
    [
     "2026-12-11",
-    26,
+    27,
     37,
     "Garoa",
     41
    ],
    [
     "2026-12-12",
-    24,
-    36,
-    "Sol, pancadas de chuva",
+    26,
+    38,
+    "Garoa",
     55
    ],
    [
     "2026-12-13",
-    25,
-    37,
-    "Garoa",
+    26,
+    38,
+    "Sol e pancadas de chuva",
     47
    ],
    [
@@ -621,8 +621,8 @@
    ],
    [
     "2026-12-15",
-    26,
-    37,
+    27,
+    38,
     "Garoa",
     29
    ]
@@ -778,6 +778,114 @@
  ],
  "nacional": [
   {
+   "t": "Chuva e raios: saiba como proteger os eletrônicos sem precisar tirar da tomada",
+   "u": "https://g1.globo.com/guia/guia-de-compras/casa/chuva-e-raios-saiba-como-proteger-os-eletronicos-sem-precisar-tirar-da-tomada.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T04:00:00-03:00"
+  },
+  {
+   "t": "'Um limoncello envenenado matou minha filha. Dois anos depois, sigo lutando por justiça'",
+   "u": "https://g1.globo.com/saude/noticia/2026/12/11/um-limoncello-envenenado-matou-minha-filha-dois-anos-depois-sigo-lutando-por-justica.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T04:00:00-03:00"
+  },
+  {
+   "t": "Homem tem crise de ciúmes ao encontrar a ex deitada na cama com mulher e ameaça as duas com faca em MG",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/11/homem-tem-crise-de-ciumes-ao-encontrar-a-ex-deitada-na-cama-com-mulher-e-ameaca-as-duas-com-faca-em-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T04:00:00-03:00"
+  },
+  {
+   "t": "31 toneladas de trilhos furtados: Polícia Civil investiga 'cadeia criminosa' que levou material da Ferrovia Transnordestina, no Ceará, ao Rio Grande do Sul",
+   "u": "https://g1.globo.com/ce/ceara/cariri/noticia/2026/12/11/31-toneladas-de-trilhos-furtados-policia-civil-investiga-cadeia-criminosa-que-levou-material-da-ferrovia-transnordestina-no-ceara-ao-rio-grande-do-sul.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T04:00:00-03:00"
+  },
+  {
+   "t": "Pai viraliza com vídeo de surpresa para a filha no último dia de aula dela: 'Nem foi tão vergonhoso assim'",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/11/pai-viraliza-com-video-de-surpresa-para-a-filha-no-ultimo-dia-de-aula-dela-nem-foi-tao-vergonhoso-assim.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T04:00:00-03:00"
+  },
+  {
+   "t": "Emprego: confira as 90 vagas em Petrolina e Salgueiro",
+   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/11/emprego-confira-as-90-vagas-em-petrolina-e-salgueiro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T04:00:00-03:00"
+  },
+  {
+   "t": "Após ciclone, Paraná continua sob alerta de tempestades com ventos de até 100 km/h em 275 cidades; veja lista e a previsão do tempo",
+   "u": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/11/apos-ciclone-parana-continua-sob-alerta-de-tempestades.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T04:00:00-03:00"
+  },
+  {
+   "t": "Matuê, Filipe Ret e Veigh: Rap in Cena reúne mais de 50 atrações em Porto Alegre neste fim de semana; confira",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/11/rap-in-cena-atracoes-porto-alegre-fim-de-semana-confira-programacao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T04:00:00-03:00"
+  },
+  {
+   "t": "Sesc inaugura unidade com piscina no topo, teatro e arquitetura triangular no terreno do antigo Treme-Treme, no Centro de SP",
+   "u": "https://g1.globo.com/guia/guia-sp/noticia/2026/12/11/sesc-inaugura-unidade-com-piscina-no-topo-teatro-e-arquitetura-triangular-no-terreno-do-antigo-treme-treme-no-centro-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T04:00:00-03:00"
+  },
+  {
+   "t": "Kit de emergência: para que serve, onde guardar e por que não é tudo",
+   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/11/kit-de-emergencia-para-que-serve-onde-guardar-e-por-que-nao-e-tudo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T04:00:00-03:00"
+  },
+  {
+   "t": "Fortaleza concentra quase 40% dos aprovados no ITA 2027; entenda por que o Ceará se destaca",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/11/fortaleza-concentra-quase-40percent-dos-aprovados-no-ita-2027-entenda-por-que-o-ceara-se-destaca.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T04:00:00-03:00"
+  },
+  {
+   "t": "Descoberta na Etiópia revela que ancestrais humanos comiam elefantes há 2,6 milhões de anos",
+   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/11/descoberta-na-etiopia-revela-que-ancestrais-humanos-comiam-elefantes-ha-26-milhoes-de-anos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T04:00:00-03:00"
+  },
+  {
+   "t": "Uma em cada cinco ações policiais resultou em morte na Bahia; índice é o maior entre nove estados, diz estudo",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/11/estudo-acoes-policiais-na-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T04:00:00-03:00"
+  },
+  {
+   "t": "Veja lista dos melhores e piores cursos de direito em MG, segundo o Enade",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/11/veja-lista-dos-melhores-e-piores-cursos-de-direito-em-mg-segundo-o-enade.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T04:00:00-03:00"
+  },
+  {
+   "t": "Matemáticos em choque: IA vai levá-los à extinção?",
+   "u": "https://g1.globo.com/educacao/noticia/2026/12/11/matematicos-em-choque-ia-vai-leva-los-a-extincao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T04:00:00-03:00"
+  },
+  {
+   "t": "CNH para dirigir aos 16 anos? Entenda como seria a permissão e o que falta para virar lei",
+   "u": "https://g1.globo.com/carros/noticia/2026/12/11/cnh-para-dirigir-aos-16-anos-entenda-como-seria-a-permissao-e-o-que-falta-para-virar-lei.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T04:00:00-03:00"
+  },
+  {
+   "t": "Fraudes no DNIT: entenda esquema em contratos e licitações que virou alvo de operação da PF",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/11/fraudes-no-dnit-entenda-esquema-em-contratos-e-licitacoes-que-virou-alvo-de-operacao-da-pf.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T04:00:00-03:00"
+  },
+  {
+   "t": "Como o Justice fez a trilha de 'GTA 6' sem nunca ter jogado 'GTA'",
+   "u": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/11/como-o-justice-fez-a-trilha-de-gta-6-sem-nunca-ter-jogado-gta.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T04:00:00-03:00"
+  },
+  {
    "t": "Partidos árabes esperam políticas públicas de Eisenkot, diz professor",
    "u": "https://www.cnnbrasil.com.br/internacional/partidos-arabes-esperam-politicas-publicas-de-eisenkot-diz-professor/",
    "f": "CNN Brasil",
@@ -848,114 +956,6 @@
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/eleicao-para-presidencia-da-camara-de-sp-tera-candidato-unico-com-nome-bolsonarista-apoiado-por-nunes-e-pt.ghtml",
    "f": "g1",
    "dt": "2026-12-11T03:00:00-03:00"
-  },
-  {
-   "t": "Trump parabeniza o novo primeiro-ministro de Israel, Gadi Eisenkot",
-   "u": "https://www.cnnbrasil.com.br/internacional/trump-parabeniza-o-novo-primeiro-ministro-de-israel-gadi-eisenkot/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T02:40:00-03:00"
-  },
-  {
-   "t": "Dona de confecção que fatura até R$ 100 mil por mês usa inteligência artificial para organizar as finanças",
-   "u": "https://g1.globo.com/empreendedorismo/pegn/noticia/2026/12/11/dona-de-confeccao-que-fatura-ate-r-100-mil-por-mes-usa-inteligencia-artificial-para-organizar-as-financas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T02:00:00-03:00"
-  },
-  {
-   "t": "Perfume de presente: como acertar a fragrância que combina com cada pessoa? Veja truques e evite erros",
-   "u": "https://g1.globo.com/guia/guia-de-compras/moda-e-beleza/perfume-de-presente-como-acertar-a-fragrancia-que-combina-com-cada-pessoa-veja-truques-e-evite-erros.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T02:00:00-03:00"
-  },
-  {
-   "t": "Toquinho, Vintage Culture, Jão e Massacration animam fim de semana no DF",
-   "u": "https://g1.globo.com/df/distrito-federal/o-que-fazer-no-distrito-federal/noticia/2026/12/11/toquinho-vintage-culture-jao-e-massacration-animam-fim-de-semana-no-df.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T02:00:00-03:00"
-  },
-  {
-   "t": "VÍDEO: carro híbrido economiza mesmo? Fizemos as contas",
-   "u": "https://g1.globo.com/carros/noticia/2026/12/11/video-carro-hibrido-economiza-mesmo-fizemos-as-contas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T02:00:00-03:00"
-  },
-  {
-   "t": "Polícia aponta uso de carros superluxo como McLaren, Hummer e Mercedes para lavagem de dinheiro do PCC em SP",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/policia-aponta-uso-de-carros-superluxo-como-mclaren-hummer-e-mercedes-para-lavagem-de-dinheiro-do-pcc-em-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T02:00:00-03:00"
-  },
-  {
-   "t": "Mulher é atacada por homem em situação de rua na Asa Sul, leva pancada na nuca e fratura o pé",
-   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/11/mulher-e-atacada-por-homem-em-situacao-de-rua-na-asa-sul-leva-pancada-na-nuca-e-fratura-o-pe.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T02:00:00-03:00"
-  },
-  {
-   "t": "Unicamp apura cartazes com ataques homofóbicos e transfóbicos em moradia estudantil",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/11/unicamp-apura-cartazes-com-ataques-homofobicos-e-transfobicos-em-moradia-estudantil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T02:00:00-03:00"
-  },
-  {
-   "t": "Uberlândia e Uberaba têm mais nascimentos do que mortes, segundo IBGE; Helena, Cecília e Miguel lideram registros",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/11/uberlandia-e-uberaba-tem-mais-nascimentos-do-que-mortes-segundo-ibge-helena-cecilia-e-miguel-lideram-registros.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T02:00:00-03:00"
-  },
-  {
-   "t": "Morte de família em Goiás: médico tinha se mudado para fazenda para descansar, diz amigo",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/11/morte-de-familia-em-goias-medico-tinha-se-mudado-para-fazenda-para-descansar-diz-amigo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T02:00:00-03:00"
-  },
-  {
-   "t": "Previsão do tempo hoje para Vitória (ES): dia de sol com névoa fraca ao amanhecer e à noite",
-   "u": "https://g1.globo.com/es/espirito-santo/previsao-do-tempo/noticia/2026/12/11/previsao-do-tempo-hoje-para-vitoria-es-dia-de-sol-com-nevoa-fraca-ao-amanhecer-e-a-noite.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T01:09:00-03:00"
-  },
-  {
-   "t": "Previsão do tempo hoje para Palmas (TO): sol com algumas nuvens; chove rápido durante o dia e à noite",
-   "u": "https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/11/previsao-do-tempo-hoje-para-palmas-to-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T01:03:00-03:00"
-  },
-  {
-   "t": "Previsão do tempo hoje para Boa Vista (RR): sol com muitas nuvens; pancadas de chuva à tarde e à noite",
-   "u": "https://g1.globo.com/rr/roraima/previsao-do-tempo/noticia/2026/12/11/previsao-do-tempo-hoje-para-boa-vista-rr-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T01:02:00-03:00"
-  },
-  {
-   "t": "Aprovada na Câmara, taxa para turista no Rio pode parar na Justiça após críticas de vereadores e entidades",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/taxa-para-turista-no-rio-pode-parar-na-justica.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T01:00:00-03:00"
-  },
-  {
-   "t": "MP denuncia médica por morte de criança de 9 anos após atendimento hospitalar",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/11/mp-denuncia-medica-morte-crianca-atendimento-hospitalar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T01:00:00-03:00"
-  },
-  {
-   "t": "Saúde mental x psicopatia: defesa e MP divergem sobre carta em que mulher diz que pode ter matado nora após surto",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/11/saude-mental-x-psicopatia-defesa-e-mp-divergem-sobre-carta-em-que-mulher-diz-que-pode-ter-matado-nora-apos-surto.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T01:00:00-03:00"
-  },
-  {
-   "t": "Crime impacta economia legal e saúde da população, diz Videira ao CNN Talks",
-   "u": "https://www.cnnbrasil.com.br/nacional/brasil/crime-impacta-economia-legal-e-saude-da-populacao-diz-videira-ao-cnn-talks/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T00:56:00-03:00"
-  },
-  {
-   "t": "Mercado ilícito movimenta bilhões para o crime, diz Vismona ao CNN Talks",
-   "u": "https://www.cnnbrasil.com.br/nacional/mercado-ilicito-movimenta-bilhoes-para-o-crime-diz-vismona-ao-cnn-talks/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T00:43:00-03:00"
   }
  ]
 }
