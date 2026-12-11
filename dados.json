@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T11:04:00-03:00",
+ "atualizado": "2026-12-11T11:14:00-03:00",
  "noticias": [
   {
    "c": "Região",
@@ -720,6 +720,13 @@
  "voz_t": "44a0e070e6",
  "urgente": [
   {
+   "t": "Incêndio destrói casa após explosão em tomada de TV no interior do Acre; VÍDEO",
+   "s": "Incêndio destrói casa após explosão em tomada no interior do AC Um incêndio de grandes proporções destruiu uma residência no bairro Alberto Castro, em...",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/11/incendio-destroi-casa-apos-explosao-em-tomada-de-tv-no-interior-do-acre-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:08:00-03:00"
+  },
+  {
    "t": "Ciclone se afasta, mas Mato Grosso do Sul segue com risco de temporais e calor de até 38°C",
    "s": "Ciclone começa a se afastar de Mato Grosso do Sul Ana Karla Flores/g1 MS O ciclone extratropical se afasta para o oceano nesta sexta-feira (11), mas Mato...",
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/11/ciclone-se-afasta-mas-mato-grosso-do-sul-segue-com-risco-de-temporais-e-calor-de-ate-38c.ghtml",
@@ -767,16 +774,123 @@
    "u": "https://www.cnnbrasil.com.br/internacional/bombardeio-militar-na-colombia-mata-membros-de-faccao-diz-presidente/",
    "f": "CNN Brasil",
    "dt": "2026-12-11T05:06:00-03:00"
-  },
-  {
-   "t": "Pai de vítima de acidente com 6 mortes na Bahia apontou tensão antes da tragédia por motorista ser habilitado há pouco tempo",
-   "s": "Pai de vítima de acidente relatou medo por motorista recém-habilitado O motorista do carro onde viajavam as seis pessoas da mesma família que morreram em um...",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/11/pai-de-vitima-de-acidente-com-6-mortes-na-bahia-apontou-tensao-antes-da-tragedia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T00:00:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Carreta arrasta veículo de passeio ao entrar em rotatória de Itaperuna; VÍDEO",
+   "u": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/11/carreta-arrasta-veiculo-de-passeio-ao-entrar-em-rotatoria-de-itaperuna-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:11:00-03:00"
+  },
+  {
+   "t": "Mega-Sena 3097: aposta de Aracaju acerta a quina e ganha mais de R$ 23 mil",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/11/mega-sena-3097-aracaju.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:10:00-03:00"
+  },
+  {
+   "t": "Nível do Rio Capivari baixa para 2,28 metros e sai da cota de extravasamento",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/11/nivel-do-rio-capivari-baixa-para-228-metros-e-sai-da-cota-de-extravasamento.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:09:00-03:00"
+  },
+  {
+   "t": "Incêndio destrói casa após explosão em tomada de TV no interior do Acre; VÍDEO",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/11/incendio-destroi-casa-apos-explosao-em-tomada-de-tv-no-interior-do-acre-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:08:00-03:00"
+  },
+  {
+   "t": "Cidade do Natal terá 910 vagas em cursos gratuitos de beleza e gastronomia em Campo Grande",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/11/cidade-do-natal-tera-910-vagas-em-cursos-gratuitos-de-beleza-e-gastronomia-em-campo-grande.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:08:00-03:00"
+  },
+  {
+   "t": "Mercado Municipal de Cuiabá inaugura com expectativa de 3 mil visitantes por dia e novos investimentos no Centro Histórico",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/11/mercado-municipal-de-cuiaba-inaugura-com-expectativa-de-3-mil-visitantes-por-dia-e-novos-investimentos-no-centro-historico.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:08:00-03:00"
+  },
+  {
+   "t": "'Só pendurado no estresse': mãe relata drama de pescador resgatado após 36 horas à deriva no RS",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/11/so-pendurado-no-estresse-mae-relata-drama-de-pescador-resgatado-apos-36-horas-a-deriva-no-rs.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:08:00-03:00"
+  },
+  {
+   "t": "Avião que caiu em rodovia no PI: polícia investiga se era usado para transporte de drogas",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/aviao-caiu-policia-investiga.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:08:00-03:00"
+  },
+  {
+   "t": "Araxá faz aniversário e o presente é pra todo mundo: festa será no dia 19",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/especial-publicitario/tv-integracao-viva-araxa/noticia/2026/12/11/araxa-faz-aniversario-e-o-presente-e-pra-todo-mundo-festa-sera-no-dia-19.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:08:00-03:00"
+  },
+  {
+   "t": "Corpo em avançado estado de decomposição é encontrado em avenida de Manaus",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/11/corpo-em-avancado-estado-de-decomposicao-e-encontrado-em-avenida-de-manaus.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:07:00-03:00"
+  },
+  {
+   "t": "Após reajuste de 60% na tarifa, licitação dos ônibus em Juiz de Fora é suspensa",
+   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/11/apos-reajuste-de-60percent-na-tarifa-licitacao-dos-onibus-em-juiz-de-fora-e-suspensa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:05:00-03:00"
+  },
+  {
+   "t": "STJ rejeita por unanimidade recurso de Thiago Brennand e mantém condenação por agressão a modelo em academia de SP",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/stj-rejeita-por-unanimidade-recurso-de-thiago-brennand-e-mantem-condenacao-por-agressao-a-modelo-em-academia-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:05:00-03:00"
+  },
+  {
+   "t": "Como tratar candidíase de repetição: entenda os cuidados",
+   "u": "https://g1.globo.com/sp/campinas-regiao/especial-publicitario/rede-drogal/noticia/2026/12/11/como-tratar-candidiase-de-repeticao-entenda-os-cuidados.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:05:00-03:00"
+  },
+  {
+   "t": "Operação cumpre oito mandados contra suspeitos de invadir casa e atirar em idoso no RN",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/11/operacao-cumpre-oito-mandados-contra-suspeitos-de-invadir-casa-e-atirar-em-idoso-no-rn.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:04:00-03:00"
+  },
+  {
+   "t": "Justiça condena Estado a pagar R$ 120 mil a casal após morte de bebê por falhas em maternidade",
+   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/11/justica-condena-estado-a-pagar-r-120-mil-a-casal-apos-morte-de-bebe-por-falhas-em-maternidade.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:00:00-03:00"
+  },
+  {
+   "t": "Três homens morrem em colisão entre motocicletas em Redenção, no Ceará",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/11/tres-homens-morrem-em-colisao-entre-motocicletas-em-redencao-no-ceara.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:00:00-03:00"
+  },
+  {
+   "t": "4 em cada 10 já pensaram em desistir do mestrado, doutorado ou pós-doc; dinheiro e problemas pessoais lideram motivos",
+   "u": "https://g1.globo.com/educacao/noticia/2026/12/11/censo-da-pos-graduacao-2025.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T11:00:00-03:00"
+  },
+  {
+   "t": "Leilão de terreno de construtora falida com dívidas de quase R$ 100 milhões só teve uma proposta de R$ 28 milhões, diz advogado",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/11/leilao-de-terreno-de-construtora-falida-com-dividas-de-quase-r-100-milhoes-so-teve-uma-proposta-de-r-28-milhoes-diz-advogado.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T10:59:00-03:00"
+  },
+  {
+   "t": "Motociclista foge, bate em pedra, cai em valeta e é preso com ecstasy em Governador Valadares",
+   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/11/motociclista-foge-bate-em-pedra-cai-em-valeta-e-e-preso-com-ecstasy-em-governador-valadares.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T10:58:00-03:00"
+  },
   {
    "t": "Concurso na educação oferece 47 vagas e salários de R$ 6,2 mil no interior de SP",
    "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/11/concurso-na-educacao-oferece-47-vagas-e-salarios-de-r-62-mil-no-interior-de-sp.ghtml",
@@ -842,120 +956,6 @@
    "u": "https://g1.globo.com/am/amazonas/role-amazonas/2026/ruivinha-de-marte-lanca-dvd-com-bonde-do-arrocha-e-exalta-cultura-do-norte-tenho-muito-orgulho-de-ser-amazonense.ghtml",
    "f": "g1",
    "dt": "2026-12-11T10:48:00-03:00"
-  },
-  {
-   "t": "Inmet emite alerta de tempestade para as 24 cidades do Sul do Rio e Costa Verde",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/11/inmet-emite-alerta-de-tempestade-para-as-24-cidades-do-sul-do-rio-e-costa-verde.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T10:47:00-03:00"
-  },
-  {
-   "t": "Ajuste fiscal: Câmara analisa destaques da PEC do corte de gastos nesta sexta-feira; ASSISTA",
-   "u": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T10:47:00-03:00"
-  },
-  {
-   "t": "Jockey Plaza Shopping terá horário estendido para as compras de Natal",
-   "u": "https://g1.globo.com/pr/parana/especial-publicitario/jockey-plaza-shopping/jockey-plaza-shopping/noticia/2026/12/11/jockey-plaza-shopping-tera-horario-estendido-para-as-compras-de-natal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T10:44:00-03:00"
-  },
-  {
-   "t": "Diretora da Artesp afirma que revisão que quadruplicou aporte da gestão Tarcísio no Rodoanel Norte já estava previsto em contrato",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/diretora-da-artesp-afirma-que-revisao-que-quadruplicou-aporte-da-gestao-tarcisio-no-rodoanel-norte-ja-estava-previsto-em-contrato.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T10:44:00-03:00"
-  },
-  {
-   "t": "Homem é condenado a 30 anos de prisão por feminicídio em Hortolândia; filho do casal receberá R$ 50 mil",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/11/homem-e-condenado-a-30-anos-de-prisao-por-feminicidio-em-hortolandia-filho-do-casal-recebera-r-50-mil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T10:41:00-03:00"
-  },
-  {
-   "t": "Câmara retoma análise da PEC do ajuste fiscal; acompanhe ao vivo",
-   "u": "https://www.cnnbrasil.com.br/politica/camara-retoma-analise-da-pec-do-ajuste-fiscal-acompanhe-ao-vivo/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T10:40:00-03:00"
-  },
-  {
-   "t": "Flamengo avança pela contratação do técnico Joaquín Papa",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/flamengo/flamengo-avanca-pela-contratacao-do-tecnico-joaquin-papa/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T10:40:00-03:00"
-  },
-  {
-   "t": "Homem é preso por tráfico de drogas em Barra Mansa",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/11/homem-e-preso-por-trafico-de-drogas-em-barra-mansa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T10:40:00-03:00"
-  },
-  {
-   "t": "Polícia apreende maconha e cocaína que seriam levadas para reunião de facção em Macapá",
-   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/11/policia-apreende-maconha-e-cocaina-que-seriam-levadas-para-reuniao-de-faccao-em-macapa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T10:40:00-03:00"
-  },
-  {
-   "t": "Senado dos EUA deve votar projeto de lei de gastos para evitar paralisação",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/senado-dos-eua-deve-votar-projeto-de-lei-de-gastos-para-evitar-paralisacao/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T10:39:00-03:00"
-  },
-  {
-   "t": "Homem suspeito de incendiar carros e casa da ex-companheira é preso em Piancó, na PB",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/11/homem-suspeito-de-incendiar-carros-e-casa-da-ex-companheira-e-preso-em-pianco-na-pb.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T10:39:00-03:00"
-  },
-  {
-   "t": "Apesar da desidratação, pacote fiscal inclui Judiciário e Legislativo na trava de aumento de despesas e proíbe criar gasto sem receita",
-   "u": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/11/apesar-da-desidratacao-pacote-fiscal-inclui-judiciario-e-legislativo-na-trava-de-aumento-de-despesas-e-proibe-criar-gasto-sem-receita.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T10:38:00-03:00"
-  },
-  {
-   "t": "Ciee oferece mais de 70 vagas de estágio e jovem aprendiz no Alto Tietê; veja lista",
-   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/concursos-e-emprego/noticia/2026/12/11/ciee-oferece-mais-de-70-vagas-de-estagio-e-jovem-aprendiz-no-alto-tiete-veja-lista.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T10:37:00-03:00"
-  },
-  {
-   "t": "Desfile natalino da Urbana terá oito veículos e percorrerá ruas de Natal neste domingo",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/11/desfile-natalino-da-urbana-tera-oito-veiculos-e-percorrera-ruas-de-natal-neste-domingo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T10:36:00-03:00"
-  },
-  {
-   "t": "Homem é esfaqueado cinco vezes pelas costas durante discussão familiar em Januária",
-   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/11/homem-e-esfaqueado-cinco-vezes-pelas-costas-durante-discussao-familiar-em-januaria.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T10:35:00-03:00"
-  },
-  {
-   "t": "Arma artesanal e 26 barras de maconha são apreendidas em operação contra o tráfico em Ipatinga",
-   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/11/arma-artesanal-e-26-barras-de-maconha-sao-apreendidas-em-operacao-contra-o-trafico-em-ipatinga.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T10:33:00-03:00"
-  },
-  {
-   "t": "Matrículas em escolas da rede municipal de Fortaleza abrem na segunda-feira (14)",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/11/matriculas-em-escolas-da-rede-municipal-de-fortaleza-abrem-na-segunda-feira-14.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T10:32:00-03:00"
-  },
-  {
-   "t": "Lucena Infraestrutura arremata Rota do Pequi, com deságio de 12,60%",
-   "u": "https://www.cnnbrasil.com.br/infra/lucena-infraestrutura-arremata-rota-do-pequi-com-desagio-de-1260/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T10:31:00-03:00"
-  },
-  {
-   "t": "PEC do ajuste: União Brasil entrega mais votos proporcionais do que o PT",
-   "u": "https://www.cnnbrasil.com.br/politica/pec-do-ajuste-uniao-brasil-entrega-mais-votos-proporcionais-do-que-o-pt/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T10:30:00-03:00"
   }
  ]
 }
