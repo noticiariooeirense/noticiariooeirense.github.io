@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T16:17:00-03:00",
+ "atualizado": "2026-12-11T16:27:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,30 @@
  ],
  "nacional": [
   {
+   "t": "PRF apreende arma, munições e drogas durante abordagem em Petrópolis",
+   "u": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/11/prf-apreende-arma-municoes-e-drogas-durante-abordagem-em-petropolis.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T16:17:00-03:00"
+  },
+  {
+   "t": "Taxa de turismo em Barreirinhas: veja valores, quem tem direito à isenção e como pagar",
+   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/11/taxa-de-turismo-em-barreirinhas-veja-valores-quem-tem-direito-a-isencao-e-como-pagar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T16:17:00-03:00"
+  },
+  {
+   "t": "Fritadeira causa princípio incêndio em salão de festas infantil em Uberlândia",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/11/fritadeira-causa-principio-incendio-em-salao-de-festas-infantil-em-uberlandia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T16:17:00-03:00"
+  },
+  {
+   "t": "Cadela vítima de maus-tratos é resgatada em Boa Vista",
+   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/11/cadela-vitima-de-maus-tratos-e-resgatada-em-boa-vista.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T16:16:00-03:00"
+  },
+  {
    "t": "'Se não fosse isso, ninguém estava vivo': tripulante conta como construiu jangada improvisada para sobreviver a naufrágio no RS",
    "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/11/tripulante-sobrevivente-jangada-naufragio-rs.ghtml",
    "f": "g1",
@@ -932,30 +956,6 @@
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/11/ana-castela-ganha-coelho-e-ate-uniforme-da-epoca-da-escola-em-show-em-ms-nao-sei-mais-o-que-esperar.ghtml",
    "f": "g1",
    "dt": "2026-12-11T15:41:00-03:00"
-  },
-  {
-   "t": "Vídeos do g1 e TV Subaé - sexta-feira, 11 de dezembro de 2026",
-   "u": "https://g1.globo.com/ba/feira-de-santana-regiao/edicao/2026/12/11/videos-do-g1-e-tv-subae-sexta-feira-11-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T15:40:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: Jornal do Amazonas 1ª edição - 11 de dezembro de 2026",
-   "u": "https://g1.globo.com/am/amazonas/playlist/videos-jornal-do-amazonas-1-edicao-11-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T15:40:00-03:00"
-  },
-  {
-   "t": "Arthur Elias analisa grupo do Brasil na Copa: “Obrigação classificar”",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/selecao-brasileira/arthur-elias-analisa-grupo-do-brasil-na-copa-obrigacao-classificar/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T15:40:00-03:00"
-  },
-  {
-   "t": "SP terá novo diretor do DHPP após queda no esclarecimento de homicídios",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/sp-tera-novo-diretor-do-dhpp-apos-queda-no-esclarecimento-de-homicidios/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T15:39:00-03:00"
   }
  ]
 }
