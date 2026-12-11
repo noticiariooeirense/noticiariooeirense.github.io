@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T01:09:00-03:00",
+ "atualizado": "2026-12-11T01:19:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -778,6 +778,12 @@
  ],
  "nacional": [
   {
+   "t": "Previsão do tempo hoje para Vitória (ES): dia de sol com névoa fraca ao amanhecer e à noite",
+   "u": "https://g1.globo.com/es/espirito-santo/previsao-do-tempo/noticia/2026/12/11/previsao-do-tempo-hoje-para-vitoria-es-dia-de-sol-com-nevoa-fraca-ao-amanhecer-e-a-noite.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T01:09:00-03:00"
+  },
+  {
    "t": "Previsão do tempo hoje para Palmas (TO): sol com algumas nuvens; chove rápido durante o dia e à noite",
    "u": "https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/11/previsao-do-tempo-hoje-para-palmas-to-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
    "f": "g1",
@@ -824,6 +830,12 @@
    "u": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/11/a-vitoria-dos-extremistas-e-a-sombra-do-nazismo-na-alemanha-o-assunto-1864.ghtml",
    "f": "g1",
    "dt": "2026-12-11T00:30:00-03:00"
+  },
+  {
+   "t": "Crime organizado usa tecnologia, diz superintendente da PF ao CNN Talks",
+   "u": "https://www.cnnbrasil.com.br/nacional/crime-organizado-usa-tecnologia-diz-superintendente-da-pf-ao-cnn-talks/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T00:27:00-03:00"
   },
   {
    "t": "Autoridades defendem união de esforços para combater crime organizado",
@@ -944,18 +956,6 @@
    "u": "https://g1.globo.com/pa/para/edicao/2026/12/10/videos-jornal-liberal-2-edicao-de-quinta-feira-10-de-dezembro-de-2026.ghtml",
    "f": "g1",
    "dt": "2026-12-10T23:58:00-03:00"
-  },
-  {
-   "t": "Governança de dados é desafio para segurança pública, diz diretor do FBSB",
-   "u": "https://www.cnnbrasil.com.br/nacional/brasil/governanca-de-dados-e-desafio-para-seguranca-publica-diz-diretor-do-fbsb/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T23:56:00-03:00"
-  },
-  {
-   "t": "Combate às facções deve atingir o topo e as finanças do crime, diz Sarrubbo",
-   "u": "https://www.cnnbrasil.com.br/nacional/brasil/combate-as-faccoes-deve-atingir-o-topo-e-as-financas-do-crime-diz-sarrubbo/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-10T23:54:00-03:00"
   }
  ]
 }
