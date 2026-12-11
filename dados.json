@@ -1,6 +1,20 @@
 {
- "atualizado": "2026-12-11T19:30:00-03:00",
+ "atualizado": "2026-12-11T19:40:00-03:00",
  "noticias": [
+  {
+   "c": "Cidade",
+   "lo": 1,
+   "d": "2026-12-11",
+   "h": "19h29",
+   "t": "CMDCA de Oeiras abre edital de R$ 25 mil para projetos voltados a crianças e adolescentes",
+   "s": "Entidades registradas no Conselho Municipal dos Direitos da Criança e do Adolescente podem concorrer com projetos de até R$ 5 mil cada;",
+   "f": "O Oeirense",
+   "u": "https://ooeirense.com.br/oeiras/cmdca-de-oeiras-abre-edital-de-r-25-mil-para-projetos-voltados-a-criancas-e-adolescentes",
+   "k": "build",
+   "id": 93,
+   "p": "n/93-cmdca-de-oeiras-abre-edital-de-r-25-mil-para-projetos-voltados-a-crian.html",
+   "pi": "n/93.jpg"
+  },
   {
    "c": "Esporte",
    "lo": 0,
@@ -550,21 +564,6 @@
    "id": 38,
    "p": "n/38-pm-encontra-mulher-ferida-e-prende-homem-em-santana-do-piaui.html",
    "pi": "n/38.jpg"
-  },
-  {
-   "c": "Política",
-   "lo": 1,
-   "d": "2026-12-07",
-   "h": "",
-   "t": "MPF denuncia quatro pessoas por fraudes em licitações de informática da Prefeitura de Oeiras",
-   "s": "Denúncia da Operação Conectados aponta pregões direcionados entre 2020 e 2022, empresa de fachada e preços acima de 200% do mercado.",
-   "f": "O Oeirense",
-   "u": "https://ooeirense.com.br/politica/operacao-conectados-avanca-e-mpf-denuncia-quatro-por-fraudes-em-licitacoes-de-oeiras-entre-2020-e-2022-na-gestao-passada",
-   "k": "court",
-   "id": 1,
-   "dest": 1,
-   "p": "n/1-mpf-denuncia-quatro-pessoas-por-fraudes-em-licitacoes-de-informatica-d.html",
-   "pi": "n/1.jpg"
   }
  ],
  "agenda": [
@@ -716,8 +715,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612111809",
- "voz_t": "a894cf48a7",
+ "voz": "202612111940",
+ "voz_t": "ae5f2c0e2b",
  "urgente": [
   {
    "t": "Tiroteio deixa jovem ferido e faz clientes se esconderem em banheiro de salão em Cabo Frio",
@@ -777,6 +776,72 @@
   }
  ],
  "nacional": [
+  {
+   "t": "Dr. Furlan se torna o primeiro governador diplomado no Brasil após as eleições de outubro",
+   "u": "https://g1.globo.com/ap/amapa/eleicoes/2026/noticia/2026/12/11/dr-furlan-se-torna-o-primeiro-governador-diplomado-no-brasil-apos-as-eleicoes-de-outubro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T19:37:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: Jornal do Almoço Florianópolis de sexta-feira, 11 de dezembro de 2026",
+   "u": "https://g1.globo.com/sc/santa-catarina/edicao/2026/12/11/videos-jornal-do-almoco-florianopolis-de-sexta-feira-11-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T19:36:00-03:00"
+  },
+  {
+   "t": "Fachin diz que vaga aberta no STF faz falta e defende preenchimento o mais breve possível",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/fachin-diz-que-vaga-aberta-no-stf-faz-falta-e-defende-preenchimento-o-mais-breve-possivel.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T19:34:00-03:00"
+  },
+  {
+   "t": "Loja de bebidas, compras no Paraguai e cartões bancários: investigação revela como traficante Abelha lavava dinheiro do CV",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/loja-de-bebidas-compras-no-paraguai-e-cartoes-bancarios-investigacao-revela-como-traficante-abelha-lavava-dinheiro-do-cv.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T19:33:00-03:00"
+  },
+  {
+   "t": "Ministério Público investiga denúncia sobre câmera instalada em banheiro de escola municipal de Rosana",
+   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/11/ministerio-publico-investiga-denuncia-sobre-camera-instalada-em-banheiro-de-escola-municipal-de-rosana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T19:32:00-03:00"
+  },
+  {
+   "t": "EUA pressionam líderes de Cuba a deixar ilha e se exilar na Turquia, diz jornal",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/eua-pressionam-lideres-de-cuba-a-deixar-ilha-e-se-exilar-diz-jornal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T19:31:00-03:00"
+  },
+  {
+   "t": "Carro invade academia enquanto alunos treinavam e causa prejuízo de R$ 100 mil; VÍDEO",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/11/carro-invade-academia-enquanto-alunos-treinavam-e-causa-prejuizo-de-r-100-mil-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T19:31:00-03:00"
+  },
+  {
+   "t": "Empresa realiza mutirão com 50 vagas de empregos na Grande Fortaleza; veja cargos",
+   "u": "https://g1.globo.com/ce/ceara/suachance/noticia/2026/12/11/empresa-realiza-mutirao-com-50-vagas-de-empregos-na-grande-fortaleza-veja-cargos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T19:29:00-03:00"
+  },
+  {
+   "t": "Sob críticas da oposição, Câmara de Sorocaba vota nova Mesa Diretora em sessão extraordinária",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/11/mesa-diretora-sorocaba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T19:28:00-03:00"
+  },
+  {
+   "t": "Água com sapos mortos e alojamento precário de trabalhadores levam à condenação por trabalho escravo no TO",
+   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/11/agua-com-sapos-mortos-e-alojamento-precario-de-trabalhadores-levam-a-condenacao-por-trabalho-escravo-no-to.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T19:26:00-03:00"
+  },
+  {
+   "t": "Preso por matar enfermeira, homem diz que foi expulso de casa pela esposa após contar sobre crime no interior de SP",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/11/preso-por-matar-enfermeira-homem-diz-que-foi-expulso-de-casa-pela-esposa-apos-contar-sobre-crime-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T19:25:00-03:00"
+  },
   {
    "t": "Secretaria de Saúde municipal emite alerta após surto de Covid-19 em Cerqueira César",
    "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/11/secretaria-de-saude-municipal-emite-alerta-apos-surto-de-covid-19-em-cerqueira-cesar.ghtml",
@@ -890,72 +955,6 @@
    "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
    "f": "g1",
    "dt": "2026-12-11T18:59:00-03:00"
-  },
-  {
-   "t": "TCE-MG suspende projetos de terras raras da Viridis e Meteoric",
-   "u": "https://www.cnnbrasil.com.br/infra/tce-mg-suspende-projetos-de-terras-raras-da-viridis-e-meteoric/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T18:56:00-03:00"
-  },
-  {
-   "t": "Rede Bahia realiza Dia D da campanha Natal do Bem em Salvador e cidades do interior",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/11/campanha-natal-do-bem.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T18:56:00-03:00"
-  },
-  {
-   "t": "Policial civil salva bebê de 23 dias que se engasgou com leite materno em Três Rios",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/11/policial-civil-salva-bebe-de-23-dias-que-se-engasgou-com-leite-materno-em-tres-rios.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T18:56:00-03:00"
-  },
-  {
-   "t": "MPF arquiva pedido de 70 entidades para investigar denúncias envolvendo Daniel Vorcaro e tráfico de mulheres",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/mpf-arquiva-pedido-de-70-entidades-para-investigar-denuncias-envolvendo-daniel-vorcaro-e-trafico-de-mulheres.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T18:55:00-03:00"
-  },
-  {
-   "t": "VÍDEO: Touro de meia tonelada invade arquibancadas em leilão no RS, persegue funcionário e deixa feridos",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/11/video-touro-invade-arquibancadas-leilao-bage-rs.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T18:54:00-03:00"
-  },
-  {
-   "t": "Homem é detido após ameaçar manifestantes contrários a Milei com motosserra",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/homem-e-detido-apos-ameacar-manifestantes-contrarios-a-milei-com-motosserra.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T18:52:00-03:00"
-  },
-  {
-   "t": "Assista ao BATV",
-   "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T18:49:00-03:00"
-  },
-  {
-   "t": "Kauan, da dupla com Matheus, perde carro por dívida em ação de R$ 1,6 milhão",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/11/kauan-da-dupla-com-matheus-perde-carro-por-divida-em-acao-de-r-16-milhao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T18:49:00-03:00"
-  },
-  {
-   "t": "Bolsas da Europa fecham em queda com temores sobre juros, IA e petróleo",
-   "u": "https://www.cnnbrasil.com.br/economia/money/mercado/bolsas-da-europa-fecham-em-queda-com-temores-sobre-juros-e-ia-e-tombo-do-petroleo/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T18:48:00-03:00"
-  },
-  {
-   "t": "AO VIVO: Assista ao GR2",
-   "u": "https://g1.globo.com/pe/petrolina-regiao/ao-vivo/ao-vivo-assista-ao-gr2.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T18:47:00-03:00"
-  },
-  {
-   "t": "Caso Jeff Machado: produtor é condenado por assassinato do ator",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/caso-jeff-machado-produtor-e-condenado-assassinato-do-ator.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T18:46:00-03:00"
   }
  ]
 }
