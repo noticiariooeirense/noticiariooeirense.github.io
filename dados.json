@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T12:47:00-03:00",
+ "atualizado": "2026-12-11T12:52:00-03:00",
  "noticias": [
   {
    "c": "Cultura",
@@ -778,6 +778,24 @@
  ],
  "nacional": [
   {
+   "t": "Assista aos telejornais da TV Liberal",
+   "u": "https://g1.globo.com/pa/para/ao-vivo/assista-aos-telejornais-da-tv-liberal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:48:00-03:00"
+  },
+  {
+   "t": "Polícia Federal incinera mais de 200 kg de 'supermaconha' apreendidos na BR-222, em Marabá",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/11/policia-federal-incinera-mais-de-200-kg-de-supermaconha-apreendidos-na-br-222-em-maraba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:47:00-03:00"
+  },
+  {
+   "t": "Bombeiros encontram corpo de homem que desapareceu após caiaque virar em represa em Itumirim, MG",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/11/bombeiros-encontram-corpo-de-homem-que-desapareceu-apos-caiaque-virar-em-represa-em-itumirim-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:47:00-03:00"
+  },
+  {
    "t": "Flávio diz que encontrará Valdemar nesta sexta e não voltará ao Brasil",
    "u": "https://www.cnnbrasil.com.br/politica/flavio-diz-que-encontrara-valdemar-nesta-sexta-e-nao-voltara-ao-brasil/",
    "f": "CNN Brasil",
@@ -938,24 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/politica/fachin-e-gilmar-votam-a-favor-de-proposta-para-barrar-pautas-bomba/",
    "f": "CNN Brasil",
    "dt": "2026-12-11T12:17:00-03:00"
-  },
-  {
-   "t": "Festival do Rock: Capital Inicial e bandas regionais se apresentam em evento gratuito em Cuiabá",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/11/festival-do-rock-capital-inicial-e-bandas-regionais-se-apresentam-em-evento-gratuito-em-cuiaba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T12:17:00-03:00"
-  },
-  {
-   "t": "Nas últimas eleições em que foram permitidas, doações de empresas foram 84% do total",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/11/doacoes-empresas-congresso-eleicoes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T12:16:00-03:00"
-  },
-  {
-   "t": "AO VIVO: Assista ao JAC1 com Murilo Lima",
-   "u": "https://g1.globo.com/ac/acre/ao-vivo/ao-vivo-assista-ao-jac1-com-murilo-lima.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T12:15:00-03:00"
   }
  ]
 }
