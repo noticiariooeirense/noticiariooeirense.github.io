@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T15:46:00-03:00",
+ "atualizado": "2026-12-11T15:57:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -594,13 +594,13 @@
    [
     "2026-12-11",
     25,
-    38,
+    37,
     "Garoa",
     43
    ],
    [
     "2026-12-12",
-    27,
+    26,
     38,
     "Garoa",
     33
@@ -608,7 +608,7 @@
    [
     "2026-12-13",
     26,
-    38,
+    37,
     "Garoa",
     61
    ],
@@ -621,8 +621,8 @@
    ],
    [
     "2026-12-15",
-    28,
-    39,
+    26,
+    38,
     "Garoa",
     39
    ]
@@ -778,10 +778,40 @@
  ],
  "nacional": [
   {
+   "t": "Lula faz segunda blefaroplastia em três anos; entenda por que cirurgia pode ser repetida",
+   "u": "https://g1.globo.com/saude/noticia/2026/12/11/lula-faz-segunda-blefaroplastia-em-tres-anos-entenda-por-que-cirurgia-pode-ser-repetida.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T15:52:00-03:00"
+  },
+  {
+   "t": "Homem é condenado por desmatar 7,7 hectares em terra indígena no Paraná que abriga a maior reserva de araucárias do país",
+   "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/11/homem-e-condenado-por-desmatar-em-terra-indigena.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T15:48:00-03:00"
+  },
+  {
+   "t": "MT registra o menor índice de abandono escolar em 113 municípios, aponta UNICEF",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/11/mt-registra-o-menor-indice-de-abandono-escolar-em-113-municipios-aponta-unicef.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T15:48:00-03:00"
+  },
+  {
    "t": "Ana Castela ganha coelho e até uniforme da época da escola em show em MS: 'não sei mais o que esperar'",
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/11/ana-castela-ganha-coelho-e-ate-uniforme-da-epoca-da-escola-em-show-em-ms-nao-sei-mais-o-que-esperar.ghtml",
    "f": "g1",
    "dt": "2026-12-11T15:41:00-03:00"
+  },
+  {
+   "t": "Vídeos do g1 e TV Subaé - sexta-feira, 11 de dezembro de 2026",
+   "u": "https://g1.globo.com/ba/feira-de-santana-regiao/edicao/2026/12/11/videos-do-g1-e-tv-subae-sexta-feira-11-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T15:40:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: Jornal do Amazonas 1ª edição - 11 de dezembro de 2026",
+   "u": "https://g1.globo.com/am/amazonas/playlist/videos-jornal-do-amazonas-1-edicao-11-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T15:40:00-03:00"
   },
   {
    "t": "Arthur Elias analisa grupo do Brasil na Copa: “Obrigação classificar”",
@@ -880,6 +910,12 @@
    "dt": "2026-12-11T15:22:00-03:00"
   },
   {
+   "t": "Operação Rodovida da PRF começa nesta sexta e vai até 14 de fevereiro",
+   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-rodovida-da-prf-comeca-nesta-sexta-e-vai-ate-14-de-fevereiro",
+   "f": "Agência Brasil",
+   "dt": "2026-12-11T15:20:00-03:00"
+  },
+  {
    "t": "Anvisa interdita um dos maiores laboratórios de implantes hormonais do país por irregularidades",
    "u": "https://g1.globo.com/saude/noticia/2026/12/11/anvisa-interdita-um-dos-maiores-laboratorios-de-implantes-hormonais-do-pais-por-irregularidades.ghtml",
    "f": "g1",
@@ -920,42 +956,6 @@
    "u": "https://www.cnnbrasil.com.br/agro/gas-bridge-preve-fabrica-de-fertilizantes-de-r-12-bilhoes-no-rs/",
    "f": "CNN Brasil",
    "dt": "2026-12-11T15:15:00-03:00"
-  },
-  {
-   "t": "VÍDEO: Bandido finge ser cliente, distrai funcionárias e furta mais de R$ 100 mil em joias em São José dos Campos, SP",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/11/video-bandido-finge-ser-cliente-distrai-funcionarias-e-furta-mais-de-r-100-mil-em-joias-em-sao-jose-dos-campos-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T15:15:00-03:00"
-  },
-  {
-   "t": "Filho de paciente que morreu em hospital é detido após confusão em Caxias; familiares denunciam agressões",
-   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/11/filho-de-paciente-que-morreu-em-hospital-e-detido-apos-confusao-em-caxias-familiares-denunciam-agressoes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T15:15:00-03:00"
-  },
-  {
-   "t": "Ação do BAC apreende drogas e prende dois suspeitos em Resende",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/11/acao-do-bac-apreende-drogas-e-prende-dois-suspeitos-em-resende.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T15:15:00-03:00"
-  },
-  {
-   "t": "Natal no ibis Jacareí: conforto para aproveitar os encontros de fim de ano",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/ibis-jacarei/noticia/2026/12/11/natal-no-ibis-jacarei-conforto-para-aproveitar-os-encontros-de-fim-de-ano.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T15:14:00-03:00"
-  },
-  {
-   "t": "Balas de goma, vapes e bebidas de maconha: o que muda com nova lei nos EUA que limita o THC em produtos",
-   "u": "https://g1.globo.com/saude/noticia/2026/12/11/balas-de-goma-vapes-e-bebidas-de-maconha-o-que-muda-com-nova-lei-nos-eua-que-limita-o-thc-em-produtos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T15:13:00-03:00"
-  },
-  {
-   "t": "Americanos têm visão negativa da IA e do CEO da Nvidia, mostra pesquisa",
-   "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/americanos-tem-visao-negativa-da-ia-e-do-ceo-da-nvidia-mostra-pesquisa/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T15:11:00-03:00"
   }
  ]
 }
