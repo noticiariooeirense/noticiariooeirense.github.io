@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T16:58:00-03:00",
+ "atualizado": "2026-12-11T17:08:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,66 @@
  ],
  "nacional": [
   {
+   "t": "Serviço de Viagens do Inter oferece cashback para economizar",
+   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/servico-de-viagens-do-inter-oferece-cashback-para-economizar/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T17:00:00-03:00"
+  },
+  {
+   "t": "Netflix adquire direitos de Copa do Mundo 2030 e 2034 nos EUA",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-mundo/netflix-adquire-direitos-de-copa-do-mundo-2030-e-2034-nos-eua/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T17:00:00-03:00"
+  },
+  {
+   "t": "Pescador de SC desaparecido no RS trocou de barco por salário melhor e estava há 7 meses sem embarcar, diz filha",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/11/pescador-sc-desaparecido-rs-trocou-barco-salario-melhor-ha-7-meses-sem-embarcar-diz-filha.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T16:59:00-03:00"
+  },
+  {
+   "t": "Perto do Santos, Fluminense anuncia saída de Ganso: “Obrigado, maestro”",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/fluminense/perto-do-santos-fluminense-anuncia-saida-de-ganso-obrigado-maestro/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T16:59:00-03:00"
+  },
+  {
+   "t": "Aumento da passagem de ônibus em Juiz de Fora começa na terça-feira, anuncia Prefeitura",
+   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/11/aumento-da-passagem-de-onibus-em-juiz-de-fora-comeca-na-terca-feira-anuncia-prefeitura.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T16:57:00-03:00"
+  },
+  {
+   "t": "Papai Noel ganha nova casa com identidade cultural de Franca",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/especial-publicitario/especial-publicitario-acif/noticia/2026/12/11/papai-noel-ganha-nova-casa-com-identidade-cultural-de-franca.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T16:57:00-03:00"
+  },
+  {
+   "t": "Cármen nega pedido de Moro para ouvir Gilmar em audiência no STF",
+   "u": "https://www.cnnbrasil.com.br/politica/carmen-nega-pedido-de-moro-para-ouvir-gilmar-em-audiencia-no-stf/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T16:57:00-03:00"
+  },
+  {
+   "t": "Tanajura gigante? Escultura de metal feita no Agreste de Pernambuco viraliza nas redes sociais",
+   "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/11/tanajura-gigante-escultura-de-metal-feita-no-agreste-de-pernambuco-viraliza-nas-redes-sociais.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T16:55:00-03:00"
+  },
+  {
+   "t": "Operação prende dois homens suspeitos de tráfico de drogas na BA; dupla monitorava ruas para escapar de ações policiais",
+   "u": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/11/operacao-prende-dois-homens-na-ba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T16:55:00-03:00"
+  },
+  {
+   "t": "Aneel aprova tarifa de energia elétrica com preços diferentes por horário",
+   "u": "https://www.cnnbrasil.com.br/infra/aneel-aprova-tarifa-de-energia-com-precos-diferentes-por-horario/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T16:55:00-03:00"
+  },
+  {
    "t": "Programa gratuito de Ensino Médio com formação profissional abre 110 vagas no Piauí; confira",
    "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/gratuito-formacao-profissional.ghtml",
    "f": "g1",
@@ -820,6 +880,12 @@
    "dt": "2026-12-11T16:51:00-03:00"
   },
   {
+   "t": "Mendonça vê “intimidação” após Dino levar a Fachin apuração sobre Iter",
+   "u": "https://www.cnnbrasil.com.br/politica/mendonca-ve-intimidacao-apos-dino-levar-a-fachin-apuracao-sobre-iter/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T16:50:00-03:00"
+  },
+  {
    "t": "Campo impulsiona mercado imobiliário e 'cidade do agro' em MT terá prédio com cobertura de R$ 18 milhões",
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/11/campo-impulsiona-mercado-imobiliario-e-cidade-do-agro-em-mt-tera-predio-com-cobertura-de-r-18-milhoes.ghtml",
    "f": "g1",
@@ -838,10 +904,34 @@
    "dt": "2026-12-11T16:46:00-03:00"
   },
   {
+   "t": "“Absolutamente insano”, diz Zelensky sobre ataque a ônibus na Ucrânia",
+   "u": "https://www.cnnbrasil.com.br/internacional/absolutamente-insano-diz-zelensky-sobre-ataque-a-onibus-na-ucrania/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T16:45:00-03:00"
+  },
+  {
+   "t": "Justiça concede liminar e determina rescisão do contrato de Yuri Alberto",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/justica-concede-liminar-e-determina-rescisao-do-contrato-de-yuri-alberto/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T16:45:00-03:00"
+  },
+  {
+   "t": "Aliado de Nunes, João Jorge deve presidir Câmara de SP com apoio do PT",
+   "u": "https://www.cnnbrasil.com.br/politica/aliado-de-nunes-joao-jorge-deve-presidir-camara-de-sp-com-apoio-do-pt/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T16:45:00-03:00"
+  },
+  {
    "t": "MP-SP investiga lavagem de dinheiro ligada ao PCC e transações de mais de R$ 100 milhões no Alto Tietê",
    "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/11/mp-sp-investiga-lavagem-de-dinheiro-ligada-ao-pcc-e-transacoes-de-mais-de-r-100-milhoes-no-alto-tiete.ghtml",
    "f": "g1",
    "dt": "2026-12-11T16:44:00-03:00"
+  },
+  {
+   "t": "A Voyager 1 voltou a enviar dados para o planeta Terra, mas seus problemas ainda não terminaram",
+   "u": "https://www.cnnbrasil.com.br/ciencia/a-voyager-1-voltou-a-enviar-dados-para-o-planeta-terra-mas-seus-problemas-ainda-nao-terminaram/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T16:42:00-03:00"
   },
   {
    "t": "Polícia encontra carro que pode ter sido plano de fuga no ataque ao vice-prefeito de Italva",
@@ -862,100 +952,10 @@
    "dt": "2026-12-11T16:37:00-03:00"
   },
   {
-   "t": "Montes Claros realiza último Dia D de combate ao Aedes aegypti do ano neste sábado (12)",
-   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/11/montes-claros-realiza-ultimo-dia-d-de-combate-ao-aedes-aegypti-do-ano-neste-sabado-12.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T16:33:00-03:00"
-  },
-  {
-   "t": "Árvore gigante, iluminação, coral e caravana da Coca-Cola: veja programação de natal gratuita em Cuiabá nesta sexta (11)",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/11/arvore-gigante-iluminacao-coral-e-caravana-da-coca-cola-veja-programacao-de-natal-gratuita-em-cuiaba-nesta-sexta-11.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T16:30:00-03:00"
-  },
-  {
-   "t": "PM é condenado a 21 anos de prisão por matar adolescente com tiro na nuca em São Raimundo Nonato",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/pm-morte-adolescente.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T16:30:00-03:00"
-  },
-  {
-   "t": "Como eliminar maus odores? Por dentro da tecnologia dos produtos de limpeza",
-   "u": "https://www.cnnbrasil.com.br/comportamento/casa-e-decoracao/como-eliminar-maus-odores-por-dentro-da-tecnologia-dos-produtos-de-limpeza/",
+   "t": "FNP cobra reforma federativa após aprovação da PEC do Ajuste Fiscal",
+   "u": "https://www.cnnbrasil.com.br/politica/fnp-cobra-reforma-federativa-apos-aprovacao-da-pec-do-ajuste-fiscal/",
    "f": "CNN Brasil",
-   "dt": "2026-12-11T16:30:00-03:00"
-  },
-  {
-   "t": "'Restaurantes cobram 10%', diz autor de taxa para turistas no Rio ao defender cobrança",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/autor-de-taxa-para-turistas-no-rio-defende-cobranca.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T16:24:00-03:00"
-  },
-  {
-   "t": "Mulher é resgatada de cárcere privado na Zona Oeste de Sorocaba; ex foi preso",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/11/mulher-e-resgatada-de-carcere-privado-na-zona-oeste-de-sorocaba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T16:23:00-03:00"
-  },
-  {
-   "t": "Colega de trabalho é condenado a 23 anos de prisão por assassinar jovem e tentar matar irmão dele em MT",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/11/colega-de-trabalho-e-condenado-a-23-anos-de-prisao-por-assassinar-jovem-e-tentar-matar-irmao-dele-em-mt.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T16:22:00-03:00"
-  },
-  {
-   "t": "‘Mais uma tentativa de intimidação’: André Mendonça reage a pedido da PGR para investigar Instituto Iter",
-   "u": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/11/mendonca-nota-instituto-iter.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T16:22:00-03:00"
-  },
-  {
-   "t": "Homem morre após ser atingido por um raio da Praia Grande, em São Paulo",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/homem-morre-apos-ser-atingido-por-um-raio-da-praia-grande-em-sao-paulo/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T16:20:00-03:00"
-  },
-  {
-   "t": "Governo do Rio devolverá prédio do antigo Dops para a União",
-   "u": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/governo-do-rio-devolvera-predio-do-antigo-dops-para-uniao",
-   "f": "Agência Brasil",
-   "dt": "2026-12-11T16:18:00-03:00"
-  },
-  {
-   "t": "Ataques russos contra dois ônibus matam 25 na Ucrânia, diz governo local",
-   "u": "https://www.cnnbrasil.com.br/internacional/ataques-russos-contra-dois-onibus-matam-pessoas-na-ucrania-diz-governo-local/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T16:17:00-03:00"
-  },
-  {
-   "t": "Auxerre x Toulouse: assista ao vivo e com imagens ao jogo da Ligue 1",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/auxerre-x-toulouse-assista-ao-vivo-e-com-imagens-ao-jogo-da-ligue-1/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T16:17:00-03:00"
-  },
-  {
-   "t": "PRF apreende arma, munições e drogas durante abordagem em Petrópolis",
-   "u": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/11/prf-apreende-arma-municoes-e-drogas-durante-abordagem-em-petropolis.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T16:17:00-03:00"
-  },
-  {
-   "t": "Taxa de turismo em Barreirinhas: veja valores, quem tem direito à isenção e como pagar",
-   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/11/taxa-de-turismo-em-barreirinhas-veja-valores-quem-tem-direito-a-isencao-e-como-pagar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T16:17:00-03:00"
-  },
-  {
-   "t": "Fritadeira causa princípio incêndio em salão de festas infantil em Uberlândia",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/11/fritadeira-causa-principio-incendio-em-salao-de-festas-infantil-em-uberlandia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T16:17:00-03:00"
-  },
-  {
-   "t": "Cadela vítima de maus-tratos é resgatada em Boa Vista",
-   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/11/cadela-vitima-de-maus-tratos-e-resgatada-em-boa-vista.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T16:16:00-03:00"
+   "dt": "2026-12-11T16:36:00-03:00"
   }
  ]
 }
