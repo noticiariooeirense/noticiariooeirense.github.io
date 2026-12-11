@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T12:22:00-03:00",
+ "atualizado": "2026-12-11T12:27:00-03:00",
  "noticias": [
   {
    "c": "Cultura",
@@ -778,6 +778,12 @@
  ],
  "nacional": [
   {
+   "t": "Polícia investiga mortes de mãe encontrada carbonizada e bebê colocado em saco de lixo em Ourinhos",
+   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/11/policia-investiga-mortes-de-mae-encontrada-carbonizada-e-bebe-colocado-em-saco-de-lixo-em-ourinhos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T12:21:00-03:00"
+  },
+  {
    "t": "Festival do Rock: Capital Inicial e bandas regionais se apresentam em evento gratuito em Cuiabá",
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/11/festival-do-rock-capital-inicial-e-bandas-regionais-se-apresentam-em-evento-gratuito-em-cuiaba.ghtml",
    "f": "g1",
@@ -950,12 +956,6 @@
    "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/11/incendio-em-area-de-mata-mobiliza-bombeiros-por-mais-de-5-horas-em-laranjal-do-jari.ghtml",
    "f": "g1",
    "dt": "2026-12-11T11:57:00-03:00"
-  },
-  {
-   "t": "Paraná registra ventos de até 180 km/h em 20° tornado de 2026",
-   "u": "https://www.cnnbrasil.com.br/nacional/sul/pr/parana-registra-ventos-de-ate-180-km-h-em-20-tornado-de-2026/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T11:56:00-03:00"
   }
  ]
 }
