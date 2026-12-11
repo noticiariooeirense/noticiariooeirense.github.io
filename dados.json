@@ -719,6 +719,13 @@
  "voz_t": "ae5f2c0e2b",
  "urgente": [
   {
+   "t": "Deslizamento de terra derruba casa na Grande SP; bombeiros fazem buscas por duas pessoas da mesma família",
+   "s": "Uma casa desabou na tarde desta sexta-feira (11), na Rua Paulo VI, em Francisco Morato, na Grande São Paulo, após um barranco ceder.",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/deslizamento-de-terra-derruba-casa-na-grande-sp-bombeiros-fazem-buscas-por-duas-pessoas-da-mesma-familia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T20:29:00-03:00"
+  },
+  {
    "t": "Deslizamento de terra atinge três carros e interdita duas casas em Serra Negra",
    "s": "Deslizamento de terra atinge três carros e interdita duas casas em Serra Negra Um deslizamento de terra atingiu três carros e provocou a interdição de duas...",
    "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/11/deslizamento-de-terra-atinge-tres-carros-e-interdita-duas-casas-em-serra-negra.ghtml",
@@ -766,21 +773,26 @@
    "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/11/el-nino-sergipe.ghtml",
    "f": "g1",
    "dt": "2026-12-11T12:35:00-03:00"
-  },
-  {
-   "t": "Incêndio destrói casa após explosão em tomada de TV no interior do Acre; VÍDEO",
-   "s": "Incêndio destrói casa após explosão em tomada no interior do AC Um incêndio de grandes proporções destruiu uma residência no bairro Alberto Castro, em...",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/11/incendio-destroi-casa-apos-explosao-em-tomada-de-tv-no-interior-do-acre-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T11:08:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Deslizamento de terra derruba casa na Grande SP; bombeiros fazem buscas por duas pessoas da mesma família",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/deslizamento-de-terra-derruba-casa-na-grande-sp-bombeiros-fazem-buscas-por-duas-pessoas-da-mesma-familia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T20:29:00-03:00"
+  },
   {
    "t": "Cleitinho anuncia Daiana Castilho para Cultura e Daniel Nepomuceno para Turismo de Minas",
    "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/11/cleitinho-anuncia-daiana-castilho-para-cultura-e-daniel-nepomuceno-para-turismo-de-minas.ghtml",
    "f": "g1",
    "dt": "2026-12-11T20:26:00-03:00"
+  },
+  {
+   "t": "PEC busca reequilibrar recursos entre partidos, diz especialista à CNN",
+   "u": "https://www.cnnbrasil.com.br/politica/pec-busca-reequilibrar-recursos-entre-partidos-diz-especialista-a-cnn/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T20:25:00-03:00"
   },
   {
    "t": "Turista japonês de 76 anos sofre traumatismo craniano após queda em cruzeiro e é resgatado em Cabo Frio",
@@ -793,6 +805,18 @@
    "u": "https://g1.globo.com/pe/pernambuco/videos-ne2/playlist/videos-ne2-de-sexta-feira-11-de-dezembro-de-2025.ghtml",
    "f": "g1",
    "dt": "2026-12-11T20:23:00-03:00"
+  },
+  {
+   "t": "EUA pressionam Cuba, sugerem exílio a líderes e risco de invasão aumenta",
+   "u": "https://www.cnnbrasil.com.br/internacional/eua-pressionam-cuba-sugerem-exilio-a-lideres-e-risco-de-invasao-aumenta/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T20:21:00-03:00"
+  },
+  {
+   "t": "Filosofia de Warren Buffett de não apostar contra os EUA ficou no passado?",
+   "u": "https://www.cnnbrasil.com.br/economia/investimentos/filosofia-de-warren-buffett-de-nao-apostar-contra-os-eua-ficou-no-passado/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T20:20:00-03:00"
   },
   {
    "t": "Rio Apa sobe mais de 6 metros e coloca aldeia em risco de isolamento em Bela Vista; veja vídeo",
@@ -811,6 +835,12 @@
    "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/11/adolescente-morre-quadriciclo-conduzido-pai-sair-pista-sc.ghtml",
    "f": "g1",
    "dt": "2026-12-11T20:17:00-03:00"
+  },
+  {
+   "t": "Raízen detalha novas dívidas e avança em migração para o Nível 2 da B3",
+   "u": "https://www.cnnbrasil.com.br/agro/raizen-detalha-novas-dividas-e-avanca-em-migracao-para-o-nivel-2-da-b3/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T20:15:00-03:00"
   },
   {
    "t": "Prefeito inclui nomes de deputados que só assumem em 2027 em placa de inauguração de escola no interior de Roraima",
@@ -925,36 +955,6 @@
    "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-boa-noite-espirito-santo.ghtml",
    "f": "g1",
    "dt": "2026-12-11T19:49:00-03:00"
-  },
-  {
-   "t": "Passageira morre após cair de moto durante corrida por aplicativo na LMG-503, em Uberlândia",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/11/passageira-morre-apos-cair-de-moto-durante-corrida-por-aplicativo-na-lmg-503-em-uberlandia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T19:48:00-03:00"
-  },
-  {
-   "t": "Falta de chuva atrasa plantio de soja e prazo para autorização é prorrogado em RO",
-   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/11/falta-de-chuva-atrasa-plantio-de-soja-e-prazo-para-autorizacao-e-prorrogado-em-ro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T19:48:00-03:00"
-  },
-  {
-   "t": "Idosa de 73 anos morre após complicações cardiorrespiratórias em Santarém; declaração cita exposição à fumaça",
-   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/11/idosa-de-73-anos-morre-apos-complicacoes-cardiorrespiratorias-em-santarem-declaracao-cita-exposicao-a-fumaca.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T19:47:00-03:00"
-  },
-  {
-   "t": "Concurso da Prefeitura de Sousa, no Sertão, oferece 45 vagas para professores com salário de R$ 5,3 mil",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/11/concurso-da-prefeitura-de-sousa-no-sertao-oferece-45-vagas-para-professores-com-salario-de-r-53-mil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T19:47:00-03:00"
-  },
-  {
-   "t": "Vídeo mostra força de tempestade que atingiu litoral de SP; VEJA",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/11/video-mostra-forca-de-tempestade-que-atingiu-litoral-de-sp-veja.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T19:46:00-03:00"
   }
  ]
 }
