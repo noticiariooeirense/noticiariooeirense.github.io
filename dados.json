@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T18:14:00-03:00",
+ "atualizado": "2026-12-11T18:19:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -778,6 +778,48 @@
  ],
  "nacional": [
   {
+   "t": "Dono de avião que caiu em cidade no Piauí é identificado pela polícia",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/aviao-caiu-em-cidade-no-piaui.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:16:00-03:00"
+  },
+  {
+   "t": "Polícia descobre nova plantação de maconha de 3 hectares na Região Oeste do RN",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/11/policia-descobre-nova-plantacao-maconha-oeste-rn.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:16:00-03:00"
+  },
+  {
+   "t": "Dois bares são autuados em João Pessoa por irregularidades na segurança alimentar",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/11/dois-bares-sao-autuados-em-joao-pessoa-por-irregularidades-na-seguranca-alimentar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:15:00-03:00"
+  },
+  {
+   "t": "Homem suspeito de furtar comércios é preso em flagrante em Sapucaia",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/11/homem-suspeito-de-furtar-comercios-e-preso-em-flagrante-em-sapucaia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:14:00-03:00"
+  },
+  {
+   "t": "São Paulo entra em estado de atenção para alagamentos em todas as regiões após chuva forte",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/sao-paulo-entra-em-estado-de-atencao-para-alagamentos-em-todas-as-regioes-apos-chuva-forte.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:14:00-03:00"
+  },
+  {
+   "t": "Homem invade casa, tenta estuprar adolescente e agarrar bebê de 1 ano em Sidrolândia",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/11/homem-invade-casa-tenta-estuprar-adolescente-e-agarrar-bebe-de-1-ano-em-sidrolandia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:13:00-03:00"
+  },
+  {
+   "t": "PM lança operação com 1,5 mil policiais por dia para combater conflitos entre grupos criminosos em BH",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/11/pm-lanca-operacao-com-15-mil-policiais-por-dia-para-combater-conflitos-entre-grupos-criminosos-em-bh.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T18:11:00-03:00"
+  },
+  {
    "t": "Taubaté registra pontos de alagamento após temporal; Defesa Civil emite alerta de chuva severa na cidade",
    "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/11/taubate-registra-pontos-de-alagamento-apos-temporal-defesa-civil-emite-alerta-de-chuva-severa-na-cidade.ghtml",
    "f": "g1",
@@ -914,48 +956,6 @@
    "u": "https://g1.globo.com/politica/noticia/2026/12/11/congresso-conclui-votacao-do-pacote-fiscal-veja-como-ficaram-a-pec-do-corte-de-gastos-e-o-projeto-que-aumenta-impostos.ghtml",
    "f": "g1",
    "dt": "2026-12-11T17:45:00-03:00"
-  },
-  {
-   "t": "Biotecnologia agrícola entra no radar de investidores franceses no Brasil",
-   "u": "https://www.cnnbrasil.com.br/agro/biotecnologia-agricola-entra-no-radar-de-investidores-franceses-no-brasil/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T17:44:00-03:00"
-  },
-  {
-   "t": "Corpo é encontrado em Carmo da Mata um dia após vítima sofrer ataque a tiros",
-   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/11/corpo-e-encontrado-em-carmo-da-mata-um-dia-apos-vitima-sofrer-ataque-a-tiros.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T17:43:00-03:00"
-  },
-  {
-   "t": "Kassab vai ao Palácio da Alvorada em meio a negociações sobre ministérios do governo Lula",
-   "u": "https://g1.globo.com/politica/blog/natuza-nery/post/2026/12/11/kassab-negociacoes-sobre-ministerios-do-governo-lula.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T17:42:00-03:00"
-  },
-  {
-   "t": "Fábio Baccheretti aceita convite de Cleitinho para permanecer no comando da Secretaria de Saúde de MG",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/11/fabio-baccheretti-aceita-convite-de-cleitinho-para-permanecer-no-comando-da-secretaria-de-saude-de-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T17:41:00-03:00"
-  },
-  {
-   "t": "Mendonça: Enfrentar os poderosos implica arriscar a própria vida",
-   "u": "https://www.cnnbrasil.com.br/politica/mendonca-enfrentar-os-poderosos-implica-arriscar-a-propria-vida/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T17:40:00-03:00"
-  },
-  {
-   "t": "Casal é morto em confronto com o Choque durante tentativa de fuga em cidade turística de MS",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/11/casal-e-morto-em-confronto-com-o-choque-durante-tentativa-de-fuga-em-cidade-turistica-de-ms.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T17:40:00-03:00"
-  },
-  {
-   "t": "Chuva derruba árvores e destelha casas em bairros de Belo Horizonte",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/11/chuva-derruba-arvores-e-destelha-casas-em-bairros-de-belo-horizonte.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T17:39:00-03:00"
   }
  ]
 }
