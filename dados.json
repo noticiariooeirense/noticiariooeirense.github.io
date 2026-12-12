@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T11:46:00-03:00",
+ "atualizado": "2026-12-12T11:56:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -595,35 +595,35 @@
     26,
     37,
     "Garoa",
-    34
+    41
    ],
    [
     "2026-12-13",
     25,
     37,
     "Sol e pancadas de chuva",
-    50
+    44
    ],
    [
     "2026-12-14",
     25,
     37,
     "Garoa",
-    24
+    41
    ],
    [
     "2026-12-15",
     26,
     38,
     "Garoa",
-    19
+    29
    ],
    [
     "2026-12-16",
     26,
     39,
     "Sol com poucas nuvens",
-    21
+    18
    ]
   ]
  },
@@ -777,6 +777,42 @@
  ],
  "nacional": [
   {
+   "t": "Homem é preso em flagrante suspeito de estuprar adolescente em Castanhal, no Pará",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/12/homem-e-preso-em-flagrante-suspeito-de-estuprar-adolescente-em-castanhal-no-para.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:48:00-03:00"
+  },
+  {
+   "t": "'A gente está no habitat deles', diz dona de chácara onde sucuri de 3 metros foi capturada após matar ganso",
+   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/12/a-gente-esta-no-habitat-deles-diz-dona-de-chacara-onde-sucuri-de-3-metros-foi-capturada-apos-matar-ganso.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:48:00-03:00"
+  },
+  {
+   "t": "Homem é preso após agredir ex-companheira e destruir carro em Volta Redonda",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/12/homem-e-preso-apos-agredir-ex-companheira-e-destruir-carro-em-volta-redonda.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:47:00-03:00"
+  },
+  {
+   "t": "Morre em Aracaju ex-editor de imagens da TV Sergipe Herivaldo de Matos",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/12/morre-herivaldo-de-matos-aracaju.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:43:00-03:00"
+  },
+  {
+   "t": "Chuva alaga imóveis em Campinas e interdita trechos de avenida em Americana",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/12/chuva-alaga-imoveis-em-campinas-e-interdita-trechos-de-avenida-em-americana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:43:00-03:00"
+  },
+  {
+   "t": "Guarda municipal morre após sofrer infarto enquanto trabalhava em Boa Vista",
+   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/12/guarda-civil-municipal-morre-apos-sofrer-infarto-em-boa-vista.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:42:00-03:00"
+  },
+  {
    "t": "Ativista desaparecido na Chapada dos Veadeiros: amiga diz que João Planta foi atropelado de propósito um ano e meio antes do desaparecimento; vídeo",
    "u": "https://g1.globo.com/go/goias/noticia/2026/12/12/ativista-desaparecido-na-chapada-dos-veadeiros-amiga-diz-que-joao-planta-foi-atropelado-de-proposito-um-ano-e-meio-antes-do-desaparecimento-video.ghtml",
    "f": "g1",
@@ -919,42 +955,6 @@
    "u": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/12/acidente-deixa-quatro-pessoas-feridas-na-br-324-na-bahia.ghtml",
    "f": "g1",
    "dt": "2026-12-12T11:24:00-03:00"
-  },
-  {
-   "t": "Policial penal é baleado durante assalto na Rodovia Castello Branco, na Grande SP",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/12/policial-penal-e-baleado-durante-assalto-na-rodovia-castello-branco-na-grande-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T11:24:00-03:00"
-  },
-  {
-   "t": "AO VIVO: Assista ao JAC1 com Quésia Melo",
-   "u": "https://g1.globo.com/ac/acre/ao-vivo/ao-vivo-assista-ao-jac1-com-quesia-melo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T11:23:00-03:00"
-  },
-  {
-   "t": "Agnaldo Silva escreve carta aberta à Liniker após polêmica: “exagero”",
-   "u": "https://www.cnnbrasil.com.br/pop/celebridades/agnaldo-siva-escreve-carta-aberta-a-liniker-apos-polemica-grande-artista/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T11:23:00-03:00"
-  },
-  {
-   "t": "Videomaker que trabalhou na TV Gazeta morre após acidente em Cachoeiro; relógio inteligente acionou a PM",
-   "u": "https://g1.globo.com/es/espirito-santo/sul-es/noticia/2026/12/12/videomaker-que-trabalhou-na-tv-gazeta-morre-apos-acidente-em-cachoeiro-relogio-inteligente-acionou-a-pm.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T11:21:00-03:00"
-  },
-  {
-   "t": "Homem é esfaqueado e fica em estado grave em Volta Redonda",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/12/homem-e-esfaqueado-e-fica-em-estado-grave-em-volta-redonda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T11:20:00-03:00"
-  },
-  {
-   "t": "Empresário é preso suspeito de mandar matar ex-esposa e admite contratação de dupla em Rorainópolis",
-   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/12/empresario-e-preso-suspeito-de-mandar-matar-ex-esposa-e-admite-contratacao-de-dupla-em-rorainopolis.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T11:18:00-03:00"
   }
  ]
 }
