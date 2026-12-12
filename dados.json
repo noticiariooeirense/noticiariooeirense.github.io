@@ -1,6 +1,20 @@
 {
- "atualizado": "2026-12-12T09:54:00-03:00",
+ "atualizado": "2026-12-12T10:04:00-03:00",
  "noticias": [
+  {
+   "c": "Cidade",
+   "lo": 1,
+   "d": "2026-12-12",
+   "h": "09h59",
+   "t": "Fundação entrega 400 cestas de alimentos em Oeiras",
+   "s": "A Fundação Francisco Pinheiro de Araújo, em parceria com a Secretaria Municipal de Assistência Social de Oeiras, realizou, nesta sexta-feira (11), no Ginásio",
+   "f": "Portal Integração",
+   "u": "https://portalintegracao.com.br/fundacao-entrega-400-cestas-de-alimentos-em-oeiras/",
+   "k": "build",
+   "id": 101,
+   "p": "n/101-fundacao-entrega-400-cestas-de-alimentos-em-oeiras.html",
+   "pi": "n/101.jpg"
+  },
   {
    "c": "Polícia",
    "lo": 1,
@@ -550,20 +564,6 @@
    "id": 3,
    "p": "n/3-oeirense-israel-junior-conquista-dois-ouros-e-um-bronze-nos-jogos-esco.html",
    "pi": "n/3.jpg"
-  },
-  {
-   "c": "Polícia",
-   "lo": 0,
-   "d": "2026-12-07",
-   "h": "10h45",
-   "t": "Suspeito de fraudar concurso da PM do Piauí é preso na rodoviária de Teresina",
-   "s": "Segundo a polícia, ele teria feito a prova no lugar de outro candidato; a prisão faz parte da Operação Hexágono e a investigação continua.",
-   "f": "Portal Integração",
-   "u": "https://portalintegracao.com.br/homem-e-preso-apos-suposta-fraude-no-concurso-da-pm-do-pi/",
-   "k": "police",
-   "id": 29,
-   "p": "n/29-suspeito-de-fraudar-concurso-da-pm-do-piaui-e-preso-na-rodoviaria-de-t.html",
-   "pi": "n/29.jpg"
   }
  ],
  "agenda": [
@@ -601,13 +601,13 @@
     "2026-12-13",
     25,
     37,
-    "Garoa",
+    "Sol e pancadas de chuva",
     50
    ],
    [
     "2026-12-14",
     25,
-    38,
+    37,
     "Garoa",
     24
    ],
@@ -620,7 +620,7 @@
    ],
    [
     "2026-12-16",
-    27,
+    26,
     39,
     "Sol com poucas nuvens",
     21
@@ -715,8 +715,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612120924",
- "voz_t": "9dc232ca99",
+ "voz": "202612121004",
+ "voz_t": "148c8ecd70",
  "urgente": [
   {
    "t": "Correnteza arranca deck de observação do Rio Piracicaba durante enchente",
@@ -776,6 +776,48 @@
   }
  ],
  "nacional": [
+  {
+   "t": "Pinda inaugura nova Estação dos Bombeiros com estrutura moderna",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/prefeitura-de-pindamonhangaba/mais-noticias-pinda/noticia/2026/12/12/pinda-inaugura-nova-estacao-dos-bombeiros-com-estrutura-moderna.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T10:00:00-03:00"
+  },
+  {
+   "t": "Ex-prefeita e ex-secretário do AC são alvos de ação por suspeita de mineração ilegal em terreno da União",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/12/ex-prefeita-e-ex-secretario-do-ac-sao-alvos-de-acao-por-suspeita-de-mineracao-ilegal-em-terreno-da-uniao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T10:00:00-03:00"
+  },
+  {
+   "t": "Homem é preso por extorquir aposentado em mais de R$ 94 mil em Angra dos Reis",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/12/homem-e-preso-por-extorquir-aposentado-em-mais-de-r-94-mil-em-angra-dos-reis.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T09:57:00-03:00"
+  },
+  {
+   "t": "Lula participa de live neste sábado (12)",
+   "u": "https://g1.globo.com/politica/ao-vivo/lula-live-dezembro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T09:57:00-03:00"
+  },
+  {
+   "t": "Homem é agredido com coronhadas e baleado após ser acusado de roubo em Várzea Paulista",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/12/homem-e-agredido-com-coronhadas-e-baleado-apos-ser-acusado-de-roubo-em-varzea-paulista.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T09:56:00-03:00"
+  },
+  {
+   "t": "Muro que dividia condomínios desaba no Paraná, área é isolada por risco de desmoronamento e família fica desalojada",
+   "u": "https://g1.globo.com/pr/parana/noticia/2026/12/12/muro-desaba-parana-risco-desmoronamento-familia-desalojada.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T09:50:00-03:00"
+  },
+  {
+   "t": "Eventos provocam mudanças no trânsito de Salvador neste fim de semana; veja ruas interditadas e horários",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/eventos-provocam-mudancas-no-transito-de-salvador-neste-fim-de-semana-veja-ruas-interditadas-e-horarios.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T09:50:00-03:00"
+  },
   {
    "t": "Correnteza arranca deck de observação do Rio Piracicaba durante enchente",
    "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/12/correnteza-arranca-deck-de-observacao-do-rio-piracicaba-durante-enchente.ghtml",
@@ -913,48 +955,6 @@
    "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/12/pf-prende-homem-por-invasao-de-terra-publica-e-posse-ilegal-de-arma-em-alter-do-chao-em-santarem.ghtml",
    "f": "g1",
    "dt": "2026-12-12T09:23:00-03:00"
-  },
-  {
-   "t": "Homem é atingido por raio ao se abrigar da chuva debaixo de árvore em BH; VÍDEO",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/12/homem-e-atingido-por-raio-ao-se-abrigar-da-chuva-debaixo-de-arvore-em-bh-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T09:21:00-03:00"
-  },
-  {
-   "t": "Homem morre eletrocutado na Região Metropolitana de João Pessoa",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/12/homem-morre-eletrocutado-na-regiao-metropolitana-de-joao-pessoa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T09:21:00-03:00"
-  },
-  {
-   "t": "Alto Tietê registra queda de 42% nos incêndios de janeiro a outubro de 2026",
-   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/12/alto-tiete-registra-queda-de-42percent-nos-incendios-de-janeiro-a-outubro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T09:19:00-03:00"
-  },
-  {
-   "t": "Salvador recebe I Congresso Brasileiro de Segurança Pública e Defesa Social",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/salvador-recebe-i-congresso-brasileiro-de-seguranca-publica-e-defesa-social.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T09:16:00-03:00"
-  },
-  {
-   "t": "Brasileiro aposta no mercado bilionário de defesa europeu",
-   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/brasileiro-aposta-no-mercado-bilionario-de-defesa-europeu/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T09:15:00-03:00"
-  },
-  {
-   "t": "Senado dos EUA aprova financiamento para evitar paralisação do governo",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/12/senado-dos-eua-aprova-financiamento-para-evitar-paralisacao-do-governo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T09:15:00-03:00"
-  },
-  {
-   "t": "Homem é preso suspeito de assaltar loja na Barra, em Salvador; simulacro de arma e dinheiro foram apreendidos",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/homem-e-preso-suspeito-de-assaltar-loja-na-barra-em-salvador-simulacro-de-arma-e-dinheiro-foram-apreendidos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T09:06:00-03:00"
   }
  ]
 }
