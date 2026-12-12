@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T02:57:00-03:00",
+ "atualizado": "2026-12-12T03:07:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,60 @@
  ],
  "nacional": [
   {
+   "t": "A 'flor do Natal' tem folhas que parecem pétalas e libera substância tóxica; entenda",
+   "u": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/12/a-flor-do-natal-tem-folhas-que-parecem-petalas-e-libera-substancia-toxica-entenda.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T03:00:00-03:00"
+  },
+  {
+   "t": "Linha desativada no CE, fornecedor no PR e siderúrgica no RS: a logística por trás do furto de 31 toneladas de trilhos da Transnordestina",
+   "u": "https://g1.globo.com/ce/ceara/cariri/noticia/2026/12/12/linha-desativada-no-ce-fornecedor-no-pr-e-siderurgica-no-rs-a-logistica-por-tras-do-furto-de-31-toneladas-de-trilhos-da-transnordestina.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T03:00:00-03:00"
+  },
+  {
+   "t": "Após três anos de tratamento, passageiro anuncia dentro de ônibus: 'consegui vencer o câncer'; VÍDEO",
+   "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/12/apos-tres-anos-de-tratamento-passageiro-anuncia-dentro-de-onibus-consegui-vencer-o-cancer-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T03:00:00-03:00"
+  },
+  {
+   "t": "O que é o vazio sanitário que fechará o Hospital Veterinário da UFU por quase um mês",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/12/o-que-e-o-vazio-sanitario-que-fechara-o-hospital-veterinario-da-ufu-por-quase-um-mes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T03:00:00-03:00"
+  },
+  {
+   "t": "Professor que agrediu dois alunos em colégio estadual do Paraná é afastado e responde a processo administrativo, diz secretário de Educação",
+   "u": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/12/professor-agride-alunos-escola-parana-afastado-processo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T03:00:00-03:00"
+  },
+  {
+   "t": "Padre que sobreviveu a acidente grave atribui milagre a corrente de oração liderada por Jonas Abib: 'Morreria em questão de horas'",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/12/padre-que-sobreviveu-a-acidente-grave-atribui-milagre-a-corrente-de-oracao-liderada-por-jonas-abib-morreria-em-questao-de-horas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T03:00:00-03:00"
+  },
+  {
+   "t": "Buraco na camada de ozônio: fechamento repentino foi bom ou ruim? Veja 8 perguntas e respostas sobre o fenômeno",
+   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/12/buraco-na-camada-de-ozonio-fechamento-repentino-foi-bom-ou-ruim-veja-8-perguntas-e-respostas-sobre-o-fenomeno.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T03:00:00-03:00"
+  },
+  {
+   "t": "FAB 'contrata' gavião para espantar aves e evitar acidentes em base militar no RS",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/12/fab-gaviao-espantar-aves-evitar-acidentes-base-militar-rs.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T03:00:00-03:00"
+  },
+  {
+   "t": "Lavareda: Enfraquecido pelo bolsonarismo, Centrão cobiça a máquina federal",
+   "u": "https://www.cnnbrasil.com.br/politica/lavareda-enfraquecido-pelo-bolsonarismo-centrao-cobica-a-maquina-federal/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T03:00:00-03:00"
+  },
+  {
    "t": "Explosões são ouvidas em fábrica de explosivos em Belgrado, na Sérvia",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/12/explosoes-em-fabrica-em-belgrado-na-servia.ghtml",
    "f": "g1",
@@ -901,60 +955,6 @@
    "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/12/voce-viu-escultura-do-louro-jose-familia-morta-em-fazenda-e-eleicao-de-prefeito-com-candidato-unico.ghtml",
    "f": "g1",
    "dt": "2026-12-12T00:05:00-03:00"
-  },
-  {
-   "t": "Você viu? Acidente em Juiz de Fora, cachorro Pablo e obra de Picasso furtada",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/12/voce-viu-acidente-em-juiz-de-fora-cachorro-pablo-e-obra-de-picasso-furtada.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T00:05:00-03:00"
-  },
-  {
-   "t": "Você viu? Médico com CRM suspenso, prisão de envolvido em feminicídio e cidade sem divórcios em 2025",
-   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/12/voce-viu-medico-com-crm-suspenso-prisao-de-envolvido-em-feminicidio-e-cidade-sem-divorcios-em-2025.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T00:05:00-03:00"
-  },
-  {
-   "t": "Macaé reduz em 70% as internações por doenças ligadas ao saneamento",
-   "u": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/prefeitura-de-macae/capital-de-energia-e-do-orgulho-de-ser-macaense/noticia/2026/12/12/macae-reduz-em-70percent-as-internacoes-por-doencas-ligadas-ao-saneamento.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T00:03:00-03:00"
-  },
-  {
-   "t": "Cartão Recomeçar injeta quase R$ 4 milhões na economia de Rio das Ostras",
-   "u": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/prefeitura-municipal-de-rio-das-ostras-rio-das-ostras-trabalho-e-responsabilidade/noticia/2026/12/12/cartao-recomecar-injeta-quase-r-4-milhoes-na-economia-de-rio-das-ostras.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T00:03:00-03:00"
-  },
-  {
-   "t": "Macaé reforça combate à violência contra a mulher nos 21 Dias de Ativismo",
-   "u": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/prefeitura-de-macae/capital-de-energia-e-do-orgulho-de-ser-macaense/noticia/2026/12/12/macae-reforca-combate-a-violencia-contra-a-mulher-nos-21-dias-de-ativismo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T00:01:00-03:00"
-  },
-  {
-   "t": "Mudança de vida após infarto leva produtor mineiro a criar vinho premiado em Londres",
-   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/12/mudanca-de-vida-apos-infarto-leva-produtor-mineiro-a-criar-vinho-premiado-em-londres.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T00:00:00-03:00"
-  },
-  {
-   "t": "Vídeo mostra queda de raios durante tempestade que deixou um morto e três feridos em praia de SP",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/12/video-mostra-queda-de-raios-durante-tempestade-que-deixou-um-morto-e-tres-feridos-em-praia-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T00:00:00-03:00"
-  },
-  {
-   "t": "Temporais atingem Paraná e Santa Catarina neste sábado; SP terá chuva forte à tarde",
-   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/12/temporais-atingem-parana-e-santa-catarina-neste-sabado-sp-tera-chuva-forte-a-tarde.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T00:00:00-03:00"
-  },
-  {
-   "t": "Doação de empresas para campanhas: por que STF proibiu em 2015 medida agora retomada pela Câmara",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/12/doacao-empresas-stf-entenda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T00:00:00-03:00"
   }
  ]
 }
