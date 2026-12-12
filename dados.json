@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T20:36:00-03:00",
+ "atualizado": "2026-12-12T20:46:00-03:00",
  "noticias": [
   {
    "c": "Cultura",
@@ -777,6 +777,30 @@
  ],
  "nacional": [
   {
+   "t": "Turistas permanecem mais de 5 noites em Cabedelo e João Pessoa, aponta pesquisa",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/12/turistas-permanecem-mais-de-5-noites-em-cabedelo-e-joao-pessoa-aponta-pesquisa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T20:41:00-03:00"
+  },
+  {
+   "t": "Mandados de prisão e de busca e apreensão são cumpridos na BA e em MG durante operação contra tráfico e lavagem de dinheiro",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/terceira-fase-operacao-midas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T20:41:00-03:00"
+  },
+  {
+   "t": "Idosas na Paraíba contam como tecnologia facilita tarefas do dia a dia e amplia autonomia: 'Vida ficou mais tranquila', diz participante de projeto",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/12/idosas-na-paraiba-contam-como-tecnologia-facilita-tarefas-do-dia-a-dia-e-amplia-autonomia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T20:39:00-03:00"
+  },
+  {
+   "t": "Cancelamento de festival geek tem organizador detido em Limeira; vídeo mostra ação e grupo relata violência policial",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/12/cancelamento-de-festival-geek-tem-organizador-detido-em-limeira-video-mostra-acao-e-grupo-relata-violencia-policial.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T20:34:00-03:00"
+  },
+  {
    "t": "MPPA aciona Tomé-Açu na Justiça para encerrar lixão a céu aberto no município",
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/12/mppa-aciona-tome-acu-na-justica-para-encerrar-lixao-a-ceu-aberto-no-municipio.ghtml",
    "f": "g1",
@@ -805,6 +829,12 @@
    "u": "https://www.cnnbrasil.com.br/politica/em-evento-natalino-lula-defende-harmonia-e-coalizao-com-partidos/",
    "f": "CNN Brasil",
    "dt": "2026-12-12T20:05:00-03:00"
+  },
+  {
+   "t": "Naná Silva vence duelo contra lenda Venus Williams em jogo de exibição",
+   "u": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/nana-silva-vence-duelo-contra-lenda-venus-williams-em-jogo-de-exibicao",
+   "f": "Agência Brasil",
+   "dt": "2026-12-12T19:59:00-03:00"
   },
   {
    "t": "Luarlindo Ernesto, um dos jornalistas investigativos mais antigos em atividade, morre aos 82 anos no Rio",
@@ -925,36 +955,6 @@
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/preso-pela-morte-do-prefeito-de-rio-bonito-confessa-crime-e-diz-que-tinha-desavenca-ha-duas-decadas-com-marcos-abrahao.ghtml",
    "f": "g1",
    "dt": "2026-12-12T19:19:00-03:00"
-  },
-  {
-   "t": "Um imóvel novo é vendido a cada 46 minutos na região de Campinas, aponta pesquisa",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/12/um-imovel-novo-e-vendido-a-cada-46-minutos-na-regiao-de-campinas-aponta-pesquisa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T19:16:00-03:00"
-  },
-  {
-   "t": "Israel registra protestos pró e contra novo governo",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/12/israel-registra-protestos-pro-e-contra-novo-governo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T19:15:00-03:00"
-  },
-  {
-   "t": "Polícia encontra barracão e recupera quase 200 sacos de fertilizantes furtados em Itatinga",
-   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/12/policia-encontra-barracao-e-recupera-quase-200-sacos-de-fertilizantes-furtados-em-itatinga.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T19:15:00-03:00"
-  },
-  {
-   "t": "Cobrança de pedágio nas BRs 251 e 116, em MG, começa na segunda (14); veja tarifas",
-   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/12/cobranca-de-pedagio-nas-brs-251-e-116-em-mg-comeca-na-segunda-14-veja-tarifas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T19:13:00-03:00"
-  },
-  {
-   "t": "Assista ao BATV",
-   "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T19:12:00-03:00"
   }
  ]
 }
