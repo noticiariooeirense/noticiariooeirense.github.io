@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T09:03:00-03:00",
+ "atualizado": "2026-12-12T09:13:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -719,6 +719,13 @@
  "voz_t": "f15c080fbe",
  "urgente": [
   {
+   "t": "Explosão em fábrica da Sérvia deixa mortos e mais de mil feridos",
+   "s": "Instalação no subúrbio de Belgrado, capital do país, foi fundada em 1938 e produz explosivos de alta potência e materiais de defesa para uso militar e civil",
+   "u": "https://www.cnnbrasil.com.br/internacional/explosao-em-fabrica-da-servia-deixa-mortos-e-feridos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T08:51:00-03:00"
+  },
+  {
    "t": "Acidente entre carro e caminhonete deixa quatro mortos e adolescente de 15 anos ferido na PR-323, no Paraná",
    "s": "Acidente deixa quatro mortos PRE Quatro pessoas morreram e um adolescente de 15 anos ficou gravemente ferido após um carro e uma caminhonete baterem de frente...",
    "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/12/acidente-entre-carro-e-caminhonete.ghtml",
@@ -766,21 +773,56 @@
    "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/11/deslizamento-de-terra-atinge-tres-carros-e-interdita-duas-casas-em-serra-negra.ghtml",
    "f": "g1",
    "dt": "2026-12-11T20:06:00-03:00"
-  },
-  {
-   "t": "Tiroteio deixa jovem ferido e faz clientes se esconderem em banheiro de salão em Cabo Frio",
-   "s": "Jovem de 19 anos é baleado durante tiroteio que atingiu lojas em Cabo Frio Um jovem de 19 anos ficou ferido durante um tiroteio no bairro Jardim Esperança, em...",
-   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/11/tiroteio-deixa-jovem-ferido-e-faz-clientes-se-esconderem-em-banheiro-de-salao-em-cabo-frio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T18:33:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Homem é preso suspeito de assaltar loja na Barra, em Salvador; simulacro de arma e dinheiro foram apreendidos",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/homem-e-preso-suspeito-de-assaltar-loja-na-barra-em-salvador-simulacro-de-arma-e-dinheiro-foram-apreendidos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T09:06:00-03:00"
+  },
+  {
+   "t": "Canal do Porto de Santos será fechado para navios por uma hora para competição de natação",
+   "u": "https://g1.globo.com/sp/santos-regiao/porto-mar/noticia/2026/12/12/canal-do-porto-de-santos-sera-fechado-para-navios-por-uma-hora-para-competicao-de-natacao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T09:02:00-03:00"
+  },
+  {
+   "t": "Contratação de banca do concurso da Câmara de Rio Branco é alvo de apuração do MP",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/12/contratacao-de-banca-do-concurso-da-camara-de-rio-branco-e-alvo-de-apuracao-do-mp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T09:00:00-03:00"
+  },
+  {
+   "t": "12 vinhos diferentões para presentear no Natal",
+   "u": "https://g1.globo.com/pr/parana/especial-publicitario/porto-a-porto/guia-do-vinho-e-da-gastronomia/noticia/2026/12/12/12-vinhos-diferentoes-para-presentear-no-natal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T09:00:00-03:00"
+  },
+  {
+   "t": "Análise: América Latina não está preparada para futuras falhas tecnológicas",
+   "u": "https://www.cnnbrasil.com.br/internacional/america-latina-nao-esta-preparada-para-enfrentar-falhas-tecnologicas/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T09:00:00-03:00"
+  },
+  {
+   "t": "Como lavar meias brancas muito sujas com sabão em pó?",
+   "u": "https://www.cnnbrasil.com.br/comportamento/casa-e-decoracao/como-lavar-meias-brancas-muito-sujas-com-sabao-em-po/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T09:00:00-03:00"
+  },
   {
    "t": "Dois homens morrem após confronto com policiais militares no bairro da Federação, em Salvador",
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/dois-homens-morrem-apos-confronto-com-policiais-militares-no-bairro-da-federacao-em-salvador-1.ghtml",
    "f": "g1",
    "dt": "2026-12-12T08:53:00-03:00"
+  },
+  {
+   "t": "Explosão em fábrica da Sérvia deixa mortos e mais de mil feridos",
+   "u": "https://www.cnnbrasil.com.br/internacional/explosao-em-fabrica-da-servia-deixa-mortos-e-feridos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T08:51:00-03:00"
   },
   {
    "t": "Histórico criminal: quem é o suspeito de matar o padre Paulo Régis no ES",
@@ -835,6 +877,12 @@
    "u": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2026/12/12/femea-de-gato-do-mato-grande-e-flagrada-brincando-com-filhote-melanico-no-pampa-gaucho.ghtml",
    "f": "g1",
    "dt": "2026-12-12T08:32:00-03:00"
+  },
+  {
+   "t": "Idosa morre após cair em piscina e se afogar, na Grande João Pessoa",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/12/idosa-morre-apos-cair-em-piscina-e-se-afogar-na-grande-joao-pessoa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T08:31:00-03:00"
   },
   {
    "t": "Suspeito de incendiar central de medicamentos no Paraná e causar prejuízo de R$ 30 milhões é preso e nega autoria",
@@ -907,54 +955,6 @@
    "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/12/quem-e-o-filho-preferido-familia-do-interior-de-sp-entra-em-brincadeira-na-web-e-video-viraliza.ghtml",
    "f": "g1",
    "dt": "2026-12-12T08:00:00-03:00"
-  },
-  {
-   "t": "Percentual de domicílios com moradores que viajaram cresce no Acre em 2025, aponta IBGE",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/12/percentual-de-domicilios-com-moradores-que-viajaram-cresce-no-acre-em-2025-aponta-ibge.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T08:00:00-03:00"
-  },
-  {
-   "t": "Mãe se emociona e não segura o choro ao ver filho fardado durante curso de formação da PM no TO; VÍDEO",
-   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/12/mae-se-emociona-e-nao-segura-o-choro-ao-ver-filho-fardado-durante-curso-de-formacao-da-pm-no-to-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T08:00:00-03:00"
-  },
-  {
-   "t": "Poços de cidade do interior de SP têm água com alta concentração de substâncias minerais; entenda",
-   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/12/pocos-de-cidade-do-interior-de-sp-tem-agua-com-alta-concentracao-de-substancias-minerais-entenda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T08:00:00-03:00"
-  },
-  {
-   "t": "Estou endividado: por onde começar a renegociar minhas dívidas?",
-   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/estou-endividado-por-onde-comecar-a-renegociar-minhas-dividas/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T08:00:00-03:00"
-  },
-  {
-   "t": "Como Calderano chegou ao 2º lugar mundial e brilhou com Bruna Takahashi",
-   "u": "https://www.cnnbrasil.com.br/esportes/outros-esportes/como-calderano-chegou-ao-2o-lugar-mundial-e-brilhou-com-bruna-takahashi/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T08:00:00-03:00"
-  },
-  {
-   "t": "Dois anos após a queda de Assad, sírios reconstroem áreas destruídas",
-   "u": "https://www.cnnbrasil.com.br/internacional/dois-anos-apos-a-queda-de-assad-sirios-reconstroem-areas-destruidas/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T08:00:00-03:00"
-  },
-  {
-   "t": "Assista ao Bom Dia Sábado",
-   "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T07:56:00-03:00"
-  },
-  {
-   "t": "Polícia prende três suspeitos durante operação contra furto de gado e fraude na venda de veículos no MA",
-   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/12/policia-prende-tres-suspeitos-durante-operacao-contra-furto-de-gado-e-fraude-na-venda-de-veiculos-no-ma.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T07:56:00-03:00"
   }
  ]
 }
