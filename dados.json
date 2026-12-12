@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T08:53:00-03:00",
+ "atualizado": "2026-12-12T09:03:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,6 +777,18 @@
  ],
  "nacional": [
   {
+   "t": "Dois homens morrem após confronto com policiais militares no bairro da Federação, em Salvador",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/dois-homens-morrem-apos-confronto-com-policiais-militares-no-bairro-da-federacao-em-salvador-1.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T08:53:00-03:00"
+  },
+  {
+   "t": "Histórico criminal: quem é o suspeito de matar o padre Paulo Régis no ES",
+   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/12/historico-criminal-quem-e-o-suspeito-de-matar-o-padre-paulo-regis-no-es.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T08:51:00-03:00"
+  },
+  {
    "t": "Orquestra de migrantes que se apresentou no The Town faz show em até 15 idiomas no interior de SP",
    "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/12/orquestra-de-migrantes-que-se-apresentou-no-the-town-faz-show-em-ate-15-idiomas-no-interior-de-sp.ghtml",
    "f": "g1",
@@ -943,18 +955,6 @@
    "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/12/policia-prende-tres-suspeitos-durante-operacao-contra-furto-de-gado-e-fraude-na-venda-de-veiculos-no-ma.ghtml",
    "f": "g1",
    "dt": "2026-12-12T07:56:00-03:00"
-  },
-  {
-   "t": "Criança de 2 anos morre afogada após cair em piscina, na Grande João Pessoa",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/12/crianca-de-2-anos-morre-afogada-apos-cair-em-piscina-na-grande-joao-pessoa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T07:53:00-03:00"
-  },
-  {
-   "t": "Sobrevivente de naufrágio no RS infartou e passa por hemodiálise após rabdomiólise grave; outros 4 seguem internados e 15 estão desaparecidos",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/12/sobrevivente-naufragio-estado-saude.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T07:49:00-03:00"
   }
  ]
 }
