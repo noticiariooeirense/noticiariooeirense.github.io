@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T21:42:00-03:00",
+ "atualizado": "2026-12-11T21:52:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -777,6 +777,36 @@
  ],
  "nacional": [
   {
+   "t": "Boi Garantido anuncia tema para 60ª edição do Festival de Parintins: ‘Garantido 2027 - A Cara do Brasil Ancestral’",
+   "u": "https://g1.globo.com/am/amazonas/festival-de-parintins/noticia/2026/12/11/boi-garantido-anuncia-tema-para-o-festival-de-parintins-2027-garantido-2027-a-cara-do-brasil-ancestral.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T21:45:00-03:00"
+  },
+  {
+   "t": "Justiça determina mínimo de 60% dos trabalhadores em greve de ônibus em BH e prevê multa de R$ 35 mil",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/11/justica-determina-minimo-de-60percent-dos-trabalhadores-em-greve-de-onibus-em-bh-e-preve-multa-de-r-35-mil.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T21:42:00-03:00"
+  },
+  {
+   "t": "Governador eleito de Roraima anuncia advogado para comandar Secretaria de Trabalho e Bem-Estar Social",
+   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/11/governador-eleito-de-roraima-anuncia-advogado-para-comandar-secretaria-de-trabalho-e-bem-estar-social.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T21:42:00-03:00"
+  },
+  {
+   "t": "Carreta tomba e acidente interdita trecho da BA-052 na Chapada Diamantina",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/11/carreta-tomba-na-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T21:40:00-03:00"
+  },
+  {
+   "t": "Brasil cumprimenta Eisenkot e diz que espera que novo governo de Israel trabalhe pela paz no Oriente Médio",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/11/brasil-cumprimenta-eisenkot-e-diz-que-espera-que-novo-governo-de-israel-trabalhe-pela-paz-no-oriente-medio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T21:39:00-03:00"
+  },
+  {
    "t": "Estado americano declara situação de emergência após onda de ataques cibernéticos",
    "u": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/11/estado-americano-declara-situacao-de-emergencia-apos-onda-de-ataques-ciberneticos.ghtml",
    "f": "g1",
@@ -925,36 +955,6 @@
    "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/11/justica-solta-tecnico-de-enfermagem-investigado-por-3-mortes-na-uti-de-santa-casa-em-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-11T20:47:00-03:00"
-  },
-  {
-   "t": "Chuva em SP: 500 desabrigados, alerta na capital e vítima atingida por raio",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/chuva-em-sp-500-desabrigados-alerta-na-capital-e-vitima-atingida-por-raio/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T20:47:00-03:00"
-  },
-  {
-   "t": "Polícia prende suspeita de participação em morte de mulher trans encontrada esquartejada em malas",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/11/policia-prende-suspeita-de-participacao-em-morte-de-mulher-trans-encontrada-esquartejada-em-malas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T20:42:00-03:00"
-  },
-  {
-   "t": "Barco de pesca naufraga no litoral gaúcho; dez sobreviventes são resgatados, e 15 seguem desaparecidos",
-   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/barco-de-pesca-naufraga-no-litoral-gaucho-dez-sobreviventes-sao-resgatados-e-15-seguem-desaparecidos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T20:42:00-03:00"
-  },
-  {
-   "t": "Mutirão para emitir nova identidade terá 4,4 mil vagas em seis cidades de RO; veja o cronograma",
-   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/11/mutirao-para-emitir-nova-identidade-em-ro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T20:35:00-03:00"
-  },
-  {
-   "t": "Ex-sócio de Vorcaro, Augusto Lima é internado em Brasília após mal-estar",
-   "u": "https://www.cnnbrasil.com.br/politica/ex-socio-de-vorcaro-augusto-lima-e-internado-em-brasilia-apos-mal-estar/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T20:32:00-03:00"
   }
  ]
 }
