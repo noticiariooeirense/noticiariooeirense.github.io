@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T15:46:00-03:00",
+ "atualizado": "2026-12-12T15:56:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,6 +777,30 @@
  ],
  "nacional": [
   {
+   "t": "Recife ganha base da Força Nacional do SUS para situações de emergência em PE e na PB e RN",
+   "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/12/recife-ganha-base-da-forca-nacional-do-sus-para-situacoes-de-emergencia-em-pe-e-na-pb-e-rn.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T15:47:00-03:00"
+  },
+  {
+   "t": "Foragido da Justiça por estupro de vulnerável é preso em Barra Mansa",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/12/foragido-da-justica-por-estupro-de-vulneravel-e-preso-em-barra-mansa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T15:47:00-03:00"
+  },
+  {
+   "t": "Consultoria gratuita em Manaus ajuda aposentados a aumentar valor do INSS e recuperar dinheiro",
+   "u": "https://g1.globo.com/am/amazonas/utilidade-publica/noticia/2026/12/12/consultoria-gratuita-em-manaus-ajuda-aposentados-a-aumentar-valor-do-inss-e-recuperar-dinheiro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T15:42:00-03:00"
+  },
+  {
+   "t": "Foragido com 40 passagens pela polícia é preso em Barra Mansa",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/12/homem-com-40-registros-policiais-e-preso-por-violencia-domestica-em-barra-mansa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T15:41:00-03:00"
+  },
+  {
    "t": "Salão Auto Norte e Navega Tapajós reúne veículos e barcos em Santarém",
    "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/12/salao-auto-norte-e-navega-tapajos-reune-veiculos-e-barcos-em-santarem.ghtml",
    "f": "g1",
@@ -931,30 +955,6 @@
    "u": "https://www.cnnbrasil.com.br/esportes/futebol/selecao-brasileira/rodrigo-caetano-se-manifesta-apos-anuncio-de-saida-da-cbf-veja/",
    "f": "CNN Brasil",
    "dt": "2026-12-12T14:54:00-03:00"
-  },
-  {
-   "t": "Homem é condenado a 56 anos de prisão por matar a própria avó em Jaru, RO",
-   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/12/homem-e-condenado-a-prisao-por-matar-a-propria-avo-em-jaru-ro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T14:52:00-03:00"
-  },
-  {
-   "t": "Justiça volta a interditar abrigo em Ribeirão Preto, SP, e aponta 'risco iminente' a crianças acolhidas",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/12/justica-volta-a-interditar-abrigo-em-ribeirao-preto-sp-e-aponta-risco-iminente-a-criancas-acolhidas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T14:49:00-03:00"
-  },
-  {
-   "t": "Sérvia decreta luto nacional de três dias após explosão em fábrica",
-   "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/servia-decreta-luto-nacional-de-tres-dias-apos-explosao-em-fabrica",
-   "f": "Agência Brasil",
-   "dt": "2026-12-12T14:48:00-03:00"
-  },
-  {
-   "t": "“Vingadores: Doutor Destino”: diretor indica 2 obras para assistir antes",
-   "u": "https://www.cnnbrasil.com.br/pop/cinema/vingadores-doutor-destino-diretor-indica-2-obras-para-assistir-antes/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T14:46:00-03:00"
   }
  ]
 }
