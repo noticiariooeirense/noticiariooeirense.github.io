@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T14:45:00-03:00",
+ "atualizado": "2026-12-12T14:55:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,6 +777,36 @@
  ],
  "nacional": [
   {
+   "t": "Justiça volta a interditar abrigo em Ribeirão Preto, SP, e aponta 'risco iminente' a crianças acolhidas",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/12/justica-volta-a-interditar-abrigo-em-ribeirao-preto-sp-e-aponta-risco-iminente-a-criancas-acolhidas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T14:49:00-03:00"
+  },
+  {
+   "t": "Prefeitura amplia operação do Sistema RIO com nova linha de ônibus entre Santa Cruz e o Terminal Pingo D'Água",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/prefeitura-amplia-operacao-do-sistema-rio-com-nova-linha-de-onibus-entre-santa-cruz-e-o-terminal-pingo-dagua.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T14:42:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: Jornal do Amazonas 1ª edição - 12 de dezembro de 2026",
+   "u": "https://g1.globo.com/am/amazonas/playlist/videos-jornal-do-amazonas-1-edicao-12-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T14:41:00-03:00"
+  },
+  {
+   "t": "Sete estudantes de Nova Friburgo são finalistas de feira estadual de ciências",
+   "u": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/12/sete-estudantes-de-nova-friburgo-sao-finalistas-de-feira-estadual-de-ciencias.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T14:41:00-03:00"
+  },
+  {
+   "t": "Morre criança que foi atropelada na faixa de pedestres junto com a mãe grávida em Curitiba",
+   "u": "https://g1.globo.com/pr/parana/noticia/2026/12/12/morre-crianca-atropelada-faixa-de-pedestres-mae-gravida-curitiba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T14:41:00-03:00"
+  },
+  {
    "t": "Parada de Natal terá 32 atrações e chegada de Papai Noel em São Vicente; confira",
    "u": "https://g1.globo.com/sp/santos-regiao/o-que-fazer-em-santos/noticia/2026/12/12/parada-de-natal-tera-32-atracoes-e-chegada-de-papai-noel-em-sao-vicente-confira.ghtml",
    "f": "g1",
@@ -823,6 +853,12 @@
    "u": "https://g1.globo.com/ac/acre/noticia/2026/12/12/acender-das-luzes-marca-abertura-do-natal-com-mais-de-1-milhao-de-lampadas-em-cruzeiro-do-sul.ghtml",
    "f": "g1",
    "dt": "2026-12-12T14:16:00-03:00"
+  },
+  {
+   "t": "Saúde inaugura base em Recife para agilizar resposta a emergências",
+   "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-inaugura-base-em-recife-para-agilizar-resposta-emergencias",
+   "f": "Agência Brasil",
+   "dt": "2026-12-12T14:09:00-03:00"
   },
   {
    "t": "Presidente Prudente divulga calendário de feriados e pontos facultativos de 2027; veja lista",
@@ -919,42 +955,6 @@
    "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2",
    "f": "Agência Brasil",
    "dt": "2026-12-12T13:46:00-03:00"
-  },
-  {
-   "t": "Lula participa de live neste sábado (12)",
-   "u": "https://g1.globo.com/politica/ao-vivo/lula-live-dezembro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T13:46:00-03:00"
-  },
-  {
-   "t": "Hugo Calderano elimina número 1 do mundo e vai à semifinal do WTT Finals",
-   "u": "https://www.cnnbrasil.com.br/esportes/outros-esportes/hugo-calderano-elimina-numero-1-do-mundo-e-vai-a-semifinal-do-wtt-finals/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T13:45:00-03:00"
-  },
-  {
-   "t": "Muro de cemitério desaba e destrói dezenas de sepulturas em Itaboraí; famílias cobram solução",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/muro-de-cemiterio-desaba-e-destroi-dezenas-de-sepulturas-em-itaborai.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T13:44:00-03:00"
-  },
-  {
-   "t": "Cleitinho anuncia retirada de patrocínio de R$ 15 milhões de estatal para Carnaval de BH",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/12/cleitinho-anuncia-retirada-de-patrocinio-de-r-15-milhoes-de-estatal-para-carnaval-de-bh.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T13:43:00-03:00"
-  },
-  {
-   "t": "Médico é denunciado pelo MP por provocar acidente de trânsito que causou morte de criança no Ceará",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/12/medico-e-denunciado-pelo-mp-por-provocar-acidente-de-transito-que-causou-morte-de-crianca-no-ceara.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T13:42:00-03:00"
-  },
-  {
-   "t": "Após explosões mortais, premiê da Sérvia declara três dias de luto",
-   "u": "https://www.cnnbrasil.com.br/internacional/apos-explosoes-mortais-premie-da-servia-declara-tres-dias-de-luto/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T13:37:00-03:00"
   }
  ]
 }
