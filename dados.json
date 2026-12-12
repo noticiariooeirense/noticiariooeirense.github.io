@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T12:42:00-03:00",
+ "atualizado": "2026-12-12T12:47:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "Centenas de andorinhas voam em sincronia e impressionam viajantes em rodovia de Rondônia",
+   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/12/andorinhas-voam-em-sincronia-e-impressionam-viajantes-em-rodovia-de-rondonia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T12:42:00-03:00"
+  },
+  {
    "t": "Homem é preso suspeito de ameaçar ex e atacar porta da casa dela em Caroebe, Sul de Roraima",
    "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/12/homem-e-preso-suspeito-de-ameacar-ex-e-atacar-porta-da-casa-dela-em-caroebe-sul-de-roraima.ghtml",
    "f": "g1",
@@ -949,12 +955,6 @@
    "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/12/prefeitura-de-sao-jose-suspende-edital-para-contratacao-de-empresa-para-2a-fase-da-linha-verde.ghtml",
    "f": "g1",
    "dt": "2026-12-12T11:59:00-03:00"
-  },
-  {
-   "t": "Superintendente do Dnit em MG é afastado suspeito de fraude em licitações",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/superintendente-do-dnit-em-mg-e-afastado-suspeito-de-fraude-em-licitacoes/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T11:58:00-03:00"
   }
  ]
 }
