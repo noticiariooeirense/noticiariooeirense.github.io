@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T06:21:00-03:00",
+ "atualizado": "2026-12-12T06:31:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "Assista ao Bom Dia Sábado",
+   "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T06:26:00-03:00"
+  },
+  {
    "t": "Veja horários do comércio de rua e dos shoppings de Natal para o período natalino",
    "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/12/veja-horarios-do-comercio-de-rua-e-dos-shoppings-de-natal-para-o-periodo-natalino.ghtml",
    "f": "g1",
@@ -949,12 +955,6 @@
    "u": "https://www.cnnbrasil.com.br/esportes/automobilismo/por-que-kimi-antonelli-quebrou-o-recorde-de-sebastian-vettel-na-formula-1/",
    "f": "CNN Brasil",
    "dt": "2026-12-12T05:00:00-03:00"
-  },
-  {
-   "t": "Palmeiras tem Mundial? Entenda o posicionamento da Fifa",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-e-campeao-mundial-entenda-o-posicionamento-da-fifa/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T04:30:00-03:00"
   }
  ]
 }
