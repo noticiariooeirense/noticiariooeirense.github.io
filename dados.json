@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T00:05:00-03:00",
+ "atualizado": "2026-12-12T00:15:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,36 @@
  ],
  "nacional": [
   {
+   "t": "Você viu? Escultura do Louro José, família morta em fazenda e eleição de prefeito com candidato único",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/12/voce-viu-escultura-do-louro-jose-familia-morta-em-fazenda-e-eleicao-de-prefeito-com-candidato-unico.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T00:05:00-03:00"
+  },
+  {
+   "t": "Você viu? Acidente em Juiz de Fora, cachorro Pablo e obra de Picasso furtada",
+   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/12/voce-viu-acidente-em-juiz-de-fora-cachorro-pablo-e-obra-de-picasso-furtada.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T00:05:00-03:00"
+  },
+  {
+   "t": "Você viu? Médico com CRM suspenso, prisão de envolvido em feminicídio e cidade sem divórcios em 2025",
+   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/12/voce-viu-medico-com-crm-suspenso-prisao-de-envolvido-em-feminicidio-e-cidade-sem-divorcios-em-2025.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T00:05:00-03:00"
+  },
+  {
+   "t": "Macaé reduz em 70% as internações por doenças ligadas ao saneamento",
+   "u": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/prefeitura-de-macae/capital-de-energia-e-do-orgulho-de-ser-macaense/noticia/2026/12/12/macae-reduz-em-70percent-as-internacoes-por-doencas-ligadas-ao-saneamento.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T00:03:00-03:00"
+  },
+  {
+   "t": "Cartão Recomeçar injeta quase R$ 4 milhões na economia de Rio das Ostras",
+   "u": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/prefeitura-municipal-de-rio-das-ostras-rio-das-ostras-trabalho-e-responsabilidade/noticia/2026/12/12/cartao-recomecar-injeta-quase-r-4-milhoes-na-economia-de-rio-das-ostras.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T00:03:00-03:00"
+  },
+  {
    "t": "Macaé reforça combate à violência contra a mulher nos 21 Dias de Ativismo",
    "u": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/prefeitura-de-macae/capital-de-energia-e-do-orgulho-de-ser-macaense/noticia/2026/12/12/macae-reforca-combate-a-violencia-contra-a-mulher-nos-21-dias-de-ativismo.ghtml",
    "f": "g1",
@@ -925,36 +955,6 @@
    "u": "https://g1.globo.com/am/amazonas/festival-de-parintins/noticia/2026/12/11/boi-garantido-anuncia-tema-para-o-festival-de-parintins-2027-garantido-2027-a-cara-do-brasil-ancestral.ghtml",
    "f": "g1",
    "dt": "2026-12-11T21:45:00-03:00"
-  },
-  {
-   "t": "Resultados das Loterias Caixa",
-   "u": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T21:43:00-03:00"
-  },
-  {
-   "t": "Nasa identifica nova estrutura na borda protetora do Sistema Solar durante missão espacial",
-   "u": "https://www.cnnbrasil.com.br/ciencia/nasa-identifica-nova-estrutura-na-borda-protetora-do-sistema-solar-durante-missao-espacial/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T21:43:00-03:00"
-  },
-  {
-   "t": "Justiça determina mínimo de 60% dos trabalhadores em greve de ônibus em BH e prevê multa de R$ 35 mil",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/11/justica-determina-minimo-de-60percent-dos-trabalhadores-em-greve-de-onibus-em-bh-e-preve-multa-de-r-35-mil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T21:42:00-03:00"
-  },
-  {
-   "t": "Governador eleito de Roraima anuncia advogado para comandar Secretaria de Trabalho e Bem-Estar Social",
-   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/11/governador-eleito-de-roraima-anuncia-advogado-para-comandar-secretaria-de-trabalho-e-bem-estar-social.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T21:42:00-03:00"
-  },
-  {
-   "t": "Carreta tomba e acidente interdita trecho da BA-052 na Chapada Diamantina",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/11/carreta-tomba-na-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T21:40:00-03:00"
   }
  ]
 }
