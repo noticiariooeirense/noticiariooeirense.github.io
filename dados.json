@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T11:06:00-03:00",
+ "atualizado": "2026-12-12T11:16:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -719,6 +719,13 @@
  "voz_t": "0667731a1e",
  "urgente": [
   {
+   "t": "Imagens de drones mostram incêndio após explosão em fábrica na Sérvia",
+   "s": "Pelo menos 11 pessoas morreram e mais de 1.600 ficaram feridas na tragédia perto de Belgrado, capital do país europeu",
+   "u": "https://www.cnnbrasil.com.br/internacional/imagens-de-drones-mostram-incendio-apos-explosao-em-fabrica-na-servia/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T10:59:00-03:00"
+  },
+  {
    "t": "Correnteza arranca deck de observação do Rio Piracicaba durante enchente",
    "s": "Correnteza arranca deck de observação do Rio Piracicaba durante enchente O deck de observação do Rio Piracicaba na Rua do Porto, em Piracicaba (SP), foi...",
    "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/12/correnteza-arranca-deck-de-observacao-do-rio-piracicaba-durante-enchente.ghtml",
@@ -766,21 +773,92 @@
    "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/11/justica-solta-tecnico-de-enfermagem-investigado-por-3-mortes-na-uti-de-santa-casa-em-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-11T20:47:00-03:00"
-  },
-  {
-   "t": "Deslizamento de terra derruba casa na Grande SP; bombeiros fazem buscas por duas pessoas da mesma família",
-   "s": "Uma casa desabou na tarde desta sexta-feira (11), na Rua Paulo VI, em Francisco Morato, na Grande São Paulo, após um barranco ceder.",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/deslizamento-de-terra-derruba-casa-na-grande-sp-bombeiros-fazem-buscas-por-duas-pessoas-da-mesma-familia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T20:29:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Sem água encanada há 16 anos, famílias de assentamento convivem com dificuldades no interior de SP",
+   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/12/sem-agua-encanada-ha-16-anos-familias-de-assentamento-convivem-com-dificuldades-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:11:00-03:00"
+  },
+  {
+   "t": "Itaquaquecetuba aprova lei que muda nome da GCM para Polícia Municipal",
+   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/12/itaquaquecetuba-aprova-lei-que-muda-nome-da-gcm-para-policia-municipal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:07:00-03:00"
+  },
+  {
+   "t": "Trabalhador morre soterrado e outro fica ferido após desmoronamento em usina em MT",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/12/trabalhador-morre-soterrado-e-outro-fica-ferido-apos-desmoronamento-em-usina-em-mt.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:07:00-03:00"
+  },
+  {
+   "t": "Jovem solto há um dia é preso por dar 'voadora' pelas costas em idoso em Pederneiras; VÍDEO",
+   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/12/preso-por-dar-voadora-pelas-costas-em-idoso-em-pederneiras-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:04:00-03:00"
+  },
+  {
+   "t": "Viatura dos Bombeiros enviada para combater incêndios derruba poste e fica destruída após acidente em Parintins",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/12/viatura-dos-bombeiros-enviada-para-combater-incendios-derruba-poste-e-fica-destruida-apos-acidente-em-parintins.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:04:00-03:00"
+  },
+  {
+   "t": "Munido de pop atemporal, Kid Abelha faz 'bruxaria' na volta ao Rio com show em que passeia por 'décadas de história'",
+   "u": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/12/munido-de-pop-atemporal-kid-abelha-faz-bruxaria-na-volta-ao-rio-com-show-em-que-passeia-por-decadas-de-historia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:04:00-03:00"
+  },
+  {
+   "t": "Inmet emite alerta para baixa umidade do ar em mais de 100 municípios da Paraíba; veja locais sob risco",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/12/inmet-emite-alerta-para-baixa-umidade-do-ar-em-mais-de-100-municipios-da-paraiba-veja-locais-sob-risco.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:02:00-03:00"
+  },
+  {
+   "t": "Dnit se posiciona após PF identificar prejuízo milionário no departamento",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/dnit-se-posiciona-apos-pf-identificar-prejuizo-milionario-no-departamento/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T11:01:00-03:00"
+  },
+  {
+   "t": "Wall Street encerra a semana com incerteza em relação à IA afetando mercado",
+   "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/wall-street-encerra-a-semana-com-incerteza-em-relacao-a-ia-afetando-mercado/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T11:01:00-03:00"
+  },
+  {
+   "t": "Por que você não pode dizer não a “tomar um chá” com um espião na China",
+   "u": "https://www.cnnbrasil.com.br/internacional/por-que-voce-nao-pode-dizer-nao-a-tomar-um-cha-com-um-espiao-na-china/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T11:01:00-03:00"
+  },
+  {
+   "t": "Refugiados na Alemanha relatam medo após ascensão da AfD ao poder",
+   "u": "https://www.cnnbrasil.com.br/internacional/refugiados-relatam-medo-apos-vitoria-da-afd-em-eleicao-na-alemanha/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T11:00:00-03:00"
+  },
   {
    "t": "Toyota lança nova Hilux a partir de R$ 273.990 e confirma versão elétrica para 2027",
    "u": "https://g1.globo.com/carros/noticia/2026/12/12/toyota-lanca-nova-hilux-a-partir-de-r-273990-e-confirma-versao-eletrica-para-2027.ghtml",
    "f": "g1",
    "dt": "2026-12-12T11:00:00-03:00"
+  },
+  {
+   "t": "Imagens de drones mostram incêndio após explosão em fábrica na Sérvia",
+   "u": "https://www.cnnbrasil.com.br/internacional/imagens-de-drones-mostram-incendio-apos-explosao-em-fabrica-na-servia/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T10:59:00-03:00"
+  },
+  {
+   "t": "Fraudes no Dnit podem gerar prejuízo social, diz auditor da CGU",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/fraudes-no-dnit-podem-gerar-prejuizo-social-diz-auditor-da-cgu/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T10:59:00-03:00"
   },
   {
    "t": "Santarém registra 2 mortes e mais de 680 casos de intoxicação por fumaça",
@@ -807,6 +885,12 @@
    "dt": "2026-12-12T10:57:00-03:00"
   },
   {
+   "t": "Nvidia aposta em aluguel de chips e assume risco de depreciação de hardware",
+   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/nvidia-aposta-em-aluguel-de-chips-e-assume-risco-de-depreciacao-de-hardware/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T10:56:00-03:00"
+  },
+  {
    "t": "'Extrema frieza': assassino de Jeff Machado enganou família após planejar crime por mais de 50 dias, ressalta juíza em condenação",
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/extrema-frieza-assassino-de-jeff-machado-enganou-familia-apos-planejar-crime-por-mais-de-50-dias-ressalta-juiza-em-condenacao.ghtml",
    "f": "g1",
@@ -829,6 +913,18 @@
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/obras-do-vlt-alteram-transito-nas-proximidades-da-feira-de-sao-joaquim-ate-fevereiro.ghtml",
    "f": "g1",
    "dt": "2026-12-12T10:52:00-03:00"
+  },
+  {
+   "t": "Fraudes no DNIT: PF identificou atuação de suposta organização criminosa",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/fraudes-no-dnit-pf-identificou-atuacao-de-suposta-organizacao-criminosa/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T10:48:00-03:00"
+  },
+  {
+   "t": "Flávio afirma não ter tido contato com Michelle: “Me trouxe problemas”",
+   "u": "https://www.cnnbrasil.com.br/politica/flavio-afirma-nao-ter-tido-contato-com-michelle-me-trouxe-problemas/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T10:44:00-03:00"
   },
   {
    "t": "Deputado estadual de Rondônia, Jean Oliveira é condenado por corrupção",
@@ -859,102 +955,6 @@
    "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/eua-vao-exigir-licencas-de-exportacao-para-computacao-quantica/",
    "f": "CNN Brasil",
    "dt": "2026-12-12T10:37:00-03:00"
-  },
-  {
-   "t": "Estabelecimento é interditado por poluição sonora no PI; polícia encontrou drogas, arma e adolescentes consumindo álcool no local",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/12/operacao-teresina.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T10:32:00-03:00"
-  },
-  {
-   "t": "VÍDEO: Rocha de 1 tonelada invade apartamento e 120 moradores são retirados de condomínio em Juiz de Fora",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/12/video-rocha-de-1-tonelada-invade-apartamento-e-120-moradores-sao-retirados-de-condominio-em-juiz-de-fora.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T10:32:00-03:00"
-  },
-  {
-   "t": "Parte do muro do complexo da CTI cai após forte chuva em Taubaté",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/12/parte-do-muro-do-complexo-da-cti-cai-apos-forte-chuva-em-taubate.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T10:31:00-03:00"
-  },
-  {
-   "t": "PF investiga fraudes de R$ 600 milhões em licitações do Dnit para rodovias",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/pf-investiga-fraudes-de-r-600-milhoes-em-licitacoes-do-dnit-para-rodovias/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T10:31:00-03:00"
-  },
-  {
-   "t": "Veja os registros de nascimentos, casamentos, divórcios e óbitos na sua cidade no Sul de Minas em 2025",
-   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/12/ibge-veja-os-registros-de-nascimentos-casamentos-divorcios-e-obitos-na-sua-cidade-no-sul-de-minas-em-2025.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T10:30:00-03:00"
-  },
-  {
-   "t": "Paraibano desaparece após naufrágio no RS e irmã relata angústica e buscas: 'Ainda tenho esperança'",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/12/paraibano-desaparece-apos-naufragio-no-rs-e-irma-relata-angustica-e-buscas-ainda-tenho-esperanca.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T10:28:00-03:00"
-  },
-  {
-   "t": "Jovem de 22 anos morre após carro ficar prensado entre caminhões na BR-101 em SC; mãe fica ferida",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/12/jovem-22-anos-morre-carro-ficar-prensado-caminhoes-br-101-sc-mae-fica-ferida.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T10:27:00-03:00"
-  },
-  {
-   "t": "TSE marca julgamento de recurso que pode impedir posse de Marina JHC no Senado",
-   "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/12/tse-marca-julgamento-de-recurso-que-pode-impedir-posse-de-marina-jhc-no-senado.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T10:25:00-03:00"
-  },
-  {
-   "t": "Cliente será indenizada em R$ 177 mil após problemas nos freios de carro 0 km em MG",
-   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/12/cliente-sera-indenizada-em-r-177-mil-apos-problemas-nos-freios-de-carro-0-km-em-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T10:22:00-03:00"
-  },
-  {
-   "t": "Transplantada, influenciadora que está internada após complicações de dengue hemorrágica diz que faz transfusão e hemodiálise: 'Fraca'",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/12/transplantada-influenciadora-que-esta-internada-apos-complicacoes-de-dengue-hemorragica-diz-que-faz-transfusao-e-hemodialise-fraca.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T10:20:00-03:00"
-  },
-  {
-   "t": "Capivarinha é flagrada mamando na mãe durante passeio no Pantanal de MS; veja vídeo",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/12/capivarinha-e-flagrada-mamando-na-mae-durante-passeio-no-pantanal-de-ms-veja-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T10:19:00-03:00"
-  },
-  {
-   "t": "B3 prevê despesas ajustadas entre R$ 2,5 bi e R$ 2,7 bi em 2027",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/b3-preve-despesas-ajustadas-entre-r-2550-bi-e-r-2760-bi-em-2027/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T10:18:00-03:00"
-  },
-  {
-   "t": "TV Brasil transmite final da Copinha F entre Fluminense e Ferroviária",
-   "u": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/tv-brasil-transmite-final-da-copinha-f-entre-fluminense-e-ferroviaria",
-   "f": "Agência Brasil",
-   "dt": "2026-12-12T10:17:00-03:00"
-  },
-  {
-   "t": "Gabigol se declara e responde sobre futuro entre Cruzeiro e Santos",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/santos/gabigol-se-declara-e-responde-sobre-futuro-entre-cruzeiro-e-santos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T10:17:00-03:00"
-  },
-  {
-   "t": "5ª Coroa do Divino é realizada neste sábado em Mogi das Cruzes",
-   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/festa-do-divino/noticia/2026/12/12/5a-coroa-do-divino-e-realizada-neste-sabado-em-mogi-das-cruzes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T10:17:00-03:00"
-  },
-  {
-   "t": "Autoridade de Energia Atômica britânica sofre ataque cibernético",
-   "u": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/12/autoridade-de-energia-atomica-britanica-sofre-ataque-cibernetico.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T10:15:00-03:00"
   }
  ]
 }
