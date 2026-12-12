@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T20:52:00-03:00",
+ "atualizado": "2026-12-11T21:02:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -719,6 +719,13 @@
  "voz_t": "ae5f2c0e2b",
  "urgente": [
   {
+   "t": "Justiça solta técnico de enfermagem investigado por 3 mortes na UTI de Santa Casa em SP",
+   "s": "Justiça soltou o técnico de enfermagem Flávio Gilberto Antônio da Silva Simão, de 43 anos, investigado por 3 mortes na UTI da Santa Casa Redes...",
+   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/11/justica-solta-tecnico-de-enfermagem-investigado-por-3-mortes-na-uti-de-santa-casa-em-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T20:47:00-03:00"
+  },
+  {
    "t": "Deslizamento de terra derruba casa na Grande SP; bombeiros fazem buscas por duas pessoas da mesma família",
    "s": "Uma casa desabou na tarde desta sexta-feira (11), na Rua Paulo VI, em Francisco Morato, na Grande São Paulo, após um barranco ceder.",
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/deslizamento-de-terra-derruba-casa-na-grande-sp-bombeiros-fazem-buscas-por-duas-pessoas-da-mesma-familia.ghtml",
@@ -766,16 +773,63 @@
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/acidente-entre-caminhao-e-van-deixa-feridos-em-bangu-na-zona-oeste-do-rio.ghtml",
    "f": "g1",
    "dt": "2026-12-11T14:05:00-03:00"
-  },
-  {
-   "t": "Perfuração de poços e bombas flutuantes estão entre as medidas para evitar rodízio de água na Grande Aracaju",
-   "s": "Barragem do Poxim em nível de alerta Clécio Martins/Governo de Sergipe Uma reunião com membros da Câmara Técnica de Enfrentamento ao El Niño, coordenada pelo...",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/11/el-nino-sergipe.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T12:35:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Homem preso confessa que matou prefeito de Rio Bonito",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/homem-preso-confessa-que-matou-prefeito-de-rio-bonito/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T20:55:00-03:00"
+  },
+  {
+   "t": "Ministério Público apura presença de borracharia e banca de churrasquinho em área de preservação de Manaus",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/11/ministerio-publico-apura-presenca-de-borracharia-e-banca-de-churrasquinho-em-area-de-preservacao-de-manaus.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T20:51:00-03:00"
+  },
+  {
+   "t": "Ceia de Natal fica mais cara: alimentos em casa sobem 8% em 12 meses, e porco e azeite ajudam a economizar",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/ceia-de-natal-fica-mais-cara-alimentos-em-casa-sobem-8percent-em-12-meses-e-porco-e-azeite-ajudam-a-economizar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T20:50:00-03:00"
+  },
+  {
+   "t": "Fachin diz zelar pela imagem do STF e não deixar “nada debaixo do tapete”",
+   "u": "https://www.cnnbrasil.com.br/politica/fachin-diz-zelar-pela-imagem-do-stf-e-nao-deixar-nada-debaixo-do-tapete/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T20:50:00-03:00"
+  },
+  {
+   "t": "Resultados das Loterias Caixa",
+   "u": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T20:49:00-03:00"
+  },
+  {
+   "t": "Morte de contador: suspeito do crime morre em ação da polícia",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/11/morte-de-contador-suspeito-do-crime-morre-em-acao-da-policia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T20:48:00-03:00"
+  },
+  {
+   "t": "China habilita mais sete estabelecimentos brasileiros para exportação de carnes, diz ministério",
+   "u": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/11/china-habilita-mais-sete-estabelecimentos-brasileiros-para-exportacao-de-carnes-diz-ministerio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T20:47:00-03:00"
+  },
+  {
+   "t": "Justiça solta técnico de enfermagem investigado por 3 mortes na UTI de Santa Casa em SP",
+   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/11/justica-solta-tecnico-de-enfermagem-investigado-por-3-mortes-na-uti-de-santa-casa-em-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T20:47:00-03:00"
+  },
+  {
+   "t": "Chuva em SP: 500 desabrigados, alerta na capital e vítima atingida por raio",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/chuva-em-sp-500-desabrigados-alerta-na-capital-e-vitima-atingida-por-raio/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T20:47:00-03:00"
+  },
   {
    "t": "Polícia prende suspeita de participação em morte de mulher trans encontrada esquartejada em malas",
    "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/11/policia-prende-suspeita-de-participacao-em-morte-de-mulher-trans-encontrada-esquartejada-em-malas.ghtml",
@@ -795,6 +849,12 @@
    "dt": "2026-12-11T20:35:00-03:00"
   },
   {
+   "t": "Ex-sócio de Vorcaro, Augusto Lima é internado em Brasília após mal-estar",
+   "u": "https://www.cnnbrasil.com.br/politica/ex-socio-de-vorcaro-augusto-lima-e-internado-em-brasilia-apos-mal-estar/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T20:32:00-03:00"
+  },
+  {
    "t": "Deslizamento de terra derruba casa na Grande SP; bombeiros fazem buscas por duas pessoas da mesma família",
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/deslizamento-de-terra-derruba-casa-na-grande-sp-bombeiros-fazem-buscas-por-duas-pessoas-da-mesma-familia.ghtml",
    "f": "g1",
@@ -805,6 +865,12 @@
    "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/11/cleitinho-anuncia-daiana-castilho-para-cultura-e-daniel-nepomuceno-para-turismo-de-minas.ghtml",
    "f": "g1",
    "dt": "2026-12-11T20:26:00-03:00"
+  },
+  {
+   "t": "Livros vencedores do Prêmio Sesc de Literatura 2026 são lançados no RJ",
+   "u": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/livros-vencedores-do-premio-sesc-de-literatura-2026-sao-lancados-no-rj",
+   "f": "Agência Brasil",
+   "dt": "2026-12-11T20:25:00-03:00"
   },
   {
    "t": "PEC busca reequilibrar recursos entre partidos, diz especialista à CNN",
@@ -889,72 +955,6 @@
    "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/homem-morre-e-policia-apreende-explosivos-em-sao-paulo/",
    "f": "CNN Brasil",
    "dt": "2026-12-11T20:09:00-03:00"
-  },
-  {
-   "t": "Queda na criação de empregos mostra sinal de desaceleração da economia",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/queda-na-criacao-de-empregos-mostra-sinal-de-desaceleracao-da-economia/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T20:09:00-03:00"
-  },
-  {
-   "t": "Congresso promulga emenda constitucional do ajuste fiscal",
-   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-do-ajuste-fiscal-0",
-   "f": "Agência Brasil",
-   "dt": "2026-12-11T20:08:00-03:00"
-  },
-  {
-   "t": "Deslizamento de terra atinge três carros e interdita duas casas em Serra Negra",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/11/deslizamento-de-terra-atinge-tres-carros-e-interdita-duas-casas-em-serra-negra.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T20:06:00-03:00"
-  },
-  {
-   "t": "Efeito China: Renault vai vender mais duas marcas chinesas no Brasil",
-   "u": "https://g1.globo.com/carros/noticia/2026/12/11/renault-zeekr-lynk-co-brasil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T20:00:00-03:00"
-  },
-  {
-   "t": "Adamantina confirma caso de esporotricose humana; doença é causada por fungos",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/11/adamantina-confirma-caso-de-esporotricose-humana-doenca-e-causada-por-fungos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T19:59:00-03:00"
-  },
-  {
-   "t": "Gonet vê prazo insuficiente e pede que STF adie início da escala 5×2",
-   "u": "https://www.cnnbrasil.com.br/politica/gonet-ve-prazo-insuficiente-e-pede-que-stf-adie-inicio-da-escala-5x2/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T19:59:00-03:00"
-  },
-  {
-   "t": "Momento é de ser seletivo com títulos de crédito privado, diz economista",
-   "u": "https://www.cnnbrasil.com.br/economia/investimentos/momento-e-de-ser-seletivo-com-titulos-de-credito-privado-diz-economista/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T19:56:00-03:00"
-  },
-  {
-   "t": "Um ano após lançamento, plataforma de compensação ambiental da Prefeitura do Rio segue incompleta",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/um-ano-apos-lancamento-plataforma-de-compensacao-ambiental-da-prefeitura-do-rio-segue-incompleta.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T19:56:00-03:00"
-  },
-  {
-   "t": "VÍDEO: Professor agride dois estudantes dentro de sala de aula em colégio estadual do Paraná",
-   "u": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/11/video-professor-agride-dois-estudantes-dentro-de-sala-de-aula-em-colegio-estadual-do-parana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T19:55:00-03:00"
-  },
-  {
-   "t": "Dólar elevado pode ofuscar investimentos em títulos do Tesouro Americano",
-   "u": "https://www.cnnbrasil.com.br/economia/investimentos/dolar-elevado-pode-ofuscar-investimentos-em-titulos-do-tesouro-americano/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T19:53:00-03:00"
-  },
-  {
-   "t": "Segurança é condenado a 16 anos de prisão por matar homem negro dentro de supermercado em Santo André",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/seguranca-e-condenado-a-16-anos-de-prisao-por-matar-homem-negro-dentro-de-supermercado-em-santo-andre.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T19:53:00-03:00"
   }
  ]
 }
