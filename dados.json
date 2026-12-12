@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T23:55:00-03:00",
+ "atualizado": "2026-12-12T00:05:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -591,13 +591,6 @@
   "u": "https://open-meteo.com/",
   "dias": [
    [
-    "2026-12-11",
-    25,
-    37,
-    "Garoa",
-    43
-   ],
-   [
     "2026-12-12",
     26,
     37,
@@ -624,6 +617,13 @@
     38,
     "Garoa",
     22
+   ],
+   [
+    "2026-12-16",
+    27,
+    40,
+    "Sol com poucas nuvens",
+    39
    ]
   ]
  },
@@ -719,6 +719,13 @@
  "voz_t": "fa90aa6a01",
  "urgente": [
   {
+   "t": "Vídeo mostra queda de raios durante tempestade que deixou um morto e três feridos em praia de SP",
+   "s": "Tempestade com queda de raios deixou um morto e três feridos em praia de SP Uma câmera de monitoramento registrou a queda de dois raios durante a tempestade...",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/12/video-mostra-queda-de-raios-durante-tempestade-que-deixou-um-morto-e-tres-feridos-em-praia-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T00:00:00-03:00"
+  },
+  {
    "t": "Justiça solta técnico de enfermagem investigado por 3 mortes na UTI de Santa Casa em SP",
    "s": "Justiça soltou o técnico de enfermagem Flávio Gilberto Antônio da Silva Simão, de 43 anos, investigado por 3 mortes na UTI da Santa Casa Redes...",
    "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/11/justica-solta-tecnico-de-enfermagem-investigado-por-3-mortes-na-uti-de-santa-casa-em-sp.ghtml",
@@ -766,16 +773,81 @@
    "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/11/tempestade-deixa-tres-feridos-em-praia-de-sp-homem-morreu-apos-ser-atingido-por-raio.ghtml",
    "f": "g1",
    "dt": "2026-12-11T16:40:00-03:00"
-  },
-  {
-   "t": "Acidente entre caminhão e van deixa sete feridos em Bangu, na Zona Oeste do Rio",
-   "s": "Acidente entre caminhão e van deixou sete feridos em Bangu Reprodução Sete pessoas, entre elas uma criança, ficaram feridas em um acidente envolvendo um...",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/acidente-entre-caminhao-e-van-deixa-feridos-em-bangu-na-zona-oeste-do-rio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T14:05:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Macaé reforça combate à violência contra a mulher nos 21 Dias de Ativismo",
+   "u": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/prefeitura-de-macae/capital-de-energia-e-do-orgulho-de-ser-macaense/noticia/2026/12/12/macae-reforca-combate-a-violencia-contra-a-mulher-nos-21-dias-de-ativismo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T00:01:00-03:00"
+  },
+  {
+   "t": "Mudança de vida após infarto leva produtor mineiro a criar vinho premiado em Londres",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/12/mudanca-de-vida-apos-infarto-leva-produtor-mineiro-a-criar-vinho-premiado-em-londres.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T00:00:00-03:00"
+  },
+  {
+   "t": "Vídeo mostra queda de raios durante tempestade que deixou um morto e três feridos em praia de SP",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/12/video-mostra-queda-de-raios-durante-tempestade-que-deixou-um-morto-e-tres-feridos-em-praia-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T00:00:00-03:00"
+  },
+  {
+   "t": "Temporais atingem Paraná e Santa Catarina neste sábado; SP terá chuva forte à tarde",
+   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/12/temporais-atingem-parana-e-santa-catarina-neste-sabado-sp-tera-chuva-forte-a-tarde.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T00:00:00-03:00"
+  },
+  {
+   "t": "Doação de empresas para campanhas: por que STF proibiu em 2015 medida agora retomada pela Câmara",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/12/doacao-empresas-stf-entenda.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T00:00:00-03:00"
+  },
+  {
+   "t": "Polícia de SP investiga ex-presidente da Gaviões da Fiel por ameaçar Yuri Alberto e André, do Corinthians: 'Vamos pôr o terror'",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/12/policia-de-sp-investiga-ex-presidente-da-gavioes-da-fiel-por-ameacar-yuri-alberto-e-andre-do-corinthians-vamos-por-o-terror.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T00:00:00-03:00"
+  },
+  {
+   "t": "Barco que naufragou no RS tinha 53 anos e navegava há 27 dias; Marinha busca por 15 desaparecidos",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/12/barco-naufragou-rs-navegava-marinha-busca-desaparecidos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T00:00:00-03:00"
+  },
+  {
+   "t": "Geminídeas: chuva de meteoros mais intensa do ano terá pico neste domingo; veja como observar",
+   "u": "https://g1.globo.com/ciencia/noticia/2026/12/12/geminideas-chuva-de-meteoros-mais-intensa-do-ano-tera-pico-neste-domingo-veja-como-observar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T00:00:00-03:00"
+  },
+  {
+   "t": "Candidato vai voltar a receber doação de empresas? Entenda o que muda com medida aprovada pelo Congresso",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/12/candidato-vai-voltar-a-receber-doacao-de-empresas-entenda-o-que-muda-com-medida-aprovada-pelo-congresso.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T00:00:00-03:00"
+  },
+  {
+   "t": "Governadores eleitos anunciam parentes para secretarias enquanto STF julga nepotismo",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/12/governadores-eleitos-anunciam-parentes-para-secretarias-enquanto-stf-julga-nepotismo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T00:00:00-03:00"
+  },
+  {
+   "t": "Sócio sobreviveu a acidente que matou engenheira de SC grávida de 6 meses no Paraná",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/12/socio-sobreviveu-acidente-matou-engenheira-sc-gravida-6-meses-parana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T00:00:00-03:00"
+  },
+  {
+   "t": "Além de ministério de articulação política, MDB pode ficar com a liderança de governo no Congresso",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/12/alem-de-ministerio-de-articulacao-politica-mdb-pode-ficar-com-a-lideranca-de-governo-no-congresso.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T00:00:00-03:00"
+  },
   {
    "t": "Dia de Sorte hoje: resultado do concurso 1370 e números sorteados",
    "u": "https://g1.globo.com/loterias/dia-de-sorte/noticia/2026/12/11/dia-de-sorte-hoje-resultado-do-concurso-1370-e-numeros-sorteados.ghtml",
@@ -883,78 +955,6 @@
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/11/carreta-tomba-na-bahia.ghtml",
    "f": "g1",
    "dt": "2026-12-11T21:40:00-03:00"
-  },
-  {
-   "t": "Brasil cumprimenta Eisenkot e diz que espera que novo governo de Israel trabalhe pela paz no Oriente Médio",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/11/brasil-cumprimenta-eisenkot-e-diz-que-espera-que-novo-governo-de-israel-trabalhe-pela-paz-no-oriente-medio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T21:39:00-03:00"
-  },
-  {
-   "t": "STF vai dar palavra final sobre financiamento privado de campanhas",
-   "u": "https://www.cnnbrasil.com.br/politica/stf-vai-dar-palavra-final-sobre-financiamento-privado-de-campanhas/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T21:35:00-03:00"
-  },
-  {
-   "t": "São Paulo não teve um único dia sem registro de chuva desde outubro",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/sao-paulo-nao-teve-um-unico-dia-sem-registro-de-chuva-desde-outubro/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T21:34:00-03:00"
-  },
-  {
-   "t": "Estado americano declara situação de emergência após onda de ataques cibernéticos",
-   "u": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/11/estado-americano-declara-situacao-de-emergencia-apos-onda-de-ataques-ciberneticos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T21:33:00-03:00"
-  },
-  {
-   "t": "Motociclista fica em estado grave após bater em carro e moto pegar fogo em avenida de Campo Grande",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/11/motociclista-fica-em-estado-grave-apos-bater-em-carro-e-moto-pegar-fogo-em-avenida-de-campo-grande.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T21:31:00-03:00"
-  },
-  {
-   "t": "MP do Paraná denuncia 12 investigados por venda de carros apreendidos",
-   "u": "https://www.cnnbrasil.com.br/nacional/sul/pr/mp-do-parana-denuncia-12-investigados-por-venda-de-carros-apreendidos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T21:31:00-03:00"
-  },
-  {
-   "t": "Resumão diário do JN: Congresso aprova pacote fiscal; Marinha busca desaparecidos de naufrágio no RS; produtor é condenado por assassinato do ator Jeff Machado",
-   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/resumao-diario-do-jn-congresso-aprova-pacote-fiscal-marinha-busca-desaparecidos-de-naufragio-no-rs-produtor-e-condenado-por-assassinato-do-ator-jeff-machado.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T21:30:00-03:00"
-  },
-  {
-   "t": "Ação militar dos EUA em Cuba aguarda aprovação de Trump e pode acontecer antes do Ano Novo, diz revista",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/acao-militar-dos-eua-em-cuba-aguarda-aprovacao-de-trump-e-pode-acontecer-antes-do-ano-novo-diz-revista.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T21:27:00-03:00"
-  },
-  {
-   "t": "Casal morre após carretas baterem de frente na BR-242, na Bahia",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/11/acidente-na-ba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T21:27:00-03:00"
-  },
-  {
-   "t": "Prefeitura de SP encaminha proposta para mudar gestão do Bilhete Único; vice-prefeito critica iniciativa nas redes sociais",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/prefeitura-de-sp-encaminha-proposta-para-mudar-gestao-do-bilhete-unico-vice-prefeito-critica-iniciativa-nas-redes-sociais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T21:25:00-03:00"
-  },
-  {
-   "t": "MP abre investigação sobre paralisação de ônibus em BH e cobra circulação de frota mínima",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/11/mp-abre-investigacao-sobre-paralisacao-de-onibus-em-bh-e-cobra-circulacao-de-frota-minima.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T21:14:00-03:00"
-  },
-  {
-   "t": "Supermercados e atacados anunciam redução do horário de funcionamento na Bahia com escala 5x2",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/11/supermercados-e-atacados-com-escala-5x2.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T21:13:00-03:00"
   }
  ]
 }
