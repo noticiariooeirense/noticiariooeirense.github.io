@@ -1,6 +1,20 @@
 {
- "atualizado": "2026-12-12T09:14:00-03:00",
+ "atualizado": "2026-12-12T09:24:00-03:00",
  "noticias": [
+  {
+   "c": "Polícia",
+   "lo": 1,
+   "d": "2026-12-12",
+   "h": "09h15",
+   "t": "Homem fica gravemente ferido em acidente de moto em Oeiras",
+   "s": "Um homem de 32 anos ficou gravemente ferido após sofrer um acidente de motocicleta na tarde desta sexta-feira (11), na Avenida Transamazônica, no bairro",
+   "f": "Portal Integração",
+   "u": "https://portalintegracao.com.br/homem-fica-gravemente-ferido-em-acidente-de-moto-em-oeiras/",
+   "k": "road",
+   "id": 100,
+   "p": "n/100-homem-fica-gravemente-ferido-em-acidente-de-moto-em-oeiras.html",
+   "pi": "n/100.jpg"
+  },
   {
    "c": "Polícia",
    "lo": 1,
@@ -550,20 +564,6 @@
    "id": 29,
    "p": "n/29-suspeito-de-fraudar-concurso-da-pm-do-piaui-e-preso-na-rodoviaria-de-t.html",
    "pi": "n/29.jpg"
-  },
-  {
-   "c": "Economia",
-   "lo": 1,
-   "d": "2026-12-07",
-   "h": "10h45",
-   "t": "Óticas Canoa comemora cinco anos em Oeiras com sorteio de viagem a Canoa Quebrada",
-   "s": "A loja marcou o aniversário com um sorteio pelo Instagram no sábado, que deu uma viagem com acompanhante ao litoral do Ceará e uma camisa de time a clientes da...",
-   "f": "Portal Integração",
-   "u": "https://portalintegracao.com.br/oticas-canoa-celebra-cinco-anos-com-sorteio-de-premios-e-viagem-para-canoa-quebrada/",
-   "k": "money",
-   "id": 30,
-   "p": "n/30-oticas-canoa-comemora-cinco-anos-em-oeiras-com-sorteio-de-viagem-a-can.html",
-   "pi": "n/30.jpg"
   }
  ],
  "agenda": [
@@ -715,8 +715,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612120802",
- "voz_t": "f15c080fbe",
+ "voz": "202612120924",
+ "voz_t": "9dc232ca99",
  "urgente": [
   {
    "t": "Explosão em fábrica da Sérvia deixa mortos e mais de mil feridos",
@@ -777,6 +777,24 @@
  ],
  "nacional": [
   {
+   "t": "Alto Tietê registra queda de 42% nos incêndios de janeiro a outubro de 2026",
+   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/12/alto-tiete-registra-queda-de-42percent-nos-incendios-de-janeiro-a-outubro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T09:19:00-03:00"
+  },
+  {
+   "t": "Salvador recebe I Congresso Brasileiro de Segurança Pública e Defesa Social",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/salvador-recebe-i-congresso-brasileiro-de-seguranca-publica-e-defesa-social.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T09:16:00-03:00"
+  },
+  {
+   "t": "Senado dos EUA aprova financiamento para evitar paralisação do governo",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/12/senado-dos-eua-aprova-financiamento-para-evitar-paralisacao-do-governo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T09:15:00-03:00"
+  },
+  {
    "t": "Homem é preso suspeito de assaltar loja na Barra, em Salvador; simulacro de arma e dinheiro foram apreendidos",
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/homem-e-preso-suspeito-de-assaltar-loja-na-barra-em-salvador-simulacro-de-arma-e-dinheiro-foram-apreendidos.ghtml",
    "f": "g1",
@@ -835,6 +853,12 @@
    "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/12/orquestra-de-migrantes-que-se-apresentou-no-the-town-faz-show-em-ate-15-idiomas-no-interior-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-12T08:48:00-03:00"
+  },
+  {
+   "t": "Pesquisadora defende trabalho permanente contra incêndios na Amazônia",
+   "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pesquisadora-defende-trabalho-permanente-contra-incendios-na-amazonia",
+   "f": "Agência Brasil",
+   "dt": "2026-12-12T08:45:00-03:00"
   },
   {
    "t": "Operação resgata 29 trabalhadores em condições análogas à escravidão em quatro cidades do RN",
@@ -931,30 +955,6 @@
    "u": "https://g1.globo.com/carros/noticia/2026/12/12/acidente-yann-bisseck-lamborghini-conheca-o-carro.ghtml",
    "f": "g1",
    "dt": "2026-12-12T08:02:00-03:00"
-  },
-  {
-   "t": "Percentual de domicílios com moradores que viajaram cresce no Acre em 2025, aponta IBGE",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/12/percentual-de-domicilios-com-moradores-que-viajaram-cresce-no-acre-em-2025-aponta-ibge.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T08:00:00-03:00"
-  },
-  {
-   "t": "Mãe se emociona e não segura o choro ao ver filho fardado durante curso de formação da PM no TO; VÍDEO",
-   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/12/mae-se-emociona-e-nao-segura-o-choro-ao-ver-filho-fardado-durante-curso-de-formacao-da-pm-no-to-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T08:00:00-03:00"
-  },
-  {
-   "t": "Poços de cidade do interior de SP têm água com alta concentração de substâncias minerais; entenda",
-   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/12/pocos-de-cidade-do-interior-de-sp-tem-agua-com-alta-concentracao-de-substancias-minerais-entenda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T08:00:00-03:00"
-  },
-  {
-   "t": "Estou endividado: por onde começar a renegociar minhas dívidas?",
-   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/estou-endividado-por-onde-comecar-a-renegociar-minhas-dividas/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T08:00:00-03:00"
   }
  ]
 }
