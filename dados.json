@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T12:06:00-03:00",
+ "atualizado": "2026-12-12T12:12:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,16 +777,52 @@
  ],
  "nacional": [
   {
+   "t": "Assista ao Link Vanguarda ao vivo no g1",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/ao-vivo/assista-ao-link-vanguarda-ao-vivo-no-g1.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T12:07:00-03:00"
+  },
+  {
+   "t": "Lula aparece com olhos vermelhos em live após cirurgia nas pálpebras; entenda o procedimento",
+   "u": "https://g1.globo.com/saude/noticia/2026/12/12/lula-olhos-vermelhos-live-entenda-blefaroplastia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T12:05:00-03:00"
+  },
+  {
+   "t": "Lula fala em 'reforma política' e 'reforma do Judiciário' e diz que enviará projeto contra supersalários",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/12/lula-fala-em-reforma-politica-e-reforma-do-judiciario-e-diz-que-enviara-projeto-contra-supersalarios.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T12:04:00-03:00"
+  },
+  {
    "t": "VÍDEOS: GR1 de sábado, 12 de dezembro de 2026",
    "u": "https://g1.globo.com/pe/petrolina-regiao/edicao/2026/12/12/videos-gr1-de-sabado-12-de-dezembro-de-2026.ghtml",
    "f": "g1",
    "dt": "2026-12-12T12:01:00-03:00"
   },
   {
+   "t": "BCE considera “criptografia ágil” para proteger euro digital",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/bce-considera-criptografia-agil-para-proteger-euro-digital/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T12:00:00-03:00"
+  },
+  {
+   "t": "Lula diz que enviará projeto sobre supersalários na segunda-feira (14)",
+   "u": "https://www.cnnbrasil.com.br/politica/lula-diz-que-enviara-projeto-sobre-supersalarios-na-segunda-feira-14/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T11:59:00-03:00"
+  },
+  {
    "t": "Prefeitura de São José suspende edital para contratar empresa para 2ª fase da Linha Verde",
    "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/12/prefeitura-de-sao-jose-suspende-edital-para-contratacao-de-empresa-para-2a-fase-da-linha-verde.ghtml",
    "f": "g1",
    "dt": "2026-12-12T11:59:00-03:00"
+  },
+  {
+   "t": "Superintendente do Dnit em MG é afastado suspeito de fraude em licitações",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/superintendente-do-dnit-em-mg-e-afastado-suspeito-de-fraude-em-licitacoes/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T11:58:00-03:00"
   },
   {
    "t": "VÍDEO: anta e filhote são flagrados se alimentando em floresta de Tapiraí",
@@ -855,6 +891,24 @@
    "dt": "2026-12-12T11:47:00-03:00"
   },
   {
+   "t": "VÍDEO: raios atingem faixa de areia durante tempestade em Praia Grande",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/video-raios-atingem-faixa-de-areia-durante-tempestade-em-praia-grande/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T11:44:00-03:00"
+  },
+  {
+   "t": "Justiça bloqueia R$ 8,68 mi de investigados por fraude no Dnit em MG e PA",
+   "u": "https://www.cnnbrasil.com.br/noticias/justica-bloqueia-r-868-mi-de-investigados-por-fraude-no-dnit-em-mg-e-pa/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T11:44:00-03:00"
+  },
+  {
+   "t": "Cristiano Ronaldo Jr. está perto de contrato milionário com Al-Nassr",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/cristiano-ronaldo-jr-esta-perto-de-contrato-milionario-com-al-nassr/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T11:43:00-03:00"
+  },
+  {
    "t": "Morre em Aracaju ex-editor de imagens da TV Sergipe Herivaldo de Matos",
    "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/12/morre-herivaldo-de-matos-aracaju.ghtml",
    "f": "g1",
@@ -901,60 +955,6 @@
    "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/12/marinha-nota-destrocos-pesqueiro-naufragio.ghtml",
    "f": "g1",
    "dt": "2026-12-12T11:36:00-03:00"
-  },
-  {
-   "t": "Estradas de Cunha e Silveiras têm quedas de asfalto após temporal",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/12/estradas-de-cunha-e-silveiras-tem-quedas-de-parte-do-asfalto-apos-temporal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T11:36:00-03:00"
-  },
-  {
-   "t": "'Sensação de alma lavada', diz mãe de Jeff Machado após assassino do filho ser condenado a 44 anos de prisão",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/12/sensacao-alma-lavada-mae-jeff-machado-assassino-filho-condenado-44-anos-prisao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T11:35:00-03:00"
-  },
-  {
-   "t": "Policial penal é baleado na cabeça por bandidos em frente à emissora em SP",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/policial-penal-e-baleado-na-cabeca-por-bandidos-em-frente-a-emissora-em-sp/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T11:35:00-03:00"
-  },
-  {
-   "t": "Motociclista morre após batida com carro e barreira de concreto na Rodovia Armando Salles Oliveira em Pitangueiras, SP",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/12/motociclista-morre-apos-batida-com-carro-e-barreira-de-concreto-na-rodovia-armando-salles-oliveira-em-pitangueiras-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T11:33:00-03:00"
-  },
-  {
-   "t": "Suéllen Rosim não é localizada e Câmara de Bauru adia sessões de julgamento de cassação",
-   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/12/camara-de-bauru-adia-sessoes-de-julgamento-de-cassacao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T11:33:00-03:00"
-  },
-  {
-   "t": "Projeto incentiva apadrinhamento de 'cartinhas' de cães de abrigo em Macapá",
-   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/12/projeto-incentiva-apadrinhamento-de-cartinhas-de-caes-de-abrigo-em-macapa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T11:32:00-03:00"
-  },
-  {
-   "t": "José Sarney é internado em hospital de São Luís para tratar infecção",
-   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/12/jose-sarney-e-internado-em-hospital-de-sao-luis-para-tratar-infeccao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T11:32:00-03:00"
-  },
-  {
-   "t": "10 casos de mpox são confirmados no PI, diz Sesapi; órgão alerta para pacientes que não cumprem o isolamento",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/12/mpox-no-pi.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T11:32:00-03:00"
-  },
-  {
-   "t": "Assista ao Gazeta Meio Dia",
-   "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-gazeta-meio-dia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T11:31:00-03:00"
   }
  ]
 }
