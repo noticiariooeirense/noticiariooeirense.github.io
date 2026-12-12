@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T11:56:00-03:00",
+ "atualizado": "2026-12-12T12:06:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -719,6 +719,13 @@
  "voz_t": "8270e43d6a",
  "urgente": [
   {
+   "t": "Primeiro-ministro da Bélgica renuncia e aprofunda crise política no país",
+   "s": "Primeiro-ministro da Bélgica, Bart De Wever, renuncia ao cargo.",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/12/primeiro-ministro-da-belgica-renuncia-e-aprofunda-crise-politica-no-pais.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:54:00-03:00"
+  },
+  {
    "t": "Imagens de drones mostram incêndio após explosão em fábrica na Sérvia",
    "s": "Pelo menos 11 pessoas morreram e mais de 1.600 ficaram feridas na tragédia perto de Belgrado, capital do país europeu",
    "u": "https://www.cnnbrasil.com.br/internacional/imagens-de-drones-mostram-incendio-apos-explosao-em-fabrica-na-servia/",
@@ -766,16 +773,69 @@
    "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/12/video-mostra-queda-de-raios-durante-tempestade-que-deixou-um-morto-e-tres-feridos-em-praia-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-12T00:00:00-03:00"
-  },
-  {
-   "t": "Justiça solta técnico de enfermagem investigado por 3 mortes na UTI de Santa Casa em SP",
-   "s": "Justiça soltou o técnico de enfermagem Flávio Gilberto Antônio da Silva Simão, de 43 anos, investigado por 3 mortes na UTI da Santa Casa Redes...",
-   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/11/justica-solta-tecnico-de-enfermagem-investigado-por-3-mortes-na-uti-de-santa-casa-em-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T20:47:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "VÍDEOS: GR1 de sábado, 12 de dezembro de 2026",
+   "u": "https://g1.globo.com/pe/petrolina-regiao/edicao/2026/12/12/videos-gr1-de-sabado-12-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T12:01:00-03:00"
+  },
+  {
+   "t": "Prefeitura de São José suspende edital para contratar empresa para 2ª fase da Linha Verde",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/12/prefeitura-de-sao-jose-suspende-edital-para-contratacao-de-empresa-para-2a-fase-da-linha-verde.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:59:00-03:00"
+  },
+  {
+   "t": "VÍDEO: anta e filhote são flagrados se alimentando em floresta de Tapiraí",
+   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/12/video-anta-e-filhote-sao-flagrados-se-alimentando-em-floresta-de-tapirai.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:58:00-03:00"
+  },
+  {
+   "t": "Amigas há 50 anos, idosas viralizam ao cantar músicas católicas e conquistam público jovem na internet",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/12/amigas-viralizam-cantando-musicas-catolicas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:57:00-03:00"
+  },
+  {
+   "t": "Dois homens condenados por estupro de vulnerável são presos no interior do Amazonas",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/12/dois-homens-condenados-por-estupro-de-vulneravel-sao-presos-no-interior-do-amazonas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:56:00-03:00"
+  },
+  {
+   "t": "Assista aos telejornais da TV Liberal",
+   "u": "https://g1.globo.com/pa/para/ao-vivo/assista-aos-telejornais-da-tv-liberal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:56:00-03:00"
+  },
+  {
+   "t": "Primeiro-ministro da Bélgica renuncia e aprofunda crise política no país",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/12/primeiro-ministro-da-belgica-renuncia-e-aprofunda-crise-politica-no-pais.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:54:00-03:00"
+  },
+  {
+   "t": "Do oeste do Pará para o Chile: RAWI e DJ Pedrita fazem show em festival internacional neste sábado",
+   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/12/do-oeste-do-para-para-o-chile-rawi-e-dj-pedrita-fazem-show-em-festival-internacional-neste-sabado.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:54:00-03:00"
+  },
+  {
+   "t": "Famílias acampam às margens da MGC-497 e protesto provoca bloqueio na rodovia",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/12/familias-acampam-as-margens-da-mgc-497-e-protesto-provoca-bloqueio-na-rodovia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:53:00-03:00"
+  },
+  {
+   "t": "Dois novos radares vão entrar em operação em Feira de Santana; veja trechos",
+   "u": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/12/radares-em-feira-de-santana-veja-trechos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:52:00-03:00"
+  },
   {
    "t": "Homem é preso em flagrante suspeito de estuprar adolescente em Castanhal, no Pará",
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/12/homem-e-preso-em-flagrante-suspeito-de-estuprar-adolescente-em-castanhal-no-para.ghtml",
@@ -895,66 +955,6 @@
    "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-gazeta-meio-dia.ghtml",
    "f": "g1",
    "dt": "2026-12-12T11:31:00-03:00"
-  },
-  {
-   "t": "Assista ao JRO1 deste sábado, 12",
-   "u": "https://g1.globo.com/ro/rondonia/ao-vivo/assista-ao-jro1-deste-sabado-12.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T11:31:00-03:00"
-  },
-  {
-   "t": "Caminhão caçamba tomba em viaduto de Aracaju",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/12/caminhao-cacamba-tomba-em-viaduto-de-aracaju.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T11:31:00-03:00"
-  },
-  {
-   "t": "Mestre Zui, Nádia Maia, Quinteto Violado e Gilvan Mendes são homenageados na Calçada da Fama do Forró",
-   "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/12/mestre-zui-nadia-maia-quinteto-violado-e-gilvan-mendes-sao-homenageados-na-calcada-da-fama-do-forro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T11:30:00-03:00"
-  },
-  {
-   "t": "Pai e sergipano: saiba quem era o homem que morreu após ser atingido por raio quando trabalhava na praia em SP",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/12/saiba-quem-era-o-homem-que-morreu-apos-ser-atingido-por-raio-enquanto-trabalhava-na-praia-no-litoral-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T11:29:00-03:00"
-  },
-  {
-   "t": "Ataques hackers expõem dados de mais de 575 mil passageiros de companhias aéreas na Europa",
-   "u": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/12/ataques-hackers-companhias-aereas-europa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T11:29:00-03:00"
-  },
-  {
-   "t": "EPTV 1 Piracicaba ao vivo",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/ao-vivo/eptv-1-piracicaba-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T11:29:00-03:00"
-  },
-  {
-   "t": "Fãs lamentam morte de macaquinho Punch em zoológico no Japão",
-   "u": "https://www.cnnbrasil.com.br/internacional/fas-lamentam-morte-de-macaquinho-punch-em-zoologico-no-japao/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T11:28:00-03:00"
-  },
-  {
-   "t": "Eleição suplementar em Narandiba: TRE nega recurso de chapa mais votada e mantém candidatura anulada",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/12/eleicao-suplementar-em-narandiba-tre-nega-recurso-de-chapa-mais-votada-e-mantem-candidatura-anulada.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T11:27:00-03:00"
-  },
-  {
-   "t": "Homem com perna imobilizada é preso após descumprir medida protetiva contra avó de 77 anos em Manaus",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/12/homem-com-perna-imobilizada-e-preso-apos-descumprir-medida-protetiva-contra-avo-de-77-anos-em-manaus.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T11:26:00-03:00"
-  },
-  {
-   "t": "Colisão entre dois carros deixa quatro pessoas feridas na BR-324, na Bahia",
-   "u": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/12/acidente-deixa-quatro-pessoas-feridas-na-br-324-na-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T11:24:00-03:00"
   }
  ]
 }
