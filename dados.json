@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T10:45:00-03:00",
+ "atualizado": "2026-12-12T10:55:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,6 +777,18 @@
  ],
  "nacional": [
   {
+   "t": "Deputado estadual de Rondônia, Jean Oliveira é condenado por corrupção",
+   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/12/deputado-estadual-de-ro-e-condenado-por-corrupcao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T10:44:00-03:00"
+  },
+  {
+   "t": "Assista ao EPTV1",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv1.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T10:42:00-03:00"
+  },
+  {
    "t": "Jovem que teve reação alérgica grave após cheirar pimenta é internada em Goiânia",
    "u": "https://g1.globo.com/go/goias/noticia/2026/12/12/jovem-que-teve-reacao-alergica-grave-apos-cheirar-pimenta-e-internada-em-goiania.ghtml",
    "f": "g1",
@@ -867,6 +879,12 @@
    "dt": "2026-12-12T10:18:00-03:00"
   },
   {
+   "t": "TV Brasil transmite final da Copinha F entre Fluminense e Ferroviária",
+   "u": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/tv-brasil-transmite-final-da-copinha-f-entre-fluminense-e-ferroviaria",
+   "f": "Agência Brasil",
+   "dt": "2026-12-12T10:17:00-03:00"
+  },
+  {
    "t": "Gabigol se declara e responde sobre futuro entre Cruzeiro e Santos",
    "u": "https://www.cnnbrasil.com.br/esportes/futebol/santos/gabigol-se-declara-e-responde-sobre-futuro-entre-cruzeiro-e-santos/",
    "f": "CNN Brasil",
@@ -889,6 +907,12 @@
    "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/12/homem-em-moto-eletrica-morre-apos-ser-atingido-por-caminhao-no-litoral-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-12T10:15:00-03:00"
+  },
+  {
+   "t": "Prefeitura do Rio inicia neste domingo Operação Tolerância Zero",
+   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/prefeitura-do-rio-inicia-neste-domingo-operacao-tolerancia-zero",
+   "f": "Agência Brasil",
+   "dt": "2026-12-12T10:14:00-03:00"
   },
   {
    "t": "OMC vê comércio global de bens resiliente no 4º trimestre",
@@ -931,30 +955,6 @@
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/homem-vitima-sequestro-relampago-piabeta.ghtml",
    "f": "g1",
    "dt": "2026-12-12T10:01:00-03:00"
-  },
-  {
-   "t": "Entenda o que muda com o pacote de ajuste fiscal",
-   "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal",
-   "f": "Agência Brasil",
-   "dt": "2026-12-12T10:00:00-03:00"
-  },
-  {
-   "t": "Mulheres muçulmanas relatam insegurança com lei laica no Canadá",
-   "u": "https://www.cnnbrasil.com.br/internacional/mulheres-muculmanas-relatam-inseguranca-com-lei-laica-no-quebec/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T10:00:00-03:00"
-  },
-  {
-   "t": "Do contrato às chaves: como o cliente MRV é informado sobre cada etapa",
-   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/do-contrato-as-chaves-como-o-cliente-mrv-e-informado-sobre-cada-etapa/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T10:00:00-03:00"
-  },
-  {
-   "t": "Pinda inaugura nova Estação dos Bombeiros com estrutura moderna",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/prefeitura-de-pindamonhangaba/mais-noticias-pinda/noticia/2026/12/12/pinda-inaugura-nova-estacao-dos-bombeiros-com-estrutura-moderna.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T10:00:00-03:00"
   }
  ]
 }
