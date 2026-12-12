@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T08:23:00-03:00",
+ "atualizado": "2026-12-12T08:33:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,6 +777,24 @@
  ],
  "nacional": [
   {
+   "t": "Feira de adoção de animais e distribuição de mudas são realizadas em Várzea Grande (MT) neste sábado (12)",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/12/feira-de-adocao-de-animais-e-distribuicao-de-mudas-sao-realizadas-em-varzea-grande-mt-neste-sabado-12.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T08:26:00-03:00"
+  },
+  {
+   "t": "Em encontro com Valdemar, Flávio e Eduardo defendem PL mais ideológico",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/12/valdemar-encontra-eduardo-e-flavio-nos-eua-em-meio-a-racha-no-pl.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T08:23:00-03:00"
+  },
+  {
+   "t": "VÍDEO: loja de roupas é invadida e tem cerca de R$ 30 mil em peças furtadas em Cuiabá",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/12/video-loja-de-roupas-e-invadida-e-tem-cerca-de-r-30-mil-em-pecas-furtadas-em-cuiaba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T08:21:00-03:00"
+  },
+  {
    "t": "Animação produzida no Sertão de PE projeta futuro do Rio São Francisco daqui a 50 anos",
    "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/12/animacao-rio-sao-francisco-quase-seco.ghtml",
    "f": "g1",
@@ -855,6 +873,12 @@
    "dt": "2026-12-12T08:00:00-03:00"
   },
   {
+   "t": "Assista ao Bom Dia Sábado",
+   "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T07:56:00-03:00"
+  },
+  {
    "t": "Polícia prende três suspeitos durante operação contra furto de gado e fraude na venda de veículos no MA",
    "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/12/policia-prende-tres-suspeitos-durante-operacao-contra-furto-de-gado-e-fraude-na-venda-de-veiculos-no-ma.ghtml",
    "f": "g1",
@@ -931,30 +955,6 @@
    "u": "https://www.cnnbrasil.com.br/internacional/perda-de-caca-f-16-evidencia-riscos-crescentes-afirmam-autoridades-dos-eua/",
    "f": "CNN Brasil",
    "dt": "2026-12-12T07:00:00-03:00"
-  },
-  {
-   "t": "Torcedor do Botafogo preso exibiu calça do clube rival como 'troféu' após confronto com morte em SP",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/12/torcedor-do-botafogo-preso-exibiu-calca-do-clube-rival-como-trofeu-apos-confronto-com-morte-em-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T06:30:00-03:00"
-  },
-  {
-   "t": "Cidade no TO está entre os municípios com mais divórcios do que casamentos no Brasil",
-   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/12/cidade-no-to-esta-entre-os-municipios-com-mais-divorcios-do-que-casamentos-no-brasil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T06:30:00-03:00"
-  },
-  {
-   "t": "Chuva forte, vento e raios: veja como se proteger de tempestades na praia após morte em SP",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/12/chuva-forte-vento-e-raios-veja-como-se-proteger-de-tempestades-na-praia-apos-morte-em-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T06:29:00-03:00"
-  },
-  {
-   "t": "Mãe encontra perna de adulto no lugar do corpo da filha durante exumação em cemitério no litoral de SP",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/12/mae-encontra-perna-de-adulto-no-lugar-do-corpo-da-filha-durante-exumacao-em-cemiterio-no-litoral-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T06:29:00-03:00"
   }
  ]
 }
