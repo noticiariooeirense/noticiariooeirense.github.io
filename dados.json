@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T15:05:00-03:00",
+ "atualizado": "2026-12-12T15:15:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,6 +777,54 @@
  ],
  "nacional": [
   {
+   "t": "Idosa morre atropelada por moto ao atravessar na faixa de pedestres em Pederneiras; VÍDEO",
+   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/12/idosa-morre-atropelada-por-moto-ao-atravessar-na-faixa-de-pedestres-em-pederneiras-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T15:09:00-03:00"
+  },
+  {
+   "t": "Prefeitura alerta para falso agente de saúde que tenta vender aparelho ortopédico em Divinópolis",
+   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/12/prefeitura-alerta-para-falso-agente-de-saude-que-tenta-vender-aparelho-ortopedico-em-divinopolis.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T15:06:00-03:00"
+  },
+  {
+   "t": "Suspeito de homicídio e tentativa de homicídio é preso em Itatiaia",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/12/suspeito-de-homicidio-e-tentativa-de-homicidio-e-preso-em-itatiaia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T15:04:00-03:00"
+  },
+  {
+   "t": "Fed pode precisar ser mais agressivo se inflação piorar, diz Goolsbee",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/fed-pode-precisar-ser-mais-agressivo-se-inflacao-piorar-diz-goolsbee/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T15:02:00-03:00"
+  },
+  {
+   "t": "Artesão é multado em R$ 9,5 mil por vender partes de animais no interior de SP",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/12/artesao-e-multado-em-r-95-mil-por-vender-partes-de-animais-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T15:01:00-03:00"
+  },
+  {
+   "t": "Calendário do licenciamento de veículos em 2027 é divulgado pelo Detran na Paraíba; veja as datas",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/12/calendario-do-licenciamento-de-veiculos-em-2027-e-divulgado-pelo-detran-na-paraiba-veja-as-datas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T15:00:00-03:00"
+  },
+  {
+   "t": "Latino-americanos são atraídos por empregos falsos para Guerra da Ucrânia",
+   "u": "https://www.cnnbrasil.com.br/internacional/latino-americanos-sao-atraidos-por-empregos-falsos-para-guerra-da-ucrania/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T15:00:00-03:00"
+  },
+  {
+   "t": "RJ: Motorista é resgatado após ser feito refém por “Gangue do Mounjaro”",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/rj-motorista-e-resgatado-apos-ser-feito-refem-por-gangue-do-mounjaro/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T14:55:00-03:00"
+  },
+  {
    "t": "Promotores pedem prisão perpétua para Luigi Mangione por morte de CEO nos EUA",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/12/promotores-pedem-prisao-perpetua-para-luigi-mangione-por-morte-de-ceo-nos-eua.ghtml",
    "f": "g1",
@@ -907,54 +955,6 @@
    "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-inaugura-base-em-recife-para-agilizar-resposta-emergencias",
    "f": "Agência Brasil",
    "dt": "2026-12-12T14:09:00-03:00"
-  },
-  {
-   "t": "Ônibus pega fogo na BR-393 em Barra do Piraí",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/12/onibus-pega-fogo-na-br-393-em-barra-do-pirai.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T14:08:00-03:00"
-  },
-  {
-   "t": "Presidente Prudente divulga calendário de feriados e pontos facultativos de 2027; veja lista",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/12/presidente-prudente-divulga-calendario-de-feriados-e-pontos-facultativos-de-2027-veja-lista.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T14:06:00-03:00"
-  },
-  {
-   "t": "Macacos-prego aparecem em casa após incêndios e são entregues por morador a polícia ambiental em Roraima",
-   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/12/macacos-prego-aparecem-em-casa-apos-incendios-e-sao-entregues-por-morador-a-policia-ambiental-em-roraima.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T14:06:00-03:00"
-  },
-  {
-   "t": "Oncoclínicas cobra R$ 92 milhões da Unimed Brasil e ameaça romper contrato",
-   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/oncoclinicas-cobra-r-92-milhoes-da-unimed-brasil-e-ameaca-romper-contrato/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T14:05:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: confira os destaques do Bom Dia Sábado, 12 de dezembro",
-   "u": "https://g1.globo.com/se/sergipe/edicao/2026/12/12/videos-confira-os-destaques-do-bom-dia-sabado-12-de-dezembro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T14:05:00-03:00"
-  },
-  {
-   "t": "Governo confirma mais 31 atrações musicais para a posse de Lula",
-   "u": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/governo-confirma-mais-31-atracoes-musicais-para-posse-de-lula",
-   "f": "Agência Brasil",
-   "dt": "2026-12-12T14:04:00-03:00"
-  },
-  {
-   "t": "Milhares protestam na Alemanha após vitória da extrema direita em eleição estadual",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/12/milhares-protestam-na-alemanha-apos-vitoria-da-extrema-direita-em-eleicao-estadual.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T14:00:00-03:00"
-  },
-  {
-   "t": "Mulher fica com rosto desfigurado e morre após ser agredida com pedaço de mesa de madeira no interior de SP",
-   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/12/mulher-fica-com-rosto-desfigurado-e-morre-apos-ser-agredida-com-pedaco-de-mesa-de-madeira-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T14:00:00-03:00"
   }
  ]
 }
