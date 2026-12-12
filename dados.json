@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T18:13:00-03:00",
+ "atualizado": "2026-12-12T18:18:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,10 +777,34 @@
  ],
  "nacional": [
   {
+   "t": "Jovem vai a apartamento colocar piercing e é morto a tiros em Governador Valadares; suspeito foi preso",
+   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/12/jovem-vai-a-apartamento-colocar-piercing-e-e-morto-a-tiros-em-governador-valadares-suspeito-foi-preso.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T18:14:00-03:00"
+  },
+  {
+   "t": "Santos, SP, registra mais mortes do que nascimentos e vai na contramão do Brasil; entenda",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/12/santos-sp-registra-mais-mortes-do-que-nascimentos-e-vai-na-contramao-do-brasil-entenda.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T18:14:00-03:00"
+  },
+  {
+   "t": "Homem morre após ser encontrado embaixo de caminhonete em oficina mecânica no interior de SP",
+   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/12/homem-morre-apos-ser-encontrado-embaixo-de-caminhonete-em-oficina-mecanica-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T18:14:00-03:00"
+  },
+  {
    "t": "Marlon Freitas diz o que faltou ao Palmeiras no Mundial e revela sentimento",
    "u": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/marlon-freitas-diz-o-que-faltou-ao-palmeiras-no-mundial-e-revela-sentimento/",
    "f": "CNN Brasil",
    "dt": "2026-12-12T18:10:00-03:00"
+  },
+  {
+   "t": "Mulher e adolescente ficam gravemente feridas após colisão entre carro e moto no PI",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/12/colisao-entre-carro-e-moto-angical-do-piaui.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T18:09:00-03:00"
   },
   {
    "t": "Roberto Melo é eleito presidente do Internacional para o próximo triênio",
@@ -931,30 +955,6 @@
    "u": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/12/conversas-com-chatgpt-viram-provas-em-processos-trabalhistas-e-ajudam-a-manter-demissoes-por-justa-causa.ghtml",
    "f": "g1",
    "dt": "2026-12-12T17:15:00-03:00"
-  },
-  {
-   "t": "VÍDEO: Veja jangada construída com botijões de gás que ajudou tripulantes a sobreviverem por 36 horas no mar após naufrágio no RS",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/12/video-jangada-construida-botijoes-gas-tripulantes-sobreviverem-mar-naufragio-rs.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T17:14:00-03:00"
-  },
-  {
-   "t": "Timberlake ainda não se arrepende do que aconteceu com Britney Spears",
-   "u": "https://www.cnnbrasil.com.br/pop/celebridades/timberlake-ainda-nao-se-arrepende-do-que-aconteceu-com-britney-spears/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T17:12:00-03:00"
-  },
-  {
-   "t": "Salário mínimo deve ter alta de 7,5% e chegar a R$ 1.743 em 2027",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/salario-minimo-deve-ter-alta-de-75-e-chegar-a-r-1-743-em-2027/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T17:07:00-03:00"
-  },
-  {
-   "t": "PSG x Mamelodi Sundowns: horário e onde assistir final do Intercontinental",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/psg-x-mamelodi-sundowns-horario-e-onde-assistir-final-do-intercontinental/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T17:07:00-03:00"
   }
  ]
 }
