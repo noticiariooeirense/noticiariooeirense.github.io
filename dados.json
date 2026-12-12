@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T14:35:00-03:00",
+ "atualizado": "2026-12-12T14:45:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "Parada de Natal terá 32 atrações e chegada de Papai Noel em São Vicente; confira",
+   "u": "https://g1.globo.com/sp/santos-regiao/o-que-fazer-em-santos/noticia/2026/12/12/parada-de-natal-tera-32-atracoes-e-chegada-de-papai-noel-em-sao-vicente-confira.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T14:34:00-03:00"
+  },
+  {
    "t": "Homem é preso suspeito de estuprar idosa de 94 anos em Maricá",
    "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/12/homem-e-preso-suspeito-de-estuprar-idosa-de-94-anos-em-marica.ghtml",
    "f": "g1",
@@ -841,6 +847,12 @@
    "u": "https://g1.globo.com/se/sergipe/edicao/2026/12/12/videos-confira-os-destaques-do-bom-dia-sabado-12-de-dezembro.ghtml",
    "f": "g1",
    "dt": "2026-12-12T14:05:00-03:00"
+  },
+  {
+   "t": "Governo confirma mais 31 atrações musicais para a posse de Lula",
+   "u": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/governo-confirma-mais-31-atracoes-musicais-para-posse-de-lula",
+   "f": "Agência Brasil",
+   "dt": "2026-12-12T14:04:00-03:00"
   },
   {
    "t": "Milhares protestam na Alemanha após vitória da extrema direita em eleição estadual",
@@ -943,18 +955,6 @@
    "u": "https://www.cnnbrasil.com.br/internacional/apos-explosoes-mortais-premie-da-servia-declara-tres-dias-de-luto/",
    "f": "CNN Brasil",
    "dt": "2026-12-12T13:37:00-03:00"
-  },
-  {
-   "t": "Irmãos morrem em acidente entre moto e caminhões em MT",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/12/irmaos-morrem-em-acidente-entre-moto-e-caminhoes-em-mt.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T13:37:00-03:00"
-  },
-  {
-   "t": "'Vim para Campinas para morrer': homem com HIV há 32 anos relata preconceito e avanços no tratamento da aids",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/12/vim-para-campinas-para-morrer-homem-com-hiv-ha-32-anos-relata-preconceito-e-avancos-no-tratamento-da-aids.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T13:35:00-03:00"
   }
  ]
 }
