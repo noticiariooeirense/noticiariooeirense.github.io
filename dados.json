@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T16:57:00-03:00",
+ "atualizado": "2026-12-12T17:07:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,10 +777,52 @@
  ],
  "nacional": [
   {
+   "t": "Professora morre em acidente entre carro, moto e caminhão em São Vicente, SP",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/12/professora-morre-em-acidente-entre-carro-moto-e-caminhao-em-sao-vicente-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T17:02:00-03:00"
+  },
+  {
+   "t": "Licenciamento de veículos em MT muda em 2027 e terá prazo menor para pagamento; confira novas datas por placa",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/12/licenciamento-de-veiculos-em-mt-muda-em-2027-e-tera-prazo-menor-para-pagamento-confira-novas-datas-por-placa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T17:01:00-03:00"
+  },
+  {
+   "t": "“O ponto central é o gatilho”: Especialista avalia impacto do ajuste fiscal",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/o-ponto-central-e-o-gatilho-especialista-avalia-impacto-do-ajuste-fiscal/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T17:01:00-03:00"
+  },
+  {
+   "t": "Obreiro baleado na porta de Igreja morre após cinco dias de internação em Cabo Frio",
+   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/12/obreiro-baleado-na-porta-de-igreja-morre-apos-cinco-dias-de-internacao-em-cabo-frio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T16:55:00-03:00"
+  },
+  {
+   "t": "Palmeiras perde do Mamelodi nos pênaltis e dá adeus ao sonho mundial",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/palmeiras-perde-do-mamelodi-nos-penaltis-e-da-adeus-ao-sonho-mundial/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T16:50:00-03:00"
+  },
+  {
+   "t": "'Ambiente de terror': Suplente de vereador relata fuga de 60 metros durante ataque de abelhas que matou cadela",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/12/suplente-de-vereador-ataque-de-abelhas-teresina.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T16:47:00-03:00"
+  },
+  {
    "t": "Penicos, bolas de gude e Kichute: mercearia viraliza com relíquias de décadas passadas no interior de SP",
    "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/12/penicos-bolas-de-gude-e-kichute-mercearia-viraliza-com-reliquias-de-decadas-passadas-no-interior-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-12T16:43:00-03:00"
+  },
+  {
+   "t": "O que é rabdomiólise, que levou resgatado de naufrágio no RS à morte",
+   "u": "https://www.cnnbrasil.com.br/saude/o-que-e-rabdomiolise-que-levou-resgatado-de-naufragio-no-rs-a-morte/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T16:39:00-03:00"
   },
   {
    "t": "Abastecimento de água é normalizado após problemas na captação da ETA I em Rio Branco",
@@ -829,6 +871,12 @@
    "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/12/defesa-civil-alerta-para-chuva-forte-e-rajadas-de-vento-no-alto-tiete-ate-domingo.ghtml",
    "f": "g1",
    "dt": "2026-12-12T16:27:00-03:00"
+  },
+  {
+   "t": "Compras de Natal de última hora exigem atenção contra golpes online",
+   "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online",
+   "f": "Agência Brasil",
+   "dt": "2026-12-12T16:25:00-03:00"
   },
   {
    "t": "Parintins lidera focos de calor no AM nos 12 primeiros dias de dezembro e segue sob fumaça",
@@ -907,54 +955,6 @@
    "u": "https://g1.globo.com/ac/acre/noticia/2026/12/12/com-show-de-voz-e-violao-dupla-celebra-geracoes-da-mpb-em-rio-branco.ghtml",
    "f": "g1",
    "dt": "2026-12-12T16:10:00-03:00"
-  },
-  {
-   "t": "Polícia prende homem em situação de rua suspeito de atacar mulher na Asa Sul, em Brasília",
-   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/12/policia-prende-homem-em-situacao-de-rua-suspeito-de-atacar-mulher-na-asa-sul-em-brasilia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T16:10:00-03:00"
-  },
-  {
-   "t": "Dirigente do Fed alerta para pressão em preços e repasse aos clientes",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/dirigente-do-fed-alerta-para-pressao-em-precos-e-repasse-aos-clientes/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T16:04:00-03:00"
-  },
-  {
-   "t": "Trump sanciona projeto de financiamento para evitar “shutdown” do governo",
-   "u": "https://www.cnnbrasil.com.br/internacional/trump-sanciona-projeto-de-financiamento-para-evitar-shutdown-do-governo/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T16:02:00-03:00"
-  },
-  {
-   "t": "VÍDEO: mulher foge correndo de casa, grita por socorro na rua e é perseguida pelo ex após ser esfaqueada",
-   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/12/video-mulher-foge-correndo-de-casa-grita-por-socorro-na-rua-e-e-perseguida-pelo-ex-apos-ser-esfaqueada.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T16:00:00-03:00"
-  },
-  {
-   "t": "Mesmo com isenção, motociclista recebe cobranças de pedágio após início do Free Flow na Anchieta-Imigrantes",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/12/mesmo-com-isencao-motociclista-recebe-cobrancas-de-pedagio-apos-inicio-do-free-flow-na-anchieta-imigrantes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T16:00:00-03:00"
-  },
-  {
-   "t": "EUA abrem caminho para excluir migrantes ilegais do censo",
-   "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/eua-abrem-caminho-para-excluir-migrantes-ilegais-do-censo",
-   "f": "Agência Brasil",
-   "dt": "2026-12-12T15:58:00-03:00"
-  },
-  {
-   "t": "Governo envia ao STF pedido para rejeitar ação que adia o fim da 6×1",
-   "u": "https://www.cnnbrasil.com.br/politica/governo-envia-ao-stf-pedido-para-rejeitar-acao-que-adia-o-fim-da-6x1/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T15:49:00-03:00"
-  },
-  {
-   "t": "Recife ganha base da Força Nacional do SUS para situações de emergência em PE e na PB e RN",
-   "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/12/recife-ganha-base-da-forca-nacional-do-sus-para-situacoes-de-emergencia-em-pe-e-na-pb-e-rn.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T15:47:00-03:00"
   }
  ]
 }
