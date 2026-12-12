@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T02:17:00-03:00",
+ "atualizado": "2026-12-12T02:27:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "Explosões são ouvidas em fábrica de explosivos em Belgrado, na Sérvia",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/12/explosoes-em-fabrica-em-belgrado-na-servia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T02:23:00-03:00"
+  },
+  {
    "t": "Sua toalha espalha água em vez de secar? O problema pode estar na lavagem",
    "u": "https://g1.globo.com/guia/guia-de-compras/casa/limpeza/sua-toalha-espalha-agua-em-vez-de-secar-o-problema-pode-estar-na-lavagem.ghtml",
    "f": "g1",
@@ -927,32 +933,26 @@
    "dt": "2026-12-12T00:01:00-03:00"
   },
   {
-   "t": "Barco que naufragou no RS tinha 53 anos e navegava há 27 dias; Marinha busca por 15 desaparecidos",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/12/barco-naufragou-rs-navegava-marinha-busca-desaparecidos.ghtml",
+   "t": "Mudança de vida após infarto leva produtor mineiro a criar vinho premiado em Londres",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/12/mudanca-de-vida-apos-infarto-leva-produtor-mineiro-a-criar-vinho-premiado-em-londres.ghtml",
    "f": "g1",
    "dt": "2026-12-12T00:00:00-03:00"
   },
   {
-   "t": "Geminídeas: chuva de meteoros mais intensa do ano terá pico neste domingo; veja como observar",
-   "u": "https://g1.globo.com/ciencia/noticia/2026/12/12/geminideas-chuva-de-meteoros-mais-intensa-do-ano-tera-pico-neste-domingo-veja-como-observar.ghtml",
+   "t": "Vídeo mostra queda de raios durante tempestade que deixou um morto e três feridos em praia de SP",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/12/video-mostra-queda-de-raios-durante-tempestade-que-deixou-um-morto-e-tres-feridos-em-praia-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-12T00:00:00-03:00"
   },
   {
-   "t": "Candidato vai voltar a receber doação de empresas? Entenda o que muda com medida aprovada pelo Congresso",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/12/candidato-vai-voltar-a-receber-doacao-de-empresas-entenda-o-que-muda-com-medida-aprovada-pelo-congresso.ghtml",
+   "t": "Temporais atingem Paraná e Santa Catarina neste sábado; SP terá chuva forte à tarde",
+   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/12/temporais-atingem-parana-e-santa-catarina-neste-sabado-sp-tera-chuva-forte-a-tarde.ghtml",
    "f": "g1",
    "dt": "2026-12-12T00:00:00-03:00"
   },
   {
-   "t": "Governadores eleitos anunciam parentes para secretarias enquanto STF julga nepotismo",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/12/governadores-eleitos-anunciam-parentes-para-secretarias-enquanto-stf-julga-nepotismo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T00:00:00-03:00"
-  },
-  {
-   "t": "Sócio sobreviveu a acidente que matou engenheira de SC grávida de 6 meses no Paraná",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/12/socio-sobreviveu-acidente-matou-engenheira-sc-gravida-6-meses-parana.ghtml",
+   "t": "Doação de empresas para campanhas: por que STF proibiu em 2015 medida agora retomada pela Câmara",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/12/doacao-empresas-stf-entenda.ghtml",
    "f": "g1",
    "dt": "2026-12-12T00:00:00-03:00"
   }
