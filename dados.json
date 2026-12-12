@@ -1,6 +1,20 @@
 {
- "atualizado": "2026-12-12T11:16:00-03:00",
+ "atualizado": "2026-12-12T11:26:00-03:00",
  "noticias": [
+  {
+   "c": "Polícia",
+   "lo": 1,
+   "d": "2026-12-12",
+   "h": "10h56",
+   "t": "Prêmio Marcas Essenciais 2026 celebra profissionais e empresas que se destacaram em Oeiras",
+   "s": "Cerimônia realizada no Auditório do Frei Jordão reuniu vencedores escolhidos por votação popular",
+   "f": "Mural da Vila",
+   "u": "https://www.muraldavila.com.br/noticias/premio-marcas-essenciais-2026-celebra-profissionais-e-empresas-que-se-destacaram-em-oeiras-89271.html",
+   "k": "police",
+   "id": 103,
+   "p": "n/103-premio-marcas-essenciais-2026-celebra-profissionais-e-empresas-que-se.html",
+   "pi": "n/103.jpg"
+  },
   {
    "c": "Polícia",
    "lo": 0,
@@ -550,20 +564,6 @@
    "id": 28,
    "p": "n/28-armazem-paraiba-abre-em-horario-especial-nesta-terca-em-oeiras.html",
    "pi": "n/28.jpg"
-  },
-  {
-   "c": "Região",
-   "lo": 0,
-   "d": "2026-12-07",
-   "h": "13h21",
-   "t": "Iluminação de Natal muda o visual da Praça de Eventos de Colônia do Piauí",
-   "s": "A cidade vizinha ganhou decoração natalina na praça, que virou ponto de visita das famílias.",
-   "f": "Mural da Vila",
-   "u": "https://www.muraldavila.com.br/noticias/luzes-natalinas-transformam-praca-de-eventos-de-colonia-do-piaui-em-cenario-de-magia-e-emocao-89257.html",
-   "k": "christmas",
-   "id": 17,
-   "p": "n/17-iluminacao-de-natal-muda-o-visual-da-praca-de-eventos-de-colonia-do-pi.html",
-   "pi": "n/17.jpg"
   }
  ],
  "agenda": [
@@ -715,8 +715,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612121045",
- "voz_t": "0667731a1e",
+ "voz": "202612121126",
+ "voz_t": "8270e43d6a",
  "urgente": [
   {
    "t": "Imagens de drones mostram incêndio após explosão em fábrica na Sérvia",
@@ -776,6 +776,78 @@
   }
  ],
  "nacional": [
+  {
+   "t": "Videomaker que trabalhou na TV Gazeta morre após acidente em Cachoeiro; relógio inteligente acionou a PM",
+   "u": "https://g1.globo.com/es/espirito-santo/sul-es/noticia/2026/12/12/videomaker-que-trabalhou-na-tv-gazeta-morre-apos-acidente-em-cachoeiro-relogio-inteligente-acionou-a-pm.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:21:00-03:00"
+  },
+  {
+   "t": "Homem é esfaqueado e fica em estado grave em Volta Redonda",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/12/homem-e-esfaqueado-e-fica-em-estado-grave-em-volta-redonda.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:20:00-03:00"
+  },
+  {
+   "t": "Empresário é preso suspeito de mandar matar ex-esposa e admite contratação de dupla em Rorainópolis",
+   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/12/empresario-e-preso-suspeito-de-mandar-matar-ex-esposa-e-admite-contratacao-de-dupla-em-rorainopolis.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:18:00-03:00"
+  },
+  {
+   "t": "Maratona de revezamento reúne corredores na MT-251 durante a madrugada e exige atenção de motoristas",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/12/maratona-de-revezamento-reune-corredores-na-mt-251-durante-a-madrugada-e-exige-atencao-de-motoristas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:18:00-03:00"
+  },
+  {
+   "t": "Processos por violência doméstica aumentam 48% em um ano em Ribeirão Preto, SP",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/12/processos-por-violencia-domestica-aumentam-48percent-em-um-ano-em-ribeirao-preto-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:17:00-03:00"
+  },
+  {
+   "t": "Viatura do Bope bate em carro e tomba em desnível de avenida em Fortaleza",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/12/viatura-do-bope-bate-em-carro-e-tomba-em-desnivel-de-avenida-em-fortaleza.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:17:00-03:00"
+  },
+  {
+   "t": "Sucuri-verde de 3 metros é flagrada imóvel por fotógrafo em parque de MS; veja vídeo",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/12/sucuri-verde-de-3-metros-e-flagrada-imovel-por-fotografo-em-parque-de-ms-veja-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:17:00-03:00"
+  },
+  {
+   "t": "Adolescente é apreendido suspeito de furtar ar-condicionado de obra pública no PI; segundo suspeito fugiu, diz polícia",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/12/policia-obra-recupera.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:15:00-03:00"
+  },
+  {
+   "t": "'Caravana do Vinho': veja o programa especial da EPTV sobre a produção de vinhos de inverno",
+   "u": "https://g1.globo.com/mg/sul-de-minas/edicao/2026/12/12/caravana-do-vinho-veja-o-programa-especial-da-eptv.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:14:00-03:00"
+  },
+  {
+   "t": "Diego Sanches (Solidariedade) é eleito presidente da Câmara de BH; veja a nova Mesa Diretora para 2027-2028",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/12/diego-sanches-solidariedade-e-eleito-presidente-da-camara-de-bh-veja-a-nova-mesa-diretora-para-2027-2028.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:13:00-03:00"
+  },
+  {
+   "t": "AO VIVO: Assista ao GR1",
+   "u": "https://g1.globo.com/pe/petrolina-regiao/ao-vivo/ao-vivo-assista-ao-gr1.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:13:00-03:00"
+  },
+  {
+   "t": "VÍDEO: viatura da GCM avança contra suspeito de roubar moto durante perseguição em Salto",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/12/viatura-gcm-salto.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:13:00-03:00"
+  },
   {
    "t": "Sem água encanada há 16 anos, famílias de assentamento convivem com dificuldades no interior de SP",
    "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/12/sem-agua-encanada-ha-16-anos-familias-de-assentamento-convivem-com-dificuldades-no-interior-de-sp.ghtml",
@@ -883,78 +955,6 @@
    "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/12/governo-do-to-decreta-ponto-facultativo-nos-dias-24-e-31-de-dezembro.ghtml",
    "f": "g1",
    "dt": "2026-12-12T10:57:00-03:00"
-  },
-  {
-   "t": "Nvidia aposta em aluguel de chips e assume risco de depreciação de hardware",
-   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/nvidia-aposta-em-aluguel-de-chips-e-assume-risco-de-depreciacao-de-hardware/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T10:56:00-03:00"
-  },
-  {
-   "t": "'Extrema frieza': assassino de Jeff Machado enganou família após planejar crime por mais de 50 dias, ressalta juíza em condenação",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/extrema-frieza-assassino-de-jeff-machado-enganou-familia-apos-planejar-crime-por-mais-de-50-dias-ressalta-juiza-em-condenacao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T10:56:00-03:00"
-  },
-  {
-   "t": "Idoso é agredido com pedaço de madeira no rosto dentro de casa no PI; suspeito é preso",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/12/idoso-agredido-pi.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T10:53:00-03:00"
-  },
-  {
-   "t": "Acordo põe fim a um dos conflitos fundiários mais longos do Paraná e destina mais de 5 mil hectares à reforma agrária",
-   "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/12/acordo-poe-fim-a-um-dos-conflitos-fundiarios-mais-longos-do-parana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T10:53:00-03:00"
-  },
-  {
-   "t": "Obras do VLT alteram trânsito nas proximidades da Feira de São Joaquim até fevereiro",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/obras-do-vlt-alteram-transito-nas-proximidades-da-feira-de-sao-joaquim-ate-fevereiro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T10:52:00-03:00"
-  },
-  {
-   "t": "Fraudes no DNIT: PF identificou atuação de suposta organização criminosa",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/fraudes-no-dnit-pf-identificou-atuacao-de-suposta-organizacao-criminosa/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T10:48:00-03:00"
-  },
-  {
-   "t": "Flávio afirma não ter tido contato com Michelle: “Me trouxe problemas”",
-   "u": "https://www.cnnbrasil.com.br/politica/flavio-afirma-nao-ter-tido-contato-com-michelle-me-trouxe-problemas/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T10:44:00-03:00"
-  },
-  {
-   "t": "Deputado estadual de Rondônia, Jean Oliveira é condenado por corrupção",
-   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/12/deputado-estadual-de-ro-e-condenado-por-corrupcao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T10:44:00-03:00"
-  },
-  {
-   "t": "Assista ao EPTV1",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv1.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T10:42:00-03:00"
-  },
-  {
-   "t": "Jovem que teve reação alérgica grave após cheirar pimenta é internada em Goiânia",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/12/jovem-que-teve-reacao-alergica-grave-apos-cheirar-pimenta-e-internada-em-goiania.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T10:41:00-03:00"
-  },
-  {
-   "t": "Amor pelo Bahia vira poesia em livro póstumo de jornalista que realizou sonho de trabalhar no clube",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/amor-pelo-bahia-vira-poesia-em-livro-postumo-de-jornalista-que-realizou-sonho-de-trabalhar-no-clube.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T10:37:00-03:00"
-  },
-  {
-   "t": "EUA vão exigir licenças de exportação para computação quântica",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/eua-vao-exigir-licencas-de-exportacao-para-computacao-quantica/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T10:37:00-03:00"
   }
  ]
 }
