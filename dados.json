@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T13:24:00-03:00",
+ "atualizado": "2026-12-12T13:34:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,18 @@
  ],
  "nacional": [
   {
+   "t": "Tenente da PM é condenado a 24 anos de prisão por matar capitão em academia militar de São Luís",
+   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/12/tenente-da-pm-e-condenado-a-24-anos-de-prisao-por-matar-capitao-em-academia-militar-de-sao-luis.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T13:33:00-03:00"
+  },
+  {
+   "t": "'Um Sonho de Natal': espetáculo com entrada gratuita será apresentado em quatro igrejas de Manaus",
+   "u": "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/12/12/um-sonho-de-natal-espetaculo-com-entrada-gratuita-sera-apresentado-em-quatro-igrejas-de-manaus.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T13:31:00-03:00"
+  },
+  {
    "t": "Polícia prende suspeito de cometer crime sexual contra criança em Natal",
    "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/12/policia-prende-suspeito-crime-sexual-crianca-natal.ghtml",
    "f": "g1",
@@ -927,6 +939,12 @@
    "dt": "2026-12-12T12:50:00-03:00"
   },
   {
+   "t": "Fim de semana tem previsão de chuva forte para Sul e Sudeste",
+   "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/fim-de-semana-tem-previsao-de-chuva-forte-para-sul-e-sudeste",
+   "f": "Agência Brasil",
+   "dt": "2026-12-12T12:48:00-03:00"
+  },
+  {
    "t": "MG: Quem é empresário três vezes investigado por fraudes e superfaturamento",
    "u": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/mg-quem-e-empresario-tres-vezes-investigado-por-fraudes-e-superfaturamento/",
    "f": "CNN Brasil",
@@ -937,24 +955,6 @@
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/12/acidente-na-alca-viaria-deixa-dois-feridos-na-pa-483-no-para.ghtml",
    "f": "g1",
    "dt": "2026-12-12T12:43:00-03:00"
-  },
-  {
-   "t": "Centenas de andorinhas voam em sincronia e impressionam viajantes em rodovia de Rondônia",
-   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/12/andorinhas-voam-em-sincronia-e-impressionam-viajantes-em-rodovia-de-rondonia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T12:42:00-03:00"
-  },
-  {
-   "t": "Britânica com título de pessoa mais velha do mundo morre aos 117 anos",
-   "u": "https://www.cnnbrasil.com.br/internacional/britanica-com-titulo-de-pessoa-mais-velha-do-mundo-morre-aos-117-anos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T12:38:00-03:00"
-  },
-  {
-   "t": "Palmeiras x Mamelodi: escalações e onde assistir ao Intercontinental",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-x-mamelodi-escalacoes-e-onde-assistir-ao-intercontinental/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T12:37:00-03:00"
   }
  ]
 }
