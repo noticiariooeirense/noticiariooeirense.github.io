@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T17:28:00-03:00",
+ "atualizado": "2026-12-12T17:38:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -719,6 +719,13 @@
  "voz_t": "b0d7b52db9",
  "urgente": [
   {
+   "t": "Câmeras de segurança flagram correria durante atentado em ponto turístico na BA; suspeitos foram identificados",
+   "s": "Câmeras flagram fuga dos suspeitos de atentado contra homem em Salvador Os suspeitos de uma tentativa de homicídio contra Denilson Francisco Santos, de 41...",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/cameras-de-seguranca-flagram-correria-durante-crime-na-ba-suspeitos-foram-identificados.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T17:27:00-03:00"
+  },
+  {
    "t": "Explosão na Sérvia: Especialista alerta sobre efeitos à saúde a longo prazo",
    "s": "De toda forma, autoridades afirmaram que não parece haver qualquer risco significativo de radiação após caso em fábrica de explosivos",
    "u": "https://www.cnnbrasil.com.br/internacional/explosao-na-servia-especialista-alerta-sobre-efeitos-a-saude-a-longo-prazo/",
@@ -766,16 +773,27 @@
    "u": "https://www.cnnbrasil.com.br/internacional/explosao-em-fabrica-da-servia-deixa-mortos-e-feridos/",
    "f": "CNN Brasil",
    "dt": "2026-12-12T08:51:00-03:00"
-  },
-  {
-   "t": "Acidente entre carro e caminhonete deixa quatro mortos e adolescente de 15 anos ferido na PR-323, no Paraná",
-   "s": "Acidente deixa quatro mortos PRE Quatro pessoas morreram e um adolescente de 15 anos ficou gravemente ferido após um carro e uma caminhonete baterem de frente...",
-   "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/12/acidente-entre-carro-e-caminhonete.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T08:42:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Relembre times brasileiros que foram eliminados cedo no Mundial de Clubes",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/relembre-times-brasileiros-que-foram-eliminados-cedo-no-mundial-de-clubes/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T17:31:00-03:00"
+  },
+  {
+   "t": "Justiça suspende shows no Café de La Musique, em Vila Velha; multa é de R$ 50 mil por evento",
+   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/12/justica-suspende-shows-no-cafe-de-la-musique-em-vila-velha-multa-e-de-r-50-mil-por-evento.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T17:29:00-03:00"
+  },
+  {
+   "t": "Câmeras de segurança flagram correria durante atentado em ponto turístico na BA; suspeitos foram identificados",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/cameras-de-seguranca-flagram-correria-durante-crime-na-ba-suspeitos-foram-identificados.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T17:27:00-03:00"
+  },
   {
    "t": "VÍDEO: homem morre após carro bater contra caminhão na BR-459, em Congonhal",
    "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/12/homem-morre-apos-carro-bater-contra-caminhao-na-br-459-em-congonhal-mg.ghtml",
@@ -811,6 +829,24 @@
    "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/12/video-jangada-construida-botijoes-gas-tripulantes-sobreviverem-mar-naufragio-rs.ghtml",
    "f": "g1",
    "dt": "2026-12-12T17:14:00-03:00"
+  },
+  {
+   "t": "Timberlake ainda não se arrepende do que aconteceu com Britney Spears",
+   "u": "https://www.cnnbrasil.com.br/pop/celebridades/timberlake-ainda-nao-se-arrepende-do-que-aconteceu-com-britney-spears/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T17:12:00-03:00"
+  },
+  {
+   "t": "Salário mínimo deve ter alta de 7,5% e chegar a R$ 1.743 em 2027",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/salario-minimo-deve-ter-alta-de-75-e-chegar-a-r-1-743-em-2027/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T17:07:00-03:00"
+  },
+  {
+   "t": "PSG x Mamelodi Sundowns: horário e onde assistir final do Intercontinental",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/psg-x-mamelodi-sundowns-horario-e-onde-assistir-final-do-intercontinental/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T17:07:00-03:00"
   },
   {
    "t": "Pedestre morre após ser atropelado por caminhão ao tentar atravessar a pista em Presidente Epitácio",
@@ -919,42 +955,6 @@
    "u": "https://www.cnnbrasil.com.br/internacional/trump-e-xi-jinping-discutirao-ia-na-terca-feira-15-diz-casa-branca/",
    "f": "CNN Brasil",
    "dt": "2026-12-12T16:28:00-03:00"
-  },
-  {
-   "t": "Obras provocam bloqueios na BR-070 neste fim de semana em MT; confira rotas",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/12/obras-provocam-bloqueios-na-br-070-neste-fim-de-semana-em-mt-confira-rotas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T16:28:00-03:00"
-  },
-  {
-   "t": "Onça-pintada da Bica morre aos 20 anos, em João Pessoa",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/12/onca-pintada-da-bica-morre-aos-20-anos-em-joao-pessoa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T16:27:00-03:00"
-  },
-  {
-   "t": "Zé Felipe celebra gravação com Timbalada e garante: 'Tem tudo para ser a música do carnaval'",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/ze-felipe-grava-com-timbalada.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T16:27:00-03:00"
-  },
-  {
-   "t": "Defesa Civil emite alerta de chuva forte e rajadas de vento no Alto Tietê até domingo",
-   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/12/defesa-civil-alerta-para-chuva-forte-e-rajadas-de-vento-no-alto-tiete-ate-domingo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T16:27:00-03:00"
-  },
-  {
-   "t": "Compras de Natal de última hora exigem atenção contra golpes online",
-   "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online",
-   "f": "Agência Brasil",
-   "dt": "2026-12-12T16:25:00-03:00"
-  },
-  {
-   "t": "Parintins lidera focos de calor no AM nos 12 primeiros dias de dezembro e segue sob fumaça",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/12/parintins-lidera-focos-de-calor-no-am-nos-12-primeiros-dias-de-dezembro-e-segue-sob-fumaca.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T16:25:00-03:00"
   }
  ]
 }
