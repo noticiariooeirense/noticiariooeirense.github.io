@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T10:05:00-03:00",
+ "atualizado": "2026-12-12T10:15:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -777,6 +777,60 @@
  ],
  "nacional": [
   {
+   "t": "OMC vê comércio global de bens resiliente no 4º trimestre",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/omc-ve-comercio-global-de-bens-resiliente-no-4o-trimestre/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T10:12:00-03:00"
+  },
+  {
+   "t": "Pescador do ES e genro estão entre desaparecidos em naufrágio no RS",
+   "u": "https://g1.globo.com/es/espirito-santo/sul-es/noticia/2026/12/12/pescador-do-es-e-genro-estao-entre-desaparecidos-em-naufragio-no-rs.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T10:09:00-03:00"
+  },
+  {
+   "t": "Ciclista morre ao ser atropelado na Ângelo Rena em Presidente Prudente",
+   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/12/ciclista-morre-ao-ser-atropelado-na-angelo-rena-em-presidente-prudente.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T10:08:00-03:00"
+  },
+  {
+   "t": "RN volta a registrar aumento no número de nascimentos após quatro anos",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/12/rn-numero-nascimentos-ibge.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T10:06:00-03:00"
+  },
+  {
+   "t": "Sargento da PM é assassinado em Fortaleza",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/12/sargento-da-pm-e-assassinado-em-fortaleza.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T10:05:00-03:00"
+  },
+  {
+   "t": "Ufopa aciona protocolo de emergência no campus de Monte Alegre neste sábado devido à qualidade do ar",
+   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/12/ufopa-aciona-protocolo-de-emergencia-no-campus-de-monte-alegre-neste-sabado-devido-a-qualidade-do-ar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T10:05:00-03:00"
+  },
+  {
+   "t": "Vítima de sequestro-relâmpago é obrigada a transferir R$ 22,4 mil em Piabetá; 2 suspeitos são presos",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/homem-vitima-sequestro-relampago-piabeta.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T10:01:00-03:00"
+  },
+  {
+   "t": "Mulheres muçulmanas relatam insegurança com lei laica no Canadá",
+   "u": "https://www.cnnbrasil.com.br/internacional/mulheres-muculmanas-relatam-inseguranca-com-lei-laica-no-quebec/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T10:00:00-03:00"
+  },
+  {
+   "t": "Do contrato às chaves: como o cliente MRV é informado sobre cada etapa",
+   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/do-contrato-as-chaves-como-o-cliente-mrv-e-informado-sobre-cada-etapa/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T10:00:00-03:00"
+  },
+  {
    "t": "Pinda inaugura nova Estação dos Bombeiros com estrutura moderna",
    "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/prefeitura-de-pindamonhangaba/mais-noticias-pinda/noticia/2026/12/12/pinda-inaugura-nova-estacao-dos-bombeiros-com-estrutura-moderna.ghtml",
    "f": "g1",
@@ -805,6 +859,12 @@
    "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/12/homem-e-agredido-com-coronhadas-e-baleado-apos-ser-acusado-de-roubo-em-varzea-paulista.ghtml",
    "f": "g1",
    "dt": "2026-12-12T09:56:00-03:00"
+  },
+  {
+   "t": "Quem é o delegado Fábio Nelson, novo diretor do DHPP de São Paulo",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/quem-e-o-delegado-fabio-nelson-novo-diretor-do-dhpp-de-sao-paulo/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T09:55:00-03:00"
   },
   {
    "t": "Muro que dividia condomínios desaba no Paraná, área é isolada por risco de desmoronamento e família fica desalojada",
@@ -895,66 +955,6 @@
    "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/12/parana-tem-todas-as-cidades-sob-alerta-de-perigo.ghtml",
    "f": "g1",
    "dt": "2026-12-12T09:31:00-03:00"
-  },
-  {
-   "t": "Anthony Joshua vence Tyson Fury e é tricampeão mundial dos pesos-pesados",
-   "u": "https://www.cnnbrasil.com.br/esportes/lutas/anthony-joshua-vence-tyson-fury-e-e-tricampeao-mundial-dos-pesos-pesados/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T09:31:00-03:00"
-  },
-  {
-   "t": "Barco que naufragou com 25 pescadores no RS já havia afundado há 17 anos em SC; FOTOS",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/12/barco-naufragou-25-pescadores-rs-havia-afundado-17-anos-sc.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T09:30:00-03:00"
-  },
-  {
-   "t": "Veículo clonado e roubado é encontrado abandonado em Itatiaia",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/12/veiculo-clonado-e-roubado-e-encontrado-abandonado-em-itatiaia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T09:30:00-03:00"
-  },
-  {
-   "t": "Caso Jeff Machado: segundo réu é condenado a mais de 44 anos de prisão",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/caso-jeff-machado-segundo-reu-e-condenado-a-mais-de-44-anos-de-prisao/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T09:30:00-03:00"
-  },
-  {
-   "t": "Resultado da Lotofácil 3852: cinco apostas do Piauí são premiadas; veja números",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/12/resultado-lotofacil-3852.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T09:28:00-03:00"
-  },
-  {
-   "t": "Manu Bahtidão grava DVD em Manaus neste sábado (12)",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/12/manu-bahtidao-grava-dvd-em-manaus-neste-sabado.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T09:28:00-03:00"
-  },
-  {
-   "t": "China habilita quatro novas unidades brasileiras de frango e carne suína",
-   "u": "https://www.cnnbrasil.com.br/agro/china-habilita-quatro-novas-unidades-brasileiras-de-frango-e-carne-suina/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T09:26:00-03:00"
-  },
-  {
-   "t": "Homem é preso com drogas em Barra do Piraí",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/12/homem-e-preso-com-drogas-em-barra-do-pirai.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T09:25:00-03:00"
-  },
-  {
-   "t": "Rodovia cede parcialmente após chuva e coloca motoristas em risco em Tacuru, MS",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/12/rodovia-cede-parcialmente-apos-chuva-e-coloca-motoristas-em-risco-em-tacuru-ms.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T09:25:00-03:00"
-  },
-  {
-   "t": "Homem é preso suspeito de estuprar e ferir mulher em motel de Piracicaba; vítima não resistiu",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/12/homem-e-preso-suspeito-de-estuprar-e-ferir-mulher-em-motel-de-piracicaba-vitima-nao-resistiu.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T09:24:00-03:00"
   }
  ]
 }
