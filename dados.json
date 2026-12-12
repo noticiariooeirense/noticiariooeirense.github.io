@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T16:16:00-03:00",
+ "atualizado": "2026-12-12T16:26:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,6 +777,24 @@
  ],
  "nacional": [
   {
+   "t": "Árvore cai sobre pista e interdita rodovia em Pindamonhangaba",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/12/arvore-cai-sobre-pista-e-interdita-rodovia-em-pindamonhangaba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T16:19:00-03:00"
+  },
+  {
+   "t": "Jornada de 8h, escala 5x2 e reajuste: entenda ponto a ponto a decisão que encerrou a greve dos rodoviários no ES",
+   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/12/jornada-de-8h-escala-5x2-e-reajuste-entenda-ponto-a-ponto-a-decisao-que-encerrou-a-greve-dos-rodoviarios-no-es.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T16:19:00-03:00"
+  },
+  {
+   "t": "Casa do Papai Noel no Parque do Sabiá encanta famílias e recebe doações de brinquedos em Uberlândia",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/12/casa-do-papai-noel-no-parque-do-sabia-encanta-familias-e-recebe-doacoes-de-brinquedos-em-uberlandia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T16:18:00-03:00"
+  },
+  {
    "t": "Com show de voz e violão, dupla celebra gerações da MPB em Rio Branco",
    "u": "https://g1.globo.com/ac/acre/noticia/2026/12/12/com-show-de-voz-e-violao-dupla-celebra-geracoes-da-mpb-em-rio-branco.ghtml",
    "f": "g1",
@@ -817,6 +835,12 @@
    "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/12/foragido-da-justica-por-estupro-de-vulneravel-e-preso-em-barra-mansa.ghtml",
    "f": "g1",
    "dt": "2026-12-12T15:47:00-03:00"
+  },
+  {
+   "t": "Jogador de basquete palestino está entre mortos em ataques israelenses",
+   "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/jogador-de-basquete-palestino-esta-entre-mortos-em-ataques-israelenses",
+   "f": "Agência Brasil",
+   "dt": "2026-12-12T15:42:00-03:00"
   },
   {
    "t": "Consultoria gratuita em Manaus ajuda aposentados a aumentar valor do INSS e recuperar dinheiro",
@@ -931,30 +955,6 @@
    "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/12/idosa-morre-atropelada-por-moto-ao-atravessar-na-faixa-de-pedestres-em-pederneiras-video.ghtml",
    "f": "g1",
    "dt": "2026-12-12T15:09:00-03:00"
-  },
-  {
-   "t": "Prefeitura alerta para falso agente de saúde que tenta vender aparelho ortopédico em Divinópolis",
-   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/12/prefeitura-alerta-para-falso-agente-de-saude-que-tenta-vender-aparelho-ortopedico-em-divinopolis.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T15:06:00-03:00"
-  },
-  {
-   "t": "Suspeito de homicídio e tentativa de homicídio é preso em Itatiaia",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/12/suspeito-de-homicidio-e-tentativa-de-homicidio-e-preso-em-itatiaia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T15:04:00-03:00"
-  },
-  {
-   "t": "Fed pode precisar ser mais agressivo se inflação piorar, diz Goolsbee",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/fed-pode-precisar-ser-mais-agressivo-se-inflacao-piorar-diz-goolsbee/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T15:02:00-03:00"
-  },
-  {
-   "t": "Artesão é multado em R$ 9,5 mil por vender partes de animais no interior de SP",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/12/artesao-e-multado-em-r-95-mil-por-vender-partes-de-animais-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T15:01:00-03:00"
   }
  ]
 }
