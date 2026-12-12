@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T17:07:00-03:00",
+ "atualizado": "2026-12-12T17:18:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,30 @@
  ],
  "nacional": [
   {
+   "t": "Pedestre morre após ser atropelado por caminhão ao tentar atravessar a pista em Presidente Epitácio",
+   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/12/pedestre-morre-apos-ser-atropelado-por-caminhao-ao-tentar-atravessar-a-pista-em-presidente-epitacio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T17:07:00-03:00"
+  },
+  {
+   "t": "Unidades de saúde de Palmas vão deixar de atender à noite a partir de segunda-feira (14)",
+   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/12/unidades-de-saude-de-palmas-vao-deixar-de-atender-a-noite-a-partir-de-segunda-feira-14.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T17:07:00-03:00"
+  },
+  {
+   "t": "Jovem de 21 anos morre após bater moto contra árvore em Itajubá, MG",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/12/jovem-morre-apos-bater-moto-em-itajuba-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T17:04:00-03:00"
+  },
+  {
+   "t": "Justiça suspende votação na Alepa de indicados para Artran e Arcon",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/12/justica-suspende-votacao-na-alepa-de-indicados-para-artran-e-arcon.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T17:04:00-03:00"
+  },
+  {
    "t": "Professora morre em acidente entre carro, moto e caminhão em São Vicente, SP",
    "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/12/professora-morre-em-acidente-entre-carro-moto-e-caminhao-em-sao-vicente-sp.ghtml",
    "f": "g1",
@@ -931,30 +955,6 @@
    "u": "https://www.cnnbrasil.com.br/politica/cleitinho-retira-r-15-milhoes-em-patrocinios-para-carnaval-de-bh/",
    "f": "CNN Brasil",
    "dt": "2026-12-12T16:15:00-03:00"
-  },
-  {
-   "t": "VÍDEO: turista do Rio é esfaqueado por morador de rua na Augusta, em SP",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/video-turista-do-rio-e-esfaqueado-por-morador-de-rua-na-augusta-em-sp/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T16:14:00-03:00"
-  },
-  {
-   "t": "Ataque saudita deixa 55 mortos no Iêmen, diz agência dos Houthis",
-   "u": "https://www.cnnbrasil.com.br/internacional/ataque-saudita-deixa-mortos-no-iemen-diz-agencia-dos-houthis/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T16:12:00-03:00"
-  },
-  {
-   "t": "Quais são os maiores desafios para o Lula 4? Especialista responde",
-   "u": "https://www.cnnbrasil.com.br/politica/quais-sao-os-maiores-desafios-para-o-lula-4-especialista-responde/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T16:11:00-03:00"
-  },
-  {
-   "t": "Com show de voz e violão, dupla celebra gerações da MPB em Rio Branco",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/12/com-show-de-voz-e-violao-dupla-celebra-geracoes-da-mpb-em-rio-branco.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T16:10:00-03:00"
   }
  ]
 }
