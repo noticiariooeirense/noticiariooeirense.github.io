@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T22:54:00-03:00",
+ "atualizado": "2026-12-11T23:04:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,24 @@
  ],
  "nacional": [
   {
+   "t": "Cemig projeta investimento de R$ 40,5 bilhões até 2031",
+   "u": "https://www.cnnbrasil.com.br/infra/cemig-projeta-investimento-de-r-405-bilhoes-ate-2031/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T22:50:00-03:00"
+  },
+  {
+   "t": "Escala 5×2: Varejo usa inteligência artificial para organizar nova jornada",
+   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/escala-5x2-varejo-usa-inteligencia-artificial-para-organizar-nova-jornada/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T22:41:00-03:00"
+  },
+  {
+   "t": "Brasil parabeniza Eisenkot e pede “retomada do diálogo” com Israel",
+   "u": "https://www.cnnbrasil.com.br/politica/brasil-parabeniza-eisenkot-e-pede-retomada-do-dialogo-com-israel/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T22:38:00-03:00"
+  },
+  {
    "t": "Sarney é internado em São Luís para tratar infecção, diz filha",
    "u": "https://www.cnnbrasil.com.br/politica/sarney-e-internado-em-sao-luis-para-tratar-infeccao-diz-filha/",
    "f": "CNN Brasil",
@@ -937,24 +955,6 @@
    "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/11/gato-do-mato-ameacado-de-extincao-e-encontrado-morto-em-rodovia-no-interior-de-roraima.ghtml",
    "f": "g1",
    "dt": "2026-12-11T21:11:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: NSC Notícias de sexta-feira, 11 de dezembro de 2026",
-   "u": "https://g1.globo.com/sc/santa-catarina/edicao/2026/12/11/videos-nsc-noticias-de-sexta-feira-11-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T21:10:00-03:00"
-  },
-  {
-   "t": "Apreensões de cocaína no exterior em cargas ligadas ao Porto de Santos caem 64% em 2026",
-   "u": "https://g1.globo.com/sp/santos-regiao/porto-mar/noticia/2026/12/11/apreensoes-de-cocaina-no-exterior-em-cargas-ligadas-ao-porto-de-santos-caem-64percent-em-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T21:07:00-03:00"
-  },
-  {
-   "t": "Nuvem abre 'buraco' no céu e chama atenção de moradores em Campinas",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/11/nuvem-abre-buraco-no-ceu-e-chama-atencao-de-moradores-em-campinas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T21:06:00-03:00"
   }
  ]
 }
