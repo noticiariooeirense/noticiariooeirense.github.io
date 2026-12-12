@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T10:56:00-03:00",
+ "atualizado": "2026-12-12T11:06:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,6 +777,60 @@
  ],
  "nacional": [
   {
+   "t": "Toyota lança nova Hilux a partir de R$ 273.990 e confirma versão elétrica para 2027",
+   "u": "https://g1.globo.com/carros/noticia/2026/12/12/toyota-lanca-nova-hilux-a-partir-de-r-273990-e-confirma-versao-eletrica-para-2027.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:00:00-03:00"
+  },
+  {
+   "t": "Santarém registra 2 mortes e mais de 680 casos de intoxicação por fumaça",
+   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/12/santarem-registra-2-mortes-e-mais-de-680-casos-de-intoxicacao-por-fumaca.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T10:59:00-03:00"
+  },
+  {
+   "t": "Jovem atacada a facadas e queimada pelo ex-companheiro da mãe morre no hospital em Feira de Santana",
+   "u": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/12/jovem-atacada-a-facadas-e-queimada-pelo-ex-companheiro-da-mae-morre-no-hospital-em-feira-de-santana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T10:58:00-03:00"
+  },
+  {
+   "t": "Saiba quem é o sergipano que morreu após ser atingido por raio em praia de São Paulo",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/12/sergipano-morto.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T10:57:00-03:00"
+  },
+  {
+   "t": "Governo do TO decreta ponto facultativo nos dias 24 e 31 de dezembro",
+   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/12/governo-do-to-decreta-ponto-facultativo-nos-dias-24-e-31-de-dezembro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T10:57:00-03:00"
+  },
+  {
+   "t": "'Extrema frieza': assassino de Jeff Machado enganou família após planejar crime por mais de 50 dias, ressalta juíza em condenação",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/extrema-frieza-assassino-de-jeff-machado-enganou-familia-apos-planejar-crime-por-mais-de-50-dias-ressalta-juiza-em-condenacao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T10:56:00-03:00"
+  },
+  {
+   "t": "Idoso é agredido com pedaço de madeira no rosto dentro de casa no PI; suspeito é preso",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/12/idoso-agredido-pi.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T10:53:00-03:00"
+  },
+  {
+   "t": "Acordo põe fim a um dos conflitos fundiários mais longos do Paraná e destina mais de 5 mil hectares à reforma agrária",
+   "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/12/acordo-poe-fim-a-um-dos-conflitos-fundiarios-mais-longos-do-parana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T10:53:00-03:00"
+  },
+  {
+   "t": "Obras do VLT alteram trânsito nas proximidades da Feira de São Joaquim até fevereiro",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/obras-do-vlt-alteram-transito-nas-proximidades-da-feira-de-sao-joaquim-ate-fevereiro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T10:52:00-03:00"
+  },
+  {
    "t": "Deputado estadual de Rondônia, Jean Oliveira é condenado por corrupção",
    "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/12/deputado-estadual-de-ro-e-condenado-por-corrupcao.ghtml",
    "f": "g1",
@@ -901,60 +955,6 @@
    "u": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/12/autoridade-de-energia-atomica-britanica-sofre-ataque-cibernetico.ghtml",
    "f": "g1",
    "dt": "2026-12-12T10:15:00-03:00"
-  },
-  {
-   "t": "Homem em moto elétrica morre após ser atingido por caminhão no litoral de SP",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/12/homem-em-moto-eletrica-morre-apos-ser-atingido-por-caminhao-no-litoral-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T10:15:00-03:00"
-  },
-  {
-   "t": "Prefeitura do Rio inicia neste domingo Operação Tolerância Zero",
-   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/prefeitura-do-rio-inicia-neste-domingo-operacao-tolerancia-zero",
-   "f": "Agência Brasil",
-   "dt": "2026-12-12T10:14:00-03:00"
-  },
-  {
-   "t": "OMC vê comércio global de bens resiliente no 4º trimestre",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/omc-ve-comercio-global-de-bens-resiliente-no-4o-trimestre/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T10:12:00-03:00"
-  },
-  {
-   "t": "Pescador do ES e genro estão entre desaparecidos em naufrágio no RS",
-   "u": "https://g1.globo.com/es/espirito-santo/sul-es/noticia/2026/12/12/pescador-do-es-e-genro-estao-entre-desaparecidos-em-naufragio-no-rs.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T10:09:00-03:00"
-  },
-  {
-   "t": "Ciclista morre ao ser atropelado na Ângelo Rena em Presidente Prudente",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/12/ciclista-morre-ao-ser-atropelado-na-angelo-rena-em-presidente-prudente.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T10:08:00-03:00"
-  },
-  {
-   "t": "RN volta a registrar aumento no número de nascimentos após quatro anos",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/12/rn-numero-nascimentos-ibge.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T10:06:00-03:00"
-  },
-  {
-   "t": "Sargento da PM é assassinado em Fortaleza",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/12/sargento-da-pm-e-assassinado-em-fortaleza.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T10:05:00-03:00"
-  },
-  {
-   "t": "Ufopa aciona protocolo de emergência no campus de Monte Alegre neste sábado devido à qualidade do ar",
-   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/12/ufopa-aciona-protocolo-de-emergencia-no-campus-de-monte-alegre-neste-sabado-devido-a-qualidade-do-ar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T10:05:00-03:00"
-  },
-  {
-   "t": "Vítima de sequestro-relâmpago é obrigada a transferir R$ 22,4 mil em Piabetá; 2 suspeitos são presos",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/homem-vitima-sequestro-relampago-piabeta.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T10:01:00-03:00"
   }
  ]
 }
