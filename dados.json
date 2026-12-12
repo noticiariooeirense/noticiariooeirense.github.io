@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T19:04:00-03:00",
+ "atualizado": "2026-12-12T19:14:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,42 @@
  ],
  "nacional": [
   {
+   "t": "Duas mulheres morrem ao serem atingidas por trem em Volta Redonda",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/12/duas-mulheres-morrem-ao-serem-atingidas-por-trem-em-volta-redonda.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T19:09:00-03:00"
+  },
+  {
+   "t": "EPTV 2 Piracicaba ao vivo",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/ao-vivo/eptv-2-piracicaba-ao-vivo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T19:08:00-03:00"
+  },
+  {
+   "t": "Justiça do ES determina que Crefisa suspenda propagandas de empréstimos em todo o país",
+   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/12/justica-do-es-determina-que-crefisa-suspenda-propagandas-de-emprestimos-em-todo-o-pais.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T19:07:00-03:00"
+  },
+  {
+   "t": "AO VIVO: Assista ao GR2",
+   "u": "https://g1.globo.com/pe/petrolina-regiao/ao-vivo/ao-vivo-assista-ao-gr2.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T19:06:00-03:00"
+  },
+  {
+   "t": "Justiça ordena que homem replante mais de 500 árvores nativas após causar incêndio com bituca de cigarro",
+   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/12/justica-ordena-que-homem-replante-mais-de-500-arvores-nativas-apos-causar-incendio-com-bituca-de-cigarro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T19:05:00-03:00"
+  },
+  {
+   "t": "Assista aos telejornais da TV Bahia",
+   "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T19:03:00-03:00"
+  },
+  {
    "t": "AGU defende que STF mantenha data de entrada em vigor da escala 5x2; STF se prepara para julgar pedido de adiamento",
    "u": "https://g1.globo.com/politica/noticia/2026/12/12/agu-defende-que-stf-mantenha-data-de-entrada-em-vigor-da-escala-5x2-stf-se-prepara-para-julgar-pedido-de-adiamento.ghtml",
    "f": "g1",
@@ -835,6 +871,12 @@
    "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/12/integrante-da-guarda-de-americana-morre-em-acidente-entre-moto-e-caminhao-na-bandeirantes.ghtml",
    "f": "g1",
    "dt": "2026-12-12T18:48:00-03:00"
+  },
+  {
+   "t": "Promotores dos EUA pedem prisão perpétua para Luigi Mangione por homicídio",
+   "u": "https://www.cnnbrasil.com.br/internacional/promotores-dos-eua-pedem-prisao-perpetua-para-luigi-mangione-por-homicidio/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T18:47:00-03:00"
   },
   {
    "t": "Artistas e influenciadores chegam a Manaus para DVD de Manu Bahtidão e destacam carinho do público",
@@ -913,48 +955,6 @@
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/12/artista-plastico-emmanuel-nassar-morre-em-belem.ghtml",
    "f": "g1",
    "dt": "2026-12-12T18:22:00-03:00"
-  },
-  {
-   "t": "Parques estaduais da região de Itapetininga têm programação especial de férias até fevereiro; veja atrações",
-   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/12/parques-estaduais-da-regiao-de-itapetininga-tem-programacao-especial-de-ferias-ate-fevereiro-veja-atracoes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T18:18:00-03:00"
-  },
-  {
-   "t": "Homem quebra vidros do carro da ex-companheira e acaba preso por violência doméstica em MG",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/12/homem-quebra-vidros-do-carro-da-ex-companheira-e-acaba-preso-por-violencia-domestica-em-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T18:15:00-03:00"
-  },
-  {
-   "t": "Jovem vai a apartamento colocar piercing e é morto a tiros em Governador Valadares; suspeito foi preso",
-   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/12/jovem-vai-a-apartamento-colocar-piercing-e-e-morto-a-tiros-em-governador-valadares-suspeito-foi-preso.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T18:14:00-03:00"
-  },
-  {
-   "t": "Santos, SP, registra mais mortes do que nascimentos e vai na contramão do Brasil; entenda",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/12/santos-sp-registra-mais-mortes-do-que-nascimentos-e-vai-na-contramao-do-brasil-entenda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T18:14:00-03:00"
-  },
-  {
-   "t": "Homem morre após ser encontrado embaixo de caminhonete em oficina mecânica no interior de SP",
-   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/12/homem-morre-apos-ser-encontrado-embaixo-de-caminhonete-em-oficina-mecanica-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T18:14:00-03:00"
-  },
-  {
-   "t": "Trump diz que visitaria a Ucrânia caso a guerra com a Rússia termine",
-   "u": "https://www.cnnbrasil.com.br/internacional/trump-diz-visitaria-a-ucrania-caso-a-guerra-com-a-russia-termine/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T18:12:00-03:00"
-  },
-  {
-   "t": "Marlon Freitas diz o que faltou ao Palmeiras no Mundial e revela sentimento",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/marlon-freitas-diz-o-que-faltou-ao-palmeiras-no-mundial-e-revela-sentimento/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T18:10:00-03:00"
   }
  ]
 }
