@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T18:49:00-03:00",
+ "atualizado": "2026-12-12T18:54:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,24 @@
  ],
  "nacional": [
   {
+   "t": "PF abre posto para atender migrantes na fronteira do Brasil com Guiana em meio à alta de pedidos de refúgio de cubanos",
+   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/12/pf-abre-posto-para-atender-migrantes-na-fronteira-do-brasil-com-guiana-em-meio-a-alta-de-pedidos-de-refugio-de-cubanos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T18:50:00-03:00"
+  },
+  {
+   "t": "Secretário de cultura de Porto, no PI, morre; prefeitura lamenta",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/12/secretario-de-cultura-de-porto-piaui.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T18:49:00-03:00"
+  },
+  {
+   "t": "Integrante da Guarda de Americana morre em acidente entre moto e caminhão na Bandeirantes",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/12/integrante-da-guarda-de-americana-morre-em-acidente-entre-moto-e-caminhao-na-bandeirantes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T18:48:00-03:00"
+  },
+  {
    "t": "Artistas e influenciadores chegam a Manaus para DVD de Manu Bahtidão e destacam carinho do público",
    "u": "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/12/12/artistas-e-influenciadores-chegam-a-manaus-para-dvd-de-manu-bahtidao-e-destacam-carinho-do-publico.ghtml",
    "f": "g1",
@@ -937,24 +955,6 @@
    "u": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/12/teresopolis-comeca-a-multar-por-excesso-de-velocidade-em-oito-pontos-da-cidade-veja-os-locais.ghtml",
    "f": "g1",
    "dt": "2026-12-12T17:54:00-03:00"
-  },
-  {
-   "t": "Com apoio de Neymar Pai, Marcelo Teixeira é reeleito presidente do Santos",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/santos/com-apoio-de-neymar-pai-marcelo-teixeira-e-reeleito-presidente-do-santos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T17:52:00-03:00"
-  },
-  {
-   "t": "PM prende trio com 300 kg de folhas de coca da Bolívia para São Paulo",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/pm-prende-trio-com-300-kg-de-folhas-de-coca-da-bolivia-para-sao-paulo/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T17:51:00-03:00"
-  },
-  {
-   "t": "Vídeo mostra quando gameleira gigante cai sobre padaria e hospital em Goiânia",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/12/video-mostra-quando-gameleira-gigante-cai-sobre-imoveis-em-goiania.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T17:48:00-03:00"
   }
  ]
 }
