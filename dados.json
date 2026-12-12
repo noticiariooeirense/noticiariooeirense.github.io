@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T20:06:00-03:00",
+ "atualizado": "2026-12-12T20:16:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "Em evento natalino, Lula defende harmonia e coalizão com partidos",
+   "u": "https://www.cnnbrasil.com.br/politica/em-evento-natalino-lula-defende-harmonia-e-coalizao-com-partidos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T20:05:00-03:00"
+  },
+  {
    "t": "Luarlindo Ernesto, um dos jornalistas investigativos mais antigos em atividade, morre aos 82 anos no Rio",
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/luarlindo-ernesto-um-dos-jornalistas-investigativos-mais-antigos-em-atividade-morre-aos-82-anos-no-rio.ghtml",
    "f": "g1",
@@ -949,12 +955,6 @@
    "u": "https://g1.globo.com/sp/piracicaba-regiao/ao-vivo/eptv-2-piracicaba-ao-vivo.ghtml",
    "f": "g1",
    "dt": "2026-12-12T19:08:00-03:00"
-  },
-  {
-   "t": "Justiça do ES determina que Crefisa suspenda propagandas de empréstimos em todo o país",
-   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/12/justica-do-es-determina-que-crefisa-suspenda-propagandas-de-emprestimos-em-todo-o-pais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T19:07:00-03:00"
   }
  ]
 }
