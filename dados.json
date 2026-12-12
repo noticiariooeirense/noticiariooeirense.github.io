@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T18:23:00-03:00",
+ "atualizado": "2026-12-12T18:28:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,18 @@
  ],
  "nacional": [
   {
+   "t": "Mulher liga para a PM e conta que esfaqueou marido após levar tapa durante discussão em MG",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/12/mulher-liga-para-a-pm-e-conta-que-esfaqueou-marido-apos-levar-tapa-durante-discussao-em-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T18:25:00-03:00"
+  },
+  {
+   "t": "Artista plástico Emmanuel Nassar morre em Belém",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/12/artista-plastico-emmanuel-nassar-morre-em-belem.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T18:22:00-03:00"
+  },
+  {
    "t": "Parques estaduais da região de Itapetininga têm programação especial de férias até fevereiro; veja atrações",
    "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/12/parques-estaduais-da-regiao-de-itapetininga-tem-programacao-especial-de-ferias-ate-fevereiro-veja-atracoes.ghtml",
    "f": "g1",
@@ -943,18 +955,6 @@
    "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/12/homem-morre-apos-carro-bater-contra-caminhao-na-br-459-em-congonhal-mg.ghtml",
    "f": "g1",
    "dt": "2026-12-12T17:22:00-03:00"
-  },
-  {
-   "t": "Corpo de homem que desapareceu após pular de lancha no Rio Grande é encontrado em Miguelópolis, SP",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/12/corpo-de-homem-que-desapareceu-apos-pular-de-lancha-no-rio-grande-e-encontrado-em-miguelopolis-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T17:18:00-03:00"
-  },
-  {
-   "t": "Escola faz homenagem emocionante a aluno de 5 anos que morreu antes da formatura; vídeo",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/12/escola-faz-homenagem-emocionante-a-aluno-de-5-anos-que-morreu-antes-da-formatura-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T17:18:00-03:00"
   }
  ]
 }
