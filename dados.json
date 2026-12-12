@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T00:56:00-03:00",
+ "atualizado": "2026-12-12T01:06:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "Tempestades retornam ao RS com risco de granizo, ventania e alagamentos no final de semana",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/12/tempestades-rs-risco-granizo-ventania-alagamentos-final-de-semana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T01:00:00-03:00"
+  },
+  {
    "t": "Você viu? Escultura do Louro José, família morta em fazenda e eleição de prefeito com candidato único",
    "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/12/voce-viu-escultura-do-louro-jose-familia-morta-em-fazenda-e-eleicao-de-prefeito-com-candidato-unico.ghtml",
    "f": "g1",
@@ -949,12 +955,6 @@
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/11/lotofacil-3852-oito-apostas-de-mt-acertam-14-numeros-e-ganham-r-24-mil-cada.ghtml",
    "f": "g1",
    "dt": "2026-12-11T21:51:00-03:00"
-  },
-  {
-   "t": "Boi Garantido anuncia tema para 60ª edição do Festival de Parintins: ‘Garantido 2027 - A Cara do Brasil Ancestral’",
-   "u": "https://g1.globo.com/am/amazonas/festival-de-parintins/noticia/2026/12/11/boi-garantido-anuncia-tema-para-o-festival-de-parintins-2027-garantido-2027-a-cara-do-brasil-ancestral.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T21:45:00-03:00"
   }
  ]
 }
