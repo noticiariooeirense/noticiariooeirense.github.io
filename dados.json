@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T19:14:00-03:00",
+ "atualizado": "2026-12-12T19:15:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,18 @@
  ],
  "nacional": [
   {
+   "t": "Rio Pardo tem vazão mais de 9 vezes maior que em 2025 em Ribeirão Preto, SP; entenda o que provocou a cheia",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/12/rio-pardo-tem-vazao-mais-de-9-vezes-maior-que-em-2025-em-ribeirao-preto-sp-entenda-o-que-provocou-a-cheia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T19:12:00-03:00"
+  },
+  {
+   "t": "Três homens são presos por tráfico durante buscas por suspeito de homicídio em Governador Valadares",
+   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/12/tres-homens-sao-presos-por-trafico-durante-buscas-por-suspeito-de-homicidio-em-governador-valadares.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T19:11:00-03:00"
+  },
+  {
    "t": "Duas mulheres morrem ao serem atingidas por trem em Volta Redonda",
    "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/12/duas-mulheres-morrem-ao-serem-atingidas-por-trem-em-volta-redonda.ghtml",
    "f": "g1",
@@ -787,6 +799,12 @@
    "u": "https://g1.globo.com/sp/piracicaba-regiao/ao-vivo/eptv-2-piracicaba-ao-vivo.ghtml",
    "f": "g1",
    "dt": "2026-12-12T19:08:00-03:00"
+  },
+  {
+   "t": "Carlos minimiza divergências na família Bolsonaro: “Sempre resolvemos”",
+   "u": "https://www.cnnbrasil.com.br/politica/carlos-minimiza-divergencias-na-familia-bolsonaro-sempre-resolvemos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T19:07:00-03:00"
   },
   {
    "t": "Justiça do ES determina que Crefisa suspenda propagandas de empréstimos em todo o país",
@@ -937,24 +955,6 @@
    "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/12/apos-denuncia-policia-viaja-3-horas-de-barco-para-prender-homem-suspeito-de-agredir-companheira-em-aldeia-indigena-no-amazonas.ghtml",
    "f": "g1",
    "dt": "2026-12-12T18:28:00-03:00"
-  },
-  {
-   "t": "Polícia encontra crânio humano em córrego que passa pelo centro de cidade no TO",
-   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/12/policia-encontra-cranio-humano-em-corrego-que-passa-pelo-centro-de-cidade-no-to.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T18:25:00-03:00"
-  },
-  {
-   "t": "Mulher liga para a PM e conta que esfaqueou marido após levar tapa durante discussão em MG",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/12/mulher-liga-para-a-pm-e-conta-que-esfaqueou-marido-apos-levar-tapa-durante-discussao-em-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T18:25:00-03:00"
-  },
-  {
-   "t": "Artista plástico Emmanuel Nassar morre em Belém",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/12/artista-plastico-emmanuel-nassar-morre-em-belem.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T18:22:00-03:00"
   }
  ]
 }
