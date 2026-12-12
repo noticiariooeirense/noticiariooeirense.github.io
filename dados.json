@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T10:15:00-03:00",
+ "atualizado": "2026-12-12T10:25:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -777,6 +777,36 @@
  ],
  "nacional": [
   {
+   "t": "Transplantada, influenciadora que está internada após complicações de dengue hemorrágica diz que faz transfusão e hemodiálise: 'Fraca'",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/12/transplantada-influenciadora-que-esta-internada-apos-complicacoes-de-dengue-hemorragica-diz-que-faz-transfusao-e-hemodialise-fraca.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T10:20:00-03:00"
+  },
+  {
+   "t": "Capivarinha é flagrada mamando na mãe durante passeio no Pantanal de MS; veja vídeo",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/12/capivarinha-e-flagrada-mamando-na-mae-durante-passeio-no-pantanal-de-ms-veja-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T10:19:00-03:00"
+  },
+  {
+   "t": "5ª Coroa do Divino é realizada neste sábado em Mogi das Cruzes",
+   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/festa-do-divino/noticia/2026/12/12/5a-coroa-do-divino-e-realizada-neste-sabado-em-mogi-das-cruzes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T10:17:00-03:00"
+  },
+  {
+   "t": "Autoridade de Energia Atômica britânica sofre ataque cibernético",
+   "u": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/12/autoridade-de-energia-atomica-britanica-sofre-ataque-cibernetico.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T10:15:00-03:00"
+  },
+  {
+   "t": "Homem em moto elétrica morre após ser atingido por caminhão no litoral de SP",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/12/homem-em-moto-eletrica-morre-apos-ser-atingido-por-caminhao-no-litoral-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T10:15:00-03:00"
+  },
+  {
    "t": "OMC vê comércio global de bens resiliente no 4º trimestre",
    "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/omc-ve-comercio-global-de-bens-resiliente-no-4o-trimestre/",
    "f": "CNN Brasil",
@@ -925,36 +955,6 @@
    "u": "https://g1.globo.com/ma/maranhao/educacao/noticia/2026/12/12/maranhao-tem-7-cursos-com-nota-maxima-e-12-com-conceito-minimo-no-enade-2025-veja-a-lista-completa.ghtml",
    "f": "g1",
    "dt": "2026-12-12T09:41:00-03:00"
-  },
-  {
-   "t": "Polícia liberta motorista de aplicativo feito refém por suspeitos da 'Gangue do Mounjaro' após roubo a farmácia no Rio",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/policia-liberta-motorista-de-aplicativo-feito-refem-apos-roubo-a-farmacia-no-rio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T09:39:00-03:00"
-  },
-  {
-   "t": "Fazer musculação é seguro para crianças e adolescentes? O que dizem as evidências científicas",
-   "u": "https://g1.globo.com/saude/noticia/2026/12/12/fazer-musculacao-e-seguro-para-criancas-e-adolescentes-o-que-dizem-as-evidencias-cientificas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T09:39:00-03:00"
-  },
-  {
-   "t": "Tráfego na RJ-145 é liberado em meia pista após interdição em Valença",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/12/trafego-na-rj-145-e-liberado-em-meia-pista-apos-interdicao-em-valenca.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T09:39:00-03:00"
-  },
-  {
-   "t": "Homem é esfaqueado em ataque na Rua Augusta, no Centro de São Paulo",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/12/homem-e-esfaqueado-em-ataque-na-rua-augusta-no-centro-de-sao-paulo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T09:31:00-03:00"
-  },
-  {
-   "t": "Paraná tem todas as cidades sob alerta de perigo para tempestades, com risco de granizo e ventos de até 100 km/h; veja a previsão",
-   "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/12/parana-tem-todas-as-cidades-sob-alerta-de-perigo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T09:31:00-03:00"
   }
  ]
 }
