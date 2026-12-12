@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T19:55:00-03:00",
+ "atualizado": "2026-12-12T20:05:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -595,35 +595,35 @@
     26,
     36,
     "Garoa",
-    41
+    49
    ],
    [
     "2026-12-13",
     23,
     37,
     "Sol, pancadas de chuva",
-    44
+    46
    ],
    [
     "2026-12-14",
     25,
     37,
     "Garoa",
-    41
+    45
    ],
    [
     "2026-12-15",
     25,
     37,
     "Garoa",
-    29
+    30
    ],
    [
     "2026-12-16",
     26,
     38,
     "Sol com muitas nuvens",
-    18
+    35
    ]
   ]
  },
@@ -777,6 +777,18 @@
  ],
  "nacional": [
   {
+   "t": "Luarlindo Ernesto, um dos jornalistas investigativos mais antigos em atividade, morre aos 82 anos no Rio",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/luarlindo-ernesto-um-dos-jornalistas-investigativos-mais-antigos-em-atividade-morre-aos-82-anos-no-rio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T19:54:00-03:00"
+  },
+  {
+   "t": "Assista aos telejornais da TV Liberal",
+   "u": "https://g1.globo.com/pa/para/ao-vivo/assista-aos-telejornais-da-tv-liberal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T19:51:00-03:00"
+  },
+  {
    "t": "Siga o EPTV 2 Ribeirão e Franca",
    "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
    "f": "g1",
@@ -909,6 +921,12 @@
    "dt": "2026-12-12T19:13:00-03:00"
   },
   {
+   "t": "Assista ao BATV",
+   "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T19:12:00-03:00"
+  },
+  {
    "t": "Rio Pardo tem vazão mais de 9 vezes maior que em 2025 em Ribeirão Preto, SP; entenda o que provocou a cheia",
    "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/12/rio-pardo-tem-vazao-mais-de-9-vezes-maior-que-em-2025-em-ribeirao-preto-sp-entenda-o-que-provocou-a-cheia.ghtml",
    "f": "g1",
@@ -937,24 +955,6 @@
    "u": "https://www.cnnbrasil.com.br/politica/carlos-minimiza-divergencias-na-familia-bolsonaro-sempre-resolvemos/",
    "f": "CNN Brasil",
    "dt": "2026-12-12T19:07:00-03:00"
-  },
-  {
-   "t": "Justiça do ES determina que Crefisa suspenda propagandas de empréstimos em todo o país",
-   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/12/justica-do-es-determina-que-crefisa-suspenda-propagandas-de-emprestimos-em-todo-o-pais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T19:07:00-03:00"
-  },
-  {
-   "t": "AO VIVO: Assista ao GR2",
-   "u": "https://g1.globo.com/pe/petrolina-regiao/ao-vivo/ao-vivo-assista-ao-gr2.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T19:06:00-03:00"
-  },
-  {
-   "t": "Justiça ordena que homem replante mais de 500 árvores nativas após causar incêndio com bituca de cigarro",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/12/justica-ordena-que-homem-replante-mais-de-500-arvores-nativas-apos-causar-incendio-com-bituca-de-cigarro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T19:05:00-03:00"
   }
  ]
 }
