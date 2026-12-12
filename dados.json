@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T18:18:00-03:00",
+ "atualizado": "2026-12-12T18:23:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,18 @@
  ],
  "nacional": [
   {
+   "t": "Parques estaduais da região de Itapetininga têm programação especial de férias até fevereiro; veja atrações",
+   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/12/parques-estaduais-da-regiao-de-itapetininga-tem-programacao-especial-de-ferias-ate-fevereiro-veja-atracoes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T18:18:00-03:00"
+  },
+  {
+   "t": "Homem quebra vidros do carro da ex-companheira e acaba preso por violência doméstica em MG",
+   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/12/homem-quebra-vidros-do-carro-da-ex-companheira-e-acaba-preso-por-violencia-domestica-em-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T18:15:00-03:00"
+  },
+  {
    "t": "Jovem vai a apartamento colocar piercing e é morto a tiros em Governador Valadares; suspeito foi preso",
    "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/12/jovem-vai-a-apartamento-colocar-piercing-e-e-morto-a-tiros-em-governador-valadares-suspeito-foi-preso.ghtml",
    "f": "g1",
@@ -943,18 +955,6 @@
    "u": "https://g1.globo.com/go/goias/noticia/2026/12/12/escola-faz-homenagem-emocionante-a-aluno-de-5-anos-que-morreu-antes-da-formatura-video.ghtml",
    "f": "g1",
    "dt": "2026-12-12T17:18:00-03:00"
-  },
-  {
-   "t": "Projeto Ecociclo abre inscrições para oficinas gratuitas de costura criativa em Petrópolis",
-   "u": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/12/projeto-ecociclo-abre-inscricoes-para-oficinas-gratuitas-de-costura-criativa-em-petropolis.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T17:16:00-03:00"
-  },
-  {
-   "t": "Conversas com ChatGPT viram provas em processos trabalhistas e ajudam a manter demissões por justa causa",
-   "u": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/12/conversas-com-chatgpt-viram-provas-em-processos-trabalhistas-e-ajudam-a-manter-demissoes-por-justa-causa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T17:15:00-03:00"
   }
  ]
 }
