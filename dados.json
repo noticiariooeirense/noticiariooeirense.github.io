@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T09:24:00-03:00",
+ "atualizado": "2026-12-12T09:34:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,6 +777,30 @@
  ],
  "nacional": [
   {
+   "t": "Homem é preso suspeito de estuprar e ferir mulher em motel de Piracicaba; vítima não resistiu",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/12/homem-e-preso-suspeito-de-estuprar-e-ferir-mulher-em-motel-de-piracicaba-vitima-nao-resistiu.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T09:24:00-03:00"
+  },
+  {
+   "t": "PF prende homem por invasão de terra pública e posse ilegal de arma em Alter do Chão, em Santarém",
+   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/12/pf-prende-homem-por-invasao-de-terra-publica-e-posse-ilegal-de-arma-em-alter-do-chao-em-santarem.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T09:23:00-03:00"
+  },
+  {
+   "t": "Homem é atingido por raio ao se abrigar da chuva debaixo de árvore em BH; VÍDEO",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/12/homem-e-atingido-por-raio-ao-se-abrigar-da-chuva-debaixo-de-arvore-em-bh-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T09:21:00-03:00"
+  },
+  {
+   "t": "Homem morre eletrocutado na Região Metropolitana de João Pessoa",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/12/homem-morre-eletrocutado-na-regiao-metropolitana-de-joao-pessoa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T09:21:00-03:00"
+  },
+  {
    "t": "Alto Tietê registra queda de 42% nos incêndios de janeiro a outubro de 2026",
    "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/12/alto-tiete-registra-queda-de-42percent-nos-incendios-de-janeiro-a-outubro-de-2026.ghtml",
    "f": "g1",
@@ -931,30 +955,6 @@
    "u": "https://g1.globo.com/politica/noticia/2026/12/12/valdemar-encontra-eduardo-e-flavio-nos-eua-em-meio-a-racha-no-pl.ghtml",
    "f": "g1",
    "dt": "2026-12-12T08:23:00-03:00"
-  },
-  {
-   "t": "VÍDEO: loja de roupas é invadida e tem cerca de R$ 30 mil em peças furtadas em Cuiabá",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/12/video-loja-de-roupas-e-invadida-e-tem-cerca-de-r-30-mil-em-pecas-furtadas-em-cuiaba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T08:21:00-03:00"
-  },
-  {
-   "t": "Animação produzida no Sertão de PE projeta futuro do Rio São Francisco daqui a 50 anos",
-   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/12/animacao-rio-sao-francisco-quase-seco.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T08:18:00-03:00"
-  },
-  {
-   "t": "VÍDEO: Carro destrói portão de igreja que homenageia o padroeiro dos motoristas em Juiz de Fora",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/12/video-carro-destroi-portao-de-igreja-que-homenageia-o-padroeiro-dos-motoristas-em-juiz-de-fora.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T08:05:00-03:00"
-  },
-  {
-   "t": "Zagueiro do Inter de Milão bate Lamborghini de mais de R$ 4 milhões em poste; conheça o carro",
-   "u": "https://g1.globo.com/carros/noticia/2026/12/12/acidente-yann-bisseck-lamborghini-conheca-o-carro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T08:02:00-03:00"
   }
  ]
 }
