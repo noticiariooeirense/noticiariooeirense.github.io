@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T03:58:00-03:00",
+ "atualizado": "2026-12-12T04:08:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -719,6 +719,20 @@
  "voz_t": "fa90aa6a01",
  "urgente": [
   {
+   "t": "Explosão em área industrial deixa feridos na Sérvia, dizem autoridades",
+   "s": "Autoridades municipais orientaram os moradores de Baric a deixarem o local devido ao risco de explosões secundárias",
+   "u": "https://www.cnnbrasil.com.br/internacional/explosao-em-area-industrial-deixa-feridos-na-servia-dizem-autoridades/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T04:03:00-03:00"
+  },
+  {
+   "t": "Explosões em complexo industrial na Sérvia deixam ao menos 300 feridos; moradores foram evacuados",
+   "s": "Fumaça e fogo se elevam do local de uma explosão em uma área que abriga um complexo industrial químico em Baric, Belgrado, na Sérvia REUTERS/Marko Djurica Ao...",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/12/explosoes-em-fabrica-em-belgrado-na-servia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T02:23:00-03:00"
+  },
+  {
    "t": "Vídeo mostra queda de raios durante tempestade que deixou um morto e três feridos em praia de SP",
    "s": "Tempestade com queda de raios deixou um morto e três feridos em praia de SP Uma câmera de monitoramento registrou a queda de dois raios durante a tempestade...",
    "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/12/video-mostra-queda-de-raios-durante-tempestade-que-deixou-um-morto-e-tres-feridos-em-praia-de-sp.ghtml",
@@ -759,23 +773,159 @@
    "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/11/paraiba-registra-aumento-de-quase-14percent-nos-casos-de-dengue-em-dois-meses-e-15-mortes-em-2026-aponta-boletim-epidemiologico.ghtml",
    "f": "g1",
    "dt": "2026-12-11T17:35:00-03:00"
-  },
-  {
-   "t": "Polícia é acionada após tiroteio em Centro Islâmico em Wisconsin, nos EUA",
-   "s": "A polícia foi acionada na tarde desta sexta-feira (11) para atender a uma ocorrência de tiroteio no Centro Islâmico Dawa, na cidade de Milwaukee, no estado de...",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/11/policia-responde-a-incidente-com-tiros-em-centro-islamico-em-wisconsin-nos-eua.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T17:24:00-03:00"
-  },
-  {
-   "t": "Tempestade deixa três feridos em praia de SP; homem morreu após ser atingido por raio",
-   "s": "Homem morre após ser atingido por raio em praia do litoral de SP Três pessoas ficaram feridas durante a tempestade desta sexta-feira (11), em Praia Grande, no...",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/11/tempestade-deixa-tres-feridos-em-praia-de-sp-homem-morreu-apos-ser-atingido-por-raio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T16:40:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Explosão em área industrial deixa feridos na Sérvia, dizem autoridades",
+   "u": "https://www.cnnbrasil.com.br/internacional/explosao-em-area-industrial-deixa-feridos-na-servia-dizem-autoridades/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T04:03:00-03:00"
+  },
+  {
+   "t": "Sol, água ou vinagre no travesseiro e colchão? Especialistas explicam o que pode estragar as peças",
+   "u": "https://g1.globo.com/guia/guia-de-compras/casa/sol-agua-ou-vinagre-no-travesseiro-e-colchao-especialistas-explicam-o-que-pode-estragar-as-pecas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T04:00:00-03:00"
+  },
+  {
+   "t": "Uberlândia e MG são condenados a pagar R$ 100 mil por expor crianças como 'líderes de gangue' nas redes sociais",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/12/uberlandia-e-mg-sao-condenados-a-pagar-r-100-mil-por-expor-criancas-como-lideres-de-gangue-nas-redes-sociais.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T04:00:00-03:00"
+  },
+  {
+   "t": "Igreja é tão responsável quanto padre por abusos em Ribeirão Preto, diz advogado de vítimas",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/12/igreja-e-tao-responsavel-quanto-padre-por-abusos-em-ribeirao-preto-diz-advogado-de-vitimas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T04:00:00-03:00"
+  },
+  {
+   "t": "Parque aquático, cromoterapia e até bolo de 'auniversário': empreendedores inovam e ES se destaca no mercado pet",
+   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/12/parque-aquatico-cromoterapia-e-ate-bolo-de-auniversario-empreendedores-inovam-e-es-se-destaca-no-mercado-pet.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T04:00:00-03:00"
+  },
+  {
+   "t": "Indígenas faziam pães e os enterravam na Amazônia há 800 anos, revela estudo",
+   "u": "https://g1.globo.com/ciencia/noticia/2026/12/12/indigenas-faziam-paes-e-os-enterravam-na-amazonia-ha-800-anos-revela-estudo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T04:00:00-03:00"
+  },
+  {
+   "t": "Irã diz ter derrubado 3 drones 'Dragão Vermelho', bomba autônoma dos EUA; conheça o armamento",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/12/ira-diz-ter-derrubado-3-drones-dragao-vermelho-bomba-autonoma-dos-eua-conheca-o-armamento.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T04:00:00-03:00"
+  },
+  {
+   "t": "Presépio com 2,5 mil personagens de palha de milho feitos à mão por alemão que naufragou no Brasil pode ser visitado gratuitamente no Paraná",
+   "u": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/12/presepio-palha-de-milho-rio-negro-parana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T04:00:00-03:00"
+  },
+  {
+   "t": "De 'piratas dos rios' a cidades estratégicas: como funciona o tráfico no Amazonas, onde o CV domina 90% dos municípios",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/12/de-piratas-dos-rios-a-cidades-estrategicas-como-funciona-o-trafico-no-amazonas-onde-o-cv-domina-90percent-dos-municipios.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T04:00:00-03:00"
+  },
+  {
+   "t": "Morte do Monsenhor Jonas Abib completa 4 anos com homenagens na Canção Nova, no interior de SP",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/12/morte-do-monsenhor-jonas-abib-completa-4-anos-com-homenagens-na-cancao-nova-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T04:00:00-03:00"
+  },
+  {
+   "t": "Álcool não protege o coração e maconha pode aumentar risco de infarto; veja o que muda em nova diretriz americana",
+   "u": "https://g1.globo.com/saude/noticia/2026/12/12/alcool-nao-protege-o-coracao-e-maconha-pode-aumentar-risco-de-infarto-veja-o-que-muda-em-nova-diretriz-americana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T04:00:00-03:00"
+  },
+  {
+   "t": "Os seres humanos podem ter filhos em Marte?",
+   "u": "https://g1.globo.com/ciencia/noticia/2026/12/12/os-seres-humanos-podem-ter-filhos-em-marte.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T04:00:00-03:00"
+  },
+  {
+   "t": "Governo Cleitinho: conheça os nomes já anunciados para compor a nova gestão",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/12/governo-cleitinho-conheca-os-nomes-ja-anunciados-para-compor-a-nova-gestao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T04:00:00-03:00"
+  },
+  {
+   "t": "Chorrochó, na Bahia, tem 2ª maior taxa de divórcios do país; entenda cenário",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/chorrocho-na-bahia-tem-2a-maior-taxa-de-divorcios-do-pais-entenda-cenario.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T04:00:00-03:00"
+  },
+  {
+   "t": "Pitty reconhece avanços, mas defende mais espaço para mulheres na música: 'A gente ainda precisa reivindicar'",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/em-cena/noticia/2026/12/12/pitty-reconhece-avancos-mas-defende-mais-espaco-para-mulheres-na-musica-a-gente-ainda-precisa-reivindicar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T04:00:00-03:00"
+  },
+  {
+   "t": "'American Pie': como nasceu o clássico de Don McLean",
+   "u": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/12/american-pie-como-nasceu-o-classico-de-don-mclean.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T04:00:00-03:00"
+  },
+  {
+   "t": "Fonteles e Camilo deslocam o pós-Lula para o Nordeste",
+   "u": "https://www.cnnbrasil.com.br/politica/fonteles-e-camilo-deslocam-o-pos-lula-para-o-nordeste/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T04:00:00-03:00"
+  },
+  {
+   "t": "Câncer de pele: como escolher o FPS e quanto passar de protetor solar",
+   "u": "https://www.cnnbrasil.com.br/saude/cancer-de-pele-como-escolher-o-fps-e-quanto-passar-de-protetor-solar/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T04:00:00-03:00"
+  },
+  {
+   "t": "Furto de energia custou R$ 11,5 bi ao Brasil em 2025, diz diretora da Cemig",
+   "u": "https://www.cnnbrasil.com.br/nacional/brasil/furto-de-energia-custou-r-115-bi-ao-brasil-em-2025-diz-diretora-da-cemig/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T04:00:00-03:00"
+  },
+  {
+   "t": "Doação de empresas a campanhas é nociva, diz idealizador da Ficha Limpa",
+   "u": "https://www.cnnbrasil.com.br/politica/doacao-de-empresas-a-campanhas-e-nociva-diz-idealizador-da-ficha-limpa/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T04:00:00-03:00"
+  },
+  {
+   "t": "Maria Clara Pacheco conquista 7 títulos em 2026 e fecha ano invicta",
+   "u": "https://www.cnnbrasil.com.br/esportes/outros-esportes/maria-clara-pacheco-conquista-7-titulos-em-2026-e-fecha-ano-invicta/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T04:00:00-03:00"
+  },
+  {
+   "t": "Retorno de André Mendonça ao caso Master volta a expor divisão do STF",
+   "u": "https://www.cnnbrasil.com.br/politica/retorno-de-andre-mendonca-ao-caso-master-volta-a-expor-divisao-do-stf/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T04:00:00-03:00"
+  },
+  {
+   "t": "Carolina Brígido: Ala do STF quer esvaziar Mendonça e Fux no caso Master",
+   "u": "https://www.cnnbrasil.com.br/politica/carolina-brigido-ala-do-stf-quer-esvaziar-mendonca-e-fux-no-caso-master/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T03:45:00-03:00"
+  },
+  {
+   "t": "Um par próximo de buracos negros supermassivos poderia colidir para formar um gigante cósmico",
+   "u": "https://www.cnnbrasil.com.br/ciencia/um-par-proximo-de-buracos-negros-supermassivos-poderia-colidir-para-formar-um-gigante-cosmico/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T03:35:00-03:00"
+  },
+  {
+   "t": "“A Odisseia”, “Fjord”: veja qual indicado ao Globo de Ouro é o mais popular",
+   "u": "https://www.cnnbrasil.com.br/pop/cinema/a-odisseia-fjord-veja-qual-indicado-ao-globo-de-ouro-e-o-mais-popular/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T03:34:00-03:00"
+  },
   {
    "t": "Polícia desvendou até 12 crimes por semana com tecnologia, diz sócio da Pax",
    "u": "https://www.cnnbrasil.com.br/nacional/brasil/policia-desvendou-ate-12-crimes-por-semana-com-tecnologia-diz-socio-da-pax/",
@@ -805,156 +955,6 @@
    "u": "https://www.cnnbrasil.com.br/politica/lula-encaminha-nomes-do-pt-enquanto-define-espaco-do-centrao-na-esplanada/",
    "f": "CNN Brasil",
    "dt": "2026-12-12T03:30:00-03:00"
-  },
-  {
-   "t": "A 'flor do Natal' tem folhas que parecem pétalas e libera substância tóxica; entenda",
-   "u": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/12/a-flor-do-natal-tem-folhas-que-parecem-petalas-e-libera-substancia-toxica-entenda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T03:00:00-03:00"
-  },
-  {
-   "t": "Linha desativada no CE, fornecedor no PR e siderúrgica no RS: a logística por trás do furto de 31 toneladas de trilhos da Transnordestina",
-   "u": "https://g1.globo.com/ce/ceara/cariri/noticia/2026/12/12/linha-desativada-no-ce-fornecedor-no-pr-e-siderurgica-no-rs-a-logistica-por-tras-do-furto-de-31-toneladas-de-trilhos-da-transnordestina.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T03:00:00-03:00"
-  },
-  {
-   "t": "Após três anos de tratamento, passageiro anuncia dentro de ônibus: 'consegui vencer o câncer'; VÍDEO",
-   "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/12/apos-tres-anos-de-tratamento-passageiro-anuncia-dentro-de-onibus-consegui-vencer-o-cancer-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T03:00:00-03:00"
-  },
-  {
-   "t": "O que é o vazio sanitário que fechará o Hospital Veterinário da UFU por quase um mês",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/12/o-que-e-o-vazio-sanitario-que-fechara-o-hospital-veterinario-da-ufu-por-quase-um-mes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T03:00:00-03:00"
-  },
-  {
-   "t": "Professor que agrediu dois alunos em colégio estadual do Paraná é afastado e responde a processo administrativo, diz secretário de Educação",
-   "u": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/12/professor-agride-alunos-escola-parana-afastado-processo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T03:00:00-03:00"
-  },
-  {
-   "t": "Padre que sobreviveu a acidente grave atribui milagre a corrente de oração liderada por Jonas Abib: 'Morreria em questão de horas'",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/12/padre-que-sobreviveu-a-acidente-grave-atribui-milagre-a-corrente-de-oracao-liderada-por-jonas-abib-morreria-em-questao-de-horas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T03:00:00-03:00"
-  },
-  {
-   "t": "Buraco na camada de ozônio: fechamento repentino foi bom ou ruim? Veja 8 perguntas e respostas sobre o fenômeno",
-   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/12/buraco-na-camada-de-ozonio-fechamento-repentino-foi-bom-ou-ruim-veja-8-perguntas-e-respostas-sobre-o-fenomeno.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T03:00:00-03:00"
-  },
-  {
-   "t": "FAB 'contrata' gavião para espantar aves e evitar acidentes em base militar no RS",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/12/fab-gaviao-espantar-aves-evitar-acidentes-base-militar-rs.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T03:00:00-03:00"
-  },
-  {
-   "t": "Lavareda: Enfraquecido pelo bolsonarismo, Centrão cobiça a máquina federal",
-   "u": "https://www.cnnbrasil.com.br/politica/lavareda-enfraquecido-pelo-bolsonarismo-centrao-cobica-a-maquina-federal/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T03:00:00-03:00"
-  },
-  {
-   "t": "Explosões são ouvidas em fábrica de explosivos em Belgrado, na Sérvia",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/12/explosoes-em-fabrica-em-belgrado-na-servia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T02:23:00-03:00"
-  },
-  {
-   "t": "Sua toalha espalha água em vez de secar? O problema pode estar na lavagem",
-   "u": "https://g1.globo.com/guia/guia-de-compras/casa/limpeza/sua-toalha-espalha-agua-em-vez-de-secar-o-problema-pode-estar-na-lavagem.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T02:00:00-03:00"
-  },
-  {
-   "t": "Jovem começa negócio com R$ 500 e hoje fatura R$ 40 mil por mês com calças de cintura baixa",
-   "u": "https://g1.globo.com/empreendedorismo/pegn/noticia/2026/12/12/jovem-comeca-negocio-com-r-500-e-hoje-fatura-r-40-mil-por-mes-com-calcas-de-cintura-baixa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T02:00:00-03:00"
-  },
-  {
-   "t": "Professor goiano vence Olimpíada Brasileira de Matemática ao ensinar com questões do dia a dia",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/12/professor-goiano-vence-olimpiada-brasileira-de-matematica-ao-ensinar-com-questoes-do-dia-a-dia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T02:00:00-03:00"
-  },
-  {
-   "t": "Uberaba tem horário especial no transporte coletivo no fim de ano",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/12/uberaba-tem-horario-especial-no-transporte-coletivo-no-fim-de-ano.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T02:00:00-03:00"
-  },
-  {
-   "t": "Empresa acessa conversas pessoais de funcionária grávida no ChatGPT e a demite por justa causa; Justiça mantém decisão",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/12/empresa-acessa-conversas-pessoais-de-funcionaria-gravida-no-chatgpt-e-a-demite-por-justa-causa-justica-mantem-decisao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T02:00:00-03:00"
-  },
-  {
-   "t": "Palácio da Alvorada, em Brasília, tem programação natalina gratuita a partir deste sábado; veja detalhes",
-   "u": "https://g1.globo.com/df/distrito-federal/o-que-fazer-no-distrito-federal/noticia/2026/12/12/palacio-da-alvorada-em-brasilia-tem-programacao-natalina-gratuita-a-partir-deste-sabado-veja-detalhes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T02:00:00-03:00"
-  },
-  {
-   "t": "Crocodilos usados para ocultar corpos são encontrados em centro de tortura no Equador",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/12/crocodilos-usados-para-ocultar-corpos-sao-encontrados-em-centro-de-tortura-no-equador.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T02:00:00-03:00"
-  },
-  {
-   "t": "PT deve continuar no comando de Saúde e Educação; pastas concentram maiores orçamentos e promessas de campanha",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/12/pt-deve-continuar-no-comando-de-saude-e-educacao-pastas-concentram-maiores-orcamentos-e-promessas-de-campanha.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T02:00:00-03:00"
-  },
-  {
-   "t": "Dono de laboratório citado em denúncia ao MPF se tornou o maior importador de tirzepatida do país em 2026",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/12/dono-de-laboratorio-citado-em-denuncia-ao-mpf-se-tornou-o-maior-importador-de-tirzepatida-do-pais-em-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T02:00:00-03:00"
-  },
-  {
-   "t": "Menina que morreu após cair do 12º andar no DF será sepultada neste sábado; polícia ainda vai ouvir familiares",
-   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/12/menina-que-morreu-apos-cair-do-12o-andar-no-df-sera-sepultada-neste-sabado-policia-ainda-vai-ouvir-familiares.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T02:00:00-03:00"
-  },
-  {
-   "t": "Senado dos EUA aprova projeto de lei para evitar paralisação do governo",
-   "u": "https://www.cnnbrasil.com.br/internacional/senado-dos-eua-aprova-projeto-de-lei-para-evitar-paralisacao-do-governo/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T01:36:00-03:00"
-  },
-  {
-   "t": "Previsão do tempo hoje para Campo Grande (MS): sol com muitas nuvens; pancadas de chuva à tarde e à noite",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/previsao-do-tempo/noticia/2026/12/12/previsao-do-tempo-hoje-para-campo-grande-ms-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T01:14:00-03:00"
-  },
-  {
-   "t": "Previsão do tempo hoje para Caxias do Sul (RS): sol com algumas nuvens; chove rápido durante o dia e à noite",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/12/previsao-do-tempo-hoje-para-caxias-do-sul-rs-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T01:13:00-03:00"
-  },
-  {
-   "t": "Previsão do tempo hoje para Londrina (PR): tempo nublado com chuva forte durante o dia; à noite, chuva diminui de intensidade, mas não para",
-   "u": "https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2026/12/12/previsao-do-tempo-hoje-para-londrina-pr-tempo-nublado-com-chuva-forte-durante-o-dia-a-noite-chuva-diminui-de-intensidade-mas-nao-para.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T01:12:00-03:00"
-  },
-  {
-   "t": "Previsão do tempo hoje para Salvador (BA): sol com muitas nuvens de manhã passando a nublado, com possibilidade de garoa, à noite; à noite o tempo ainda não abre",
-   "u": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/12/previsao-do-tempo-hoje-para-salvador-ba-sol-com-muitas-nuvens-de-manha-passando-a-nublado-com-possibilidade-de-garoa-a-noite-a-noite-o-tempo-ainda-nao-abre.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T01:06:00-03:00"
   }
  ]
 }
