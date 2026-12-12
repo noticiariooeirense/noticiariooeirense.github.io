@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T17:48:00-03:00",
+ "atualizado": "2026-12-12T17:58:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,30 @@
  ],
  "nacional": [
   {
+   "t": "Empresa é contratada para coleta de lixo em Macapá e prevê regularização do serviço em 7 dias",
+   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/12/empresa-e-contratada-para-coleta-de-lixo-em-macapa-e-preve-regularizacao-do-servico-em-7-dias.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T17:55:00-03:00"
+  },
+  {
+   "t": "Rodrigo Amarante percorre o Brasil em 2027 com turnê 'Nem sempre', de título alusivo à famosa entrevista do artista",
+   "u": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/12/rodrigo-amarante-percorre-o-brasil-em-2027-com-turne-nem-sempre-de-titulo-alusivo-a-famosa-entrevista-do-artista.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T17:55:00-03:00"
+  },
+  {
+   "t": "Teresópolis começa a multar por excesso de velocidade em oito pontos da cidade; veja os locais",
+   "u": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/12/teresopolis-comeca-a-multar-por-excesso-de-velocidade-em-oito-pontos-da-cidade-veja-os-locais.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T17:54:00-03:00"
+  },
+  {
+   "t": "Vídeo mostra quando gameleira gigante cai sobre padaria e hospital em Goiânia",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/12/video-mostra-quando-gameleira-gigante-cai-sobre-imoveis-em-goiania.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T17:48:00-03:00"
+  },
+  {
    "t": "'Como vamos comprar alimentos?': moradores de aldeia indígena ficam isolados após rodovia ceder em MS",
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/12/como-vamos-comprar-alimentos-moradores-de-aldeia-indigena-ficam-isolados-apos-estrada-ceder-em-ms.ghtml",
    "f": "g1",
@@ -823,6 +847,12 @@
    "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/12/justica-suspende-shows-no-cafe-de-la-musique-em-vila-velha-multa-e-de-r-50-mil-por-evento.ghtml",
    "f": "g1",
    "dt": "2026-12-12T17:29:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: NE1 de sábado, 12 de dezembro de 2025",
+   "u": "https://g1.globo.com/pe/pernambuco/videos-ne1/playlist/videos-ne1-de-sabado-12-de-dezembro-de-2025.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T17:28:00-03:00"
   },
   {
    "t": "Câmeras de segurança flagram correria durante atentado em ponto turístico na BA; suspeitos foram identificados",
@@ -925,36 +955,6 @@
    "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/o-ponto-central-e-o-gatilho-especialista-avalia-impacto-do-ajuste-fiscal/",
    "f": "CNN Brasil",
    "dt": "2026-12-12T17:01:00-03:00"
-  },
-  {
-   "t": "Obreiro baleado na porta de Igreja morre após cinco dias de internação em Cabo Frio",
-   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/12/obreiro-baleado-na-porta-de-igreja-morre-apos-cinco-dias-de-internacao-em-cabo-frio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T16:55:00-03:00"
-  },
-  {
-   "t": "Palmeiras perde do Mamelodi nos pênaltis e dá adeus ao sonho mundial",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/palmeiras-perde-do-mamelodi-nos-penaltis-e-da-adeus-ao-sonho-mundial/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T16:50:00-03:00"
-  },
-  {
-   "t": "Trump sanciona projeto que evita paralisação do governo dos EUA",
-   "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-sanciona-projeto-que-evita-paralisacao-do-governo-dos-eua",
-   "f": "Agência Brasil",
-   "dt": "2026-12-12T16:47:00-03:00"
-  },
-  {
-   "t": "'Ambiente de terror': Suplente de vereador relata fuga de 60 metros durante ataque de abelhas que matou cadela",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/12/suplente-de-vereador-ataque-de-abelhas-teresina.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T16:47:00-03:00"
-  },
-  {
-   "t": "Penicos, bolas de gude e Kichute: mercearia viraliza com relíquias de décadas passadas no interior de SP",
-   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/12/penicos-bolas-de-gude-e-kichute-mercearia-viraliza-com-reliquias-de-decadas-passadas-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T16:43:00-03:00"
   }
  ]
 }
