@@ -1,6 +1,21 @@
 {
- "atualizado": "2026-12-12T07:11:00-03:00",
+ "atualizado": "2026-12-12T07:21:00-03:00",
  "noticias": [
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-12",
+   "h": "07h00",
+   "t": "Xadrez para entender a luta em torno da política monetária, por Luís Nassif",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "Jornal GGN",
+   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSlhaVERudmVtOFByUGFWQjdrZGJtQVIxMjZYZ0dDVFZJODNaTzZJOEQtLTA1d1puTFlSRGhDUDNCaHlsNUYwYTVxYzFjeWJSQVVQa295Nkx4WEc3VUM0bGxKSEFjbEZSRFhxS0hZa09PLXF5cktWa0NvYi1yajA1WG5PVlRFNHdFNkZEMVFjRW9ZSEp4X1F3WmZmV3RJUENjOWswM180bl9UQnB4?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 97,
+   "p": "n/97-xadrez-para-entender-a-luta-em-torno-da-politica-monetaria-por-luis-na.html",
+   "pi": "n/97.jpg"
+  },
   {
    "c": "Esporte",
    "lo": 0,
@@ -59,21 +74,6 @@
    "id": 92,
    "p": "n/92-prefeitura-de-sorocaba-abre-inscricoes-para-curso-de-ferias-de-xadrez.html",
    "pi": "n/92.jpg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-11",
-   "h": "14h58",
-   "t": "Com 16 troféus em 2026, menina de 12 anos representa o Pantanal em competições de xadrez pelo Brasil",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "ge",
-   "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVVFRR01VOFU2Yjl6ZmZ4SWNya2RidGg4Z1F5bjRKaHQ3VWY2UDJYOHpQcHpKY19tN05jaDRscXlEOVJiWGQzV19pemVIclQ0cHFreXk5OTNVWVNtMGRCdHJJcko4QW50dzBrYnFvMU93ZFNZcVdLN2VKVUpMNTczSTlLZXczZktNYnRoTjVJUnF6b09PRzZmZnpVMlJrTXh0dFp3Q0dmVlZaQjJRX25BTmY2X09tanUzd1gtS0FNMU12cFBlRy1ycTl4VFdWem5RZXlaMzVMbWNIX0t6T3BBclJB0gHwAUFVX3lxTFAySVNEVmxhcE05VTFNNFVJc3R6UElvOS1YZWExYkh1UjBNS1d1bTFRUG9Ud2VWV1luZU00S3QtejQ3bkltempCZ3lBcGtYOVhjaUFzRXFKWXBIWlhYR3NvTmo4aGtQZkpqU0gwbWZyS2V3ZlhLMlFUY2NoZVdIRURZTGpydFFKWDZQb3g2ZHgyWUtPeU1XMjkzcFVOWnEzRUU4alpHUXVCb1J2X1B3WDU1VTcycGtjUWpoMGpjTXdrWklfYk11LVlQVDlyZl85ZnVJU3dKUDBJODYtZzdqWktkNnQ2WXJrTWM1RXk4WjE5dA?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 91,
-   "p": "n/91-com-16-trofeus-em-2026-menina-de-12-anos-representa-o-pantanal-em-comp.html",
-   "pi": "n/91.jpg"
   },
   {
    "c": "Cultura",
@@ -715,8 +715,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612120530",
- "voz_t": "3d558e950d",
+ "voz": "202612120721",
+ "voz_t": "b2e71a626b",
  "urgente": [
   {
    "t": "Explosão em área industrial deixa feridos na Sérvia, dizem autoridades",
@@ -776,6 +776,24 @@
   }
  ],
  "nacional": [
+  {
+   "t": "Doação de órgãos transforma dor em esperança e ajuda pacientes que aguardam transplante na Paraíba",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/12/doacao-de-orgaos-transforma-dor-em-esperanca-e-ajuda-pacientes-que-aguardam-transplante-na-paraiba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T07:15:00-03:00"
+  },
+  {
+   "t": "Dois homens morrem após confronto com policiais militares no bairro da Federação, em Salvador",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/dois-homens-morrem-apos-confronto-com-policiais-militares-no-bairro-da-federacao-em-salvador.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T07:13:00-03:00"
+  },
+  {
+   "t": "Policiais rodoviários salvam bebê de 11 meses após engasgo na Grande Fortaleza; vídeo",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/12/policiais-rodoviarios-salvam-bebe-de-11-meses-apos-engasgo-na-grande-fortaleza-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T07:09:00-03:00"
+  },
   {
    "t": "Unifap abre processo seletivo para professor substituto com 7 vagas em Macapá; EDITAL",
    "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/12/unifap-abre-processo-seletivo-para-professor-substituto-com-7-vagas-em-macapa-edital.ghtml",
@@ -891,68 +909,50 @@
    "dt": "2026-12-12T06:00:00-03:00"
   },
   {
+   "t": "Perícia da PF acha bactérias, fungos e até canetas sem princípio ativo em emagrecedores contrabandeados do Paraguai",
+   "u": "https://g1.globo.com/saude/noticia/2026/12/12/pericia-da-pf-acha-bacterias-fungos-e-ate-canetas-sem-principio-ativo-em-emagrecedores-contrabandeados-do-paraguai.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T05:00:00-03:00"
+  },
+  {
+   "t": "Reforma tributária pode encarecer serviços e pressionar inflação de 2027, diz economista",
+   "u": "https://g1.globo.com/economia/noticia/2026/12/12/reforma-tributaria-pode-encarecer-servicos-e-pressionar-inflacao-de-2027-diz-economista.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T05:00:00-03:00"
+  },
+  {
+   "t": "Férias em Fortaleza: confira dicas de atividades infantis, museus e shows para curtir na cidade",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/12/ferias-em-fortaleza-confira-dicas-de-atividades-infantis-museus-e-shows-para-curtir-na-cidade.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T05:00:00-03:00"
+  },
+  {
+   "t": "Casos graves de Covid-19 mais que quadruplicam em seis semanas no Brasil; Ministério da Saúde mantém alerta",
+   "u": "https://g1.globo.com/saude/noticia/2026/12/12/casos-graves-de-covid-19-mais-que-quadruplicam-em-seis-semanas-no-brasil-ministerio-da-saude-mantem-alerta.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T05:00:00-03:00"
+  },
+  {
+   "t": "Gás da Venezuela pode abastecer agro brasileiro com ureia mais barata",
+   "u": "https://www.cnnbrasil.com.br/agro/gas-da-venezuela-pode-abastecer-agro-brasileiro-com-ureia-mais-barata-2/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T05:00:00-03:00"
+  },
+  {
+   "t": "Dia da Cobertura Universal de Saúde: saiba tudo que o SUS oferece de graça",
+   "u": "https://www.cnnbrasil.com.br/saude/dia-da-cobertura-universal-de-saude-saiba-tudo-que-o-sus-oferece-de-graca/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T05:00:00-03:00"
+  },
+  {
+   "t": "Entenda como Kimi Antonelli superou marca histórica de Vettel na Fórmula 1",
+   "u": "https://www.cnnbrasil.com.br/esportes/automobilismo/por-que-kimi-antonelli-quebrou-o-recorde-de-sebastian-vettel-na-formula-1/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T05:00:00-03:00"
+  },
+  {
    "t": "Praia mais visitada por turistas estrangeiros no Rio, Copacabana lidera registros de roubos e furtos na orla, que terá controle de acesso",
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/numeros-crimes-zona-sul-prefeitura.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T05:00:00-03:00"
-  },
-  {
-   "t": "Vigilante de cofre em agência bancária é demitido por justa causa por uso excessivo do celular em Uberlândia",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/12/vigilante-de-cofre-em-agencia-bancaria-e-demitido-por-justa-causa-por-uso-excessivo-do-celular-em-uberlandia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T05:00:00-03:00"
-  },
-  {
-   "t": "De diárias de R$ 40 mil a lanchas de luxo: 'efeito Shakira' dispara preços e procura por Réveillon em Balneário Camboriú",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/12/efeito-shakira-dispara-precos-e-procura-reveillon-balneario-camboriu.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T05:00:00-03:00"
-  },
-  {
-   "t": "MP pede condenação e perda do cargo de delegado acusado de abuso de autoridade contra médica no Amapá",
-   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/12/mp-pede-condenacao-e-perda-do-cargo-de-delegado-acusado-de-abuso-de-autoridade-contra-medica-no-amapa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T05:00:00-03:00"
-  },
-  {
-   "t": "Inundações em Piracicaba e região: veja como se inscrever para receber auxílio de R$ 1 mil de SP",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/12/inundacoes-em-piracicaba-e-regiao-veja-como-se-inscrever-para-receber-auxilio-de-r-1-mil-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T05:00:00-03:00"
-  },
-  {
-   "t": "Idosa que não pôde fazer festa após cirurgia ganha serenata com 100 pessoas ao completar 80 anos",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/12/idosa-que-nao-pode-fazer-festa-apos-cirurgia-ganha-serenata-com-100-pessoas-ao-completar-80-anos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T05:00:00-03:00"
-  },
-  {
-   "t": "Homem morto após marido descobrir traição da esposa: o que se sabe sobre assassinato com barra de ferro em academia do Paraná",
-   "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/12/homem-morto-apos-marido-descobrir-traicao-o-que-se-sabe.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T05:00:00-03:00"
-  },
-  {
-   "t": "Dario Amodei, CEO da Anthropic, conversa com cavalo para tomar decisões: 'É surpreendentemente eficaz'",
-   "u": "https://g1.globo.com/economia/noticia/2026/12/12/dario-amodei-ceo-da-anthropic-conversa-com-cavalo-para-tomar-decisoes-e-surpreendentemente-eficaz.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T05:00:00-03:00"
-  },
-  {
-   "t": "Calor e chuva devem marcar o fim de semana nas cidades do Vale e região; veja a previsão do tempo",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/12/calor-e-chuva-devem-marcar-o-fim-de-semana-nas-cidades-do-vale-e-regiao-veja-a-previsao-do-tempo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T05:00:00-03:00"
-  },
-  {
-   "t": "Comunidade na Amazônia vive cercada por 36 mil jacarés e transforma rotina em turismo sustentável",
-   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/12/comunidade-na-amazonia-vive-cercada-por-jacares-e-transforma-rotina-em-turismo-sustentavel.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T05:00:00-03:00"
-  },
-  {
-   "t": "'Minipapa' brasileiro tem melhora de pneumonia após bênção de Leão XIV no Vaticano, diz mãe",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/12/minipapa-brasileiro-tem-melhora-de-pneumonia-apos-bencao-de-leao-xiv-no-vaticano-diz-mae.ghtml",
    "f": "g1",
    "dt": "2026-12-12T05:00:00-03:00"
   }
