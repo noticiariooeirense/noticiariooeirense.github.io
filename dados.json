@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T14:25:00-03:00",
+ "atualizado": "2026-12-12T14:35:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,6 +777,24 @@
  ],
  "nacional": [
   {
+   "t": "Homem é preso suspeito de estuprar idosa de 94 anos em Maricá",
+   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/12/homem-e-preso-suspeito-de-estuprar-idosa-de-94-anos-em-marica.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T14:29:00-03:00"
+  },
+  {
+   "t": "Dani Carla, da TV Gazeta, descobre lesão em mais uma vértebra e é internada novamente após acidente de balão no ES",
+   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/12/dani-carla-da-tv-gazeta-descobre-lesao-em-mais-uma-vertebra-e-e-internada-novamente-apos-acidente-de-balao-no-es.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T14:28:00-03:00"
+  },
+  {
+   "t": "Centenas de visitantes vão a zoológico no Japão prestar homenagem ao macaco Punch",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/12/centenas-de-visitantes-vao-a-zoologico-no-japao-prestar-homenagem-ao-macaco-punch.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T14:28:00-03:00"
+  },
+  {
    "t": "Giana Monami, a médica que examina cientificamente os milagres do santuário de Lourdes",
    "u": "https://g1.globo.com/saude/noticia/2026/12/12/giana-monami-a-medica-que-examina-cientificamente-os-milagres-do-santuario-de-lourdes.ghtml",
    "f": "g1",
@@ -813,6 +831,12 @@
    "dt": "2026-12-12T14:06:00-03:00"
   },
   {
+   "t": "Oncoclínicas cobra R$ 92 milhões da Unimed Brasil e ameaça romper contrato",
+   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/oncoclinicas-cobra-r-92-milhoes-da-unimed-brasil-e-ameaca-romper-contrato/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T14:05:00-03:00"
+  },
+  {
    "t": "VÍDEOS: confira os destaques do Bom Dia Sábado, 12 de dezembro",
    "u": "https://g1.globo.com/se/sergipe/edicao/2026/12/12/videos-confira-os-destaques-do-bom-dia-sabado-12-de-dezembro.ghtml",
    "f": "g1",
@@ -831,10 +855,28 @@
    "dt": "2026-12-12T14:00:00-03:00"
   },
   {
+   "t": "Lula prevê fechar nomes de novos ministros após retornar de viagem ao G20",
+   "u": "https://www.cnnbrasil.com.br/politica/lula-preve-fechar-nomes-de-novos-ministros-apos-retornar-de-viagem-ao-g20/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T13:59:00-03:00"
+  },
+  {
+   "t": "Sarney está em bom estado e sem previsão de alta, diz boletim médico",
+   "u": "https://www.cnnbrasil.com.br/politica/sarney-esta-em-bom-estado-e-sem-previsao-de-alta-diz-boletim-medico/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T13:59:00-03:00"
+  },
+  {
    "t": "Família pede ajuda para identificar motorista que atropelou jovem e fugiu em Taquaritinga, SP",
    "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/12/familia-pede-ajuda-para-identificar-motorista-que-atropelou-jovem-e-fugiu-em-taquaritinga-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-12T13:57:00-03:00"
+  },
+  {
+   "t": "Sérvia abre investigação após grandes explosões mortais em fábrica no país",
+   "u": "https://www.cnnbrasil.com.br/internacional/servia-abre-investigacao-apos-grandes-explosoes-mortais-em-fabrica-no-pais/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T13:55:00-03:00"
   },
   {
    "t": "Ônibus do Move Metropolitano pega fogo no Centro de BH",
@@ -913,48 +955,6 @@
    "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/12/vim-para-campinas-para-morrer-homem-com-hiv-ha-32-anos-relata-preconceito-e-avancos-no-tratamento-da-aids.ghtml",
    "f": "g1",
    "dt": "2026-12-12T13:35:00-03:00"
-  },
-  {
-   "t": "MPF vê risco de violação de direitos e questiona operação de segurança nas praias do Rio",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/mpf-questiona-operacao-de-seguranca-nas-praias-do-rio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T13:33:00-03:00"
-  },
-  {
-   "t": "Tenente da PM é condenado a 24 anos de prisão por matar capitão em academia militar de São Luís",
-   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/12/tenente-da-pm-e-condenado-a-24-anos-de-prisao-por-matar-capitao-em-academia-militar-de-sao-luis.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T13:33:00-03:00"
-  },
-  {
-   "t": "'Um Sonho de Natal': espetáculo com entrada gratuita será apresentado em quatro igrejas de Manaus",
-   "u": "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/12/12/um-sonho-de-natal-espetaculo-com-entrada-gratuita-sera-apresentado-em-quatro-igrejas-de-manaus.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T13:31:00-03:00"
-  },
-  {
-   "t": "Lula contesta pedidos de adiamento da escala 5x2",
-   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-pedidos-de-adiamento-da-escala-5x2",
-   "f": "Agência Brasil",
-   "dt": "2026-12-12T13:26:00-03:00"
-  },
-  {
-   "t": "FIA rejeita recurso da McLaren e mantém Red Bull em 3º no Mundial de F1",
-   "u": "https://www.cnnbrasil.com.br/esportes/automobilismo/fia-rejeita-recurso-da-mclaren-e-mantem-red-bull-em-3o-no-mundial-de-f1/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T13:25:00-03:00"
-  },
-  {
-   "t": "“Como se fosse bomba atômica”: O que se sabe sobre explosão na Sérvia",
-   "u": "https://www.cnnbrasil.com.br/internacional/como-se-fosse-bomba-atomica-o-que-se-sabe-sobre-explosao-na-servia/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T13:22:00-03:00"
-  },
-  {
-   "t": "Polícia prende suspeito de cometer crime sexual contra criança em Natal",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/12/policia-prende-suspeito-crime-sexual-crianca-natal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T13:22:00-03:00"
   }
  ]
 }
