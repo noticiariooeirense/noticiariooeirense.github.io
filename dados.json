@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T12:37:00-03:00",
+ "atualizado": "2026-12-12T12:42:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "Homem é preso suspeito de ameaçar ex e atacar porta da casa dela em Caroebe, Sul de Roraima",
+   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/12/homem-e-preso-suspeito-de-ameacar-ex-e-atacar-porta-da-casa-dela-em-caroebe-sul-de-roraima.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T12:32:00-03:00"
+  },
+  {
    "t": "Antes de show no Saravá, Sérgio Dias celebra 60 anos dos Mutantes e reencontro da Tropicália: 'Construímos juntos'",
    "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/12/sarava-sergio-dias-celebra-60-anos-mutantes-reencontro-tropicalia-construimos-juntos.ghtml",
    "f": "g1",
@@ -799,6 +805,12 @@
    "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
    "f": "g1",
    "dt": "2026-12-12T12:29:00-03:00"
+  },
+  {
+   "t": "Assista aos telejornais da TV Liberal",
+   "u": "https://g1.globo.com/pa/para/ao-vivo/assista-aos-telejornais-da-tv-liberal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T12:28:00-03:00"
   },
   {
    "t": "Lula participa de live neste sábado (12)",
@@ -943,18 +955,6 @@
    "u": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/superintendente-do-dnit-em-mg-e-afastado-suspeito-de-fraude-em-licitacoes/",
    "f": "CNN Brasil",
    "dt": "2026-12-12T11:58:00-03:00"
-  },
-  {
-   "t": "VÍDEO: anta e filhote são flagrados se alimentando em floresta de Tapiraí",
-   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/12/video-anta-e-filhote-sao-flagrados-se-alimentando-em-floresta-de-tapirai.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T11:58:00-03:00"
-  },
-  {
-   "t": "Amigas há 50 anos, idosas viralizam ao cantar músicas católicas e conquistam público jovem na internet",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/12/amigas-viralizam-cantando-musicas-catolicas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T11:57:00-03:00"
   }
  ]
 }
