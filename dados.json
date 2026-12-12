@@ -1,6 +1,21 @@
 {
- "atualizado": "2026-12-11T22:03:00-03:00",
+ "atualizado": "2026-12-11T22:13:00-03:00",
  "noticias": [
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-11",
+   "h": "22h00",
+   "t": "Xadrez escocês e brincos de Lady Di: Os detalhes do look natalino de Kate Middleton",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "FFW",
+   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcXF0Q0VkSnRET3drLUh4TU9qMURMbjVaNmdsdURtNGhaTFpfRUlVQVF6d3BQVTMwOS10NUtub1duRF9VVkgtejk0MFFhU1RfX0hsTkZud042Q2M5dS1wOWE0YlBzY3Jsa3JXR2lDTDZOcS1XV3lkVXFibnpGR0RNTmJOQmVRUEJITHBIbkgwd19iQmhZZ1ViX05OVnFRM0hXUlZUaER2RGtUd0dVTEFIc3NORndxVG8?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 94,
+   "p": "n/94-xadrez-escoces-e-brincos-de-lady-di-os-detalhes-do-look-natalino-de-ka.html",
+   "pi": "n/94.jpg"
+  },
   {
    "c": "Cidade",
    "lo": 1,
@@ -59,21 +74,6 @@
    "id": 90,
    "p": "n/90-xadrez-torneio-xeque-nas-aguas-sera-realizado-em-corumba-no-dia-12-de.html",
    "pi": "n/90.jpg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-11",
-   "h": "13h08",
-   "t": "Corumbá tem torneio de xadrez neste sábado (12); inscrição é um quilo de alimento",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "A Crítica de Campo Grande",
-   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc1ltZUN0Q1BYUEJOTVk4cmxwblRpVm5XdzdwZ2hIZUhMbmU3aXZ2X3pLQVhqY3JrcnU4MnBJc25BYXMtSTRGa2N3aDB3TUwxZU5pY3AtQ0MyTDZwdEhnNnBZaTl2VHRQTVd0LWhlNkpodlRnWDhKdC1SY19zRmpFZkQ4SzhEc2lD?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 89,
-   "p": "n/89-corumba-tem-torneio-de-xadrez-neste-sabado-12-inscricao-e-um-quilo-de.html",
-   "pi": "n/89.jpg"
   },
   {
    "c": "Cultura",
@@ -715,8 +715,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612111940",
- "voz_t": "ae5f2c0e2b",
+ "voz": "202612112213",
+ "voz_t": "fa90aa6a01",
  "urgente": [
   {
    "t": "Justiça solta técnico de enfermagem investigado por 3 mortes na UTI de Santa Casa em SP",
@@ -777,6 +777,24 @@
  ],
  "nacional": [
   {
+   "t": "Quina 7184: aposta única de MT acerta quatro números e ganha R$ 6,2 mil",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/11/quina-7184-aposta-unica-de-mt-acerta-quatro-numeros-e-ganha-r-62-mil.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T22:03:00-03:00"
+  },
+  {
+   "t": "Duas pessoas morrem em batida na Rodovia Miguel Melhado, em Vinhedo",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/11/duas-pessoas-morrem-em-batida-na-rodovia-miguel-melhado-em-vinhedo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T22:01:00-03:00"
+  },
+  {
+   "t": "Médico é indiciado por venda e aplicação de medicamentos emagrecedores sem registro",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/11/medico-e-indiciado-na-ba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T21:59:00-03:00"
+  },
+  {
    "t": "Financiamento privado eleitoral opõe Camilo Santana e PT",
    "u": "https://www.cnnbrasil.com.br/politica/financiamento-privado-eleitoral-opoe-camilo-santana-e-pt/",
    "f": "CNN Brasil",
@@ -793,6 +811,12 @@
    "u": "https://g1.globo.com/am/amazonas/festival-de-parintins/noticia/2026/12/11/boi-garantido-anuncia-tema-para-o-festival-de-parintins-2027-garantido-2027-a-cara-do-brasil-ancestral.ghtml",
    "f": "g1",
    "dt": "2026-12-11T21:45:00-03:00"
+  },
+  {
+   "t": "Resultados das Loterias Caixa",
+   "u": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T21:43:00-03:00"
   },
   {
    "t": "Nasa identifica nova estrutura na borda protetora do Sistema Solar durante missão espacial",
@@ -931,30 +955,6 @@
    "u": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/brasileiro-vence-premio-oceanos-2026-na-categoria-poesia",
    "f": "Agência Brasil",
    "dt": "2026-12-11T21:01:00-03:00"
-  },
-  {
-   "t": "Ludmilla é confirmada como cantora da música da Copa do Mundo Feminina",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/copa-do-mundo/ludmilla-e-confirmada-como-cantora-da-musica-da-copa-do-mundo-feminina/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T21:00:00-03:00"
-  },
-  {
-   "t": "Homem preso confessa que matou prefeito de Rio Bonito",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/homem-preso-confessa-que-matou-prefeito-de-rio-bonito/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T20:55:00-03:00"
-  },
-  {
-   "t": "Ministério Público apura presença de borracharia e banca de churrasquinho em área de preservação de Manaus",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/11/ministerio-publico-apura-presenca-de-borracharia-e-banca-de-churrasquinho-em-area-de-preservacao-de-manaus.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T20:51:00-03:00"
-  },
-  {
-   "t": "Ceia de Natal fica mais cara: alimentos em casa sobem 8% em 12 meses, e porco e azeite ajudam a economizar",
-   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/ceia-de-natal-fica-mais-cara-alimentos-em-casa-sobem-8percent-em-12-meses-e-porco-e-azeite-ajudam-a-economizar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T20:50:00-03:00"
   }
  ]
 }
