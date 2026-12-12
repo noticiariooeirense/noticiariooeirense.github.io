@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T13:03:00-03:00",
+ "atualizado": "2026-12-12T13:13:00-03:00",
  "noticias": [
   {
    "c": "Cultura",
@@ -777,6 +777,60 @@
  ],
  "nacional": [
   {
+   "t": "Rio Piracicaba volta a transbordar e Rua do Porto inicia fim de semana com restaurantes fechados",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/12/rio-piracicaba-volta-a-transbordar-e-rua-do-porto-inicia-fim-de-semana-com-restaurantes-fechados.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T13:07:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: Jornal Anhanguera 1ª Edição-TO deste sábado, 12 de dezembro de 2026",
+   "u": "https://g1.globo.com/to/tocantins/playlist/videos-jornal-anhanguera-1-edicao-to-deste-sabado-12-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T13:02:00-03:00"
+  },
+  {
+   "t": "Homem morre em incêndio e PM retira irmã acamada no colo em Caratinga",
+   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/12/homem-morre-em-incendio-e-pm-retira-irma-acamada-no-colo-em-caratinga.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T13:02:00-03:00"
+  },
+  {
+   "t": "Itaú usa IA para renegociar dívidas e ampliar recuperação de crédito",
+   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/itau-usa-ia-para-renegociar-dividas-e-ampliar-recuperacao-de-credito/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T13:02:00-03:00"
+  },
+  {
+   "t": "Trump e Xi Jinping terão jantar bilateral em meio a tensões comerciais entre EUA e China",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/12/trump-e-xi-jinping-terao-jantar-bilateral-em-meio-a-tensoes-comerciais-entre-eua-e-china.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T13:01:00-03:00"
+  },
+  {
+   "t": "Janja anuncia Zeca Pagodinho, Xamã e mais artistas na posse de Lula",
+   "u": "https://www.cnnbrasil.com.br/politica/janja-anuncia-zeca-pagodinho-xama-e-mais-artistas-na-posse-de-lula/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T13:00:00-03:00"
+  },
+  {
+   "t": "Apólice, 2ª via ou comprovante: qual documento do seguro mandar ao banco",
+   "u": "https://www.cnnbrasil.com.br/noticias/apolice-2a-via-ou-comprovante-qual-documento-do-seguro-mandar-ao-banco/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T13:00:00-03:00"
+  },
+  {
+   "t": "Análise: Pesquisa mostra cenário ruim para Huang e Trump em caso Nvidia",
+   "u": "https://www.cnnbrasil.com.br/internacional/analise-pesquisa-mostra-cenario-ruim-para-huang-ceo-da-nvidia-e-trump/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T13:00:00-03:00"
+  },
+  {
+   "t": "Morre sobrevivente de naufrágio no RS após sofrer infarto em quadro de rabdomiólise grave; irmão que também estava no barco está desaparecido",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/12/sobrevivente-naufragio-hospital-grave-infarto.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T12:59:00-03:00"
+  },
+  {
    "t": "Criança de 8 anos sai para rua pedindo socorro enquanto mãe era agredida pelo ex em MG",
    "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/12/crianca-de-8-anos-sai-para-rua-pedindo-socorro-enquanto-mae-era-agredida-pelo-ex-em-mg.ghtml",
    "f": "g1",
@@ -787,6 +841,12 @@
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/12/investigador-da-policia-civil-e-morto-com-tiro-na-cabeca-durante-festa-em-ms-suspeito-e-preso.ghtml",
    "f": "g1",
    "dt": "2026-12-12T12:54:00-03:00"
+  },
+  {
+   "t": "Nova IA da OpenAI fica mais poderosa em realizar ataques cibernéticos",
+   "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/nova-ia-da-openai-fica-mais-poderosa-em-realizar-ataques-ciberneticos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T12:52:00-03:00"
   },
   {
    "t": "Chuva rompe trecho da MS-386 e interdita rodovias em cinco pontos de MS; veja vídeo",
@@ -801,6 +861,12 @@
    "dt": "2026-12-12T12:50:00-03:00"
   },
   {
+   "t": "MG: Quem é empresário três vezes investigado por fraudes e superfaturamento",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/mg-quem-e-empresario-tres-vezes-investigado-por-fraudes-e-superfaturamento/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T12:45:00-03:00"
+  },
+  {
    "t": "Acidente na Alça Viária deixa dois feridos na PA-483, no Pará",
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/12/acidente-na-alca-viaria-deixa-dois-feridos-na-pa-483-no-para.ghtml",
    "f": "g1",
@@ -811,6 +877,18 @@
    "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/12/andorinhas-voam-em-sincronia-e-impressionam-viajantes-em-rodovia-de-rondonia.ghtml",
    "f": "g1",
    "dt": "2026-12-12T12:42:00-03:00"
+  },
+  {
+   "t": "Britânica com título de pessoa mais velha do mundo morre aos 117 anos",
+   "u": "https://www.cnnbrasil.com.br/internacional/britanica-com-titulo-de-pessoa-mais-velha-do-mundo-morre-aos-117-anos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T12:38:00-03:00"
+  },
+  {
+   "t": "Palmeiras x Mamelodi: escalações e onde assistir ao Intercontinental",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-x-mamelodi-escalacoes-e-onde-assistir-ao-intercontinental/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T12:37:00-03:00"
   },
   {
    "t": "Homem é preso suspeito de ameaçar ex e atacar porta da casa dela em Caroebe, Sul de Roraima",
@@ -877,84 +955,6 @@
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/12/motociclista-morre-apos-ser-atingida-por-caminhonete-em-altamira-motorista-fugiu.ghtml",
    "f": "g1",
    "dt": "2026-12-12T12:26:00-03:00"
-  },
-  {
-   "t": "Justiça Eleitoral determina cassação de diplomas do prefeito e do vice de Alfenas",
-   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/12/justica-eleitoral-determina-cassacao-de-diplomas-do-prefeito-e-do-vice-de-alfenas-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T12:26:00-03:00"
-  },
-  {
-   "t": "Carretas de saúde chegam a Manaus com capacidade para quase 4,8 mil exames mensais",
-   "u": "https://g1.globo.com/am/amazonas/utilidade-publica/noticia/2026/12/12/carretas-de-saude-chegam-a-manaus-com-capacidade-para-quase-48-mil-exames-mensais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T12:25:00-03:00"
-  },
-  {
-   "t": "Gameleira cai sobre padaria e hospital durante retirada em Goiânia",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/12/gameleira-cai-sobre-imoveis-em-goiania.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T12:25:00-03:00"
-  },
-  {
-   "t": "Assista ao Gazeta Meio Dia",
-   "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-gazeta-meio-dia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T12:24:00-03:00"
-  },
-  {
-   "t": "Em live com Lula e Janones, Janja anuncia atrações da posse presidencial",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/12/em-live-com-lula-e-janones-janja-anuncia-atracoes-da-posse-presidencial.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T12:22:00-03:00"
-  },
-  {
-   "t": "Não tem necessidade nenhuma de atrasar início da 5×2, diz Lula",
-   "u": "https://www.cnnbrasil.com.br/politica/nao-tem-necessidade-nenhuma-de-atrasar-inicio-da-5x2-diz-lula/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T12:19:00-03:00"
-  },
-  {
-   "t": "Trump oferecerá jantar a Xi Jinping após Cúpula do G20, diz fonte",
-   "u": "https://www.cnnbrasil.com.br/internacional/trump-oferecera-jantar-a-xi-jinping-apos-cupula-do-g20-diz-fonte/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T12:18:00-03:00"
-  },
-  {
-   "t": "Quem assume a vaga de Isnaldo Bulhões na Câmara caso ele vire ministro de Lula?",
-   "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/12/quem-assume-a-vaga-de-isnaldo-bulhoes-na-camara-caso-ele-vire-ministro-de-lula.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T12:16:00-03:00"
-  },
-  {
-   "t": "Aumento na taxa de juros “despolitizou” o Fed, diz economista",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/aumento-na-taxa-de-juros-despolitizou-o-fed-diz-economista/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T12:15:00-03:00"
-  },
-  {
-   "t": "Homem investigado por homicídio é preso ao desembarcar em Salvador",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/homem-investigado-por-homicidio-e-preso-ao-desembarcar-em-salvador.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T12:09:00-03:00"
-  },
-  {
-   "t": "Segurança morre baleado após discussão por comanda em casa noturna de Americana",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/12/seguranca-morre-baleado-apos-discussao-por-comanda-em-casa-noturna-de-americana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T12:09:00-03:00"
-  },
-  {
-   "t": "Assista ao Link Vanguarda ao vivo no g1",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/ao-vivo/assista-ao-link-vanguarda-ao-vivo-no-g1.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T12:07:00-03:00"
-  },
-  {
-   "t": "Lula aparece com olhos vermelhos em live após cirurgia nas pálpebras; entenda o procedimento",
-   "u": "https://g1.globo.com/saude/noticia/2026/12/12/lula-olhos-vermelhos-live-entenda-blefaroplastia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T12:05:00-03:00"
   }
  ]
 }
