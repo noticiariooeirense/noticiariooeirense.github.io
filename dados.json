@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T18:59:00-03:00",
+ "atualizado": "2026-12-12T19:04:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,10 +777,22 @@
  ],
  "nacional": [
   {
+   "t": "AGU defende que STF mantenha data de entrada em vigor da escala 5x2; STF se prepara para julgar pedido de adiamento",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/12/agu-defende-que-stf-mantenha-data-de-entrada-em-vigor-da-escala-5x2-stf-se-prepara-para-julgar-pedido-de-adiamento.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T19:00:00-03:00"
+  },
+  {
    "t": "Siga o EPTV 2 Ribeirão e Franca",
    "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
    "f": "g1",
    "dt": "2026-12-12T18:57:00-03:00"
+  },
+  {
+   "t": "Covid-19 responde por 58% das mortes por síndromes respiratórias no Brasil",
+   "u": "https://www.cnnbrasil.com.br/saude/covid-19-responde-por-58-das-mortes-por-sindromes-respiratorias-no-brasil/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T18:54:00-03:00"
   },
   {
    "t": "Carro pega fogo no acostamento da Via Dutra em Taubaté; veja vídeo",
@@ -793,6 +805,12 @@
    "u": "https://g1.globo.com/mundo/noticia/2026/12/12/apos-serie-de-ataques-houthis-anunciam-que-tem-como-alvo-centro-financeiro-de-riade-porto-de-jeddah-e-oleoduto-na-arabia-saudita.ghtml",
    "f": "g1",
    "dt": "2026-12-12T18:53:00-03:00"
+  },
+  {
+   "t": "Empresas apostam em influencers para divulgar IA, mas esbarram em polêmicas",
+   "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/empresa-apostam-em-influencers-para-divulgar-ia-mas-esbarram-em-polemicas/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T18:52:00-03:00"
   },
   {
    "t": "Cratera de Matarandiba quase dobra de tamanho após oito anos e gera dúvidas sobre segurança",
@@ -841,6 +859,12 @@
    "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/12/blocos-de-rua-de-bh-dizem-que-corte-de-patrocinio-anunciado-por-cleitinho-pode-inviabilizar-desfiles.ghtml",
    "f": "g1",
    "dt": "2026-12-12T18:40:00-03:00"
+  },
+  {
+   "t": "Ex-funcionário do governo dos EUA é preso e acusado de roubar dados",
+   "u": "https://www.cnnbrasil.com.br/internacional/ex-funcionario-do-governo-dos-eua-e-preso-e-acusado-de-roubar-dados/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T18:37:00-03:00"
   },
   {
    "t": "Polícia apreende livro religioso com anabolizantes e produtos para emagrecer em MS",
@@ -931,30 +955,6 @@
    "u": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/marlon-freitas-diz-o-que-faltou-ao-palmeiras-no-mundial-e-revela-sentimento/",
    "f": "CNN Brasil",
    "dt": "2026-12-12T18:10:00-03:00"
-  },
-  {
-   "t": "Mulher e adolescente ficam gravemente feridas após colisão entre carro e moto no PI",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/12/colisao-entre-carro-e-moto-angical-do-piaui.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T18:09:00-03:00"
-  },
-  {
-   "t": "Roberto Melo é eleito presidente do Internacional para o próximo triênio",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/internacional-futebol/roberto-melo-e-eleito-presidente-do-internacional-para-o-proximo-trienio/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T18:05:00-03:00"
-  },
-  {
-   "t": "Abel explica falhas do Palmeiras contra o Mamelodi: “Calma e cansaço”",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/abel-explica-falhas-do-palmeiras-contra-o-mamelodi-calma-e-cansaco/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T18:02:00-03:00"
-  },
-  {
-   "t": "Vestibular da Unesp e da Fatec ocorre neste domingo; provas são feitas em cidades da região",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/12/vestibular-da-unesp-e-da-fatec-ocorre-neste-domingo-provas-sao-feitas-em-cidades-da-regiao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T18:01:00-03:00"
   }
  ]
 }
