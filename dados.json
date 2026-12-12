@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T09:44:00-03:00",
+ "atualizado": "2026-12-12T09:54:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -719,6 +719,13 @@
  "voz_t": "9dc232ca99",
  "urgente": [
   {
+   "t": "Correnteza arranca deck de observação do Rio Piracicaba durante enchente",
+   "s": "Correnteza arranca deck de observação do Rio Piracicaba durante enchente O deck de observação do Rio Piracicaba na Rua do Porto, em Piracicaba (SP), foi...",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/12/correnteza-arranca-deck-de-observacao-do-rio-piracicaba-durante-enchente.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T09:49:00-03:00"
+  },
+  {
    "t": "Explosão em fábrica da Sérvia deixa mortos e mais de mil feridos",
    "s": "Instalação no subúrbio de Belgrado, capital do país, foi fundada em 1938 e produz explosivos de alta potência e materiais de defesa para uso militar e civil",
    "u": "https://www.cnnbrasil.com.br/internacional/explosao-em-fabrica-da-servia-deixa-mortos-e-feridos/",
@@ -766,16 +773,45 @@
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/deslizamento-de-terra-derruba-casa-na-grande-sp-bombeiros-fazem-buscas-por-duas-pessoas-da-mesma-familia.ghtml",
    "f": "g1",
    "dt": "2026-12-11T20:29:00-03:00"
-  },
-  {
-   "t": "Deslizamento de terra atinge três carros e interdita duas casas em Serra Negra",
-   "s": "Deslizamento de terra atinge três carros e interdita duas casas em Serra Negra Um deslizamento de terra atingiu três carros e provocou a interdição de duas...",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/11/deslizamento-de-terra-atinge-tres-carros-e-interdita-duas-casas-em-serra-negra.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T20:06:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Correnteza arranca deck de observação do Rio Piracicaba durante enchente",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/12/correnteza-arranca-deck-de-observacao-do-rio-piracicaba-durante-enchente.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T09:49:00-03:00"
+  },
+  {
+   "t": "Caminhão capota na rodovia dos Tamoios após falha nos freios",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/12/caminhao-capota-na-rodovia-dos-tamoios-apos-falha-nos-freios.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T09:48:00-03:00"
+  },
+  {
+   "t": "Jovem de 24 anos morre após motocicleta atropelar cachorro em rodovia de Santo Amaro das Brotas",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/12/jovem-de-24-anos-morre-apos-motocicleta-atropelar-cachorro-em-rodovia-de-santo-amaro-das-brotas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T09:48:00-03:00"
+  },
+  {
+   "t": "Amazonas entra em transição para período de cheia e rios já sobem em duas calhas, aponta monitoramento",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/12/amazonas-entra-em-transicao-para-periodo-de-cheia-e-rios-ja-sobem-em-duas-calhas-aponta-monitoramento.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T09:47:00-03:00"
+  },
+  {
+   "t": "Justiça mantém prisão de policial acusado de matar colegas dentro de viatura em Alagoas",
+   "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/12/justica-mantem-prisao-de-policial-acusado-de-matar-colegas-dentro-de-viatura-em-alagoas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T09:44:00-03:00"
+  },
+  {
+   "t": "VÍDEO: Homem é morto a tiros enquanto limpava carro em rua de Divinópolis",
+   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/12/video-homem-e-morto-a-tiros-enquanto-limpava-carro-em-rua-de-divinopolis.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T09:43:00-03:00"
+  },
   {
    "t": "Maranhão tem 7 cursos com nota máxima e 12 com conceito mínimo no Enade 2025; veja quais são",
    "u": "https://g1.globo.com/ma/maranhao/educacao/noticia/2026/12/12/maranhao-tem-7-cursos-com-nota-maxima-e-12-com-conceito-minimo-no-enade-2025-veja-a-lista-completa.ghtml",
@@ -919,42 +955,6 @@
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/homem-e-preso-suspeito-de-assaltar-loja-na-barra-em-salvador-simulacro-de-arma-e-dinheiro-foram-apreendidos.ghtml",
    "f": "g1",
    "dt": "2026-12-12T09:06:00-03:00"
-  },
-  {
-   "t": "Canal do Porto de Santos será fechado para navios por uma hora para competição de natação",
-   "u": "https://g1.globo.com/sp/santos-regiao/porto-mar/noticia/2026/12/12/canal-do-porto-de-santos-sera-fechado-para-navios-por-uma-hora-para-competicao-de-natacao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T09:02:00-03:00"
-  },
-  {
-   "t": "Contratação de banca do concurso da Câmara de Rio Branco é alvo de apuração do MP",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/12/contratacao-de-banca-do-concurso-da-camara-de-rio-branco-e-alvo-de-apuracao-do-mp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T09:00:00-03:00"
-  },
-  {
-   "t": "12 vinhos diferentões para presentear no Natal",
-   "u": "https://g1.globo.com/pr/parana/especial-publicitario/porto-a-porto/guia-do-vinho-e-da-gastronomia/noticia/2026/12/12/12-vinhos-diferentoes-para-presentear-no-natal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T09:00:00-03:00"
-  },
-  {
-   "t": "Análise: América Latina não está preparada para futuras falhas tecnológicas",
-   "u": "https://www.cnnbrasil.com.br/internacional/america-latina-nao-esta-preparada-para-enfrentar-falhas-tecnologicas/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T09:00:00-03:00"
-  },
-  {
-   "t": "Como lavar meias brancas muito sujas com sabão em pó?",
-   "u": "https://www.cnnbrasil.com.br/comportamento/casa-e-decoracao/como-lavar-meias-brancas-muito-sujas-com-sabao-em-po/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T09:00:00-03:00"
-  },
-  {
-   "t": "Dois homens morrem após confronto com policiais militares no bairro da Federação, em Salvador",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/dois-homens-morrem-apos-confronto-com-policiais-militares-no-bairro-da-federacao-em-salvador-1.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T08:53:00-03:00"
   }
  ]
 }
