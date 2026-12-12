@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T12:12:00-03:00",
+ "atualizado": "2026-12-12T12:17:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,6 +777,18 @@
  ],
  "nacional": [
   {
+   "t": "Homem investigado por homicídio é preso ao desembarcar em Salvador",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/homem-investigado-por-homicidio-e-preso-ao-desembarcar-em-salvador.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T12:09:00-03:00"
+  },
+  {
+   "t": "Segurança morre baleado após discussão por comanda em casa noturna de Americana",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/12/seguranca-morre-baleado-apos-discussao-por-comanda-em-casa-noturna-de-americana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T12:09:00-03:00"
+  },
+  {
    "t": "Assista ao Link Vanguarda ao vivo no g1",
    "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/ao-vivo/assista-ao-link-vanguarda-ao-vivo-no-g1.ghtml",
    "f": "g1",
@@ -927,6 +939,12 @@
    "dt": "2026-12-12T11:42:00-03:00"
   },
   {
+   "t": "Assista ao Bahia Meio Dia",
+   "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:41:00-03:00"
+  },
+  {
    "t": "Ativista desaparecido na Chapada dos Veadeiros: amiga diz que João Planta foi atropelado de propósito um ano e meio antes do desaparecimento; vídeo",
    "u": "https://g1.globo.com/go/goias/noticia/2026/12/12/ativista-desaparecido-na-chapada-dos-veadeiros-amiga-diz-que-joao-planta-foi-atropelado-de-proposito-um-ano-e-meio-antes-do-desaparecimento-video.ghtml",
    "f": "g1",
@@ -937,24 +955,6 @@
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/bondinho-do-pao-de-acucar-e-o-1o-das-americas-a-ganhar-premio-de-melhor-teleferico-do-mundo.ghtml",
    "f": "g1",
    "dt": "2026-12-12T11:39:00-03:00"
-  },
-  {
-   "t": "Lula participa de live neste sábado (12)",
-   "u": "https://g1.globo.com/politica/ao-vivo/lula-live-dezembro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T11:39:00-03:00"
-  },
-  {
-   "t": "Lula faz transmissão ao vivo ao lado de Janones; expectativa é de anúncio de novos ministros",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/12/lula-live-sabado-anuncio-ministros.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T11:38:00-03:00"
-  },
-  {
-   "t": "Aeronaves avistam possíveis destroços de barco que naufragou no RS e buscas por 15 desaparecidos seguem",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/12/marinha-nota-destrocos-pesqueiro-naufragio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T11:36:00-03:00"
   }
  ]
 }
