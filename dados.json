@@ -1,6 +1,34 @@
 {
- "atualizado": "2026-12-12T07:52:00-03:00",
+ "atualizado": "2026-12-12T08:02:00-03:00",
  "noticias": [
+  {
+   "c": "Polícia",
+   "lo": 1,
+   "d": "2026-12-12",
+   "h": "07h55",
+   "t": "Homem de 32 anos sofre múltiplas fraturas no rosto após acidente de moto em Oeiras",
+   "s": "Vítima foi socorrida inconsciente, com sangramento no rosto e ferimentos graves na região de um dos olhos",
+   "f": "Mural da Vila",
+   "u": "https://www.muraldavila.com.br/noticias/homem-de-32-anos-sofre-multiplas-fraturas-no-rosto-apos-acidente-de-moto-em-oeiras-89269.html",
+   "k": "road",
+   "id": 99,
+   "p": "n/99-homem-de-32-anos-sofre-multiplas-fraturas-no-rosto-apos-acidente-de-mo.html",
+   "pi": "n/99.jpg"
+  },
+  {
+   "c": "Educação",
+   "lo": 0,
+   "d": "2026-12-12",
+   "h": "07h12",
+   "t": "Entre lembranças, emoções e sonhos, alunos do 9º ano vivem Aula da Saudade na Escola Joaquim Dias de Oliveira em São Miguel do Fidalgo",
+   "s": "Celebração marcou a despedida dos concluintes do Ensino Fundamental e reuniu sentimentos de gratidão, carinho e esperança pelo futuro",
+   "f": "Mural da Vila",
+   "u": "https://www.muraldavila.com.br/noticias/entre-lembrancas-emocoes-e-sonhos-alunos-do-9o-ano-vivem-aula-da-saudade-na-escola-joaquim-dias-de-oliveira-em-sao-miguel-do-fidalgo-89268.html",
+   "k": "school",
+   "id": 98,
+   "p": "n/98-entre-lembrancas-emocoes-e-sonhos-alunos-do-9-ano-vivem-aula-da-saudad.html",
+   "pi": "n/98.jpg"
+  },
   {
    "c": "Esporte",
    "lo": 0,
@@ -536,34 +564,6 @@
    "id": 30,
    "p": "n/30-oticas-canoa-comemora-cinco-anos-em-oeiras-com-sorteio-de-viagem-a-can.html",
    "pi": "n/30.jpg"
-  },
-  {
-   "c": "Região",
-   "lo": 0,
-   "d": "2026-12-07",
-   "h": "10h35",
-   "t": "Motociclista morre ao bater em árvore caída na PI-379, entre Picos e Aroeiras do Itaim",
-   "s": "A árvore teria tombado com a chuva forte de domingo à noite, e o condutor não conseguiu desviar; o Samu chegou ao local, mas ele já estava sem vida.",
-   "f": "Portal Integração",
-   "u": "https://portalintegracao.com.br/acidente-fatal-e-registrado-entre-picos-e-aroeiras-do-itaim/",
-   "k": "road",
-   "id": 34,
-   "p": "n/34-motociclista-morre-ao-bater-em-arvore-caida-na-pi-379-entre-picos-e-ar.html",
-   "pi": "n/34.jpg"
-  },
-  {
-   "c": "Polícia",
-   "lo": 1,
-   "d": "2026-12-07",
-   "h": "09h41",
-   "t": "PM encontra mulher ferida e prende homem em Santana do Piauí",
-   "s": "Um pedido de socorro feito pelo WhatsApp mobilizou a Polícia Militar de Santana do Piauí durante a noite.",
-   "f": "Portal Integração",
-   "u": "https://portalintegracao.com.br/pm-encontra-mulher-ferida-e-prende-homem-em-santana-do-piaui/",
-   "k": "police",
-   "id": 38,
-   "p": "n/38-pm-encontra-mulher-ferida-e-prende-homem-em-santana-do-piaui.html",
-   "pi": "n/38.jpg"
   }
  ],
  "agenda": [
@@ -595,35 +595,35 @@
     26,
     37,
     "Garoa",
-    43
+    34
    ],
    [
     "2026-12-13",
     25,
     37,
     "Garoa",
-    65
+    50
    ],
    [
     "2026-12-14",
     25,
     38,
     "Garoa",
-    41
+    24
    ],
    [
     "2026-12-15",
     26,
     38,
     "Garoa",
-    22
+    19
    ],
    [
     "2026-12-16",
     27,
     39,
     "Sol com poucas nuvens",
-    39
+    21
    ]
   ]
  },
@@ -715,8 +715,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612120721",
- "voz_t": "b2e71a626b",
+ "voz": "202612120802",
+ "voz_t": "f15c080fbe",
  "urgente": [
   {
    "t": "Explosão em área industrial deixa feridos na Sérvia, dizem autoridades",
@@ -776,6 +776,18 @@
   }
  ],
  "nacional": [
+  {
+   "t": "Sobrevivente de naufrágio no RS infartou e passa por hemodiálise após rabdomiólise grave; outros 4 seguem internados e 15 estão desaparecidos",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/12/sobrevivente-naufragio-estado-saude.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T07:49:00-03:00"
+  },
+  {
+   "t": "Criança revela desespero durante temporal que destelhou escola em Goiânia: 'Começaram a chorar'",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/12/crianca-revela-desespero-durante-temporal-que-destelhou-escola-em-goiania-comecaram-a-chorar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T07:41:00-03:00"
+  },
   {
    "t": "Prefeitura libera permanência da estátua da Havan em São Luís; emissão de alvará depende de taxa",
    "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/12/prefeitura-libera-permanencia-da-estatua-da-havan-em-sao-luis-emissao-de-alvara-depende-de-taxa.ghtml",
@@ -927,32 +939,20 @@
    "dt": "2026-12-12T06:00:00-03:00"
   },
   {
-   "t": "Gás da Venezuela pode abastecer agro brasileiro com ureia mais barata",
-   "u": "https://www.cnnbrasil.com.br/agro/gas-da-venezuela-pode-abastecer-agro-brasileiro-com-ureia-mais-barata-2/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T05:00:00-03:00"
-  },
-  {
-   "t": "Dia da Cobertura Universal de Saúde: saiba tudo que o SUS oferece de graça",
-   "u": "https://www.cnnbrasil.com.br/saude/dia-da-cobertura-universal-de-saude-saiba-tudo-que-o-sus-oferece-de-graca/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T05:00:00-03:00"
-  },
-  {
-   "t": "Entenda como Kimi Antonelli superou marca histórica de Vettel na Fórmula 1",
-   "u": "https://www.cnnbrasil.com.br/esportes/automobilismo/por-que-kimi-antonelli-quebrou-o-recorde-de-sebastian-vettel-na-formula-1/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T05:00:00-03:00"
-  },
-  {
-   "t": "Vigilante de cofre em agência bancária é demitido por justa causa por uso excessivo do celular em Uberlândia",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/12/vigilante-de-cofre-em-agencia-bancaria-e-demitido-por-justa-causa-por-uso-excessivo-do-celular-em-uberlandia.ghtml",
+   "t": "Perícia da PF acha bactérias, fungos e até canetas sem princípio ativo em emagrecedores contrabandeados do Paraguai",
+   "u": "https://g1.globo.com/saude/noticia/2026/12/12/pericia-da-pf-acha-bacterias-fungos-e-ate-canetas-sem-principio-ativo-em-emagrecedores-contrabandeados-do-paraguai.ghtml",
    "f": "g1",
    "dt": "2026-12-12T05:00:00-03:00"
   },
   {
-   "t": "De diárias de R$ 40 mil a lanchas de luxo: 'efeito Shakira' dispara preços e procura por Réveillon em Balneário Camboriú",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/12/efeito-shakira-dispara-precos-e-procura-reveillon-balneario-camboriu.ghtml",
+   "t": "Reforma tributária pode encarecer serviços e pressionar inflação de 2027, diz economista",
+   "u": "https://g1.globo.com/economia/noticia/2026/12/12/reforma-tributaria-pode-encarecer-servicos-e-pressionar-inflacao-de-2027-diz-economista.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T05:00:00-03:00"
+  },
+  {
+   "t": "Praia mais visitada por turistas estrangeiros no Rio, Copacabana lidera registros de roubos e furtos na orla, que terá controle de acesso",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/numeros-crimes-zona-sul-prefeitura.ghtml",
    "f": "g1",
    "dt": "2026-12-12T05:00:00-03:00"
   }
