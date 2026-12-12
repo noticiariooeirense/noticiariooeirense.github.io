@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T14:15:00-03:00",
+ "atualizado": "2026-12-12T14:25:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,6 +777,30 @@
  ],
  "nacional": [
   {
+   "t": "Giana Monami, a médica que examina cientificamente os milagres do santuário de Lourdes",
+   "u": "https://g1.globo.com/saude/noticia/2026/12/12/giana-monami-a-medica-que-examina-cientificamente-os-milagres-do-santuario-de-lourdes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T14:23:00-03:00"
+  },
+  {
+   "t": "Grupo de rap Racionais MC's anuncia o EP 'Terradeninguém.com', amostra de álbum previsto para meados de 2027",
+   "u": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/12/grupo-de-rap-racionais-mcs-anuncia-o-ep-terradeninguemcom-amostra-de-album-previsto-para-meados-de-2027.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T14:21:00-03:00"
+  },
+  {
+   "t": "Jovem indígena é encontrado após ficar dois dias desaparecido em mata na divisa do AM com o Pará",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/12/jovem-indigena-e-encontrado-apos-ficar-dois-dias-desaparecido-em-mata-na-divisa-do-am-com-o-para.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T14:20:00-03:00"
+  },
+  {
+   "t": "Acender das luzes marca abertura do Natal com mais de 1 milhão de lâmpadas em Cruzeiro do Sul",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/12/acender-das-luzes-marca-abertura-do-natal-com-mais-de-1-milhao-de-lampadas-em-cruzeiro-do-sul.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T14:16:00-03:00"
+  },
+  {
    "t": "Presidente Prudente divulga calendário de feriados e pontos facultativos de 2027; veja lista",
    "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/12/presidente-prudente-divulga-calendario-de-feriados-e-pontos-facultativos-de-2027-veja-lista.ghtml",
    "f": "g1",
@@ -835,6 +859,12 @@
    "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/estado-nos-eua-declara-emergencia-apos-ataques-ciberneticos-com-ia/",
    "f": "CNN Brasil",
    "dt": "2026-12-12T13:47:00-03:00"
+  },
+  {
+   "t": "Governo pede ao STF rejeição de ações contra jornada 5X2",
+   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2",
+   "f": "Agência Brasil",
+   "dt": "2026-12-12T13:46:00-03:00"
   },
   {
    "t": "Lula participa de live neste sábado (12)",
@@ -925,36 +955,6 @@
    "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/12/policia-prende-suspeito-crime-sexual-crianca-natal.ghtml",
    "f": "g1",
    "dt": "2026-12-12T13:22:00-03:00"
-  },
-  {
-   "t": "Adolescente de 17 anos é morto a tiros e outro fica ferido no interior do TO",
-   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/12/adolescente-de-17-anos-e-morto-a-tiros-e-outro-fica-ferido-no-interior-do-to.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T13:18:00-03:00"
-  },
-  {
-   "t": "Idoso de 70 anos morre atropelado em Caçapava",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/12/idoso-de-70-anos-morre-atropelado-em-cacapava.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T13:18:00-03:00"
-  },
-  {
-   "t": "Câmara de Nova Friburgo rejeita veto parcial de prefeito a projeto sobre transparência",
-   "u": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/12/camara-de-nova-friburgo-rejeita-veto-parcial-de-prefeito-a-projeto-sobre-transparencia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T13:18:00-03:00"
-  },
-  {
-   "t": "Homem de 25 anos é agredido com golpes na cabeça após denúncia de suposto ataque a ex no Acre",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/12/homem-de-25-anos-e-agredido-com-golpes-na-cabeca-apos-denuncia-de-suposto-ataque-a-ex-no-acre.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T13:16:00-03:00"
-  },
-  {
-   "t": "Mulher é morta a facadas pelo companheiro no interior de SP",
-   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/12/mulher-e-assassinada-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T13:14:00-03:00"
   }
  ]
 }
