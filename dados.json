@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T17:58:00-03:00",
+ "atualizado": "2026-12-12T18:08:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,18 @@
  ],
  "nacional": [
   {
+   "t": "Vestibular da Unesp e da Fatec ocorre neste domingo; provas são feitas em cidades da região",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/12/vestibular-da-unesp-e-da-fatec-ocorre-neste-domingo-provas-sao-feitas-em-cidades-da-regiao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T18:01:00-03:00"
+  },
+  {
+   "t": "Exploração madeireira no Acre cresce mais de 200% em áreas autorizadas, aponta estudo",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/12/exploracao-madeireira-no-acre-cresce-mais-de-200percent-em-areas-autorizadas-aponta-estudo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T18:00:00-03:00"
+  },
+  {
    "t": "Empresa é contratada para coleta de lixo em Macapá e prevê regularização do serviço em 7 dias",
    "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/12/empresa-e-contratada-para-coleta-de-lixo-em-macapa-e-preve-regularizacao-do-servico-em-7-dias.ghtml",
    "f": "g1",
@@ -943,18 +955,6 @@
    "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/12/professora-morre-em-acidente-entre-carro-moto-e-caminhao-em-sao-vicente-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-12T17:02:00-03:00"
-  },
-  {
-   "t": "Licenciamento de veículos em MT muda em 2027 e terá prazo menor para pagamento; confira novas datas por placa",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/12/licenciamento-de-veiculos-em-mt-muda-em-2027-e-tera-prazo-menor-para-pagamento-confira-novas-datas-por-placa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T17:01:00-03:00"
-  },
-  {
-   "t": "“O ponto central é o gatilho”: Especialista avalia impacto do ajuste fiscal",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/o-ponto-central-e-o-gatilho-especialista-avalia-impacto-do-ajuste-fiscal/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T17:01:00-03:00"
   }
  ]
 }
