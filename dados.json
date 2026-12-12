@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T01:06:00-03:00",
+ "atualizado": "2026-12-12T01:16:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,48 @@
  ],
  "nacional": [
   {
+   "t": "Previsão do tempo hoje para Campo Grande (MS): sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/previsao-do-tempo/noticia/2026/12/12/previsao-do-tempo-hoje-para-campo-grande-ms-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T01:14:00-03:00"
+  },
+  {
+   "t": "Previsão do tempo hoje para Caxias do Sul (RS): sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/12/previsao-do-tempo-hoje-para-caxias-do-sul-rs-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T01:13:00-03:00"
+  },
+  {
+   "t": "Previsão do tempo hoje para Londrina (PR): tempo nublado com chuva forte durante o dia; à noite, chuva diminui de intensidade, mas não para",
+   "u": "https://g1.globo.com/pr/parana/previsao-do-tempo/noticia/2026/12/12/previsao-do-tempo-hoje-para-londrina-pr-tempo-nublado-com-chuva-forte-durante-o-dia-a-noite-chuva-diminui-de-intensidade-mas-nao-para.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T01:12:00-03:00"
+  },
+  {
+   "t": "Previsão do tempo hoje para Salvador (BA): sol com muitas nuvens de manhã passando a nublado, com possibilidade de garoa, à noite; à noite o tempo ainda não abre",
+   "u": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/12/previsao-do-tempo-hoje-para-salvador-ba-sol-com-muitas-nuvens-de-manha-passando-a-nublado-com-possibilidade-de-garoa-a-noite-a-noite-o-tempo-ainda-nao-abre.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T01:06:00-03:00"
+  },
+  {
+   "t": "129 anos de BH: por que Belo Horizonte foi construída para ser a capital de Minas Gerais?",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/12/129-anos-de-bh-por-que-belo-horizonte-foi-construida-para-ser-a-capital-de-minas-gerais.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T01:00:00-03:00"
+  },
+  {
+   "t": "Taxa de turismo: Veja como cidades do Brasil e do mundo cobram visitantes e o que muda em relação ao Rio",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/taxa-de-turismo-veja-como-cidades-do-brasil-e-do-mundo-cobram-visitantes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T01:00:00-03:00"
+  },
+  {
+   "t": "Com orçamento de R$ 411 bilhões em discussão, oposição critica falta de diálogo sobre projetos na Alesp",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/12/com-orcamento-de-r-411-bilhoes-em-discussao-oposicao-critica-falta-de-dialogo-sobre-projetos-na-alesp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T01:00:00-03:00"
+  },
+  {
    "t": "Tempestades retornam ao RS com risco de granizo, ventania e alagamentos no final de semana",
    "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/12/tempestades-rs-risco-granizo-ventania-alagamentos-final-de-semana.ghtml",
    "f": "g1",
@@ -913,48 +955,6 @@
    "u": "https://www.cnnbrasil.com.br/politica/brasil-parabeniza-eisenkot-e-pede-retomada-do-dialogo-com-israel/",
    "f": "CNN Brasil",
    "dt": "2026-12-11T22:38:00-03:00"
-  },
-  {
-   "t": "Sarney é internado em São Luís para tratar infecção, diz filha",
-   "u": "https://www.cnnbrasil.com.br/politica/sarney-e-internado-em-sao-luis-para-tratar-infeccao-diz-filha/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T22:17:00-03:00"
-  },
-  {
-   "t": "Buscas por 15 tripulantes de barco desaparecido continuam no RS",
-   "u": "https://www.cnnbrasil.com.br/nacional/sul/rs/buscas-por-15-tripulantes-de-barco-desaparecido-continuam-no-rs/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T22:13:00-03:00"
-  },
-  {
-   "t": "Quina 7184: aposta única de MT acerta quatro números e ganha R$ 6,2 mil",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/11/quina-7184-aposta-unica-de-mt-acerta-quatro-numeros-e-ganha-r-62-mil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T22:03:00-03:00"
-  },
-  {
-   "t": "Duas pessoas morrem em batida na Rodovia Miguel Melhado, em Vinhedo",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/11/duas-pessoas-morrem-em-batida-na-rodovia-miguel-melhado-em-vinhedo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T22:01:00-03:00"
-  },
-  {
-   "t": "Médico é indiciado por venda e aplicação de medicamentos emagrecedores sem registro",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/11/medico-e-indiciado-na-ba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T21:59:00-03:00"
-  },
-  {
-   "t": "Financiamento privado eleitoral opõe Camilo Santana e PT",
-   "u": "https://www.cnnbrasil.com.br/politica/financiamento-privado-eleitoral-opoe-camilo-santana-e-pt/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T21:55:00-03:00"
-  },
-  {
-   "t": "Lotofácil 3852 : oito apostas de MT acertam 14 números e ganham R$ 2,4 mil cada",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/11/lotofacil-3852-oito-apostas-de-mt-acertam-14-numeros-e-ganham-r-24-mil-cada.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T21:51:00-03:00"
   }
  ]
 }
