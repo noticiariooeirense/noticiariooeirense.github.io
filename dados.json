@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T14:55:00-03:00",
+ "atualizado": "2026-12-12T15:05:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,10 +777,40 @@
  ],
  "nacional": [
   {
+   "t": "Promotores pedem prisão perpétua para Luigi Mangione por morte de CEO nos EUA",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/12/promotores-pedem-prisao-perpetua-para-luigi-mangione-por-morte-de-ceo-nos-eua.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T14:54:00-03:00"
+  },
+  {
+   "t": "Rodrigo Caetano se manifesta após anúncio de saída da CBF; veja",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/selecao-brasileira/rodrigo-caetano-se-manifesta-apos-anuncio-de-saida-da-cbf-veja/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T14:54:00-03:00"
+  },
+  {
+   "t": "Homem é condenado a 56 anos de prisão por matar a própria avó em Jaru, RO",
+   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/12/homem-e-condenado-a-prisao-por-matar-a-propria-avo-em-jaru-ro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T14:52:00-03:00"
+  },
+  {
    "t": "Justiça volta a interditar abrigo em Ribeirão Preto, SP, e aponta 'risco iminente' a crianças acolhidas",
    "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/12/justica-volta-a-interditar-abrigo-em-ribeirao-preto-sp-e-aponta-risco-iminente-a-criancas-acolhidas.ghtml",
    "f": "g1",
    "dt": "2026-12-12T14:49:00-03:00"
+  },
+  {
+   "t": "“Vingadores: Doutor Destino”: diretor indica 2 obras para assistir antes",
+   "u": "https://www.cnnbrasil.com.br/pop/cinema/vingadores-doutor-destino-diretor-indica-2-obras-para-assistir-antes/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T14:46:00-03:00"
+  },
+  {
+   "t": "Passeio beneficente reúne quase 1.000 Papais Noéis no centro de Londres",
+   "u": "https://www.cnnbrasil.com.br/internacional/passeio-beneficente-reune-quase-1-000-papais-noeis-no-centro-de-londres/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T14:42:00-03:00"
   },
   {
    "t": "Prefeitura amplia operação do Sistema RIO com nova linha de ônibus entre Santa Cruz e o Terminal Pingo D'Água",
@@ -807,10 +837,22 @@
    "dt": "2026-12-12T14:41:00-03:00"
   },
   {
+   "t": "Nos EUA, Lula deve receber sindicalistas e ter reuniões com outros países",
+   "u": "https://www.cnnbrasil.com.br/politica/nos-eua-lula-deve-receber-sindicalistas-e-ter-reunioes-com-outros-paises/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T14:40:00-03:00"
+  },
+  {
    "t": "Parada de Natal terá 32 atrações e chegada de Papai Noel em São Vicente; confira",
    "u": "https://g1.globo.com/sp/santos-regiao/o-que-fazer-em-santos/noticia/2026/12/12/parada-de-natal-tera-32-atracoes-e-chegada-de-papai-noel-em-sao-vicente-confira.ghtml",
    "f": "g1",
    "dt": "2026-12-12T14:34:00-03:00"
+  },
+  {
+   "t": "PSG homenageia Thiago Silva em clássico antes da final do Intercontinental",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/psg-homenageia-thiago-silva-em-classico-antes-da-final-do-intercontinental/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T14:31:00-03:00"
   },
   {
    "t": "Homem é preso suspeito de estuprar idosa de 94 anos em Maricá",
@@ -847,6 +889,12 @@
    "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/12/jovem-indigena-e-encontrado-apos-ficar-dois-dias-desaparecido-em-mata-na-divisa-do-am-com-o-para.ghtml",
    "f": "g1",
    "dt": "2026-12-12T14:20:00-03:00"
+  },
+  {
+   "t": "Resgatado de naufrágio no RS não resiste a quadro crítico e morre na UTI",
+   "u": "https://www.cnnbrasil.com.br/nacional/sul/rs/sobrevivente-de-naufragio-no-rs-nao-resiste-a-quadro-critico-e-morre-na-uti/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T14:17:00-03:00"
   },
   {
    "t": "Acender das luzes marca abertura do Natal com mais de 1 milhão de lâmpadas em Cruzeiro do Sul",
@@ -907,54 +955,6 @@
    "u": "https://www.cnnbrasil.com.br/politica/lula-preve-fechar-nomes-de-novos-ministros-apos-retornar-de-viagem-ao-g20/",
    "f": "CNN Brasil",
    "dt": "2026-12-12T13:59:00-03:00"
-  },
-  {
-   "t": "Sarney está em bom estado e sem previsão de alta, diz boletim médico",
-   "u": "https://www.cnnbrasil.com.br/politica/sarney-esta-em-bom-estado-e-sem-previsao-de-alta-diz-boletim-medico/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T13:59:00-03:00"
-  },
-  {
-   "t": "Família pede ajuda para identificar motorista que atropelou jovem e fugiu em Taquaritinga, SP",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/12/familia-pede-ajuda-para-identificar-motorista-que-atropelou-jovem-e-fugiu-em-taquaritinga-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T13:57:00-03:00"
-  },
-  {
-   "t": "Sérvia abre investigação após grandes explosões mortais em fábrica no país",
-   "u": "https://www.cnnbrasil.com.br/internacional/servia-abre-investigacao-apos-grandes-explosoes-mortais-em-fabrica-no-pais/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T13:55:00-03:00"
-  },
-  {
-   "t": "Ônibus do Move Metropolitano pega fogo no Centro de BH",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/12/onibus-pega-fogo-no-centro-de-bh.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T13:49:00-03:00"
-  },
-  {
-   "t": "Bebê de 2 meses morre em Santa Maria, no DF; polícia investiga se houve negligência ou maus-tratos",
-   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/12/bebe-de-2-meses-morre-em-santa-maria-no-df-policia-investiga-se-houve-negligencia-ou-maus-tratos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T13:48:00-03:00"
-  },
-  {
-   "t": "Grávida é esfaqueada e ex-marido é suspeito do crime em Campos",
-   "u": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/12/gravida-e-esfaqueada-e-ex-marido-e-suspeito-do-crime-em-campos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T13:47:00-03:00"
-  },
-  {
-   "t": "Estado nos EUA declara emergência após ataques cibernéticos com IA",
-   "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/estado-nos-eua-declara-emergencia-apos-ataques-ciberneticos-com-ia/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T13:47:00-03:00"
-  },
-  {
-   "t": "Governo pede ao STF rejeição de ações contra jornada 5X2",
-   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2",
-   "f": "Agência Brasil",
-   "dt": "2026-12-12T13:46:00-03:00"
   }
  ]
 }
