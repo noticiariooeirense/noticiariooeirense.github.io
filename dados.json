@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T12:17:00-03:00",
+ "atualizado": "2026-12-12T12:22:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "Quem assume a vaga de Isnaldo Bulhões na Câmara caso ele vire ministro de Lula?",
+   "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/12/quem-assume-a-vaga-de-isnaldo-bulhoes-na-camara-caso-ele-vire-ministro-de-lula.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T12:16:00-03:00"
+  },
+  {
    "t": "Homem investigado por homicídio é preso ao desembarcar em Salvador",
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/homem-investigado-por-homicidio-e-preso-ao-desembarcar-em-salvador.ghtml",
    "f": "g1",
@@ -933,6 +939,12 @@
    "dt": "2026-12-12T11:43:00-03:00"
   },
   {
+   "t": "Lula participa de live neste sábado (12)",
+   "u": "https://g1.globo.com/politica/ao-vivo/lula-live-dezembro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T11:42:00-03:00"
+  },
+  {
    "t": "Guarda municipal morre após sofrer infarto enquanto trabalhava em Boa Vista",
    "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/12/guarda-civil-municipal-morre-apos-sofrer-infarto-em-boa-vista.ghtml",
    "f": "g1",
@@ -943,18 +955,6 @@
    "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
    "f": "g1",
    "dt": "2026-12-12T11:41:00-03:00"
-  },
-  {
-   "t": "Ativista desaparecido na Chapada dos Veadeiros: amiga diz que João Planta foi atropelado de propósito um ano e meio antes do desaparecimento; vídeo",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/12/ativista-desaparecido-na-chapada-dos-veadeiros-amiga-diz-que-joao-planta-foi-atropelado-de-proposito-um-ano-e-meio-antes-do-desaparecimento-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T11:40:00-03:00"
-  },
-  {
-   "t": "Bondinho do Pão de Açúcar é o 1º das Américas a ganhar prêmio de melhor teleférico do mundo",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/bondinho-do-pao-de-acucar-e-o-1o-das-americas-a-ganhar-premio-de-melhor-teleferico-do-mundo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T11:39:00-03:00"
   }
  ]
 }
