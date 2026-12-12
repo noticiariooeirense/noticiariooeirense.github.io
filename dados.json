@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T08:22:00-03:00",
+ "atualizado": "2026-12-12T08:23:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "Animação produzida no Sertão de PE projeta futuro do Rio São Francisco daqui a 50 anos",
+   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/12/animacao-rio-sao-francisco-quase-seco.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T08:18:00-03:00"
+  },
+  {
    "t": "VÍDEO: Carro destrói portão de igreja que homenageia o padroeiro dos motoristas em Juiz de Fora",
    "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/12/video-carro-destroi-portao-de-igreja-que-homenageia-o-padroeiro-dos-motoristas-em-juiz-de-fora.ghtml",
    "f": "g1",
@@ -949,12 +955,6 @@
    "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/12/mae-encontra-perna-de-adulto-no-lugar-do-corpo-da-filha-durante-exumacao-em-cemiterio-no-litoral-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-12T06:29:00-03:00"
-  },
-  {
-   "t": "Assista ao Bom Dia Sábado",
-   "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T06:26:00-03:00"
   }
  ]
 }
