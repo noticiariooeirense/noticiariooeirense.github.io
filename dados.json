@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T10:04:00-03:00",
+ "atualizado": "2026-12-12T10:05:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -855,6 +855,12 @@
    "dt": "2026-12-12T09:43:00-03:00"
   },
   {
+   "t": "Quando o dinheiro fala mais alto: o preço de ser torcedor nos EUA",
+   "u": "https://www.cnnbrasil.com.br/esportes/outros-esportes/quando-o-dinheiro-fala-mais-alto-o-preco-de-ser-torcedor-nos-eua/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T09:41:00-03:00"
+  },
+  {
    "t": "Maranhão tem 7 cursos com nota máxima e 12 com conceito mínimo no Enade 2025; veja quais são",
    "u": "https://g1.globo.com/ma/maranhao/educacao/noticia/2026/12/12/maranhao-tem-7-cursos-com-nota-maxima-e-12-com-conceito-minimo-no-enade-2025-veja-a-lista-completa.ghtml",
    "f": "g1",
@@ -933,6 +939,12 @@
    "dt": "2026-12-12T09:26:00-03:00"
   },
   {
+   "t": "Homem é preso com drogas em Barra do Piraí",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/12/homem-e-preso-com-drogas-em-barra-do-pirai.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T09:25:00-03:00"
+  },
+  {
    "t": "Rodovia cede parcialmente após chuva e coloca motoristas em risco em Tacuru, MS",
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/12/rodovia-cede-parcialmente-apos-chuva-e-coloca-motoristas-em-risco-em-tacuru-ms.ghtml",
    "f": "g1",
@@ -943,18 +955,6 @@
    "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/12/homem-e-preso-suspeito-de-estuprar-e-ferir-mulher-em-motel-de-piracicaba-vitima-nao-resistiu.ghtml",
    "f": "g1",
    "dt": "2026-12-12T09:24:00-03:00"
-  },
-  {
-   "t": "Boston Celtics conquista titulo inédito da NBA Cup em cima do Spurs",
-   "u": "https://www.cnnbrasil.com.br/esportes/basquete/boston-celtics-conquista-titulo-inedito-da-nba-cup-em-cima-do-spurs/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T09:23:00-03:00"
-  },
-  {
-   "t": "PF prende homem por invasão de terra pública e posse ilegal de arma em Alter do Chão, em Santarém",
-   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/12/pf-prende-homem-por-invasao-de-terra-publica-e-posse-ilegal-de-arma-em-alter-do-chao-em-santarem.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T09:23:00-03:00"
   }
  ]
 }
