@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T03:28:00-03:00",
+ "atualizado": "2026-12-12T03:38:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,36 @@
  ],
  "nacional": [
   {
+   "t": "Polícia desvendou até 12 crimes por semana com tecnologia, diz sócio da Pax",
+   "u": "https://www.cnnbrasil.com.br/nacional/brasil/policia-desvendou-ate-12-crimes-por-semana-com-tecnologia-diz-socio-da-pax/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T03:33:00-03:00"
+  },
+  {
+   "t": "IA monitora e diagnostica bebês prematuros em hospitais no Brasil; entenda",
+   "u": "https://www.cnnbrasil.com.br/saude/ia-monitora-e-diagnostica-bebes-prematuros-em-hospitais-no-brasil-entenda/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T03:33:00-03:00"
+  },
+  {
+   "t": "Como funciona a eleição no Internacional? Entenda formato e veja candidatos",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/internacional-futebol/como-funciona-a-eleicao-no-internacional-entenda-formato-e-veja-candidatos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T03:30:00-03:00"
+  },
+  {
+   "t": "Mercado está começando a separar vencedores dos perdedores na corrida da IA",
+   "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/mercado-esta-comecando-a-separar-vencedores-dos-perdedores-da-corrida-da-ia/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T03:30:00-03:00"
+  },
+  {
+   "t": "Lula encaminha nomes do PT enquanto define espaço do centrão na Esplanada",
+   "u": "https://www.cnnbrasil.com.br/politica/lula-encaminha-nomes-do-pt-enquanto-define-espaco-do-centrao-na-esplanada/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T03:30:00-03:00"
+  },
+  {
    "t": "A 'flor do Natal' tem folhas que parecem pétalas e libera substância tóxica; entenda",
    "u": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/12/a-flor-do-natal-tem-folhas-que-parecem-petalas-e-libera-substancia-toxica-entenda.ghtml",
    "f": "g1",
@@ -925,36 +955,6 @@
    "u": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/12/previsao-do-tempo-hoje-para-salvador-ba-sol-com-muitas-nuvens-de-manha-passando-a-nublado-com-possibilidade-de-garoa-a-noite-a-noite-o-tempo-ainda-nao-abre.ghtml",
    "f": "g1",
    "dt": "2026-12-12T01:06:00-03:00"
-  },
-  {
-   "t": "129 anos de BH: por que Belo Horizonte foi construída para ser a capital de Minas Gerais?",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/12/129-anos-de-bh-por-que-belo-horizonte-foi-construida-para-ser-a-capital-de-minas-gerais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T01:00:00-03:00"
-  },
-  {
-   "t": "Taxa de turismo: Veja como cidades do Brasil e do mundo cobram visitantes e o que muda em relação ao Rio",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/taxa-de-turismo-veja-como-cidades-do-brasil-e-do-mundo-cobram-visitantes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T01:00:00-03:00"
-  },
-  {
-   "t": "Com orçamento de R$ 411 bilhões em discussão, oposição critica falta de diálogo sobre projetos na Alesp",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/12/com-orcamento-de-r-411-bilhoes-em-discussao-oposicao-critica-falta-de-dialogo-sobre-projetos-na-alesp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T01:00:00-03:00"
-  },
-  {
-   "t": "Tempestades retornam ao RS com risco de granizo, ventania e alagamentos no final de semana",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/12/tempestades-rs-risco-granizo-ventania-alagamentos-final-de-semana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T01:00:00-03:00"
-  },
-  {
-   "t": "Você viu? Acidente em Juiz de Fora, cachorro Pablo e obra de Picasso furtada",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/12/voce-viu-acidente-em-juiz-de-fora-cachorro-pablo-e-obra-de-picasso-furtada.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T00:05:00-03:00"
   }
  ]
 }
