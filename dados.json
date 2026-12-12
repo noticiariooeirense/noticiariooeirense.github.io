@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T01:57:00-03:00",
+ "atualizado": "2026-12-12T02:07:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,72 @@
  ],
  "nacional": [
   {
+   "t": "Sua toalha espalha água em vez de secar? O problema pode estar na lavagem",
+   "u": "https://g1.globo.com/guia/guia-de-compras/casa/limpeza/sua-toalha-espalha-agua-em-vez-de-secar-o-problema-pode-estar-na-lavagem.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T02:00:00-03:00"
+  },
+  {
+   "t": "Jovem começa negócio com R$ 500 e hoje fatura R$ 40 mil por mês com calças de cintura baixa",
+   "u": "https://g1.globo.com/empreendedorismo/pegn/noticia/2026/12/12/jovem-comeca-negocio-com-r-500-e-hoje-fatura-r-40-mil-por-mes-com-calcas-de-cintura-baixa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T02:00:00-03:00"
+  },
+  {
+   "t": "Professor goiano vence Olimpíada Brasileira de Matemática ao ensinar com questões do dia a dia",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/12/professor-goiano-vence-olimpiada-brasileira-de-matematica-ao-ensinar-com-questoes-do-dia-a-dia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T02:00:00-03:00"
+  },
+  {
+   "t": "Uberaba tem horário especial no transporte coletivo no fim de ano",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/12/uberaba-tem-horario-especial-no-transporte-coletivo-no-fim-de-ano.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T02:00:00-03:00"
+  },
+  {
+   "t": "Empresa acessa conversas pessoais de funcionária grávida no ChatGPT e a demite por justa causa; Justiça mantém decisão",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/12/empresa-acessa-conversas-pessoais-de-funcionaria-gravida-no-chatgpt-e-a-demite-por-justa-causa-justica-mantem-decisao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T02:00:00-03:00"
+  },
+  {
+   "t": "Palácio da Alvorada, em Brasília, tem programação natalina gratuita a partir deste sábado; veja detalhes",
+   "u": "https://g1.globo.com/df/distrito-federal/o-que-fazer-no-distrito-federal/noticia/2026/12/12/palacio-da-alvorada-em-brasilia-tem-programacao-natalina-gratuita-a-partir-deste-sabado-veja-detalhes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T02:00:00-03:00"
+  },
+  {
+   "t": "Crocodilos usados para ocultar corpos são encontrados em centro de tortura no Equador",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/12/crocodilos-usados-para-ocultar-corpos-sao-encontrados-em-centro-de-tortura-no-equador.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T02:00:00-03:00"
+  },
+  {
+   "t": "PT deve continuar no comando de Saúde e Educação; pastas concentram maiores orçamentos e promessas de campanha",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/12/pt-deve-continuar-no-comando-de-saude-e-educacao-pastas-concentram-maiores-orcamentos-e-promessas-de-campanha.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T02:00:00-03:00"
+  },
+  {
+   "t": "Dono de laboratório citado em denúncia ao MPF se tornou o maior importador de tirzepatida do país em 2026",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/12/dono-de-laboratorio-citado-em-denuncia-ao-mpf-se-tornou-o-maior-importador-de-tirzepatida-do-pais-em-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T02:00:00-03:00"
+  },
+  {
+   "t": "Menina que morreu após cair do 12º andar no DF será sepultada neste sábado; polícia ainda vai ouvir familiares",
+   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/12/menina-que-morreu-apos-cair-do-12o-andar-no-df-sera-sepultada-neste-sabado-policia-ainda-vai-ouvir-familiares.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T02:00:00-03:00"
+  },
+  {
+   "t": "Senado dos EUA aprova projeto de lei para evitar paralisação do governo",
+   "u": "https://www.cnnbrasil.com.br/internacional/senado-dos-eua-aprova-projeto-de-lei-para-evitar-paralisacao-do-governo/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T01:36:00-03:00"
+  },
+  {
    "t": "Previsão do tempo hoje para Campo Grande (MS): sol com muitas nuvens; pancadas de chuva à tarde e à noite",
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/previsao-do-tempo/noticia/2026/12/12/previsao-do-tempo-hoje-para-campo-grande-ms-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
    "f": "g1",
@@ -889,72 +955,6 @@
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/12/policia-de-sp-investiga-ex-presidente-da-gavioes-da-fiel-por-ameacar-yuri-alberto-e-andre-do-corinthians-vamos-por-o-terror.ghtml",
    "f": "g1",
    "dt": "2026-12-12T00:00:00-03:00"
-  },
-  {
-   "t": "Barco que naufragou no RS tinha 53 anos e navegava há 27 dias; Marinha busca por 15 desaparecidos",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/12/barco-naufragou-rs-navegava-marinha-busca-desaparecidos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T00:00:00-03:00"
-  },
-  {
-   "t": "Geminídeas: chuva de meteoros mais intensa do ano terá pico neste domingo; veja como observar",
-   "u": "https://g1.globo.com/ciencia/noticia/2026/12/12/geminideas-chuva-de-meteoros-mais-intensa-do-ano-tera-pico-neste-domingo-veja-como-observar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T00:00:00-03:00"
-  },
-  {
-   "t": "Candidato vai voltar a receber doação de empresas? Entenda o que muda com medida aprovada pelo Congresso",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/12/candidato-vai-voltar-a-receber-doacao-de-empresas-entenda-o-que-muda-com-medida-aprovada-pelo-congresso.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T00:00:00-03:00"
-  },
-  {
-   "t": "Governadores eleitos anunciam parentes para secretarias enquanto STF julga nepotismo",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/12/governadores-eleitos-anunciam-parentes-para-secretarias-enquanto-stf-julga-nepotismo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T00:00:00-03:00"
-  },
-  {
-   "t": "Sócio sobreviveu a acidente que matou engenheira de SC grávida de 6 meses no Paraná",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/12/socio-sobreviveu-acidente-matou-engenheira-sc-gravida-6-meses-parana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T00:00:00-03:00"
-  },
-  {
-   "t": "Além de ministério de articulação política, MDB pode ficar com a liderança de governo no Congresso",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/12/alem-de-ministerio-de-articulacao-politica-mdb-pode-ficar-com-a-lideranca-de-governo-no-congresso.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T00:00:00-03:00"
-  },
-  {
-   "t": "Dia de Sorte hoje: resultado do concurso 1370 e números sorteados",
-   "u": "https://g1.globo.com/loterias/dia-de-sorte/noticia/2026/12/11/dia-de-sorte-hoje-resultado-do-concurso-1370-e-numeros-sorteados.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T23:31:00-03:00"
-  },
-  {
-   "t": "Senado dos EUA vota para evitar “shutdown” do governo antes da meia-noite",
-   "u": "https://www.cnnbrasil.com.br/internacional/senado-dos-eua-vota-para-evitar-shutdown-do-governo-antes-da-meia-noite/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T23:24:00-03:00"
-  },
-  {
-   "t": "Cemig projeta investimento de R$ 40,5 bilhões até 2031",
-   "u": "https://www.cnnbrasil.com.br/infra/cemig-projeta-investimento-de-r-405-bilhoes-ate-2031/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T22:50:00-03:00"
-  },
-  {
-   "t": "Escala 5×2: Varejo usa inteligência artificial para organizar nova jornada",
-   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/escala-5x2-varejo-usa-inteligencia-artificial-para-organizar-nova-jornada/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T22:41:00-03:00"
-  },
-  {
-   "t": "Brasil parabeniza Eisenkot e pede “retomada do diálogo” com Israel",
-   "u": "https://www.cnnbrasil.com.br/politica/brasil-parabeniza-eisenkot-e-pede-retomada-do-dialogo-com-israel/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T22:38:00-03:00"
   }
  ]
 }
