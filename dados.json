@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T12:52:00-03:00",
+ "atualizado": "2026-12-12T12:58:00-03:00",
  "noticias": [
   {
    "c": "Cultura",
@@ -777,6 +777,18 @@
  ],
  "nacional": [
   {
+   "t": "Chuva rompe trecho da MS-386 e interdita rodovias em cinco pontos de MS; veja vídeo",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/12/chuva-rompe-trecho-da-ms-386-e-interdita-rodovias-em-cinco-pontos-de-ms-veja-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T12:52:00-03:00"
+  },
+  {
+   "t": "Polícia investiga tentativa de homicídio contra pastor e outros dois homens baleados durante partida de futebol em São Luís",
+   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/12/policia-investiga-tentativa-de-homicidio-contra-pastor-e-outros-dois-homens-baleados-durante-partida-de-futebol-em-sao-luis.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T12:50:00-03:00"
+  },
+  {
    "t": "Acidente na Alça Viária deixa dois feridos na PA-483, no Pará",
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/12/acidente-na-alca-viaria-deixa-dois-feridos-na-pa-483-no-para.ghtml",
    "f": "g1",
@@ -943,18 +955,6 @@
    "u": "https://g1.globo.com/pe/petrolina-regiao/edicao/2026/12/12/videos-gr1-de-sabado-12-de-dezembro-de-2026.ghtml",
    "f": "g1",
    "dt": "2026-12-12T12:01:00-03:00"
-  },
-  {
-   "t": "BCE considera “criptografia ágil” para proteger euro digital",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/bce-considera-criptografia-agil-para-proteger-euro-digital/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T12:00:00-03:00"
-  },
-  {
-   "t": "Lula diz que enviará projeto sobre supersalários na segunda-feira (14)",
-   "u": "https://www.cnnbrasil.com.br/politica/lula-diz-que-enviara-projeto-sobre-supersalarios-na-segunda-feira-14/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T11:59:00-03:00"
   }
  ]
 }
