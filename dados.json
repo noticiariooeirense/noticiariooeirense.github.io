@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T13:34:00-03:00",
+ "atualizado": "2026-12-12T13:44:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,24 @@
  ],
  "nacional": [
   {
+   "t": "Irmãos morrem em acidente entre moto e caminhões em MT",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/12/irmaos-morrem-em-acidente-entre-moto-e-caminhoes-em-mt.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T13:37:00-03:00"
+  },
+  {
+   "t": "'Vim para Campinas para morrer': homem com HIV há 32 anos relata preconceito e avanços no tratamento da aids",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/12/vim-para-campinas-para-morrer-homem-com-hiv-ha-32-anos-relata-preconceito-e-avancos-no-tratamento-da-aids.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T13:35:00-03:00"
+  },
+  {
+   "t": "MPF vê risco de violação de direitos e questiona operação de segurança nas praias do Rio",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/mpf-questiona-operacao-de-seguranca-nas-praias-do-rio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T13:33:00-03:00"
+  },
+  {
    "t": "Tenente da PM é condenado a 24 anos de prisão por matar capitão em academia militar de São Luís",
    "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/12/tenente-da-pm-e-condenado-a-24-anos-de-prisao-por-matar-capitao-em-academia-militar-de-sao-luis.ghtml",
    "f": "g1",
@@ -937,24 +955,6 @@
    "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/12/policia-investiga-tentativa-de-homicidio-contra-pastor-e-outros-dois-homens-baleados-durante-partida-de-futebol-em-sao-luis.ghtml",
    "f": "g1",
    "dt": "2026-12-12T12:50:00-03:00"
-  },
-  {
-   "t": "Fim de semana tem previsão de chuva forte para Sul e Sudeste",
-   "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/fim-de-semana-tem-previsao-de-chuva-forte-para-sul-e-sudeste",
-   "f": "Agência Brasil",
-   "dt": "2026-12-12T12:48:00-03:00"
-  },
-  {
-   "t": "MG: Quem é empresário três vezes investigado por fraudes e superfaturamento",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/mg-quem-e-empresario-tres-vezes-investigado-por-fraudes-e-superfaturamento/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T12:45:00-03:00"
-  },
-  {
-   "t": "Acidente na Alça Viária deixa dois feridos na PA-483, no Pará",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/12/acidente-na-alca-viaria-deixa-dois-feridos-na-pa-483-no-para.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T12:43:00-03:00"
   }
  ]
 }
