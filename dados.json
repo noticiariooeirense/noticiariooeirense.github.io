@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T13:23:00-03:00",
+ "atualizado": "2026-12-12T13:24:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -57,6 +57,21 @@
    "id": 102,
    "p": "n/102-piaui-confirma-10-casos-de-mpox-em-2026-e-investiga-outros-34-paciente.html",
    "pi": "n/102.jpg"
+  },
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-12",
+   "h": "10h05",
+   "t": "Prefeitura de Sorocaba abre inscrições para curso de férias de xadrez no CEU das Artes do Laranjeiras",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "Jornal Z Norte",
+   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQmFzOXlWVkN1YzdLbk5PMFJiNlVneHAwX2ZoTjVxT3YtdzFFUkNBVW5nM2VoMzNYdmxqQURVeXZicUZZejgzV3VrMmhOWVVUOGZNT0pya1NsdTJDQXlZSk9fSVB4eDJvd2x4d0J2RUtuLV8wSk5RQXpnLUYwVDN6ZXRVbTJOcEkyZkZURzhEZ013WFJvN1cyNWtEb2xuUXhuRWdZUEFzbXBnbmladGtScXBQQzE4dG5zQlhQRDdxSW9EazNsVjVoQllMbHQ3cV9TUDE1aA?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 108,
+   "p": "n/108-prefeitura-de-sorocaba-abre-inscricoes-para-curso-de-ferias-de-xadrez.html",
+   "pi": "n/108.jpg"
   },
   {
    "c": "Cidade",
@@ -143,21 +158,6 @@
    "id": 95,
    "p": "n/95-xadrez-conquista-titulos-e-podios-em-competicao-internacional-no-paran.html",
    "pi": "n/95.jpg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-11",
-   "h": "22h00",
-   "t": "Xadrez escocês e brincos de Lady Di: Os detalhes do look natalino de Kate Middleton",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "FFW",
-   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcXF0Q0VkSnRET3drLUh4TU9qMURMbjVaNmdsdURtNGhaTFpfRUlVQVF6d3BQVTMwOS10NUtub1duRF9VVkgtejk0MFFhU1RfX0hsTkZud042Q2M5dS1wOWE0YlBzY3Jsa3JXR2lDTDZOcS1XV3lkVXFibnpGR0RNTmJOQmVRUEJITHBIbkgwd19iQmhZZ1ViX05OVnFRM0hXUlZUaER2RGtUd0dVTEFIc3NORndxVG8?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 94,
-   "p": "n/94-xadrez-escoces-e-brincos-de-lady-di-os-detalhes-do-look-natalino-de-ka.html",
-   "pi": "n/94.jpg"
   },
   {
    "c": "Cidade",
@@ -715,8 +715,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612121323",
- "voz_t": "ed973d4778",
+ "voz": "202612121324",
+ "voz_t": "f7330b81de",
  "urgente": [
   {
    "t": "Primeiro-ministro da Bélgica renuncia e aprofunda crise política no país",
@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "Polícia prende suspeito de cometer crime sexual contra criança em Natal",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/12/policia-prende-suspeito-crime-sexual-crianca-natal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T13:22:00-03:00"
+  },
+  {
    "t": "Adolescente de 17 anos é morto a tiros e outro fica ferido no interior do TO",
    "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/12/adolescente-de-17-anos-e-morto-a-tiros-e-outro-fica-ferido-no-interior-do-to.ghtml",
    "f": "g1",
@@ -807,6 +813,12 @@
    "dt": "2026-12-12T13:14:00-03:00"
   },
   {
+   "t": "Linhas aéreas alertam para roubo de dados de 575 mil passageiros na Europa",
+   "u": "https://www.cnnbrasil.com.br/internacional/linhas-aereas-alertam-para-roubo-de-dados-de-575-mil-passageiros-na-europa/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T13:13:00-03:00"
+  },
+  {
    "t": "Justiça manda vereador apagar posts em que chama advogado de 'criminoso' após morte de Igor Peretto",
    "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/12/justica-manda-vereador-excluir-posts-ofensivos-contra-ex-advogado-da-irma-presa-por-morte-de-igor-peretto.ghtml",
    "f": "g1",
@@ -823,6 +835,12 @@
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/12/zequinha-marinho-e-anunciado-para-comandar-sedeme-a-partir-de-2027.ghtml",
    "f": "g1",
    "dt": "2026-12-12T13:11:00-03:00"
+  },
+  {
+   "t": "Autoridade de Energia Atômica do Reino Unido sofre ataque cibernético",
+   "u": "https://www.cnnbrasil.com.br/economia/money/tecnologia/autoridade-de-energia-atomica-do-reino-unido-sofre-ataque-cibernetico/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T13:10:00-03:00"
   },
   {
    "t": "Rio Piracicaba volta a transbordar e Rua do Porto inicia fim de semana com restaurantes fechados",
@@ -937,24 +955,6 @@
    "u": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-x-mamelodi-escalacoes-e-onde-assistir-ao-intercontinental/",
    "f": "CNN Brasil",
    "dt": "2026-12-12T12:37:00-03:00"
-  },
-  {
-   "t": "Homem é preso suspeito de ameaçar ex e atacar porta da casa dela em Caroebe, Sul de Roraima",
-   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/12/homem-e-preso-suspeito-de-ameacar-ex-e-atacar-porta-da-casa-dela-em-caroebe-sul-de-roraima.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T12:32:00-03:00"
-  },
-  {
-   "t": "Antes de show no Saravá, Sérgio Dias celebra 60 anos dos Mutantes e reencontro da Tropicália: 'Construímos juntos'",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/12/sarava-sergio-dias-celebra-60-anos-mutantes-reencontro-tropicalia-construimos-juntos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T12:30:00-03:00"
-  },
-  {
-   "t": "Fábrica clandestina de emagrecedores falsificados é descoberta no Paraguai; brasileiro tem prisão decretada",
-   "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/12/fabrica-clandestina-de-emagrecedores-falsificados-no-paraguai.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T12:30:00-03:00"
   }
  ]
 }
