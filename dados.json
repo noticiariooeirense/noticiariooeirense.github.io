@@ -1,6 +1,20 @@
 {
- "atualizado": "2026-12-12T13:44:00-03:00",
+ "atualizado": "2026-12-12T13:54:00-03:00",
  "noticias": [
+  {
+   "c": "Polícia",
+   "lo": 1,
+   "d": "2026-12-12",
+   "h": "13h41",
+   "t": "Moradores do entorno do CAIC denunciam sucessivos furtos em Oeiras",
+   "s": "Na madrugada deste sábado (12), cerca de 20 metros de fio da bomba do poço da escola foram levados.",
+   "f": "O Oeirense",
+   "u": "https://ooeirense.com.br/seguranca/moradores-do-entorno-do-caic-denunciam-sucessivos-furtos-em-oeiras",
+   "k": "police",
+   "id": 109,
+   "p": "n/109-moradores-do-entorno-do-caic-denunciam-sucessivos-furtos-em-oeiras.html",
+   "pi": "n/109.jpg"
+  },
   {
    "c": "Esporte",
    "lo": 0,
@@ -550,20 +564,6 @@
    "id": 26,
    "p": "n/26-motociclista-suspeito-de-trafico-e-levado-a-delegacia-apos-abordagem-e.html",
    "pi": "n/26.jpg"
-  },
-  {
-   "c": "Região",
-   "lo": 0,
-   "d": "2026-12-07",
-   "h": "14h28",
-   "t": "Teto de supermercado desaba em São José do Peixe e dono é retirado dos escombros",
-   "s": "O comerciante ficou preso após o desabamento, mas foi resgatado sem ferimentos; a causa ainda não foi informada.",
-   "f": "Portal Integração",
-   "u": "https://portalintegracao.com.br/dono-de-supermercado-e-resgatado-apos-desabamento-em-sao-jose-do-peixe/",
-   "k": "build",
-   "id": 27,
-   "p": "n/27-teto-de-supermercado-desaba-em-sao-jose-do-peixe-e-dono-e-retirado-dos.html",
-   "pi": "n/27.jpg"
   }
  ],
  "agenda": [
@@ -715,8 +715,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612121324",
- "voz_t": "f7330b81de",
+ "voz": "202612121354",
+ "voz_t": "9ad0c7ae6f",
  "urgente": [
   {
    "t": "Primeiro-ministro da Bélgica renuncia e aprofunda crise política no país",
@@ -777,6 +777,60 @@
  ],
  "nacional": [
   {
+   "t": "Bebê de 2 meses morre em Santa Maria, no DF; polícia investiga se houve negligência ou maus-tratos",
+   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/12/bebe-de-2-meses-morre-em-santa-maria-no-df-policia-investiga-se-houve-negligencia-ou-maus-tratos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T13:48:00-03:00"
+  },
+  {
+   "t": "Grávida é esfaqueada e ex-marido é suspeito do crime em Campos",
+   "u": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/12/gravida-e-esfaqueada-e-ex-marido-e-suspeito-do-crime-em-campos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T13:47:00-03:00"
+  },
+  {
+   "t": "Estado nos EUA declara emergência após ataques cibernéticos com IA",
+   "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/estado-nos-eua-declara-emergencia-apos-ataques-ciberneticos-com-ia/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T13:47:00-03:00"
+  },
+  {
+   "t": "Lula participa de live neste sábado (12)",
+   "u": "https://g1.globo.com/politica/ao-vivo/lula-live-dezembro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T13:46:00-03:00"
+  },
+  {
+   "t": "Hugo Calderano elimina número 1 do mundo e vai à semifinal do WTT Finals",
+   "u": "https://www.cnnbrasil.com.br/esportes/outros-esportes/hugo-calderano-elimina-numero-1-do-mundo-e-vai-a-semifinal-do-wtt-finals/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T13:45:00-03:00"
+  },
+  {
+   "t": "Muro de cemitério desaba e destrói dezenas de sepulturas em Itaboraí; famílias cobram solução",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/muro-de-cemiterio-desaba-e-destroi-dezenas-de-sepulturas-em-itaborai.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T13:44:00-03:00"
+  },
+  {
+   "t": "Cleitinho anuncia retirada de patrocínio de R$ 15 milhões de estatal para Carnaval de BH",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/12/cleitinho-anuncia-retirada-de-patrocinio-de-r-15-milhoes-de-estatal-para-carnaval-de-bh.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T13:43:00-03:00"
+  },
+  {
+   "t": "Médico é denunciado pelo MP por provocar acidente de trânsito que causou morte de criança no Ceará",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/12/medico-e-denunciado-pelo-mp-por-provocar-acidente-de-transito-que-causou-morte-de-crianca-no-ceara.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T13:42:00-03:00"
+  },
+  {
+   "t": "Após explosões mortais, premiê da Sérvia declara três dias de luto",
+   "u": "https://www.cnnbrasil.com.br/internacional/apos-explosoes-mortais-premie-da-servia-declara-tres-dias-de-luto/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T13:37:00-03:00"
+  },
+  {
    "t": "Irmãos morrem em acidente entre moto e caminhões em MT",
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/12/irmaos-morrem-em-acidente-entre-moto-e-caminhoes-em-mt.ghtml",
    "f": "g1",
@@ -805,6 +859,18 @@
    "u": "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/12/12/um-sonho-de-natal-espetaculo-com-entrada-gratuita-sera-apresentado-em-quatro-igrejas-de-manaus.ghtml",
    "f": "g1",
    "dt": "2026-12-12T13:31:00-03:00"
+  },
+  {
+   "t": "FIA rejeita recurso da McLaren e mantém Red Bull em 3º no Mundial de F1",
+   "u": "https://www.cnnbrasil.com.br/esportes/automobilismo/fia-rejeita-recurso-da-mclaren-e-mantem-red-bull-em-3o-no-mundial-de-f1/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T13:25:00-03:00"
+  },
+  {
+   "t": "“Como se fosse bomba atômica”: O que se sabe sobre explosão na Sérvia",
+   "u": "https://www.cnnbrasil.com.br/internacional/como-se-fosse-bomba-atomica-o-que-se-sabe-sobre-explosao-na-servia/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T13:22:00-03:00"
   },
   {
    "t": "Polícia prende suspeito de cometer crime sexual contra criança em Natal",
@@ -867,6 +933,12 @@
    "dt": "2026-12-12T13:11:00-03:00"
   },
   {
+   "t": "China faz maior compra de sorgo dos EUA em 11 meses, diz USDA",
+   "u": "https://www.cnnbrasil.com.br/agro/china-faz-maior-compra/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T13:10:00-03:00"
+  },
+  {
    "t": "Autoridade de Energia Atômica do Reino Unido sofre ataque cibernético",
    "u": "https://www.cnnbrasil.com.br/economia/money/tecnologia/autoridade-de-energia-atomica-do-reino-unido-sofre-ataque-cibernetico/",
    "f": "CNN Brasil",
@@ -883,78 +955,6 @@
    "u": "https://g1.globo.com/to/tocantins/playlist/videos-jornal-anhanguera-1-edicao-to-deste-sabado-12-de-dezembro-de-2026.ghtml",
    "f": "g1",
    "dt": "2026-12-12T13:02:00-03:00"
-  },
-  {
-   "t": "Homem morre em incêndio e PM retira irmã acamada no colo em Caratinga",
-   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/12/homem-morre-em-incendio-e-pm-retira-irma-acamada-no-colo-em-caratinga.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T13:02:00-03:00"
-  },
-  {
-   "t": "Itaú usa IA para renegociar dívidas e ampliar recuperação de crédito",
-   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/itau-usa-ia-para-renegociar-dividas-e-ampliar-recuperacao-de-credito/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T13:02:00-03:00"
-  },
-  {
-   "t": "Trump e Xi Jinping terão jantar bilateral em meio a tensões comerciais entre EUA e China",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/12/trump-e-xi-jinping-terao-jantar-bilateral-em-meio-a-tensoes-comerciais-entre-eua-e-china.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T13:01:00-03:00"
-  },
-  {
-   "t": "Janja anuncia Zeca Pagodinho, Xamã e mais artistas na posse de Lula",
-   "u": "https://www.cnnbrasil.com.br/politica/janja-anuncia-zeca-pagodinho-xama-e-mais-artistas-na-posse-de-lula/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T13:00:00-03:00"
-  },
-  {
-   "t": "Apólice, 2ª via ou comprovante: qual documento do seguro mandar ao banco",
-   "u": "https://www.cnnbrasil.com.br/noticias/apolice-2a-via-ou-comprovante-qual-documento-do-seguro-mandar-ao-banco/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T13:00:00-03:00"
-  },
-  {
-   "t": "Análise: Pesquisa mostra cenário ruim para Huang e Trump em caso Nvidia",
-   "u": "https://www.cnnbrasil.com.br/internacional/analise-pesquisa-mostra-cenario-ruim-para-huang-ceo-da-nvidia-e-trump/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T13:00:00-03:00"
-  },
-  {
-   "t": "Morre sobrevivente de naufrágio no RS após sofrer infarto em quadro de rabdomiólise grave; irmão que também estava no barco está desaparecido",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/12/sobrevivente-naufragio-hospital-grave-infarto.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T12:59:00-03:00"
-  },
-  {
-   "t": "Criança de 8 anos sai para rua pedindo socorro enquanto mãe era agredida pelo ex em MG",
-   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/12/crianca-de-8-anos-sai-para-rua-pedindo-socorro-enquanto-mae-era-agredida-pelo-ex-em-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T12:57:00-03:00"
-  },
-  {
-   "t": "Investigador da Polícia Civil é morto com tiro na cabeça durante festa em MS; suspeito é preso",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/12/investigador-da-policia-civil-e-morto-com-tiro-na-cabeca-durante-festa-em-ms-suspeito-e-preso.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T12:54:00-03:00"
-  },
-  {
-   "t": "Nova IA da OpenAI fica mais poderosa em realizar ataques cibernéticos",
-   "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/nova-ia-da-openai-fica-mais-poderosa-em-realizar-ataques-ciberneticos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T12:52:00-03:00"
-  },
-  {
-   "t": "Chuva rompe trecho da MS-386 e interdita rodovias em cinco pontos de MS; veja vídeo",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/12/chuva-rompe-trecho-da-ms-386-e-interdita-rodovias-em-cinco-pontos-de-ms-veja-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T12:52:00-03:00"
-  },
-  {
-   "t": "Polícia investiga tentativa de homicídio contra pastor e outros dois homens baleados durante partida de futebol em São Luís",
-   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/12/policia-investiga-tentativa-de-homicidio-contra-pastor-e-outros-dois-homens-baleados-durante-partida-de-futebol-em-sao-luis.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T12:50:00-03:00"
   }
  ]
 }
