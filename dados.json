@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T16:06:00-03:00",
+ "atualizado": "2026-12-12T16:16:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,6 +777,24 @@
  ],
  "nacional": [
   {
+   "t": "Com show de voz e violão, dupla celebra gerações da MPB em Rio Branco",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/12/com-show-de-voz-e-violao-dupla-celebra-geracoes-da-mpb-em-rio-branco.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T16:10:00-03:00"
+  },
+  {
+   "t": "Polícia prende homem em situação de rua suspeito de atacar mulher na Asa Sul, em Brasília",
+   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/12/policia-prende-homem-em-situacao-de-rua-suspeito-de-atacar-mulher-na-asa-sul-em-brasilia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T16:10:00-03:00"
+  },
+  {
+   "t": "VÍDEO: mulher foge correndo de casa, grita por socorro na rua e é perseguida pelo ex após ser esfaqueada",
+   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/12/video-mulher-foge-correndo-de-casa-grita-por-socorro-na-rua-e-e-perseguida-pelo-ex-apos-ser-esfaqueada.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T16:00:00-03:00"
+  },
+  {
    "t": "Mesmo com isenção, motociclista recebe cobranças de pedágio após início do Free Flow na Anchieta-Imigrantes",
    "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/12/mesmo-com-isencao-motociclista-recebe-cobrancas-de-pedagio-apos-inicio-do-free-flow-na-anchieta-imigrantes.ghtml",
    "f": "g1",
@@ -937,24 +955,6 @@
    "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/12/artesao-e-multado-em-r-95-mil-por-vender-partes-de-animais-no-interior-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-12T15:01:00-03:00"
-  },
-  {
-   "t": "Calendário do licenciamento de veículos em 2027 é divulgado pelo Detran na Paraíba; veja as datas",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/12/calendario-do-licenciamento-de-veiculos-em-2027-e-divulgado-pelo-detran-na-paraiba-veja-as-datas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T15:00:00-03:00"
-  },
-  {
-   "t": "Latino-americanos são atraídos por empregos falsos para Guerra da Ucrânia",
-   "u": "https://www.cnnbrasil.com.br/internacional/latino-americanos-sao-atraidos-por-empregos-falsos-para-guerra-da-ucrania/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T15:00:00-03:00"
-  },
-  {
-   "t": "RJ: Motorista é resgatado após ser feito refém por “Gangue do Mounjaro”",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/rj-motorista-e-resgatado-apos-ser-feito-refem-por-gangue-do-mounjaro/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T14:55:00-03:00"
   }
  ]
 }
