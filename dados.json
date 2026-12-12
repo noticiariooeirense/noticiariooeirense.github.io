@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T20:26:00-03:00",
+ "atualizado": "2026-12-12T20:36:00-03:00",
  "noticias": [
   {
    "c": "Cultura",
@@ -777,6 +777,24 @@
  ],
  "nacional": [
   {
+   "t": "MPPA aciona Tomé-Açu na Justiça para encerrar lixão a céu aberto no município",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/12/mppa-aciona-tome-acu-na-justica-para-encerrar-lixao-a-ceu-aberto-no-municipio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T20:30:00-03:00"
+  },
+  {
+   "t": "Baixada Santista terá semana de tempo instável; veja a previsão por cidade",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/12/baixada-santista-tera-semana-de-tempo-instavel-veja-a-previsao-por-cidade.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T20:30:00-03:00"
+  },
+  {
+   "t": "Douglas Ruas anuncia Paulo Vasquez como diretor-geral da Polícia Penal do RJ",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/douglas-ruas-anuncia-paulo-vasquez-como-diretor-geral-da-policia-penal-do-rj.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T20:27:00-03:00"
+  },
+  {
    "t": "Temporal provoca alagamentos e deslizamentos em Barra Alegre, distrito de Bom Jardim",
    "u": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/12/temporal-provoca-alagamentos-e-deslizamentos-em-barra-alegre-distrito-de-bom-jardim.ghtml",
    "f": "g1",
@@ -937,24 +955,6 @@
    "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
    "f": "g1",
    "dt": "2026-12-12T19:12:00-03:00"
-  },
-  {
-   "t": "Rio Pardo tem vazão mais de 9 vezes maior que em 2025 em Ribeirão Preto, SP; entenda o que provocou a cheia",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/12/rio-pardo-tem-vazao-mais-de-9-vezes-maior-que-em-2025-em-ribeirao-preto-sp-entenda-o-que-provocou-a-cheia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T19:12:00-03:00"
-  },
-  {
-   "t": "Três homens são presos por tráfico durante buscas por suspeito de homicídio em Governador Valadares",
-   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/12/tres-homens-sao-presos-por-trafico-durante-buscas-por-suspeito-de-homicidio-em-governador-valadares.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T19:11:00-03:00"
-  },
-  {
-   "t": "Duas mulheres morrem ao serem atingidas por trem em Volta Redonda",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/12/duas-mulheres-morrem-ao-serem-atingidas-por-trem-em-volta-redonda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T19:09:00-03:00"
   }
  ]
 }
