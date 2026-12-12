@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T23:34:00-03:00",
+ "atualizado": "2026-12-11T23:45:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "Dia de Sorte hoje: resultado do concurso 1370 e números sorteados",
+   "u": "https://g1.globo.com/loterias/dia-de-sorte/noticia/2026/12/11/dia-de-sorte-hoje-resultado-do-concurso-1370-e-numeros-sorteados.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T23:31:00-03:00"
+  },
+  {
    "t": "Cemig projeta investimento de R$ 40,5 bilhões até 2031",
    "u": "https://www.cnnbrasil.com.br/infra/cemig-projeta-investimento-de-r-405-bilhoes-ate-2031/",
    "f": "CNN Brasil",
@@ -949,12 +955,6 @@
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/11/supermercados-e-atacados-com-escala-5x2.ghtml",
    "f": "g1",
    "dt": "2026-12-11T21:13:00-03:00"
-  },
-  {
-   "t": "Gato-do-mato ameaçado de extinção é encontrado morto em rodovia no interior de Roraima",
-   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/11/gato-do-mato-ameacado-de-extincao-e-encontrado-morto-em-rodovia-no-interior-de-roraima.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T21:11:00-03:00"
   }
  ]
 }
