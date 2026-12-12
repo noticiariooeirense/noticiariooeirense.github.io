@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T12:27:00-03:00",
+ "atualizado": "2026-12-12T12:32:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "Em live com Lula e Janones, Janja anuncia atrações da posse presidencial",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/12/em-live-com-lula-e-janones-janja-anuncia-atracoes-da-posse-presidencial.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T12:22:00-03:00"
+  },
+  {
    "t": "Quem assume a vaga de Isnaldo Bulhões na Câmara caso ele vire ministro de Lula?",
    "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/12/quem-assume-a-vaga-de-isnaldo-bulhoes-na-camara-caso-ele-vire-ministro-de-lula.ghtml",
    "f": "g1",
@@ -949,12 +955,6 @@
    "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/12/guarda-civil-municipal-morre-apos-sofrer-infarto-em-boa-vista.ghtml",
    "f": "g1",
    "dt": "2026-12-12T11:42:00-03:00"
-  },
-  {
-   "t": "Assista ao Bahia Meio Dia",
-   "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T11:41:00-03:00"
   }
  ]
 }
