@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T21:02:00-03:00",
+ "atualizado": "2026-12-11T21:12:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "Congresso aprova projeto que cria imposto para big techs e promulga PEC que trava gastos; Câmara libera financiamento de empresas a campanhas",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/congresso-aprova-projeto-que-cria-imposto-para-big-techs-e-promulga-pec-que-trava-gastos-camara-libera-financiamento-de-empresas-a-campanhas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T21:03:00-03:00"
+  },
+  {
    "t": "Homem preso confessa que matou prefeito de Rio Bonito",
    "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/homem-preso-confessa-que-matou-prefeito-de-rio-bonito/",
    "f": "CNN Brasil",
@@ -853,6 +859,12 @@
    "u": "https://www.cnnbrasil.com.br/politica/ex-socio-de-vorcaro-augusto-lima-e-internado-em-brasilia-apos-mal-estar/",
    "f": "CNN Brasil",
    "dt": "2026-12-11T20:32:00-03:00"
+  },
+  {
+   "t": "Copa Feminina: Arthur Elias alerta para caminho até eventual final",
+   "u": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/copa-feminina-arthur-elias-alerta-para-caminho-ate-eventual-final",
+   "f": "Agência Brasil",
+   "dt": "2026-12-11T20:29:00-03:00"
   },
   {
    "t": "Deslizamento de terra derruba casa na Grande SP; bombeiros fazem buscas por duas pessoas da mesma família",
@@ -943,18 +955,6 @@
    "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/11/batida-entre-caminhoes-deixa-um-morto-e-outro-ferido-na-mgc-497-em-prata.ghtml",
    "f": "g1",
    "dt": "2026-12-11T20:11:00-03:00"
-  },
-  {
-   "t": "Poste cai após ser atingido por carro e interdita parcialmente Avenida Jóquei Clube em Teresina",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/11/poste-cai-teresina.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T20:11:00-03:00"
-  },
-  {
-   "t": "Homem morre e polícia apreende explosivos em SP",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/homem-morre-e-policia-apreende-explosivos-em-sao-paulo/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T20:09:00-03:00"
   }
  ]
 }
