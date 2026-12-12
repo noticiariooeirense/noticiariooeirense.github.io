@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T18:54:00-03:00",
+ "atualizado": "2026-12-12T18:59:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,30 @@
  ],
  "nacional": [
   {
+   "t": "Siga o EPTV 2 Ribeirão e Franca",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T18:57:00-03:00"
+  },
+  {
+   "t": "Carro pega fogo no acostamento da Via Dutra em Taubaté; veja vídeo",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/12/carro-pega-fogo-no-acostamento-da-via-dutra-em-taubate-veja-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T18:53:00-03:00"
+  },
+  {
+   "t": "Após série de ataques, houthis anunciam que têm como alvo centro financeiro de Riade, porto de Jeddah e oleoduto na Arábia Saudita",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/12/apos-serie-de-ataques-houthis-anunciam-que-tem-como-alvo-centro-financeiro-de-riade-porto-de-jeddah-e-oleoduto-na-arabia-saudita.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T18:53:00-03:00"
+  },
+  {
+   "t": "Cratera de Matarandiba quase dobra de tamanho após oito anos e gera dúvidas sobre segurança",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/cratera-de-matarandiba-quase-dobra-de-tamanho-apos-oito-anos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T18:51:00-03:00"
+  },
+  {
    "t": "PF abre posto para atender migrantes na fronteira do Brasil com Guiana em meio à alta de pedidos de refúgio de cubanos",
    "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/12/pf-abre-posto-para-atender-migrantes-na-fronteira-do-brasil-com-guiana-em-meio-a-alta-de-pedidos-de-refugio-de-cubanos.ghtml",
    "f": "g1",
@@ -931,30 +955,6 @@
    "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/12/vestibular-da-unesp-e-da-fatec-ocorre-neste-domingo-provas-sao-feitas-em-cidades-da-regiao.ghtml",
    "f": "g1",
    "dt": "2026-12-12T18:01:00-03:00"
-  },
-  {
-   "t": "Exploração madeireira no Acre cresce mais de 200% em áreas autorizadas, aponta estudo",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/12/exploracao-madeireira-no-acre-cresce-mais-de-200percent-em-areas-autorizadas-aponta-estudo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T18:00:00-03:00"
-  },
-  {
-   "t": "Empresa é contratada para coleta de lixo em Macapá e prevê regularização do serviço em 7 dias",
-   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/12/empresa-e-contratada-para-coleta-de-lixo-em-macapa-e-preve-regularizacao-do-servico-em-7-dias.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T17:55:00-03:00"
-  },
-  {
-   "t": "Rodrigo Amarante percorre o Brasil em 2027 com turnê 'Nem sempre', de título alusivo à famosa entrevista do artista",
-   "u": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/12/rodrigo-amarante-percorre-o-brasil-em-2027-com-turne-nem-sempre-de-titulo-alusivo-a-famosa-entrevista-do-artista.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T17:55:00-03:00"
-  },
-  {
-   "t": "Teresópolis começa a multar por excesso de velocidade em oito pontos da cidade; veja os locais",
-   "u": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/12/teresopolis-comeca-a-multar-por-excesso-de-velocidade-em-oito-pontos-da-cidade-veja-os-locais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T17:54:00-03:00"
   }
  ]
 }
