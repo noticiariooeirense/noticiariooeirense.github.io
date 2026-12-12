@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T19:25:00-03:00",
+ "atualizado": "2026-12-12T19:35:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,36 @@
  ],
  "nacional": [
   {
+   "t": "Polícia Civil faz operação contra linhas de pipa com cerol em Piracicaba após morte de sobrinha do prefeito",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/12/policia-civil-faz-operacao-contra-linhas-de-pipa-com-cerol-em-piracicaba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T19:30:00-03:00"
+  },
+  {
+   "t": "Ciclista de 65 anos morre em batida com moto na Estrada 8 em Belterra",
+   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/12/ciclista-de-65-anos-morre-em-batida-com-moto-na-estrada-8-em-belterra.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T19:27:00-03:00"
+  },
+  {
+   "t": "Dois homens são detidos suspeitos de assaltar comércio em São José dos Campos",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/12/dois-homens-sao-detidos-suspeitos-de-assaltar-comercio-em-sao-jose-dos-campos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T19:26:00-03:00"
+  },
+  {
+   "t": "Troféu Brasil de Triathlon interdita vias de Santos neste domingo; confira rotas alternativas",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/12/trofeu-brasil-de-triathlon-interdita-vias-de-santos-neste-domingo-confira-rotas-alternativas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T19:24:00-03:00"
+  },
+  {
+   "t": "Falta de vagas, acessibilidade e segurança: TCE-MT dá prazo para prefeituras corrigirem irregularidades em creches públicas",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/12/falta-de-vagas-acessibilidade-e-seguranca-tce-mt-da-prazo-para-prefeituras-corrigirem-irregularidades-em-creches-publicas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T19:23:00-03:00"
+  },
+  {
    "t": "Assista ao Boa Noite Espírito Santo",
    "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-boa-noite-espirito-santo.ghtml",
    "f": "g1",
@@ -925,36 +955,6 @@
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/cratera-de-matarandiba-quase-dobra-de-tamanho-apos-oito-anos.ghtml",
    "f": "g1",
    "dt": "2026-12-12T18:51:00-03:00"
-  },
-  {
-   "t": "PF abre posto para atender migrantes na fronteira do Brasil com Guiana em meio à alta de pedidos de refúgio de cubanos",
-   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/12/pf-abre-posto-para-atender-migrantes-na-fronteira-do-brasil-com-guiana-em-meio-a-alta-de-pedidos-de-refugio-de-cubanos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T18:50:00-03:00"
-  },
-  {
-   "t": "Secretário de cultura de Porto, no PI, morre; prefeitura lamenta",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/12/secretario-de-cultura-de-porto-piaui.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T18:49:00-03:00"
-  },
-  {
-   "t": "Integrante da Guarda de Americana morre em acidente entre moto e caminhão na Bandeirantes",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/12/integrante-da-guarda-de-americana-morre-em-acidente-entre-moto-e-caminhao-na-bandeirantes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T18:48:00-03:00"
-  },
-  {
-   "t": "Promotores dos EUA pedem prisão perpétua para Luigi Mangione por homicídio",
-   "u": "https://www.cnnbrasil.com.br/internacional/promotores-dos-eua-pedem-prisao-perpetua-para-luigi-mangione-por-homicidio/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T18:47:00-03:00"
-  },
-  {
-   "t": "Artistas e influenciadores chegam a Manaus para DVD de Manu Bahtidão e destacam carinho do público",
-   "u": "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/12/12/artistas-e-influenciadores-chegam-a-manaus-para-dvd-de-manu-bahtidao-e-destacam-carinho-do-publico.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T18:42:00-03:00"
   }
  ]
 }
