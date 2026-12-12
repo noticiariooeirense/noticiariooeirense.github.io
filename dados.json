@@ -1,6 +1,20 @@
 {
- "atualizado": "2026-12-12T10:35:00-03:00",
+ "atualizado": "2026-12-12T10:45:00-03:00",
  "noticias": [
+  {
+   "c": "Polícia",
+   "lo": 0,
+   "d": "2026-12-12",
+   "h": "10h41",
+   "t": "Piauí confirma 10 casos de Mpox em 2026 e investiga outros 34 pacientes suspeitos",
+   "s": "O painel epidemiológico do Ministério da Saúde registrou o 10º caso positivo no estado nesta sexta-feira (11).",
+   "f": "O Oeirense",
+   "u": "https://ooeirense.com.br/saude/piaui-confirma-10-casos-de-mpox-em-2026-e-investiga-outros-34-pacientes-suspeitos",
+   "k": "police",
+   "id": 102,
+   "p": "n/102-piaui-confirma-10-casos-de-mpox-em-2026-e-investiga-outros-34-paciente.html",
+   "pi": "n/102.jpg"
+  },
   {
    "c": "Cidade",
    "lo": 1,
@@ -550,20 +564,6 @@
    "id": 17,
    "p": "n/17-iluminacao-de-natal-muda-o-visual-da-praca-de-eventos-de-colonia-do-pi.html",
    "pi": "n/17.jpg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 1,
-   "d": "2026-12-07",
-   "h": "11h13",
-   "t": "Oeirense Israel Júnior conquista dois ouros e um bronze nos Jogos Escolares Sul-Americanos, no Equador",
-   "s": "Atleta de Oeiras volta da competição com três medalhas.",
-   "f": "Mural da Vila",
-   "u": "https://www.muraldavila.com.br/noticias/oeirense-israel-junior-conquista-dois-ouros-e-um-bronze-nos-jogos-escolares-sul-americanos-no-equador-89256.html",
-   "k": "sport",
-   "id": 3,
-   "p": "n/3-oeirense-israel-junior-conquista-dois-ouros-e-um-bronze-nos-jogos-esco.html",
-   "pi": "n/3.jpg"
   }
  ],
  "agenda": [
@@ -715,8 +715,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612121004",
- "voz_t": "148c8ecd70",
+ "voz": "202612121045",
+ "voz_t": "0667731a1e",
  "urgente": [
   {
    "t": "Correnteza arranca deck de observação do Rio Piracicaba durante enchente",
@@ -777,6 +777,48 @@
  ],
  "nacional": [
   {
+   "t": "Jovem que teve reação alérgica grave após cheirar pimenta é internada em Goiânia",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/12/jovem-que-teve-reacao-alergica-grave-apos-cheirar-pimenta-e-internada-em-goiania.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T10:41:00-03:00"
+  },
+  {
+   "t": "Amor pelo Bahia vira poesia em livro póstumo de jornalista que realizou sonho de trabalhar no clube",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/amor-pelo-bahia-vira-poesia-em-livro-postumo-de-jornalista-que-realizou-sonho-de-trabalhar-no-clube.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T10:37:00-03:00"
+  },
+  {
+   "t": "EUA vão exigir licenças de exportação para computação quântica",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/eua-vao-exigir-licencas-de-exportacao-para-computacao-quantica/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T10:37:00-03:00"
+  },
+  {
+   "t": "Estabelecimento é interditado por poluição sonora no PI; polícia encontrou drogas, arma e adolescentes consumindo álcool no local",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/12/operacao-teresina.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T10:32:00-03:00"
+  },
+  {
+   "t": "VÍDEO: Rocha de 1 tonelada invade apartamento e 120 moradores são retirados de condomínio em Juiz de Fora",
+   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/12/video-rocha-de-1-tonelada-invade-apartamento-e-120-moradores-sao-retirados-de-condominio-em-juiz-de-fora.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T10:32:00-03:00"
+  },
+  {
+   "t": "Parte do muro do complexo da CTI cai após forte chuva em Taubaté",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/12/parte-do-muro-do-complexo-da-cti-cai-apos-forte-chuva-em-taubate.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T10:31:00-03:00"
+  },
+  {
+   "t": "PF investiga fraudes de R$ 600 milhões em licitações do Dnit para rodovias",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/pf-investiga-fraudes-de-r-600-milhoes-em-licitacoes-do-dnit-para-rodovias/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T10:31:00-03:00"
+  },
+  {
    "t": "Veja os registros de nascimentos, casamentos, divórcios e óbitos na sua cidade no Sul de Minas em 2025",
    "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/12/ibge-veja-os-registros-de-nascimentos-casamentos-divorcios-e-obitos-na-sua-cidade-no-sul-de-minas-em-2025.ghtml",
    "f": "g1",
@@ -817,6 +859,18 @@
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/12/capivarinha-e-flagrada-mamando-na-mae-durante-passeio-no-pantanal-de-ms-veja-video.ghtml",
    "f": "g1",
    "dt": "2026-12-12T10:19:00-03:00"
+  },
+  {
+   "t": "B3 prevê despesas ajustadas entre R$ 2,5 bi e R$ 2,7 bi em 2027",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/b3-preve-despesas-ajustadas-entre-r-2550-bi-e-r-2760-bi-em-2027/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T10:18:00-03:00"
+  },
+  {
+   "t": "Gabigol se declara e responde sobre futuro entre Cruzeiro e Santos",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/santos/gabigol-se-declara-e-responde-sobre-futuro-entre-cruzeiro-e-santos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T10:17:00-03:00"
   },
   {
    "t": "5ª Coroa do Divino é realizada neste sábado em Mogi das Cruzes",
@@ -879,6 +933,12 @@
    "dt": "2026-12-12T10:01:00-03:00"
   },
   {
+   "t": "Entenda o que muda com o pacote de ajuste fiscal",
+   "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal",
+   "f": "Agência Brasil",
+   "dt": "2026-12-12T10:00:00-03:00"
+  },
+  {
    "t": "Mulheres muçulmanas relatam insegurança com lei laica no Canadá",
    "u": "https://www.cnnbrasil.com.br/internacional/mulheres-muculmanas-relatam-inseguranca-com-lei-laica-no-quebec/",
    "f": "CNN Brasil",
@@ -895,66 +955,6 @@
    "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/prefeitura-de-pindamonhangaba/mais-noticias-pinda/noticia/2026/12/12/pinda-inaugura-nova-estacao-dos-bombeiros-com-estrutura-moderna.ghtml",
    "f": "g1",
    "dt": "2026-12-12T10:00:00-03:00"
-  },
-  {
-   "t": "Ex-prefeita e ex-secretário do AC são alvos de ação por suspeita de mineração ilegal em terreno da União",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/12/ex-prefeita-e-ex-secretario-do-ac-sao-alvos-de-acao-por-suspeita-de-mineracao-ilegal-em-terreno-da-uniao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T10:00:00-03:00"
-  },
-  {
-   "t": "Homem é preso por extorquir aposentado em mais de R$ 94 mil em Angra dos Reis",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/12/homem-e-preso-por-extorquir-aposentado-em-mais-de-r-94-mil-em-angra-dos-reis.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T09:57:00-03:00"
-  },
-  {
-   "t": "Lula participa de live neste sábado (12)",
-   "u": "https://g1.globo.com/politica/ao-vivo/lula-live-dezembro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T09:57:00-03:00"
-  },
-  {
-   "t": "Homem é agredido com coronhadas e baleado após ser acusado de roubo em Várzea Paulista",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/12/homem-e-agredido-com-coronhadas-e-baleado-apos-ser-acusado-de-roubo-em-varzea-paulista.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T09:56:00-03:00"
-  },
-  {
-   "t": "Quem é o delegado Fábio Nelson, novo diretor do DHPP de São Paulo",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/quem-e-o-delegado-fabio-nelson-novo-diretor-do-dhpp-de-sao-paulo/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T09:55:00-03:00"
-  },
-  {
-   "t": "Muro que dividia condomínios desaba no Paraná, área é isolada por risco de desmoronamento e família fica desalojada",
-   "u": "https://g1.globo.com/pr/parana/noticia/2026/12/12/muro-desaba-parana-risco-desmoronamento-familia-desalojada.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T09:50:00-03:00"
-  },
-  {
-   "t": "Eventos provocam mudanças no trânsito de Salvador neste fim de semana; veja ruas interditadas e horários",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/eventos-provocam-mudancas-no-transito-de-salvador-neste-fim-de-semana-veja-ruas-interditadas-e-horarios.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T09:50:00-03:00"
-  },
-  {
-   "t": "Correnteza arranca deck de observação do Rio Piracicaba durante enchente",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/12/correnteza-arranca-deck-de-observacao-do-rio-piracicaba-durante-enchente.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T09:49:00-03:00"
-  },
-  {
-   "t": "Caminhão capota na rodovia dos Tamoios após falha nos freios",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/12/caminhao-capota-na-rodovia-dos-tamoios-apos-falha-nos-freios.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T09:48:00-03:00"
-  },
-  {
-   "t": "Jovem de 24 anos morre após motocicleta atropelar cachorro em rodovia de Santo Amaro das Brotas",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/12/jovem-de-24-anos-morre-apos-motocicleta-atropelar-cachorro-em-rodovia-de-santo-amaro-das-brotas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T09:48:00-03:00"
   }
  ]
 }
