@@ -1,6 +1,20 @@
 {
- "atualizado": "2026-12-12T12:47:00-03:00",
+ "atualizado": "2026-12-12T12:52:00-03:00",
  "noticias": [
+  {
+   "c": "Cultura",
+   "lo": 0,
+   "d": "2026-12-12",
+   "h": "12h42",
+   "t": "Dança, música e arte marcam segunda noite do Festival Literário de Colônia do Piauí",
+   "s": "Com participação dos alunos do CRAS, programação de sexta-feira (11) reuniu apresentações culturais e expressões artísticas",
+   "f": "Mural da Vila",
+   "u": "https://www.muraldavila.com.br/noticias/danca-musica-e-arte-marcam-segunda-noite-do-festival-literario-de-colonia-do-piaui-89272.html",
+   "k": "stage",
+   "id": 104,
+   "p": "n/104-danca-musica-e-arte-marcam-segunda-noite-do-festival-literario-de-colo.html",
+   "pi": "n/104.jpg"
+  },
   {
    "c": "Polícia",
    "lo": 1,
@@ -550,20 +564,6 @@
    "id": 27,
    "p": "n/27-teto-de-supermercado-desaba-em-sao-jose-do-peixe-e-dono-e-retirado-dos.html",
    "pi": "n/27.jpg"
-  },
-  {
-   "c": "Economia",
-   "lo": 1,
-   "d": "2026-12-07",
-   "h": "14h19",
-   "t": "Armazém Paraíba abre em horário especial nesta terça em Oeiras",
-   "s": "A loja atende das 8h ao meio-dia de 8 de dezembro para quem quer adiantar as compras de Natal.",
-   "f": "Portal Integração",
-   "u": "https://portalintegracao.com.br/armazem-paraiba-de-oeiras-funcionara-das-8h-as-12h-nesta-terca/",
-   "k": "procon",
-   "id": 28,
-   "p": "n/28-armazem-paraiba-abre-em-horario-especial-nesta-terca-em-oeiras.html",
-   "pi": "n/28.jpg"
   }
  ],
  "agenda": [
@@ -715,8 +715,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612121126",
- "voz_t": "8270e43d6a",
+ "voz": "202612121252",
+ "voz_t": "39224680e8",
  "urgente": [
   {
    "t": "Primeiro-ministro da Bélgica renuncia e aprofunda crise política no país",
@@ -776,6 +776,12 @@
   }
  ],
  "nacional": [
+  {
+   "t": "Acidente na Alça Viária deixa dois feridos na PA-483, no Pará",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/12/acidente-na-alca-viaria-deixa-dois-feridos-na-pa-483-no-para.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T12:43:00-03:00"
+  },
   {
    "t": "Centenas de andorinhas voam em sincronia e impressionam viajantes em rodovia de Rondônia",
    "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/12/andorinhas-voam-em-sincronia-e-impressionam-viajantes-em-rodovia-de-rondonia.ghtml",
@@ -948,12 +954,6 @@
    "t": "Lula diz que enviará projeto sobre supersalários na segunda-feira (14)",
    "u": "https://www.cnnbrasil.com.br/politica/lula-diz-que-enviara-projeto-sobre-supersalarios-na-segunda-feira-14/",
    "f": "CNN Brasil",
-   "dt": "2026-12-12T11:59:00-03:00"
-  },
-  {
-   "t": "Prefeitura de São José suspende edital para contratar empresa para 2ª fase da Linha Verde",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/12/prefeitura-de-sao-jose-suspende-edital-para-contratacao-de-empresa-para-2a-fase-da-linha-verde.ghtml",
-   "f": "g1",
    "dt": "2026-12-12T11:59:00-03:00"
   }
  ]
