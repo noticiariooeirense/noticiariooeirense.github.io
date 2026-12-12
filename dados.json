@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T21:52:00-03:00",
+ "atualizado": "2026-12-11T22:03:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -600,20 +600,20 @@
    [
     "2026-12-12",
     26,
-    38,
+    37,
     "Garoa",
     24
    ],
    [
     "2026-12-13",
-    26,
+    24,
     37,
     "Garoa",
     57
    ],
    [
     "2026-12-14",
-    25,
+    26,
     38,
     "Garoa",
     27
@@ -777,10 +777,28 @@
  ],
  "nacional": [
   {
+   "t": "Financiamento privado eleitoral opõe Camilo Santana e PT",
+   "u": "https://www.cnnbrasil.com.br/politica/financiamento-privado-eleitoral-opoe-camilo-santana-e-pt/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T21:55:00-03:00"
+  },
+  {
+   "t": "Lotofácil 3852 : oito apostas de MT acertam 14 números e ganham R$ 2,4 mil cada",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/11/lotofacil-3852-oito-apostas-de-mt-acertam-14-numeros-e-ganham-r-24-mil-cada.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T21:51:00-03:00"
+  },
+  {
    "t": "Boi Garantido anuncia tema para 60ª edição do Festival de Parintins: ‘Garantido 2027 - A Cara do Brasil Ancestral’",
    "u": "https://g1.globo.com/am/amazonas/festival-de-parintins/noticia/2026/12/11/boi-garantido-anuncia-tema-para-o-festival-de-parintins-2027-garantido-2027-a-cara-do-brasil-ancestral.ghtml",
    "f": "g1",
    "dt": "2026-12-11T21:45:00-03:00"
+  },
+  {
+   "t": "Nasa identifica nova estrutura na borda protetora do Sistema Solar durante missão espacial",
+   "u": "https://www.cnnbrasil.com.br/ciencia/nasa-identifica-nova-estrutura-na-borda-protetora-do-sistema-solar-durante-missao-espacial/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T21:43:00-03:00"
   },
   {
    "t": "Justiça determina mínimo de 60% dos trabalhadores em greve de ônibus em BH e prevê multa de R$ 35 mil",
@@ -805,6 +823,18 @@
    "u": "https://g1.globo.com/politica/noticia/2026/12/11/brasil-cumprimenta-eisenkot-e-diz-que-espera-que-novo-governo-de-israel-trabalhe-pela-paz-no-oriente-medio.ghtml",
    "f": "g1",
    "dt": "2026-12-11T21:39:00-03:00"
+  },
+  {
+   "t": "STF vai dar palavra final sobre financiamento privado de campanhas",
+   "u": "https://www.cnnbrasil.com.br/politica/stf-vai-dar-palavra-final-sobre-financiamento-privado-de-campanhas/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T21:35:00-03:00"
+  },
+  {
+   "t": "São Paulo não teve um único dia sem registro de chuva desde outubro",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/sao-paulo-nao-teve-um-unico-dia-sem-registro-de-chuva-desde-outubro/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T21:34:00-03:00"
   },
   {
    "t": "Estado americano declara situação de emergência após onda de ataques cibernéticos",
@@ -925,36 +955,6 @@
    "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/ceia-de-natal-fica-mais-cara-alimentos-em-casa-sobem-8percent-em-12-meses-e-porco-e-azeite-ajudam-a-economizar.ghtml",
    "f": "g1",
    "dt": "2026-12-11T20:50:00-03:00"
-  },
-  {
-   "t": "Fachin diz zelar pela imagem do STF e não deixar “nada debaixo do tapete”",
-   "u": "https://www.cnnbrasil.com.br/politica/fachin-diz-zelar-pela-imagem-do-stf-e-nao-deixar-nada-debaixo-do-tapete/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-11T20:50:00-03:00"
-  },
-  {
-   "t": "Resultados das Loterias Caixa",
-   "u": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T20:49:00-03:00"
-  },
-  {
-   "t": "Morte de contador: suspeito do crime morre em ação da polícia",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/11/morte-de-contador-suspeito-do-crime-morre-em-acao-da-policia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T20:48:00-03:00"
-  },
-  {
-   "t": "China habilita mais sete estabelecimentos brasileiros para exportação de carnes, diz ministério",
-   "u": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/11/china-habilita-mais-sete-estabelecimentos-brasileiros-para-exportacao-de-carnes-diz-ministerio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T20:47:00-03:00"
-  },
-  {
-   "t": "Justiça solta técnico de enfermagem investigado por 3 mortes na UTI de Santa Casa em SP",
-   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/11/justica-solta-tecnico-de-enfermagem-investigado-por-3-mortes-na-uti-de-santa-casa-em-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T20:47:00-03:00"
   }
  ]
 }
