@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T15:15:00-03:00",
+ "atualizado": "2026-12-12T15:26:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,6 +777,30 @@
  ],
  "nacional": [
   {
+   "t": "VÍDEO: Morador flagra furto de cabos subterrâneos que deixa condomínio sem energia em Uberlândia",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/12/video-morador-flagra-furto-de-cabos-subterraneos-que-deixa-condominio-sem-energia-em-uberlandia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T15:19:00-03:00"
+  },
+  {
+   "t": "Pedido para investigar Vorcaro por suspeita de exploração sexual de mulheres é arquivado porque caso já é analisado no STF, diz MPF",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/12/pedido-para-investigar-vorcaro-por-suspeita-de-exploracao-sexual-de-mulheres-e-arquivado-porque-caso-ja-e-analisado-no-stf-diz-mpf.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T15:16:00-03:00"
+  },
+  {
+   "t": "Professor de Itaperuna conquista ouro em olimpíada nacional de matemática",
+   "u": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/12/professor-de-itaperuna-conquista-ouro-em-olimpiada-nacional-de-matematica.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T15:16:00-03:00"
+  },
+  {
+   "t": "Teresina reabre cadastro para programas habitacionais na segunda (14); veja como participar",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/12/teresina-cadastro-programas-habitacionais.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T15:15:00-03:00"
+  },
+  {
    "t": "Idosa morre atropelada por moto ao atravessar na faixa de pedestres em Pederneiras; VÍDEO",
    "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/12/idosa-morre-atropelada-por-moto-ao-atravessar-na-faixa-de-pedestres-em-pederneiras-video.ghtml",
    "f": "g1",
@@ -885,6 +909,12 @@
    "dt": "2026-12-12T14:41:00-03:00"
   },
   {
+   "t": "Defesa Civil alerta para temporais no estado de SP até domingo",
+   "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-alerta-para-temporais-no-estado-de-sp-ate-domingo",
+   "f": "Agência Brasil",
+   "dt": "2026-12-12T14:40:00-03:00"
+  },
+  {
    "t": "Nos EUA, Lula deve receber sindicalistas e ter reuniões com outros países",
    "u": "https://www.cnnbrasil.com.br/politica/nos-eua-lula-deve-receber-sindicalistas-e-ter-reunioes-com-outros-paises/",
    "f": "CNN Brasil",
@@ -925,36 +955,6 @@
    "u": "https://g1.globo.com/saude/noticia/2026/12/12/giana-monami-a-medica-que-examina-cientificamente-os-milagres-do-santuario-de-lourdes.ghtml",
    "f": "g1",
    "dt": "2026-12-12T14:23:00-03:00"
-  },
-  {
-   "t": "Grupo de rap Racionais MC's anuncia o EP 'Terradeninguém.com', amostra de álbum previsto para meados de 2027",
-   "u": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/12/grupo-de-rap-racionais-mcs-anuncia-o-ep-terradeninguemcom-amostra-de-album-previsto-para-meados-de-2027.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T14:21:00-03:00"
-  },
-  {
-   "t": "Jovem indígena é encontrado após ficar dois dias desaparecido em mata na divisa do AM com o Pará",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/12/jovem-indigena-e-encontrado-apos-ficar-dois-dias-desaparecido-em-mata-na-divisa-do-am-com-o-para.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T14:20:00-03:00"
-  },
-  {
-   "t": "Resgatado de naufrágio no RS não resiste a quadro crítico e morre na UTI",
-   "u": "https://www.cnnbrasil.com.br/nacional/sul/rs/sobrevivente-de-naufragio-no-rs-nao-resiste-a-quadro-critico-e-morre-na-uti/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T14:17:00-03:00"
-  },
-  {
-   "t": "Acender das luzes marca abertura do Natal com mais de 1 milhão de lâmpadas em Cruzeiro do Sul",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/12/acender-das-luzes-marca-abertura-do-natal-com-mais-de-1-milhao-de-lampadas-em-cruzeiro-do-sul.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T14:16:00-03:00"
-  },
-  {
-   "t": "Saúde inaugura base em Recife para agilizar resposta a emergências",
-   "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-inaugura-base-em-recife-para-agilizar-resposta-emergencias",
-   "f": "Agência Brasil",
-   "dt": "2026-12-12T14:09:00-03:00"
   }
  ]
 }
