@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T14:04:00-03:00",
+ "atualizado": "2026-12-12T14:14:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,6 +777,24 @@
  ],
  "nacional": [
   {
+   "t": "Presidente Prudente divulga calendário de feriados e pontos facultativos de 2027; veja lista",
+   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/12/presidente-prudente-divulga-calendario-de-feriados-e-pontos-facultativos-de-2027-veja-lista.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T14:06:00-03:00"
+  },
+  {
+   "t": "Macacos-prego aparecem em casa após incêndios e são entregues por morador a polícia ambiental em Roraima",
+   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/12/macacos-prego-aparecem-em-casa-apos-incendios-e-sao-entregues-por-morador-a-policia-ambiental-em-roraima.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T14:06:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: confira os destaques do Bom Dia Sábado, 12 de dezembro",
+   "u": "https://g1.globo.com/se/sergipe/edicao/2026/12/12/videos-confira-os-destaques-do-bom-dia-sabado-12-de-dezembro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T14:05:00-03:00"
+  },
+  {
    "t": "Milhares protestam na Alemanha após vitória da extrema direita em eleição estadual",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/12/milhares-protestam-na-alemanha-apos-vitoria-da-extrema-direita-em-eleicao-estadual.ghtml",
    "f": "g1",
@@ -885,6 +903,12 @@
    "dt": "2026-12-12T13:31:00-03:00"
   },
   {
+   "t": "Lula contesta pedidos de adiamento da escala 5x2",
+   "u": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-pedidos-de-adiamento-da-escala-5x2",
+   "f": "Agência Brasil",
+   "dt": "2026-12-12T13:26:00-03:00"
+  },
+  {
    "t": "FIA rejeita recurso da McLaren e mantém Red Bull em 3º no Mundial de F1",
    "u": "https://www.cnnbrasil.com.br/esportes/automobilismo/fia-rejeita-recurso-da-mclaren-e-mantem-red-bull-em-3o-no-mundial-de-f1/",
    "f": "CNN Brasil",
@@ -931,30 +955,6 @@
    "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/12/mulher-e-assassinada-no-interior-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-12T13:14:00-03:00"
-  },
-  {
-   "t": "Linhas aéreas alertam para roubo de dados de 575 mil passageiros na Europa",
-   "u": "https://www.cnnbrasil.com.br/internacional/linhas-aereas-alertam-para-roubo-de-dados-de-575-mil-passageiros-na-europa/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T13:13:00-03:00"
-  },
-  {
-   "t": "Justiça manda vereador apagar posts em que chama advogado de 'criminoso' após morte de Igor Peretto",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/12/justica-manda-vereador-excluir-posts-ofensivos-contra-ex-advogado-da-irma-presa-por-morte-de-igor-peretto.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T13:13:00-03:00"
-  },
-  {
-   "t": "Polícia apreende 10 kg de cabelo humano na RJ-145, em Piraí",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/12/policia-apreende-10-kg-de-cabelo-humano-na-rj-145-em-pirai.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T13:12:00-03:00"
-  },
-  {
-   "t": "Zequinha Marinho é anunciado para comandar Sedeme a partir de 2027",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/12/zequinha-marinho-e-anunciado-para-comandar-sedeme-a-partir-de-2027.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T13:11:00-03:00"
   }
  ]
 }
