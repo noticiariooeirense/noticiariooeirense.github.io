@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T18:08:00-03:00",
+ "atualizado": "2026-12-12T18:13:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -15,6 +15,21 @@
    "id": 111,
    "p": "n/111-tjal-promove-3-edicao-do-torneio-de-xadrez-da-justica-alagoana.html",
    "pi": "n/111.jpg"
+  },
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-12",
+   "h": "13h59",
+   "t": "Torneio das Lendas do xadrez é atração neste sábado em Aracaju",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "Futebol Sergipano",
+   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaDBvWUdiVHRWSmRYa19IOGRUSm04T2tDMk9hZS0wYzlMZURUOFdfUWt2NG9PTmZnZ2k5T3o0MlUwUlNvY0sxQzdaOGNGdUdCLUFsZGI2YzJkcjFvcEtFWjZWNF91RWpGYmRVczlvUy1yaDBZZ3U5OWJreTF2S0hyU1Vvc1oxbnM1bVlXWEVOOFpEVlRNOHF3VGhYUQ?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 113,
+   "p": "n/113-torneio-das-lendas-do-xadrez-e-atracao-neste-sabado-em-aracaju.html",
+   "pi": "n/113.jpg"
   },
   {
    "c": "Polícia",
@@ -157,21 +172,6 @@
    "id": 98,
    "p": "n/98-entre-lembrancas-emocoes-e-sonhos-alunos-do-9-ano-vivem-aula-da-saudad.html",
    "pi": "n/98.jpg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-12",
-   "h": "07h00",
-   "t": "Xadrez para entender a luta em torno da política monetária, por Luís Nassif",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "Jornal GGN",
-   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSlhaVERudmVtOFByUGFWQjdrZGJtQVIxMjZYZ0dDVFZJODNaTzZJOEQtLTA1d1puTFlSRGhDUDNCaHlsNUYwYTVxYzFjeWJSQVVQa295Nkx4WEc3VUM0bGxKSEFjbEZSRFhxS0hZa09PLXF5cktWa0NvYi1yajA1WG5PVlRFNHdFNkZEMVFjRW9ZSEp4X1F3WmZmV3RJUENjOWswM180bl9UQnB4?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 97,
-   "p": "n/97-xadrez-para-entender-a-luta-em-torno-da-politica-monetaria-por-luis-na.html",
-   "pi": "n/97.jpg"
   },
   {
    "c": "Cidade",
@@ -715,9 +715,16 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612121647",
- "voz_t": "b0d7b52db9",
+ "voz": "202612121813",
+ "voz_t": "57fac1732a",
  "urgente": [
+  {
+   "t": "Roberto Melo é eleito presidente do Internacional para o próximo triênio",
+   "s": "Candidato da chapa 2 conquista a maioria dos votos dos associados colorados e se torna o sucessor de Alessandro Barcellos para o triênio de 2027 a 2029",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/internacional-futebol/roberto-melo-e-eleito-presidente-do-internacional-para-o-proximo-trienio/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T18:05:00-03:00"
+  },
   {
    "t": "Câmeras de segurança flagram correria durante atentado em ponto turístico na BA; suspeitos foram identificados",
    "s": "Câmeras flagram fuga dos suspeitos de atentado contra homem em Salvador Os suspeitos de uma tentativa de homicídio contra Denilson Francisco Santos, de 41...",
@@ -766,16 +773,27 @@
    "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/12/correnteza-arranca-deck-de-observacao-do-rio-piracicaba-durante-enchente.ghtml",
    "f": "g1",
    "dt": "2026-12-12T09:49:00-03:00"
-  },
-  {
-   "t": "Explosão em fábrica da Sérvia deixa mortos e mais de mil feridos",
-   "s": "Instalação no subúrbio de Belgrado, capital do país, foi fundada em 1938 e produz explosivos de alta potência e materiais de defesa para uso militar e civil",
-   "u": "https://www.cnnbrasil.com.br/internacional/explosao-em-fabrica-da-servia-deixa-mortos-e-feridos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T08:51:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Marlon Freitas diz o que faltou ao Palmeiras no Mundial e revela sentimento",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/marlon-freitas-diz-o-que-faltou-ao-palmeiras-no-mundial-e-revela-sentimento/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T18:10:00-03:00"
+  },
+  {
+   "t": "Roberto Melo é eleito presidente do Internacional para o próximo triênio",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/internacional-futebol/roberto-melo-e-eleito-presidente-do-internacional-para-o-proximo-trienio/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T18:05:00-03:00"
+  },
+  {
+   "t": "Abel explica falhas do Palmeiras contra o Mamelodi: “Calma e cansaço”",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/abel-explica-falhas-do-palmeiras-contra-o-mamelodi-calma-e-cansaco/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T18:02:00-03:00"
+  },
   {
    "t": "Vestibular da Unesp e da Fatec ocorre neste domingo; provas são feitas em cidades da região",
    "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/12/vestibular-da-unesp-e-da-fatec-ocorre-neste-domingo-provas-sao-feitas-em-cidades-da-regiao.ghtml",
@@ -805,6 +823,18 @@
    "u": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/12/teresopolis-comeca-a-multar-por-excesso-de-velocidade-em-oito-pontos-da-cidade-veja-os-locais.ghtml",
    "f": "g1",
    "dt": "2026-12-12T17:54:00-03:00"
+  },
+  {
+   "t": "Com apoio de Neymar Pai, Marcelo Teixeira é reeleito presidente do Santos",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/santos/com-apoio-de-neymar-pai-marcelo-teixeira-e-reeleito-presidente-do-santos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T17:52:00-03:00"
+  },
+  {
+   "t": "PM prende trio com 300 kg de folhas de coca da Bolívia para São Paulo",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/pm-prende-trio-com-300-kg-de-folhas-de-coca-da-bolivia-para-sao-paulo/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T17:51:00-03:00"
   },
   {
    "t": "Vídeo mostra quando gameleira gigante cai sobre padaria e hospital em Goiânia",
@@ -925,36 +955,6 @@
    "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/psg-x-mamelodi-sundowns-horario-e-onde-assistir-final-do-intercontinental/",
    "f": "CNN Brasil",
    "dt": "2026-12-12T17:07:00-03:00"
-  },
-  {
-   "t": "Pedestre morre após ser atropelado por caminhão ao tentar atravessar a pista em Presidente Epitácio",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/12/pedestre-morre-apos-ser-atropelado-por-caminhao-ao-tentar-atravessar-a-pista-em-presidente-epitacio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T17:07:00-03:00"
-  },
-  {
-   "t": "Unidades de saúde de Palmas vão deixar de atender à noite a partir de segunda-feira (14)",
-   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/12/unidades-de-saude-de-palmas-vao-deixar-de-atender-a-noite-a-partir-de-segunda-feira-14.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T17:07:00-03:00"
-  },
-  {
-   "t": "Jovem de 21 anos morre após bater moto contra árvore em Itajubá, MG",
-   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/12/jovem-morre-apos-bater-moto-em-itajuba-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T17:04:00-03:00"
-  },
-  {
-   "t": "Justiça suspende votação na Alepa de indicados para Artran e Arcon",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/12/justica-suspende-votacao-na-alepa-de-indicados-para-artran-e-arcon.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T17:04:00-03:00"
-  },
-  {
-   "t": "Professora morre em acidente entre carro, moto e caminhão em São Vicente, SP",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/12/professora-morre-em-acidente-entre-carro-moto-e-caminhao-em-sao-vicente-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T17:02:00-03:00"
   }
  ]
 }
