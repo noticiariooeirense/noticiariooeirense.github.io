@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T13:54:00-03:00",
+ "atualizado": "2026-12-12T14:04:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,6 +777,30 @@
  ],
  "nacional": [
   {
+   "t": "Milhares protestam na Alemanha após vitória da extrema direita em eleição estadual",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/12/milhares-protestam-na-alemanha-apos-vitoria-da-extrema-direita-em-eleicao-estadual.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T14:00:00-03:00"
+  },
+  {
+   "t": "Mulher fica com rosto desfigurado e morre após ser agredida com pedaço de mesa de madeira no interior de SP",
+   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/12/mulher-fica-com-rosto-desfigurado-e-morre-apos-ser-agredida-com-pedaco-de-mesa-de-madeira-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T14:00:00-03:00"
+  },
+  {
+   "t": "Família pede ajuda para identificar motorista que atropelou jovem e fugiu em Taquaritinga, SP",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/12/familia-pede-ajuda-para-identificar-motorista-que-atropelou-jovem-e-fugiu-em-taquaritinga-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T13:57:00-03:00"
+  },
+  {
+   "t": "Ônibus do Move Metropolitano pega fogo no Centro de BH",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/12/onibus-pega-fogo-no-centro-de-bh.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T13:49:00-03:00"
+  },
+  {
    "t": "Bebê de 2 meses morre em Santa Maria, no DF; polícia investiga se houve negligência ou maus-tratos",
    "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/12/bebe-de-2-meses-morre-em-santa-maria-no-df-policia-investiga-se-houve-negligencia-ou-maus-tratos.ghtml",
    "f": "g1",
@@ -931,30 +955,6 @@
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/12/zequinha-marinho-e-anunciado-para-comandar-sedeme-a-partir-de-2027.ghtml",
    "f": "g1",
    "dt": "2026-12-12T13:11:00-03:00"
-  },
-  {
-   "t": "China faz maior compra de sorgo dos EUA em 11 meses, diz USDA",
-   "u": "https://www.cnnbrasil.com.br/agro/china-faz-maior-compra/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T13:10:00-03:00"
-  },
-  {
-   "t": "Autoridade de Energia Atômica do Reino Unido sofre ataque cibernético",
-   "u": "https://www.cnnbrasil.com.br/economia/money/tecnologia/autoridade-de-energia-atomica-do-reino-unido-sofre-ataque-cibernetico/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T13:10:00-03:00"
-  },
-  {
-   "t": "Rio Piracicaba volta a transbordar e Rua do Porto inicia fim de semana com restaurantes fechados",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/12/rio-piracicaba-volta-a-transbordar-e-rua-do-porto-inicia-fim-de-semana-com-restaurantes-fechados.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T13:07:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: Jornal Anhanguera 1ª Edição-TO deste sábado, 12 de dezembro de 2026",
-   "u": "https://g1.globo.com/to/tocantins/playlist/videos-jornal-anhanguera-1-edicao-to-deste-sabado-12-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T13:02:00-03:00"
   }
  ]
 }
