@@ -1,6 +1,20 @@
 {
- "atualizado": "2026-12-12T20:16:00-03:00",
+ "atualizado": "2026-12-12T20:26:00-03:00",
  "noticias": [
+  {
+   "c": "Cultura",
+   "lo": 0,
+   "d": "2026-12-12",
+   "h": "20h11",
+   "t": "Presidente do TCE-PI critica uso de emendas em shows de R$ 1,5 milhão",
+   "s": "Kennedy Barros elogiou as regras de rastreabilidade propostas ao STF em 3 de dezembro de 2026 e questionou prefeituras do Piauí que usam emendas em shows com...",
+   "f": "O Oeirense",
+   "u": "https://ooeirense.com.br/politica/presidente-do-tce-pi-critica-uso-de-emendas-em-shows-de-r-15-milhao",
+   "k": "stage",
+   "id": 114,
+   "p": "n/114-presidente-do-tce-pi-critica-uso-de-emendas-em-shows-de-r-1-5-milhao.html",
+   "pi": "n/114.jpg"
+  },
   {
    "c": "Esporte",
    "lo": 0,
@@ -550,20 +564,6 @@
    "id": 32,
    "p": "n/32-oeiras-recebe-r-650-mil-do-governo-federal-para-construir-moradias.html",
    "pi": "n/32.jpg"
-  },
-  {
-   "c": "Polícia",
-   "lo": 0,
-   "d": "2026-12-07",
-   "h": "15h06",
-   "t": "Motociclista suspeito de tráfico é levado à delegacia após abordagem em Francinópolis",
-   "s": "A PM encontrou com ele substâncias parecidas com maconha e crack, além de celular e dinheiro, depois de uma queda da moto durante a abordagem na PI-224, na...",
-   "f": "Portal Integração",
-   "u": "https://portalintegracao.com.br/motociclista-e-detido-com-suspeita-de-trafico-em-francinopolis/",
-   "k": "police",
-   "id": 26,
-   "p": "n/26-motociclista-suspeito-de-trafico-e-levado-a-delegacia-apos-abordagem-e.html",
-   "pi": "n/26.jpg"
   }
  ],
  "agenda": [
@@ -715,9 +715,16 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612121813",
- "voz_t": "57fac1732a",
+ "voz": "202612122026",
+ "voz_t": "c254f55396",
  "urgente": [
+  {
+   "t": "Temporal provoca alagamentos e deslizamentos em Barra Alegre, distrito de Bom Jardim",
+   "s": "Chuva alaga ruas de Bom Jardim Um forte temporal provocou alagamentos e deslizamentos de terra no distrito de Barra Alegre, em Bom Jardim, na Região Serrana do...",
+   "u": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/12/temporal-provoca-alagamentos-e-deslizamentos-em-barra-alegre-distrito-de-bom-jardim.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T20:17:00-03:00"
+  },
   {
    "t": "Roberto Melo é eleito presidente do Internacional para o próximo triênio",
    "s": "Candidato da chapa 2 conquista a maioria dos votos dos associados colorados e se torna o sucessor de Alessandro Barcellos para o triênio de 2027 a 2029",
@@ -766,16 +773,15 @@
    "u": "https://www.cnnbrasil.com.br/internacional/imagens-de-drones-mostram-incendio-apos-explosao-em-fabrica-na-servia/",
    "f": "CNN Brasil",
    "dt": "2026-12-12T10:59:00-03:00"
-  },
-  {
-   "t": "Correnteza arranca deck de observação do Rio Piracicaba durante enchente",
-   "s": "Correnteza arranca deck de observação do Rio Piracicaba durante enchente O deck de observação do Rio Piracicaba na Rua do Porto, em Piracicaba (SP), foi...",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/12/correnteza-arranca-deck-de-observacao-do-rio-piracicaba-durante-enchente.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T09:49:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Temporal provoca alagamentos e deslizamentos em Barra Alegre, distrito de Bom Jardim",
+   "u": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/12/temporal-provoca-alagamentos-e-deslizamentos-em-barra-alegre-distrito-de-bom-jardim.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T20:17:00-03:00"
+  },
   {
    "t": "Em evento natalino, Lula defende harmonia e coalizão com partidos",
    "u": "https://www.cnnbrasil.com.br/politica/em-evento-natalino-lula-defende-harmonia-e-coalizao-com-partidos/",
@@ -949,12 +955,6 @@
    "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/12/duas-mulheres-morrem-ao-serem-atingidas-por-trem-em-volta-redonda.ghtml",
    "f": "g1",
    "dt": "2026-12-12T19:09:00-03:00"
-  },
-  {
-   "t": "EPTV 2 Piracicaba ao vivo",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/ao-vivo/eptv-2-piracicaba-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T19:08:00-03:00"
   }
  ]
 }
