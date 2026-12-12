@@ -1,6 +1,21 @@
 {
- "atualizado": "2026-12-12T13:13:00-03:00",
+ "atualizado": "2026-12-12T13:23:00-03:00",
  "noticias": [
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-12",
+   "h": "12h58",
+   "t": "Victor Tupac, fenômeno do xadrez e do jiu-jitsu do Amapá",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "ge",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOejBEYTg3VEdhZ05yUV8zcGVTSm9fRFZiN3lSMVNkbGZQWUJGTGNLTHJlN3hrU05SV3lScTNjQXcwYkM0aUlGMDhZQnJQOEZBR0RZV3Y1cG12SWV5QnNsWXJycTByYmNxYTBWUDVTV29pWjRINkhFYVRjME9yVlJmeTF6d2lDVmIzRzlnWHItNjV6c3FsVDdzaDZ0TEIzUjFuakHSAbABQVVfeXFMTmg3MnhUeVhZUHlIbHNoUXJWQ1hhMnhyTmw1Y3RoMHNrWC02NElPMzd5M3VyYTVfaEE0V2tvV3hsWndteVgxZmd0QmNkSVB1dnh1VWlhRnlJWHdORUliemdTeENsUE5taE5peVlYVjZBZ1gzRnczc2RVOXZ1T2Y3dnpBTVluYWF4Z3BQVEVjZHdYaXU4cWtCNTBjOUI0ZjFnaFlpRkx0ckczalBrVVdPaG8?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 106,
+   "p": "n/106-victor-tupac-fenomeno-do-xadrez-e-do-jiu-jitsu-do-amapa.html",
+   "pi": "n/106.jpg"
+  },
   {
    "c": "Cultura",
    "lo": 0,
@@ -157,21 +172,6 @@
    "id": 93,
    "p": "n/93-cmdca-de-oeiras-abre-edital-de-r-25-mil-para-projetos-voltados-a-crian.html",
    "pi": "n/93.jpg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-11",
-   "h": "17h22",
-   "t": "Prefeitura de Sorocaba abre inscrições para curso de férias de xadrez no CEU das Artes do Laranjeiras",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "Agenda Sorocaba",
-   "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUGJ0M245SjBGdC0xWF83Ujd2TmxoRmhvZHNfTS1ycGUtN3dhcUhMb1NZRzh2Z2VoeXZXcjQ1Q1ZFM3R5eHdmMnRRdlNDcFM3X1BnWEJFaGk2aWxHQW9VTmd4UnhyeVJvUURmajFZbHBYM3JFcWc1Ynl1RVBSY0hWRTRCVzI0MXhRRHNiTkdBMFZVN2hncXFQZHJlcXgzOTg1MW13bkdtNG5TQUZsVHRDRkRHdFdHck9lMDRnWUZSR1Rlbml1ZWhIS3lBMEJtS3dZa2l6Q2R5a1lTQ1VueUVwcHQ5NA?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 92,
-   "p": "n/92-prefeitura-de-sorocaba-abre-inscricoes-para-curso-de-ferias-de-xadrez.html",
-   "pi": "n/92.jpg"
   },
   {
    "c": "Cultura",
@@ -715,8 +715,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612121252",
- "voz_t": "39224680e8",
+ "voz": "202612121323",
+ "voz_t": "ed973d4778",
  "urgente": [
   {
    "t": "Primeiro-ministro da Bélgica renuncia e aprofunda crise política no país",
@@ -776,6 +776,54 @@
   }
  ],
  "nacional": [
+  {
+   "t": "Adolescente de 17 anos é morto a tiros e outro fica ferido no interior do TO",
+   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/12/adolescente-de-17-anos-e-morto-a-tiros-e-outro-fica-ferido-no-interior-do-to.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T13:18:00-03:00"
+  },
+  {
+   "t": "Idoso de 70 anos morre atropelado em Caçapava",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/12/idoso-de-70-anos-morre-atropelado-em-cacapava.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T13:18:00-03:00"
+  },
+  {
+   "t": "Câmara de Nova Friburgo rejeita veto parcial de prefeito a projeto sobre transparência",
+   "u": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/12/camara-de-nova-friburgo-rejeita-veto-parcial-de-prefeito-a-projeto-sobre-transparencia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T13:18:00-03:00"
+  },
+  {
+   "t": "Homem de 25 anos é agredido com golpes na cabeça após denúncia de suposto ataque a ex no Acre",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/12/homem-de-25-anos-e-agredido-com-golpes-na-cabeca-apos-denuncia-de-suposto-ataque-a-ex-no-acre.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T13:16:00-03:00"
+  },
+  {
+   "t": "Mulher é morta a facadas pelo companheiro no interior de SP",
+   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/12/mulher-e-assassinada-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T13:14:00-03:00"
+  },
+  {
+   "t": "Justiça manda vereador apagar posts em que chama advogado de 'criminoso' após morte de Igor Peretto",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/12/justica-manda-vereador-excluir-posts-ofensivos-contra-ex-advogado-da-irma-presa-por-morte-de-igor-peretto.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T13:13:00-03:00"
+  },
+  {
+   "t": "Polícia apreende 10 kg de cabelo humano na RJ-145, em Piraí",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/12/policia-apreende-10-kg-de-cabelo-humano-na-rj-145-em-pirai.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T13:12:00-03:00"
+  },
+  {
+   "t": "Zequinha Marinho é anunciado para comandar Sedeme a partir de 2027",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/12/zequinha-marinho-e-anunciado-para-comandar-sedeme-a-partir-de-2027.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T13:11:00-03:00"
+  },
   {
    "t": "Rio Piracicaba volta a transbordar e Rua do Porto inicia fim de semana com restaurantes fechados",
    "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/12/rio-piracicaba-volta-a-transbordar-e-rua-do-porto-inicia-fim-de-semana-com-restaurantes-fechados.ghtml",
@@ -907,54 +955,6 @@
    "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/12/fabrica-clandestina-de-emagrecedores-falsificados-no-paraguai.ghtml",
    "f": "g1",
    "dt": "2026-12-12T12:30:00-03:00"
-  },
-  {
-   "t": "Chefe do Dnit em Teófilo Otoni (MG) recebeu R$ 1 mi em dinheiro, diz PF",
-   "u": "https://www.cnnbrasil.com.br/noticias/chefe-do-dnit-em-teofilo-otoni-mg-recebeu-r-1-mi-em-dinheiro-diz-pf/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T12:29:00-03:00"
-  },
-  {
-   "t": "Assista aos telejoranis da TV Bahia",
-   "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T12:29:00-03:00"
-  },
-  {
-   "t": "Assista aos telejornais da TV Liberal",
-   "u": "https://g1.globo.com/pa/para/ao-vivo/assista-aos-telejornais-da-tv-liberal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T12:28:00-03:00"
-  },
-  {
-   "t": "Lula participa de live neste sábado (12)",
-   "u": "https://g1.globo.com/politica/ao-vivo/lula-live-dezembro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T12:27:00-03:00"
-  },
-  {
-   "t": "Policial penal morre vítima de latrocínio após sofrer tiro na cabeça em SP",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/policial-penal-morre-vitima-de-latrocinio-apos-sofrer-tiro-na-cabeca-em-sp/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T12:27:00-03:00"
-  },
-  {
-   "t": "Assista ao EPTV1",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv1.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T12:27:00-03:00"
-  },
-  {
-   "t": "Bombeiros fazem buscas por socorrista que desapareceu no mar durante competição em Copacabana",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/bombeiros-fazem-buscas-por-homem-que-desapareceu-no-mar-em-copacabana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T12:27:00-03:00"
-  },
-  {
-   "t": "Motociclista morre após ser atingida por caminhonete em Altamira; motorista fugiu",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/12/motociclista-morre-apos-ser-atingida-por-caminhonete-em-altamira-motorista-fugiu.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T12:26:00-03:00"
   }
  ]
 }
