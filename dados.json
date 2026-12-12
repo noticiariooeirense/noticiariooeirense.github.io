@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T22:24:00-03:00",
+ "atualizado": "2026-12-11T22:34:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,18 @@
  ],
  "nacional": [
   {
+   "t": "Sarney é internado em São Luís para tratar infecção, diz filha",
+   "u": "https://www.cnnbrasil.com.br/politica/sarney-e-internado-em-sao-luis-para-tratar-infeccao-diz-filha/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T22:17:00-03:00"
+  },
+  {
+   "t": "Buscas por 15 tripulantes de barco desaparecido continuam no RS",
+   "u": "https://www.cnnbrasil.com.br/nacional/sul/rs/buscas-por-15-tripulantes-de-barco-desaparecido-continuam-no-rs/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-11T22:13:00-03:00"
+  },
+  {
    "t": "Quina 7184: aposta única de MT acerta quatro números e ganha R$ 6,2 mil",
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/11/quina-7184-aposta-unica-de-mt-acerta-quatro-numeros-e-ganha-r-62-mil.ghtml",
    "f": "g1",
@@ -943,18 +955,6 @@
    "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/11/nuvem-abre-buraco-no-ceu-e-chama-atencao-de-moradores-em-campinas.ghtml",
    "f": "g1",
    "dt": "2026-12-11T21:06:00-03:00"
-  },
-  {
-   "t": "Congresso aprova projeto que cria imposto para big techs e promulga PEC que trava gastos; Câmara libera financiamento de empresas a campanhas",
-   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/congresso-aprova-projeto-que-cria-imposto-para-big-techs-e-promulga-pec-que-trava-gastos-camara-libera-financiamento-de-empresas-a-campanhas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T21:03:00-03:00"
-  },
-  {
-   "t": "Brasileiro vence Prêmio Oceanos 2026 na categoria poesia",
-   "u": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/brasileiro-vence-premio-oceanos-2026-na-categoria-poesia",
-   "f": "Agência Brasil",
-   "dt": "2026-12-11T21:01:00-03:00"
   }
  ]
 }
