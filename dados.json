@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T21:32:00-03:00",
+ "atualizado": "2026-12-11T21:42:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "Estado americano declara situação de emergência após onda de ataques cibernéticos",
+   "u": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/11/estado-americano-declara-situacao-de-emergencia-apos-onda-de-ataques-ciberneticos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T21:33:00-03:00"
+  },
+  {
    "t": "Motociclista fica em estado grave após bater em carro e moto pegar fogo em avenida de Campo Grande",
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/11/motociclista-fica-em-estado-grave-apos-bater-em-carro-e-moto-pegar-fogo-em-avenida-de-campo-grande.ghtml",
    "f": "g1",
@@ -837,6 +843,12 @@
    "dt": "2026-12-11T21:11:00-03:00"
   },
   {
+   "t": "VÍDEOS: NSC Notícias de sexta-feira, 11 de dezembro de 2026",
+   "u": "https://g1.globo.com/sc/santa-catarina/edicao/2026/12/11/videos-nsc-noticias-de-sexta-feira-11-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-11T21:10:00-03:00"
+  },
+  {
    "t": "Apreensões de cocaína no exterior em cargas ligadas ao Porto de Santos caem 64% em 2026",
    "u": "https://g1.globo.com/sp/santos-regiao/porto-mar/noticia/2026/12/11/apreensoes-de-cocaina-no-exterior-em-cargas-ligadas-ao-porto-de-santos-caem-64percent-em-2026.ghtml",
    "f": "g1",
@@ -853,6 +865,12 @@
    "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/congresso-aprova-projeto-que-cria-imposto-para-big-techs-e-promulga-pec-que-trava-gastos-camara-libera-financiamento-de-empresas-a-campanhas.ghtml",
    "f": "g1",
    "dt": "2026-12-11T21:03:00-03:00"
+  },
+  {
+   "t": "Brasileiro vence Prêmio Oceanos 2026 na categoria poesia",
+   "u": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/brasileiro-vence-premio-oceanos-2026-na-categoria-poesia",
+   "f": "Agência Brasil",
+   "dt": "2026-12-11T21:01:00-03:00"
   },
   {
    "t": "Ludmilla é confirmada como cantora da música da Copa do Mundo Feminina",
@@ -937,24 +955,6 @@
    "u": "https://www.cnnbrasil.com.br/politica/ex-socio-de-vorcaro-augusto-lima-e-internado-em-brasilia-apos-mal-estar/",
    "f": "CNN Brasil",
    "dt": "2026-12-11T20:32:00-03:00"
-  },
-  {
-   "t": "Copa Feminina: Arthur Elias alerta para caminho até eventual final",
-   "u": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/copa-feminina-arthur-elias-alerta-para-caminho-ate-eventual-final",
-   "f": "Agência Brasil",
-   "dt": "2026-12-11T20:29:00-03:00"
-  },
-  {
-   "t": "Deslizamento de terra derruba casa na Grande SP; bombeiros fazem buscas por duas pessoas da mesma família",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/11/deslizamento-de-terra-derruba-casa-na-grande-sp-bombeiros-fazem-buscas-por-duas-pessoas-da-mesma-familia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T20:29:00-03:00"
-  },
-  {
-   "t": "Cleitinho anuncia Daiana Castilho para Cultura e Daniel Nepomuceno para Turismo de Minas",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/11/cleitinho-anuncia-daiana-castilho-para-cultura-e-daniel-nepomuceno-para-turismo-de-minas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-11T20:26:00-03:00"
   }
  ]
 }
