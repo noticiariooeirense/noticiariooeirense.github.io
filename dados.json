@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T09:34:00-03:00",
+ "atualizado": "2026-12-12T09:44:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,10 +777,100 @@
  ],
  "nacional": [
   {
+   "t": "Maranhão tem 7 cursos com nota máxima e 12 com conceito mínimo no Enade 2025; veja quais são",
+   "u": "https://g1.globo.com/ma/maranhao/educacao/noticia/2026/12/12/maranhao-tem-7-cursos-com-nota-maxima-e-12-com-conceito-minimo-no-enade-2025-veja-a-lista-completa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T09:41:00-03:00"
+  },
+  {
+   "t": "Polícia liberta motorista de aplicativo feito refém por suspeitos da 'Gangue do Mounjaro' após roubo a farmácia no Rio",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/policia-liberta-motorista-de-aplicativo-feito-refem-apos-roubo-a-farmacia-no-rio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T09:39:00-03:00"
+  },
+  {
+   "t": "Fazer musculação é seguro para crianças e adolescentes? O que dizem as evidências científicas",
+   "u": "https://g1.globo.com/saude/noticia/2026/12/12/fazer-musculacao-e-seguro-para-criancas-e-adolescentes-o-que-dizem-as-evidencias-cientificas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T09:39:00-03:00"
+  },
+  {
+   "t": "Tráfego na RJ-145 é liberado em meia pista após interdição em Valença",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/12/trafego-na-rj-145-e-liberado-em-meia-pista-apos-interdicao-em-valenca.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T09:39:00-03:00"
+  },
+  {
+   "t": "Homem é esfaqueado em ataque na Rua Augusta, no Centro de São Paulo",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/12/homem-e-esfaqueado-em-ataque-na-rua-augusta-no-centro-de-sao-paulo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T09:31:00-03:00"
+  },
+  {
+   "t": "Paraná tem todas as cidades sob alerta de perigo para tempestades, com risco de granizo e ventos de até 100 km/h; veja a previsão",
+   "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/12/parana-tem-todas-as-cidades-sob-alerta-de-perigo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T09:31:00-03:00"
+  },
+  {
+   "t": "Anthony Joshua vence Tyson Fury e é tricampeão mundial dos pesos-pesados",
+   "u": "https://www.cnnbrasil.com.br/esportes/lutas/anthony-joshua-vence-tyson-fury-e-e-tricampeao-mundial-dos-pesos-pesados/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T09:31:00-03:00"
+  },
+  {
+   "t": "Barco que naufragou com 25 pescadores no RS já havia afundado há 17 anos em SC; FOTOS",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/12/barco-naufragou-25-pescadores-rs-havia-afundado-17-anos-sc.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T09:30:00-03:00"
+  },
+  {
+   "t": "Veículo clonado e roubado é encontrado abandonado em Itatiaia",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/12/veiculo-clonado-e-roubado-e-encontrado-abandonado-em-itatiaia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T09:30:00-03:00"
+  },
+  {
+   "t": "Caso Jeff Machado: segundo réu é condenado a mais de 44 anos de prisão",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/caso-jeff-machado-segundo-reu-e-condenado-a-mais-de-44-anos-de-prisao/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T09:30:00-03:00"
+  },
+  {
+   "t": "Resultado da Lotofácil 3852: cinco apostas do Piauí são premiadas; veja números",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/12/resultado-lotofacil-3852.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T09:28:00-03:00"
+  },
+  {
+   "t": "Manu Bahtidão grava DVD em Manaus neste sábado (12)",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/12/manu-bahtidao-grava-dvd-em-manaus-neste-sabado.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T09:28:00-03:00"
+  },
+  {
+   "t": "China habilita quatro novas unidades brasileiras de frango e carne suína",
+   "u": "https://www.cnnbrasil.com.br/agro/china-habilita-quatro-novas-unidades-brasileiras-de-frango-e-carne-suina/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T09:26:00-03:00"
+  },
+  {
+   "t": "Rodovia cede parcialmente após chuva e coloca motoristas em risco em Tacuru, MS",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/12/rodovia-cede-parcialmente-apos-chuva-e-coloca-motoristas-em-risco-em-tacuru-ms.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T09:25:00-03:00"
+  },
+  {
    "t": "Homem é preso suspeito de estuprar e ferir mulher em motel de Piracicaba; vítima não resistiu",
    "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/12/homem-e-preso-suspeito-de-estuprar-e-ferir-mulher-em-motel-de-piracicaba-vitima-nao-resistiu.ghtml",
    "f": "g1",
    "dt": "2026-12-12T09:24:00-03:00"
+  },
+  {
+   "t": "Boston Celtics conquista titulo inédito da NBA Cup em cima do Spurs",
+   "u": "https://www.cnnbrasil.com.br/esportes/basquete/boston-celtics-conquista-titulo-inedito-da-nba-cup-em-cima-do-spurs/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T09:23:00-03:00"
   },
   {
    "t": "PF prende homem por invasão de terra pública e posse ilegal de arma em Alter do Chão, em Santarém",
@@ -811,6 +901,12 @@
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/salvador-recebe-i-congresso-brasileiro-de-seguranca-publica-e-defesa-social.ghtml",
    "f": "g1",
    "dt": "2026-12-12T09:16:00-03:00"
+  },
+  {
+   "t": "Brasileiro aposta no mercado bilionário de defesa europeu",
+   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/brasileiro-aposta-no-mercado-bilionario-de-defesa-europeu/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T09:15:00-03:00"
   },
   {
    "t": "Senado dos EUA aprova financiamento para evitar paralisação do governo",
@@ -859,102 +955,6 @@
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/dois-homens-morrem-apos-confronto-com-policiais-militares-no-bairro-da-federacao-em-salvador-1.ghtml",
    "f": "g1",
    "dt": "2026-12-12T08:53:00-03:00"
-  },
-  {
-   "t": "Explosão em fábrica da Sérvia deixa mortos e mais de mil feridos",
-   "u": "https://www.cnnbrasil.com.br/internacional/explosao-em-fabrica-da-servia-deixa-mortos-e-feridos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T08:51:00-03:00"
-  },
-  {
-   "t": "Histórico criminal: quem é o suspeito de matar o padre Paulo Régis no ES",
-   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/12/historico-criminal-quem-e-o-suspeito-de-matar-o-padre-paulo-regis-no-es.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T08:51:00-03:00"
-  },
-  {
-   "t": "Orquestra de migrantes que se apresentou no The Town faz show em até 15 idiomas no interior de SP",
-   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/12/orquestra-de-migrantes-que-se-apresentou-no-the-town-faz-show-em-ate-15-idiomas-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T08:48:00-03:00"
-  },
-  {
-   "t": "Pesquisadora defende trabalho permanente contra incêndios na Amazônia",
-   "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/pesquisadora-defende-trabalho-permanente-contra-incendios-na-amazonia",
-   "f": "Agência Brasil",
-   "dt": "2026-12-12T08:45:00-03:00"
-  },
-  {
-   "t": "Operação resgata 29 trabalhadores em condições análogas à escravidão em quatro cidades do RN",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/12/operacao-trabalhadores-condicoes-analogas-escravidao-rn.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T08:45:00-03:00"
-  },
-  {
-   "t": "PMs apreendem 2 fuzis após troca de tiros com criminosos no Complexo da Pedreira, no Rio",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/pms-apreendem-fuzis-apos-troca-de-tiros-com-criminosos-no-complexo-da-pedreira.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T08:43:00-03:00"
-  },
-  {
-   "t": "Acidente entre carro e caminhonete deixa quatro mortos e adolescente de 15 anos ferido na PR-323, no Paraná",
-   "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/12/acidente-entre-carro-e-caminhonete.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T08:42:00-03:00"
-  },
-  {
-   "t": "Mães cada vez mais tarde: nascimentos após os 40 anos crescem 53% em Campinas",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/12/maes-cada-vez-mais-tarde-nascimentos-apos-os-40-anos-crescem-53percent-em-campinas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T08:41:00-03:00"
-  },
-  {
-   "t": "Suspeitos de sequestrar pastor em Teresina têm liberdade provisória concedida; vítima foi encontrada sob ameaça dentro de carro, diz CGM",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/12/pastor-teresina.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T08:37:00-03:00"
-  },
-  {
-   "t": "Líder separatista catalão volta à Espanha nove anos após deixar o país",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/12/lider-separatista-catalao-volta-a-espanha-nove-anos-apos-deixar-o-pais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T08:32:00-03:00"
-  },
-  {
-   "t": "Fêmea de gato-do-mato-grande é flagrada brincando com filhote melânico no Pampa gaúcho",
-   "u": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2026/12/12/femea-de-gato-do-mato-grande-e-flagrada-brincando-com-filhote-melanico-no-pampa-gaucho.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T08:32:00-03:00"
-  },
-  {
-   "t": "Idosa morre após cair em piscina e se afogar, na Grande João Pessoa",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/12/idosa-morre-apos-cair-em-piscina-e-se-afogar-na-grande-joao-pessoa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T08:31:00-03:00"
-  },
-  {
-   "t": "Suspeito de incendiar central de medicamentos no Paraná e causar prejuízo de R$ 30 milhões é preso e nega autoria",
-   "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/12/suspeito-preso-incendio-centrofarma-londrina.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T08:31:00-03:00"
-  },
-  {
-   "t": "Esposa de policial que se feriu em acidente de moto com animal na pista morre no Ceará",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/12/esposa-de-policial-que-se-feriu-em-acidente-de-moto-com-animal-na-pista-morre-no-ceara.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T08:29:00-03:00"
-  },
-  {
-   "t": "Feira de adoção de animais e distribuição de mudas são realizadas em Várzea Grande (MT) neste sábado (12)",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/12/feira-de-adocao-de-animais-e-distribuicao-de-mudas-sao-realizadas-em-varzea-grande-mt-neste-sabado-12.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T08:26:00-03:00"
-  },
-  {
-   "t": "Em encontro com Valdemar, Flávio e Eduardo defendem PL mais ideológico",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/12/valdemar-encontra-eduardo-e-flavio-nos-eua-em-meio-a-racha-no-pl.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T08:23:00-03:00"
   }
  ]
 }
