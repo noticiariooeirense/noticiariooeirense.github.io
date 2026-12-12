@@ -1,6 +1,21 @@
 {
- "atualizado": "2026-12-12T16:37:00-03:00",
+ "atualizado": "2026-12-12T16:47:00-03:00",
  "noticias": [
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-12",
+   "h": "16h41",
+   "t": "TJAL promove 3ª edição do Torneio de Xadrez da Justiça Alagoana",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "Correio dos Municípios",
+   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNmVXUktkZ19QZnRMY2dIeVBoc1YwcHR4emRoc21aVkdFb1UtMHhLa0gwRGxzMUF0dkl5d2NlXzM3TjF2TXlURkNNellVdDl5SF9SdEtlR043bkplQmFLbkJQRUh4SXAxYkc3WDJtaUdSVWNISThRWEx0blhUT0NEVFNZaE1kbmdWai1wTG1zSWxLZXpmOVM5TXBmNlRXWnU4b0E4emVfNVlBQ3RUa2k5bjREcnR3ZjlLVHg1QWNmLTB6OVlL?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 111,
+   "p": "n/111-tjal-promove-3-edicao-do-torneio-de-xadrez-da-justica-alagoana.html",
+   "pi": "n/111.jpg"
+  },
   {
    "c": "Polícia",
    "lo": 1,
@@ -157,21 +172,6 @@
    "id": 97,
    "p": "n/97-xadrez-para-entender-a-luta-em-torno-da-politica-monetaria-por-luis-na.html",
    "pi": "n/97.jpg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-12",
-   "h": "05h00",
-   "t": "Xadrez conquista títulos e pódios em competição internacional no Paraná",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "Marília Notícia",
-   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQR0RESUdRSnFCWnFyclM3NVdzdVQ4WFZ4cnJKS0lwV01DcktLRHZ4bTJkcTZNTk5ZV0IxY0l0YkhJU2UxUnM1QkI4aS1lR2ROQnpTVkJucmxJeDdEamdleDJSeXFINE9CV0FkS3puNERQUFA3SW1qUFRTZWh1ekRQZ3NucEd2R2FmVGNFazR3TmVIRGxVdFFxMXdHcHVGZk1BbFc0SFRJVjdsVnJ6eWdOcU1xOENzOVg1?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 95,
-   "p": "n/95-xadrez-conquista-titulos-e-podios-em-competicao-internacional-no-paran.html",
-   "pi": "n/95.jpg"
   },
   {
    "c": "Cidade",
@@ -715,8 +715,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612121354",
- "voz_t": "9ad0c7ae6f",
+ "voz": "202612121647",
+ "voz_t": "b0d7b52db9",
  "urgente": [
   {
    "t": "Explosão na Sérvia: Especialista alerta sobre efeitos à saúde a longo prazo",
@@ -776,6 +776,30 @@
   }
  ],
  "nacional": [
+  {
+   "t": "Penicos, bolas de gude e Kichute: mercearia viraliza com relíquias de décadas passadas no interior de SP",
+   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/12/penicos-bolas-de-gude-e-kichute-mercearia-viraliza-com-reliquias-de-decadas-passadas-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T16:43:00-03:00"
+  },
+  {
+   "t": "Abastecimento de água é normalizado após problemas na captação da ETA I em Rio Branco",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/12/abastecimento-de-agua-e-normalizado-apos-problemas-na-captacao-da-eta-i-em-rio-branco.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T16:36:00-03:00"
+  },
+  {
+   "t": "Vídeos do g1 e TV Bahia - sábado, 12 de dezembro de 2026",
+   "u": "https://g1.globo.com/ba/bahia/edicao/2026/12/12/videos-do-g1-e-tv-bahia-sabado-12-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T16:31:00-03:00"
+  },
+  {
+   "t": "Assinatura depois do conserto não autoriza cobrança extra em serviços mecânicos; veja como se proteger após casos em Ribeirão Preto, SP",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/12/assinatura-depois-do-conserto-nao-autoriza-cobranca-extra-em-servicos-mecanicos-veja-como-se-proteger-apos-casos-em-ribeirao-preto-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T16:29:00-03:00"
+  },
   {
    "t": "Obras provocam bloqueios na BR-070 neste fim de semana em MT; confira rotas",
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/12/obras-provocam-bloqueios-na-br-070-neste-fim-de-semana-em-mt-confira-rotas.ghtml",
@@ -903,6 +927,12 @@
    "dt": "2026-12-12T16:00:00-03:00"
   },
   {
+   "t": "EUA abrem caminho para excluir migrantes ilegais do censo",
+   "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/eua-abrem-caminho-para-excluir-migrantes-ilegais-do-censo",
+   "f": "Agência Brasil",
+   "dt": "2026-12-12T15:58:00-03:00"
+  },
+  {
    "t": "Governo envia ao STF pedido para rejeitar ação que adia o fim da 6×1",
    "u": "https://www.cnnbrasil.com.br/politica/governo-envia-ao-stf-pedido-para-rejeitar-acao-que-adia-o-fim-da-6x1/",
    "f": "CNN Brasil",
@@ -925,36 +955,6 @@
    "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/jogador-de-basquete-palestino-esta-entre-mortos-em-ataques-israelenses",
    "f": "Agência Brasil",
    "dt": "2026-12-12T15:42:00-03:00"
-  },
-  {
-   "t": "Consultoria gratuita em Manaus ajuda aposentados a aumentar valor do INSS e recuperar dinheiro",
-   "u": "https://g1.globo.com/am/amazonas/utilidade-publica/noticia/2026/12/12/consultoria-gratuita-em-manaus-ajuda-aposentados-a-aumentar-valor-do-inss-e-recuperar-dinheiro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T15:42:00-03:00"
-  },
-  {
-   "t": "Foragido com 40 passagens pela polícia é preso em Barra Mansa",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/12/homem-com-40-registros-policiais-e-preso-por-violencia-domestica-em-barra-mansa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T15:41:00-03:00"
-  },
-  {
-   "t": "Salão Auto Norte e Navega Tapajós reúne veículos e barcos em Santarém",
-   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/12/salao-auto-norte-e-navega-tapajos-reune-veiculos-e-barcos-em-santarem.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T15:37:00-03:00"
-  },
-  {
-   "t": "Polícia usa canhões de água para dispersar protestos perto do Coliseu",
-   "u": "https://www.cnnbrasil.com.br/internacional/policia-usa-canhoes-de-agua-para-dispersar-protestos-perto-do-coliseu/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T15:37:00-03:00"
-  },
-  {
-   "t": "Recém-nascido sobrevive a ataque israelense que matou seus pais em Gaza",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/12/recem-nascido-sobrevive-a-ataque-israelense-que-matou-seus-pais-em-gaza.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T15:33:00-03:00"
   }
  ]
 }
