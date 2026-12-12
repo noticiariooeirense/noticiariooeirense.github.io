@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T15:36:00-03:00",
+ "atualizado": "2026-12-12T15:46:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -719,6 +719,13 @@
  "voz_t": "9ad0c7ae6f",
  "urgente": [
   {
+   "t": "Sérvia decreta luto nacional de três dias após explosão em fábrica",
+   "s": "A Sérvia decretou luto nacional de três dias após violenta explosão, ocorrida na madrugada de hoje (11), numa fábrica de explosivos perto de Belgrado, que...",
+   "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/servia-decreta-luto-nacional-de-tres-dias-apos-explosao-em-fabrica",
+   "f": "Agência Brasil",
+   "dt": "2026-12-12T14:48:00-03:00"
+  },
+  {
    "t": "Primeiro-ministro da Bélgica renuncia e aprofunda crise política no país",
    "s": "Primeiro-ministro da Bélgica, Bart De Wever, renuncia ao cargo.",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/12/primeiro-ministro-da-belgica-renuncia-e-aprofunda-crise-politica-no-pais.ghtml",
@@ -766,16 +773,27 @@
    "u": "https://g1.globo.com/mundo/noticia/2026/12/12/explosoes-em-fabrica-em-belgrado-na-servia.ghtml",
    "f": "g1",
    "dt": "2026-12-12T02:23:00-03:00"
-  },
-  {
-   "t": "Vídeo mostra queda de raios durante tempestade que deixou um morto e três feridos em praia de SP",
-   "s": "Tempestade com queda de raios deixou um morto e três feridos em praia de SP Uma câmera de monitoramento registrou a queda de dois raios durante a tempestade...",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/12/video-mostra-queda-de-raios-durante-tempestade-que-deixou-um-morto-e-tres-feridos-em-praia-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T00:00:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Salão Auto Norte e Navega Tapajós reúne veículos e barcos em Santarém",
+   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/12/salao-auto-norte-e-navega-tapajos-reune-veiculos-e-barcos-em-santarem.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T15:37:00-03:00"
+  },
+  {
+   "t": "Polícia usa canhões de água para dispersar protestos perto do Coliseu",
+   "u": "https://www.cnnbrasil.com.br/internacional/policia-usa-canhoes-de-agua-para-dispersar-protestos-perto-do-coliseu/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T15:37:00-03:00"
+  },
+  {
+   "t": "Recém-nascido sobrevive a ataque israelense que matou seus pais em Gaza",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/12/recem-nascido-sobrevive-a-ataque-israelense-que-matou-seus-pais-em-gaza.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T15:33:00-03:00"
+  },
   {
    "t": "Justiça determina retorno de prefeito de MT afastado em operação que apura prejuízo de R$ 9 milhões",
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/12/justica-determina-retorno-de-prefeito-de-mt-afastado-em-operacao-que-apura-prejuizo-de-r-9-milhoes.ghtml",
@@ -823,6 +841,12 @@
    "u": "https://g1.globo.com/go/goias/noticia/2026/12/12/tj-reabre-processo-que-investiga-coronel-raiado-por-morte-de-tres-pessoas-em-chacara.ghtml",
    "f": "g1",
    "dt": "2026-12-12T15:22:00-03:00"
+  },
+  {
+   "t": "Cristiano Ronaldo marca em vitória do Al-Nassr e chega a gol 989",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-saudita/cristiano-ronaldo-marca-em-vitoria-do-al-nassr-e-chega-a-gol-989/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T15:20:00-03:00"
   },
   {
    "t": "VÍDEO: Morador flagra furto de cabos subterrâneos que deixa condomínio sem energia em Uberlândia",
@@ -921,40 +945,16 @@
    "dt": "2026-12-12T14:49:00-03:00"
   },
   {
+   "t": "Sérvia decreta luto nacional de três dias após explosão em fábrica",
+   "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/servia-decreta-luto-nacional-de-tres-dias-apos-explosao-em-fabrica",
+   "f": "Agência Brasil",
+   "dt": "2026-12-12T14:48:00-03:00"
+  },
+  {
    "t": "“Vingadores: Doutor Destino”: diretor indica 2 obras para assistir antes",
    "u": "https://www.cnnbrasil.com.br/pop/cinema/vingadores-doutor-destino-diretor-indica-2-obras-para-assistir-antes/",
    "f": "CNN Brasil",
    "dt": "2026-12-12T14:46:00-03:00"
-  },
-  {
-   "t": "Passeio beneficente reúne quase 1.000 Papais Noéis no centro de Londres",
-   "u": "https://www.cnnbrasil.com.br/internacional/passeio-beneficente-reune-quase-1-000-papais-noeis-no-centro-de-londres/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T14:42:00-03:00"
-  },
-  {
-   "t": "Prefeitura amplia operação do Sistema RIO com nova linha de ônibus entre Santa Cruz e o Terminal Pingo D'Água",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/prefeitura-amplia-operacao-do-sistema-rio-com-nova-linha-de-onibus-entre-santa-cruz-e-o-terminal-pingo-dagua.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T14:42:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: Jornal do Amazonas 1ª edição - 12 de dezembro de 2026",
-   "u": "https://g1.globo.com/am/amazonas/playlist/videos-jornal-do-amazonas-1-edicao-12-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T14:41:00-03:00"
-  },
-  {
-   "t": "Sete estudantes de Nova Friburgo são finalistas de feira estadual de ciências",
-   "u": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/12/sete-estudantes-de-nova-friburgo-sao-finalistas-de-feira-estadual-de-ciencias.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T14:41:00-03:00"
-  },
-  {
-   "t": "Morre criança que foi atropelada na faixa de pedestres junto com a mãe grávida em Curitiba",
-   "u": "https://g1.globo.com/pr/parana/noticia/2026/12/12/morre-crianca-atropelada-faixa-de-pedestres-mae-gravida-curitiba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T14:41:00-03:00"
   }
  ]
 }
