@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T08:33:00-03:00",
+ "atualizado": "2026-12-12T08:43:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,6 +777,30 @@
  ],
  "nacional": [
   {
+   "t": "Líder separatista catalão volta à Espanha nove anos após deixar o país",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/12/lider-separatista-catalao-volta-a-espanha-nove-anos-apos-deixar-o-pais.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T08:32:00-03:00"
+  },
+  {
+   "t": "Fêmea de gato-do-mato-grande é flagrada brincando com filhote melânico no Pampa gaúcho",
+   "u": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2026/12/12/femea-de-gato-do-mato-grande-e-flagrada-brincando-com-filhote-melanico-no-pampa-gaucho.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T08:32:00-03:00"
+  },
+  {
+   "t": "Suspeito de incendiar central de medicamentos no Paraná e causar prejuízo de R$ 30 milhões é preso e nega autoria",
+   "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/12/suspeito-preso-incendio-centrofarma-londrina.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T08:31:00-03:00"
+  },
+  {
+   "t": "Esposa de policial que se feriu em acidente de moto com animal na pista morre no Ceará",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/12/esposa-de-policial-que-se-feriu-em-acidente-de-moto-com-animal-na-pista-morre-no-ceara.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T08:29:00-03:00"
+  },
+  {
    "t": "Feira de adoção de animais e distribuição de mudas são realizadas em Várzea Grande (MT) neste sábado (12)",
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/12/feira-de-adocao-de-animais-e-distribuicao-de-mudas-sao-realizadas-em-varzea-grande-mt-neste-sabado-12.ghtml",
    "f": "g1",
@@ -909,6 +933,12 @@
    "dt": "2026-12-12T07:37:00-03:00"
   },
   {
+   "t": "Ferroviária e Fluminense decidem título da Copinha F Petrobras",
+   "u": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/ferroviaria-e-fluminense-decidem-titulo-da-copinha-f-petrobras",
+   "f": "Agência Brasil",
+   "dt": "2026-12-12T07:31:00-03:00"
+  },
+  {
    "t": "'Gangue do quebra-vidro': cidade de SP lidera troca de vidros laterais por violência urbana",
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/12/gangue-do-quebra-vidro-cidade-de-sp-lidera-troca-de-vidros-laterais-por-violencia-urbana.ghtml",
    "f": "g1",
@@ -925,36 +955,6 @@
    "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/12/doacao-de-orgaos-transforma-dor-em-esperanca-e-ajuda-pacientes-que-aguardam-transplante-na-paraiba.ghtml",
    "f": "g1",
    "dt": "2026-12-12T07:15:00-03:00"
-  },
-  {
-   "t": "Dois homens morrem após confronto com policiais militares no bairro da Federação, em Salvador",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/dois-homens-morrem-apos-confronto-com-policiais-militares-no-bairro-da-federacao-em-salvador.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T07:13:00-03:00"
-  },
-  {
-   "t": "Policiais rodoviários salvam bebê de 11 meses após engasgo na Grande Fortaleza; vídeo",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/12/policiais-rodoviarios-salvam-bebe-de-11-meses-apos-engasgo-na-grande-fortaleza-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T07:09:00-03:00"
-  },
-  {
-   "t": "Unifap abre processo seletivo para professor substituto com 7 vagas em Macapá; EDITAL",
-   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/12/unifap-abre-processo-seletivo-para-professor-substituto-com-7-vagas-em-macapa-edital.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T07:00:00-03:00"
-  },
-  {
-   "t": "Câmara do Rio aprova projeto que prevê circuito para preservar a memória do povo tupinambá",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/camara-do-rio-aprova-projeto-que-preve-circuito-para-preservar-a-memoria-do-povo-tupinamba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T07:00:00-03:00"
-  },
-  {
-   "t": "Análise: “Fogo amigo” que derrubou caça no Irã é sinal de alerta para EUA",
-   "u": "https://www.cnnbrasil.com.br/internacional/perda-de-caca-f-16-evidencia-riscos-crescentes-afirmam-autoridades-dos-eua/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T07:00:00-03:00"
   }
  ]
 }
