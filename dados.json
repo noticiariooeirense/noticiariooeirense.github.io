@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T07:26:00-03:00",
+ "atualizado": "2026-12-13T07:36:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,36 @@
  ],
  "nacional": [
   {
+   "t": "Aprenda a preparar uma pinha de morango para o Natal",
+   "u": "https://g1.globo.com/pr/parana/caminhos-do-campo/receitas-paranaenses/noticia/2026/12/13/receita-natal-pinha-de-morango.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T07:33:00-03:00"
+  },
+  {
+   "t": "Influenciadores transformam a rotina no campo em conteúdo para as redes",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/13/influenciadores-transformam-a-rotina-no-campo-em-conteudo-para-as-redes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T07:30:00-03:00"
+  },
+  {
+   "t": "São Roque lidera a produção de louro em SP e fazendas registram aumento da procura",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/13/sao-roque-lidera-a-producao-de-louro-em-sp-e-fazendas-registram-aumento-da-procura.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T07:30:00-03:00"
+  },
+  {
+   "t": "Receita Nosso Campo: aprenda a preparar um bolo de nozes",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/13/receita-nosso-campo-aprenda-a-preparar-um-bolo-de-nozes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T07:30:00-03:00"
+  },
+  {
+   "t": "Trump diz que Putin participará do G20 por vídeo; Zelensky lamenta exclusão da Ucrânia",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/13/trump-diz-que-putin-participara-do-g20-por-video-zelensky-lamenta-exclusao-da-ucrania.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T07:28:00-03:00"
+  },
+  {
    "t": "Maraisa chora ao falar sobre Marília Mendonça durante show em Goiânia: ‘Nunca vai saber quando vai dar o último abraço’",
    "u": "https://g1.globo.com/go/goias/noticia/2026/12/13/maraisa-chora-ao-falar-sobre-marilia-mendonca-durante-show-em-goiania.ghtml",
    "f": "g1",
@@ -787,6 +817,12 @@
    "u": "https://g1.globo.com/to/tocantins/playlist/videos-jornal-do-campo-deste-domingo-13-de-dezembro.ghtml",
    "f": "g1",
    "dt": "2026-12-13T07:16:00-03:00"
+  },
+  {
+   "t": "PMEs crescem no e-commerce, mas apenas 9% priorizam a logística",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/pmes-crescem-no-e-commerce-mas-apenas-9-priorizam-a-logistica/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T07:00:00-03:00"
   },
   {
    "t": "Com longa queda-d’água, cachoeira no TO é refúgio para aventureiros e turistas; VÍDEO",
@@ -919,42 +955,6 @@
    "u": "https://www.cnnbrasil.com.br/politica/mulheres-negras-sao-alvo-de-quase-60-das-agressoes-fisicas-na-politica/",
    "f": "CNN Brasil",
    "dt": "2026-12-13T06:00:00-03:00"
-  },
-  {
-   "t": "Cegueira evitável: catarata, glaucoma e retinopatia diabética no SUS",
-   "u": "https://www.cnnbrasil.com.br/saude/cegueira-evitavel-catarata-glaucoma-e-retinopatia-diabetica-no-sus/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T06:00:00-03:00"
-  },
-  {
-   "t": "Baristas e guardas de trânsito: na China, robôs são os novos trabalhadores",
-   "u": "https://www.cnnbrasil.com.br/internacional/china-uso-robos-servicos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T06:00:00-03:00"
-  },
-  {
-   "t": "Cerca de 40% dos ataques políticos a mulheres ocorrem no ambiente digital",
-   "u": "https://www.cnnbrasil.com.br/politica/cerca-de-40-dos-ataques-politicos-a-mulheres-ocorrem-no-ambiente-digital/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T06:00:00-03:00"
-  },
-  {
-   "t": "Dor crônica na coluna gera outros problemas? Kalil e especialistas explicam",
-   "u": "https://www.cnnbrasil.com.br/saude/dor-cronica-na-coluna-gera-outros-problemas-kalil-e-especialistas-explicam/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T06:00:00-03:00"
-  },
-  {
-   "t": "Após mais de 70 dias de chuva, Grande SP registra nove deslizamentos e desabamentos em uma semana",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/13/apos-mais-de-70-dias-de-chuva-grande-sp-registra-nove-deslizamentos-e-desabamentos-em-uma-semana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T05:00:00-03:00"
-  },
-  {
-   "t": "O que acontece no nosso cérebro quando temos uma ideia genial?",
-   "u": "https://g1.globo.com/ciencia/noticia/2026/12/13/o-que-acontece-no-nosso-cerebro-quando-temos-uma-ideia-genial.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T05:00:00-03:00"
   }
  ]
 }
