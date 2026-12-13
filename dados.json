@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T10:29:00-03:00",
+ "atualizado": "2026-12-13T10:39:00-03:00",
  "noticias": [
   {
    "c": "Região",
@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "Helicóptero cai em parque nas Filipinas, diz jornal",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/13/helicoptero-cai-em-parque-nas-filipinas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T10:33:00-03:00"
+  },
+  {
    "t": "Dono de padaria destruída por gameleira diz que alertou sobre como poda era feita para evitar 'tragédia': 'Prejuízo imensurável'",
    "u": "https://g1.globo.com/go/goias/noticia/2026/12/13/dono-de-padaria-destruida-por-gameleira-diz-que-alertou-sobre-como-poda-era-feita-para-evitar-tragedia-prejuizo-imensuravel.ghtml",
    "f": "g1",
@@ -885,6 +891,12 @@
    "dt": "2026-12-13T09:41:00-03:00"
   },
   {
+   "t": "Saiba como escolher brinquedos seguros para as crianças neste Natal",
+   "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-como-escolher-brinquedos-seguros-para-as-criancas-neste-natal",
+   "f": "Agência Brasil",
+   "dt": "2026-12-13T09:40:00-03:00"
+  },
+  {
    "t": "Policiais militares trocam tiros após discussão durante partida de futebol na Grande Natal",
    "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/13/policiais-militares-trocam-tiros-apos-discussao-durante-partida-de-futebol-na-grande-natal.ghtml",
    "f": "g1",
@@ -939,22 +951,10 @@
    "dt": "2026-12-13T09:32:00-03:00"
   },
   {
-   "t": "Hugo Calderano vence chinês e avança à final do WTT Finals",
-   "u": "https://www.cnnbrasil.com.br/esportes/outros-esportes/hugo-calderano-vence-chines-e-avanca-a-final-do-wtt-finals/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T09:28:00-03:00"
-  },
-  {
-   "t": "Corinthians provoca Palmeiras: “Mundial é para poucos”",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-provoca-palmeiras-mundial-e-para-poucos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T09:24:00-03:00"
-  },
-  {
-   "t": "Diego Lopes nocauteia Charles do Bronxs em menos de 1 minuto",
-   "u": "https://www.cnnbrasil.com.br/esportes/lutas/diego-lopes-nocauteia-charles-do-bronxs-em-menos-de-1-minuto/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T09:21:00-03:00"
+   "t": "Funttel destina R$ 1,43 bilhão à inovação em telecomunicações",
+   "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/funttel-destina-r-143-bilhao-inovacao-em-telecomunicacoes",
+   "f": "Agência Brasil",
+   "dt": "2026-12-13T09:30:00-03:00"
   }
  ]
 }
