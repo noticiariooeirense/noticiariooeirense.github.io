@@ -1,5 +1,5 @@
 /* Noticiário Oeirense: funciona como app e abre sem internet com as últimas notícias guardadas */
-const V="no-v50";
+const V="no-v51";
 const SHELL=["./","./index.html","./dados.json","./leve.html","./privacidade.html","./enviar.html","./quem-somos.html","./moderacao.json","./no-icone-180.png","./no-icone-192.png","./no-icone-512.png","./manifest.webmanifest"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()))});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});

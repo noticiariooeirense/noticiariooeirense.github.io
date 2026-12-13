@@ -268,7 +268,7 @@ const card=n=>`<article class="card">${pic(n)}<div class="ct">${tag(n)}<h3>${tit
 const mini=n=>`<article class="mini">${pic(n)}<div class="ct">${tag(n)}<h3>${tit(n)}</h3><span class="meta">${esc(quando(n))}</span></div></article>`;
 const ordem=(a,b)=>(String(b.d)+String(b.h||"")).localeCompare(String(a.d)+String(a.h||""));
 
-function render(D){var _l=document.getElementById("lento");if(_l)_l.hidden=true;
+function render(D){AOVIVO=D&&D.aovivo||null;live();var _l=document.getElementById("lento");if(_l)_l.hidden=true;
  const N=(Array.isArray(D.noticias)?D.noticias:[]).filter(n=>n&&n.t).sort(ordem);
  const O=N.filter(n=>String(n.lo)==="1"), R=N.filter(n=>String(n.lo)!=="1");
  const dia=N.filter(n=>n.d===(O[0]||N[0]||{}).d);
@@ -328,7 +328,9 @@ $("#abreBusca").onclick=()=>{const b=$("#busca");b.hidden=!b.hidden;$("#abreBusc
 $("#play").onclick=()=>{$("#tela").innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/live_stream?channel=UCEK-Bz_Pp0AS3RuRUeEStVw&autoplay=1&playsinline=1" title="TV Noticiário Oeirense ao vivo" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>'};
 /* contagem para a transmissão ao vivo (aniversário de Oeiras) */
 const LIVE={dia:"2026-12-26",hora:"",horas:6,titulo:"Transmissão ao vivo do aniversário de Oeiras"};
-function live(){const el=$("#l26");if(!el)return;const fz=agoraF(),hoje=`${fz.year}-${fz.month}-${fz.day}`;
+let AOVIVO=null;
+function aoVivoAgora(){const v=AOVIVO;if(!v||!v.agora)return false;const t=Date.parse(v.desde||"");return !t||Date.now()-t<12*36e5}
+function live(){const el=$("#l26");if(!el)return;if(aoVivoAgora()){$("#l26a").textContent="AO VIVO AGORA · "+LIVE.titulo;$("#l26b").textContent="Assistir";el.classList.add("on");el.hidden=false;return}const fz=agoraF(),hoje=`${fz.year}-${fz.month}-${fz.day}`;
  const ini=new Date(LIVE.dia+"T"+(LIVE.hora||"00:00")+":00-03:00").getTime(),agora=Date.now();
  let a="",b="",on=false;
  if(hoje>LIVE.dia||(LIVE.hora&&agora>ini+LIVE.horas*36e5)){el.hidden=true;return}
@@ -342,7 +344,7 @@ live();setInterval(live,30000);
 let ATUAL=null,NOVO=null;
 const chaves=D=>new Set((Array.isArray(D&&D.noticias)?D.noticias:[]).map(n=>String(n.id)));
 function confere(){if(document.visibilityState&&document.visibilityState!=="visible"||!ATUAL)return;
- fetch("dados.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(D=>{const v=chaves(ATUAL);const q=[...chaves(D)].filter(k=>!v.has(k)).length;
+ fetch("dados.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(D=>{AOVIVO=D.aovivo||null;live();const v=chaves(ATUAL);const q=[...chaves(D)].filter(k=>!v.has(k)).length;
   if(q>0){NOVO=D;const b=$("#novas");b.textContent=q===1?"🔔 1 notícia nova · toque para ver":`🔔 ${q} notícias novas · toque para ver`;b.hidden=false}}).catch(()=>{})}
 setInterval(confere,180000);
 $("#novas").onclick=()=>{if(NOVO){ATUAL=NOVO;render(NOVO);NOVO=null}$("#novas").hidden=true;scrollTo(0,0)};

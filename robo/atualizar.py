@@ -519,8 +519,15 @@ def main():
     novas += atualizar_urgente(d)
     novas += atualizar_xadrez(d)
     novas += aplicar_controle(d)
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import aovivo
+        live_mudou = aovivo.atualizar(d)
+    except Exception as e:
+        print("ao vivo falhou:", e, file=sys.stderr)
+        live_mudou = False
     ultima = data_de(d.get("atualizado", ""))
-    if not novas and ultima and AGORA - ultima < timedelta(minutes=30):
+    if not novas and not live_mudou and ultima and AGORA - ultima < timedelta(minutes=30):
         print("nada novo; sem publicar")  # economiza publicações do GitHub Pages
         return
     atualizar_tempo(d)

@@ -1,0 +1,19 @@
+name: Teste do robô ao vivo (temporário)
+on:
+  push:
+    paths: [".github/workflows/teste-aovivo.yml"]
+permissions:
+  contents: read
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Canal que transmite 24 horas (deve dar True)
+        run: python robo/aovivo.py UCSJ4gkVC6NrvII8umztf0Ow
+      - name: Canal do Noticiário (agora deve dar False)
+        run: python robo/aovivo.py
