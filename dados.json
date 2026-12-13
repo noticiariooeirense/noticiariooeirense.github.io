@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T01:41:00-03:00",
+ "atualizado": "2026-12-13T01:51:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "Lei impede princesa de assumir trono no Japão e provoca protestos",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/13/lei-impede-princesa-de-assumir-trono-no-japao-e-provoca-protestos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T01:40:00-03:00"
+  },
+  {
    "t": "Previsão do tempo hoje para Feira de Santana (BA): sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
    "u": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/13/previsao-do-tempo-hoje-para-feira-de-santana-ba-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
    "f": "g1",
@@ -949,12 +955,6 @@
    "u": "https://www.cnnbrasil.com.br/politica/gilmar-defende-manter-no-plenario-acao-sobre-afastamento-da-cupula-da-pf/",
    "f": "CNN Brasil",
    "dt": "2026-12-12T21:35:00-03:00"
-  },
-  {
-   "t": "Palácio do Alvorada inaugura árvore e programação especial de Natal",
-   "u": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/palacio-do-alvorada-inaugura-arvore-e-programacao-especial-de-natal",
-   "f": "Agência Brasil",
-   "dt": "2026-12-12T21:32:00-03:00"
   }
  ]
 }
