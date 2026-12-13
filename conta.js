@@ -16,9 +16,13 @@ const ERROS = {
   "auth/user-not-found": "E-mail ou senha incorretos.",
   "auth/too-many-requests": "Muitas tentativas. Espere alguns minutos e tente de novo.",
   "auth/network-request-failed": "Sem internet. Confira a conexão e tente de novo.",
-  "auth/requires-recent-login": "Por segurança, digite a sua senha de novo para continuar."
+  "auth/requires-recent-login": "Por segurança, digite a sua senha de novo para continuar.",
+  "auth/operation-not-allowed": "O cadastro ainda não foi liberado pela redação. Tente mais tarde.",
+  "auth/admin-restricted-operation": "O cadastro ainda não foi liberado pela redação. Tente mais tarde.",
+  "auth/configuration-not-found": "O cadastro ainda não foi liberado pela redação. Tente mais tarde.",
+  "auth/unauthorized-domain": "Este endereço do site ainda não foi liberado no login. Tente mais tarde."
 };
-export const erro = e => ERROS[e && e.code] || "Não deu certo agora. Tente de novo em instantes.";
+export const erro = e => ERROS[e && e.code] || ("Não deu certo agora. Tente de novo em instantes." + (e && e.code ? " (código: " + String(e.code).replace(/[^a-z0-9/_-]/gi, "") + ")" : ""));
 
 export function validarCadastro(nome, email, senha, senha2, aceite) {
   if (!/^[A-Za-zÀ-ÿ0-9_.]{3,20}$/.test(nome)) return "O nome de usuário precisa ter de 3 a 20 letras, números, ponto ou _ (sem espaço).";
