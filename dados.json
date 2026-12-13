@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T12:16:00-03:00",
+ "atualizado": "2026-12-13T12:21:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "Cade abre processo contra Meta por barrar IAs de concorrentes no WhatsApp",
+   "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/cade-abre-processo-contra-meta-por-barrar-ias-de-concorrentes-no-whatsapp/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T12:09:00-03:00"
+  },
+  {
    "t": "Motorista é preso suspeito de parar caminhão no meio de rodovia e ir dormir na cabine; vídeo",
    "u": "https://g1.globo.com/go/goias/noticia/2026/12/13/motorista-e-preso-suspeito-de-parar-caminhao-no-meio-de-rodovia-e-ir-dormir-na-cabine-video.ghtml",
    "f": "g1",
@@ -823,6 +829,12 @@
    "u": "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/13/ivete-chama-fa-no-palco-e-vozeirao-impressiona-em-feat-com-musica-gospel-em-campinas.ghtml",
    "f": "g1",
    "dt": "2026-12-13T11:51:00-03:00"
+  },
+  {
+   "t": "Classe executiva supera 1ª classe e vira problema bilionário para aéreas",
+   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/classe-executiva-supera-1a-classe-e-vira-problema-bilionario-para-aereas/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T11:49:00-03:00"
   },
   {
    "t": "Resultado Mega-Sena 3098: aposta do PI ganha R$ 26,9 mil na quina; outras 28 acertam a quadra",
@@ -943,18 +955,6 @@
    "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/13/moradores-de-guapiara-podem-sacar-ate-r-6220-do-fgts-por-calamidade-veja-como-solicitar.ghtml",
    "f": "g1",
    "dt": "2026-12-13T11:13:00-03:00"
-  },
-  {
-   "t": "Bebê de 11 meses é encontrado sozinho em imóvel durante prisão da mãe por suspeita de tráfico em Teresina",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/13/bebe-prisao-mae-teresina.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T11:12:00-03:00"
-  },
-  {
-   "t": "Lula viaja para o G20 e prevê reuniões com China, México e Canadá",
-   "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-viaja-para-o-g20-e-preve-reunioes-com-china-mexico-e-canada",
-   "f": "Agência Brasil",
-   "dt": "2026-12-13T11:07:00-03:00"
   }
  ]
 }
