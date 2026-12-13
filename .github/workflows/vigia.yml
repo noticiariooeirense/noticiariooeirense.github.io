@@ -1,0 +1,30 @@
+name: Robô vigia
+# Confere o site 4 vezes por dia. Se algo quebrar, abre um aviso (issue), e o GitHub manda e-mail.
+on:
+  schedule:
+    - cron: "23 1,7,13,19 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  vigiar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - id: v
+        run: python robo/vigia.py
+        continue-on-error: true
+      - name: Avisar o dono
+        if: steps.v.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          aberto=$(gh issue list --label vigia --state open --json number --jq '.[0].number')
+          corpo="$(cat vigia.txt)"
+          gh label create vigia --color d93f0b --description "Avisos do robô vigia" 2>/dev/null || true
+          if [ -n "$aberto" ]; then gh issue comment "$aberto" --body "$corpo"; else gh issue create --title "⚠️ Vigia: algo deu errado no site" --label vigia --body "$corpo"; fi

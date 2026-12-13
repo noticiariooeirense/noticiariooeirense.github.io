@@ -1,0 +1,24 @@
+name: Robô de segurança
+# Procura senhas e chaves vazadas no código a cada mudança e toda semana.
+on:
+  push:
+    branches: [main]
+    paths-ignore: ["dados.json", "n/**", "manchetes.mp3", "sitemap.xml", "leve.html", "post.html"]
+  schedule:
+    - cron: "41 10 * * 3"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  segredos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Procurar chaves vazadas
+        run: |
+          wget -q https://github.com/gitleaks/gitleaks/releases/download/v8.21.2/gitleaks_8.21.2_linux_x64.tar.gz -O g.tgz
+          tar xzf g.tgz gitleaks
+          ./gitleaks detect --no-banner --redact -v

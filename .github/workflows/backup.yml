@@ -1,0 +1,20 @@
+name: Robô de backup
+# Toda segunda-feira guarda uma cópia completa do site (fica 90 dias no GitHub).
+on:
+  schedule:
+    - cron: "37 9 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: zip -qr "backup-$(date +%Y-%m-%d).zip" . -x ".git/*"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: backup-noticiario
+          path: backup-*.zip
+          retention-days: 90
