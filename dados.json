@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T15:34:00-03:00",
+ "atualizado": "2026-12-13T15:35:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,36 @@
  ],
  "nacional": [
   {
+   "t": "Mergulhador encontra ruínas de antigo balneário a 12 metros de profundidade no Lago de Palmas; VÍDEO",
+   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/13/mergulhador-encontra-ruinas-de-antigo-balneario-a-12-metros-de-profundidade-no-lago-de-palmas-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T15:32:00-03:00"
+  },
+  {
+   "t": "Cadela ferida é resgatada após ficar presa em bueiro sem tampa em Boa Vista",
+   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/13/cadela-ferida-e-resgatada-apos-ficar-presa-em-bueiro-sem-tampa-em-boa-vista.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T15:30:00-03:00"
+  },
+  {
+   "t": "Homem é morto a tiros por dupla em motocicleta no meio da rua na Serra",
+   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/13/homem-e-morto-a-tiros-por-dupla-em-motocicleta-no-meio-da-rua-na-serra.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T15:29:00-03:00"
+  },
+  {
+   "t": "Conta de luz sobe mais de 8% em residências no Acre a partir deste domingo (13)",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/13/conta-de-luz-sobe-em-residencias-no-acre-a-partir-deste-domingo-13.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T15:29:00-03:00"
+  },
+  {
+   "t": "VÍDEO: avião com 500 kg de cocaína é apreendido em pista de pouso clandestina em MT",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/13/video-aviao-com-500-kg-de-cocaina-e-apreendido-em-pista-de-pouso-clandestina-em-mt.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T15:28:00-03:00"
+  },
+  {
    "t": "Corpo de homem que desapareceu após pular em rio é encontrado no litoral do PI",
    "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/13/corpo-homem-desapareceu-encontrado.ghtml",
    "f": "g1",
@@ -925,36 +955,6 @@
    "u": "https://g1.globo.com/mundo/noticia/2026/12/13/presidente-de-cuba-diz-que-enquanto-partido-estiver-unido-nenhuma-forca-no-mundo-sera-capaz-de-derrota-lo.ghtml",
    "f": "g1",
    "dt": "2026-12-13T14:25:00-03:00"
-  },
-  {
-   "t": "Adolescente é apreendido suspeito de matar idosa a facadas em Sorocaba e usar sangue para escrever em parede",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/13/adolescente-e-apreendido-suspeito-de-matar-idosa-a-facadas-em-sorocaba-e-usar-sangue-para-escrever-em-parede.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T14:20:00-03:00"
-  },
-  {
-   "t": "Aposta do Ceará acerta cinco números na Mega-Sena e leva mais de R$ 26 mil",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/13/aposta-do-ceara-acerta-cinco-numeros-na-mega-sena-e-leva-mais-de-r-26-mil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T14:19:00-03:00"
-  },
-  {
-   "t": "Pacientes são transferidos de avião após chuva destruir rodovias e isolar cidade de MS",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/13/pacientes-sao-transferidos-de-aviao-apos-chuva-destruir-rodovias-e-isolar-cidade-de-ms.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T14:16:00-03:00"
-  },
-  {
-   "t": "Homem é preso após roubar celular de comerciante, fazer criança refém na fuga e ainda ferir pedreiro com facada",
-   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/13/homem-e-preso-apos-roubar-celular-de-comerciante-fazer-crianca-refem-na-fuga-e-ainda-ferir-pedreiro-com-facada.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T14:16:00-03:00"
-  },
-  {
-   "t": "Homem fica ferido após ser esfaqueado durante discussão entre vizinhos em Botucatu",
-   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/13/homem-fica-ferido-apos-ser-esfaqueado-durante-discussao-entre-vizinhos-em-botucatu.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T14:13:00-03:00"
   }
  ]
 }
