@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T10:39:00-03:00",
+ "atualizado": "2026-12-13T10:49:00-03:00",
  "noticias": [
   {
    "c": "Região",
@@ -719,6 +719,13 @@
  "voz_t": "b714cb7f13",
  "urgente": [
   {
+   "t": "Colisão frontal entre dois carros deixa quatro feridos na Rio-Santos, em Caraguatatuba",
+   "s": "Colisão frontal na Rio-Santos deixou quatro feridos Divulgação/Corpo de Bombeiros Uma colisão frontal entre dois carros deixou quatro pessoas feridas na...",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/13/colisao-frontal-entre-dois-carros-deixa-quatro-feridos-na-rio-santos-em-caraguatatuba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T10:37:00-03:00"
+  },
+  {
    "t": "Acidente com ônibus deixa um morto e 47 feridos na descida da Serra das Araras",
    "s": "Interior de ônibus tombado na Via Dutra Reprodução Um ônibus tombou na madrugada deste domingo (13) na descida da Serra das Araras, na Rodovia Presidente...",
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/13/acidente-com-onibus-deixa-morto-e-feridos-na-descida-da-serra-das-araras.ghtml",
@@ -766,21 +773,44 @@
    "u": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/12/temporal-provoca-alagamentos-e-deslizamentos-em-barra-alegre-distrito-de-bom-jardim.ghtml",
    "f": "g1",
    "dt": "2026-12-12T20:17:00-03:00"
-  },
-  {
-   "t": "Roberto Melo é eleito presidente do Internacional para o próximo triênio",
-   "s": "Candidato da chapa 2 conquista a maioria dos votos dos associados colorados e se torna o sucessor de Alessandro Barcellos para o triênio de 2027 a 2029",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/internacional-futebol/roberto-melo-e-eleito-presidente-do-internacional-para-o-proximo-trienio/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T18:05:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Resultados das Loterias Caixa",
+   "u": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T10:41:00-03:00"
+  },
+  {
+   "t": "Colisão frontal entre dois carros deixa quatro feridos na Rio-Santos, em Caraguatatuba",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/13/colisao-frontal-entre-dois-carros-deixa-quatro-feridos-na-rio-santos-em-caraguatatuba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T10:37:00-03:00"
+  },
   {
    "t": "Helicóptero cai em parque nas Filipinas, diz jornal",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/13/helicoptero-cai-em-parque-nas-filipinas.ghtml",
    "f": "g1",
    "dt": "2026-12-13T10:33:00-03:00"
+  },
+  {
+   "t": "UFC 335: Alex Poatan nocauteia Pavlovich e Adesanya reage: “Assassino”",
+   "u": "https://www.cnnbrasil.com.br/esportes/lutas/ufc-335-alex-poatan-nocauteia-pavlovich-e-adesanya-reage-assassino/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T10:32:00-03:00"
+  },
+  {
+   "t": "Moradores formam fila para doar sangue na Sérvia após desastre em fábrica",
+   "u": "https://www.cnnbrasil.com.br/internacional/moradores-formam-fila-para-doar-sangue-na-servia-apos-desastre-em-fabrica/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T10:26:00-03:00"
+  },
+  {
+   "t": "Ataques hackers estão devastando o mundo… e a IA está apenas começando",
+   "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/ataques-hackers-estao-devastando-o-mundo-e-a-ia-esta-apenas-comecando/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T10:25:00-03:00"
   },
   {
    "t": "Dono de padaria destruída por gameleira diz que alertou sobre como poda era feita para evitar 'tragédia': 'Prejuízo imensurável'",
@@ -925,36 +955,6 @@
    "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/13/motociclista-morre-e-motorista-de-porsche-foge-apos-acidente-em-uberlandia.ghtml",
    "f": "g1",
    "dt": "2026-12-13T09:35:00-03:00"
-  },
-  {
-   "t": "Diego Lopes explica “fúria” e fone arremessado no UFC 335",
-   "u": "https://www.cnnbrasil.com.br/esportes/lutas/diego-lopes-explica-furia-e-fone-arremessado-no-ufc-335/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T09:34:00-03:00"
-  },
-  {
-   "t": "“Falta de respeito”: Moicano critica atitude de Diego Lopes no UFC 335",
-   "u": "https://www.cnnbrasil.com.br/esportes/lutas/falta-de-respeito-moicano-critica-atitude-de-diego-lopes-no-ufc-335/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T09:33:00-03:00"
-  },
-  {
-   "t": "Começa reforço de segurança nas praias do Rio: confira itens proibidos",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/comeca-reforco-de-seguranca-nas-praias-do-rio-confira-itens-proibidos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T09:32:00-03:00"
-  },
-  {
-   "t": "Justiça converte em preventiva prisão de homem que confessou morte do prefeito de Rio Bonito",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/13/justica-converte-em-preventiva-prisao-de-homem-que-confessou-morte-do-prefeito-de-rio-bonito.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T09:32:00-03:00"
-  },
-  {
-   "t": "Funttel destina R$ 1,43 bilhão à inovação em telecomunicações",
-   "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/funttel-destina-r-143-bilhao-inovacao-em-telecomunicacoes",
-   "f": "Agência Brasil",
-   "dt": "2026-12-13T09:30:00-03:00"
   }
  ]
 }
