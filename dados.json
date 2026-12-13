@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T13:22:00-03:00",
+ "atualizado": "2026-12-13T13:32:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -719,6 +719,13 @@
  "voz_t": "03f6cb52ae",
  "urgente": [
   {
+   "t": "Atrasos nos repasses ameaçam tratamento de câncer no AM; Justiça ordena pagamento urgente de R$ 3 milhões",
+   "s": "Fundação Centro de Controle de Oncologia do Estado do Amazonas (FCecon) Divulgação O tratamento de pacientes com câncer no Amazonas corre risco de interrupção...",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/13/atrasos-nos-repasses-ameacam-tratamento-de-cancer-no-am-justica-ordena-pagamento-urgente-de-r-3-milhoes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T13:29:00-03:00"
+  },
+  {
    "t": "Dupla invade farmácia no Acre, faz funcionários reféns e acaba presa pela PM",
    "s": "Assalto ocorreu neste domingo (13) no bairro Floresta, em Rio Branco Pedro Marcelo/Rede Amazônica Acre Dois homens foram presos pela Polícia Militar do Acre...",
    "u": "https://g1.globo.com/ac/acre/noticia/2026/12/13/dupla-e-presa-apos-assalto-em-farmacia-no-acre.ghtml",
@@ -766,16 +773,33 @@
    "u": "https://www.cnnbrasil.com.br/internacional/premie-da-belgica-renuncia-em-meio-a-falta-de-acordo-sobre-orcamento/",
    "f": "CNN Brasil",
    "dt": "2026-12-12T20:55:00-03:00"
-  },
-  {
-   "t": "Explosão na Sérvia: Autoridades alertam contra uso da água de torneiras",
-   "s": "Município de Obrenovac também informou que 12 caminhões-pipa com água potável foram disponibilizados para a região",
-   "u": "https://www.cnnbrasil.com.br/internacional/explosao-na-servia-autoridades-alertam-contra-uso-da-agua-de-torneiras/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T20:46:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Prefeito vai à polícia após ser chamado de 'velhinho' nas redes sociais: 'desrespeito'",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/13/prefeito-vai-a-policia-apos-ser-chamado-de-velhinho-nas-redes-sociais-desrespeito.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T13:30:00-03:00"
+  },
+  {
+   "t": "Atrasos nos repasses ameaçam tratamento de câncer no AM; Justiça ordena pagamento urgente de R$ 3 milhões",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/13/atrasos-nos-repasses-ameacam-tratamento-de-cancer-no-am-justica-ordena-pagamento-urgente-de-r-3-milhoes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T13:29:00-03:00"
+  },
+  {
+   "t": "vídeos: Estação Agrícola, 13 de dezembro de 2026",
+   "u": "https://g1.globo.com/se/sergipe/edicao/2026/12/13/videos-estacao-agricola-13-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T13:23:00-03:00"
+  },
+  {
+   "t": "Lotofácil 3853: oito apostas de MT acertam 14 números e ganham R$ 1,5 mil",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/13/lotofacil-3853-oito-apostas-de-mt-acertam-14-numeros-e-ganham-r-15-mil.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T13:21:00-03:00"
+  },
   {
    "t": "Cerca de 30 quilos de drogas são apreendidos na BR-101 em São Cristóvão",
    "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/13/cerca-de-30-quilos-de-drogas-sao-apreendidos-na-br-101-em-sao-cristovao.ghtml",
@@ -813,6 +837,12 @@
    "dt": "2026-12-13T13:12:00-03:00"
   },
   {
+   "t": "Bad Bunny diz a governo brasileiro que não participará da posse de Lula",
+   "u": "https://www.cnnbrasil.com.br/politica/bad-bunny-diz-a-governo-brasileiro-que-nao-participara-da-posse-de-lula/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T13:10:00-03:00"
+  },
+  {
    "t": "Naufrágio no RS: Alalunga V faz parte de frota de atuneiros de mesmo nome de Itajaí",
    "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/13/alalunga-v-faz-parte-de-frota.ghtml",
    "f": "g1",
@@ -837,6 +867,12 @@
    "dt": "2026-12-13T13:02:00-03:00"
   },
   {
+   "t": "Cantareira chega a 68,4% e marca maior nível de água desde 2024 após chuvas",
+   "u": "https://www.cnnbrasil.com.br/nacional/cantareira-chega-a-684-e-marca-maior-nivel-de-agua-desde-2024-apos-chuvas/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T12:59:00-03:00"
+  },
+  {
    "t": "ONG que ajuda animais de pessoas em vulnerabilidade atende pets em comunidade de Florianópolis",
    "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/13/ong-animais-pessoas-em-vulnerabilidade-atende-pets-em-comunidade-marielle-franco.ghtml",
    "f": "g1",
@@ -859,6 +895,12 @@
    "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/13/duas-irmas-morrem-em-incendio-em-casa-no-recife.ghtml",
    "f": "g1",
    "dt": "2026-12-13T12:56:00-03:00"
+  },
+  {
+   "t": "Barco que naufragou no litoral gaúcho já havia afundado há 17 anos em SC",
+   "u": "https://www.cnnbrasil.com.br/nacional/sul/barco-que-naufragou-no-litoral-gaucho-ja-havia-afundado-ha-17-anos-em-sc/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T12:52:00-03:00"
   },
   {
    "t": "De primeira viagem a terceira tentativa: jovens contam expectativas para a 2ª fase da Unesp",
@@ -913,48 +955,6 @@
    "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/rio-lenda-do-jornalismo-policial-luarlindo-ernesto-morre-aos-82-anos",
    "f": "Agência Brasil",
    "dt": "2026-12-13T12:37:00-03:00"
-  },
-  {
-   "t": "Pedestre morre após ser atropelado por três veículos na Raposo Tavares em Sorocaba",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/13/pedestre-morre-apos-ser-atropelado-por-tres-veiculos-na-raposo-tavares-em-sorocaba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T12:37:00-03:00"
-  },
-  {
-   "t": "Com Tony Tornado, Jota Quest segue o baile no Rio e faz a festa em show em que toca Tim Maia com total fidelidade ao balanço do repertório do 'Síndico'",
-   "u": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/13/com-tony-tornado-jota-quest-segue-o-baile-no-rio-e-faz-a-festa-em-show-em-que-toca-tim-maia-com-total-fidelidade-ao-balanco-do-repertorio-do-sindico.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T12:35:00-03:00"
-  },
-  {
-   "t": "Conheça a zona da fome do Sudão do Sul, que deixa milhões em risco",
-   "u": "https://www.cnnbrasil.com.br/internacional/conheca-a-zona-da-fome-do-sudao-do-sul-que-deixa-milhoes-em-risco/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T12:30:00-03:00"
-  },
-  {
-   "t": "Caramelo que 'escreveu' carta pedindo um novo lar é adotado no TO",
-   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/13/caramelo-que-escreveu-carta-pedindo-um-novo-lar-e-adotado-em-palmas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T12:25:00-03:00"
-  },
-  {
-   "t": "Homem é preso suspeito de roubar carro para pagar dívida com agiota após perder dinheiro no 'jogo do tigrinho'",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/13/homem-e-preso-suspeito-de-roubar-carro-para-pagar-divida-com-agiota-apos-perder-dinheiro-no-jogo-do-tigrinho.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T12:24:00-03:00"
-  },
-  {
-   "t": "Professora morre atropelada na calçada por táxi desgovernado em Itirapuã, SP",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/13/professora-morre-atropelada-na-calcada-por-taxi-desgovernado-em-itirapua-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T12:21:00-03:00"
-  },
-  {
-   "t": "Após chuvas, sete rodovias do Paraná têm trechos com interdições totais, devido a erosões, alagamentos e danos; veja lista",
-   "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/13/interdicoes-rodovias-parana-chuvas-lista-erosao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T12:20:00-03:00"
   }
  ]
 }
