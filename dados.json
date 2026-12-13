@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T09:38:00-03:00",
+ "atualizado": "2026-12-13T09:48:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -592,7 +592,7 @@
   "dias": [
    [
     "2026-12-13",
-    24,
+    26,
     37,
     "Garoa",
     55
@@ -606,14 +606,14 @@
    ],
    [
     "2026-12-15",
-    26,
+    27,
     38,
     "Garoa",
     14
    ],
    [
     "2026-12-16",
-    27,
+    28,
     40,
     "Sol com muitas nuvens",
     10
@@ -777,16 +777,76 @@
  ],
  "nacional": [
   {
+   "t": "Aprenda a fazer o 'Peixe Abençoado': filé de beijupirá com molho de capim-santo e arroz de sururu",
+   "u": "https://g1.globo.com/ce/ceara/receitas/noticia/2026/12/13/aprenda-a-fazer-o-peixe-abencoado-file-de-beijupira-com-molho-de-capim-santo-e-arroz-de-sururu.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T09:41:00-03:00"
+  },
+  {
+   "t": "Policiais militares trocam tiros após discussão durante partida de futebol na Grande Natal",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/13/policiais-militares-trocam-tiros-apos-discussao-durante-partida-de-futebol-na-grande-natal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T09:39:00-03:00"
+  },
+  {
+   "t": "Chuvas interditam seis trechos de rodovias em MS; veja os pontos bloqueados e as rotas alternativas",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/13/chuvas-interditam-seis-trechos-de-rodovias-em-ms-veja-os-pontos-bloqueados-e-as-rotas-alternativas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T09:38:00-03:00"
+  },
+  {
+   "t": "Falta de água pode afetar 28 bairros de Teresina a partir das 20h deste domingo (13)",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/13/falta-agua-bairros-teresina.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T09:37:00-03:00"
+  },
+  {
+   "t": "Lee Majors, indicado ao Globo de Ouro por 'O Homem de Seis Milhões de Dólares', morre aos 87 anos",
+   "u": "https://g1.globo.com/pop-arte/noticia/2026/12/13/lee-majors-morre-aos-87-anos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T09:35:00-03:00"
+  },
+  {
    "t": "Motociclista morre e motorista de Porsche foge após acidente em Uberlândia",
    "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/13/motociclista-morre-e-motorista-de-porsche-foge-apos-acidente-em-uberlandia.ghtml",
    "f": "g1",
    "dt": "2026-12-13T09:35:00-03:00"
   },
   {
+   "t": "Diego Lopes explica “fúria” e fone arremessado no UFC 335",
+   "u": "https://www.cnnbrasil.com.br/esportes/lutas/diego-lopes-explica-furia-e-fone-arremessado-no-ufc-335/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T09:34:00-03:00"
+  },
+  {
+   "t": "“Falta de respeito”: Moicano critica atitude de Diego Lopes no UFC 335",
+   "u": "https://www.cnnbrasil.com.br/esportes/lutas/falta-de-respeito-moicano-critica-atitude-de-diego-lopes-no-ufc-335/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T09:33:00-03:00"
+  },
+  {
+   "t": "Começa reforço de segurança nas praias do Rio: confira itens proibidos",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/comeca-reforco-de-seguranca-nas-praias-do-rio-confira-itens-proibidos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T09:32:00-03:00"
+  },
+  {
    "t": "Justiça converte em preventiva prisão de homem que confessou morte do prefeito de Rio Bonito",
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/13/justica-converte-em-preventiva-prisao-de-homem-que-confessou-morte-do-prefeito-de-rio-bonito.ghtml",
    "f": "g1",
    "dt": "2026-12-13T09:32:00-03:00"
+  },
+  {
+   "t": "Hugo Calderano vence chinês e avança à final do WTT Finals",
+   "u": "https://www.cnnbrasil.com.br/esportes/outros-esportes/hugo-calderano-vence-chines-e-avanca-a-final-do-wtt-finals/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T09:28:00-03:00"
+  },
+  {
+   "t": "Corinthians provoca Palmeiras: “Mundial é para poucos”",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-provoca-palmeiras-mundial-e-para-poucos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T09:24:00-03:00"
   },
   {
    "t": "Diego Lopes nocauteia Charles do Bronxs em menos de 1 minuto",
@@ -895,66 +955,6 @@
    "u": "https://www.cnnbrasil.com.br/esportes/lutas/poatan-nocauteia-russo-e-conquista-primeira-vitoria-no-peso-pesado-do-ufc/",
    "f": "CNN Brasil",
    "dt": "2026-12-13T08:29:00-03:00"
-  },
-  {
-   "t": "Tokenização pode ser impulso para renda fixa, diz economista",
-   "u": "https://www.cnnbrasil.com.br/economia/money/mercado/tokenizacao-pode-ser-impulso-para-renda-fixa-diz-economista/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T08:25:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: Jornal do Campo deste domingo, 13 de dezembro de 2026",
-   "u": "https://g1.globo.com/go/goias/edicao/2026/12/13/videos-jornal-do-campo-deste-domingo-13-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T08:20:00-03:00"
-  },
-  {
-   "t": "Artesãs da Paraíba produzem faixa presidencial em renda renascença para presentear Lula",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/13/artesas-da-paraiba-produzem-faixa-presidencial-em-renda-renascenca-para-presentear-lula.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T08:16:00-03:00"
-  },
-  {
-   "t": "Justiça condena UFMA e Ebserh a reforçar equipes e fazer adequações em hospital universitário no MA",
-   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/13/justica-condena-ufma-e-ebserh-a-reforcar-equipes-e-fazer-adequacoes-em-hospital-universitario-no-ma.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T08:15:00-03:00"
-  },
-  {
-   "t": "Sobe para 13 o número de mortos em explosões na Sérvia; governo investiga causas",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/13/explosao-fabrica-servia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T08:11:00-03:00"
-  },
-  {
-   "t": "Emenda aprovada em Piraju reconhece rio Paranapanema como 'sujeito de direitos' e reforça proteção; entenda",
-   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/13/emenda-aprovada-em-piraju-reconhece-rio-paranapanema-como-sujeito-de-direitos-e-reforca-protecao-entenda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T08:00:00-03:00"
-  },
-  {
-   "t": "Você viu? Criança engasgada com milho de pipoca, coronel da PM morre de infarto, zeladora presa e mais",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/13/voce-viu-crianca-engasgada-com-milho-de-pipoca-coronel-da-pm-morre-de-infarto-zeladora-presa-e-mais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T08:00:00-03:00"
-  },
-  {
-   "t": "Barbeiro de Tupã realiza sonho de visitar CT do Santos e participa de bastidores de atendimento a Neymar",
-   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/13/barbeiro-de-tupa-realiza-sonho-de-visitar-ct-do-santos-e-participa-de-bastidores-de-atendimento-a-neymar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T08:00:00-03:00"
-  },
-  {
-   "t": "Queda de torre que matou seis trabalhadores, acompanhante presa após colocar água sanitária em soro de idosa e acidente com três mortes; veja as mais lidas da semana",
-   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/13/queda-de-torre-que-matou-seis-trabalhadores-acompanhante-presa-apos-colocar-agua-sanitaria-em-soro-de-idosa-e-acidente-com-tres-mortes-veja-as-mais-lidas-da-semana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T08:00:00-03:00"
-  },
-  {
-   "t": "'Bafômetro', coletes e habilitação: Marinha reforça blitz nos rios Paraná e Paranapanema no verão",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/13/bafometro-coletes-e-habilitacao-marinha-reforca-blitz-nos-rios-parana-e-paranapanema-no-verao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T08:00:00-03:00"
   }
  ]
 }
