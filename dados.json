@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T12:11:00-03:00",
+ "atualizado": "2026-12-13T12:16:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -861,6 +861,12 @@
    "dt": "2026-12-13T11:37:00-03:00"
   },
   {
+   "t": "Mega-Sena 3.098: SC tem 99 apostas que acertaram 4 números",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/13/mega-sena-3098-resultado-santa-catarina.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T11:36:00-03:00"
+  },
+  {
    "t": "Homem é morto a tiros e suspeito foge de moto em Uberlândia",
    "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/13/homem-e-morto-a-tiros-e-suspeito-foge-de-moto-em-uberlandia.ghtml",
    "f": "g1",
@@ -949,12 +955,6 @@
    "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-viaja-para-o-g20-e-preve-reunioes-com-china-mexico-e-canada",
    "f": "Agência Brasil",
    "dt": "2026-12-13T11:07:00-03:00"
-  },
-  {
-   "t": "Michelle rebate críticas de Flávio e diz que aliança é com Jair Bolsonaro",
-   "u": "https://www.cnnbrasil.com.br/politica/michelle-rebate-criticas-de-flavio-e-diz-que-alianca-e-com-jair-bolsonaro/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T11:05:00-03:00"
   }
  ]
 }
