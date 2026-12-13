@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T11:19:00-03:00",
+ "atualizado": "2026-12-13T11:20:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "Motociclista morre em batida frontal com carro em rodovia de Votorantim",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/13/motociclista-morre-em-batida-frontal-com-carro-em-rodovia-de-votorantim.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T11:16:00-03:00"
+  },
+  {
    "t": "Por que os buracos aumentam com a chuva? Especialista explica problema em Juiz de Fora",
    "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/13/por-que-os-buracos-aumentam-com-a-chuva-especialista-explica-problema-em-juiz-de-fora.ghtml",
    "f": "g1",
@@ -949,12 +955,6 @@
    "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/13/aqui-encontrei-minha-paz-viuva-revela-o-que-dizia-marido-morto-por-raio-em-praia-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-13T10:10:00-03:00"
-  },
-  {
-   "t": "Terras raras: mineradora prevê investir R$ 4,17 bilhões na construção de nova planta em Goiás",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/13/terras-raras-mineradora-preve-investir-r-417-bilhoes-na-construcao-de-nova-planta-em-goias.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T10:08:00-03:00"
   }
  ]
 }
