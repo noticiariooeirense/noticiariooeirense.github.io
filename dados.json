@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T20:11:00-03:00",
+ "atualizado": "2026-12-13T20:41:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -585,6 +585,24 @@
  ],
  "nacional": [
   {
+   "t": "Três homens são presos após invadirem mosteiro e renderem monges na Rocinha, diz PM",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/13/invasao-mosteiro-gavea.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T20:25:00-03:00"
+  },
+  {
+   "t": "VÍDEO: Homem usa barco e pá para remar nas ruas alagadas de cidade do RS atingida por temporal",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/13/homem-usa-barco-e-pa-para-remar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T20:16:00-03:00"
+  },
+  {
+   "t": "'Nem lembro o nome': motorista admite que bebeu antes de matar mulher atropelada em terminal de MS; VÍDEO",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/13/nem-lembro-o-nome-motorista-admite-que-bebeu-antes-de-matar-mulher-atropelada-em-terminal-de-ms-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T20:15:00-03:00"
+  },
+  {
    "t": "São Vicente viabiliza recursos para investir mais de R$ 2,2 milhões contra alagamentos",
    "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/13/sao-vicente-investimento-combate-alagamentos.ghtml",
    "f": "g1",
@@ -745,24 +763,6 @@
    "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/13/preso-agredir-companheira.ghtml",
    "f": "g1",
    "dt": "2026-12-13T18:26:00-03:00"
-  },
-  {
-   "t": "VÍDEO: Jiboia de quase dois metros é encontrada no jardim de casa no interior de SP",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/13/video-jiboia-de-quase-dois-metros-e-encontrada-no-jardim-de-casa-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T18:21:00-03:00"
-  },
-  {
-   "t": "MPF investiga cratera de 11 metros de profundidade em área de extração mineral na Bahia",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/13/mpf-investiga-cratera-em-area-de-extracao-mineral-na-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T18:19:00-03:00"
-  },
-  {
-   "t": "Parque Cidade da Criança tem oficinas infantis e decoração natalina com temática amazônica em Manaus",
-   "u": "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/12/13/parque-cidade-da-crianca-tem-oficinas-infantis-e-decoracao-natalina-com-tematica-amazonica-em-manaus.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T18:18:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
