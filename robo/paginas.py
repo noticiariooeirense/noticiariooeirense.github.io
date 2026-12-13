@@ -116,7 +116,7 @@ def imagem(n, caminho, caminho_ig=None):
     g.rectangle([0, 0, W, top], fill=(10, 36, 99, 255))
     g.rectangle([0, top - 6, W, top], fill=(245, 197, 66, 255))
     try:
-        lg = Image.open(os.path.join(RAIZ, "icone-192.png")).convert("RGBA").resize((76, 76))
+        lg = Image.open(os.path.join(RAIZ, "no-icone-192.png")).convert("RGBA").resize((76, 76))
         ig.paste(lg, (40, 20), lg)
     except Exception:
         pass
@@ -196,7 +196,7 @@ def pagina(n, outras):
     texto_wa = f"{n['t']}\n{url}"
     ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": n["t"][:110], "description": n.get("s", ""),
           "image": [img], "datePublished": n.get("d", ""), "mainEntityOfPage": url,
-          "publisher": {"@type": "Organization", "name": "Noticiário Oeirense", "logo": {"@type": "ImageObject", "url": SITE + "icone-512.png"}},
+          "publisher": {"@type": "Organization", "name": "Noticiário Oeirense", "logo": {"@type": "ImageObject", "url": SITE + "no-icone-512.png"}},
           "isBasedOn": n.get("u", "")}
     mais = "".join(f'<li><span class="meta">{e(o.get("c"))}</span><br><a href="{e(SITE + o["p"])}">{e(o["t"])}</a></li>' for o in outras)
     fonte_link = f'<a class="btn o" href="{e(n["u"])}" target="_blank" rel="noopener">Ler a matéria completa no {e(n.get("f"))} ›</a>' if n.get("u", "").startswith("https://") else ""
@@ -206,9 +206,9 @@ def pagina(n, outras):
 <meta property="og:type" content="article"><meta property="og:site_name" content="Noticiário Oeirense"><meta property="og:title" content="{e(n['t'])}">
 <meta property="og:description" content="{e(n.get('s'))}"><meta property="og:url" content="{e(url)}"><meta property="og:image" content="{e(img)}">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#1747a6"><link rel="icon" href="../icone-192.png"><link rel="apple-touch-icon" href="../icone.png">
+<meta name="theme-color" content="#1747a6"><link rel="icon" href="../no-icone-192.png"><link rel="apple-touch-icon" href="../no-icone-180.png">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace('<', '\\u003c')}</script><style>{CSS}</style></head><body>
-<header class="hd"><a href="../"><img src="../icone-192.png" alt=""><span>Noticiário <b>Oeirense</b></span></a></header>
+<header class="hd"><a href="../"><img src="../no-icone-192.png" alt=""><span>Noticiário <b>Oeirense</b></span></a></header>
 <main><article class="box"><img class="pic" src="{e(n['pi'].split('/')[-1])}" alt="Ilustração sobre {e(n.get('c', 'a notícia'))} (imagem ilustrativa, não é foto do fato)" width="1200" height="630"><div class="ct">
 <span class="tag" style="background:{cor}">{e(n.get('c'))}</span><h1>{e(n['t'])}</h1><div class="meta">{('<b style="color:#b07a00">EXCLUSIVO NO</b> · ' if n.get('ex') else '')}{e(data_br(n))}{(' · Por ' + e(n['a'])) if n.get('a') else ''} · Fonte: {e(n.get('f'))}</div>
 <p class="res">{('' if n.get('ex') else '<span style="color:#5b6878;font-size:.85rem">Trecho: </span>')}{e(n.get('s'))}</p>{''.join(f'<p class="res">{e(par)}</p>' for par in str(n.get('txt') or '').split(chr(10)) if par.strip())}{AVISO_POLICIA if n.get('c') == 'Polícia' else ''}<p class="nota" style="margin:12px 0 0">{'' if n.get('ex') else 'Resumo da matéria publicada pelo veículo citado; as informações são de responsabilidade dele. '}Viu um erro ou foi citado? <a href="../privacidade.html#correcoes">Peça correção ou direito de resposta</a>.</p><div class="btns">{fonte_link}<a class="btn g" href="https://wa.me/?text={quote(texto_wa)}" target="_blank" rel="noopener">Compartilhar no WhatsApp</a><a class="btn g" href="https://whatsapp.com/channel/0029VbEqi3Y84OmAfFalbF0l" target="_blank" rel="noopener">Seguir canal no WhatsApp</a><a class="btn b" href="../">Mais notícias</a></div>
