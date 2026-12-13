@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T08:37:00-03:00",
+ "atualizado": "2026-12-13T08:47:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -719,6 +719,13 @@
  "voz_t": "9a0cbaeaa1",
  "urgente": [
   {
+   "t": "Sobe para 13 o número de mortos em explosão em fábrica na Sérvia",
+   "s": "Moradores do subúrbio de Belgrado, capital do país, vasculham os escombros de casas destruídas, enquanto as autoridades investigam o que causou a tragédia",
+   "u": "https://www.cnnbrasil.com.br/internacional/sobe-o-numero-de-mortos-em-explosao-em-fabrica-na-servia/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T08:41:00-03:00"
+  },
+  {
    "t": "Rio é eleito melhor destino de praia e turismo esportivo da América do Sul",
    "s": "Praia do Arpoador, na Zona Sul do Rio Rafael Catarcione/RioTur O Rio de Janeiro foi eleito o melhor destino de praia e o melhor destino de turismo esportivo da...",
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/13/rio-e-eleito-melhor-destino-de-praia-e-turismo-esportivo-da-america-do-sul.ghtml",
@@ -766,16 +773,39 @@
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/cameras-de-seguranca-flagram-correria-durante-crime-na-ba-suspeitos-foram-identificados.ghtml",
    "f": "g1",
    "dt": "2026-12-12T17:27:00-03:00"
-  },
-  {
-   "t": "Explosão na Sérvia: Especialista alerta sobre efeitos à saúde a longo prazo",
-   "s": "De toda forma, autoridades afirmaram que não parece haver qualquer risco significativo de radiação após caso em fábrica de explosivos",
-   "u": "https://www.cnnbrasil.com.br/internacional/explosao-na-servia-especialista-alerta-sobre-efeitos-a-saude-a-longo-prazo/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T16:20:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Rastreador ajuda polícia a localizar caminhão com 38 geladeiras roubadas em Maracanaú; três são presos",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/13/rastreador-ajuda-policia-a-localizar-caminhao-com-38-geladeiras-roubadas-em-maracanau.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T08:42:00-03:00"
+  },
+  {
+   "t": "Inscrições para concurso da Prefeitura de Natuba, PB, com mais de 140 vagas, terminam neste domingo (13)",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/13/inscricoes-para-concurso-da-prefeitura-de-natuba-pb-com-mais-de-140-vagas-terminam-neste-domingo-13.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T08:38:00-03:00"
+  },
+  {
+   "t": "Homem nu invade quarto de menina de 6 anos durante a madrugada no interior de SP",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/13/homem-nu-invade-quarto-de-menina-de-6-anos-durante-a-madrugada-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T08:32:00-03:00"
+  },
+  {
+   "t": "Poatan nocauteia russo e conquista primeira vitória no peso-pesado do UFC",
+   "u": "https://www.cnnbrasil.com.br/esportes/lutas/poatan-nocauteia-russo-e-conquista-primeira-vitoria-no-peso-pesado-do-ufc/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T08:29:00-03:00"
+  },
+  {
+   "t": "Tokenização pode ser impulso para renda fixa, diz economista",
+   "u": "https://www.cnnbrasil.com.br/economia/money/mercado/tokenizacao-pode-ser-impulso-para-renda-fixa-diz-economista/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T08:25:00-03:00"
+  },
   {
    "t": "Artesãs da Paraíba produzem faixa presidencial em renda renascença para presentear Lula",
    "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/13/artesas-da-paraiba-produzem-faixa-presidencial-em-renda-renascenca-para-presentear-lula.ghtml",
@@ -924,36 +954,6 @@
    "t": "PMEs crescem no e-commerce, mas apenas 9% priorizam a logística",
    "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/pmes-crescem-no-e-commerce-mas-apenas-9-priorizam-a-logistica/",
    "f": "CNN Brasil",
-   "dt": "2026-12-13T07:00:00-03:00"
-  },
-  {
-   "t": "Com longa queda-d’água, cachoeira no TO é refúgio para aventureiros e turistas; VÍDEO",
-   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/13/com-longa-queda-dagua-cachoeira-no-to-e-refugio-para-aventureiros-e-turistas-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T07:00:00-03:00"
-  },
-  {
-   "t": "Unesp 2027: mais de 32 mil estudantes fazem 2ª fase neste domingo e segunda; saiba tudo sobre a prova",
-   "u": "https://g1.globo.com/sp/sao-carlos-regiao/educacao/noticia/2026/12/13/unesp-2027-mais-de-32-mil-estudantes-fazem-2a-fase-neste-domingo-e-segunda-saiba-tudo-sobre-a-prova.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T07:00:00-03:00"
-  },
-  {
-   "t": "Mega da Virada: prêmio de R$ 1 bilhão pode comprar mais de mil apartamentos em Salvador ou 2,8 mil BMW",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/13/como-premio-da-mega-da-virada-pode-render-em-salvador.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T07:00:00-03:00"
-  },
-  {
-   "t": "Peça por peça: timelapse mostra montagem de presépio de mais de 75 anos em capela bicentenária de MG",
-   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/13/peca-por-peca-timelapse-mostra-montagem-de-presepio-de-mais-de-75-anos-em-capela-bicentenaria-de-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T07:00:00-03:00"
-  },
-  {
-   "t": "Fã acreano conhece Henrique & Juliano após gravar e postar 97 vídeos com músicas da dupla; VÍDEO",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/13/fa-acreano-conhece-henrique-and-juliano-apos-gravar-e-postar-97-videos-com-musicas-da-dupla-video.ghtml",
-   "f": "g1",
    "dt": "2026-12-13T07:00:00-03:00"
   }
  ]
