@@ -22,7 +22,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Instalar
-        run: pip install edge-tts pillow
+        run: pip install edge-tts pillow cairosvg
       - name: Atualizar durante 1 hora
         env:
           GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}

@@ -1,5 +1,6 @@
 # Gera uma página própria (n/ID-titulo.html) e uma imagem de compartilhamento (n/ID.jpg) para cada notícia.
-import os, re, html, json, unicodedata
+import os, re, sys, html, json, unicodedata
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from datetime import datetime
 
 SITE = "https://noticiariooeirense.github.io/"
@@ -25,52 +26,127 @@ def data_br(n):
     return s + (f", {n['h']}" if n.get("h") else "")
 
 
-def imagem(n, caminho):
-    from PIL import Image, ImageDraw, ImageFont
-    W, H = 1200, 630
-    im = Image.new("RGB", (W, H))
-    px = ImageDraw.Draw(im)
-    for y in range(H):  # degradê laranja
-        t = y / H
-        c = (int(58 - 48 * t), int(123 - 87 * t), int(224 - 125 * t))
-        px.line([(0, y), (W, y)], fill=c)
-    for x in range(-H, W, 70):  # raios suaves
-        px.line([(x, 0), (x + H, H)], fill=(70, 135, 230), width=18)
-    px.rectangle([0, 0, W, 6], fill=(245, 197, 66))
-    b = ImageFont.truetype(os.path.join(FONTES, "DejaVuSans-Bold.ttf"), 30)
+def _quebra(px, txt, f, larg):
+    linhas, linha = [], ""
+    for p in txt.split():
+        t = (linha + " " + p).strip()
+        if px.textlength(t, font=f) > larg and linha:
+            linhas.append(linha)
+            linha = p
+        else:
+            linha = t
+    linhas.append(linha)
+    return linhas
+
+
+def _fonte(tam, negrito=True):
+    from PIL import ImageFont
+    return ImageFont.truetype(os.path.join(FONTES, "DejaVuSans-Bold.ttf" if negrito else "DejaVuSans.ttf"), tam)
+
+
+def _ilustra(n, largura):
+    """Desenha a ilustração única da notícia (robo/arte.py) e devolve como imagem."""
+    import tempfile
+    from PIL import Image
+    import arte
+    svg = arte.svg(n)
+    open(os.path.join(RAIZ, "n", f"{n['id']}.svg"), "w", encoding="utf-8").write(svg)
+    tmp = tempfile.mktemp(suffix=".png")
+    if not arte.para_png(svg, tmp, largura):
+        raise RuntimeError("não consegui desenhar a ilustração")
+    im = Image.open(tmp).convert("RGB")
+    os.unlink(tmp)
+    return im
+
+
+def _degrade(im, y0, y1, cor, a0, a1):
+    from PIL import Image, ImageDraw
+    ov = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(ov)
+    for y in range(y0, y1):
+        t = (y - y0) / max(1, y1 - y0)
+        d.line([(0, y), (im.size[0], y)], fill=cor + (int(a0 + (a1 - a0) * t),))
+    return Image.alpha_composite(im.convert("RGBA"), ov)
+
+
+def imagem(n, caminho, caminho_ig=None):
+    """Imagem de compartilhamento (1200x630) e do Instagram (1080x1350), com a ilustração única."""
+    from PIL import Image, ImageDraw
     cor = CORES.get(n.get("c"), "#1747a6")
-    tag = n.get("c", "Notícia").upper()
-    tw = px.textlength(tag, font=b)
-    px.rounded_rectangle([60, 56, 60 + tw + 40, 110], 12, fill=cor, outline="white", width=3)
-    px.text((80, 64), tag, font=b, fill="white")
-    # título com quebra automática
-    for tam in (66, 60, 54, 48, 42):
-        f = ImageFont.truetype(os.path.join(FONTES, "DejaVuSans-Bold.ttf"), tam)
-        linhas, linha = [], ""
-        for p in n["t"].split():
-            tst = (linha + " " + p).strip()
-            if px.textlength(tst, font=f) > W - 130:
-                linhas.append(linha)
-                linha = p
-            else:
-                linha = tst
-        linhas.append(linha)
-        if len(linhas) * tam * 1.18 <= 330:
+    tag = str(n.get("c", "Notícia")).upper()
+    ilu = _ilustra(n, 1200)
+    # --- 1200x630 (link no WhatsApp, Facebook, Google) ---
+    W, H = 1200, 630
+    im = ilu.crop((0, 45, 1200, 675))
+    im = _degrade(im, 0, 330, (6, 18, 50), 225, 0)
+    px = ImageDraw.Draw(im)
+    for tam in (52, 46, 40, 36):
+        f = _fonte(tam)
+        linhas = _quebra(px, n["t"], f, W - 120)
+        if len(linhas) <= 3:
             break
-    y = 150
-    for l in linhas[:6]:
-        px.text((63, y + 4), l, font=f, fill=(5, 20, 60))
+    b = _fonte(24)
+    tw = px.textlength(tag, font=b)
+    px.rounded_rectangle([60, 40, 60 + tw + 32, 82], 10, fill=cor, outline="white", width=2)
+    px.text((76, 46), tag, font=b, fill="white")
+    y = 100
+    for l in linhas[:3]:
+        px.text((62, y + 3), l, font=f, fill=(0, 0, 0, 160))
         px.text((60, y), l, font=f, fill="white")
         y += int(tam * 1.18)
-    px.rectangle([0, H - 96, W, H], fill=(10, 22, 51))
-    px.rectangle([0, H - 100, W, H - 96], fill=(245, 197, 66))
-    m = ImageFont.truetype(os.path.join(FONTES, "DejaVuSans-Bold.ttf"), 38)
-    px.text((60, H - 72), "Noticiário", font=m, fill="white")
-    px.text((60 + px.textlength("Noticiário ", font=m), H - 72), "Oeirense", font=m, fill=(245, 197, 66))
-    s = ImageFont.truetype(os.path.join(FONTES, "DejaVuSans.ttf"), 26)
-    fonte = "Fonte: " + n.get("f", "")
-    px.text((W - 60 - px.textlength(fonte, font=s), H - 64), fonte, font=s, fill=(200, 210, 222))
-    im.save(caminho, quality=85)
+    px.rectangle([0, H - 78, W, H], fill=(10, 22, 51))
+    px.rectangle([0, H - 82, W, H - 78], fill=(245, 197, 66))
+    m = _fonte(32)
+    px.text((60, H - 58), "Noticiário", font=m, fill="white")
+    px.text((60 + px.textlength("Noticiário ", font=m), H - 58), "Oeirense", font=m, fill=(245, 197, 66))
+    s = _fonte(22, False)
+    fonte = "Fonte: " + str(n.get("f", "")) + "  ·  Ilustração"
+    px.text((W - 60 - px.textlength(fonte, font=s), H - 52), fonte, font=s, fill=(200, 210, 222))
+    im.convert("RGB").save(caminho, quality=86)
+    if not caminho_ig:
+        return
+    # --- 1080x1350 (post do Instagram) ---
+    W, H = 1080, 1350
+    ig = Image.new("RGBA", (W, H), (10, 36, 99, 255))
+    g = ImageDraw.Draw(ig)
+    for y in range(H):
+        t = y / H
+        g.line([(0, y), (W, y)], fill=(int(29 - 19 * t), int(79 - 55 * t), int(184 - 110 * t), 255))
+    top = 118
+    g.rectangle([0, 0, W, top], fill=(10, 36, 99, 255))
+    g.rectangle([0, top - 6, W, top], fill=(245, 197, 66, 255))
+    try:
+        lg = Image.open(os.path.join(RAIZ, "icone-192.png")).convert("RGBA").resize((76, 76))
+        ig.paste(lg, (40, 20), lg)
+    except Exception:
+        pass
+    m = _fonte(44)
+    g.text((136, 34), "Noticiário", font=m, fill="white")
+    g.text((136 + g.textlength("Noticiário ", font=m), 34), "Oeirense", font=m, fill=(245, 197, 66))
+    il = ilu.resize((W, int(W * 675 / 1200)))
+    ig.paste(il, (0, top))
+    yb = top + il.size[1]
+    g.rectangle([0, yb, W, yb + 6], fill=(245, 197, 66, 255))
+    b = _fonte(30)
+    tw = g.textlength(tag, font=b)
+    g.rounded_rectangle([56, yb + 44, 56 + tw + 40, yb + 100], 12, fill=cor, outline="white", width=3)
+    g.text((76, yb + 52), tag, font=b, fill="white")
+    for tam in (66, 60, 54, 48, 42):
+        f = _fonte(tam)
+        linhas = _quebra(g, n["t"], f, W - 112)
+        if len(linhas) * tam * 1.2 <= H - yb - 260:
+            break
+    y = yb + 130
+    for l in linhas[:6]:
+        g.text((59, y + 3), l, font=f, fill=(0, 0, 0, 140))
+        g.text((56, y), l, font=f, fill="white")
+        y += int(tam * 1.2)
+    s = _fonte(28, False)
+    g.rectangle([0, H - 96, W, H], fill=(6, 18, 50, 255))
+    g.text((56, H - 64), "@noticiariooeirense", font=_fonte(30), fill=(245, 197, 66))
+    fonte = "Fonte: " + str(n.get("f", ""))
+    g.text((W - 56 - g.textlength(fonte, font=s), H - 62), fonte, font=s, fill=(200, 210, 222))
+    ig.convert("RGB").save(caminho_ig, quality=88)
 
 
 CSS = """*{box-sizing:border-box}body{margin:0;background:#e3e9f0 linear-gradient(#c9d6e4,#e3e9f0 300px) no-repeat;font-family:Verdana,Tahoma,sans-serif;color:#24323f}
@@ -108,7 +184,7 @@ def pagina(n, outras):
 <meta name="theme-color" content="#1747a6"><link rel="icon" href="../icone-192.png"><link rel="apple-touch-icon" href="../icone.png">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace('<', '\\u003c')}</script><style>{CSS}</style></head><body>
 <header class="hd"><a href="../"><img src="../icone-192.png" alt=""><span>Noticiário <b>Oeirense</b></span></a></header>
-<main><article class="box"><img class="pic" src="{e(n['pi'].split('/')[-1])}" alt="" width="1200" height="630"><div class="ct">
+<main><article class="box"><img class="pic" src="{e(n['pi'].split('/')[-1])}" alt="Ilustração sobre {e(n.get('c', 'a notícia'))} (imagem ilustrativa, não é foto do fato)" width="1200" height="630"><div class="ct">
 <span class="tag" style="background:{cor}">{e(n.get('c'))}</span><h1>{e(n['t'])}</h1><div class="meta">{('<b style="color:#b07a00">EXCLUSIVO NO</b> · ' if n.get('ex') else '')}{e(data_br(n))}{(' · Por ' + e(n['a'])) if n.get('a') else ''} · Fonte: {e(n.get('f'))}</div>
 <p class="res">{('' if n.get('ex') else '<span style="color:#5b6878;font-size:.85rem">Trecho: </span>')}{e(n.get('s'))}</p><div class="btns">{fonte_link}<a class="btn g" href="https://wa.me/?text={quote(texto_wa)}" target="_blank" rel="noopener">Compartilhar no WhatsApp</a><a class="btn g" href="https://whatsapp.com/channel/0029VbEqi3Y84OmAfFalbF0l" target="_blank" rel="noopener">Seguir canal no WhatsApp</a><a class="btn b" href="../">Mais notícias</a></div>
 <p class="nota">{'Reportagem do Noticiário Oeirense.' if n.get('ex') else 'Resumo feito pelo Noticiário Oeirense a partir da matéria original. Todo o crédito é de ' + e(n.get('f')) + '.'} Viu algo errado? Fale com a redação pelo <a href="https://wa.me/5589994097086">WhatsApp</a>.</p></div></article>
@@ -204,11 +280,13 @@ def gerar(d):
     N = d.get("noticias", [])
     for n in N:
         n["p"] = f"n/{n['id']}-{slug(n['t'])}.html"
-        n["pi"] = f"n/{n['id']}.jpg"
+        n["pi"] = f"n/{n['id']}-a2.jpg"
+        n["ig"] = f"n/{n['id']}-ig.jpg"
+        n["sv"] = f"n/{n['id']}.svg"
         cam = os.path.join(RAIZ, n["pi"])
-        if not os.path.exists(cam):
+        if not os.path.exists(cam) or not os.path.exists(os.path.join(RAIZ, n["sv"])):
             try:
-                imagem(n, cam)
+                imagem(n, cam, os.path.join(RAIZ, n["ig"]))
             except Exception as ex:
                 print("imagem falhou:", ex)
                 n["pi"] = "capa.jpg"
