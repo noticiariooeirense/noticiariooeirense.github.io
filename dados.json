@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T18:19:00-03:00",
+ "atualizado": "2026-12-13T18:39:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -799,6 +799,13 @@
  "voz_t": "a2fb9b97be",
  "urgente": [
   {
+   "t": "Acidente entre carreta e carro deixa 5 feridos e interdita totalmente trecho da BR-101, em Rio das Ostras",
+   "s": "Acidente deixa feridos e fecha trecho da BR-101, em Rio das Ostras Cinco pessoas ficaram feridas em um acidente envolvendo uma carreta e um carro, deixando um...",
+   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/13/acidente-entre-carreta-e-carro-deixa-feridos-e-interdita-totalmente-trecho-da-br-101-em-rio-das-ostras.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T17:58:00-03:00"
+  },
+  {
    "t": "Ambulância atropela cavalo, deixa três feridos e interdita rodovia no interior de SP",
    "s": "Ambulância atropelou cavalo em rodovia de Lucélia (SP); três pacientes se feriram Artesp/Reprodução Três pessoas ficaram levemente feridas após uma ambulância...",
    "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/13/ambulancia-atropela-cavalo-deixa-feridos-e-interdita-rodovia-no-interior-de-sp.ghtml",
@@ -846,16 +853,69 @@
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/13/rio-e-eleito-melhor-destino-de-praia-e-turismo-esportivo-da-america-do-sul.ghtml",
    "f": "g1",
    "dt": "2026-12-13T06:00:00-03:00"
-  },
-  {
-   "t": "Após mais de 70 dias de chuva, Grande SP registra nove deslizamentos e desabamentos em uma semana",
-   "s": "Após mais de 70 dias de chuva, Grande SP registra nove deslizamentos e desabamentos em uma semana Após mais de 70 dias seguidos de chuva na Região...",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/13/apos-mais-de-70-dias-de-chuva-grande-sp-registra-nove-deslizamentos-e-desabamentos-em-uma-semana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T05:00:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Menina é achada sozinha perto de condomínio às margens de rodovia em SP, e autoridades buscam pais",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/13/menina-e-achada-sozinha-perto-de-condominio-as-margens-de-rodovia-em-sp-e-autoridades-buscam-pais.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T18:36:00-03:00"
+  },
+  {
+   "t": "Férias com crianças e adolescentes: polícia explica quais documentos e autorizações são obrigatórios para viagens",
+   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/13/ferias-com-criancas-e-adolescentes-policia-explica-quais-documentos-e-autorizacoes-sao-obrigatorios-para-viagens.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T18:34:00-03:00"
+  },
+  {
+   "t": "Grave acidente mata dois jovens e deixa outro ferido em rodovia no interior de SP",
+   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/13/grave-acidente-mata-dois-jovens-e-deixa-outro-ferido-em-rodovia-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T18:32:00-03:00"
+  },
+  {
+   "t": "Transporte coletivo de Sorocaba passa a aceitar pagamentos por Pix em ônibus e terminais",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/13/transporte-coletivo-de-sorocaba-passa-a-aceitar-pagamentos-por-pix-em-onibus-e-terminais.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T18:30:00-03:00"
+  },
+  {
+   "t": "Temporal deixa ruas intransitáveis e provoca queda de árvores em Nova Friburgo",
+   "u": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/13/temporal-deixa-ruas-intransitaveis-e-provoca-queda-de-arvores-em-nova-friburgo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T18:26:00-03:00"
+  },
+  {
+   "t": "Homem é preso suspeito de agredir companheira após ela se recusar a entregar dinheiro de benefícios no PI",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/13/preso-agredir-companheira.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T18:26:00-03:00"
+  },
+  {
+   "t": "VÍDEO: Jiboia de quase dois metros é encontrada no jardim de casa no interior de SP",
+   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/13/video-jiboia-de-quase-dois-metros-e-encontrada-no-jardim-de-casa-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T18:21:00-03:00"
+  },
+  {
+   "t": "MPF investiga cratera de 11 metros de profundidade em área de extração mineral na Bahia",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/13/mpf-investiga-cratera-em-area-de-extracao-mineral-na-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T18:19:00-03:00"
+  },
+  {
+   "t": "Parque Cidade da Criança tem oficinas infantis e decoração natalina com temática amazônica em Manaus",
+   "u": "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/12/13/parque-cidade-da-crianca-tem-oficinas-infantis-e-decoracao-natalina-com-tematica-amazonica-em-manaus.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T18:18:00-03:00"
+  },
+  {
+   "t": "EUA usam imagem de “Papai Noel do ICE” para ameaçar imigrantes irregulares",
+   "u": "https://www.cnnbrasil.com.br/internacional/eua-usam-imagem-de-papai-noel-do-ice-para-ameacar-imigrantes-irregulares/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T18:13:00-03:00"
+  },
   {
    "t": "Câmara vota criação de feriado no dia do aniversário de Campinas na última sessão de 2026",
    "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/13/camara-vota-criacao-de-feriado-no-dia-do-aniversario-de-campinas-na-ultima-sessao-de-2026.ghtml",
@@ -875,10 +935,22 @@
    "dt": "2026-12-13T18:08:00-03:00"
   },
   {
+   "t": "Governo bloqueou mais de 126 mil sites de apostas ilegais em 2026",
+   "u": "https://www.cnnbrasil.com.br/economia/money/tecnologia/governo-bloqueou-mais-de-126-mil-sites-de-apostas-ilegais-em-2026/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T18:05:00-03:00"
+  },
+  {
    "t": "Criminosos são flagrados tentando arrombar caixas eletrônicos no PI; polícia faz buscas",
    "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/13/criminosos-arrombar-caixas-eletronicos.ghtml",
    "f": "g1",
    "dt": "2026-12-13T18:04:00-03:00"
+  },
+  {
+   "t": "Foragido do Paraguai suspeito de ligação com o PCC é preso no litoral de SP",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/foragido-do-paraguai-suspeito-de-ligacao-com-o-pcc-e-preso-no-litoral-de-sp/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T18:02:00-03:00"
   },
   {
    "t": "Região de Piracicaba começa a semana com 1,1 mil vagas de emprego; veja como se candidatar",
@@ -909,6 +981,12 @@
    "u": "https://g1.globo.com/politica/noticia/2026/12/13/dino-antecipa-voto-e-propoe-manter-inicio-da-escala-5x2-para-dia-16-com-jornada-de-8-horas-e-24-minutos-durante-transicao.ghtml",
    "f": "g1",
    "dt": "2026-12-13T17:50:00-03:00"
+  },
+  {
+   "t": "Bares e restaurantes projetam alta no faturamento no fim de ano",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/bares-e-restaurantes-projetam-alta-no-faturamento-no-fim-de-ano/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T17:48:00-03:00"
   },
   {
    "t": "Após 42 anos de união, gari realiza sonho e se casa em jardim que ele mesmo criou em área degrada em Manaus",
@@ -957,84 +1035,6 @@
    "u": "https://g1.globo.com/ac/acre/noticia/2026/12/13/com-milho-de-pipoca-no-pulmao-ha-uma-semana-crianca-do-acre-viaja-para-santa-catarina-para-retirada-de-caroco.ghtml",
    "f": "g1",
    "dt": "2026-12-13T17:31:00-03:00"
-  },
-  {
-   "t": "Motociclista morre em hospital após acidente envolvendo veículo de trilha no TO",
-   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/13/motociclista-morre-em-hospital-apos-acidente-envolvendo-veiculo-de-trilha-no-to.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T17:31:00-03:00"
-  },
-  {
-   "t": "'Sandy ou Juninho Sangalo'? Em Campinas, Ivete se declara à dupla",
-   "u": "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/13/sandy-ou-juninho-sangalo-em-campinas-ivete-se-declara-a-dupla.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T17:30:00-03:00"
-  },
-  {
-   "t": "Drone é interceptado ao lançar pacote em presídio de Cajazeiras, no Sertão da Paraíba",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/13/drone-e-interceptado-ao-lancar-pacote-em-presidio-de-cajazeiras-no-sertao-da-paraiba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T17:29:00-03:00"
-  },
-  {
-   "t": "Dr. Daniel anuncia Leila Freire como nova secretária de Educação do Pará",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/13/dr-daniel-anuncia-leila-freire-como-nova-secretaria-de-educacao-do-para.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T17:28:00-03:00"
-  },
-  {
-   "t": "PA: Força Nacional do SUS amplia assistência a atingidos por queimadas",
-   "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/pa-forca-nacional-do-sus-amplia-assistencia-atingidos-por-queimadas",
-   "f": "Agência Brasil",
-   "dt": "2026-12-13T17:25:00-03:00"
-  },
-  {
-   "t": "Programa oferece inseminação artificial gratuita para melhorar genética do rebanho em MG",
-   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/13/programa-oferece-inseminacao-artificial-gratuita-para-melhorar-genetica-do-rebanho-em-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T17:25:00-03:00"
-  },
-  {
-   "t": "Comércio da Avenida Saudade fica sem horário especial de Natal pelo segundo ano seguido em Ribeirão Preto",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/13/comercio-da-avenida-saudade-fica-sem-horario-especial-de-natal-pelo-segundo-ano-seguido-em-ribeirao-preto.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T17:21:00-03:00"
-  },
-  {
-   "t": "Piso cede e pista de acesso à garagem de shopping é interditada em Salvador",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/13/cedimento-piso-shopping-de-salvador.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T17:21:00-03:00"
-  },
-  {
-   "t": "Unesp 2027: candidatos divergem sobre dificuldade da 2ª fase do vestibular; veja relatos",
-   "u": "https://g1.globo.com/sp/sao-carlos-regiao/educacao/noticia/2026/12/13/unesp-2027-candidatos-divergem-sobre-dificuldade-da-2a-fase-do-vestibular-veja-relatos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T17:19:00-03:00"
-  },
-  {
-   "t": "Trump terá primeiro encontro com novo premiê de Israel na Flórida; Irã e Gaza estarão na pauta",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/13/trump-israel-eisenkot.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T17:09:00-03:00"
-  },
-  {
-   "t": "Mulher morre e três pessoas ficam feridas em batida entre carro e carreta em MT",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/13/mulher-morre-e-tres-pessoas-ficam-feridas-em-batida-entre-carro-e-carreta-em-mt.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T17:08:00-03:00"
-  },
-  {
-   "t": "Premiê de Israel montará comissão de inquérito sobre ataque do Hamas",
-   "u": "https://www.cnnbrasil.com.br/internacional/premie-de-israel-montara-comissao-de-inquerito-sobre-ataque-do-hamas/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T17:07:00-03:00"
-  },
-  {
-   "t": "Compras de Natal de última hora exigem atenção contra golpes online",
-   "u": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T17:02:00-03:00"
   }
  ],
  "controle": "fb880ca885af"
