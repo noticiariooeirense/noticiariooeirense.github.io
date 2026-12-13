@@ -6,6 +6,7 @@
 <script>(function(){var ok=false;try{ok=!!(window.fetch&&window.Promise&&window.CSS&&CSS.supports&&CSS.supports("display","grid")&&("noModule" in document.createElement("script")))}catch(e){}if(!ok){location.replace("leve.html")}})();</script>
 <noscript><meta http-equiv="refresh" content="0;url=leve.html"></noscript>
 <meta name="color-scheme" content="light dark">
+<script>try{var f=parseInt(localStorage.getItem("no-fs")||"100",10);if(f>=80&&f<=160&&f!==100)document.documentElement.style.fontSize=f+"%"}catch(e){}</script>
 <title>Noticiário Oeirense | Notícias de Oeiras, Piauí</title>
 <meta name="description" content="Noticiário Oeirense: notícias de Oeiras, Piauí, atualizadas ao longo do dia. Cidade, política, polícia, educação, cultura, esporte, previsão do tempo, ônibus, farmácias e agenda.">
 <meta property="og:title" content="Noticiário Oeirense: notícias de Oeiras (PI)">
@@ -27,7 +28,7 @@
 :root{--navy:#0b1f4d;--navy2:#13306f;--ouro:#f5c542;--ouro2:#ffd96a;--red:#d1192f;--ink:#101828;--ink2:#344054;--mut:#5d6879;--line:#e4e7ec;--bg:#f2f4f7;--card:#fff;--r:16px;--gut:clamp(14px,4vw,28px)}
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:120px}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.55 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden;overflow-x:clip}
 a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}img,svg{display:block;max-width:100%}
 .w{max-width:1240px;margin:0 auto;padding-left:var(--gut);padding-right:var(--gut)}
 .sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -179,6 +180,28 @@ footer{background:#07122e}
 @supports not (aspect-ratio:1/1){.pic,.mch .pic,.tela{height:0;padding-top:56.25%}.pic img,.tela>*{position:absolute;top:0;left:0;width:100%;height:100%}.tela{position:relative}.mini .pic{height:auto;padding-top:0}.mini .pic img{position:static}}
 .lento{margin:14px 0;padding:12px 14px;border-radius:12px;background:#fff8e1;color:#4a3800;font-size:.9375rem}.lento a{color:#0b1f4d;font-weight:700;text-decoration:underline}
 @media(prefers-color-scheme:dark){.lento{background:#2a2410;color:#f5e6b8}.lento a{color:#ffd96a}}
+/* app: botão flutuante, painel de opções e aviso para baixar */
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:60;width:54px;height:54px;border-radius:50%;border:0;background:var(--navy);color:var(--ouro);box-shadow:0 8px 24px rgba(11,31,77,.35);font-size:1.4rem;display:grid;place-items:center}
+.painel{position:fixed;top:0;right:0;bottom:0;left:0;z-index:80;background:rgba(5,12,30,.55);display:flex;align-items:flex-end;justify-content:center}
+.painel>div{background:var(--card);color:var(--ink);width:100%;max-width:560px;max-height:88vh;overflow:auto;border-radius:20px 20px 0 0;padding:18px 18px calc(18px + env(safe-area-inset-bottom,0px))}
+.painel h2{margin:0 0 4px;font:800 1.4rem Newsreader,Georgia,serif;color:var(--navy)}
+.painel h3{margin:18px 0 8px;font-size:1rem}
+.painel .lin{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.painel .bt{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:12px;padding:10px 14px;font-weight:700}
+.painel .bt.pri{background:var(--navy);color:#fff;border-color:var(--navy)}
+.painel .bt[aria-pressed=true]{background:var(--ouro);color:#2b1d00;border-color:var(--ouro)}
+.painel .fecha{float:right;border:0;background:none;font-size:1.6rem;line-height:1;color:var(--mut)}
+.painel .st{font-size:.875rem;color:var(--mut);margin:6px 0 0}
+.painel ul{list-style:none;margin:0;padding:0}.painel li{display:flex;gap:10px;align-items:flex-start;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}
+.painel li a{font-weight:600}.painel li button{flex:none;border:0;background:none;color:var(--red);font-weight:700}
+.salva{border:1px solid var(--line);background:none;color:var(--navy2);font-size:.75rem;font-weight:700;padding:6px 10px;border-radius:999px}
+.salva[aria-pressed=true]{background:var(--ouro);color:#2b1d00;border-color:var(--ouro)}
+.baixe{background:linear-gradient(90deg,#0b1f4d,#13306f);color:#fff}
+.baixe .w{display:flex;align-items:center;gap:12px;min-height:52px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.baixe img{width:34px;height:34px;border-radius:8px;flex:none}.baixe p{margin:0;flex:1 1 180px;font-size:.875rem}
+.baixe a{background:var(--ouro);color:#2b1d00;font-weight:800;padding:8px 12px;border-radius:10px;font-size:.875rem}
+.baixe button{border:0;background:none;color:#c9d4ee;font-size:1.3rem;line-height:1}
+@media(prefers-color-scheme:dark){.painel h2{color:#fff}.salva{color:var(--ouro)}}
 </style>
 </head>
 <body>
@@ -197,6 +220,7 @@ footer{background:#07122e}
 <button class="novas" id="novas" type="button" hidden></button>
 <div class="agora" id="agora" hidden><div class="w"><b>AGORA</b><div class="tk"><div id="tk"></div></div></div></div>
 
+<div class="baixe" id="baixe" hidden><div class="w"><img src="no-icone-192.png" alt=""><p><b>Baixe o app do Noticiário.</b> Receba notificação de cada notícia nova e leia sem internet.</p><a href="baixar.html">Baixar grátis</a><button type="button" id="baixeFecha" aria-label="Fechar o aviso">×</button></div></div>
 <main id="main" class="w">
  <p class="lento" id="lento">Carregando as notícias… Internet fraca? <a href="leve.html">Abra a versão leve</a>, que carrega mais rápido.</p>
  <section class="sec" id="inicio" aria-label="Destaques"><div class="hero"><article class="mch" id="mch"></article><div class="lado" id="lado"></div></div></section>
@@ -239,10 +263,22 @@ footer{background:#07122e}
   <div><a class="logo" href="./"><img src="no-icone-192.png" alt=""><span>Noticiário <b>Oeirense</b></span></a><p style="margin:12px 0 0;max-width:42ch">Notícias de Oeiras e da região ao longo do dia, sempre com crédito e link para a fonte original.</p></div>
   <div><h4>Editorias</h4><ul id="fEds"></ul></div>
   <div><h4>Serviços</h4><ul><li><a href="#tempo">Tempo</a></li><li><a href="#servicos">Farmácias e ônibus</a></li><li><a href="#festa">Agenda</a></li><li><a href="#aovivo">Ao vivo</a></li></ul></div>
-  <div><h4>Noticiário</h4><ul><li><a href="quem-somos.html">Quem somos</a></li><li><a href="enviar.html">Mande sua notícia</a></li><li><a href="conta.html">Minha conta</a></li><li><a href="privacidade.html">Privacidade, termos e correções</a></li><li><a href="https://www.instagram.com/noticiariooeirense/" rel="noopener" target="_blank">Instagram</a></li><li><a href="https://whatsapp.com/channel/0029VbEqi3Y84OmAfFalbF0l" rel="noopener" target="_blank">Canal no WhatsApp</a></li><li><a href="leve.html">Versão leve</a></li><li><a href="classico.html">Versão clássica do site</a></li></ul></div>
+  <div><h4>Noticiário</h4><ul><li><a href="quem-somos.html">Quem somos</a> · <a href="baixar.html">Baixar o app</a></li><li><a href="enviar.html">Mande sua notícia</a></li><li><a href="conta.html">Minha conta</a></li><li><a href="privacidade.html">Privacidade, termos e correções</a></li><li><a href="https://www.instagram.com/noticiariooeirense/" rel="noopener" target="_blank">Instagram</a></li><li><a href="https://whatsapp.com/channel/0029VbEqi3Y84OmAfFalbF0l" rel="noopener" target="_blank">Canal no WhatsApp</a></li><li><a href="leve.html">Versão leve</a></li><li><a href="classico.html">Versão clássica do site</a></li></ul></div>
  </div>
  <div class="fim"><span>© Noticiário Oeirense</span><span id="fontes"></span></div>
 </div></footer>
+<button class="fab" id="fab" type="button" aria-label="Opções do app" hidden>⚙</button>
+<div class="painel" id="painel" hidden role="dialog" aria-modal="true" aria-labelledby="pTit"><div>
+ <button class="fecha" type="button" id="pFecha" aria-label="Fechar">×</button>
+ <h2 id="pTit">Opções do app</h2>
+ <h3>Notificações</h3>
+ <div class="lin"><button class="bt pri" type="button" id="nBot">Receber notificação de notícia nova</button></div>
+ <p class="st" id="nSt"></p>
+ <h3>Tamanho da letra</h3>
+ <div class="lin" id="fsLin"><button class="bt" type="button" data-fs="90">A−</button><button class="bt" type="button" data-fs="100">A</button><button class="bt" type="button" data-fs="115">A+</button><button class="bt" type="button" data-fs="130">A++</button></div>
+ <h3>Notícias salvas para ler sem internet</h3>
+ <ul id="salvas"></ul>
+</div></div>
 
 <script>
 {
@@ -262,10 +298,11 @@ const quando=n=>{const a=agoraF(),hoje=`${a.year}-${a.month}-${a.day}`;const d=S
 const pic=(n,cls="pic")=>{const src=n.img&&okU(n.img)?n.img:(loc(n.sv)?n.sv:"");const tipo=n.img?(n.cred?"Foto: "+n.cred:"Foto"):"Ilustração";
  return `<a class="${cls}" href="${esc(link(n))}"${ext(n)?' target="_blank" rel="noopener"':""} tabindex="-1" aria-hidden="true">${src?`<img src="${esc(src)}" alt="" loading="lazy" decoding="async">`:""}<small>${esc(tipo)}</small></a>`};
 const tag=n=>`<span>${n.ex?'<span class="exc">EXCLUSIVO</span>':""}<span class="tag" style="--c:${COR[n.c]||"#13306f"}">${esc(n.c||"Notícia")}</span></span>`;
+const sv=n=>window.NOapp&&NOapp.app&&NOapp.seguro(n.p)?`<button class="salva" type="button" data-p="${esc(n.p)}" aria-pressed="${NOapp.salvo(n.p)}">${NOapp.salvo(n.p)?"✓ Salva":"🔖 Salvar"}</button>`:"";
 const zap=n=>`<a class="zap" href="https://wa.me/?text=${encodeURIComponent((n.t||"")+"\n"+(loc(n.p)?SITE+n.p:(okU(n.u)?n.u:SITE)))}" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp: ${esc(n.t)}">Compartilhar</a>`;
 const tit=n=>`<a href="${esc(link(n))}"${ext(n)?' target="_blank" rel="noopener"':""}>${esc(n.t)}</a>`;
 const fonte=n=>`${esc(n.ex?"Noticiário Oeirense":n.f)}${n.a?" · Por "+esc(n.a):""}`;
-const card=n=>`<article class="card">${pic(n)}<div class="ct">${tag(n)}<h3>${tit(n)}</h3><p>${esc(n.s)}</p><div class="mr"><span class="meta">${fonte(n)} · ${esc(quando(n))}</span>${zap(n)}</div></div></article>`;
+const card=n=>`<article class="card">${pic(n)}<div class="ct">${tag(n)}<h3>${tit(n)}</h3><p>${esc(n.s)}</p><div class="mr"><span class="meta">${fonte(n)} · ${esc(quando(n))}</span>${zap(n)}${sv(n)}</div></div></article>`;
 const mini=n=>`<article class="mini">${pic(n)}<div class="ct">${tag(n)}<h3>${tit(n)}</h3><span class="meta">${esc(quando(n))}</span></div></article>`;
 const ordem=(a,b)=>(String(b.d)+String(b.h||"")).localeCompare(String(a.d)+String(a.h||""));
 
@@ -352,11 +389,45 @@ function confere(){if(document.visibilityState&&document.visibilityState!=="visi
  fetch("dados.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(D=>{AOVIVO=D.aovivo||null;live();const v=chaves(ATUAL);const q=[...chaves(D)].filter(k=>!v.has(k)).length;
   if(q>0){NOVO=D;const b=$("#novas");b.textContent=q===1?"🔔 1 notícia nova · toque para ver":`🔔 ${q} notícias novas · toque para ver`;b.hidden=false}}).catch(()=>{})}
 setInterval(confere,60000);
+/* app: opções só do app, aviso para baixar e notificações */
+(function(){const A=()=>window.NOapp||{app:false};
+ const doD=()=>{const a=A();
+  if(a.app){$("#fab").hidden=false}
+  else{let fechado=false;try{fechado=localStorage.getItem("no-baixe")==="1"}catch(e){}if(!fechado)$("#baixe").hidden=false}};
+ $("#baixeFecha").onclick=()=>{$("#baixe").hidden=true;try{localStorage.setItem("no-baixe","1")}catch(e){}};
+ const salvas=()=>{const l=A().lista?A().lista():[];$("#salvas").innerHTML=l.length?l.map(x=>`<li><a href="${esc(x.p)}">${esc(x.t)}</a><button type="button" data-tira="${esc(x.p)}">Tirar</button></li>`).join(""):'<li class="st">Nenhuma ainda. Toque em "🔖 Salvar" numa notícia.</li>'};
+ const marcaFs=()=>{const f=A().tamanho?A().tamanho():100;document.querySelectorAll("#fsLin [data-fs]").forEach(b=>b.setAttribute("aria-pressed",String(+b.dataset.fs===f)))};
+ let N=null;const notif=()=>N||(N=new Function("u","return import(u)")("./notificacoes.js"));
+ const estadoNotif=async()=>{const b=$("#nBot"),st=$("#nSt");try{const m=await notif();
+   if(!m.pronto()){b.hidden=true;st.textContent="As notificações vão ser ligadas em breve.";return}
+   b.hidden=false;
+   if(m.iphone()&&!m.instalado()){b.disabled=true;st.textContent="No iPhone, adicione o Noticiário à Tela de Início para receber notificações.";return}
+   if(!m.suportado()){b.disabled=true;st.textContent="Este aparelho não aceita notificações.";return}
+   b.disabled=false;b.textContent=m.ligado()?"Desligar as notificações":"Receber notificação de notícia nova";
+   st.textContent=m.ligado()?"Ligadas: você recebe um aviso a cada notícia nova (menos das 23h às 6h).":""}catch(e){b.hidden=true;st.textContent="Não consegui carregar as notificações agora."}};
+ $("#nBot").onclick=async()=>{const b=$("#nBot"),st=$("#nSt");b.disabled=true;st.textContent="Um momento…";
+  try{const m=await notif();if(m.ligado()){await m.desligar();st.textContent="Notificações desligadas."}else{await m.ligar();st.textContent="Pronto! Você vai receber um aviso a cada notícia nova."}}
+  catch(e){st.textContent="Não deu certo: "+(e&&e.message?e.message:"tente de novo")+"."}
+  b.disabled=false;estadoNotif()};
+ const abre=()=>{salvas();marcaFs();estadoNotif();$("#painel").hidden=false;$("#pFecha").focus()};
+ const fecha=()=>{$("#painel").hidden=true;$("#fab").focus()};
+ $("#fab").onclick=abre;$("#pFecha").onclick=fecha;
+ $("#painel").addEventListener("click",e=>{if(e.target.id==="painel")fecha();const f=e.target.closest&&e.target.closest("[data-fs]");if(f){A().tamanho(+f.dataset.fs);marcaFs()}
+  const t=e.target.closest&&e.target.closest("[data-tira]");if(t){A().remover(t.dataset.tira);salvas();document.querySelectorAll(`.salva[data-p="${CSS.escape(t.dataset.tira)}"]`).forEach(b=>{b.setAttribute("aria-pressed","false");b.textContent="🔖 Salvar"})}});
+ document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("#painel").hidden)fecha()});
+ document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest(".salva");if(!b)return;const p=b.dataset.p,a=A();
+  if(a.salvo(p)){a.remover(p);b.setAttribute("aria-pressed","false");b.textContent="🔖 Salvar";return}
+  const L=(ATUAL&&ATUAL.noticias)||[];const n=L.find(x=>x.p===p)||{p:p,t:""};b.textContent="Salvando…";
+  a.salvar(n).then(()=>{b.setAttribute("aria-pressed","true");b.textContent="✓ Salva"})});
+ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",doD);else setTimeout(doD,0);
+})();
+
 $("#novas").onclick=()=>{if(NOVO){ATUAL=NOVO;render(NOVO);NOVO=null}$("#novas").hidden=true;scrollTo(0,0)};
 window.__render=render;
 fetch("dados.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(D=>{ATUAL=D;render(D)}).catch(()=>fetch("dados.json").then(r=>r.json()).then(D=>{ATUAL=D;render(D)}).catch(()=>{$("#mch").innerHTML='<div class="vazio">Não consegui carregar as notícias. Confira a internet e recarregue.</div>'}));
 try{if("serviceWorker" in navigator&&location.protocol==="https:")addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))}catch(e){}
 }
 </script>
+<script src="app.js"></script>
 </body>
 </html>

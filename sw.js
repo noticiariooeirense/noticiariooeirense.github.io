@@ -1,8 +1,8 @@
 /* Noticiário Oeirense: funciona como app e abre sem internet com as últimas notícias guardadas */
-const V="no-v54";
-const SHELL=["./","./index.html","./dados.json","./leve.html","./privacidade.html","./enviar.html","./quem-somos.html","./moderacao.json","./no-icone-180.png","./no-icone-192.png","./no-icone-512.png","./manifest.webmanifest"];
+const V="no-v55";
+const SHELL=["./","./index.html","./dados.json","./leve.html","./privacidade.html","./enviar.html","./quem-somos.html","./moderacao.json","./app.js","./baixar.html","./404.html","./no-icone-180.png","./no-icone-192.png","./no-icone-512.png","./manifest.webmanifest"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()))});
-self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
+self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V&&k!=="no-salvos").map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 const put=(key,res)=>{if(res&&res.ok){const cp=res.clone();caches.open(V).then(c=>c.put(key,cp))}return res};
 /* guarda as últimas 24 notícias (página + ilustração) para ler sem internet */
 const guardar=res=>{try{res.clone().json().then(d=>{const urls=[];(d.noticias||[]).slice(0,24).forEach(n=>{if(n.p)urls.push("./"+n.p);if(n.sv)urls.push("./"+n.sv)});caches.open(V).then(c=>Promise.all(urls.map(u=>c.match(u).then(m=>m||fetch(u).then(r=>r.ok&&c.put(u,r)).catch(()=>{})))))}).catch(()=>{})}catch(x){}return res};
@@ -19,3 +19,12 @@ self.addEventListener("fetch",e=>{
     e.respondWith(caches.match(r,{ignoreSearch:true}).then(m=>m||fetch(r).then(res=>put(r,res))));return}
   if(/(^|\.)fonts\.(googleapis|gstatic)\.com$/.test(u.hostname)){e.respondWith(caches.match(r).then(m=>m||fetch(r).then(res=>put(r,res))))}
 });
+
+/* notificação de notícia nova (mandada pelo robô do GitHub pelo Firebase) */
+const mesmoSite=u=>{try{const x=new URL(u,self.location.origin);return x.origin===self.location.origin?x.href:self.location.origin+"/"}catch(e){return self.location.origin+"/"}};
+self.addEventListener("push",e=>{let j={};try{j=e.data?e.data.json():{}}catch(x){j={}}
+  const d=j.data||{},n=j.notification||{};
+  const titulo=String(d.titulo||n.title||"Noticiário Oeirense").slice(0,120),corpo=String(d.corpo||n.body||"Tem notícia nova no site.").slice(0,240);
+  e.waitUntil(self.registration.showNotification(titulo,{body:corpo,icon:"./no-icone-192.png",badge:"./no-icone-192.png",tag:String(d.id||"noticia"),data:{url:mesmoSite(d.url||"./")}}))});
+self.addEventListener("notificationclick",e=>{e.notification.close();const url=(e.notification.data&&e.notification.data.url)||self.location.origin+"/";
+  e.waitUntil(clients.matchAll({type:"window",includeUncontrolled:true}).then(cs=>{for(const c of cs){if(c.url===url&&"focus" in c)return c.focus()}return clients.openWindow(url)}))});
