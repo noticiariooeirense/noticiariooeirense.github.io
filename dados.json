@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T20:57:00-03:00",
+ "atualizado": "2026-12-12T21:07:00-03:00",
  "noticias": [
   {
    "c": "Cultura",
@@ -719,6 +719,20 @@
  "voz_t": "c254f55396",
  "urgente": [
   {
+   "t": "Premiê da Bélgica renuncia em meio à falta de acordo sobre orçamento",
+   "s": "Ainda não está claro se haverá novas eleições; contudo, qualquer pleito poderia resultar em meses de negociações antes que um novo governo pudesse ser formado",
+   "u": "https://www.cnnbrasil.com.br/internacional/premie-da-belgica-renuncia-em-meio-a-falta-de-acordo-sobre-orcamento/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T20:55:00-03:00"
+  },
+  {
+   "t": "Explosão na Sérvia: Autoridades alertam contra uso da água de torneiras",
+   "s": "Município de Obrenovac também informou que 12 caminhões-pipa com água potável foram disponibilizados para a região",
+   "u": "https://www.cnnbrasil.com.br/internacional/explosao-na-servia-autoridades-alertam-contra-uso-da-agua-de-torneiras/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T20:46:00-03:00"
+  },
+  {
    "t": "Temporal provoca alagamentos e deslizamentos em Barra Alegre, distrito de Bom Jardim",
    "s": "Chuva alaga ruas de Bom Jardim Um forte temporal provocou alagamentos e deslizamentos de terra no distrito de Barra Alegre, em Bom Jardim, na Região Serrana do...",
    "u": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/12/temporal-provoca-alagamentos-e-deslizamentos-em-barra-alegre-distrito-de-bom-jardim.ghtml",
@@ -759,23 +773,27 @@
    "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/servia-decreta-luto-nacional-de-tres-dias-apos-explosao-em-fabrica",
    "f": "Agência Brasil",
    "dt": "2026-12-12T14:48:00-03:00"
-  },
-  {
-   "t": "Primeiro-ministro da Bélgica renuncia e aprofunda crise política no país",
-   "s": "Primeiro-ministro da Bélgica, Bart De Wever, renuncia ao cargo.",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/12/primeiro-ministro-da-belgica-renuncia-e-aprofunda-crise-politica-no-pais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T11:54:00-03:00"
-  },
-  {
-   "t": "Imagens de drones mostram incêndio após explosão em fábrica na Sérvia",
-   "s": "Pelo menos 11 pessoas morreram e mais de 1.600 ficaram feridas na tragédia perto de Belgrado, capital do país europeu",
-   "u": "https://www.cnnbrasil.com.br/internacional/imagens-de-drones-mostram-incendio-apos-explosao-em-fabrica-na-servia/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T10:59:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Morre um dos tripulantes resgatados de naufrágio no Rio Grande do Sul; Marinha busca por 15 desaparecidos",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/morre-um-dos-tripulantes-resgatados-de-naufragio-no-rio-grande-do-sul.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T21:01:00-03:00"
+  },
+  {
+   "t": "Premiê da Bélgica renuncia em meio à falta de acordo sobre orçamento",
+   "u": "https://www.cnnbrasil.com.br/internacional/premie-da-belgica-renuncia-em-meio-a-falta-de-acordo-sobre-orcamento/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T20:55:00-03:00"
+  },
+  {
+   "t": "Explosão na Sérvia: Autoridades alertam contra uso da água de torneiras",
+   "u": "https://www.cnnbrasil.com.br/internacional/explosao-na-servia-autoridades-alertam-contra-uso-da-agua-de-torneiras/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T20:46:00-03:00"
+  },
   {
    "t": "Turistas permanecem mais de 5 noites em Cabedelo e João Pessoa, aponta pesquisa",
    "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/12/turistas-permanecem-mais-de-5-noites-em-cabedelo-e-joao-pessoa-aponta-pesquisa.ghtml",
@@ -937,24 +955,6 @@
    "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/12/forca-tarefa-de-fiscalizacao-fecha-sete-adegas-com-documentacao-irregular-em-jundiai.ghtml",
    "f": "g1",
    "dt": "2026-12-12T19:21:00-03:00"
-  },
-  {
-   "t": "Assista ao JAP2 deste sábado (12)",
-   "u": "https://g1.globo.com/ap/ao-vivo/assista-ao-jap1-deste-sabado-12.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T19:20:00-03:00"
-  },
-  {
-   "t": "Câmera flagra momento em que socorrista cai de prancha e desaparece no mar de Copacabana; VÍDEO",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/camera-flagra-momento-em-que-socorrista-cai-de-prancha-e-desaparece-no-mar-de-copacabana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T19:20:00-03:00"
-  },
-  {
-   "t": "Preso pela morte do prefeito de Rio Bonito confessa crime e diz que tinha desavença há duas décadas com Marcos Abrahão",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/preso-pela-morte-do-prefeito-de-rio-bonito-confessa-crime-e-diz-que-tinha-desavenca-ha-duas-decadas-com-marcos-abrahao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T19:19:00-03:00"
   }
  ]
 }
