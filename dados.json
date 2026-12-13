@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T03:42:00-03:00",
+ "atualizado": "2026-12-13T03:43:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "Lula embarca para o G20, nos Estados Unidos, neste domingo (13)",
+   "u": "https://www.cnnbrasil.com.br/politica/lula-embarca-para-o-g20-nos-estados-unidos-neste-domingo-13/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T03:40:00-03:00"
+  },
+  {
    "t": "Unesp 2027: 2ª fase do vestibular acontece neste domingo e segunda-feira",
    "u": "https://www.cnnbrasil.com.br/educacao/unesp-2027-2a-fase-do-vestibular-acontece-neste-domingo-e-segunda-feira/",
    "f": "CNN Brasil",
@@ -947,12 +953,6 @@
   {
    "t": "Buscas por 15 desaparecidos após naufrágio no RS se estendem por área de 6 mil km²; saiba como Marinha e FAB atuam",
    "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/13/buscas-desaparecidos-naufragi-rs-saiba-como-marinha-fab.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T00:00:00-03:00"
-  },
-  {
-   "t": "Vinícola permite que clientes adotem videiras e tenham vinho próprio",
-   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/13/vinicola-permite-que-clientes-adotem-videiras-e-tenham-vinho-proprio.ghtml",
    "f": "g1",
    "dt": "2026-12-13T00:00:00-03:00"
   }
