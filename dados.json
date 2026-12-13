@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T10:08:00-03:00",
+ "atualizado": "2026-12-13T10:18:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,10 +777,94 @@
  ],
  "nacional": [
   {
+   "t": "Dois homens são mortos a tiros no intervalo de uma hora no mesmo bairro, em Santa Rita",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/13/dois-homens-sao-mortos-a-tiros-mesmo-bairro-em-santa-rita.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T10:11:00-03:00"
+  },
+  {
+   "t": "'Aqui encontrei minha paz': viúva revela o que dizia marido morto por raio em praia de SP",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/13/aqui-encontrei-minha-paz-viuva-revela-o-que-dizia-marido-morto-por-raio-em-praia-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T10:10:00-03:00"
+  },
+  {
+   "t": "Terras raras: mineradora prevê investir R$ 4,17 bilhões na construção de nova planta em Goiás",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/13/terras-raras-mineradora-preve-investir-r-417-bilhoes-na-construcao-de-nova-planta-em-goias.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T10:08:00-03:00"
+  },
+  {
+   "t": "Leão XIV anuncia primeira nomeação de novos cardeais do papado",
+   "u": "https://www.cnnbrasil.com.br/internacional/leao-xiv-anuncia-primeira-nomeacao-de-novos-cardeais-do-papado/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T10:07:00-03:00"
+  },
+  {
+   "t": "Trump recebe líderes do G20 em resort de luxo enquanto adia tensões globais",
+   "u": "https://www.cnnbrasil.com.br/internacional/trump-recebe-lideres-do-g20-em-resort-de-luxo-enquanto-adia-tensoes-globais/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T10:06:00-03:00"
+  },
+  {
+   "t": "Meta da inflação está longe e BC deve manter Selic alta, diz economista",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/meta-da-inflacao-esta-longe-e-bc-deve-manter-selic-alta-diz-economista/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T10:05:00-03:00"
+  },
+  {
+   "t": "Imprensa estrangeira pede a Eisenkot retorno do acesso a Gaza",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/13/imprensa-estrangeira-pede-a-eisenkot-retorno-do-acesso-a-gaza.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T10:03:00-03:00"
+  },
+  {
+   "t": "Por que Kaliningrado é alvo de tensões crescentes na Europa? Entenda",
+   "u": "https://www.cnnbrasil.com.br/internacional/por-que-kaliningrado-e-alvo-de-tensoes-crescentes-na-europa-entenda/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T10:02:00-03:00"
+  },
+  {
+   "t": "Como melhorar sua vida financeira com hábitos mais saudáveis?",
+   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/como-melhorar-sua-vida-financeira-com-habitos-mais-saudaveis/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T10:00:00-03:00"
+  },
+  {
+   "t": "Como lavar a garrafa térmica e eliminar o cheiro de café",
+   "u": "https://www.cnnbrasil.com.br/comportamento/casa-e-decoracao/como-lavar-a-garrafa-termica-e-eliminar-o-cheiro-de-cafe/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T10:00:00-03:00"
+  },
+  {
+   "t": "Mais drones e menos tanques: Novas tecnologias moldam exército da Dinamarca",
+   "u": "https://www.cnnbrasil.com.br/internacional/mais-drones-e-menos-tanques-novas-tecnologias-moldam-exercito-da-dinamarca/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T10:00:00-03:00"
+  },
+  {
+   "t": "Bunkers gigantes na Polônia abrigavam o trem blindado de Hitler",
+   "u": "https://www.cnnbrasil.com.br/internacional/bunkers-gigantes-na-polonia-abrigavam-o-trem-blindado-de-hitler/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T10:00:00-03:00"
+  },
+  {
+   "t": "Zelensky critica parceiros que “recebem a Rússia de braços abertos”",
+   "u": "https://www.cnnbrasil.com.br/internacional/zelensky-critica-parceiros-que-recebem-a-russia-de-bracos-abertos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T09:55:00-03:00"
+  },
+  {
    "t": "Ponte sobre o Rio Iguatemi é interditada após cabeceira começar a ceder na MS-180",
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/13/ponte-sobre-o-rio-iguatemi-e-interditada-apos-cabeceira-comecar-a-ceder-na-ms-180.ghtml",
    "f": "g1",
    "dt": "2026-12-13T09:55:00-03:00"
+  },
+  {
+   "t": "Alcaraz vence Guto Miguel em exibição no São Paulo Super Match",
+   "u": "https://www.cnnbrasil.com.br/esportes/tenis/alcaraz-vence-guto-miguel-em-exibicao-no-sao-paulo-super-match/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T09:51:00-03:00"
   },
   {
    "t": "Aprenda a fazer o 'Peixe Abençoado': filé de beijupirá com molho de capim-santo e arroz de sururu",
@@ -871,90 +955,6 @@
    "u": "https://www.cnnbrasil.com.br/esportes/futebol/kaio-jorge-e-gabigol-quem-foi-o-melhor-em-2026/",
    "f": "CNN Brasil",
    "dt": "2026-12-13T09:17:00-03:00"
-  },
-  {
-   "t": "River Plate conquista Campeonato Argentino nos pênaltis",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/river-plate-conquista-campeonato-argentino-nos-penaltis/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T09:13:00-03:00"
-  },
-  {
-   "t": "Lula embarca neste domingo para o G20 nos EUA; presidente terá reuniões com Xi Jinping e sindicalistas americanos",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/13/lula-embarca-neste-domingo-para-o-g20-nos-eua-presidente-tera-reunioes-com-xi-jinping-e-sindicalistas-americanos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T09:10:00-03:00"
-  },
-  {
-   "t": "Mundial de Vôlei: Osasco perde para turcos e dá adeus",
-   "u": "https://www.cnnbrasil.com.br/esportes/volei/mundial-de-volei-osasco-perde-para-turcos-e-da-adeus/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T09:08:00-03:00"
-  },
-  {
-   "t": "Internacional: os desafios de Roberto Melo na presidência",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/internacional-futebol/internacional-os-desafios-de-roberto-melo-na-presidencia/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T09:05:00-03:00"
-  },
-  {
-   "t": "Moradores de Teerã sofrem com aumento do custo de vida em meio à guerra",
-   "u": "https://www.cnnbrasil.com.br/internacional/moradores-de-teera-sofrem-com-aumento-do-custo-de-vida-em-meio-a-guerra/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T09:00:00-03:00"
-  },
-  {
-   "t": "Construtora com décadas de mercado: impacto no projeto, obra e pós-entrega",
-   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/construtora-com-decadas-de-mercado-impacto-no-projeto-obra-e-pos-entrega/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T09:00:00-03:00"
-  },
-  {
-   "t": "Mutirão de empregos para mulheres oferece mais de 280 vagas em Mogi das Cruzes",
-   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/concursos-e-emprego/noticia/2026/12/13/mutirao-de-empregos-para-mulheres-oferece-mais-de-280-vagas-em-mogi-das-cruzes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T09:00:00-03:00"
-  },
-  {
-   "t": "Mulher morre atropelada na faixa de pedestres após carro invadir terminal do transporte coletivo de Campo Grande",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/13/mulher-morre-atropelada-na-faixa-de-pedestres-apos-carro-invadir-terminal-do-transporte-coletivo-de-campo-grande.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T08:59:00-03:00"
-  },
-  {
-   "t": "Palmeiras traça planejamento para 2027 no mercado",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/palmeiras-traca-planejamento-para-2027-no-mercado/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T08:58:00-03:00"
-  },
-  {
-   "t": "Papa Leão XIV anuncia primeiros novos cardeais de seu pontificado",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/13/papa-leao-xiv-anuncia-novos-cardeais-de-seu-pontificado.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T08:45:00-03:00"
-  },
-  {
-   "t": "Acidente com ônibus deixa um morto e 47 feridos na descida da Serra das Araras",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/13/acidente-com-onibus-deixa-morto-e-feridos-na-descida-da-serra-das-araras.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T08:45:00-03:00"
-  },
-  {
-   "t": "Rastreador ajuda polícia a localizar caminhão com 38 geladeiras roubadas em Maracanaú; três são presos",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/13/rastreador-ajuda-policia-a-localizar-caminhao-com-38-geladeiras-roubadas-em-maracanau.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T08:42:00-03:00"
-  },
-  {
-   "t": "Inscrições para concurso da Prefeitura de Natuba, PB, com mais de 140 vagas, terminam neste domingo (13)",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/13/inscricoes-para-concurso-da-prefeitura-de-natuba-pb-com-mais-de-140-vagas-terminam-neste-domingo-13.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T08:38:00-03:00"
-  },
-  {
-   "t": "Homem nu invade quarto de menina de 6 anos durante a madrugada no interior de SP",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/13/homem-nu-invade-quarto-de-menina-de-6-anos-durante-a-madrugada-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T08:32:00-03:00"
   }
  ]
 }
