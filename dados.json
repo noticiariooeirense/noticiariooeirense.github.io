@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T15:24:00-03:00",
+ "atualizado": "2026-12-13T15:34:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,24 @@
  ],
  "nacional": [
   {
+   "t": "Corpo de homem que desapareceu após pular em rio é encontrado no litoral do PI",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/13/corpo-homem-desapareceu-encontrado.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T15:25:00-03:00"
+  },
+  {
+   "t": "VÍDEO: Segurança Presente salva bebê de um mês engasgado em Barra Mansa",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/13/seguranca-presente-salva-bebe-de-um-mes-engasgado-em-barra-mansa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T15:22:00-03:00"
+  },
+  {
+   "t": "Caravana de Natal reúne motociclistas e veículos antigos em Campos para arrecadar brinquedos",
+   "u": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/13/caravana-de-natal-reune-motociclistas-e-veiculos-antigos-em-campos-para-arrecadar-brinquedos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T15:22:00-03:00"
+  },
+  {
    "t": "Homem despenca de mais de 10 metros ao fazer fotos em cachoeira e é resgatado por força-tarefa após 6 horas em MS",
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/13/homem-despenca-de-mais-de-10-metros-ao-fazer-fotos-em-cachoeira-e-e-resgatado-por-forca-tarefa-apos-6-horas-em-ms.ghtml",
    "f": "g1",
@@ -937,24 +955,6 @@
    "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/13/homem-fica-ferido-apos-ser-esfaqueado-durante-discussao-entre-vizinhos-em-botucatu.ghtml",
    "f": "g1",
    "dt": "2026-12-13T14:13:00-03:00"
-  },
-  {
-   "t": "Inmet emite três alertas de tempestade para o Sul; RS tem risco máximo",
-   "u": "https://www.cnnbrasil.com.br/nacional/sul/inmet-emite-tres-alertas-de-tempestade-para-o-sul-rs-tem-risco-maximo/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T14:11:00-03:00"
-  },
-  {
-   "t": "Carro de luxo bate em semáforo e fica destruído no litoral de SP; VÍDEO",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/13/carro-de-luxo-bate-em-semaforo-e-fica-destruido-no-litoral-de-sp-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T14:10:00-03:00"
-  },
-  {
-   "t": "Vitória é a capital do Brasil com maior separação entre brancos e pretos, diz pesquisa",
-   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/13/vitoria-e-a-capital-do-brasil-com-maior-separacao-entre-brancos-e-pretos-diz-pesquisa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T14:06:00-03:00"
   }
  ]
 }
