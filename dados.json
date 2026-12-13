@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T21:07:00-03:00",
+ "atualizado": "2026-12-12T21:17:00-03:00",
  "noticias": [
   {
    "c": "Cultura",
@@ -873,6 +873,12 @@
    "dt": "2026-12-12T19:46:00-03:00"
   },
   {
+   "t": "Assista ao JAP2 deste sábado (12)",
+   "u": "https://g1.globo.com/ap/ao-vivo/assista-ao-jap1-deste-sabado-12.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T19:45:00-03:00"
+  },
+  {
    "t": "Ônibus com decoração natalina pega fogo na Bahia",
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/onibus-pega-fogo-na-bahia.ghtml",
    "f": "g1",
@@ -949,12 +955,6 @@
    "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-boa-noite-espirito-santo.ghtml",
    "f": "g1",
    "dt": "2026-12-12T19:22:00-03:00"
-  },
-  {
-   "t": "Força-tarefa de fiscalização fecha sete adegas com documentação irregular em Jundiaí",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/12/forca-tarefa-de-fiscalizacao-fecha-sete-adegas-com-documentacao-irregular-em-jundiai.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T19:21:00-03:00"
   }
  ]
 }
