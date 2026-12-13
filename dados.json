@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T12:56:00-03:00",
+ "atualizado": "2026-12-13T13:01:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "De primeira viagem a terceira tentativa: jovens contam expectativas para a 2ª fase da Unesp",
+   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/13/de-primeira-viagem-a-terceira-tentativa-jovens-contam-expectativas-para-a-2a-fase-da-unesp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T12:51:00-03:00"
+  },
+  {
    "t": "Morre idoso que caiu de triciclo em avenida de Campinas",
    "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/13/morre-idoso-que-caiu-de-triciclo-em-avenida-de-campinas.ghtml",
    "f": "g1",
@@ -949,12 +955,6 @@
    "u": "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/13/ivete-chama-fa-no-palco-e-vozeirao-impressiona-em-feat-com-musica-gospel-em-campinas.ghtml",
    "f": "g1",
    "dt": "2026-12-13T11:51:00-03:00"
-  },
-  {
-   "t": "Classe executiva supera 1ª classe e vira problema bilionário para aéreas",
-   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/classe-executiva-supera-1a-classe-e-vira-problema-bilionario-para-aereas/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T11:49:00-03:00"
   }
  ]
 }
