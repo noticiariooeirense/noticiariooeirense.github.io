@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T20:41:00-03:00",
+ "atualizado": "2026-12-13T20:50:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -523,8 +523,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612131940",
- "voz_t": "de1026bb52",
+ "voz": "202612132050",
+ "voz_t": "5fa6df2caf",
  "urgente": [
   {
    "t": "Acidente entre carreta e carro deixa 5 feridos e interdita totalmente trecho da BR-101, em Rio das Ostras",
@@ -584,6 +584,24 @@
   }
  ],
  "nacional": [
+  {
+   "t": "Isso é Fantástico — Tati Machado e a emoção de ser mãe, um ano e meio depois de perder o Rael",
+   "u": "https://g1.globo.com/fantastico/podcast/isso-e-fantastico/noticia/2026/12/13/isso-e-fantastico-tati-machado-e-a-emocao-de-ser-mae-um-ano-e-meio-depois-de-perder-o-rael.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T20:42:00-03:00"
+  },
+  {
+   "t": "OPAS alerta para impacto do El Niño na saúde da América Latina",
+   "u": "https://www.cnnbrasil.com.br/nacional/brasil/opas-alerta-para-impacto-do-el-nino-na-saude-da-america-latina/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T20:42:00-03:00"
+  },
+  {
+   "t": "Motociclista perde o controle da direção e atropela sete pessoas na Orla da Atalaia em Aracaju",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/13/acidente-orla-aracaju.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T20:40:00-03:00"
+  },
   {
    "t": "Três homens são presos após invadirem mosteiro e renderem monges na Rocinha, diz PM",
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/13/invasao-mosteiro-gavea.ghtml",
@@ -745,24 +763,6 @@
    "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/13/grave-acidente-mata-dois-jovens-e-deixa-outro-ferido-em-rodovia-no-interior-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-13T18:32:00-03:00"
-  },
-  {
-   "t": "Transporte coletivo de Sorocaba passa a aceitar pagamentos por Pix em ônibus e terminais",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/13/transporte-coletivo-de-sorocaba-passa-a-aceitar-pagamentos-por-pix-em-onibus-e-terminais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T18:30:00-03:00"
-  },
-  {
-   "t": "Temporal deixa ruas intransitáveis e provoca queda de árvores em Nova Friburgo",
-   "u": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/13/temporal-deixa-ruas-intransitaveis-e-provoca-queda-de-arvores-em-nova-friburgo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T18:26:00-03:00"
-  },
-  {
-   "t": "Homem é preso suspeito de agredir companheira após ela se recusar a entregar dinheiro de benefícios no PI",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/13/preso-agredir-companheira.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T18:26:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -781,7 +781,10 @@
    "p": "n/119-disputa-entre-piaui-e-ceara-na-serra-da-ibiapaba-segue-sem-data-de-jul.html",
    "pi": "n/119-a2.jpg",
    "ig": "n/119-ig.jpg",
-   "sv": "n/119.svg"
+   "sv": "n/119.svg",
+   "motivo": [
+    "Crime, morte, acidente ou processo: precisa de revisão humana"
+   ]
   },
   {
    "c": "Polícia",
@@ -797,7 +800,10 @@
    "p": "n/116-policia-militar-apreende-arma-de-fogo-no-bairro-varzea-em-oeiras.html",
    "pi": "n/116-a2.jpg",
    "ig": "n/116-ig.jpg",
-   "sv": "n/116.svg"
+   "sv": "n/116.svg",
+   "motivo": [
+    "Crime, morte, acidente ou processo: precisa de revisão humana"
+   ]
   },
   {
    "c": "Polícia",
@@ -813,7 +819,10 @@
    "p": "n/109-moradores-do-entorno-do-caic-denunciam-sucessivos-furtos-em-oeiras.html",
    "pi": "n/109-a2.jpg",
    "ig": "n/109-ig.jpg",
-   "sv": "n/109.svg"
+   "sv": "n/109.svg",
+   "motivo": [
+    "Crime, morte, acidente ou processo: precisa de revisão humana"
+   ]
   },
   {
    "c": "Polícia",
@@ -829,7 +838,10 @@
    "p": "n/103-premio-marcas-essenciais-2026-celebra-profissionais-e-empresas-que-se.html",
    "pi": "n/103-a2.jpg",
    "ig": "n/103-ig.jpg",
-   "sv": "n/103.svg"
+   "sv": "n/103.svg",
+   "motivo": [
+    "Crime, morte, acidente ou processo: precisa de revisão humana"
+   ]
   },
   {
    "c": "Polícia",
@@ -845,7 +857,10 @@
    "p": "n/102-piaui-confirma-10-casos-de-mpox-em-2026-e-investiga-outros-34-paciente.html",
    "pi": "n/102-a2.jpg",
    "ig": "n/102-ig.jpg",
-   "sv": "n/102.svg"
+   "sv": "n/102.svg",
+   "motivo": [
+    "Crime, morte, acidente ou processo: precisa de revisão humana"
+   ]
   },
   {
    "c": "Polícia",
@@ -861,7 +876,10 @@
    "p": "n/100-homem-fica-gravemente-ferido-em-acidente-de-moto-em-oeiras.html",
    "pi": "n/100-a2.jpg",
    "ig": "n/100-ig.jpg",
-   "sv": "n/100.svg"
+   "sv": "n/100.svg",
+   "motivo": [
+    "Crime, morte, acidente ou processo: precisa de revisão humana"
+   ]
   },
   {
    "c": "Polícia",
@@ -877,7 +895,10 @@
    "p": "n/99-homem-de-32-anos-sofre-multiplas-fraturas-no-rosto-apos-acidente-de-mo.html",
    "pi": "n/99-a2.jpg",
    "ig": "n/99-ig.jpg",
-   "sv": "n/99.svg"
+   "sv": "n/99.svg",
+   "motivo": [
+    "Crime, morte, acidente ou processo: precisa de revisão humana"
+   ]
   },
   {
    "c": "Cidade",
@@ -893,7 +914,10 @@
    "p": "n/93-cmdca-de-oeiras-abre-edital-de-r-25-mil-para-projetos-voltados-a-crian.html",
    "pi": "n/93-a2.jpg",
    "ig": "n/93-ig.jpg",
-   "sv": "n/93.svg"
+   "sv": "n/93.svg",
+   "motivo": [
+    "Crime, morte, acidente ou processo: precisa de revisão humana"
+   ]
   },
   {
    "c": "Polícia",
@@ -909,7 +933,10 @@
    "p": "n/84-policia-prende-suspeito-de-agredir-companheira-em-pio-ix.html",
    "pi": "n/84-a2.jpg",
    "ig": "n/84-ig.jpg",
-   "sv": "n/84.svg"
+   "sv": "n/84.svg",
+   "motivo": [
+    "Crime, morte, acidente ou processo: precisa de revisão humana"
+   ]
   },
   {
    "c": "Polícia",
@@ -925,7 +952,10 @@
    "p": "n/77-suspeito-de-ameacar-a-propria-mae-e-detido-em-elesbao-veloso.html",
    "pi": "n/77-a2.jpg",
    "ig": "n/77-ig.jpg",
-   "sv": "n/77.svg"
+   "sv": "n/77.svg",
+   "motivo": [
+    "Crime, morte, acidente ou processo: precisa de revisão humana"
+   ]
   },
   {
    "c": "Polícia",
@@ -941,7 +971,11 @@
    "p": "n/68-policia-investiga-maus-tratos-contra-dois-irmaos-no-piaui.html",
    "pi": "n/68-a2.jpg",
    "ig": "n/68-ig.jpg",
-   "sv": "n/68.svg"
+   "sv": "n/68.svg",
+   "motivo": [
+    "Pode identificar criança ou adolescente em caso de crime ou violência. ECA, art. 143 e 247",
+    "Assunto sensível: crime, morte, acidente ou processo"
+   ]
   },
   {
    "c": "Polícia",
@@ -957,7 +991,10 @@
    "p": "n/63-operacao-no-piaui-mira-esquema-de-trafico-e-lavagem-de-dinheiro.html",
    "pi": "n/63-a2.jpg",
    "ig": "n/63-ig.jpg",
-   "sv": "n/63.svg"
+   "sv": "n/63.svg",
+   "motivo": [
+    "Crime, morte, acidente ou processo: precisa de revisão humana"
+   ]
   },
   {
    "c": "Polícia",
@@ -973,7 +1010,10 @@
    "p": "n/46-acidente-entre-floriano-e-jerumenha-deixa-um-homem-morto.html",
    "pi": "n/46-a2.jpg",
    "ig": "n/46-ig.jpg",
-   "sv": "n/46.svg"
+   "sv": "n/46.svg",
+   "motivo": [
+    "Crime, morte, acidente ou processo: precisa de revisão humana"
+   ]
   },
   {
    "c": "Polícia",
@@ -989,7 +1029,10 @@
    "p": "n/52-world-viagens-e-consultoria-celebra-um-ano-de-sede-fisica-em-oeiras-co.html",
    "pi": "n/52-a2.jpg",
    "ig": "n/52-ig.jpg",
-   "sv": "n/52.svg"
+   "sv": "n/52.svg",
+   "motivo": [
+    "Crime, morte, acidente ou processo: precisa de revisão humana"
+   ]
   },
   {
    "c": "Polícia",
@@ -1005,7 +1048,10 @@
    "p": "n/47-policia-prende-homem-pela-segunda-vez-em-uma-semana-em-pio-ix.html",
    "pi": "n/47-a2.jpg",
    "ig": "n/47-ig.jpg",
-   "sv": "n/47.svg"
+   "sv": "n/47.svg",
+   "motivo": [
+    "Crime, morte, acidente ou processo: precisa de revisão humana"
+   ]
   },
   {
    "c": "Polícia",
@@ -1021,7 +1067,10 @@
    "p": "n/56-idoso-sai-para-atender-suspeitos-que-chamavam-filha-e-e-morto-a-tiros.html",
    "pi": "n/56-a2.jpg",
    "ig": "n/56-ig.jpg",
-   "sv": "n/56.svg"
+   "sv": "n/56.svg",
+   "motivo": [
+    "Crime, morte, acidente ou processo: precisa de revisão humana"
+   ]
   },
   {
    "c": "Região",
@@ -1037,7 +1086,10 @@
    "p": "n/48-colisao-entre-carretas-mobiliza-prf-em-dom-expedito-lopes.html",
    "pi": "n/48-a2.jpg",
    "ig": "n/48-ig.jpg",
-   "sv": "n/48.svg"
+   "sv": "n/48.svg",
+   "motivo": [
+    "Crime, morte, acidente ou processo: precisa de revisão humana"
+   ]
   }
  ],
  "aovivo": {
@@ -1045,5 +1097,107 @@
   "video": "QGeZZBqCIw8",
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
+ },
+ "fontes_vistas_em": "2026-12-13T20:50",
+ "fontes_falhas": {},
+ "retiradas": [
+  {
+   "id": "4",
+   "t": "Homem de 70 anos morre após cair de moto em frente à Praça Assis Carvalho",
+   "f": "O Oeirense",
+   "em": "2026-12-13 20:50",
+   "motivo": [
+    "Crime, morte, acidente ou processo: precisa de revisão humana"
+   ]
+  },
+  {
+   "id": "38",
+   "t": "PM encontra mulher ferida e prende homem em Santana do Piauí",
+   "f": "Portal Integração",
+   "em": "2026-12-13 20:50",
+   "motivo": [
+    "Crime, morte, acidente ou processo: precisa de revisão humana"
+   ]
+  },
+  {
+   "id": "34",
+   "t": "Motociclista morre ao bater em árvore caída na PI-379, entre Picos e Aroeiras do Itaim",
+   "f": "Portal Integração",
+   "em": "2026-12-13 20:50",
+   "motivo": [
+    "Crime, morte, acidente ou processo: precisa de revisão humana"
+   ]
+  },
+  {
+   "id": "29",
+   "t": "Suspeito de fraudar concurso da PM do Piauí é preso na rodoviária de Teresina",
+   "f": "Portal Integração",
+   "em": "2026-12-13 20:50",
+   "motivo": [
+    "Crime, morte, acidente ou processo: precisa de revisão humana"
+   ]
+  },
+  {
+   "id": "27",
+   "t": "Teto de supermercado desaba em São José do Peixe e dono é retirado dos escombros",
+   "f": "Portal Integração",
+   "em": "2026-12-13 20:50",
+   "motivo": [
+    "Crime, morte, acidente ou processo: precisa de revisão humana"
+   ]
+  },
+  {
+   "id": "26",
+   "t": "Motociclista suspeito de tráfico é levado à delegacia após abordagem em Francinópolis",
+   "f": "Portal Integração",
+   "em": "2026-12-13 20:50",
+   "motivo": [
+    "Crime, morte, acidente ou processo: precisa de revisão humana"
+   ]
+  },
+  {
+   "id": "23",
+   "t": "Suspeito de matar cadela a pauladas é levado à delegacia em Pio IX",
+   "f": "O Oeirense",
+   "em": "2026-12-13 20:50",
+   "motivo": [
+    "Crime, morte, acidente ou processo: precisa de revisão humana"
+   ]
+  },
+  {
+   "id": "111",
+   "t": "TJAL promove 3ª edição do Torneio de Xadrez da Justiça Alagoana",
+   "f": "Correio dos Municípios",
+   "em": "2026-12-13 20:50",
+   "motivo": [
+    "Crime, morte, acidente ou processo: precisa de revisão humana"
+   ]
+  },
+  {
+   "id": "1",
+   "t": "MPF denuncia quatro pessoas por fraudes em licitações de informática da Prefeitura de Oeiras",
+   "f": "O Oeirense",
+   "em": "2026-12-13 20:50",
+   "motivo": [
+    "Crime, morte, acidente ou processo: precisa de revisão humana"
+   ]
+  }
+ ],
+ "resumo": {
+  "data": "2026-12-13",
+  "ids": [
+   114,
+   104,
+   101,
+   98,
+   85
+  ]
+ },
+ "juridico": {
+  "em": "2026-12-13 20:50",
+  "no_ar": 23,
+  "esperando": 17,
+  "removidas": 0,
+  "retiradas": 9
  }
 }
