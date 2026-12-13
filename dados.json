@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T16:05:00-03:00",
+ "atualizado": "2026-12-13T16:25:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,72 @@
  ],
  "nacional": [
   {
+   "t": "Suspeito de participar de execução em Macapá é preso ao tentar fugir para o Rio de Janeiro",
+   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/13/suspeito-de-participar-de-execucao-em-macapa-e-preso-ao-tentar-fugir-para-o-rio-de-janeiro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T16:19:00-03:00"
+  },
+  {
+   "t": "O cachorro também estava lá: animal que acompanhava suspeito durante furto de bicicleta também aparece em abordagem policial em Porciúncula",
+   "u": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/13/o-cachorro-tambem-estava-la-animal-que-acompanhava-suspeito-durante-furto-de-bicicleta-tambem-aparece-em-abordagem-policial-em-porciuncula.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T16:18:00-03:00"
+  },
+  {
+   "t": "VÍDEO: Duas jiboias são capturadas por brigadistas em casas do interior de SP",
+   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/13/video-duas-jiboias-sao-capturadas-por-brigadistas-em-casas-do-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T16:17:00-03:00"
+  },
+  {
+   "t": "A pedido da filha, idoso produz carrinhos de madeira para presentear crianças carentes no Natal: 'Muito bonito'",
+   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/13/a-pedido-da-filha-idoso-produz-carrinhos-de-madeira-para-presentear-criancas-carentes-no-natal-muito-bonito.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T16:13:00-03:00"
+  },
+  {
+   "t": "VÍDEO: Entregadores arrombam portão e ameaçam cliente após reclamação sobre compra em MG",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/13/video-casal-de-entregadores-arromba-portao-e-ameaca-cliente-apos-reclamacao-sobre-compra-em-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T16:12:00-03:00"
+  },
+  {
+   "t": "VÍDEO: Mulher leva soco no rosto após confusão entre cães em condomínio de luxo em Campinas",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/13/video-mulher-leva-soco-no-rosto-apos-confusao-entre-caes-em-condominio-de-luxo-em-campinas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T16:12:00-03:00"
+  },
+  {
+   "t": "Presidente do IBGE defende criação de 'big tech' pública nacional englobando Correios, Telebras, Serpro e Dataprev",
+   "u": "https://g1.globo.com/economia/noticia/2026/12/13/presidente-do-ibge-defende-criacao-de-big-tech-publica-nacional-englobando-correios-telebras-serpro-e-dataprev.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T16:11:00-03:00"
+  },
+  {
+   "t": "Aposta de Guarujá é premiada na Mega-Sena; confira os números sorteados",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/13/aposta-de-guaruja-e-premiada-na-mega-sena-confira-os-numeros-sorteados.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T16:10:00-03:00"
+  },
+  {
+   "t": "Nova ferramenta permite monitorar reservatórios de hidrelétricas e vazão dos rios no interior de SP; confira",
+   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/13/nova-ferramenta-permite-monitorar-reservatorios-de-hidreletricas-e-vazao-dos-rios-no-interior-de-sp-confira.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T16:09:00-03:00"
+  },
+  {
+   "t": "Samu atende mais de 50 mil ocorrências em MT neste ano; 20,5 mil foram casos de trauma",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/13/samu-atende-mais-de-50-mil-ocorrencias-em-mt-neste-ano-205-mil-foram-casos-de-trauma.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T16:06:00-03:00"
+  },
+  {
+   "t": "Motociclista é morto a tiros em Nossa Senhora do Socorro",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/13/motociclista-e-morto-a-tiros-em-nossa-senhora-do-socorro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T16:06:00-03:00"
+  },
+  {
    "t": "Jovem morre após carro dirigido por motorista alcoolizado capotar em Pedregulho, SP",
    "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/13/jovem-morre-apos-carro-dirigido-por-motorista-alcoolizado-capotar-em-pedregulho-sp.ghtml",
    "f": "g1",
@@ -795,6 +861,12 @@
    "dt": "2026-12-13T15:59:00-03:00"
   },
   {
+   "t": "Bitcoin cai abaixo da média de 200 semanas, pressionado por juros dos EUA",
+   "u": "https://www.cnnbrasil.com.br/economia/money/mercado/bitcoin-cai-abaixo-da-media-de-200-semanas-pressionado-por-juros-dos-eua/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T15:55:00-03:00"
+  },
+  {
    "t": "Concursos e seleções em PE têm mais de 2,6 mil vagas e salários de até R$ 13,5 mil; saiba como se inscrever",
    "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/13/concursos-e-selecoes-em-pe-tem-mais-de-2-mil-vagas-e-salarios-de-ate-r-13-mil-saiba-como-se-inscrever.ghtml",
    "f": "g1",
@@ -805,6 +877,12 @@
    "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/13/bombeiros-combatem-incendio-apos-homem-agredir-companheira-e-atear-fogo-em-casa-em-uberlandia.ghtml",
    "f": "g1",
    "dt": "2026-12-13T15:53:00-03:00"
+  },
+  {
+   "t": "Itália é campeã do Mundial Sub-17 após bater Espanha",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/italia-e-campea-do-mundial-sub-17-apos-bater-espanha/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T15:52:00-03:00"
   },
   {
    "t": "VÍDEO: sucuri de 1,6 metro é resgatada após tentar entrar em mercearia no interior de SP",
@@ -835,6 +913,12 @@
    "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/13/baia-da-traicao-tem-maior-separacao-racial-da-paraiba-aponta-levantamento.ghtml",
    "f": "g1",
    "dt": "2026-12-13T15:37:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: Jornal do Acre 2ª edição deste sábado, 12 de dezembro de 2026",
+   "u": "https://g1.globo.com/ac/acre/edicao/2026/12/13/videos-jornal-do-acre-2-edicao-deste-sabado-12-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T15:36:00-03:00"
   },
   {
    "t": "Homem é preso em flagrante por sequestrar e manter jovem dentro de ônibus na Bahia",
@@ -871,90 +955,6 @@
    "u": "https://g1.globo.com/ac/acre/noticia/2026/12/13/conta-de-luz-sobe-em-residencias-no-acre-a-partir-deste-domingo-13.ghtml",
    "f": "g1",
    "dt": "2026-12-13T15:29:00-03:00"
-  },
-  {
-   "t": "VÍDEO: avião com 500 kg de cocaína é apreendido em pista de pouso clandestina em MT",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/13/video-aviao-com-500-kg-de-cocaina-e-apreendido-em-pista-de-pouso-clandestina-em-mt.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T15:28:00-03:00"
-  },
-  {
-   "t": "Corpo de homem que desapareceu após pular em rio é encontrado no litoral do PI",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/13/corpo-homem-desapareceu-encontrado.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T15:25:00-03:00"
-  },
-  {
-   "t": "VÍDEO: Segurança Presente salva bebê de um mês engasgado em Barra Mansa",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/13/seguranca-presente-salva-bebe-de-um-mes-engasgado-em-barra-mansa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T15:22:00-03:00"
-  },
-  {
-   "t": "Caravana de Natal reúne motociclistas e veículos antigos em Campos para arrecadar brinquedos",
-   "u": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/13/caravana-de-natal-reune-motociclistas-e-veiculos-antigos-em-campos-para-arrecadar-brinquedos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T15:22:00-03:00"
-  },
-  {
-   "t": "Homem despenca de mais de 10 metros ao fazer fotos em cachoeira e é resgatado por força-tarefa após 6 horas em MS",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/13/homem-despenca-de-mais-de-10-metros-ao-fazer-fotos-em-cachoeira-e-e-resgatado-por-forca-tarefa-apos-6-horas-em-ms.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T15:16:00-03:00"
-  },
-  {
-   "t": "Presidente da Comissão Europeia, Ursula von der Leyen parabeniza novo premiê de Israel e sinaliza retomada das relações",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/13/von-der-leyen-europa-israel.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T15:10:00-03:00"
-  },
-  {
-   "t": "Cearense desaparecido após naufrágio de barco no RS já sobreviveu a outros acidentes no mar",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/13/cearense-desaparecido-apos-naufragio-de-barco-no-rs-ja-sobreviveu-a-outros-acidentes-no-mar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T15:10:00-03:00"
-  },
-  {
-   "t": "MSC Seaview muda roteiro de Réveillon por problema técnico; veja novo itinerário",
-   "u": "https://g1.globo.com/sp/santos-regiao/porto-mar/noticia/2026/12/13/msc-seaview-muda-roteiro-de-reveillon-por-problema-tecnico-veja-novo-itinerario.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T15:05:00-03:00"
-  },
-  {
-   "t": "Advogada morre e marido fica gravemente ferido em colisão entre carro e moto na BR-230, no Ceará",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/13/advogada-morre-e-marido-fica-gravemente-ferido-em-colisao-entre-carro-e-moto-na-br-230-no-ceara.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T14:54:00-03:00"
-  },
-  {
-   "t": "Ceará tem a 24ª melhor biblioteca do mundo e a 3ª melhor do Brasil; veja lista",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/13/ceara-tem-a-24a-melhor-biblioteca-do-mundo-e-a-3a-melhor-do-brasil-veja-lista.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T14:51:00-03:00"
-  },
-  {
-   "t": "Rota Verde: Vinhaça da cana vira combustível renovável em frota de usina em MG",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/13/rota-verde-vinhaca-da-cana-vira-combustivel-renovavel-em-frota-de-usina-em-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T14:49:00-03:00"
-  },
-  {
-   "t": "VÍDEO: quadrilha com ao menos 14 homens invade condomínio e leva três motos na Zona Oeste de SP",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/13/video-quadrilha-com-ao-menos-14-homens-invade-condominio-e-leva-tres-motos-na-zona-oeste-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T14:48:00-03:00"
-  },
-  {
-   "t": "Projeto social de Nova Friburgo realiza espetáculo de encerramento com apresentações de crianças e adolescentes",
-   "u": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/13/projeto-social-de-nova-friburgo-realiza-espetaculo-de-encerramento-com-apresentacoes-de-criancas-e-adolescentes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T14:47:00-03:00"
-  },
-  {
-   "t": "'Feito Pipa' conquista cinco prêmios no Festival de Havana, entre eles o de melhor filme",
-   "u": "https://g1.globo.com/pop-arte/noticia/2026/12/13/feito-pipa-conquista-cinco-premios-no-festival-de-havana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T14:47:00-03:00"
   }
  ]
 }
