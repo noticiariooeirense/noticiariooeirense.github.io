@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T11:20:00-03:00",
+ "atualizado": "2026-12-13T11:30:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,30 @@
  ],
  "nacional": [
   {
+   "t": "Dezembro Vermelho: Paraíba registra mais de 3,7 mil casos de sífilis em 2026",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/13/dezembro-vermelho-paraiba-registra-mais-de-37-mil-casos-de-sifilis-em-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T11:27:00-03:00"
+  },
+  {
+   "t": "Prefeitura de Natal abre licitação para concessão do Deck da Avenida Getúlio Vargas",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/13/prefeitura-de-natal-abre-licitacao-para-concessao-do-deck-da-avenida-getulio-vargas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T11:21:00-03:00"
+  },
+  {
+   "t": "Rodoviária de Florianópolis registra princípio de incêndio, e fumaça pôde ser vista do lado de fora do terminal",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/13/rodoviaria-florianopolis-principio-incendio-fumaca.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T11:19:00-03:00"
+  },
+  {
+   "t": "Salvador tem três dos cinco bairros com maior concentração proporcional de brancos entre capitais do Brasil",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/13/salvador-tem-tres-dos-cinco-bairros-com-maior-concentracao-proporcional-de-brancos-entre-capitais-do-brasil.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T11:18:00-03:00"
+  },
+  {
    "t": "Motociclista morre em batida frontal com carro em rodovia de Votorantim",
    "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/13/motociclista-morre-em-batida-frontal-com-carro-em-rodovia-de-votorantim.ghtml",
    "f": "g1",
@@ -931,30 +955,6 @@
    "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/ataques-hackers-estao-devastando-o-mundo-e-a-ia-esta-apenas-comecando/",
    "f": "CNN Brasil",
    "dt": "2026-12-13T10:25:00-03:00"
-  },
-  {
-   "t": "Dono de padaria destruída por gameleira diz que alertou sobre como poda era feita para evitar 'tragédia': 'Prejuízo imensurável'",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/13/dono-de-padaria-destruida-por-gameleira-diz-que-alertou-sobre-como-poda-era-feita-para-evitar-tragedia-prejuizo-imensuravel.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T10:21:00-03:00"
-  },
-  {
-   "t": "MPTO cobra instalação de leitos de UTI infantil em Gurupi após bebê esperar 16 horas por vaga",
-   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/13/mpto-cobra-instalacao-de-leitos-de-uti-infantil-em-gurupi-apos-bebe-esperar-16-horas-por-vaga.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T10:19:00-03:00"
-  },
-  {
-   "t": "Dois homens são mortos a tiros no intervalo de uma hora no mesmo bairro, em Santa Rita",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/13/dois-homens-sao-mortos-a-tiros-mesmo-bairro-em-santa-rita.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T10:11:00-03:00"
-  },
-  {
-   "t": "'Aqui encontrei minha paz': viúva revela o que dizia marido morto por raio em praia de SP",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/13/aqui-encontrei-minha-paz-viuva-revela-o-que-dizia-marido-morto-por-raio-em-praia-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T10:10:00-03:00"
   }
  ]
 }
