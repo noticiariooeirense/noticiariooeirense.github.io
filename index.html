@@ -942,6 +942,60 @@ footer{border-top-color:var(--ouro)!important}.fbrand b{color:var(--ouro)!import
 #intro small{color:#cfe0ff!important}
 .exc{display:inline-block;font:bold 10px/1 Verdana,sans-serif;letter-spacing:.05em;color:#3b2a00;background:linear-gradient(#fff3b0,#ffd54a 50%,#e8b923 51%,#f5c542);border:1px solid #b07a00;border-radius:4px;padding:3px 6px;vertical-align:1px}.byl{font:.6875rem Verdana,sans-serif;color:#5b6878}
 .ph li{flex-wrap:wrap;row-gap:8px}.ph li>div{flex:1 1 12em;min-width:0;overflow-wrap:anywhere}.ph .call{margin-left:auto;max-width:100%}
+</style><style id="tema-novo">/* TEMA NOVO 2026: portal moderno, azul-marinho e dourado. Fica por cima dos estilos antigos (não apaga nada). */
+:root{--navy:#0a2463;--navy2:#12357f;--ouro:#f5c542;--ourod:#9a6a00;--tinta:#111827;--tinta2:#374151;--mut:#5b6472;--linha:#e5e8ee;--fundo:#f3f5f9;--brand:#0a2463}
+body{background:var(--fundo)!important;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif!important;color:var(--tinta)!important;font-size:1rem!important}
+.util{background:var(--navy)!important;color:#c7d2fe!important;border-bottom:0!important}
+.hd{background:linear-gradient(var(--navy) 0,var(--navy2) 58px,var(--ouro) 58px,var(--ouro) 61px,#fff 61px,#fff 100%)!important;border-bottom:1px solid var(--linha)!important;box-shadow:0 6px 18px rgba(10,36,99,.10)!important}
+@media(min-width:900px){.hd{background:linear-gradient(var(--navy) 0,var(--navy2) 78px,var(--ouro) 78px,var(--ouro) 81px,#fff 81px,#fff 100%)!important}}
+.brand{font-family:Newsreader,Georgia,serif!important;font-weight:800!important;letter-spacing:-.02em!important;text-shadow:none!important}
+.brand b{color:var(--ouro)!important;text-shadow:none!important}
+.brand::after{display:none!important}
+.brand .lg{filter:none!important;box-shadow:0 0 0 2px var(--ouro)!important}
+.ib{background:rgba(255,255,255,.10)!important;border:1px solid rgba(255,255,255,.22)!important;box-shadow:none!important;border-radius:10px!important}
+.ib:hover{background:rgba(255,255,255,.2)!important}
+.drp .ib,.srh .ib{color:var(--navy)!important;background:#fff!important;border-color:var(--linha)!important}
+.chip{background:#fff!important;border:1px solid var(--linha)!important;border-radius:999px!important;color:var(--tinta2)!important;box-shadow:none!important;text-shadow:none!important;font:600 .8125rem/1 Inter,system-ui,sans-serif!important}
+.chip:hover{border-color:var(--navy)!important;color:var(--navy)!important}
+.chip[aria-pressed=true]{background:var(--navy)!important;border-color:var(--navy)!important;color:#fff!important;text-shadow:none!important}
+.tick{background:#fff!important;border-bottom:1px solid var(--linha)!important}
+.tick b{background:#c8102e!important;text-shadow:none!important;letter-spacing:.06em}
+.tick b::after{border-left-color:#c8102e!important}
+.tkt a{font-family:Inter,system-ui,sans-serif!important;color:var(--tinta)!important;font-weight:500}
+.scene{border:0!important;border-radius:18px!important;box-shadow:0 10px 30px rgba(10,36,99,.18)!important}
+.hc{border:1px solid var(--linha)!important;border-radius:16px!important;background:#fff!important;box-shadow:0 8px 24px rgba(10,36,99,.12)!important}
+.greet{font-family:Newsreader,Georgia,serif!important;color:var(--navy)!important;text-shadow:none!important}
+.gsub,.pill{font-family:Inter,system-ui,sans-serif!important}
+.pill{background:#fff!important;border:1px solid var(--linha)!important;border-radius:12px!important;box-shadow:none!important}
+.pill:hover{border-color:var(--navy)!important}
+.pill.hot{background:#fff8e1!important;border-color:#f1d27a!important}
+.pill.dark{background:var(--navy)!important;border-color:var(--navy)!important;color:#fff!important}
+.sth h2{font:800 1.2rem/1.2 Newsreader,Georgia,serif!important;color:var(--navy)!important}
+.sh{background:none!important;border:0!important;border-bottom:2px solid var(--linha)!important;border-radius:0!important;padding:0 0 8px!important;box-shadow:none!important;position:relative}
+.sh::after{content:"";position:absolute;left:0;bottom:-2px;width:64px;height:3px;background:var(--ouro)}
+.sh h2{color:var(--navy)!important;font:800 1.35rem/1.2 Newsreader,Georgia,serif!important;text-shadow:none!important}
+.lead,.card{background:#fff!important;border:1px solid var(--linha)!important;border-radius:14px!important;box-shadow:0 2px 10px rgba(17,24,39,.06)!important;transition:transform .2s,box-shadow .2s}
+.lead:hover,.card:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(10,36,99,.14)!important}
+.lead .ct,.card .ct{padding:14px 16px 16px!important}
+.lead h2,.card h3{font-family:Newsreader,Georgia,serif!important;font-weight:800!important;letter-spacing:-.015em!important}
+.lead h2 a,.card h3 a{color:var(--tinta)!important}
+.lead h2 a:hover,.card h3 a:hover,.tl a:hover{color:var(--navy2)!important;text-decoration:underline;text-decoration-color:var(--ouro);text-underline-offset:3px}
+.lead h2{font-size:clamp(1.5rem,3.2vw,2.3rem)!important;line-height:1.12!important}
+.tag{text-transform:uppercase;letter-spacing:.06em;font:800 .6875rem/1.2 Inter,system-ui,sans-serif!important}
+.meta{color:var(--mut)!important;font-family:Inter,system-ui,sans-serif!important}
+.btn,.btn.p,.tps button[aria-pressed=true]{background:var(--navy)!important;border:1px solid var(--navy)!important;color:#fff!important;border-radius:10px!important;text-shadow:none!important;box-shadow:none!important}
+.btn.p:hover{background:var(--navy2)!important}
+.exc{background:var(--ouro)!important;border:0!important;color:#2b1d00!important;border-radius:4px!important}
+.festa{background:linear-gradient(180deg,#0a2463,#12357f)!important;border:0!important;color:#fff}
+.festa h2,.festa .fz h2,.festa .agh{color:#fff!important}
+.festa .cdn div,.festa .ag .dt,.festa .kick{background:#fff!important;border-color:var(--ouro)!important;color:var(--navy)!important}
+.bx{border:1px solid var(--linha)!important;border-radius:14px!important;box-shadow:0 2px 10px rgba(17,24,39,.05)!important;background:#fff!important}
+footer{background:var(--navy)!important;color:#c7d2fe!important;border-top:3px solid var(--ouro)!important}
+footer a{color:#fff!important}
+footer h4{color:var(--ouro)!important}
+.fbrand{color:#fff!important}.fbrand b{color:var(--ouro)!important}
+:focus-visible{outline:3px solid var(--ouro)!important;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.lead:hover,.card:hover{transform:none}}
 </style>
 <!-- DADOS:INICIO -->
 <script id="dados" type="application/json">
