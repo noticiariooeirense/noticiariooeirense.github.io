@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T13:02:00-03:00",
+ "atualizado": "2026-12-13T13:12:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,24 @@
  ],
  "nacional": [
   {
+   "t": "Mulher é morta a facadas pelo sobrinho dentro de casa em Cacoal, RO",
+   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/13/mulher-e-morta-a-facadas-dentro-de-casa-em-cacoal-ro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T13:04:00-03:00"
+  },
+  {
+   "t": "Colisão deixa feridos na Rodovia Candido Portinari em Pedregulho, SP",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/13/colisao-deixa-feridos-na-rodovia-candido-portinari-em-pedregulho-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T13:03:00-03:00"
+  },
+  {
+   "t": "José Sarney apresenta boa evolução clínica durante internação em hospital de São Luís",
+   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/13/jose-sarney-apresenta-boa-evolucao-clinica-durante-internacao-em-hospital-de-sao-luis.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T13:02:00-03:00"
+  },
+  {
    "t": "ONG que ajuda animais de pessoas em vulnerabilidade atende pets em comunidade de Florianópolis",
    "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/13/ong-animais-pessoas-em-vulnerabilidade-atende-pets-em-comunidade-marielle-franco.ghtml",
    "f": "g1",
@@ -937,24 +955,6 @@
    "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/13/tres-suspeitos-morrem-durante-intervencao-policial-em-chacara-no-ceara.ghtml",
    "f": "g1",
    "dt": "2026-12-13T12:03:00-03:00"
-  },
-  {
-   "t": "Anatel abre inscrições para concurso de fotos e vídeos",
-   "u": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/anatel-abre-inscricoes-para-concurso-de-fotos-e-videos",
-   "f": "Agência Brasil",
-   "dt": "2026-12-13T12:01:00-03:00"
-  },
-  {
-   "t": "Mega-Sena acumula para R$ 34 milhões; confira dezenas sorteadas",
-   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-34-milhoes-confira-dezenas-sorteadas",
-   "f": "Agência Brasil",
-   "dt": "2026-12-13T11:57:00-03:00"
-  },
-  {
-   "t": "Loteria Federal hoje: resultado do concurso 6125 e números sorteados",
-   "u": "https://g1.globo.com/loterias/loteria-federal/noticia/2026/12/13/loteria-federal-hoje-resultado-do-concurso-6125-e-numeros-sorteados.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T11:55:00-03:00"
   }
  ]
 }
