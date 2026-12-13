@@ -13,7 +13,18 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Canal que transmite 24 horas (deve dar True)
-        run: python robo/aovivo.py UCSJ4gkVC6NrvII8umztf0Ow
-      - name: Canal do Noticiário (agora deve dar False)
-        run: python robo/aovivo.py
+      - name: Diagnóstico
+        run: |
+          python - <<'PY'
+          import sys, re
+          sys.path.insert(0, "robo")
+          import aovivo
+          from urllib.request import Request, urlopen
+          for c in ["UCSJ4gkVC6NrvII8umztf0Ow", "UCNye-wNBqNL5ZzHSJj3l8Bg", "UCoMdktPbSTixAyNGwb-UYkQ", "UCEK-Bz_Pp0AS3RuRUeEStVw"]:
+              r = Request(f"https://www.youtube.com/channel/{c}/live", headers={"User-Agent": aovivo.UA, "Accept-Language": "pt-BR,pt;q=0.9", "Cookie": "CONSENT=YES+1; SOCS=CAI"})
+              with urlopen(r, timeout=20) as f:
+                  h = f.read().decode("utf-8", "replace"); u = f.geturl()
+              marcas = {k: h.count(k) for k in ['"isLiveNow":true', '"isLiveNow":false', '"isLive":true', 'hlsManifestUrl', 'consent.youtube', '"isUpcoming":true', 'watch?v=', '"style":"LIVE"', 'LIVE_STREAM_OFFLINE', '"liveBroadcastDetails"']}
+              can = re.search(r'<link rel="canonical" href="([^"]+)"', h)
+              print(c, u[:60], len(h), can.group(1) if can else None, marcas, aovivo.esta_ao_vivo(h))
+          PY
