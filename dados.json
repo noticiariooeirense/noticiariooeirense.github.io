@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "MPF questiona nova operação de segurança nas praias do Rio de Janeiro",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/mpf-questiona-nova-operacao-de-seguranca-nas-praias-do-rio-de-janeiro/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T22:26:00-03:00"
+  },
+  {
    "t": "Exposição em São Paulo mistura arte e inteligência artificial",
    "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/exposicao-em-sao-paulo-mistura-arte-e-inteligencia-artificial.ghtml",
    "f": "g1",
@@ -939,22 +945,16 @@
    "dt": "2026-12-12T20:17:00-03:00"
   },
   {
+   "t": "Assista aos telejornais da TV Bahia",
+   "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T20:12:00-03:00"
+  },
+  {
    "t": "Em evento natalino, Lula defende harmonia e coalizão com partidos",
    "u": "https://www.cnnbrasil.com.br/politica/em-evento-natalino-lula-defende-harmonia-e-coalizao-com-partidos/",
    "f": "CNN Brasil",
    "dt": "2026-12-12T20:05:00-03:00"
-  },
-  {
-   "t": "Naná Silva vence duelo contra lenda Venus Williams em jogo de exibição",
-   "u": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/nana-silva-vence-duelo-contra-lenda-venus-williams-em-jogo-de-exibicao",
-   "f": "Agência Brasil",
-   "dt": "2026-12-12T19:59:00-03:00"
-  },
-  {
-   "t": "Luarlindo Ernesto, um dos jornalistas investigativos mais antigos em atividade, morre aos 82 anos no Rio",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/luarlindo-ernesto-um-dos-jornalistas-investigativos-mais-antigos-em-atividade-morre-aos-82-anos-no-rio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T19:54:00-03:00"
   }
  ]
 }
