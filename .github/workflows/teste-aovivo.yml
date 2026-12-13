@@ -13,27 +13,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Diagnóstico
+      - name: Canais que transmitem 24 horas (devem dar agora True)
         run: |
-          python - <<'PY'
-          import sys, re
-          sys.path.insert(0, "robo")
-          import aovivo
-          from urllib.request import Request, urlopen
-          def get(u):
-              r = Request(u, headers={"User-Agent": aovivo.UA, "Accept-Language": "pt-BR,pt;q=0.9", "Cookie": "CONSENT=YES+1; SOCS=CAI"})
-              with urlopen(r, timeout=20) as f:
-                  return f.read().decode("utf-8", "replace")
-          import json
-          h = get("https://www.youtube.com/channel/UCEK-Bz_Pp0AS3RuRUeEStVw/live")
-          i = h.find("ytInitialPlayerResponse = ")
-          pr, _ = json.JSONDecoder().raw_decode(h[i+len("ytInitialPlayerResponse = "):])
-          ps = pr.get("playabilityStatus", {})
-          print("PS", json.dumps(ps, ensure_ascii=False)[:1500])
-          vd = pr.get("videoDetails", {})
-          print("VD", {k: vd.get(k) for k in ["videoId", "title", "isLiveContent", "isUpcoming", "isLive", "lengthSeconds"]})
-          print("MF", json.dumps(pr.get("microformat", {}).get("playerMicroformatRenderer", {}).get("liveBroadcastDetails"), ensure_ascii=False))
-          w = get("https://www.youtube.com/watch?v=" + vd.get("videoId", ""))
-          j = w.find("ytInitialPlayerResponse = ")
-          print("WATCH", len(w), j >= 0 and json.JSONDecoder().raw_decode(w[j+26:])[0].get("playabilityStatus", {}).get("status"))
-          PY
+          python robo/aovivo.py UCSJ4gkVC6NrvII8umztf0Ow
+          python robo/aovivo.py UCNye-wNBqNL5ZzHSJj3l8Bg
+      - name: Canal do Noticiário (agora False, com a live marcada)
+        run: python robo/aovivo.py
+      - name: Canal sem live nenhuma (agora False)
+        run: python robo/aovivo.py UC_x5XG1OV2P6uZZ5FSM9Ttw

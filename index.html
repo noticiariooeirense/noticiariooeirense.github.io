@@ -329,8 +329,12 @@ $("#play").onclick=()=>{$("#tela").innerHTML='<iframe src="https://www.youtube-n
 /* contagem para a transmissão ao vivo (aniversário de Oeiras) */
 const LIVE={dia:"2026-12-26",hora:"",horas:6,titulo:"Transmissão ao vivo do aniversário de Oeiras"};
 let AOVIVO=null;
+function fzHoje(){const f=agoraF();return `${f.year}-${f.month}-${f.day}`}
 function aoVivoAgora(){const v=AOVIVO;if(!v||!v.agora)return false;const t=Date.parse(v.desde||"");return !t||Date.now()-t<12*36e5}
-function live(){const el=$("#l26");if(!el)return;if(aoVivoAgora()){$("#l26a").textContent="AO VIVO AGORA · "+LIVE.titulo;$("#l26b").textContent="Assistir";el.classList.add("on");el.hidden=false;return}const fz=agoraF(),hoje=`${fz.year}-${fz.month}-${fz.day}`;
+function live(){const el=$("#l26");if(!el)return;if(aoVivoAgora()){$("#l26a").textContent="AO VIVO AGORA · "+LIVE.titulo;$("#l26b").textContent="Assistir";el.classList.add("on");el.hidden=false;return}
+ const pg=AOVIVO&&AOVIVO.programada?AOVIVO.programada*1e3:0;
+ if(pg&&pg>Date.now()&&pg-Date.now()<24*36e5){const m=Math.max(1,Math.round((pg-Date.now())/6e4));const hm=new Date(pg).toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit",timeZone:"America/Fortaleza"});
+  $("#l26a").textContent="Live marcada para as "+hm+" · "+(fzHoje()===LIVE.dia?LIVE.titulo:"YouTube do Noticiário");$("#l26b").textContent=m>=60?`Começa em ${Math.floor(m/60)}h${String(m%60).padStart(2,"0")}`:`Começa em ${m} min`;el.classList.remove("on");el.hidden=false;return}const fz=agoraF(),hoje=`${fz.year}-${fz.month}-${fz.day}`;
  const ini=new Date(LIVE.dia+"T"+(LIVE.hora||"00:00")+":00-03:00").getTime(),agora=Date.now();
  let a="",b="",on=false;
  if(hoje>LIVE.dia||(LIVE.hora&&agora>ini+LIVE.horas*36e5)){el.hidden=true;return}
