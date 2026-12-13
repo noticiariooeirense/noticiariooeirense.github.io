@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T23:49:00-03:00",
+ "atualizado": "2026-12-12T23:59:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -591,39 +591,39 @@
   "u": "https://open-meteo.com/",
   "dias": [
    [
-    "2026-12-12",
-    26,
-    37,
-    "Sol e pancadas de chuva",
-    49
-   ],
-   [
     "2026-12-13",
     24,
     37,
     "Sol e pancadas de chuva",
-    46
+    60
    ],
    [
     "2026-12-14",
     25,
     37,
     "Sol, pancadas de chuva",
-    45
+    47
    ],
    [
     "2026-12-15",
     26,
     37,
     "Garoa",
-    30
+    26
    ],
    [
     "2026-12-16",
     26,
     39,
     "Sol com muitas nuvens",
-    35
+    24
+   ],
+   [
+    "2026-12-17",
+    28,
+    39,
+    "Sol com algumas nuvens",
+    24
    ]
   ]
  },
@@ -951,8 +951,8 @@
    "dt": "2026-12-12T20:34:00-03:00"
   },
   {
-   "t": "MPPA aciona Tomé-Açu na Justiça para encerrar lixão a céu aberto no município",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/12/mppa-aciona-tome-acu-na-justica-para-encerrar-lixao-a-ceu-aberto-no-municipio.ghtml",
+   "t": "Baixada Santista terá semana de tempo instável; veja a previsão por cidade",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/12/baixada-santista-tera-semana-de-tempo-instavel-veja-a-previsao-por-cidade.ghtml",
    "f": "g1",
    "dt": "2026-12-12T20:30:00-03:00"
   }
