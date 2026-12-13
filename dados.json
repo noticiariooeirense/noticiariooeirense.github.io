@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T13:32:00-03:00",
+ "atualizado": "2026-12-13T13:42:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,36 @@
  ],
  "nacional": [
   {
+   "t": "INFOGRÁFICO: por que Santarém está há dois meses encoberta pela fumaça",
+   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/13/infografico-por-que-santarem-esta-ha-dois-meses-encoberta-pela-fumaca.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T13:40:00-03:00"
+  },
+  {
+   "t": "Condenado por estupro de vulnerável é preso no Centro de Barra Mansa",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/13/condenado-por-estupro-de-vulneravel-e-preso-no-centro-de-barra-mansa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T13:40:00-03:00"
+  },
+  {
+   "t": "Corrida espacial expõe falhas nas leis que regulam o espaço",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/13/corrida-espacial-expoe-falhas-nas-leis-que-regulam-o-espaco.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T13:39:00-03:00"
+  },
+  {
+   "t": "Alto Tietê tem queda de 22,7% nos casos de leptospirose em 2026",
+   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/13/alto-tiete-tem-queda-de-227percent-nos-casos-de-leptospirose-em-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T13:35:00-03:00"
+  },
+  {
+   "t": "Pai é morto na frente das filhas gêmeas após discussão com atual companheiro da mãe das crianças em SC",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/13/pai-morto-frente-filhas-discussao-atual-companheiro-mae-lages.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T13:32:00-03:00"
+  },
+  {
    "t": "Prefeito vai à polícia após ser chamado de 'velhinho' nas redes sociais: 'desrespeito'",
    "u": "https://g1.globo.com/go/goias/noticia/2026/12/13/prefeito-vai-a-policia-apos-ser-chamado-de-velhinho-nas-redes-sociais-desrespeito.ghtml",
    "f": "g1",
@@ -925,36 +955,6 @@
    "u": "https://www.cnnbrasil.com.br/esportes/outros-esportes/rayssa-leal-e-superada-no-sls-super-crown-japonesa-vence/",
    "f": "CNN Brasil",
    "dt": "2026-12-13T12:48:00-03:00"
-  },
-  {
-   "t": "FURIA domina NAVI e vence o Major de Counter-Strike 2 em Singapura",
-   "u": "https://www.cnnbrasil.com.br/esportes/esports/furia-domina-navi-e-vence-o-major-de-counter-strike-2-em-singapura/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T12:48:00-03:00"
-  },
-  {
-   "t": "Hugo Calderano é campeão do WTT Finals após virada histórica",
-   "u": "https://www.cnnbrasil.com.br/esportes/outros-esportes/hugo-calderano-e-campeao-do-wtt-finals-apos-virada-historica/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T12:44:00-03:00"
-  },
-  {
-   "t": "VÍDEO: Suspeito de atacar mulher com 12 facadas em Guarulhos é preso em hostel na Zona Sul de SP",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/13/video-suspeito-de-atacar-mulher-com-12-facadas-em-guarulhos-e-preso-em-hostel-na-zona-sul-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T12:40:00-03:00"
-  },
-  {
-   "t": "Jovem grávida é suspeita de matar padrasto esfaqueado após discussão em MG",
-   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/13/jovem-gravida-e-suspeita-de-matar-padrasto-esfaqueado-apos-discussao-em-silvianopolis-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T12:39:00-03:00"
-  },
-  {
-   "t": "Rio: lenda do jornalismo policial, Luarlindo Ernesto morre aos 82 anos",
-   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/rio-lenda-do-jornalismo-policial-luarlindo-ernesto-morre-aos-82-anos",
-   "f": "Agência Brasil",
-   "dt": "2026-12-13T12:37:00-03:00"
   }
  ]
 }
