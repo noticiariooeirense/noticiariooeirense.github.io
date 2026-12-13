@@ -1,6 +1,6 @@
 name: Atualizar notícias
-# Cada execução fica ~1 hora no ar, atualizando o site a cada 10 minutos
-# (a cada 5 minutos perto do meio-dia e das 18h), e no fim chama a próxima.
+# Cada execução fica ~1 hora no ar, olhando as fontes a cada 2 minutos
+# e publicando no máximo a cada 6 minutos; no fim chama a próxima.
 # O agendamento de hora em hora é só uma garantia, caso a corrente pare.
 on:
   schedule:
@@ -30,19 +30,27 @@ jobs:
           git config user.name "Robô do Noticiário"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           fim=$(( $(date +%s) + 3300 ))
+          ultimo=0
           while :; do
             git pull -q --rebase --autostash origin main || true
             python robo/atualizar.py || echo "falhou nesta rodada"
             git add dados.json manchetes.mp3 sitemap.xml n leve.html post.html feed.xml
-            if ! git diff --cached --quiet; then
+            # olha as fontes a cada 2 minutos, mas publica no máximo a cada 6 minutos
+            # (o GitHub Pages aceita cerca de 10 publicações por hora)
+            if ! git diff --cached --quiet && [ $(( $(date +%s) - ultimo )) -ge 360 ]; then
               git commit -q -m "Atualização automática $(TZ=America/Fortaleza date '+%d/%m %H:%M')"
-              git pull -q --rebase --autostash origin main && git push -q || echo "push falhou"
+              if git pull -q --rebase --autostash origin main && git push -q; then ultimo=$(date +%s); else echo "push falhou"; fi
             fi
-            h=$(TZ=America/Fortaleza date +%H)
-            if [ "$h" = "12" ] || [ "$h" = "18" ]; then espera=290; else espera=590; fi
+            espera=120
             [ $(( $(date +%s) + espera )) -gt $fim ] && break
             sleep $espera
           done
+          # publica o que ficou guardado antes de passar para a próxima rodada
+          git add dados.json manchetes.mp3 sitemap.xml n leve.html post.html feed.xml
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Atualização automática $(TZ=America/Fortaleza date '+%d/%m %H:%M')"
+            git pull -q --rebase --autostash origin main && git push -q || echo "push falhou"
+          fi
       - name: Chamar a próxima rodada
         if: always()
         env:

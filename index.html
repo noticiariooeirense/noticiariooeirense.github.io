@@ -351,7 +351,7 @@ const chaves=D=>new Set((Array.isArray(D&&D.noticias)?D.noticias:[]).map(n=>Stri
 function confere(){if(document.visibilityState&&document.visibilityState!=="visible"||!ATUAL)return;
  fetch("dados.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(D=>{AOVIVO=D.aovivo||null;live();const v=chaves(ATUAL);const q=[...chaves(D)].filter(k=>!v.has(k)).length;
   if(q>0){NOVO=D;const b=$("#novas");b.textContent=q===1?"🔔 1 notícia nova · toque para ver":`🔔 ${q} notícias novas · toque para ver`;b.hidden=false}}).catch(()=>{})}
-setInterval(confere,180000);
+setInterval(confere,60000);
 $("#novas").onclick=()=>{if(NOVO){ATUAL=NOVO;render(NOVO);NOVO=null}$("#novas").hidden=true;scrollTo(0,0)};
 window.__render=render;
 fetch("dados.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(D=>{ATUAL=D;render(D)}).catch(()=>fetch("dados.json").then(r=>r.json()).then(D=>{ATUAL=D;render(D)}).catch(()=>{$("#mch").innerHTML='<div class="vazio">Não consegui carregar as notícias. Confira a internet e recarregue.</div>'}));
