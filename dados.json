@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T21:58:00-03:00",
+ "atualizado": "2026-12-12T22:08:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,10 +777,22 @@
  ],
  "nacional": [
   {
+   "t": "Problemas estruturais em ponte no Tocantins dificultam escoamento da soja e causam prejuízos",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/problemas-estruturais-em-ponte-no-tocantins-dificultam-escoamento-da-soja-e-causam-prejuizos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T21:59:00-03:00"
+  },
+  {
    "t": "União Europeia adia decisão sobre retomada das importações de frango e mel do Brasil; impasse preocupa produtores",
    "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/uniao-europeia-adia-decisao-sobre-retomada-das-importacoes-de-frango-e-mel-do-brasil-impasse-preocupa-produtores.ghtml",
    "f": "g1",
    "dt": "2026-12-12T21:49:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: NE2 de sábado, 12 de dezembro de 2025",
+   "u": "https://g1.globo.com/pe/pernambuco/videos-ne2/playlist/videos-ne2-de-sabado-12-de-dezembro-de-2025.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T21:43:00-03:00"
   },
   {
    "t": "Brasil tem mais de 20 milhões de superendividados",
@@ -943,18 +955,6 @@
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/onibus-pega-fogo-na-bahia.ghtml",
    "f": "g1",
    "dt": "2026-12-12T19:42:00-03:00"
-  },
-  {
-   "t": "Câmera registra mãe deixando três filhos em rodoviária de Porciúncula; mulher é presa em flagrante",
-   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/12/camera-registra-mae-deixando-tres-filhos-em-rodoviaria-de-porciuncula-mulher-e-presa-em-flagrante.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T19:41:00-03:00"
-  },
-  {
-   "t": "Bicho-preguiça é resgatado após ser visto em avenida na zona Norte de SP",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/bicho-preguica-e-resgatado-apos-ser-visto-em-avenida-na-zona-norte-de-sp/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T19:36:00-03:00"
   }
  ]
 }
