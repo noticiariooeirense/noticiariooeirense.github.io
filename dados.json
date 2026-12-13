@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T12:51:00-03:00",
+ "atualizado": "2026-12-13T12:56:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "Morre idoso que caiu de triciclo em avenida de Campinas",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/13/morre-idoso-que-caiu-de-triciclo-em-avenida-de-campinas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T12:50:00-03:00"
+  },
+  {
    "t": "Mulher é presa em flagrante suspeita de matar homem em Vitória da Conquista",
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/13/mulher-e-presa-em-flagrante-suspeita-de-matar-homem-em-vitoria-da-conquista.ghtml",
    "f": "g1",
@@ -949,12 +955,6 @@
    "u": "https://www.cnnbrasil.com.br/economia/money/negocios/classe-executiva-supera-1a-classe-e-vira-problema-bilionario-para-aereas/",
    "f": "CNN Brasil",
    "dt": "2026-12-13T11:49:00-03:00"
-  },
-  {
-   "t": "Resultado Mega-Sena 3098: aposta do PI ganha R$ 26,9 mil na quina; outras 28 acertam a quadra",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/13/resultado-mega-sena-3098.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T11:48:00-03:00"
   }
  ]
 }
