@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T22:08:00-03:00",
+ "atualizado": "2026-12-12T22:18:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "Separatista catalão Puigdemont retorna à Espanha após decisão sobre anistia",
+   "u": "https://www.cnnbrasil.com.br/internacional/separatista-catalao-puigdemont-retorna-a-espanha-apos-decisao-sobre-anistia/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T22:02:00-03:00"
+  },
+  {
    "t": "Problemas estruturais em ponte no Tocantins dificultam escoamento da soja e causam prejuízos",
    "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/problemas-estruturais-em-ponte-no-tocantins-dificultam-escoamento-da-soja-e-causam-prejuizos.ghtml",
    "f": "g1",
@@ -933,6 +939,12 @@
    "dt": "2026-12-12T19:51:00-03:00"
   },
   {
+   "t": "PM resgata bicho-preguiça em avenida da Zona Norte de SP",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/12/pm-resgata-bicho-preguica-em-avenida-da-zona-norte-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T19:50:00-03:00"
+  },
+  {
    "t": "Assista ao Boa Noite Espírito Santo",
    "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-boa-noite-espirito-santo.ghtml",
    "f": "g1",
@@ -943,18 +955,6 @@
    "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
    "f": "g1",
    "dt": "2026-12-12T19:46:00-03:00"
-  },
-  {
-   "t": "Assista ao JAP2 deste sábado (12)",
-   "u": "https://g1.globo.com/ap/ao-vivo/assista-ao-jap1-deste-sabado-12.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T19:45:00-03:00"
-  },
-  {
-   "t": "Ônibus com decoração natalina pega fogo na Bahia",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/onibus-pega-fogo-na-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T19:42:00-03:00"
   }
  ]
 }
