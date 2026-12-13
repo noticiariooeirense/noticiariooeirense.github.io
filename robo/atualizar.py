@@ -196,8 +196,13 @@ def chave_url(u):
 def atualizar_noticias(d):
     lista = d.get("noticias", [])
     conhecidas = {chave_url(n["u"]) for n in lista}
+    try:
+        _c = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "controle.json"), encoding="utf-8"))
+        conhecidas |= {chave_url(x) for x in _c.get("apagadas", []) if str(x).startswith("http")}
+    except Exception:
+        pass
     titulos = [palavras(n["t"]) for n in lista]
-    prox = max([n.get("id", 0) for n in lista] + [0]) + 1
+    prox = max([n.get("id", 0) for n in lista if n.get("id", 0) < 900000000] + [0]) + 1
     novas, lidas = [], 0
     for f in FONTES:
         try:
@@ -400,7 +405,7 @@ def atualizar_xadrez(d):
     lista = d.get("noticias", [])
     conhecidas = {chave_url(n["u"]) for n in lista}
     titulos = [palavras(n["t"]) for n in lista]
-    prox = max([n.get("id", 0) for n in lista] + [0]) + 1
+    prox = max([n.get("id", 0) for n in lista if n.get("id", 0) < 900000000] + [0]) + 1
     try:
         itens = fonte_feed(XADREZ_FEED, "Google Notícias")
     except Exception as e:
@@ -433,11 +438,48 @@ def atualizar_xadrez(d):
     return len(novas)
 
 
+# ---------- painel do administrador (robo/controle.json) ----------
+def aplicar_controle(d):
+    """Aplica o que o dono decidiu no painel: apagar notícias, destaque e notícias próprias."""
+    import hashlib
+    cam = os.path.join(os.path.dirname(os.path.abspath(__file__)), "controle.json")
+    try:
+        txt = open(cam, encoding="utf-8").read()
+        c = json.loads(txt)
+    except Exception as e:
+        print("controle ilegível:", e, file=sys.stderr)
+        return 0
+    marca = hashlib.sha1(txt.encode("utf-8")).hexdigest()[:12]
+    mudou = d.get("controle") != marca
+    d["controle"] = marca
+    fora = {str(x) for x in c.get("apagadas", [])}
+    lista = [n for n in d.get("noticias", []) if str(n.get("id")) not in fora and n.get("u", "") not in fora and not n.get("ex")]
+    limite = (AGORA - timedelta(days=DIAS)).strftime("%Y-%m-%d")
+    for p in c.get("proprias", []):
+        if str(p.get("id")) in fora or not p.get("t") or p.get("d", "") < limite:
+            continue
+        n = {"c": p.get("c") or "Cidade", "lo": 1, "d": p.get("d") or AGORA.strftime("%Y-%m-%d"), "h": p.get("h", ""),
+             "t": p["t"].strip(), "s": (p.get("s") or "").strip(), "f": "Noticiário Oeirense", "u": "", "k": p.get("k") or "",
+             "id": int(p["id"]), "ex": 1, "txt": (p.get("texto") or "").strip()}
+        if p.get("a"):
+            n["a"] = p["a"].strip()
+        lista.append(n)
+    dest = c.get("destaque")
+    for n in lista:
+        n.pop("dest", None)
+        if dest is not None and str(n.get("id")) == str(dest):
+            n["dest"] = 1
+    lista.sort(key=lambda n: (n.get("d", ""), n.get("h") or "00h00"), reverse=True)
+    d["noticias"] = lista
+    return 1 if mudou else 0
+
+
 def main():
     d = json.load(open(ARQ, encoding="utf-8"))
     novas = atualizar_noticias(d)
     novas += atualizar_urgente(d)
     novas += atualizar_xadrez(d)
+    novas += aplicar_controle(d)
     ultima = data_de(d.get("atualizado", ""))
     if not novas and ultima and AGORA - ultima < timedelta(minutes=30):
         print("nada novo; sem publicar")  # economiza publicações do GitHub Pages
