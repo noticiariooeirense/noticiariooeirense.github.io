@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T11:50:00-03:00",
+ "atualizado": "2026-12-13T12:00:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -595,35 +595,35 @@
     26,
     38,
     "Garoa",
-    55
+    57
    ],
    [
     "2026-12-14",
     26,
     39,
     "Sol com muitas nuvens",
-    27
+    20
    ],
    [
     "2026-12-15",
     27,
     39,
     "Sol com muitas nuvens",
-    14
+    18
    ],
    [
     "2026-12-16",
     28,
     40,
     "Sol com muitas nuvens",
-    10
+    16
    ],
    [
     "2026-12-17",
     28,
     39,
     "Garoa",
-    24
+    31
    ]
   ]
  },
@@ -777,6 +777,42 @@
  ],
  "nacional": [
   {
+   "t": "Resultados das Loterias Caixa",
+   "u": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T11:54:00-03:00"
+  },
+  {
+   "t": "Foragido do Maranhão usava identidade falsa do irmão e é preso em operação contra facção em RR",
+   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/13/foragido-do-maranhao-usava-identidade-falsa-do-irmao-e-e-preso-em-operacao-contra-faccao-em-rr.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T11:52:00-03:00"
+  },
+  {
+   "t": "Cearense está entre os 15 desaparecidos após naufrágio de barco pesqueiro no RS",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/13/cearense-esta-entre-os-15-desaparecidos-apos-naufragio-de-barco-pesqueiro-no-rs.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T11:52:00-03:00"
+  },
+  {
+   "t": "Ivete chama fã no palco e vozeirão impressiona em feat com música gospel em Campinas",
+   "u": "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/13/ivete-chama-fa-no-palco-e-vozeirao-impressiona-em-feat-com-musica-gospel-em-campinas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T11:51:00-03:00"
+  },
+  {
+   "t": "Resultado Mega-Sena 3098: aposta do PI ganha R$ 26,9 mil na quina; outras 28 acertam a quadra",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/13/resultado-mega-sena-3098.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T11:48:00-03:00"
+  },
+  {
+   "t": "Garupa morre após moto bater em coqueiro no litoral de SP; VÍDEO",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/13/garupa-morre-apos-moto-bater-em-coqueiro-no-litoral-de-sp-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T11:48:00-03:00"
+  },
+  {
    "t": "Papa Leão XIV reza por vítimas de explosões em fábrica na Sérvia",
    "u": "https://www.cnnbrasil.com.br/internacional/papa-leao-xiv-reza-por-vitimas-de-explosoes-em-fabrica-na-servia/",
    "f": "CNN Brasil",
@@ -919,42 +955,6 @@
    "u": "https://www.cnnbrasil.com.br/esportes/outros-esportes/lucas-pinheiro-braathen-e-campeao-no-slalom-e-conquista-dobradinha/",
    "f": "CNN Brasil",
    "dt": "2026-12-13T10:58:00-03:00"
-  },
-  {
-   "t": "Homem é encontrado morto com indícios de violência em Teresina",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/13/homem-encontrado-morto-teresina.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T10:58:00-03:00"
-  },
-  {
-   "t": "Vai viajar com crianças? Veja como emitir autorização pela internet e quando ela é obrigatória em RO",
-   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/13/vai-viajar-com-criancas-veja-como-emitir-autorizacao-pela-internet-e-quando-ela-e-obrigatoria-em-ro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T10:57:00-03:00"
-  },
-  {
-   "t": "Evelyn Bastos, Anitta, Viviane Araújo e Bianca Monteiro: rainhas de bateria ensaiam na reta final de preparação para o carnaval",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/carnaval/2027/noticia/2026/12/13/rainhas-de-bateria-ensaiam-nas-escolas-de-samba-na-reta-final-de-preparacao-para-o-carnaval.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T10:54:00-03:00"
-  },
-  {
-   "t": "Naná vence Venus, e Alcaraz supera Guto em encontro de gerações em SP",
-   "u": "https://www.cnnbrasil.com.br/esportes/tenis/nana-vence-venus-e-alcaraz-supera-guto-em-encontro-de-geracoes-em-sp/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T10:52:00-03:00"
-  },
-  {
-   "t": "Bruno Reis sofre lesão em jogo de confraternização da Prefeitura de Salvador",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/13/bruno-reis-sofre-lesao-em-jogo-de-confraternizacao-da-prefeitura-de-salvador.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T10:51:00-03:00"
-  },
-  {
-   "t": "Vc viu? José Sarney internado, taxa de turismo nos Lençóis Maranhenses e liberação da estátua da Havan em São Luís",
-   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/13/vc-viu-jose-sarney-internado-taxa-de-turismo-nos-lencois-maranhenses-e-liberacao-da-estatua-da-havan-em-sao-luis.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T10:50:00-03:00"
   }
  ]
 }
