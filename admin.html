@@ -89,6 +89,11 @@ button.perigo{background:#c8102e!important;border-color:#c8102e!important}
   <p><button id="publicar" class="ok">Publicar</button></p>
  </div>
  <div class="bx">
+  <h2>Esperando sua aprovação <span class="tag" id="nPend">0</span></h2>
+  <p class="ajuda">Crimes, acidentes, mortes, acusações, menores e justiça só aparecem no site depois que você aprova. Antes de aprovar, abra a matéria original e confira: nada de nome de vítima, de menor ou de suspeito tratado como culpado.</p>
+  <ul id="pend" class="lst"></ul>
+ </div>
+ <div class="bx">
   <h2>Notícias no site</h2>
   <p class="ajuda">As mudanças aparecem no site em até 10 minutos.</p>
   <ul id="lista" class="lst"></ul>
@@ -105,12 +110,18 @@ function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return
 function b64e(t){return btoa(unescape(encodeURIComponent(t)))}
 function b64d(t){return decodeURIComponent(escape(atob(t.replace(/\n/g,""))))}
 function gh(m,url,body){return fetch(url,{method:m,headers:{"Authorization":"Bearer "+tok,"Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28"},body:body?JSON.stringify(body):undefined}).then(function(r){if(!r.ok)return r.text().then(function(x){throw new Error(r.status+" "+x.slice(0,120))});return r.status===204?null:r.json()})}
-var ctl=null,sha=null,noticias=[];
-function lerControle(){return gh("GET",API+"/contents/"+CAM+"?ref=main&t="+Date.now()).then(function(j){sha=j.sha;ctl=JSON.parse(b64d(j.content));ctl.apagadas=ctl.apagadas||[];ctl.proprias=ctl.proprias||[]})}
+var ctl=null,sha=null,noticias=[],pendentes=[];
+function lerControle(){return gh("GET",API+"/contents/"+CAM+"?ref=main&t="+Date.now()).then(function(j){sha=j.sha;ctl=JSON.parse(b64d(j.content));ctl.apagadas=ctl.apagadas||[];ctl.proprias=ctl.proprias||[];ctl.aprovadas=ctl.aprovadas||[]})}
 function salvar(msg){return gh("PUT",API+"/contents/"+CAM,{message:"Painel: "+msg,content:b64e(JSON.stringify(ctl,null,1)+"\n"),sha:sha,branch:"main",committer:{name:"Painel do Noticiário",email:"41898282+github-actions[bot]@users.noreply.github.com"}}).then(function(j){sha=j.content.sha;gh("POST",API+"/actions/workflows/atualizar.yml/dispatches",{ref:"main"}).catch(function(){})})}
 function mudar(fn,msg){aviso("Salvando…");return lerControle().then(function(){fn();return salvar(msg)}).then(function(){aviso("Feito! Aparece no site em até 10 minutos.","ok");desenhar()}).catch(function(e){aviso("Não deu certo: "+esc(e.message),"er")})}
 function desenhar(){
  var fora={};(ctl.apagadas||[]).forEach(function(x){fora[String(x)]=1});
+ var ok={};(ctl.aprovadas||[]).forEach(function(x){ok[String(x)]=1});
+ var P=pendentes.filter(function(n){return !fora[String(n.id)]});
+ $("#nPend").textContent=P.filter(function(n){return !ok[String(n.id)]}).length;
+ $("#pend").innerHTML=P.map(function(n){var ap=ok[String(n.id)];var fonte=/^https:\/\//i.test(String(n.u||""))?' · <a href="'+esc(n.u)+'" target="_blank" rel="noopener">abrir a matéria original</a>':'';
+  return '<li><div class="tx">'+(ap?'<b style="color:#2f9a22">APROVADA (entra no site em até 10 min)</b> ':'')+esc(n.t)+'<small>'+esc(n.c)+' · '+esc(n.f)+' · '+esc(n.d)+fonte+'</small></div><div class="bt">'+
+  (ap?'<button class="leve" data-desaprova="'+esc(n.id)+'">Desfazer</button>':'<button class="ok" data-aprova="'+esc(n.id)+'" data-t="'+esc(n.t)+'">Aprovar</button><button class="perigo" data-apaga="'+esc(n.id)+'" data-t="'+esc(n.t)+'">Não publicar</button>')+'</div></li>'}).join("")||"<li>Nada esperando aprovação.</li>";
  var todas=ctl.proprias.map(function(p){return{id:p.id,t:p.t,c:p.c,f:"Noticiário Oeirense",d:p.d,ex:1}}).concat(noticias.filter(function(n){return !n.ex}));
  $("#lista").innerHTML=todas.map(function(n){var off=fora[String(n.id)]||fora[n.u];var dest=String(ctl.destaque)===String(n.id);
   return '<li><div class="tx">'+(n.ex?'<span class="tag">EXCLUSIVO</span> ':'')+(dest?'<span class="tag">DESTAQUE</span> ':'')+(off?'<b style="color:#c62828">APAGADA</b> ':'')+esc(n.t)+'<small>'+esc(n.c)+' · '+esc(n.f)+' · '+esc(n.d)+'</small></div><div class="bt">'+
@@ -119,15 +130,17 @@ function desenhar(){
 function carregar(){
  aviso("Entrando…");
  gh("GET","https://api.github.com/repos/"+O+"/"+R).then(function(r){if(!r.permissions||!r.permissions.push)throw new Error("esta chave não tem permissão de escrita no site");
-  return Promise.all([lerControle(),fetch("dados.json?t="+Date.now()).then(function(x){return x.json()}).then(function(d){noticias=d.noticias||[]})])})
+  return Promise.all([lerControle(),fetch("dados.json?t="+Date.now()).then(function(x){return x.json()}).then(function(d){noticias=d.noticias||[];pendentes=d.pendentes||[]})])})
  .then(function(){$("#telaLogin").hidden=true;$("#telaPainel").hidden=false;$("#sair").hidden=false;aviso("");desenhar()})
  .catch(function(e){aviso("Não consegui entrar: "+esc(e.message),"er");$("#telaLogin").hidden=false;$("#telaPainel").hidden=true})
 }
 $("#entrar").onclick=function(){tok=$("#tok").value.trim();if(!tok)return;try{localStorage.setItem("no_tok",tok)}catch(e){}carregar()};
 $("#sair").onclick=function(){try{localStorage.removeItem("no_tok")}catch(e){}tok="";location.reload()};
-$("#lista").onclick=function(ev){var b=ev.target.closest("button");if(!b)return;
+$("#pend").onclick=$("#lista").onclick=function(ev){var b=ev.target.closest("button");if(!b)return;
  if(b.dataset.apaga){if(!confirm("Apagar do site: "+b.dataset.t+"?"))return;var id=b.dataset.apaga;mudar(function(){if(ctl.apagadas.indexOf(id)<0)ctl.apagadas.push(id)},"apagar notícia "+id)}
  else if(b.dataset.volta){var v=b.dataset.volta;mudar(function(){ctl.apagadas=ctl.apagadas.filter(function(x){return String(x)!==v})},"restaurar notícia "+v)}
+ else if(b.dataset.aprova){if(!confirm("Aprovar e publicar no site: "+b.dataset.t+"?\n\nConfira antes: sem nome de vítima ou de menor, e suspeito não é culpado."))return;var a=b.dataset.aprova;mudar(function(){if(ctl.aprovadas.indexOf(a)<0)ctl.aprovadas.push(a)},"aprovar notícia "+a)}
+ else if(b.dataset.desaprova){var z=b.dataset.desaprova;mudar(function(){ctl.aprovadas=ctl.aprovadas.filter(function(x){return String(x)!==z})},"desfazer aprovação "+z)}
  else if(b.dataset.dest){var d=b.dataset.dest;mudar(function(){ctl.destaque=String(ctl.destaque)===d?null:d},"destaque "+d)}
 };
 $("#publicar").onclick=function(){

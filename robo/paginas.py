@@ -184,6 +184,11 @@ button.perigo{background:#c8102e!important;border-color:#c8102e!important}
 """
 
 
+AVISO_POLICIA = ('<p class="nota" style="background:#fff8e1;border:1px solid #f1d27a;border-radius:10px;padding:10px 12px;margin:14px 0 0;color:#3b2a00">'
+                 'Pessoas citadas como suspeitas ou investigadas são consideradas inocentes até decisão final da Justiça '
+                 '(Constituição Federal, art. 5º, LVII). Esta notícia passou por revisão da redação antes de ser publicada.</p>')
+
+
 def pagina(n, outras):
     url = SITE + n["p"]
     img = SITE + n["pi"]
@@ -206,7 +211,7 @@ def pagina(n, outras):
 <header class="hd"><a href="../"><img src="../icone-192.png" alt=""><span>Noticiário <b>Oeirense</b></span></a></header>
 <main><article class="box"><img class="pic" src="{e(n['pi'].split('/')[-1])}" alt="Ilustração sobre {e(n.get('c', 'a notícia'))} (imagem ilustrativa, não é foto do fato)" width="1200" height="630"><div class="ct">
 <span class="tag" style="background:{cor}">{e(n.get('c'))}</span><h1>{e(n['t'])}</h1><div class="meta">{('<b style="color:#b07a00">EXCLUSIVO NO</b> · ' if n.get('ex') else '')}{e(data_br(n))}{(' · Por ' + e(n['a'])) if n.get('a') else ''} · Fonte: {e(n.get('f'))}</div>
-<p class="res">{('' if n.get('ex') else '<span style="color:#5b6878;font-size:.85rem">Trecho: </span>')}{e(n.get('s'))}</p>{''.join(f'<p class="res">{e(par)}</p>' for par in str(n.get('txt') or '').split(chr(10)) if par.strip())}<div class="btns">{fonte_link}<a class="btn g" href="https://wa.me/?text={quote(texto_wa)}" target="_blank" rel="noopener">Compartilhar no WhatsApp</a><a class="btn g" href="https://whatsapp.com/channel/0029VbEqi3Y84OmAfFalbF0l" target="_blank" rel="noopener">Seguir canal no WhatsApp</a><a class="btn b" href="../">Mais notícias</a></div>
+<p class="res">{('' if n.get('ex') else '<span style="color:#5b6878;font-size:.85rem">Trecho: </span>')}{e(n.get('s'))}</p>{''.join(f'<p class="res">{e(par)}</p>' for par in str(n.get('txt') or '').split(chr(10)) if par.strip())}{AVISO_POLICIA if n.get('c') == 'Polícia' else ''}<p class="nota" style="margin:12px 0 0">{'' if n.get('ex') else 'Resumo da matéria publicada pelo veículo citado; as informações são de responsabilidade dele. '}Viu um erro ou foi citado? <a href="../privacidade.html#correcoes">Peça correção ou direito de resposta</a>.</p><div class="btns">{fonte_link}<a class="btn g" href="https://wa.me/?text={quote(texto_wa)}" target="_blank" rel="noopener">Compartilhar no WhatsApp</a><a class="btn g" href="https://whatsapp.com/channel/0029VbEqi3Y84OmAfFalbF0l" target="_blank" rel="noopener">Seguir canal no WhatsApp</a><a class="btn b" href="../">Mais notícias</a></div>
 <p class="nota">{'Reportagem do Noticiário Oeirense.' if n.get('ex') else 'Resumo feito pelo Noticiário Oeirense a partir da matéria original. Todo o crédito é de ' + e(n.get('f')) + '.'} Viu algo errado? Fale com a redação pelo <a href="https://wa.me/5589994097086">WhatsApp</a>.</p></div></article>
 <section class="box" style="margin-top:16px"><h2 class="sh">Mais notícias</h2><ul>{mais}</ul></section></main>
 <footer><p class="nota" style="margin:0 0 10px">{'Para reproduzir esta notícia, cite: <b>Fonte: Noticiário Oeirense</b> e o link desta página.' if n.get('ex') else 'Conteúdo original de <b>' + e(n.get('f')) + '</b>. Para reproduzir, cite o veículo original.'} <a href="https://wa.me/5589994097086?text=Ol%C3%A1%21%20Gostaria%20de%20pedir%20a%20remo%C3%A7%C3%A3o%20ou%20corre%C3%A7%C3%A3o%20de%20um%20conte%C3%BAdo%20do%20Notici%C3%A1rio%20Oeirense.%20Link%3A%20">Pedir remoção ou correção</a></p>© Noticiário Oeirense · <a href="../">Página inicial</a> · <a href="https://www.instagram.com/noticiariooeirense/">Instagram</a> · <a href="../privacidade.html">Privacidade e termos</a></footer><script>document.addEventListener("copy",function(e){{try{{var s=String(window.getSelection()||"");if(s.trim().length<40||!e.clipboardData)return;var u=location.href.split("#")[0];e.clipboardData.setData("text/plain",s+"\\n\\n{'Fonte: Noticiário Oeirense' if n.get('ex') else 'Fonte: ' + e(n.get('f')) + ' (via Noticiário Oeirense)'} - "+u);e.preventDefault()}}catch(x){{}}}});</script></body></html>"""
@@ -316,6 +321,12 @@ def gerar(d):
         if n["pi"] == "capa.jpg":
             txt = txt.replace('src="capa.jpg"', 'src="../capa.jpg"')
         open(os.path.join(RAIZ, n["p"]), "w", encoding="utf-8").write(txt)
+    # notícias esperando revisão do dono: a página delas sai do ar até ele aprovar
+    vivas = {n["p"] for n in N}
+    for p in d.get("pendentes", []):
+        cam = os.path.join(RAIZ, str(p.get("p") or ""))
+        if p.get("p") and p["p"] not in vivas and re.fullmatch(r"n/[0-9]+-[a-z0-9-]+\.html", p["p"]) and os.path.isfile(cam):
+            os.remove(cam)
     try:
         open(os.path.join(RAIZ, "leve.html"), "w", encoding="utf-8").write(leve(d))
         open(os.path.join(RAIZ, "post.html"), "w", encoding="utf-8").write(post_whatsapp(d))

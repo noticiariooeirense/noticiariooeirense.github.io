@@ -195,14 +195,15 @@ def chave_url(u):
 
 def atualizar_noticias(d):
     lista = d.get("noticias", [])
-    conhecidas = {chave_url(n["u"]) for n in lista}
+    pend = d.get("pendentes", [])
+    conhecidas = {chave_url(n["u"]) for n in lista + pend if n.get("u")}
     try:
         _c = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "controle.json"), encoding="utf-8"))
         conhecidas |= {chave_url(x) for x in _c.get("apagadas", []) if str(x).startswith("http")}
     except Exception:
         pass
-    titulos = [palavras(n["t"]) for n in lista]
-    prox = max([n.get("id", 0) for n in lista if n.get("id", 0) < 900000000] + [0]) + 1
+    titulos = [palavras(n["t"]) for n in lista + pend]
+    prox = max([n.get("id", 0) for n in lista + pend if n.get("id", 0) < 900000000] + [0]) + 1
     novas, lidas = [], 0
     for f in FONTES:
         try:
@@ -403,9 +404,10 @@ XADREZ_FEED = "https://news.google.com/rss/search?q=xadrez+when:3d&hl=pt-BR&gl=B
 
 def atualizar_xadrez(d):
     lista = d.get("noticias", [])
-    conhecidas = {chave_url(n["u"]) for n in lista}
-    titulos = [palavras(n["t"]) for n in lista]
-    prox = max([n.get("id", 0) for n in lista if n.get("id", 0) < 900000000] + [0]) + 1
+    pend = d.get("pendentes", [])
+    conhecidas = {chave_url(n["u"]) for n in lista + pend if n.get("u")}
+    titulos = [palavras(n["t"]) for n in lista + pend]
+    prox = max([n.get("id", 0) for n in lista + pend if n.get("id", 0) < 900000000] + [0]) + 1
     try:
         itens = fonte_feed(XADREZ_FEED, "Google Notícias")
     except Exception as e:
@@ -436,6 +438,26 @@ def atualizar_xadrez(d):
         d["noticias"] = lista[:MAX_LISTA + 4]
     print(f"{len(novas)} xadrez nova(s)")
     return len(novas)
+
+
+# ---------- revisão humana: crimes, acidentes, mortes, acusações, menores e justiça ----------
+# Essas notícias NÃO aparecem no site sozinhas: ficam em "pendentes" até o dono aprovar no painel.
+SENSIVEL = ["morte", "morre", "morreu", "morto", "morta", "obito", "falec", "assassin", "homicid", "estupr", "abuso", "assedi",
+            "crianca", "menor de idade", "adolescente", "vitima", "ferid", "acidente", "colisao", "capot", "atropel", "tiro!", "tiros!", "tiroteio",
+            "facada", "esfaque", "baleado", "preso", "presa", "prisao", "detido", "suspeit", "acusad", "denuncia", "investiga",
+            "furto", "roubo", "assalt", "trafico", "droga!", "drogas!", "arma!", "armas!", "violencia", "agress", "suicid", "corpo", "cadaver",
+            "policia", "delegad", "flagrante", "mandado de", "condenad", "julgament", "justica", "juiz", "reu!", "reus!",
+            "ministerio publico", "mpf!", "mppi!", "fraude", "golpe", "desvio", "corrupc", "improbidade", "sequestr", "desaparec"]
+# cada termo vale só no começo de uma palavra ("arma" não pega "farmácia"); com "!" no fim, só a palavra inteira ("droga!" não pega "drogaria")
+_SENS = re.compile("|".join(r"\b" + re.escape(p.rstrip("!")) + (r"\b" if p.endswith("!") else "") for p in SENSIVEL))
+
+
+def sensivel(n):
+    if n.get("ex"):
+        return False  # notícia própria: o próprio dono escreveu e publicou
+    if n.get("c") == "Polícia":
+        return True
+    return bool(_SENS.search(sem_acento(str(n.get("t", "")) + " " + str(n.get("s", "")))))
 
 
 # ---------- painel do administrador (robo/controle.json) ----------
@@ -469,6 +491,23 @@ def aplicar_controle(d):
         n.pop("dest", None)
         if dest is not None and str(n.get("id")) == str(dest):
             n["dest"] = 1
+    # revisão humana: o que é sensível e não foi aprovado vai para "pendentes"
+    aprov = {str(x) for x in c.get("aprovadas", [])}
+    todas = {}
+    for n in d.get("pendentes", []) + lista:
+        todas[str(n.get("id"))] = n
+    lista, pend = [], []
+    for k, n in todas.items():
+        if k in fora or n.get("u", "") in fora:
+            continue
+        if sensivel(n) and k not in aprov:
+            if n.get("d", "") >= limite:
+                n.pop("dest", None)
+                pend.append(n)
+        else:
+            lista.append(n)
+    pend.sort(key=lambda n: (n.get("d", ""), n.get("h") or "00h00"), reverse=True)
+    d["pendentes"] = pend[:60]
     lista.sort(key=lambda n: (n.get("d", ""), n.get("h") or "00h00"), reverse=True)
     d["noticias"] = lista
     return 1 if mudou else 0
