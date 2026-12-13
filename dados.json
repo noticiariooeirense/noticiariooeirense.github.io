@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T16:25:00-03:00",
+ "atualizado": "2026-12-13T16:56:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,54 @@
  ],
  "nacional": [
   {
+   "t": "Chuva isola cidade de MS, deixa moradores sem água e no escuro e força produtores a descartar leite",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/13/chuva-isola-cidade-de-ms-deixa-moradores-sem-agua-e-no-escuro-e-forca-produtores-a-descartar-leite.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T16:53:00-03:00"
+  },
+  {
+   "t": "Mega-Sena 3098: 21 apostas de Sergipe acerta a quadra; confira cidades",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/13/mega-sena-3098-sergipe.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T16:53:00-03:00"
+  },
+  {
+   "t": "Yorkshire passa por atendimento após inalar fumaça em incêndio no Paraná; IMAGENS",
+   "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/13/cachorro-atendimento-bombeiros-apos-inalar-fumaca-incendio-parana-imagens.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T16:50:00-03:00"
+  },
+  {
+   "t": "A 12 dias do Natal, homem conhecido como 'Papai Noel de Botuverá' é achado morto às margens de estrada em SC",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/13/papai-noel-botuvera-achado-morto.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T16:50:00-03:00"
+  },
+  {
+   "t": "Chefe da Anthropic critica executivos que ignoram perigos da IA",
+   "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/chefe-da-anthropic-critica-executivos-que-ignoram-perigos-da-ia/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T16:30:00-03:00"
+  },
+  {
+   "t": "Piloto sofre acidente durante competição internacional de motociclismo em Goiânia; veja resgate",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/13/piloto-sofre-acidente-durante-competicao-internacional-de-motociclismo-em-goiania-veja-resgate.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T16:22:00-03:00"
+  },
+  {
+   "t": "Campanha alerta para riscos de fogos com estampido a autistas, idosos e animais em Sorocaba; saiba denunciar",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/13/campanha-alerta-para-riscos-de-fogos-com-estampido-a-autistas-idosos-e-animais-em-sorocaba-saiba-denunciar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T16:21:00-03:00"
+  },
+  {
+   "t": "Presidente de Cuba reconhece ineficiência interna e alerta para ano difícil",
+   "u": "https://www.cnnbrasil.com.br/internacional/presidente-de-cuba-reconhece-ineficiencia-interna-e-alerta-para-ano-dificil/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T16:19:00-03:00"
+  },
+  {
    "t": "Suspeito de participar de execução em Macapá é preso ao tentar fugir para o Rio de Janeiro",
    "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/13/suspeito-de-participar-de-execucao-em-macapa-e-preso-ao-tentar-fugir-para-o-rio-de-janeiro.ghtml",
    "f": "g1",
@@ -787,6 +835,12 @@
    "u": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/13/o-cachorro-tambem-estava-la-animal-que-acompanhava-suspeito-durante-furto-de-bicicleta-tambem-aparece-em-abordagem-policial-em-porciuncula.ghtml",
    "f": "g1",
    "dt": "2026-12-13T16:18:00-03:00"
+  },
+  {
+   "t": "Saiba quem é o socorrista que desapareceu durante evento esportivo no RJ",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/quem-e-o-socorrista-que-desapareceu-durante-evento-esportivo-no-rj/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T16:17:00-03:00"
   },
   {
    "t": "VÍDEO: Duas jiboias são capturadas por brigadistas em casas do interior de SP",
@@ -901,60 +955,6 @@
    "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/13/justica-decreta-prisao-preventiva-de-homem-suspeito-de-matar-ex-companheira-e-irmao-dela-a-golpes-de-facao-em-roraima.ghtml",
    "f": "g1",
    "dt": "2026-12-13T15:40:00-03:00"
-  },
-  {
-   "t": "Karts furtados na Orla da Atalaia são recuperados em Aracaju",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/13/karts-orla-da-atalaia-aracaju.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T15:38:00-03:00"
-  },
-  {
-   "t": "Baía da Traição tem maior separação racial da Paraíba, aponta levantamento; veja dados de outras cidades da PB",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/13/baia-da-traicao-tem-maior-separacao-racial-da-paraiba-aponta-levantamento.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T15:37:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: Jornal do Acre 2ª edição deste sábado, 12 de dezembro de 2026",
-   "u": "https://g1.globo.com/ac/acre/edicao/2026/12/13/videos-jornal-do-acre-2-edicao-deste-sabado-12-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T15:36:00-03:00"
-  },
-  {
-   "t": "Homem é preso em flagrante por sequestrar e manter jovem dentro de ônibus na Bahia",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/13/homem-e-preso-em-flagrante-por-sequestro-na-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T15:34:00-03:00"
-  },
-  {
-   "t": "Mergulhador encontra ruínas de antigo balneário a 12 metros de profundidade no Lago de Palmas; VÍDEO",
-   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/13/mergulhador-encontra-ruinas-de-antigo-balneario-a-12-metros-de-profundidade-no-lago-de-palmas-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T15:32:00-03:00"
-  },
-  {
-   "t": "Líder do Fed descarta bolha de IA e aposta em “impulso para a economia”",
-   "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/lider-do-fed-descarta-bolha-de-ia-e-aposta-em-impulso-para-a-economia/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T15:30:00-03:00"
-  },
-  {
-   "t": "Cadela ferida é resgatada após ficar presa em bueiro sem tampa em Boa Vista",
-   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/13/cadela-ferida-e-resgatada-apos-ficar-presa-em-bueiro-sem-tampa-em-boa-vista.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T15:30:00-03:00"
-  },
-  {
-   "t": "Homem é morto a tiros por dupla em motocicleta no meio da rua na Serra",
-   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/13/homem-e-morto-a-tiros-por-dupla-em-motocicleta-no-meio-da-rua-na-serra.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T15:29:00-03:00"
-  },
-  {
-   "t": "Conta de luz sobe mais de 8% em residências no Acre a partir deste domingo (13)",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/13/conta-de-luz-sobe-em-residencias-no-acre-a-partir-deste-domingo-13.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T15:29:00-03:00"
   }
  ]
 }
