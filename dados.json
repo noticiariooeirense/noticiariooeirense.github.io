@@ -1,6 +1,20 @@
 {
- "atualizado": "2026-12-13T10:18:00-03:00",
+ "atualizado": "2026-12-13T10:28:00-03:00",
  "noticias": [
+  {
+   "c": "Região",
+   "lo": 0,
+   "d": "2026-12-13",
+   "h": "10h25",
+   "t": "Disputa entre Piauí e Ceará na Serra da Ibiapaba segue sem data de julgamento no STF",
+   "s": "A ACO 1.831 trata de 2.817 km² em litígio entre os dois estados.",
+   "f": "O Oeirense",
+   "u": "https://ooeirense.com.br/politica/disputa-entre-piaui-e-ceara-na-serra-da-ibiapaba-segue-sem-data-de-julgamento-no-stf",
+   "k": "build",
+   "id": 119,
+   "p": "n/119-disputa-entre-piaui-e-ceara-na-serra-da-ibiapaba-segue-sem-data-de-jul.html",
+   "pi": "n/119.jpg"
+  },
   {
    "c": "Esporte",
    "lo": 0,
@@ -550,20 +564,6 @@
    "id": 48,
    "p": "n/48-colisao-entre-carretas-mobiliza-prf-em-dom-expedito-lopes.html",
    "pi": "n/48.jpg"
-  },
-  {
-   "c": "Educação",
-   "lo": 1,
-   "d": "2026-12-08",
-   "h": "08h22",
-   "t": "Câmara aprova mudança e bolsa universitária de Oeiras passa a aceitar oeirenses nascidos em Teresina",
-   "s": "O projeto da prefeitura que altera a regra de naturalidade do programa foi aprovado por unanimidade na segunda-feira e agora aguarda a sanção do prefeito.",
-   "f": "O Oeirense",
-   "u": "https://ooeirense.com.br/educacao/bolsa-universitaria-de-oeiras-passa-a-incluir-oeirenses-nascidos-em-teresina",
-   "k": "school",
-   "id": 31,
-   "p": "n/31-camara-aprova-mudanca-e-bolsa-universitaria-de-oeiras-passa-a-aceitar.html",
-   "pi": "n/31.jpg"
   }
  ],
  "agenda": [
@@ -715,8 +715,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612130604",
- "voz_t": "9a0cbaeaa1",
+ "voz": "202612131028",
+ "voz_t": "b714cb7f13",
  "urgente": [
   {
    "t": "Acidente com ônibus deixa um morto e 47 feridos na descida da Serra das Araras",
@@ -776,6 +776,18 @@
   }
  ],
  "nacional": [
+  {
+   "t": "Dono de padaria destruída por gameleira diz que alertou sobre como poda era feita para evitar 'tragédia': 'Prejuízo imensurável'",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/13/dono-de-padaria-destruida-por-gameleira-diz-que-alertou-sobre-como-poda-era-feita-para-evitar-tragedia-prejuizo-imensuravel.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T10:21:00-03:00"
+  },
+  {
+   "t": "MPTO cobra instalação de leitos de UTI infantil em Gurupi após bebê esperar 16 horas por vaga",
+   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/13/mpto-cobra-instalacao-de-leitos-de-uti-infantil-em-gurupi-apos-bebe-esperar-16-horas-por-vaga.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T10:19:00-03:00"
+  },
   {
    "t": "Dois homens são mortos a tiros no intervalo de uma hora no mesmo bairro, em Santa Rita",
    "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/13/dois-homens-sao-mortos-a-tiros-mesmo-bairro-em-santa-rita.ghtml",
@@ -943,18 +955,6 @@
    "u": "https://www.cnnbrasil.com.br/esportes/lutas/diego-lopes-nocauteia-charles-do-bronxs-em-menos-de-1-minuto/",
    "f": "CNN Brasil",
    "dt": "2026-12-13T09:21:00-03:00"
-  },
-  {
-   "t": "Arroz natalino com castanha de caju: aprenda receita para a ceia de fim de ano",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/bom-que-so/noticia/2026/12/13/arroz-natalino-com-castanha-de-caju-aprenda-receita-para-a-ceia-de-fim-de-ano.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T09:18:00-03:00"
-  },
-  {
-   "t": "Kaio Jorge e Gabigol: quem foi o melhor em 2026?",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/kaio-jorge-e-gabigol-quem-foi-o-melhor-em-2026/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T09:17:00-03:00"
   }
  ]
 }
