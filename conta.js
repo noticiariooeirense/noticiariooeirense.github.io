@@ -2,7 +2,7 @@
 import { CONFIG, ADMIN_HASH } from "./conta-config.js";
 
 const $ = s => document.querySelector(s);
-const telas = ["#vDesligado", "#vEntrar", "#vCriar", "#vEsqueci", "#vConta"];
+const telas = ["#vCarregando", "#vDesligado", "#vEntrar", "#vCriar", "#vEsqueci", "#vConta"];
 export function mostrar(id) { telas.forEach(t => { const el = $(t); if (el) el.hidden = t !== id; }); aviso(""); const el = $(id); const h = el && el.querySelector("h1"); if (h) h.focus(); }
 export function aviso(txt, tipo) { const a = $("#aviso"); a.textContent = txt || ""; a.className = txt ? "msg " + (tipo || "in") : ""; }
 

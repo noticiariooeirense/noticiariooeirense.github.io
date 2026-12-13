@@ -1,5 +1,5 @@
 /* Noticiário Oeirense: funciona como app e abre sem internet com as últimas notícias guardadas */
-const V="no-v57";
+const V="no-v58";
 const SHELL=["./","./index.html","./dados.json","./leve.html","./privacidade.html","./enviar.html","./quem-somos.html","./moderacao.json","./app.js","./baixar.html","./404.html","./no-icone-180.png","./no-icone-192.png","./no-icone-512.png","./manifest.webmanifest"];
 self.addEventListener("install",e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()))});
 self.addEventListener("activate",e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V&&k!=="no-salvos").map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
@@ -16,6 +16,7 @@ self.addEventListener("fetch",e=>{
       e.respondWith(fetch(r).then(res=>put(key,res)).catch(()=>caches.match(key,{ignoreSearch:true}).then(m=>m||(key.endsWith("/index.html")?caches.match("./index.html"):null)).then(m=>m||new Response(OFF,{headers:{"Content-Type":"text/html; charset=utf-8"}}))));return}
     if(u.pathname.endsWith("dados.json")){e.respondWith(fetch(r).then(res=>guardar(put("./dados.json",res))).catch(()=>caches.match("./dados.json")));return}
     if(u.pathname.endsWith(".mp3")||u.pathname.endsWith(".mp4"))return;
+    if(/\.(js|json|css|html|webmanifest)$/.test(u.pathname)){e.respondWith(fetch(r).then(res=>put(r,res)).catch(()=>caches.match(r,{ignoreSearch:true})));return}
     e.respondWith(caches.match(r,{ignoreSearch:true}).then(m=>m||fetch(r).then(res=>put(r,res))));return}
   if(/(^|\.)fonts\.(googleapis|gstatic)\.com$/.test(u.hostname)){e.respondWith(caches.match(r).then(m=>m||fetch(r).then(res=>put(r,res))))}
 });

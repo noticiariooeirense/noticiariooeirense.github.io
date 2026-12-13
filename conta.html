@@ -63,7 +63,10 @@ button.perigo{background:#c8102e!important;border-color:#c8102e!important}
 <main>
 <div id="aviso" role="status" aria-live="polite"></div>
 
-<section class="bx" id="vDesligado"><h1 tabindex="-1">Contas em breve</h1>
+<section class="bx" id="vCarregando"><h1 tabindex="-1">Carregando…</h1>
+<p>Abrindo o login do Noticiário. Leva só uns segundos.</p>
+<p id="cFalhou" hidden>O login não carregou. <button type="button" class="b" style="color:#fff;padding:8px 14px;border-radius:10px;font-weight:700" onclick="location.reload()">Tentar de novo</button><br><small>Se continuar, feche o app ou a aba e abra o site de novo. Bloqueadores de anúncio e o Modo de Bloqueio do iPhone podem impedir o login.</small></p></section>
+<section class="bx" id="vDesligado" hidden><h1 tabindex="-1">Contas em breve</h1>
 <p>O cadastro de leitores ainda não foi ativado. Você continua lendo tudo de graça, sem conta.</p></section>
 
 <section class="bx" id="vEntrar" hidden><h1 tabindex="-1">Entrar</h1>
@@ -104,5 +107,8 @@ button.perigo{background:#c8102e!important;border-color:#c8102e!important}
 <footer><a href="./">Página inicial</a> · <a href="privacidade.html">Privacidade e termos</a></footer>
 <script nomodule>document.body.insertAdjacentHTML("afterbegin","<p style=\"margin:12px;padding:12px;background:#fff8e1;color:#4a3800;border-radius:10px\">Este navegador é antigo demais para criar ou entrar numa conta. As notícias continuam abrindo normalmente na <a href=\"leve.html\">versão leve</a>.</p>")</script>
 <script type="module" src="conta-inicio.js"></script>
+<script>setTimeout(function(){var c=document.getElementById("vCarregando");if(c&&!c.hidden){var f=document.getElementById("cFalhou");if(f)f.hidden=false}},10000);
+try{if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(function(){})}catch(e){}</script>
+<script src="app.js"></script>
 </body>
 </html>

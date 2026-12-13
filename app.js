@@ -35,6 +35,15 @@
     if (window.caches) caches.open(CACHE).then(function (c) { c["delete"]("/" + p); if (item.sv) c["delete"]("/" + item.sv); });
   }
   tamanho();
+  /* quando o site é atualizado, a página recarrega sozinha uma vez (evita ficar com versão velha, principalmente no iPhone) */
+  try {
+    if (navigator.serviceWorker && navigator.serviceWorker.controller) {
+      navigator.serviceWorker.addEventListener("controllerchange", function () {
+        try { if (sessionStorage.getItem("no-recarregou")) return; sessionStorage.setItem("no-recarregou", "1"); } catch (e) {}
+        location.reload();
+      });
+    }
+  } catch (e) {}
   window.NOapp = { app: app, tamanho: tamanho, lista: lista, salvo: salvo, salvar: salvar, remover: remover, seguro: seguro };
 
   /* nas páginas de notícia: botão "Ouvir esta notícia" (para quem não lê ou enxerga pouco). Usa a voz do próprio aparelho. */
