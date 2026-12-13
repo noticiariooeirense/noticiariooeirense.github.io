@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T14:13:00-03:00",
+ "atualizado": "2026-12-13T14:23:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,24 @@
  ],
  "nacional": [
   {
+   "t": "Pacientes são transferidos de avião após chuva destruir rodovias e isolar cidade de MS",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/13/pacientes-sao-transferidos-de-aviao-apos-chuva-destruir-rodovias-e-isolar-cidade-de-ms.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T14:16:00-03:00"
+  },
+  {
+   "t": "Homem é preso após roubar celular de comerciante, fazer criança refém na fuga e ainda ferir pedreiro com facada",
+   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/13/homem-e-preso-apos-roubar-celular-de-comerciante-fazer-crianca-refem-na-fuga-e-ainda-ferir-pedreiro-com-facada.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T14:16:00-03:00"
+  },
+  {
+   "t": "Homem fica ferido após ser esfaqueado durante discussão entre vizinhos em Botucatu",
+   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/13/homem-fica-ferido-apos-ser-esfaqueado-durante-discussao-entre-vizinhos-em-botucatu.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T14:13:00-03:00"
+  },
+  {
    "t": "Carro de luxo bate em semáforo e fica destruído no litoral de SP; VÍDEO",
    "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/13/carro-de-luxo-bate-em-semaforo-e-fica-destruido-no-litoral-de-sp-video.ghtml",
    "f": "g1",
@@ -937,24 +955,6 @@
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/13/lotofacil-3853-oito-apostas-de-mt-acertam-14-numeros-e-ganham-r-15-mil.ghtml",
    "f": "g1",
    "dt": "2026-12-13T13:21:00-03:00"
-  },
-  {
-   "t": "Cerca de 30 quilos de drogas são apreendidos na BR-101 em São Cristóvão",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/13/cerca-de-30-quilos-de-drogas-sao-apreendidos-na-br-101-em-sao-cristovao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T13:19:00-03:00"
-  },
-  {
-   "t": "Anitta engatilha feats com Lagum, Teto e Viviane Batidão",
-   "u": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/13/anitta-engatilha-feats-com-lagum-teto-e-viviane-batidao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T13:17:00-03:00"
-  },
-  {
-   "t": "Mick Jagger se veste de mulher e interpreta avó de Jesus em esquete do 'Saturday Night Live'; veja imagens",
-   "u": "https://g1.globo.com/pop-arte/noticia/2026/12/13/mick-jagger-se-veste-de-mulher-e-interpreta-avo-de-jesus-em-esquete-do-saturday-night-live-veja-imagens.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T13:15:00-03:00"
   }
  ]
 }
