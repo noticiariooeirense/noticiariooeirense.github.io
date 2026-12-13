@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T15:55:00-03:00",
+ "atualizado": "2026-12-13T16:05:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -601,21 +601,21 @@
     "2026-12-14",
     26,
     39,
-    "Sol com muitas nuvens",
+    "Sol com algumas nuvens",
     20
    ],
    [
     "2026-12-15",
     27,
     39,
-    "Sol com muitas nuvens",
+    "Garoa",
     18
    ],
    [
     "2026-12-16",
-    28,
+    27,
     40,
-    "Sol com muitas nuvens",
+    "Sol com poucas nuvens",
     16
    ],
    [
@@ -777,6 +777,36 @@
  ],
  "nacional": [
   {
+   "t": "Jovem morre após carro dirigido por motorista alcoolizado capotar em Pedregulho, SP",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/13/jovem-morre-apos-carro-dirigido-por-motorista-alcoolizado-capotar-em-pedregulho-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T16:02:00-03:00"
+  },
+  {
+   "t": "Mãe de menino que morreu antes de se formar se comove com homenagem em formatura: 'Queria tanto ter você aqui'",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/13/mae-de-menino-que-morreu-antes-de-se-formar-se-comove-com-homenagem-em-formatura-queria-tanto-ter-voce-aqui.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T16:01:00-03:00"
+  },
+  {
+   "t": "'Conduta deliberada, violenta e criminosa', diz PRF sobre motociclista bêbado que atropelou policial durante operação de combate à embriaguez ao volante no Paraná",
+   "u": "https://g1.globo.com/pr/parana/noticia/2026/12/13/prf-motociclista-bebado-que-atropelou-policial-operacao-parana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T15:59:00-03:00"
+  },
+  {
+   "t": "Concursos e seleções em PE têm mais de 2,6 mil vagas e salários de até R$ 13,5 mil; saiba como se inscrever",
+   "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/13/concursos-e-selecoes-em-pe-tem-mais-de-2-mil-vagas-e-salarios-de-ate-r-13-mil-saiba-como-se-inscrever.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T15:55:00-03:00"
+  },
+  {
+   "t": "Bombeiros combatem incêndio após homem agredir companheira e atear fogo em casa em Uberlândia",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/13/bombeiros-combatem-incendio-apos-homem-agredir-companheira-e-atear-fogo-em-casa-em-uberlandia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T15:53:00-03:00"
+  },
+  {
    "t": "VÍDEO: sucuri de 1,6 metro é resgatada após tentar entrar em mercearia no interior de SP",
    "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/13/video-sucuri-de-16-metro-e-resgatada-apos-tentar-entrar-em-mercearia-no-interior-de-sp.ghtml",
    "f": "g1",
@@ -925,36 +955,6 @@
    "u": "https://g1.globo.com/pop-arte/noticia/2026/12/13/feito-pipa-conquista-cinco-premios-no-festival-de-havana.ghtml",
    "f": "g1",
    "dt": "2026-12-13T14:47:00-03:00"
-  },
-  {
-   "t": "Homem é ferido a facada durante briga com a esposa em Pinheiral",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/13/homem-e-ferido-a-facada-durante-briga-com-a-esposa-em-pinheiral.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T14:45:00-03:00"
-  },
-  {
-   "t": "Acidente de ônibus deixa um morto e 46 feridos na Serra das Araras, no RJ",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/acidente-de-onibus-deixa-um-morto-e-46-feridos-na-serra-das-araras-no-rj/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T14:41:00-03:00"
-  },
-  {
-   "t": "Vídeos do g1 Bahia e TV Bahia - domingo, 13 de dezembro de 2026",
-   "u": "https://g1.globo.com/ba/bahia/edicao/2026/12/13/videos-do-g1-bahia-e-tv-bahia-domingo-13-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T14:41:00-03:00"
-  },
-  {
-   "t": "Detentos celebram missa e reencontram familiares em evento que marca 10 anos de projeto de reintegração em Juiz de Fora",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/13/detentos-celebram-missa-e-reencontram-familiares-em-evento-que-marca-10-anos-de-projeto-de-reintegracao-em-juiz-de-fora.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T14:37:00-03:00"
-  },
-  {
-   "t": "Praia turística de Salvador terá palco flutuante com shows durante o verão",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/13/praia-turistica-de-salvador-tera-palco-flutuante-com-shows-durante-o-verao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T14:36:00-03:00"
   }
  ]
 }
