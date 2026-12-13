@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T22:28:00-03:00",
+ "atualizado": "2026-12-12T22:38:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "Exposição em São Paulo mistura arte e inteligência artificial",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/exposicao-em-sao-paulo-mistura-arte-e-inteligencia-artificial.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T22:25:00-03:00"
+  },
+  {
    "t": "Ajuste fiscal: OAB questiona no STF novas regras para precatórios e ações previdenciárias",
    "u": "https://g1.globo.com/politica/noticia/2026/12/12/ajuste-fiscal-oab-questiona-no-stf-novas-regras-para-precatorios-e-acoes-previdenciarias.ghtml",
    "f": "g1",
@@ -949,12 +955,6 @@
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/luarlindo-ernesto-um-dos-jornalistas-investigativos-mais-antigos-em-atividade-morre-aos-82-anos-no-rio.ghtml",
    "f": "g1",
    "dt": "2026-12-12T19:54:00-03:00"
-  },
-  {
-   "t": "Assista aos telejornais da TV Liberal",
-   "u": "https://g1.globo.com/pa/para/ao-vivo/assista-aos-telejornais-da-tv-liberal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T19:51:00-03:00"
   }
  ]
 }
