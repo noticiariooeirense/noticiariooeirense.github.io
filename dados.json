@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T21:37:00-03:00",
+ "atualizado": "2026-12-12T21:47:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "Brasil tem mais de 20 milhões de superendividados",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/brasil-tem-mais-de-20-milhoes-de-superendividados.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T21:38:00-03:00"
+  },
+  {
    "t": "Acidente entre caminhão e quatro carros mata motorista em rodovia de Caldas Novas",
    "u": "https://g1.globo.com/go/goias/noticia/2026/12/12/acidente-entre-caminhao-e-quatro-carros-mata-motorista-em-rodovia-de-caldas-novas.ghtml",
    "f": "g1",
@@ -949,12 +955,6 @@
    "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/12/homem-morre-durante-prova-de-corrida-em-mg.ghtml",
    "f": "g1",
    "dt": "2026-12-12T19:34:00-03:00"
-  },
-  {
-   "t": "Cooperados da Casmil votam dissolução da cooperativa para tentar quitar dívida de R$ 120 milhões",
-   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/12/cooperados-da-casmil-votam-dissolucao-da-cooperativa-para-tentar-quitar-divida-milionaria.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T19:33:00-03:00"
   }
  ]
 }
