@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T09:07:00-03:00",
+ "atualizado": "2026-12-13T09:17:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "Mutirão de empregos para mulheres oferece mais de 280 vagas em Mogi das Cruzes",
+   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/concursos-e-emprego/noticia/2026/12/13/mutirao-de-empregos-para-mulheres-oferece-mais-de-280-vagas-em-mogi-das-cruzes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T09:00:00-03:00"
+  },
+  {
    "t": "Mulher morre atropelada na faixa de pedestres após carro invadir terminal do transporte coletivo de Campo Grande",
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/13/mulher-morre-atropelada-na-faixa-de-pedestres-apos-carro-invadir-terminal-do-transporte-coletivo-de-campo-grande.ghtml",
    "f": "g1",
@@ -947,12 +953,6 @@
   {
    "t": "São Roque lidera a produção de louro em SP e fazendas registram aumento da procura",
    "u": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/13/sao-roque-lidera-a-producao-de-louro-em-sp-e-fazendas-registram-aumento-da-procura.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T07:30:00-03:00"
-  },
-  {
-   "t": "Receita Nosso Campo: aprenda a preparar um bolo de nozes",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/13/receita-nosso-campo-aprenda-a-preparar-um-bolo-de-nozes.ghtml",
    "f": "g1",
    "dt": "2026-12-13T07:30:00-03:00"
   }
