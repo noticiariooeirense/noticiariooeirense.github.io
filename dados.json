@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T12:26:00-03:00",
+ "atualizado": "2026-12-13T12:31:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,18 @@
  ],
  "nacional": [
   {
+   "t": "Professora morre atropelada na calçada por táxi desgovernado em Itirapuã, SP",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/13/professora-morre-atropelada-na-calcada-por-taxi-desgovernado-em-itirapua-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T12:21:00-03:00"
+  },
+  {
+   "t": "Após chuvas, sete rodovias do Paraná têm trechos com interdições totais, devido a erosões, alagamentos e danos; veja lista",
+   "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/13/interdicoes-rodovias-parana-chuvas-lista-erosao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T12:20:00-03:00"
+  },
+  {
    "t": "Homem é baleado ao fugir de tentativa de assalto em bairro nobre de Salvador",
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/13/homem-e-baleado-ao-fugir-de-tentativa-de-assalto-em-bairro-nobre-de-salvador.ghtml",
    "f": "g1",
@@ -943,18 +955,6 @@
    "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/13/rodoviaria-florianopolis-principio-incendio-fumaca.ghtml",
    "f": "g1",
    "dt": "2026-12-13T11:19:00-03:00"
-  },
-  {
-   "t": "Salvador tem três dos cinco bairros com maior concentração proporcional de brancos entre capitais do Brasil",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/13/salvador-tem-tres-dos-cinco-bairros-com-maior-concentracao-proporcional-de-brancos-entre-capitais-do-brasil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T11:18:00-03:00"
-  },
-  {
-   "t": "Motociclista morre em batida frontal com carro em rodovia de Votorantim",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/13/motociclista-morre-em-batida-frontal-com-carro-em-rodovia-de-votorantim.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T11:16:00-03:00"
   }
  ]
 }
