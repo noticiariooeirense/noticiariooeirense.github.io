@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T12:05:00-03:00",
+ "atualizado": "2026-12-13T12:10:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "Três suspeitos morrem durante intervenção policial em chácara no Ceará",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/13/tres-suspeitos-morrem-durante-intervencao-policial-em-chacara-no-ceara.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T12:03:00-03:00"
+  },
+  {
    "t": "Resultados das Loterias Caixa",
    "u": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
    "f": "g1",
@@ -949,12 +955,6 @@
    "u": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/dia-do-forro-rio-de-janeiro-ganha-mapa-dos-forrozeiros-no-estado",
    "f": "Agência Brasil",
    "dt": "2026-12-13T11:00:00-03:00"
-  },
-  {
-   "t": "Homem é encontrado morto com indícios de violência em Teresina",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/13/homem-encontrado-morto-teresina.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T10:58:00-03:00"
   }
  ]
 }
