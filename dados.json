@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T02:52:00-03:00",
+ "atualizado": "2026-12-13T03:02:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "Republicanos vencem na Louisiana e definem maioria democrata na Câmara dos EUA",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/13/republicanos-vencem-na-louisiana-e-definem-maioria-democrata-na-camara-dos-eua.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T02:50:00-03:00"
+  },
+  {
    "t": "Tigre que escapou de zoológico na Índia é recapturado, diz autoridade",
    "u": "https://www.cnnbrasil.com.br/internacional/tigre-que-escapou-de-zoologico-na-india-e-recapturado-diz-autoridade/",
    "f": "CNN Brasil",
@@ -949,12 +955,6 @@
    "u": "https://www.cnnbrasil.com.br/internacional/trump-diz-que-algo-provavelmente-acontecera-em-cuba-em-um-futuro-proximo/",
    "f": "CNN Brasil",
    "dt": "2026-12-12T23:14:00-03:00"
-  },
-  {
-   "t": "Trump diz que Putin participará do G20 por vídeo; Zelensky fica de fora",
-   "u": "https://www.cnnbrasil.com.br/internacional/trump-diz-que-putin-participara-do-g20-por-video-zelensky-fica-de-fora/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T23:05:00-03:00"
   }
  ]
 }
