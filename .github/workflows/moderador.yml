@@ -1,0 +1,25 @@
+name: Robô moderador
+# De hora em hora suspende contas com nome de usuário ofensivo ou que imita a redação (grátis, sem IA).
+on:
+  schedule:
+    - cron: "29 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: moderador
+  cancel-in-progress: false
+jobs:
+  moderar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install google-auth requests
+      - name: Moderar nomes
+        env:
+          FIREBASE_SA: ${{ secrets.FIREBASE_SA }}
+        run: python robo/moderador.py

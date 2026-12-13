@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<script>(function(){var ok=false;try{ok=!!(window.fetch&&window.Promise&&window.CSS&&CSS.supports&&CSS.supports("display","grid")&&("noModule" in document.createElement("script")))}catch(e){}if(!ok){location.replace("leve.html")}})();</script>
+<noscript><meta http-equiv="refresh" content="0;url=leve.html"></noscript>
+<meta name="color-scheme" content="light dark">
 <title>Noticiário Oeirense | Notícias de Oeiras, Piauí</title>
 <meta name="description" content="Noticiário Oeirense: notícias de Oeiras, Piauí, atualizadas ao longo do dia. Cidade, política, polícia, educação, cultura, esporte, previsão do tempo, ônibus, farmácias e agenda.">
 <meta property="og:title" content="Noticiário Oeirense: notícias de Oeiras (PI)">
@@ -43,6 +46,7 @@ a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:po
 .busca{padding:0 0 12px}.busca input{width:100%;font:16px Inter,sans-serif;padding:12px 14px;border-radius:12px;border:0;color:var(--ink)}
 .nav{border-top:1px solid rgba(255,255,255,.12);background:var(--navy2)}
 .nav ul{list-style:none;margin:0;padding:0;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}.nav ul::-webkit-scrollbar{display:none}
+.nav li{flex:none}
 .nav button{flex:none;border:0;background:none;color:#dbe3f6;font:600 .875rem Inter,sans-serif;padding:12px 12px;border-bottom:3px solid transparent;white-space:nowrap}
 .nav button[aria-pressed=true]{color:#fff;border-bottom-color:var(--ouro)}
 .nav button:hover{color:#fff}
@@ -62,7 +66,7 @@ main{padding:24px 0 10px}
 .sh::after{content:"";position:absolute;left:0;bottom:-2px;width:72px;height:3px;background:var(--ouro)}
 .sh h2{margin:0;font:800 1.6rem/1.1 Newsreader,Georgia,serif;font-size:clamp(1.35rem,3vw,1.75rem);color:var(--navy);letter-spacing:-.01em}
 .sh a,.sh button{font-size:.8125rem;font-weight:700;color:var(--navy2);background:none;border:0}
-.tag{display:inline-block;font:800 .6875rem/1 Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--c,#13306f)}
+.tag{display:inline-block;line-height:1.2;font:800 .6875rem/1 Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--c,#13306f)}
 .exc{display:inline-block;background:var(--ouro);color:#2b1d00;font:800 .625rem/1 Inter,sans-serif;letter-spacing:.06em;padding:4px 6px;border-radius:4px;margin-right:6px;vertical-align:1px}
 .meta{font-size:.8125rem;color:var(--mut)}
 .pic{position:relative;display:block;aspect-ratio:16/9;background:linear-gradient(135deg,#13306f,#0b1f4d);overflow:hidden}
@@ -70,26 +74,30 @@ main{padding:24px 0 10px}
 .pic small{position:absolute;right:8px;bottom:8px;background:rgba(11,31,77,.75);color:#fff;font-size:.625rem;padding:3px 6px;border-radius:4px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
 .card:hover{transform:translateY(-3px);box-shadow:0 14px 32px rgba(11,31,77,.14)}
-.card .ct{padding:14px 16px 16px;display:flex;flex-direction:column;gap:7px;flex:1}
-.card h3{margin:0;font:700 1.125rem/1.22 Newsreader,Georgia,serif;letter-spacing:-.01em}
+.card .ct{padding:14px 16px 16px;flex:1 1 auto}
+.card .ct>*{margin:0 0 8px}
+.card h3{font:700 1.125rem/1.22 Newsreader,Georgia,serif;letter-spacing:-.01em}
+.card h3,.mini h3,.mch h2,.lista a{overflow-wrap:anywhere;word-break:normal}
 .card h3 a:hover{color:var(--navy2);text-decoration:underline;text-decoration-color:var(--ouro);text-underline-offset:3px}
-.card p{margin:0;color:var(--ink2);font-size:.9375rem}
-.card .mr{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:6px}
+.card p{color:var(--ink2);font-size:.9375rem}
+.card .mr{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 10px;padding-top:4px;margin:0!important}
 .zap{display:inline-flex;align-items:center;gap:6px;font-size:.75rem;font-weight:700;color:#128c4a;padding:6px 10px;border-radius:999px;background:#e9f8ef}
 .zap:hover{background:#d5f2e1}
 /* destaque */
 .hero{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px}
 .mch{background:var(--card);border-radius:20px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
 .mch .pic{aspect-ratio:16/9}
-.mch .ct{padding:18px 22px 22px;display:flex;flex-direction:column;gap:10px}
-.mch h2{margin:0;font:800 2.2rem/1.08 Newsreader,Georgia,serif;font-size:clamp(1.7rem,3.6vw,2.6rem);letter-spacing:-.02em;color:var(--ink)}
+.mch .ct{padding:18px 22px 22px}
+.mch .ct>*{margin:0 0 10px}
+.mch h2{font:800 2.2rem/1.08 Newsreader,Georgia,serif;font-size:clamp(1.7rem,3.6vw,2.6rem);letter-spacing:-.02em;color:var(--ink)}
 .mch h2 a:hover{color:var(--navy2)}
-.mch p{margin:0;font-size:1.0625rem;color:var(--ink2)}
-.lado{display:flex;flex-direction:column;gap:14px}
+.mch p{font-size:1.0625rem;color:var(--ink2)}
+.lado>*{margin:0 0 14px}
 .mini{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
 .mini .pic{flex:0 0 120px;width:120px;aspect-ratio:auto;min-height:92px}
-.mini .ct{flex:1;padding:10px 12px 10px 0;display:flex;flex-direction:column;gap:5px}
-.mini h3{margin:0;font:700 1rem/1.25 Newsreader,Georgia,serif}
+.mini .ct{flex:1 1 auto;padding:10px 12px 10px 0}
+.mini .ct>*{margin:0 0 5px}
+.mini h3{font:700 1rem/1.25 Newsreader,Georgia,serif}
 .grade{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.grade.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
 .dois{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:28px;align-items:start}
 .lista{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:var(--r)}
@@ -143,9 +151,27 @@ footer{background:var(--navy);color:#c9d4ee;padding:40px 0 calc(30px + env(safe-
 footer h4{margin:0 0 10px;color:var(--ouro);font:800 .8125rem Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase}
 footer ul{list-style:none;margin:0;padding:0}footer li{margin:0 0 7px}footer a{color:#fff}footer a:hover{text-decoration:underline}
 .fim{margin-top:26px;padding-top:16px;border-top:1px solid rgba(255,255,255,.12);display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between}
+.l26{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 12px;background:linear-gradient(90deg,#f5c542,#ffd96a);color:#2b1d00;text-align:center;padding:9px 14px;font-weight:700;font-size:.9rem;border-bottom:1px solid #e0b02a}
+.l26 .l26b{font:800 1rem Inter,sans-serif;background:var(--navy);color:#fff;border-radius:999px;padding:4px 12px;white-space:nowrap}
+.l26.on{background:var(--red);color:#fff;border-color:var(--red)}.l26.on .l26b{background:#fff;color:var(--red)}
+.novas{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:60;border:0;border-radius:999px;background:var(--ouro);color:#2b1d00;font:800 .9375rem Inter,sans-serif;padding:13px 20px;box-shadow:0 10px 26px rgba(0,0,0,.28);max-width:calc(100% - 28px)}
 .vazio{padding:20px;background:#fff;border-radius:14px;border:1px dashed var(--line);color:var(--mut)}
 @media(max-width:999px){.hero,.dois{grid-template-columns:minmax(0,1fr)}.grade,.sv{grid-template-columns:repeat(2,minmax(0,1fr))}.vivo{grid-template-columns:minmax(0,1fr)}.fg{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.grade,.grade.g2,.sv{grid-template-columns:minmax(0,1fr)}.hoje{display:none}.mini .pic{flex-basis:104px;width:104px}.fg{grid-template-columns:minmax(0,1fr)}.mch .ct{padding:16px}}
+@media(prefers-color-scheme:dark){
+:root{--bg:#0a1020;--card:#111a2e;--ink:#e8edf7;--ink2:#c5cee0;--mut:#98a5bb;--line:#24324f}
+.agora,.lista,.vazio,.ev,.card,.mch,.mini,.bx{background:var(--card)!important;color:var(--ink)}
+.mch h2,.card h3,.mini h3,.ev h3,.bx h3{color:var(--ink)}
+.sh h2{color:#fff}.sh a,.sh button{color:var(--ouro)}
+.mch h2 a:hover,.card h3 a:hover{color:var(--ouro)}
+.tempo div,.hr span{background:#1a2642;color:var(--ink)}.tempo b,.hj strong,.hr span{color:#fff}
+.tag{filter:brightness(1.9) saturate(.9)}.lista a:hover{color:var(--ouro)}
+.mais{background:var(--card);color:#fff;border-color:#4a5f8f}.mais:hover{background:#1b2a4d}
+.zap{background:#12321f;color:#7ee2a8}.agora .tk a{color:var(--ink2)}
+.busca input{background:#fff;color:#101828}
+.tela{background:#000}.svc{background:#07122e}
+footer{background:#07122e}
+}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.agora .tk{overflow-x:auto}}
 </style>
 </head>
@@ -161,6 +187,8 @@ footer ul{list-style:none;margin:0;padding:0}footer li{margin:0 0 7px}footer a{c
  <div class="w busca" id="busca" hidden><label class="sr" for="q">Buscar notícias</label><input id="q" type="search" placeholder="Buscar notícias (ex.: escola, prefeitura, chuva)" autocomplete="off"></div>
  <nav class="nav" aria-label="Editorias"><div class="w"><ul id="eds"></ul></div></nav>
 </header>
+<a class="l26" id="l26" href="#aovivo" hidden><span class="l26a" id="l26a"></span><span class="l26b" id="l26b"></span></a>
+<button class="novas" id="novas" type="button" hidden></button>
 <div class="agora" id="agora" hidden><div class="w"><b>AGORA</b><div class="tk"><div id="tk"></div></div></div></div>
 
 <main id="main" class="w">
@@ -204,7 +232,7 @@ footer ul{list-style:none;margin:0;padding:0}footer li{margin:0 0 7px}footer a{c
   <div><a class="logo" href="./"><img src="no-icone-192.png" alt=""><span>Noticiário <b>Oeirense</b></span></a><p style="margin:12px 0 0;max-width:42ch">Notícias de Oeiras e da região ao longo do dia, sempre com crédito e link para a fonte original.</p></div>
   <div><h4>Editorias</h4><ul id="fEds"></ul></div>
   <div><h4>Serviços</h4><ul><li><a href="#tempo">Tempo</a></li><li><a href="#servicos">Farmácias e ônibus</a></li><li><a href="#festa">Agenda</a></li><li><a href="#aovivo">Ao vivo</a></li></ul></div>
-  <div><h4>Noticiário</h4><ul><li><a href="enviar.html">Mande sua notícia</a></li><li><a href="conta.html">Minha conta</a></li><li><a href="privacidade.html">Privacidade, termos e correções</a></li><li><a href="https://www.instagram.com/noticiariooeirense/" rel="noopener" target="_blank">Instagram</a></li><li><a href="https://whatsapp.com/channel/0029VbEqi3Y84OmAfFalbF0l" rel="noopener" target="_blank">Canal no WhatsApp</a></li><li><a href="leve.html">Versão leve</a></li><li><a href="classico.html">Versão clássica do site</a></li></ul></div>
+  <div><h4>Noticiário</h4><ul><li><a href="quem-somos.html">Quem somos</a></li><li><a href="enviar.html">Mande sua notícia</a></li><li><a href="conta.html">Minha conta</a></li><li><a href="privacidade.html">Privacidade, termos e correções</a></li><li><a href="https://www.instagram.com/noticiariooeirense/" rel="noopener" target="_blank">Instagram</a></li><li><a href="https://whatsapp.com/channel/0029VbEqi3Y84OmAfFalbF0l" rel="noopener" target="_blank">Canal no WhatsApp</a></li><li><a href="leve.html">Versão leve</a></li><li><a href="classico.html">Versão clássica do site</a></li></ul></div>
  </div>
  <div class="fim"><span>© Noticiário Oeirense</span><span id="fontes"></span></div>
 </div></footer>
@@ -292,8 +320,28 @@ function render(D){
 {const a=agoraF();const d=new Date(`${a.year}-${a.month}-${a.day}T12:00:00-03:00`);$("#hoje").textContent=`${SEM[d.getDay()]}, ${+a.day} de ${MES[+a.month-1]}`}
 $("#abreBusca").onclick=()=>{const b=$("#busca");b.hidden=!b.hidden;$("#abreBusca").setAttribute("aria-expanded",String(!b.hidden));if(!b.hidden)$("#q").focus()};
 $("#play").onclick=()=>{$("#tela").innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/live_stream?channel=UCEK-Bz_Pp0AS3RuRUeEStVw&autoplay=1&playsinline=1" title="TV Noticiário Oeirense ao vivo" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>'};
+/* contagem para a transmissão ao vivo (aniversário de Oeiras) */
+const LIVE={dia:"2026-12-26",hora:"",horas:6,titulo:"Transmissão ao vivo do aniversário de Oeiras"};
+function live(){const el=$("#l26");if(!el)return;const fz=agoraF(),hoje=`${fz.year}-${fz.month}-${fz.day}`;
+ const ini=new Date(LIVE.dia+"T"+(LIVE.hora||"00:00")+":00-03:00").getTime(),agora=Date.now();
+ let a="",b="",on=false;
+ if(hoje>LIVE.dia||(LIVE.hora&&agora>ini+LIVE.horas*36e5)){el.hidden=true;return}
+ if(hoje<LIVE.dia){const dias=Math.round((new Date(LIVE.dia+"T12:00:00-03:00")-new Date(hoje+"T12:00:00-03:00"))/864e5);a=LIVE.titulo+" · 26 de dezembro";b=dias===1?"Falta 1 dia":`Faltam ${dias} dias`}
+ else if(LIVE.hora&&agora<ini){const m=Math.max(0,Math.round((ini-agora)/6e4));a="É hoje! "+LIVE.titulo;b=m>=60?`Começa em ${Math.floor(m/60)}h${String(m%60).padStart(2,"0")}`:`Começa em ${m} min`}
+ else if(LIVE.hora){on=true;a="AO VIVO AGORA · "+LIVE.titulo;b="Assistir"}
+ else{a="É hoje! "+LIVE.titulo;b="Assistir"}
+ $("#l26a").textContent=a;$("#l26b").textContent=b;el.classList.toggle("on",on);el.hidden=false}
+live();setInterval(live,30000);
+/* aviso de notícia nova */
+let ATUAL=null,NOVO=null;
+const chaves=D=>new Set((Array.isArray(D&&D.noticias)?D.noticias:[]).map(n=>String(n.id)));
+function confere(){if(document.visibilityState&&document.visibilityState!=="visible"||!ATUAL)return;
+ fetch("dados.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(D=>{const v=chaves(ATUAL);const q=[...chaves(D)].filter(k=>!v.has(k)).length;
+  if(q>0){NOVO=D;const b=$("#novas");b.textContent=q===1?"🔔 1 notícia nova · toque para ver":`🔔 ${q} notícias novas · toque para ver`;b.hidden=false}}).catch(()=>{})}
+setInterval(confere,180000);
+$("#novas").onclick=()=>{if(NOVO){ATUAL=NOVO;render(NOVO);NOVO=null}$("#novas").hidden=true;scrollTo(0,0)};
 window.__render=render;
-fetch("dados.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(render).catch(()=>fetch("dados.json").then(r=>r.json()).then(render).catch(()=>{$("#mch").innerHTML='<div class="vazio">Não consegui carregar as notícias. Confira a internet e recarregue.</div>'}));
+fetch("dados.json?t="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(D=>{ATUAL=D;render(D)}).catch(()=>fetch("dados.json").then(r=>r.json()).then(D=>{ATUAL=D;render(D)}).catch(()=>{$("#mch").innerHTML='<div class="vazio">Não consegui carregar as notícias. Confira a internet e recarregue.</div>'}));
 try{if("serviceWorker" in navigator&&location.protocol==="https:")addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))}catch(e){}
 }
 </script>

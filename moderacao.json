@@ -1,0 +1,6 @@
+{
+ "sobre": "Lista do robô moderador de nomes. raizes: barradas em qualquer parte do nome. inteiras: barradas só como palavra inteira. reservados: nomes que imitam a redação ou autoridades.",
+ "raizes": ["caralh", "porra", "buceta", "boceta", "xoxota", "xereca", "piroca", "foder", "fodid", "fudid", "fodas", "putinh", "putaria", "prostitut", "vagabund", "arrombad", "cuzao", "cuzinh", "viado", "viadinh", "sapatao", "traveco", "crioul", "retardad", "mongoloid", "otario", "otaria", "babaca", "imbecil", "idiota", "escrot", "chifrud", "punhet", "siririca", "bosta", "merda", "cagao", "paunocu", "paunorabo", "cuazedo", "tomarnocu", "vaisefoder", "filhodaputa", "filhadaputa", "desgracad", "nazis", "hitler", "estupr", "pedofil", "macaca", "macaco"],
+ "inteiras": ["cu", "pau", "rabo", "puta", "puto", "foda", "fdp", "pqp", "vsf", "tnc", "vtnc", "krl", "crl", "pnc", "bct", "xota", "corno", "anus", "pica", "rola", "piru", "bunda", "cacete", "lixo", "nojo", "nojento", "verme", "burro", "burra", "gordo", "gorda", "feio", "feia"],
+ "reservados": ["admin", "administrador", "moderador", "noticiario", "noticiariooeirense", "redacao", "oficial", "suporte", "prefeito", "prefeita", "prefeitura", "vereador", "vereadora", "policia", "delegado", "juiz", "promotor", "governo", "claude"]
+}

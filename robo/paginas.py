@@ -181,6 +181,10 @@ input,select,textarea{border-radius:10px!important;border-color:#cfd6e0!importan
 form button[type=submit],button.ok{background:#0a2463!important;border:1px solid #0a2463!important;color:#fff!important;text-shadow:none!important;border-radius:10px!important}
 button.perigo{background:#c8102e!important;border-color:#c8102e!important}
 :focus-visible{outline:3px solid #f5c542!important;outline-offset:2px}
+@media(prefers-color-scheme:dark){body{background:#0a1020!important;color:#e8edf7!important}a{color:#ffd96a}
+.box,.bx{background:#111a2e!important;border-color:#24324f!important;color:#e8edf7}h1,h2{color:#fff!important}
+.meta,.nota,small,.ajuda,.i,p.i,.nt{color:#a9b4c8!important}input,select,textarea{background:#0f1830!important;color:#e8edf7!important;border-color:#2f3f63!important}
+.sh{background:#111a2e!important;color:#fff!important;border-color:#24324f}li{border-color:#24324f!important}.res{color:#e8edf7}}
 """
 
 
