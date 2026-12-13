@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T08:47:00-03:00",
+ "atualizado": "2026-12-13T08:57:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -719,6 +719,13 @@
  "voz_t": "9a0cbaeaa1",
  "urgente": [
   {
+   "t": "Acidente com ônibus deixa um morto e 47 feridos na descida da Serra das Araras",
+   "s": "Interior de ônibus tombado na Via Dutra Reprodução Um ônibus tombou na madrugada deste domingo (13) na descida da Serra das Araras, na Rodovia Presidente...",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/13/acidente-com-onibus-deixa-morto-e-feridos-na-descida-da-serra-das-araras.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T08:45:00-03:00"
+  },
+  {
    "t": "Sobe para 13 o número de mortos em explosão em fábrica na Sérvia",
    "s": "Moradores do subúrbio de Belgrado, capital do país, vasculham os escombros de casas destruídas, enquanto as autoridades investigam o que causou a tragédia",
    "u": "https://www.cnnbrasil.com.br/internacional/sobe-o-numero-de-mortos-em-explosao-em-fabrica-na-servia/",
@@ -766,16 +773,21 @@
    "u": "https://www.cnnbrasil.com.br/esportes/futebol/internacional-futebol/roberto-melo-e-eleito-presidente-do-internacional-para-o-proximo-trienio/",
    "f": "CNN Brasil",
    "dt": "2026-12-12T18:05:00-03:00"
-  },
-  {
-   "t": "Câmeras de segurança flagram correria durante atentado em ponto turístico na BA; suspeitos foram identificados",
-   "s": "Câmeras flagram fuga dos suspeitos de atentado contra homem em Salvador Os suspeitos de uma tentativa de homicídio contra Denilson Francisco Santos, de 41...",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/12/cameras-de-seguranca-flagram-correria-durante-crime-na-ba-suspeitos-foram-identificados.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T17:27:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Papa Leão XIV anuncia primeiros novos cardeais de seu pontificado",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/13/papa-leao-xiv-anuncia-novos-cardeais-de-seu-pontificado.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T08:45:00-03:00"
+  },
+  {
+   "t": "Acidente com ônibus deixa um morto e 47 feridos na descida da Serra das Araras",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/13/acidente-com-onibus-deixa-morto-e-feridos-na-descida-da-serra-das-araras.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T08:45:00-03:00"
+  },
   {
    "t": "Rastreador ajuda polícia a localizar caminhão com 38 geladeiras roubadas em Maracanaú; três são presos",
    "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/13/rastreador-ajuda-policia-a-localizar-caminhao-com-38-geladeiras-roubadas-em-maracanau.ghtml",
@@ -943,18 +955,6 @@
    "u": "https://g1.globo.com/go/goias/noticia/2026/12/13/maraisa-chora-ao-falar-sobre-marilia-mendonca-durante-show-em-goiania.ghtml",
    "f": "g1",
    "dt": "2026-12-13T07:21:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: Jornal do Campo deste domingo, 13 de dezembro",
-   "u": "https://g1.globo.com/to/tocantins/playlist/videos-jornal-do-campo-deste-domingo-13-de-dezembro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T07:16:00-03:00"
-  },
-  {
-   "t": "Com longa queda-d’água, cachoeira no TO é refúgio para aventureiros e turistas; VÍDEO",
-   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/13/com-longa-queda-dagua-cachoeira-no-to-e-refugio-para-aventureiros-e-turistas-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T07:00:00-03:00"
   }
  ]
 }
