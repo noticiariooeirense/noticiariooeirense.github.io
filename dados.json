@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T12:10:00-03:00",
+ "atualizado": "2026-12-13T12:11:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,24 @@
  ],
  "nacional": [
   {
+   "t": "Motorista é preso suspeito de parar caminhão no meio de rodovia e ir dormir na cabine; vídeo",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/13/motorista-e-preso-suspeito-de-parar-caminhao-no-meio-de-rodovia-e-ir-dormir-na-cabine-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T12:08:00-03:00"
+  },
+  {
+   "t": "Dona de berçário suspeita de agredir crianças é presa, em João Pessoa",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/13/dona-de-bercario-suspeita-de-agredir-criancas-e-presa-em-joao-pessoa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T12:06:00-03:00"
+  },
+  {
+   "t": "Alunos criam dispositivo de R$ 340 que usa inteligência artificial para ajudar pequenos produtores rurais",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/globo-comunidade-rj/noticia/2026/12/13/alunos-criam-dispositivo-que-usa-inteligencia-artificial-para-ajudar-pequenos-produtores-rurais.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T12:04:00-03:00"
+  },
+  {
    "t": "Três suspeitos morrem durante intervenção policial em chácara no Ceará",
    "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/13/tres-suspeitos-morrem-durante-intervencao-policial-em-chacara-no-ceara.ghtml",
    "f": "g1",
@@ -937,24 +955,6 @@
    "u": "https://www.cnnbrasil.com.br/politica/michelle-rebate-criticas-de-flavio-e-diz-que-alianca-e-com-jair-bolsonaro/",
    "f": "CNN Brasil",
    "dt": "2026-12-13T11:05:00-03:00"
-  },
-  {
-   "t": "Pedestre morre após ser atropelado por carro de luxo em rodovia de Rio Preto",
-   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/13/pedestre-morre-apos-ser-atropelado-por-carro-de-luxo-em-rodovia-de-rio-preto.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T11:05:00-03:00"
-  },
-  {
-   "t": "Mega-Sena, concurso 3.098: confira os números sorteados",
-   "u": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/13/mega-sena-concurso-3098-confira-os-numeros-sorteados.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T11:05:00-03:00"
-  },
-  {
-   "t": "Dia do Forró: Rio de Janeiro ganha \"mapa\" dos forrozeiros no estado",
-   "u": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/dia-do-forro-rio-de-janeiro-ganha-mapa-dos-forrozeiros-no-estado",
-   "f": "Agência Brasil",
-   "dt": "2026-12-13T11:00:00-03:00"
   }
  ]
 }
