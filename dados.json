@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T18:06:00-03:00",
+ "atualizado": "2026-12-13T18:19:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,36 @@
  ],
  "nacional": [
   {
+   "t": "Câmara vota criação de feriado no dia do aniversário de Campinas na última sessão de 2026",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/13/camara-vota-criacao-de-feriado-no-dia-do-aniversario-de-campinas-na-ultima-sessao-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T18:12:00-03:00"
+  },
+  {
+   "t": "Queda de barreira destrói casa no distrito da Posse, em Petrópolis",
+   "u": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/13/queda-de-barreira-destroi-casa-no-distrito-da-posse-em-petropolis.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T18:09:00-03:00"
+  },
+  {
+   "t": "Grupo Racionais MC's reúne Seu Jorge, Max de Castro, Rashid e Luccas Carlos nos feats do EP 'Terradeninguém.com'",
+   "u": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/13/grupo-racionais-mcs-reune-seu-jorge-max-de-castro-rashid-e-luccas-carlos-nos-feats-do-ep-terradeninguemcom.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T18:08:00-03:00"
+  },
+  {
+   "t": "Criminosos são flagrados tentando arrombar caixas eletrônicos no PI; polícia faz buscas",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/13/criminosos-arrombar-caixas-eletronicos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T18:04:00-03:00"
+  },
+  {
+   "t": "Região de Piracicaba começa a semana com 1,1 mil vagas de emprego; veja como se candidatar",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/13/regiao-de-piracicaba-comeca-a-semana-com-11-mil-vagas-de-emprego-veja-como-se-candidatar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T18:01:00-03:00"
+  },
+  {
    "t": "Shoppings da Baixada Santista ampliam horários para o Natal e o Ano Novo; confira",
    "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/13/shoppings-baixada-santista-horarios-fim-de-ano.ghtml",
    "f": "g1",
@@ -1005,36 +1035,7 @@
    "u": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online/",
    "f": "CNN Brasil",
    "dt": "2026-12-13T17:02:00-03:00"
-  },
-  {
-   "t": "Ambulância atropela cavalo, deixa três feridos e interdita rodovia no interior de SP",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/13/ambulancia-atropela-cavalo-deixa-feridos-e-interdita-rodovia-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T17:01:00-03:00"
-  },
-  {
-   "t": "Família transforma sala de casa em vila natalina com maquete feita à mão em João Pessoa; VÍDEO",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/13/familia-transforma-sala-de-casa-em-vila-natalina-com-maquete-feita-a-mao-em-joao-pessoa-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T17:01:00-03:00"
-  },
-  {
-   "t": "Baixada Santista registra 17 casos de mpox em 2026; veja os sintomas e como evitar",
-   "u": "https://g1.globo.com/sp/santos-regiao/mais-saude/noticia/2026/12/13/baixada-santista-registra-17-casos-de-mpox-em-2026-veja-os-sintomas-e-como-evitar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T17:00:00-03:00"
-  },
-  {
-   "t": "Vice dos EUA declara que “era do globalismo acabou” antes da Cúpula do G20",
-   "u": "https://www.cnnbrasil.com.br/internacional/vice-dos-eua-declara-que-era-do-globalismo-acabou-antes-da-cupula-do-g20/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T16:59:00-03:00"
-  },
-  {
-   "t": "Cachorrinha atropelada é socorrida por agentes do Segurança Presente em Rio das Ostras",
-   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/13/cachorrinha-atropelada-e-socorrida-por-agentes-do-seguranca-presente-em-rio-das-ostras.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T16:58:00-03:00"
   }
- ]
+ ],
+ "controle": "fb880ca885af"
 }
