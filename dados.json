@@ -1,6 +1,21 @@
 {
- "atualizado": "2026-12-12T21:17:00-03:00",
+ "atualizado": "2026-12-12T21:27:00-03:00",
  "noticias": [
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-12",
+   "h": "21h17",
+   "t": "Campeonato xadrez pinheira",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "Chess.com",
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTVVnRzA2SDNpVWdSemUtSGtsQXlYWGRhRVE4M0Ffcng3Z2p5ZGlaV2ZkMGRRU25uUTk4QVFYbHQtNzRkbmcwNldrRkkxNDJ3QWhxeWVuSklVbUJTVnNDWXRCbFphU2NXU3doZUNYLXpmNVktY3lueExrRUJRc3pEVkRlSlJZY1o5aENDTjln?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 115,
+   "p": "n/115-campeonato-xadrez-pinheira.html",
+   "pi": "n/115.jpg"
+  },
   {
    "c": "Cultura",
    "lo": 0,
@@ -115,21 +130,6 @@
    "id": 102,
    "p": "n/102-piaui-confirma-10-casos-de-mpox-em-2026-e-investiga-outros-34-paciente.html",
    "pi": "n/102.jpg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-12",
-   "h": "10h05",
-   "t": "Prefeitura de Sorocaba abre inscrições para curso de férias de xadrez no CEU das Artes do Laranjeiras",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "Jornal Z Norte",
-   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQmFzOXlWVkN1YzdLbk5PMFJiNlVneHAwX2ZoTjVxT3YtdzFFUkNBVW5nM2VoMzNYdmxqQURVeXZicUZZejgzV3VrMmhOWVVUOGZNT0pya1NsdTJDQXlZSk9fSVB4eDJvd2x4d0J2RUtuLV8wSk5RQXpnLUYwVDN6ZXRVbTJOcEkyZkZURzhEZ013WFJvN1cyNWtEb2xuUXhuRWdZUEFzbXBnbmladGtScXBQQzE4dG5zQlhQRDdxSW9EazNsVjVoQllMbHQ3cV9TUDE1aA?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 108,
-   "p": "n/108-prefeitura-de-sorocaba-abre-inscricoes-para-curso-de-ferias-de-xadrez.html",
-   "pi": "n/108.jpg"
   },
   {
    "c": "Cidade",
@@ -715,8 +715,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612122026",
- "voz_t": "c254f55396",
+ "voz": "202612122127",
+ "voz_t": "5619c380a5",
  "urgente": [
   {
    "t": "Premiê da Bélgica renuncia em meio à falta de acordo sobre orçamento",
@@ -776,6 +776,18 @@
   }
  ],
  "nacional": [
+  {
+   "t": "Cavalgadas do Bem mobilizam 150 grupos em 94 cidades gaúchas",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/blog/reporter-farroupilha/post/2026/12/12/cavalgadas-do-bem-mobilizam-150-grupos-em-94-cidades-gauchas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T21:21:00-03:00"
+  },
+  {
+   "t": "Tragédia em fábrica de explosivos na Sérvia mata 11 pessoas e fere mais de 1,7 mil",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/tragedia-em-fabrica-de-explosivos-na-servia-mata-11-pessoas-e-fere-mais-de-17-mil.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T21:12:00-03:00"
+  },
   {
    "t": "Morre um dos tripulantes resgatados de naufrágio no Rio Grande do Sul; Marinha busca por 15 desaparecidos",
    "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/morre-um-dos-tripulantes-resgatados-de-naufragio-no-rio-grande-do-sul.ghtml",
@@ -943,18 +955,6 @@
    "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/12/trofeu-brasil-de-triathlon-interdita-vias-de-santos-neste-domingo-confira-rotas-alternativas.ghtml",
    "f": "g1",
    "dt": "2026-12-12T19:24:00-03:00"
-  },
-  {
-   "t": "Falta de vagas, acessibilidade e segurança: TCE-MT dá prazo para prefeituras corrigirem irregularidades em creches públicas",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/12/falta-de-vagas-acessibilidade-e-seguranca-tce-mt-da-prazo-para-prefeituras-corrigirem-irregularidades-em-creches-publicas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T19:23:00-03:00"
-  },
-  {
-   "t": "Assista ao Boa Noite Espírito Santo",
-   "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-boa-noite-espirito-santo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T19:22:00-03:00"
   }
  ]
 }
