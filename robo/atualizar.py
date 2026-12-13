@@ -6,6 +6,8 @@ from urllib.request import Request, urlopen
 from urllib.parse import urljoin
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import juridico  # robô jurídico: regras da lei, vigia das fontes e conferente das páginas
 
 TZ = timezone(timedelta(hours=-3))
 AGORA = datetime.now(TZ)
@@ -196,7 +198,7 @@ def chave_url(u):
 def atualizar_noticias(d):
     lista = d.get("noticias", [])
     pend = d.get("pendentes", [])
-    conhecidas = {chave_url(n["u"]) for n in lista + pend if n.get("u")}
+    conhecidas = {chave_url(n["u"]) for n in lista + pend + d.get("removidas", []) if n.get("u")}
     try:
         _c = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "controle.json"), encoding="utf-8"))
         conhecidas |= {chave_url(x) for x in _c.get("apagadas", []) if str(x).startswith("http")}
@@ -379,17 +381,56 @@ def manchetes(d):
     return [n["t"] for n in ordem[:6]]
 
 
+def _falavel(t):
+    t = re.sub(r"https?://\S+", "", str(t or ""))
+    t = re.sub(r"R\$\s*([\d.,]+)\s*(milhão|milhões|bilhão|bilhões)\b", r"\1 \2 de reais", t)
+    t = re.sub(r"R\$\s*([\d.,]+)\s*mil\b", r"\1 mil reais", t)
+    t = re.sub(r"R\$\s*([\d.,]+)", r"\1 reais", t)
+    t = t.replace("%", " por cento").replace("&", " e ")
+    return re.sub(r"\s+", " ", t).strip(" .")
+
+
+def texto_leitura(d):
+    """Texto lido em voz alta: as 5 notícias mais recentes, com título e um pedacinho do resumo.
+    Feito para quem não sabe ler ou enxerga pouco acompanhar as notícias só ouvindo."""
+    todas = d["noticias"]
+    # as mais recentes, deixando o xadrez (que vem em quantidade) só se faltar notícia
+    N = ([n for n in todas if not n.get("xz")] + [n for n in todas if n.get("xz")])[:5]
+    if not N:
+        return ""
+    numeros = ["Primeira", "Segunda", "Terceira", "Quarta", "Quinta"]
+    partes = ["Noticiário Oeirense. Estas são as cinco notícias mais recentes."]
+    for i, n in enumerate(N):
+        t = _falavel(n.get("t"))
+        r = _falavel(n.get("s"))
+        if r.lower().startswith(("leia a matéria", "notícia de")) or r[:40].lower() == t[:40].lower():
+            r = ""
+        if len(r) > 220:
+            frase = re.match(r"(.{40,220}?[.!?])(\s|$)", r)
+            r = frase.group(1) if frase else r[:220].rsplit(" ", 1)[0]
+        if r and r[-1] not in ".!?":
+            fim = max(r.rfind(". "), r.rfind("! "), r.rfind("? "))
+            if fim > 30:
+                r = r[:fim + 1]
+            else:  # resumo cortado pela fonte: tira as palavrinhas soltas do fim
+                r = re.sub(r"(\s+(com|de|da|do|das|dos|e|em|no|na|nos|nas|para|por|que|a|o|as|os|ao|um|uma))+$", "", r, flags=re.I)
+        r = r.rstrip(" .")
+        cat = _falavel(n.get("c"))
+        partes.append(f"{numeros[i]} notícia{', de ' + cat if cat else ''}: {t}." + (f" {r}." if r else ""))
+    partes.append("Essas e outras notícias você acompanha no Noticiário Oeirense.")
+    return " ".join(partes)
+
+
 def gravar_voz(d):
-    tit = manchetes(d)
-    chave = hashlib.sha1("|".join(tit).encode()).hexdigest()[:10]
+    txt = texto_leitura(d)
+    if not txt:
+        return
+    chave = hashlib.sha1(txt.encode()).hexdigest()[:10]
     if d.get("voz_t") == chave and os.path.exists(os.path.join(RAIZ, "manchetes.mp3")):
         return
-    lig = ["Primeiro:", "Também hoje:", "Em seguida:", "E mais:", "Outra notícia:", "Por fim:"]
-    txt = "Noticiário Oeirense. Estas são as principais notícias. " + " ".join(f"{lig[i]} {t}." for i, t in enumerate(tit)) + \
-          " Essas e outras notícias você acompanha aqui, no Noticiário Oeirense."
     try:
-        subprocess.run(["edge-tts", "--voice", "pt-BR-AntonioNeural", "--rate=-6%", "--text", txt,
-                        "--write-media", os.path.join(RAIZ, "manchetes.mp3")], check=True, timeout=120)
+        subprocess.run(["edge-tts", "--voice", "pt-BR-AntonioNeural", "--rate=-8%", "--text", txt,
+                        "--write-media", os.path.join(RAIZ, "manchetes.mp3")], check=True, timeout=180)
         d["voz"] = AGORA.strftime("%Y%m%d%H%M")
         d["voz_t"] = chave
     except Exception as e:
@@ -405,7 +446,7 @@ XADREZ_FEED = "https://news.google.com/rss/search?q=xadrez+when:3d&hl=pt-BR&gl=B
 def atualizar_xadrez(d):
     lista = d.get("noticias", [])
     pend = d.get("pendentes", [])
-    conhecidas = {chave_url(n["u"]) for n in lista + pend if n.get("u")}
+    conhecidas = {chave_url(n["u"]) for n in lista + pend + d.get("removidas", []) if n.get("u")}
     titulos = [palavras(n["t"]) for n in lista + pend]
     prox = max([n.get("id", 0) for n in lista + pend if n.get("id", 0) < 900000000] + [0]) + 1
     try:
@@ -500,11 +541,14 @@ def aplicar_controle(d):
     for k, n in todas.items():
         if k in fora or n.get("u", "") in fora:
             continue
-        if sensivel(n) and k not in aprov:
+        mot = juridico.motivos(n, sensivel) if k not in aprov else []
+        if mot:
             if n.get("d", "") >= limite:
                 n.pop("dest", None)
+                n["motivo"] = mot
                 pend.append(n)
         else:
+            n.pop("motivo", None)
             lista.append(n)
     pend.sort(key=lambda n: (n.get("d", ""), n.get("h") or "00h00"), reverse=True)
     d["pendentes"] = pend[:60]
@@ -520,12 +564,26 @@ def main():
     novas += atualizar_xadrez(d)
     novas += aplicar_controle(d)
     try:
+        novas += juridico.vigiar_fontes(d, AGORA)
+    except Exception as e:
+        print("vigia das fontes falhou:", e, file=sys.stderr)
+    try:
+        _c = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "controle.json"), encoding="utf-8"))
+        novas += juridico.varrer_antigas(d, {str(x) for x in _c.get("aprovadas", [])}, sensivel, AGORA)
+    except Exception as e:
+        print("varredura das páginas antigas falhou:", e, file=sys.stderr)
+    try:
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
         import aovivo
         live_mudou = aovivo.atualizar(d)
     except Exception as e:
         print("ao vivo falhou:", e, file=sys.stderr)
         live_mudou = False
+    try:
+        import resumo
+        novas += resumo.gerar(d, AGORA)
+    except Exception as e:
+        print("resumo do dia falhou:", e, file=sys.stderr)
     ultima = data_de(d.get("atualizado", ""))
     if not novas and not live_mudou and ultima and AGORA - ultima < timedelta(minutes=30):
         print("nada novo; sem publicar")  # economiza publicações do GitHub Pages
@@ -537,9 +595,14 @@ def main():
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
         import paginas
         paginas.gerar(d)
+        if juridico.conferir(d):
+            paginas.gerar(d)  # refaz versão leve, mapa e feed sem as páginas com erro
     except Exception as e:
         print("páginas falharam:", e, file=sys.stderr)
     d.pop("gh_erro", None)
+    d["juridico"] = {"em": AGORA.strftime("%Y-%m-%d %H:%M"), "no_ar": len(d.get("noticias", [])),
+                     "esperando": len(d.get("pendentes", [])), "removidas": len(d.get("removidas", [])),
+                     "retiradas": len(d.get("retiradas", []))}
     d["atualizado"] = AGORA.strftime("%Y-%m-%dT%H:%M:00-03:00")
     json.dump(d, open(ARQ, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     if False:

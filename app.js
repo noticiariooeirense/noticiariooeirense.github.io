@@ -37,6 +37,35 @@
   tamanho();
   window.NOapp = { app: app, tamanho: tamanho, lista: lista, salvo: salvo, salvar: salvar, remover: remover, seguro: seguro };
 
+  /* nas páginas de notícia: botão "Ouvir esta notícia" (para quem não lê ou enxerga pouco). Usa a voz do próprio aparelho. */
+  var lugarOuvir = d.getElementById("noSalvar");
+  if (lugarOuvir && window.speechSynthesis && window.SpeechSynthesisUtterance) {
+    var bo = d.createElement("button"), falando = false;
+    bo.type = "button"; bo.className = "btn b";
+    function rotOuvir() { bo.textContent = falando ? "❚❚ Parar a leitura" : "🔊 Ouvir esta notícia"; }
+    function texto() {
+      var partes = [], h = d.querySelector("h1");
+      if (h) partes.push(h.textContent);
+      var ps = d.querySelectorAll(".res");
+      for (var i = 0; i < ps.length; i++) partes.push(ps[i].textContent.replace(/^Trecho:\s*/, ""));
+      return partes.join(". ").replace(/R\$\s*/g, "").slice(0, 3500);
+    }
+    function vozBR() {
+      var vs = speechSynthesis.getVoices() || [];
+      for (var i = 0; i < vs.length; i++) if (/^pt[-_]BR/i.test(vs[i].lang)) return vs[i];
+      for (var j = 0; j < vs.length; j++) if (/^pt/i.test(vs[j].lang)) return vs[j];
+      return null;
+    }
+    bo.onclick = function () {
+      if (falando) { speechSynthesis.cancel(); falando = false; rotOuvir(); return; }
+      var u = new SpeechSynthesisUtterance(texto());
+      u.lang = "pt-BR"; u.rate = 0.95; var v = vozBR(); if (v) u.voice = v;
+      u.onend = u.onerror = function () { falando = false; rotOuvir(); };
+      speechSynthesis.cancel(); speechSynthesis.speak(u); falando = true; rotOuvir();
+    };
+    rotOuvir(); lugarOuvir.insertBefore(bo, lugarOuvir.firstChild);
+  }
+
   /* nas páginas de notícia: botão "Salvar" (só no app) */
   var lugar = d.getElementById("noSalvar");
   if (lugar && app) {

@@ -235,7 +235,8 @@ def leve(d):
          '<table width="100%" cellpadding="8" cellspacing="0" border="0"><tr><td bgcolor="#0a2463">'
          '<font face="Verdana, Arial" size="5" color="#ffffff"><b>Noticiário <font color="#f5c542">Oeirense</font></b></font><br>'
          f'<font face="Verdana, Arial" size="2" color="#dde6ff">Versão leve · atualizado às {e(hora)}</font></td></tr></table>',
-         '<font face="Verdana, Arial" size="2"><p><a href="index.html">Abrir versão completa</a></p>']
+         '<font face="Verdana, Arial" size="2"><p><a href="index.html">Abrir versão completa</a>'
+         + (' | <a href="manchetes.mp3"><b>Ouvir as notícias em áudio</b></a>' if d.get("voz") else '') + '</p>']
     urg = d.get("nacional") or d.get("urgente") or []
     if urg:
         L.append('<table width="100%" cellpadding="6" cellspacing="0" border="0"><tr><td bgcolor="#0a8a3a"><font color="#ffffff"><b>NACIONAL</b></font></td></tr></table><ul>')
@@ -329,6 +330,62 @@ def feed(N):
             + "".join(itens) + "</channel></rss>\n")
 
 
+MESES_ARQ = ["Janeiro", "Fevereiro", "Março", "Abril", "Maio", "Junho", "Julho", "Agosto", "Setembro", "Outubro", "Novembro", "Dezembro"]
+
+
+def arquivo():
+    """Página arquivo.html: todas as notícias que continuam no site, separadas por mês (mais novas primeiro)."""
+    import glob
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import juridico
+    itens = []
+    for cam in glob.glob(os.path.join(RAIZ, "n", "*.html")):
+        p = "n/" + os.path.basename(cam)
+        if not re.fullmatch(r"n/[0-9]+-[a-z0-9-]+\.html", p):
+            continue
+        try:
+            n = juridico.ler_pagina(cam)
+        except Exception:
+            continue
+        if n.get("t"):
+            n["p"] = p
+            itens.append(n)
+    itens.sort(key=lambda n: (n.get("d", ""), int(n["p"][2:].split("-", 1)[0])), reverse=True)
+    blocos, mes_atual, lis = [], None, []
+    def fecha():
+        if mes_atual and lis:
+            blocos.append(f"<section class=\"bx\"><h2>{e(mes_atual)}</h2><ul>{''.join(lis)}</ul></section>")
+    for n in itens:
+        dd = n.get("d", "")
+        mes = f"{MESES_ARQ[int(dd[5:7]) - 1]} de {dd[:4]}" if re.fullmatch(r"\d{4}-\d{2}-\d{2}", dd) else "Sem data"
+        if mes != mes_atual:
+            fecha()
+            mes_atual, lis = mes, []
+        dia = f"{dd[8:10]}/{dd[5:7]}" if len(dd) == 10 else ""
+        lis.append(f'<li><span class="m">{e(dia)} · {e(n.get("c"))}</span><a href="{e(n["p"])}">{e(n["t"])}</a></li>')
+    fecha()
+    return f"""<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark"><title>Arquivo de notícias · Noticiário Oeirense</title>
+<meta name="description" content="Todas as notícias do Noticiário Oeirense, separadas por mês.">
+<link rel="canonical" href="{SITE}arquivo.html"><link rel="icon" href="no-icone-192.png">
+<style>*{{box-sizing:border-box}}body{{margin:0;background:#f3f5f9;font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Verdana,sans-serif;color:#111827}}
+a{{color:#12357f}}.hd{{background:#0a2463;border-bottom:3px solid #f5c542;padding:12px 16px;font:800 1.25rem Georgia,serif}}.hd a{{color:#fff;text-decoration:none}}.hd b{{color:#f5c542}}
+main{{max-width:780px;margin:0 auto;padding:16px}}h1{{font:800 1.6rem Georgia,serif;color:#0a2463;margin:8px 0}}h2{{font:800 1.15rem Georgia,serif;color:#0a2463;margin:0 0 8px}}
+.bx{{background:#fff;border:1px solid #e5e8ee;border-radius:14px;padding:16px 18px;margin:0 0 14px}}ul{{list-style:none;margin:0;padding:0}}li{{padding:8px 0;border-bottom:1px solid #eef0f4}}
+li a{{display:block;font-weight:600}}.m{{font-size:.78rem;color:#5d6879}}input{{width:100%;font:16px system-ui,sans-serif;padding:12px;border-radius:12px;border:1px solid #cfd6e2;margin:0 0 14px}}
+footer{{text-align:center;font-size:.85rem;color:#4a5868;padding:20px}}
+@media(prefers-color-scheme:dark){{body{{background:#0a1020;color:#e8edf7}}.bx{{background:#111a2e;border-color:#24324f}}h1,h2{{color:#fff}}a{{color:#ffd96a}}li{{border-color:#24324f}}.m{{color:#a9b4c8}}input{{background:#0f1830;color:#e8edf7;border-color:#2f3f63}}}}</style></head>
+<body><header class="hd"><a href="./">Noticiário <b>Oeirense</b></a></header><main>
+<h1>Arquivo de notícias</h1><p>{len(itens)} notícias, das mais novas para as mais antigas.</p>
+<label for="f" style="position:absolute;left:-9999px">Procurar no arquivo</label><input id="f" type="search" placeholder="Procurar no arquivo (ex.: escola, chuva)">
+{''.join(blocos) or '<p>Nenhuma notícia ainda.</p>'}
+</main><footer>© Noticiário Oeirense · <a href="./">Página inicial</a> · <a href="privacidade.html">Privacidade e termos</a></footer>
+<script>(function(){{var f=document.getElementById("f");if(!f)return;f.oninput=function(){{var q=f.value.toLowerCase().normalize?f.value.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,""):f.value.toLowerCase();var L=document.querySelectorAll("li");for(var i=0;i<L.length;i++){{var t=L[i].textContent.toLowerCase();if(t.normalize)t=t.normalize("NFD").replace(/[\u0300-\u036f]/g,"");L[i].style.display=t.indexOf(q)>=0?"":"none"}}}}}})();</script>
+</body></html>
+"""
+
+
 def gerar(d):
     pasta = os.path.join(RAIZ, "n")
     os.makedirs(pasta, exist_ok=True)
@@ -363,11 +420,15 @@ def gerar(d):
         open(os.path.join(RAIZ, "post.html"), "w", encoding="utf-8").write(post_whatsapp(d))
     except Exception as ex:
         print("versão leve falhou:", ex)
+    try:
+        open(os.path.join(RAIZ, "arquivo.html"), "w", encoding="utf-8").write(arquivo())
+    except Exception as ex:
+        print("arquivo falhou:", ex)
     # mapa do site com todas as páginas
     itens = [f' <url><loc>{SITE}</loc><changefreq>hourly</changefreq><priority>1.0</priority></url>']
     for n in N:
         itens.append(f' <url><loc>{SITE}{n["p"]}</loc><lastmod>{n.get("d","")}</lastmod><priority>0.7</priority></url>')
-    for fixa in ("baixar.html", "quem-somos.html", "privacidade.html", "enviar.html", "leve.html"):
+    for fixa in ("arquivo.html", "resumo.html", "baixar.html", "quem-somos.html", "privacidade.html", "enviar.html", "leve.html"):
         if os.path.exists(os.path.join(RAIZ, fixa)):
             itens.append(f' <url><loc>{SITE}{fixa}</loc><priority>0.3</priority></url>')
     try:

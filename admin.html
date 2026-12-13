@@ -98,6 +98,14 @@ button.perigo{background:#c8102e!important;border-color:#c8102e!important}
   <p class="ajuda">Crimes, acidentes, mortes, acusações, menores e justiça só aparecem no site depois que você aprova. Antes de aprovar, abra a matéria original e confira: nada de nome de vítima, de menor ou de suspeito tratado como culpado.</p>
   <ul id="pend" class="lst"></ul>
  </div>
+ <div class="bx" id="jur">
+  <h2>Robô jurídico</h2>
+  <p class="nota" id="jurRes">Confere cada notícia com regras da Constituição, do ECA, da LGPD e do Código Penal. O que for arriscado sai do ar e aparece acima com o motivo. Ele segue regras automáticas e não substitui um advogado.</p>
+  <h3 style="margin:14px 0 6px;font-size:1rem">Saíram do ar porque a fonte apagou a matéria</h3>
+  <ul id="remov" class="lst"></ul>
+  <h3 style="margin:14px 0 6px;font-size:1rem">Páginas antigas tiradas do ar pelo robô</h3>
+  <ul id="retir" class="lst"></ul>
+ </div>
  <div class="bx">
   <h2>Notícias no site</h2>
   <p class="ajuda">As mudanças aparecem no site em até 10 minutos.</p>
@@ -115,7 +123,7 @@ function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return
 function b64e(t){return btoa(unescape(encodeURIComponent(t)))}
 function b64d(t){return decodeURIComponent(escape(atob(t.replace(/\n/g,""))))}
 function gh(m,url,body){return fetch(url,{method:m,headers:{"Authorization":"Bearer "+tok,"Accept":"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28"},body:body?JSON.stringify(body):undefined}).then(function(r){if(!r.ok)return r.text().then(function(x){throw new Error(r.status+" "+x.slice(0,120))});return r.status===204?null:r.json()})}
-var ctl=null,sha=null,noticias=[],pendentes=[];
+var ctl=null,sha=null,noticias=[],pendentes=[],removidas=[],retiradas=[],jur=null;
 function lerControle(){return gh("GET",API+"/contents/"+CAM+"?ref=main&t="+Date.now()).then(function(j){sha=j.sha;ctl=JSON.parse(b64d(j.content));ctl.apagadas=ctl.apagadas||[];ctl.proprias=ctl.proprias||[];ctl.aprovadas=ctl.aprovadas||[]})}
 function salvar(msg){return gh("PUT",API+"/contents/"+CAM,{message:"Painel: "+msg,content:b64e(JSON.stringify(ctl,null,1)+"\n"),sha:sha,branch:"main",committer:{name:"Painel do Noticiário",email:"41898282+github-actions[bot]@users.noreply.github.com"}}).then(function(j){sha=j.content.sha;gh("POST",API+"/actions/workflows/atualizar.yml/dispatches",{ref:"main"}).catch(function(){})})}
 function mudar(fn,msg){aviso("Salvando…");return lerControle().then(function(){fn();return salvar(msg)}).then(function(){aviso("Feito! Aparece no site em até 10 minutos.","ok");desenhar()}).catch(function(e){aviso("Não deu certo: "+esc(e.message),"er")})}
@@ -125,8 +133,11 @@ function desenhar(){
  var P=pendentes.filter(function(n){return !fora[String(n.id)]});
  $("#nPend").textContent=P.filter(function(n){return !ok[String(n.id)]}).length;
  $("#pend").innerHTML=P.map(function(n){var ap=ok[String(n.id)];var fonte=/^https:\/\//i.test(String(n.u||""))?' · <a href="'+esc(n.u)+'" target="_blank" rel="noopener">abrir a matéria original</a>':'';
-  return '<li><div class="tx">'+(ap?'<b style="color:#2f9a22">APROVADA (entra no site em até 10 min)</b> ':'')+esc(n.t)+'<small>'+esc(n.c)+' · '+esc(n.f)+' · '+esc(n.d)+fonte+'</small></div><div class="bt">'+
+  return '<li><div class="tx">'+(ap?'<b style="color:#2f9a22">APROVADA (entra no site em até 10 min)</b> ':'')+esc(n.t)+'<small>'+esc(n.c)+' · '+esc(n.f)+' · '+esc(n.d)+fonte+'</small>'+((n.motivo||[]).length?'<small style="color:#b45309">Motivo: '+(n.motivo||[]).map(esc).join(' · ')+'</small>':'')+'</div><div class="bt">'+
   (ap?'<button class="leve" data-desaprova="'+esc(n.id)+'">Desfazer</button>':'<button class="ok" data-aprova="'+esc(n.id)+'" data-t="'+esc(n.t)+'">Aprovar</button><button class="perigo" data-apaga="'+esc(n.id)+'" data-t="'+esc(n.t)+'">Não publicar</button>')+'</div></li>'}).join("")||"<li>Nada esperando aprovação.</li>";
+ $("#remov").innerHTML=removidas.map(function(r){var lk=/^https:\/\//i.test(String(r.u||""))?' · <a href="'+esc(r.u)+'" target="_blank" rel="noopener">conferir a fonte</a>':'';return '<li><div class="tx">'+esc(r.t)+'<small>'+esc(r.f)+' · saiu em '+esc(r.em)+lk+'</small></div></li>'}).join("")||"<li>Nenhuma.</li>";
+ $("#retir").innerHTML=retiradas.map(function(r){return '<li><div class="tx">'+esc(r.t)+'<small>'+esc(r.f)+' · saiu em '+esc(r.em)+'</small><small style="color:#b45309">Motivo: '+(r.motivo||[]).map(esc).join(' · ')+'</small></div></li>'}).join("")||"<li>Nenhuma.</li>";
+ if(jur)$("#jurRes").textContent="Última conferência: "+jur.em+". No ar: "+jur.no_ar+" notícias. Esperando você: "+jur.esperando+". Tiradas porque a fonte apagou: "+jur.removidas+". Páginas antigas tiradas do ar: "+(jur.retiradas||0)+". As regras seguem a Constituição, o ECA, a LGPD e o Código Penal, mas são automáticas e não substituem um advogado.";
  var todas=ctl.proprias.map(function(p){return{id:p.id,t:p.t,c:p.c,f:"Noticiário Oeirense",d:p.d,ex:1}}).concat(noticias.filter(function(n){return !n.ex}));
  $("#lista").innerHTML=todas.map(function(n){var off=fora[String(n.id)]||fora[n.u];var dest=String(ctl.destaque)===String(n.id);
   return '<li><div class="tx">'+(n.ex?'<span class="tag">EXCLUSIVO</span> ':'')+(dest?'<span class="tag">DESTAQUE</span> ':'')+(off?'<b style="color:#c62828">APAGADA</b> ':'')+esc(n.t)+'<small>'+esc(n.c)+' · '+esc(n.f)+' · '+esc(n.d)+'</small></div><div class="bt">'+
@@ -135,7 +146,7 @@ function desenhar(){
 function carregar(){
  aviso("Entrando…");
  gh("GET","https://api.github.com/repos/"+O+"/"+R).then(function(r){if(!r.permissions||!r.permissions.push)throw new Error("esta chave não tem permissão de escrita no site");
-  return Promise.all([lerControle(),fetch("dados.json?t="+Date.now()).then(function(x){return x.json()}).then(function(d){noticias=d.noticias||[];pendentes=d.pendentes||[]})])})
+  return Promise.all([lerControle(),fetch("dados.json?t="+Date.now()).then(function(x){return x.json()}).then(function(d){noticias=d.noticias||[];pendentes=d.pendentes||[];removidas=d.removidas||[];retiradas=d.retiradas||[];jur=d.juridico||null})])})
  .then(function(){$("#telaLogin").hidden=true;$("#telaPainel").hidden=false;$("#sair").hidden=false;aviso("");desenhar()})
  .catch(function(e){aviso("Não consegui entrar: "+esc(e.message),"er");$("#telaLogin").hidden=false;$("#telaPainel").hidden=true})
 }

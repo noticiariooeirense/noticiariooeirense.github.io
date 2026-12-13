@@ -180,6 +180,11 @@ footer{background:#07122e}
 @supports not (aspect-ratio:1/1){.pic,.mch .pic,.tela{height:0;padding-top:56.25%}.pic img,.tela>*{position:absolute;top:0;left:0;width:100%;height:100%}.tela{position:relative}.mini .pic{height:auto;padding-top:0}.mini .pic img{position:static}}
 .lento{margin:14px 0;padding:12px 14px;border-radius:12px;background:#fff8e1;color:#4a3800;font-size:.9375rem}.lento a{color:#0b1f4d;font-weight:700;text-decoration:underline}
 @media(prefers-color-scheme:dark){.lento{background:#2a2410;color:#f5e6b8}.lento a{color:#ffd96a}}
+/* leitor de notícias em voz alta */
+.ouvir{margin:16px 0 4px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.ouvir button{border:0;background:var(--ouro);color:#2b1d00;font:800 1.125rem Inter,system-ui,sans-serif;padding:16px 22px;border-radius:16px;box-shadow:0 6px 18px rgba(11,31,77,.18);min-height:56px}
+.ouvir button[aria-pressed=true]{background:var(--navy);color:#fff}
+.ouvir small{color:var(--mut);font-size:.875rem}
 /* app: botão flutuante, painel de opções e aviso para baixar */
 .fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:60;width:54px;height:54px;border-radius:50%;border:0;background:var(--navy);color:var(--ouro);box-shadow:0 8px 24px rgba(11,31,77,.35);font-size:1.4rem;display:grid;place-items:center}
 .painel{position:fixed;top:0;right:0;bottom:0;left:0;z-index:80;background:rgba(5,12,30,.55);display:flex;align-items:flex-end;justify-content:center}
@@ -222,6 +227,7 @@ footer{background:#07122e}
 
 <div class="baixe" id="baixe" hidden><div class="w"><img src="no-icone-192.png" alt=""><p><b>Instale o app do Noticiário.</b> Abre direto da tela do celular, salva notícias para ler sem internet e deixa a letra maior.</p><a href="baixar.html">Instalar grátis</a><button type="button" id="baixeFecha" aria-label="Fechar o aviso">×</button></div></div>
 <main id="main" class="w">
+ <div class="ouvir" id="ouvirTopo" hidden><button type="button" id="ouvirBt" aria-pressed="false"><span aria-hidden="true">🔊</span> Ouvir as 5 notícias mais recentes</button><small>Toque e escute as notícias, sem precisar ler.</small></div>
  <p class="lento" id="lento">Carregando as notícias… Internet fraca? <a href="leve.html">Abra a versão leve</a>, que carrega mais rápido.</p>
  <section class="sec" id="inicio" aria-label="Destaques"><div class="hero"><article class="mch" id="mch"></article><div class="lado" id="lado"></div></div></section>
 
@@ -263,7 +269,7 @@ footer{background:#07122e}
   <div><a class="logo" href="./"><img src="no-icone-192.png" alt=""><span>Noticiário <b>Oeirense</b></span></a><p style="margin:12px 0 0;max-width:42ch">Notícias de Oeiras e da região ao longo do dia, sempre com crédito e link para a fonte original.</p></div>
   <div><h4>Editorias</h4><ul id="fEds"></ul></div>
   <div><h4>Serviços</h4><ul><li><a href="#tempo">Tempo</a></li><li><a href="#servicos">Farmácias e ônibus</a></li><li><a href="#festa">Agenda</a></li><li><a href="#aovivo">Ao vivo</a></li></ul></div>
-  <div><h4>Noticiário</h4><ul><li><a href="quem-somos.html">Quem somos</a> · <a href="baixar.html">Baixar o app</a></li><li><a href="enviar.html">Mande sua notícia</a></li><li><a href="conta.html">Minha conta</a></li><li><a href="privacidade.html">Privacidade, termos e correções</a></li><li><a href="https://www.instagram.com/noticiariooeirense/" rel="noopener" target="_blank">Instagram</a></li><li><a href="https://whatsapp.com/channel/0029VbEqi3Y84OmAfFalbF0l" rel="noopener" target="_blank">Canal no WhatsApp</a></li><li><a href="leve.html">Versão leve</a></li><li><a href="classico.html">Versão clássica do site</a></li></ul></div>
+  <div><h4>Noticiário</h4><ul><li><a href="resumo.html">Resumo do dia</a> · <a href="arquivo.html">Arquivo</a> · <a href="quem-somos.html">Quem somos</a> · <a href="baixar.html">Baixar o app</a></li><li><a href="enviar.html">Mande sua notícia</a></li><li><a href="conta.html">Minha conta</a></li><li><a href="privacidade.html">Privacidade, termos e correções</a></li><li><a href="https://www.instagram.com/noticiariooeirense/" rel="noopener" target="_blank">Instagram</a></li><li><a href="https://whatsapp.com/channel/0029VbEqi3Y84OmAfFalbF0l" rel="noopener" target="_blank">Canal no WhatsApp</a></li><li><a href="leve.html">Versão leve</a></li><li><a href="classico.html">Versão clássica do site</a></li></ul></div>
  </div>
  <div class="fim"><span>© Noticiário Oeirense</span><span id="fontes"></span></div>
 </div></footer>
@@ -358,7 +364,11 @@ function render(D){AOVIVO=D&&D.aovivo||null;live();var _l=document.getElementByI
  $("#ag").innerHTML=A.map(([d,m,t,x])=>`<div class="ev"><div class="dt"><b>${esc(d)}</b><small>${esc(m)}</small></div><div><h3>${esc(t)}</h3><p>${esc(x)}</p></div></div>`).join("")||'<div class="vazio">Sem eventos na agenda.</div>';
  $("#fontes").innerHTML="Fontes: "+(Array.isArray(D.fontes)?D.fontes:[]).filter(f=>okU(f[1])).map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join(" · ");
  /* ouvir manchetes */
- if(D.voz){$("#ouvir").hidden=false;$("#ouvir").onclick=()=>{const a=$("#aud");if(!a.src)a.src="manchetes.mp3?v="+encodeURIComponent(D.voz_t||D.voz);if(a.paused){a.play().catch(()=>{});$("#ouvir").textContent="❚❚ Pausar"}else{a.pause();$("#ouvir").textContent="▶ Ouvir as manchetes"}}}
+ if(D.voz){$("#ouvir").hidden=false;$("#ouvirTopo").hidden=false;
+  const a=$("#aud"),src="manchetes.mp3?v="+encodeURIComponent(D.voz_t||D.voz);
+  const marca=()=>{const tocando=!a.paused&&!a.ended;$("#ouvir").textContent=tocando?"❚❚ Pausar":"▶ Ouvir as notícias";$("#ouvirBt").innerHTML=tocando?'<span aria-hidden="true">❚❚</span> Pausar a leitura':'<span aria-hidden="true">🔊</span> Ouvir as 5 notícias mais recentes';$("#ouvirBt").setAttribute("aria-pressed",String(tocando))};
+  const toca=()=>{if(a.getAttribute("src")!==src)a.src=src;if(a.paused||a.ended){a.play().catch(()=>{})}else a.pause()};
+  $("#ouvir").onclick=toca;$("#ouvirBt").onclick=toca;a.onplay=marca;a.onpause=marca;a.onended=marca;marca()}
 }
 /* data no topo */
 {const a=agoraF();const d=new Date(`${a.year}-${a.month}-${a.day}T12:00:00-03:00`);$("#hoje").textContent=`${SEM[d.getDay()]}, ${+a.day} de ${MES[+a.month-1]}`}
