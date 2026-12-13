@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T13:42:00-03:00",
+ "atualizado": "2026-12-13T13:52:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,18 @@
  ],
  "nacional": [
   {
+   "t": "'Pantaninho Paulista' ganha 419 hectares e conclui plantio de 240 mil mudas nativas no interior de SP",
+   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/13/pantaninho-paulista-ganha-419-hectares-e-conclui-plantio-de-240-mil-mudas-nativas-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T13:47:00-03:00"
+  },
+  {
+   "t": "Crianças são responsáveis por 73% dos trotes aos bombeiros em MT",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/13/criancas-sao-responsaveis-por-73percent-dos-trotes-aos-bombeiros-em-mt.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T13:46:00-03:00"
+  },
+  {
    "t": "INFOGRÁFICO: por que Santarém está há dois meses encoberta pela fumaça",
    "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/13/infografico-por-que-santarem-esta-ha-dois-meses-encoberta-pela-fumaca.ghtml",
    "f": "g1",
@@ -943,18 +955,6 @@
    "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/13/morre-idoso-que-caiu-de-triciclo-em-avenida-de-campinas.ghtml",
    "f": "g1",
    "dt": "2026-12-13T12:50:00-03:00"
-  },
-  {
-   "t": "Mulher é presa em flagrante suspeita de matar homem em Vitória da Conquista",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/13/mulher-e-presa-em-flagrante-suspeita-de-matar-homem-em-vitoria-da-conquista.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T12:49:00-03:00"
-  },
-  {
-   "t": "Rayssa Leal é superada no SLS Super Crown; japonesa vence",
-   "u": "https://www.cnnbrasil.com.br/esportes/outros-esportes/rayssa-leal-e-superada-no-sls-super-crown-japonesa-vence/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T12:48:00-03:00"
   }
  ]
 }
