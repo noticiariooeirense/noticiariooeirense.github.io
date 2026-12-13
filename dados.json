@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T00:09:00-03:00",
+ "atualizado": "2026-12-13T00:20:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "VÍDEOS: Inter TV Rural deste domingo, 13 de dezembro de 2026",
+   "u": "https://g1.globo.com/mg/grande-minas/playlist/videos-inter-tv-rural-deste-domingo-13-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T00:17:00-03:00"
+  },
+  {
    "t": "Buscas por 15 desaparecidos após naufrágio no RS se estendem por área de 6 mil km²; saiba como Marinha e FAB atuam",
    "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/13/buscas-desaparecidos-naufragi-rs-saiba-como-marinha-fab.ghtml",
    "f": "g1",
@@ -949,12 +955,6 @@
    "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/morre-um-dos-tripulantes-resgatados-de-naufragio-no-rio-grande-do-sul.ghtml",
    "f": "g1",
    "dt": "2026-12-12T21:01:00-03:00"
-  },
-  {
-   "t": "Premiê da Bélgica renuncia em meio à falta de acordo sobre orçamento",
-   "u": "https://www.cnnbrasil.com.br/internacional/premie-da-belgica-renuncia-em-meio-a-falta-de-acordo-sobre-orcamento/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T20:55:00-03:00"
   }
  ]
 }
