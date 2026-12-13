@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T08:07:00-03:00",
+ "atualizado": "2026-12-13T08:17:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,30 @@
  ],
  "nacional": [
   {
+   "t": "Sobe para 13 o número de mortos em explosões na Sérvia; governo investiga causas",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/13/explosao-fabrica-servia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T08:11:00-03:00"
+  },
+  {
+   "t": "Caminhada para a Basílica de Guadalupe reúne multidão no México",
+   "u": "https://www.cnnbrasil.com.br/internacional/peregrinos-caminham-rumo-a-basilica-de-guadalupe-no-mexico/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T08:00:00-03:00"
+  },
+  {
+   "t": "Clientes ficam sem acesso a contas de aposentadoria após ataque cibernético",
+   "u": "https://www.cnnbrasil.com.br/economia/money/tecnologia/clientes-ficam-sem-acesso-a-contas-de-aposentadoria-apos-ataque-cibernetico/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T08:00:00-03:00"
+  },
+  {
+   "t": "À CNN, Daniel revela sonho de fazer musical: “É um desejo que eu tenho”",
+   "u": "https://www.cnnbrasil.com.br/pop/musica/a-cnn-daniel-revela-sonho-de-fazer-musical-e-um-desejo-que-eu-tenho/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T08:00:00-03:00"
+  },
+  {
    "t": "Aposentada restaura bonecas para doar a crianças vulneráveis no Natal: ‘Nunca tive uma’",
    "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/13/aposentada-restaura-bonecas-para-doar-a-criancas-vulneraveis-no-natal-nunca-tive-uma.ghtml",
    "f": "g1",
@@ -931,30 +955,6 @@
    "u": "https://g1.globo.com/loterias/noticia/2026/12/13/mega-sena-pode-pagar-r-12-milhoes-neste-domingo-g1-transmite-ao-vivo.ghtml",
    "f": "g1",
    "dt": "2026-12-13T06:36:00-03:00"
-  },
-  {
-   "t": "Entremets ganham versões realistas de animais, frutas, carros e até Labubu no litoral de SP",
-   "u": "https://g1.globo.com/sp/santos-regiao/culinaria-013/noticia/2026/12/13/entremets-ganham-versoes-realistas-de-animais-frutas-carros-e-ate-labubu-no-litoral-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T06:24:00-03:00"
-  },
-  {
-   "t": "Prefeitura abre sindicância para tentar encontrar corpo de bebê que sumiu em cemitério do litoral de SP",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/13/prefeitura-abre-sindicancia-para-tentar-encontrar-corpo-de-bebe-que-sumiu-em-cemiterio-do-litoral-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T06:24:00-03:00"
-  },
-  {
-   "t": "VÍDEO: Ventania arrasta guarda-sóis e carrinho de praia durante temporal que matou trabalhador no litoral de SP",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/13/video-ventania-arrasta-guarda-sois-e-carrinho-de-praia-durante-temporal-que-matou-trabalhador-no-litoral-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T06:23:00-03:00"
-  },
-  {
-   "t": "De paramotor, professor revela paisagens do Amazonas e conta histórias de lugares vistos do alto",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/13/de-paramotor-professor-revela-paisagens-do-amazonas-e-conta-historias-de-lugares-vistos-do-alto.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T06:00:00-03:00"
   }
  ]
 }
