@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T14:23:00-03:00",
+ "atualizado": "2026-12-13T14:33:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -15,6 +15,21 @@
    "id": 120,
    "p": "n/120-pernambucano-e-vice-campeao-brasileiro-de-xadrez-e-garante-vaga-olimpi.html",
    "pi": "n/120.jpg"
+  },
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-13",
+   "h": "10h45",
+   "t": "Piauiense João Vitor Leite termina Brasileiro de Xadrez entre os 14 melhores do país",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "GP1",
+   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbVZlM0ZuZ2R5aG5iUnFRUWpWbm82MFZaQ2E0VVZ0Z1JFbndHUE1oU2Rrczh6eEJ4eVRoa3NjWkJwREh6cDVaRlZuUUZ0MUpTRHp0RTlya1pmQkdZMEhrQnBKWG5sRjEtYjByV3d2QXFlR1pDNFA2dldXUlBTQ1h4cWlsYy11RkRsSmk1Yks5am5HMDUzYzdreGNOb05zcFRnellXYmt0NE5pQWtycTV1Y0NTanRLdFlWX25sbW5PN2ZtWHRjbGtKbHlIYTVZRjRlMmUyaTZjYTBHT0psOWlHVdIB5gFBVV95cUxOdWNWTk8xUjBBNmJXZ3ZYc1M5ZkZ4bGNCWFN5TC1ZSEVRMW95MUNDc0RVUk5uZThCQm1lbVh6U3dMZnRRaWdxMUlNRTJKeTlUbjQ3YlpmV0QyeGlBQ2djSkt6eTJpTnRPTE9aczNpSW9aazJfem80QkRIeG9mdXZSYnJmNnh6U2pNUDZyUUg1bDl1YU9NQnhjbG1VS1RhY2VtR0lGbkJ3dWthOTZIdW41ek51eG92eXJQZWd6TkdsZzBpSEh6VTdkd1lkUUpXWl94VGVxOFd5NGpROFRIUVZkZWgyQ2ZSZw?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 122,
+   "p": "n/122-piauiense-joao-vitor-leite-termina-brasileiro-de-xadrez-entre-os-14-me.html",
+   "pi": "n/122.jpg"
   },
   {
    "c": "Região",
@@ -87,21 +102,6 @@
    "id": 114,
    "p": "n/114-presidente-do-tce-pi-critica-uso-de-emendas-em-shows-de-r-1-5-milhao.html",
    "pi": "n/114.jpg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-12",
-   "h": "16h41",
-   "t": "TJAL promove 3ª edição do Torneio de Xadrez da Justiça Alagoana",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "Correio dos Municípios",
-   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNmVXUktkZ19QZnRMY2dIeVBoc1YwcHR4emRoc21aVkdFb1UtMHhLa0gwRGxzMUF0dkl5d2NlXzM3TjF2TXlURkNNellVdDl5SF9SdEtlR043bkplQmFLbkJQRUh4SXAxYkc3WDJtaUdSVWNISThRWEx0blhUT0NEVFNZaE1kbmdWai1wTG1zSWxLZXpmOVM5TXBmNlRXWnU4b0E4emVfNVlBQ3RUa2k5bjREcnR3ZjlLVHg1QWNmLTB6OVlL?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 111,
-   "p": "n/111-tjal-promove-3-edicao-do-torneio-de-xadrez-da-justica-alagoana.html",
-   "pi": "n/111.jpg"
   },
   {
    "c": "Polícia",
@@ -715,8 +715,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612131109",
- "voz_t": "03f6cb52ae",
+ "voz": "202612131433",
+ "voz_t": "6498d4b6a2",
  "urgente": [
   {
    "t": "Atrasos nos repasses ameaçam tratamento de câncer no AM; Justiça ordena pagamento urgente de R$ 3 milhões",
@@ -776,6 +776,42 @@
   }
  ],
  "nacional": [
+  {
+   "t": "Caçamba de caminhão de lixo pega fogo na Marginal Tietê",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/13/cacamba-de-caminhao-de-lixo-pega-fogo-na-marginal-tiete.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T14:31:00-03:00"
+  },
+  {
+   "t": "Cajutone: confeitaria piauiense cria panetone com doce, suco e castanha de caju",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/13/panetone-caju.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T14:29:00-03:00"
+  },
+  {
+   "t": "Governo dos EUA ameaça prender imigrantes no Natal com imagem de 'Papai Noel do ICE'",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/13/governo-dos-eua-ameaca-prender-imigrantes-no-natal-com-imagem-de-papai-noel-do-ice.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T14:26:00-03:00"
+  },
+  {
+   "t": "Presidente de Cuba diz que, enquanto partido estiver unido, nenhuma força no mundo será capaz de derrotá-lo",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/13/presidente-de-cuba-diz-que-enquanto-partido-estiver-unido-nenhuma-forca-no-mundo-sera-capaz-de-derrota-lo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T14:25:00-03:00"
+  },
+  {
+   "t": "Adolescente é apreendido suspeito de matar idosa a facadas em Sorocaba e usar sangue para escrever em parede",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/13/adolescente-e-apreendido-suspeito-de-matar-idosa-a-facadas-em-sorocaba-e-usar-sangue-para-escrever-em-parede.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T14:20:00-03:00"
+  },
+  {
+   "t": "Aposta do Ceará acerta cinco números na Mega-Sena e leva mais de R$ 26 mil",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/13/aposta-do-ceara-acerta-cinco-numeros-na-mega-sena-e-leva-mais-de-r-26-mil.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T14:19:00-03:00"
+  },
   {
    "t": "Pacientes são transferidos de avião após chuva destruir rodovias e isolar cidade de MS",
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/13/pacientes-sao-transferidos-de-aviao-apos-chuva-destruir-rodovias-e-isolar-cidade-de-ms.ghtml",
@@ -919,42 +955,6 @@
    "u": "https://www.cnnbrasil.com.br/pop/streaming/buscas-por-the-office-atingem-pico-historico-apos-reuniao-de-elenco-veja/",
    "f": "CNN Brasil",
    "dt": "2026-12-13T13:30:00-03:00"
-  },
-  {
-   "t": "Prefeito vai à polícia após ser chamado de 'velhinho' nas redes sociais: 'desrespeito'",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/13/prefeito-vai-a-policia-apos-ser-chamado-de-velhinho-nas-redes-sociais-desrespeito.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T13:30:00-03:00"
-  },
-  {
-   "t": "Atrasos nos repasses ameaçam tratamento de câncer no AM; Justiça ordena pagamento urgente de R$ 3 milhões",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/13/atrasos-nos-repasses-ameacam-tratamento-de-cancer-no-am-justica-ordena-pagamento-urgente-de-r-3-milhoes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T13:29:00-03:00"
-  },
-  {
-   "t": "Oscar do Turismo: Rio é eleito melhor destino de praia sul-americano",
-   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/oscar-do-turismo-rio-e-eleito-melhor-destino-de-praia-sul-americano",
-   "f": "Agência Brasil",
-   "dt": "2026-12-13T13:28:00-03:00"
-  },
-  {
-   "t": "Hugo Calderano volta ao top 5 mundial após vencer WTT Finals",
-   "u": "https://www.cnnbrasil.com.br/esportes/outros-esportes/hugo-calderano-volta-ao-top-5-mundial-apos-vencer-wtt-finals/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T13:23:00-03:00"
-  },
-  {
-   "t": "vídeos: Estação Agrícola, 13 de dezembro de 2026",
-   "u": "https://g1.globo.com/se/sergipe/edicao/2026/12/13/videos-estacao-agricola-13-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T13:23:00-03:00"
-  },
-  {
-   "t": "Lotofácil 3853: oito apostas de MT acertam 14 números e ganham R$ 1,5 mil",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/13/lotofacil-3853-oito-apostas-de-mt-acertam-14-numeros-e-ganham-r-15-mil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T13:21:00-03:00"
   }
  ]
 }
