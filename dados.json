@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T12:21:00-03:00",
+ "atualizado": "2026-12-13T12:26:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -719,6 +719,13 @@
  "voz_t": "03f6cb52ae",
  "urgente": [
   {
+   "t": "Dupla invade farmácia no Acre, faz funcionários reféns e acaba presa pela PM",
+   "s": "Assalto ocorreu neste domingo (13) no bairro Floresta, em Rio Branco Pedro Marcelo/Rede Amazônica Acre Dois homens foram presos pela Polícia Militar do Acre...",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/13/dupla-e-presa-apos-assalto-em-farmacia-no-acre.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T12:16:00-03:00"
+  },
+  {
    "t": "Colisão frontal entre dois carros deixa quatro feridos na Rio-Santos, em Caraguatatuba",
    "s": "Colisão frontal na Rio-Santos deixou quatro feridos Divulgação/Corpo de Bombeiros Uma colisão frontal entre dois carros deixou quatro pessoas feridas na...",
    "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/13/colisao-frontal-entre-dois-carros-deixa-quatro-feridos-na-rio-santos-em-caraguatatuba.ghtml",
@@ -766,16 +773,27 @@
    "u": "https://www.cnnbrasil.com.br/internacional/explosao-na-servia-autoridades-alertam-contra-uso-da-agua-de-torneiras/",
    "f": "CNN Brasil",
    "dt": "2026-12-12T20:46:00-03:00"
-  },
-  {
-   "t": "Temporal provoca alagamentos e deslizamentos em Barra Alegre, distrito de Bom Jardim",
-   "s": "Chuva alaga ruas de Bom Jardim Um forte temporal provocou alagamentos e deslizamentos de terra no distrito de Barra Alegre, em Bom Jardim, na Região Serrana do...",
-   "u": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/12/temporal-provoca-alagamentos-e-deslizamentos-em-barra-alegre-distrito-de-bom-jardim.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T20:17:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Homem é baleado ao fugir de tentativa de assalto em bairro nobre de Salvador",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/13/homem-e-baleado-ao-fugir-de-tentativa-de-assalto-em-bairro-nobre-de-salvador.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T12:17:00-03:00"
+  },
+  {
+   "t": "Dupla invade farmácia no Acre, faz funcionários reféns e acaba presa pela PM",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/13/dupla-e-presa-apos-assalto-em-farmacia-no-acre.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T12:16:00-03:00"
+  },
+  {
+   "t": "Apontado como membro do PCC e fugitivo de cadeia do Paraguai, homem é preso durante operação na Rodovia dos Tamoios",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/13/apontado-como-membro-do-pcc-e-fugitivo-de-cadeia-do-paraguai-homem-e-preso-durante-operacao-na-rodovia-dos-tamoios.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T12:15:00-03:00"
+  },
   {
    "t": "Cade abre processo contra Meta por barrar IAs de concorrentes no WhatsApp",
    "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/cade-abre-processo-contra-meta-por-barrar-ias-de-concorrentes-no-whatsapp/",
@@ -937,24 +955,6 @@
    "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/13/motociclista-morre-em-batida-frontal-com-carro-em-rodovia-de-votorantim.ghtml",
    "f": "g1",
    "dt": "2026-12-13T11:16:00-03:00"
-  },
-  {
-   "t": "Por que os buracos aumentam com a chuva? Especialista explica problema em Juiz de Fora",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/13/por-que-os-buracos-aumentam-com-a-chuva-especialista-explica-problema-em-juiz-de-fora.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T11:15:00-03:00"
-  },
-  {
-   "t": "Prefeitura de Presidente Prudente é autorizada a repassar R$ 260 mil para o Carnaval de 2027",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/13/prefeitura-de-presidente-prudente-e-autorizada-a-repassar-r-260-mil-para-o-carnaval-de-2027.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T11:13:00-03:00"
-  },
-  {
-   "t": "Moradores de Guapiara podem sacar até R$ 6.220 do FGTS por calamidade; veja como solicitar",
-   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/13/moradores-de-guapiara-podem-sacar-ate-r-6220-do-fgts-por-calamidade-veja-como-solicitar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T11:13:00-03:00"
   }
  ]
 }
