@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T22:38:00-03:00",
+ "atualizado": "2026-12-12T22:48:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "Tradicional objeto da cultura nordestina movimenta economia do Ceará e faz parte da decoração de Natal de Fortaleza",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/tradicional-objeto-da-cultura-nordestina-movimenta-economia-do-ceara-e-faz-parte-da-decoracao-de-natal-de-fortaleza.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T22:37:00-03:00"
+  },
+  {
    "t": "MPF questiona nova operação de segurança nas praias do Rio de Janeiro",
    "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/mpf-questiona-nova-operacao-de-seguranca-nas-praias-do-rio-de-janeiro/",
    "f": "CNN Brasil",
@@ -949,12 +955,6 @@
    "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
    "f": "g1",
    "dt": "2026-12-12T20:12:00-03:00"
-  },
-  {
-   "t": "Em evento natalino, Lula defende harmonia e coalizão com partidos",
-   "u": "https://www.cnnbrasil.com.br/politica/em-evento-natalino-lula-defende-harmonia-e-coalizao-com-partidos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T20:05:00-03:00"
   }
  ]
 }
