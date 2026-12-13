@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T14:03:00-03:00",
+ "atualizado": "2026-12-13T14:13:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,10 +777,52 @@
  ],
  "nacional": [
   {
+   "t": "Carro de luxo bate em semáforo e fica destruído no litoral de SP; VÍDEO",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/13/carro-de-luxo-bate-em-semaforo-e-fica-destruido-no-litoral-de-sp-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T14:10:00-03:00"
+  },
+  {
+   "t": "Vitória é a capital do Brasil com maior separação entre brancos e pretos, diz pesquisa",
+   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/13/vitoria-e-a-capital-do-brasil-com-maior-separacao-entre-brancos-e-pretos-diz-pesquisa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T14:06:00-03:00"
+  },
+  {
+   "t": "Feridos em tombamento de ônibus na Serra das Araras seguem internados; crianças receberam alta",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/13/feridos-em-tombamento-de-onibus-na-serra-das-araras-seguem-internados-criancas-receberam-alta.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T14:05:00-03:00"
+  },
+  {
+   "t": "Carreta carregada de peixe tomba e interdita a Fernão Dias, em Carmo da Cachoeira, MG",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/13/carreta-carregada-de-peixe-tomba-na-fernao-dias-em-carmo-da-cachoeira-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T14:02:00-03:00"
+  },
+  {
+   "t": "Sindilojas anuncia comércio aberto até as 18h aos sábados em Teresina, mas sindicato dos trabalhadores diz que ainda não há acordo",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/13/comercio-sabados-teresina.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T14:01:00-03:00"
+  },
+  {
+   "t": "Policial rodoviário é atropelado durante atendimento a ocorrência na Raposo Tavares em Itapetininga",
+   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/13/policial-rodoviario-e-atropelado-durante-atendimento-a-ocorrencia-na-raposo-tavares-em-itapetininga.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T14:00:00-03:00"
+  },
+  {
    "t": "Conheça o magnata que escapou da pena de morte após violar sanções do Irã",
    "u": "https://www.cnnbrasil.com.br/internacional/conheca-o-magnata-que-escapou-da-pena-de-morte-apos-violar-sancoes-do-ira/",
    "f": "CNN Brasil",
    "dt": "2026-12-13T14:00:00-03:00"
+  },
+  {
+   "t": "Jovem de 18 anos é assassinada pelo irmão com tiro disparado dentro de padaria em Olinda",
+   "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/13/jovem-de-18-anos-e-assassinada-pelo-irmao-com-tiro-disparado-dentro-de-padaria-em-olinda.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T13:57:00-03:00"
   },
   {
    "t": "Jovem morre afogado em cachoeira de Ouro Preto, em MG",
@@ -873,6 +915,12 @@
    "dt": "2026-12-13T13:29:00-03:00"
   },
   {
+   "t": "Oscar do Turismo: Rio é eleito melhor destino de praia sul-americano",
+   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/oscar-do-turismo-rio-e-eleito-melhor-destino-de-praia-sul-americano",
+   "f": "Agência Brasil",
+   "dt": "2026-12-13T13:28:00-03:00"
+  },
+  {
    "t": "Hugo Calderano volta ao top 5 mundial após vencer WTT Finals",
    "u": "https://www.cnnbrasil.com.br/esportes/outros-esportes/hugo-calderano-volta-ao-top-5-mundial-apos-vencer-wtt-finals/",
    "f": "CNN Brasil",
@@ -907,54 +955,6 @@
    "u": "https://g1.globo.com/pop-arte/noticia/2026/12/13/mick-jagger-se-veste-de-mulher-e-interpreta-avo-de-jesus-em-esquete-do-saturday-night-live-veja-imagens.ghtml",
    "f": "g1",
    "dt": "2026-12-13T13:15:00-03:00"
-  },
-  {
-   "t": "Picolé de arroz com feijão e tomate com manjericão: sorveterias do ES apostam em sabores inusitados para o verão",
-   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/13/picole-de-arroz-com-feijao-e-tomate-com-manjericao-sorveterias-do-es-apostam-em-sabores-inusitados-para-o-verao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T13:15:00-03:00"
-  },
-  {
-   "t": "Professora surda e sobrinha-neta de Pagu luta pela inclusão por meio da Libras: 'direito de ter voz'",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/13/sobrinha-neta-de-pagu-professora-surda-livro-ensino-libras-santos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T13:13:00-03:00"
-  },
-  {
-   "t": "Homem é morto e outro fica ferido durante ataque a tiros na Zona Oeste de Manaus; polícia aponta execução",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/13/ataque-a-tiros-deixa-um-morto-e-um-ferido-na-zona-oeste-de-manaus.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T13:12:00-03:00"
-  },
-  {
-   "t": "Bad Bunny diz a governo brasileiro que não participará da posse de Lula",
-   "u": "https://www.cnnbrasil.com.br/politica/bad-bunny-diz-a-governo-brasileiro-que-nao-participara-da-posse-de-lula/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T13:10:00-03:00"
-  },
-  {
-   "t": "Naufrágio no RS: Alalunga V faz parte de frota de atuneiros de mesmo nome de Itajaí",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/13/alalunga-v-faz-parte-de-frota.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T13:07:00-03:00"
-  },
-  {
-   "t": "Mulher é morta a facadas pelo sobrinho dentro de casa em Cacoal, RO",
-   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/13/mulher-e-morta-a-facadas-dentro-de-casa-em-cacoal-ro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T13:04:00-03:00"
-  },
-  {
-   "t": "Colisão deixa feridos na Rodovia Candido Portinari em Pedregulho, SP",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/13/colisao-deixa-feridos-na-rodovia-candido-portinari-em-pedregulho-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T13:03:00-03:00"
-  },
-  {
-   "t": "José Sarney apresenta boa evolução clínica durante internação em hospital de São Luís",
-   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/13/jose-sarney-apresenta-boa-evolucao-clinica-durante-internacao-em-hospital-de-sao-luis.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T13:02:00-03:00"
   }
  ]
 }
