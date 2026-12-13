@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T05:04:00-03:00",
+ "atualizado": "2026-12-13T05:14:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -719,6 +719,13 @@
  "voz_t": "0fe27496b4",
  "urgente": [
   {
+   "t": "Após mais de 70 dias de chuva, Grande SP registra nove deslizamentos e desabamentos em uma semana",
+   "s": "Após mais de 70 dias de chuva, Grande SP registra nove deslizamentos e desabamentos em uma semana Após mais de 70 dias seguidos de chuva na Região...",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/13/apos-mais-de-70-dias-de-chuva-grande-sp-registra-nove-deslizamentos-e-desabamentos-em-uma-semana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T05:00:00-03:00"
+  },
+  {
    "t": "Premiê da Bélgica renuncia em meio à falta de acordo sobre orçamento",
    "s": "Ainda não está claro se haverá novas eleições; contudo, qualquer pleito poderia resultar em meses de negociações antes que um novo governo pudesse ser formado",
    "u": "https://www.cnnbrasil.com.br/internacional/premie-da-belgica-renuncia-em-meio-a-falta-de-acordo-sobre-orcamento/",
@@ -766,16 +773,117 @@
    "u": "https://www.cnnbrasil.com.br/internacional/ataque-saudita-deixa-mortos-no-iemen-diz-agencia-dos-houthis/",
    "f": "CNN Brasil",
    "dt": "2026-12-12T16:12:00-03:00"
-  },
-  {
-   "t": "Sérvia decreta luto nacional de três dias após explosão em fábrica",
-   "s": "A Sérvia decretou luto nacional de três dias após violenta explosão, ocorrida na madrugada de hoje (11), numa fábrica de explosivos perto de Belgrado, que...",
-   "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/servia-decreta-luto-nacional-de-tres-dias-apos-explosao-em-fabrica",
-   "f": "Agência Brasil",
-   "dt": "2026-12-12T14:48:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Após mais de 70 dias de chuva, Grande SP registra nove deslizamentos e desabamentos em uma semana",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/13/apos-mais-de-70-dias-de-chuva-grande-sp-registra-nove-deslizamentos-e-desabamentos-em-uma-semana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T05:00:00-03:00"
+  },
+  {
+   "t": "Escondida em pneu na fronteira, entregue em isopor na porta de casa: o caminho da caneta paraguaia até o Brasil",
+   "u": "https://g1.globo.com/saude/noticia/2026/12/13/escondida-em-pneu-na-fronteira-entregue-em-isopor-na-porta-de-casa-o-caminho-da-caneta-paraguaia-ate-o-brasil.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T05:00:00-03:00"
+  },
+  {
+   "t": "Aprovada no ITA se motivou a entrar no instituto ao perceber baixa presença de mulheres",
+   "u": "https://g1.globo.com/ce/ceara/educacao/noticia/2026/12/13/aprovada-no-ita-se-motivou-a-entrar-no-instituto-ao-perceber-baixa-presenca-de-mulheres.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T05:00:00-03:00"
+  },
+  {
+   "t": "Jovem com deficiência visual cursa pedagogia e sonha em ajudar crianças com dificuldades de aprendizagem no PI",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/13/jovem-deficiencia-visual-pedagogia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T05:00:00-03:00"
+  },
+  {
+   "t": "SC paga até R$ 7,5 mil a produtores para preservação ambiental; entenda",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/13/sc-paga-ate-r-75-mil-a-produtores-para-preservacao-ambiental-entenda.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T05:00:00-03:00"
+  },
+  {
+   "t": "O que acontece no nosso cérebro quando temos uma ideia genial?",
+   "u": "https://g1.globo.com/ciencia/noticia/2026/12/13/o-que-acontece-no-nosso-cerebro-quando-temos-uma-ideia-genial.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T05:00:00-03:00"
+  },
+  {
+   "t": "Mãe e filha fazem primeiro voo juntas como comissárias: 'Uma diversão'",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/13/mae-e-filha-fazem-primeiro-voo-juntas-como-comissarias-uma-diversao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T05:00:00-03:00"
+  },
+  {
+   "t": "Zepetto: fabricante de brinquedos do Sul de MG começou aos quatro anos com sabugo de milho e lata de goiabada",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/13/zepetto-fabricante-de-brinquedos-do-sul-de-mg-comecou-aos-quatro-anos-com-sabugo-de-milho-e-lata-de-goiabada.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T05:00:00-03:00"
+  },
+  {
+   "t": "Leite integral ou desnatado? O que novas pesquisas revelam sobre obesidade e saúde do coração",
+   "u": "https://g1.globo.com/saude/noticia/2026/12/13/leite-integral-ou-desnatado-o-que-novas-pesquisas-revelam-sobre-obesidade-e-saude-do-coracao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T05:00:00-03:00"
+  },
+  {
+   "t": "Após tocar no Rock in Rio, banda de Taubaté vai abrir shows de ex-guitarrista do Scorpions na Europa",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/13/apos-tocar-no-rock-in-rio-banda-de-taubate-vai-abrir-shows-de-ex-guitarrista-do-scorpions-na-europa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T05:00:00-03:00"
+  },
+  {
+   "t": "Naufrágio no RS: Marinha e PF apuram circunstâncias do acidente no mar que deixou 1 morto, 15 desaparecidos e 9 sobreviventes",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/13/naufragio-rs-marinha-pf-apuram-circunstancias-acidente-mar-rs.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T05:00:00-03:00"
+  },
+  {
+   "t": "Internada há dois meses, menina de 11 anos que não pôde ir à formatura ganha cerimônia em hospital de Curitiba: ‘Eu queria muito participar’",
+   "u": "https://g1.globo.com/pr/parana/noticia/2026/12/13/internada-ha-dois-meses-menina-de-11-anos-que-nao-pode-ir-a-formatura-ganha-cerimonia-em-hospital-de-curitiba-eu-queria-muito-participar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T05:00:00-03:00"
+  },
+  {
+   "t": "A assassina que fugiu da prisão na Bélgica após trocar de roupa com a filha adolescente",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/13/a-assassina-que-fugiu-da-prisao-na-belgica-apos-trocar-de-roupa-com-a-filha-adolescente.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T05:00:00-03:00"
+  },
+  {
+   "t": "Menos carne bovina, mais frango: como os preços devem mudar o prato dos brasileiros em 2027",
+   "u": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/13/menos-carne-bovina-mais-frango-como-os-precos-devem-mudar-o-prato-dos-brasileiros-em-2027.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T05:00:00-03:00"
+  },
+  {
+   "t": "Com medo de assaltos, motociclista transforma moto em atração rosa em Rio Branco",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/13/com-medo-de-assaltos-motociclista-transforma-moto-em-atracao-rosa-em-rio-branco.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T05:00:00-03:00"
+  },
+  {
+   "t": "Com 2,8 mil reclamações e nenhum caso resolvido, rede de pneus do interior de SP tem reputação 'não recomendada' no Reclame Aqui",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/13/com-28-mil-reclamacoes-e-nenhum-caso-resolvido-rede-de-pneus-do-interior-de-sp-tem-reputacao-nao-recomendada-no-reclame-aqui.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T05:00:00-03:00"
+  },
+  {
+   "t": "Água-viva considerada imortal revela segredo para rejuvenescer e pode ajudar cientistas a entender como reverter o envelhecimento",
+   "u": "https://www.cnnbrasil.com.br/ciencia/agua-viva-considerada-imortal-revela-segredo-para-rejuvenescer-e-pode-ajudar-cientistas-a-entender-como-reverter-o-envelhecimento/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T05:00:00-03:00"
+  },
+  {
+   "t": "Afogamento: os sinais que pouca gente reconhece e o que fazer",
+   "u": "https://www.cnnbrasil.com.br/saude/afogamento-os-sinais-que-pouca-gente-reconhece-e-o-que-fazer/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T05:00:00-03:00"
+  },
   {
    "t": "Novo mapa dos 'hotspots' de biodiversidade inclui Amazônia e questiona critérios usados há décadas",
    "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/13/novo-mapa-dos-hotspots-de-biodiversidade-inclui-amazonia-e-questiona-criterios-usados-ha-decadas.ghtml",
@@ -847,114 +955,6 @@
    "u": "https://g1.globo.com/guia/guia-de-compras/condominio-pode-barrar-ar-condicionado-em-apartamento-veja-o-que-diz-a-regra.ghtml",
    "f": "g1",
    "dt": "2026-12-13T04:00:00-03:00"
-  },
-  {
-   "t": "Aos 23 anos, cachorrinha conquista idosos e vira xodó de lar em MG",
-   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/13/aos-23-anos-cachorrinha-conquista-idosos-e-vira-xodo-de-lar-em-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T04:00:00-03:00"
-  },
-  {
-   "t": "Cuidador das contas da Igreja: saiba o que faz um ecônomo, função que padre morto no ES ocupava na Arquidiocese",
-   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/13/cuidador-das-contas-da-igreja-saiba-o-que-faz-um-economo-funcao-que-padre-morto-no-es-ocupava-na-arquidiocese.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T04:00:00-03:00"
-  },
-  {
-   "t": "Mega-Sena 3098: concurso deve pagar R$ 12 milhões neste domingo (13)",
-   "u": "https://www.cnnbrasil.com.br/economia/seu-bolso/loterias/mega-sena-3098-13-dezembro-2026/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T04:00:00-03:00"
-  },
-  {
-   "t": "Alas digitais do bolsonarismo disputam poder na direita, diz pesquisadora",
-   "u": "https://www.cnnbrasil.com.br/politica/alas-digitais-do-bolsonarismo-disputam-poder-na-direita-diz-pesquisadora/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T04:00:00-03:00"
-  },
-  {
-   "t": "Agente da Meta, Muse supera ChatGPT e soma 51% das compras feitas por IA",
-   "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/agente-da-meta-muse-supera-chatgpt-e-soma-51-das-compras-feitas-por-ia/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T04:00:00-03:00"
-  },
-  {
-   "t": "Lula embarca para o G20, nos Estados Unidos, neste domingo (13)",
-   "u": "https://www.cnnbrasil.com.br/politica/lula-embarca-para-o-g20-nos-estados-unidos-neste-domingo-13/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T03:40:00-03:00"
-  },
-  {
-   "t": "Unesp 2027: 2ª fase do vestibular acontece neste domingo e segunda-feira",
-   "u": "https://www.cnnbrasil.com.br/educacao/unesp-2027-2a-fase-do-vestibular-acontece-neste-domingo-e-segunda-feira/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T03:33:00-03:00"
-  },
-  {
-   "t": "5×2, dosimetria, caso Master: as pautas pendentes no STF antes do recesso",
-   "u": "https://www.cnnbrasil.com.br/politica/5x2-dosimetria-caso-master-as-pautas-pendentes-no-stf-antes-do-recesso/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T03:30:00-03:00"
-  },
-  {
-   "t": "Tigre é capturado após fugir de zoológico e passar 8 dias desaparecido na Índia",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/13/tigre-e-capturado-apos-fugir-de-zoologico-e-passar-8-dias-desaparecido-na-india.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T03:19:00-03:00"
-  },
-  {
-   "t": "Primeiro paciente a receber caneta emagrecedora pelo SUS emagreceu mais de 15 kg em seis meses: 'Estava estagnado'",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/13/primeiro-paciente-caneta-emagrecedora-sus-emagreceu-meses.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T03:00:00-03:00"
-  },
-  {
-   "t": "Adolescente suspeito de exigir automutilação e suicídio a meninas em SP diz à polícia que ganhava confiança das vítimas em dois dias",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/13/adolescente-suspeito-de-exigir-automutilacao-e-suicidio-a-meninas-em-sp-diz-a-policia-que-ganhava-confianca-das-vitimas-em-dois-dias.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T03:00:00-03:00"
-  },
-  {
-   "t": "O 'apocalipse hacker' da IA está a caminho — veja como se preparar",
-   "u": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/13/o-apocalipse-hacker-da-ia-esta-a-caminho-veja-como-se-preparar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T03:00:00-03:00"
-  },
-  {
-   "t": "Condenações pela morte de Jeff Machado somam mais de 67 anos de prisão",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/13/condenacoes-pela-morte-de-jeff-machado-somam-mais-de-67-anos-de-prisao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T03:00:00-03:00"
-  },
-  {
-   "t": "Trump e Xi Jinping se preparam para novo encontro em meio a tensões entre EUA e China",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/13/trump-e-xi-jinping-se-preparam-para-novo-encontro-em-meio-a-tensoes-entre-eua-e-china.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T02:58:00-03:00"
-  },
-  {
-   "t": "Republicanos vencem na Louisiana e definem maioria democrata na Câmara dos EUA",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/13/republicanos-vencem-na-louisiana-e-definem-maioria-democrata-na-camara-dos-eua.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T02:50:00-03:00"
-  },
-  {
-   "t": "Tigre que escapou de zoológico na Índia é recapturado, diz autoridade",
-   "u": "https://www.cnnbrasil.com.br/internacional/tigre-que-escapou-de-zoologico-na-india-e-recapturado-diz-autoridade/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T02:07:00-03:00"
-  },
-  {
-   "t": "De funcionários a donos: irmãos assumem restaurante em crise e projetam faturar R$ 2,2 milhões",
-   "u": "https://g1.globo.com/empreendedorismo/pegn/noticia/2026/12/13/de-funcionarios-a-donos-irmaos-assumem-restaurante-em-crise-e-projetam-faturar-r-22-milhoes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T02:00:00-03:00"
-  },
-  {
-   "t": "'Uma paz diferente', diz mãe de Jeff Machado após condenação do assassino do filho; VÍDEO",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/13/uma-paz-diferente-diz-mae-de-jeff-machado-apos-condenacao-do-assassino-do-filho-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T02:00:00-03:00"
   }
  ]
 }
