@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T13:01:00-03:00",
+ "atualizado": "2026-12-13T13:02:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,30 @@
  ],
  "nacional": [
   {
+   "t": "ONG que ajuda animais de pessoas em vulnerabilidade atende pets em comunidade de Florianópolis",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/13/ong-animais-pessoas-em-vulnerabilidade-atende-pets-em-comunidade-marielle-franco.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T12:59:00-03:00"
+  },
+  {
+   "t": "Motociclista fica ferido após ser atingido por carro em marcha à ré na Zona Centro-Sul de Manaus",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/13/motociclista-fica-ferido-apos-ser-atingido-por-carro-em-marcha-a-re-na-zona-centro-sul-de-manaus.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T12:59:00-03:00"
+  },
+  {
+   "t": "Criança é atropelada por caminhonete ao tentar atravessar avenida em Boa Vista",
+   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/13/crianca-e-atropelada-por-caminhonete-ao-tentar-atravessar-avenida-em-boa-vista.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T12:56:00-03:00"
+  },
+  {
+   "t": "Duas irmãs morrem em incêndio em casa no Recife; vítimas tinham 11 meses e 2 anos",
+   "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/13/duas-irmas-morrem-em-incendio-em-casa-no-recife.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T12:56:00-03:00"
+  },
+  {
    "t": "De primeira viagem a terceira tentativa: jovens contam expectativas para a 2ª fase da Unesp",
    "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/13/de-primeira-viagem-a-terceira-tentativa-jovens-contam-expectativas-para-a-2a-fase-da-unesp.ghtml",
    "f": "g1",
@@ -931,30 +955,6 @@
    "u": "https://g1.globo.com/loterias/loteria-federal/noticia/2026/12/13/loteria-federal-hoje-resultado-do-concurso-6125-e-numeros-sorteados.ghtml",
    "f": "g1",
    "dt": "2026-12-13T11:55:00-03:00"
-  },
-  {
-   "t": "Resultados das Loterias Caixa",
-   "u": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T11:54:00-03:00"
-  },
-  {
-   "t": "Foragido do Maranhão usava identidade falsa do irmão e é preso em operação contra facção em RR",
-   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/13/foragido-do-maranhao-usava-identidade-falsa-do-irmao-e-e-preso-em-operacao-contra-faccao-em-rr.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T11:52:00-03:00"
-  },
-  {
-   "t": "Cearense está entre os 15 desaparecidos após naufrágio de barco pesqueiro no RS",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/13/cearense-esta-entre-os-15-desaparecidos-apos-naufragio-de-barco-pesqueiro-no-rs.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T11:52:00-03:00"
-  },
-  {
-   "t": "Ivete chama fã no palco e vozeirão impressiona em feat com música gospel em Campinas",
-   "u": "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/13/ivete-chama-fa-no-palco-e-vozeirao-impressiona-em-feat-com-musica-gospel-em-campinas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T11:51:00-03:00"
   }
  ]
 }
