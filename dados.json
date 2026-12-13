@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T10:49:00-03:00",
+ "atualizado": "2026-12-13T10:59:00-03:00",
  "noticias": [
   {
    "c": "Região",
@@ -777,6 +777,30 @@
  ],
  "nacional": [
   {
+   "t": "Bruno Reis sofre lesão em jogo de confraternização da Prefeitura de Salvador",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/13/bruno-reis-sofre-lesao-em-jogo-de-confraternizacao-da-prefeitura-de-salvador.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T10:51:00-03:00"
+  },
+  {
+   "t": "Vc viu? José Sarney internado, taxa de turismo nos Lençóis Maranhenses e liberação da estátua da Havan em São Luís",
+   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/13/vc-viu-jose-sarney-internado-taxa-de-turismo-nos-lencois-maranhenses-e-liberacao-da-estatua-da-havan-em-sao-luis.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T10:50:00-03:00"
+  },
+  {
+   "t": "Homem é preso suspeito de matar ex-companheira e irmão dela a golpes de facão em Boa Vista",
+   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/13/homem-e-preso-suspeito-de-matar-ex-companheira-e-irmao-dela-a-golpes-de-facao-em-boa-vista.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T10:49:00-03:00"
+  },
+  {
+   "t": "O que fazer em Cuiabá? Veja opções de lazer gratuitas para as férias escolares",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/13/o-que-fazer-em-cuiaba-veja-opcoes-de-lazer-gratuitas-para-as-ferias-escolares.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T10:48:00-03:00"
+  },
+  {
    "t": "Resultados das Loterias Caixa",
    "u": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
    "f": "g1",
@@ -931,30 +955,6 @@
    "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/13/policiais-militares-trocam-tiros-apos-discussao-durante-partida-de-futebol-na-grande-natal.ghtml",
    "f": "g1",
    "dt": "2026-12-13T09:39:00-03:00"
-  },
-  {
-   "t": "Chuvas interditam seis trechos de rodovias em MS; veja os pontos bloqueados e as rotas alternativas",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/13/chuvas-interditam-seis-trechos-de-rodovias-em-ms-veja-os-pontos-bloqueados-e-as-rotas-alternativas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T09:38:00-03:00"
-  },
-  {
-   "t": "Falta de água pode afetar 28 bairros de Teresina a partir das 20h deste domingo (13)",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/13/falta-agua-bairros-teresina.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T09:37:00-03:00"
-  },
-  {
-   "t": "Lee Majors, indicado ao Globo de Ouro por 'O Homem de Seis Milhões de Dólares', morre aos 87 anos",
-   "u": "https://g1.globo.com/pop-arte/noticia/2026/12/13/lee-majors-morre-aos-87-anos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T09:35:00-03:00"
-  },
-  {
-   "t": "Motociclista morre e motorista de Porsche foge após acidente em Uberlândia",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/13/motociclista-morre-e-motorista-de-porsche-foge-apos-acidente-em-uberlandia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T09:35:00-03:00"
   }
  ]
 }
