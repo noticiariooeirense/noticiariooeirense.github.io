@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T08:17:00-03:00",
+ "atualizado": "2026-12-13T08:27:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,18 @@
  ],
  "nacional": [
   {
+   "t": "Artesãs da Paraíba produzem faixa presidencial em renda renascença para presentear Lula",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/13/artesas-da-paraiba-produzem-faixa-presidencial-em-renda-renascenca-para-presentear-lula.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T08:16:00-03:00"
+  },
+  {
+   "t": "Justiça condena UFMA e Ebserh a reforçar equipes e fazer adequações em hospital universitário no MA",
+   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/13/justica-condena-ufma-e-ebserh-a-reforcar-equipes-e-fazer-adequacoes-em-hospital-universitario-no-ma.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T08:15:00-03:00"
+  },
+  {
    "t": "Sobe para 13 o número de mortos em explosões na Sérvia; governo investiga causas",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/13/explosao-fabrica-servia.ghtml",
    "f": "g1",
@@ -943,18 +955,6 @@
    "u": "https://g1.globo.com/ac/acre/noticia/2026/12/13/fa-acreano-conhece-henrique-and-juliano-apos-gravar-e-postar-97-videos-com-musicas-da-dupla-video.ghtml",
    "f": "g1",
    "dt": "2026-12-13T07:00:00-03:00"
-  },
-  {
-   "t": "Mãe de jovem que teve reação alérgica grave após cheirar pimenta se emociona após nova internação: ‘Ela é forte’",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/13/mae-de-jovem-que-teve-reacao-alergica-grave-apos-cheirar-pimenta-se-emociona-apos-nova-internacao-ela-e-forte.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T06:42:00-03:00"
-  },
-  {
-   "t": "Mega-Sena pode pagar R$ 12 milhões neste domingo; g1 transmite ao vivo",
-   "u": "https://g1.globo.com/loterias/noticia/2026/12/13/mega-sena-pode-pagar-r-12-milhoes-neste-domingo-g1-transmite-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T06:36:00-03:00"
   }
  ]
 }
