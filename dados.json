@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T00:50:00-03:00",
+ "atualizado": "2026-12-13T01:00:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "Trump diz que não planeja ação militar contra Cuba 'por enquanto' e vê situação da ilha como 'muito grave'",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/13/trump-diz-que-nao-planeja-acao-militar-contra-cuba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T00:53:00-03:00"
+  },
+  {
    "t": "VÍDEOS: Inter TV Rural deste domingo, 13 de dezembro de 2026",
    "u": "https://g1.globo.com/mg/grande-minas/playlist/videos-inter-tv-rural-deste-domingo-13-de-dezembro-de-2026.ghtml",
    "f": "g1",
@@ -949,12 +955,6 @@
    "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/tragedia-em-fabrica-de-explosivos-na-servia-mata-11-pessoas-e-fere-mais-de-17-mil.ghtml",
    "f": "g1",
    "dt": "2026-12-12T21:12:00-03:00"
-  },
-  {
-   "t": "Morre um dos tripulantes resgatados de naufrágio no Rio Grande do Sul; Marinha busca por 15 desaparecidos",
-   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/morre-um-dos-tripulantes-resgatados-de-naufragio-no-rio-grande-do-sul.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T21:01:00-03:00"
   }
  ]
 }
