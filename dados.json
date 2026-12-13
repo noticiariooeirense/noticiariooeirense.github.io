@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T22:18:00-03:00",
+ "atualizado": "2026-12-12T22:28:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,6 +777,18 @@
  ],
  "nacional": [
   {
+   "t": "Ajuste fiscal: OAB questiona no STF novas regras para precatórios e ações previdenciárias",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/12/ajuste-fiscal-oab-questiona-no-stf-novas-regras-para-precatorios-e-acoes-previdenciarias.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T22:19:00-03:00"
+  },
+  {
+   "t": "Holambra é premiada pela ONU como uma das melhores vilas turísticas do mundo",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/holambra-e-premiada-pela-onu-como-uma-das-melhores-vilas-turisticas-do-mundo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T22:13:00-03:00"
+  },
+  {
    "t": "Separatista catalão Puigdemont retorna à Espanha após decisão sobre anistia",
    "u": "https://www.cnnbrasil.com.br/internacional/separatista-catalao-puigdemont-retorna-a-espanha-apos-decisao-sobre-anistia/",
    "f": "CNN Brasil",
@@ -861,6 +873,12 @@
    "dt": "2026-12-12T20:55:00-03:00"
   },
   {
+   "t": "RS: Sobreviventes de naufrágio improvisaram jangada com botijões de gás",
+   "u": "https://www.cnnbrasil.com.br/nacional/sul/rs/rs-sobreviventes-de-naufragio-improvisaram-jangada-com-botijoes-de-gas/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T20:54:00-03:00"
+  },
+  {
    "t": "Explosão na Sérvia: Autoridades alertam contra uso da água de torneiras",
    "u": "https://www.cnnbrasil.com.br/internacional/explosao-na-servia-autoridades-alertam-contra-uso-da-agua-de-torneiras/",
    "f": "CNN Brasil",
@@ -937,24 +955,6 @@
    "u": "https://g1.globo.com/pa/para/ao-vivo/assista-aos-telejornais-da-tv-liberal.ghtml",
    "f": "g1",
    "dt": "2026-12-12T19:51:00-03:00"
-  },
-  {
-   "t": "PM resgata bicho-preguiça em avenida da Zona Norte de SP",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/12/pm-resgata-bicho-preguica-em-avenida-da-zona-norte-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T19:50:00-03:00"
-  },
-  {
-   "t": "Assista ao Boa Noite Espírito Santo",
-   "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-boa-noite-espirito-santo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T19:46:00-03:00"
-  },
-  {
-   "t": "Siga o EPTV 2 Ribeirão e Franca",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T19:46:00-03:00"
   }
  ]
 }
