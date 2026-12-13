@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T17:06:00-03:00",
+ "atualizado": "2026-12-13T17:36:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,60 @@
  ],
  "nacional": [
   {
+   "t": "Drone é interceptado ao lançar pacote em presídio de Cajazeiras, no Sertão da Paraíba",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/13/drone-e-interceptado-ao-lancar-pacote-em-presidio-de-cajazeiras-no-sertao-da-paraiba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T17:29:00-03:00"
+  },
+  {
+   "t": "Dr. Daniel anuncia Leila Freire como nova secretária de Educação do Pará",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/13/dr-daniel-anuncia-leila-freire-como-nova-secretaria-de-educacao-do-para.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T17:28:00-03:00"
+  },
+  {
+   "t": "Programa oferece inseminação artificial gratuita para melhorar genética do rebanho em MG",
+   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/13/programa-oferece-inseminacao-artificial-gratuita-para-melhorar-genetica-do-rebanho-em-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T17:25:00-03:00"
+  },
+  {
+   "t": "Comércio da Avenida Saudade fica sem horário especial de Natal pelo segundo ano seguido em Ribeirão Preto",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/13/comercio-da-avenida-saudade-fica-sem-horario-especial-de-natal-pelo-segundo-ano-seguido-em-ribeirao-preto.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T17:21:00-03:00"
+  },
+  {
+   "t": "Piso cede e pista de acesso à garagem de shopping é interditada em Salvador",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/13/cedimento-piso-shopping-de-salvador.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T17:21:00-03:00"
+  },
+  {
+   "t": "Unesp 2027: candidatos divergem sobre dificuldade da 2ª fase do vestibular; veja relatos",
+   "u": "https://g1.globo.com/sp/sao-carlos-regiao/educacao/noticia/2026/12/13/unesp-2027-candidatos-divergem-sobre-dificuldade-da-2a-fase-do-vestibular-veja-relatos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T17:19:00-03:00"
+  },
+  {
+   "t": "Trump terá primeiro encontro com novo premiê de Israel na Flórida; Irã e Gaza estarão na pauta",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/13/trump-israel-eisenkot.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T17:09:00-03:00"
+  },
+  {
+   "t": "Mulher morre e três pessoas ficam feridas em batida entre carro e carreta em MT",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/13/mulher-morre-e-tres-pessoas-ficam-feridas-em-batida-entre-carro-e-carreta-em-mt.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T17:08:00-03:00"
+  },
+  {
+   "t": "Compras de Natal de última hora exigem atenção contra golpes online",
+   "u": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T17:02:00-03:00"
+  },
+  {
    "t": "Ambulância atropela cavalo, deixa três feridos e interdita rodovia no interior de SP",
    "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/13/ambulancia-atropela-cavalo-deixa-feridos-e-interdita-rodovia-no-interior-de-sp.ghtml",
    "f": "g1",
@@ -793,6 +847,12 @@
    "u": "https://g1.globo.com/sp/santos-regiao/mais-saude/noticia/2026/12/13/baixada-santista-registra-17-casos-de-mpox-em-2026-veja-os-sintomas-e-como-evitar.ghtml",
    "f": "g1",
    "dt": "2026-12-13T17:00:00-03:00"
+  },
+  {
+   "t": "Vice dos EUA declara que “era do globalismo acabou” antes da Cúpula do G20",
+   "u": "https://www.cnnbrasil.com.br/internacional/vice-dos-eua-declara-que-era-do-globalismo-acabou-antes-da-cupula-do-g20/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T16:59:00-03:00"
   },
   {
    "t": "Cachorrinha atropelada é socorrida por agentes do Segurança Presente em Rio das Ostras",
@@ -825,6 +885,12 @@
    "dt": "2026-12-13T16:53:00-03:00"
   },
   {
+   "t": "Brasil terá CEP Digital para identificar endereços com mais precisão",
+   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasil-tera-cep-digital-para-identificar-enderecos-com-mais-precisao",
+   "f": "Agência Brasil",
+   "dt": "2026-12-13T16:51:00-03:00"
+  },
+  {
    "t": "Yorkshire passa por atendimento após inalar fumaça em incêndio no Paraná; IMAGENS",
    "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/13/cachorro-atendimento-bombeiros-apos-inalar-fumaca-incendio-parana-imagens.ghtml",
    "f": "g1",
@@ -835,6 +901,12 @@
    "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/13/papai-noel-botuvera-achado-morto.ghtml",
    "f": "g1",
    "dt": "2026-12-13T16:50:00-03:00"
+  },
+  {
+   "t": "Naufrágio no RS: buscas por 15 pescadores continuam neste domingo",
+   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/naufragio-no-rs-buscas-por-15-pescadores-continuam-neste-domingo",
+   "f": "Agência Brasil",
+   "dt": "2026-12-13T16:37:00-03:00"
   },
   {
    "t": "Chefe da Anthropic critica executivos que ignoram perigos da IA",
@@ -883,78 +955,6 @@
    "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/13/video-duas-jiboias-sao-capturadas-por-brigadistas-em-casas-do-interior-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-13T16:17:00-03:00"
-  },
-  {
-   "t": "A pedido da filha, idoso produz carrinhos de madeira para presentear crianças carentes no Natal: 'Muito bonito'",
-   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/13/a-pedido-da-filha-idoso-produz-carrinhos-de-madeira-para-presentear-criancas-carentes-no-natal-muito-bonito.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T16:13:00-03:00"
-  },
-  {
-   "t": "VÍDEO: Entregadores arrombam portão e ameaçam cliente após reclamação sobre compra em MG",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/13/video-casal-de-entregadores-arromba-portao-e-ameaca-cliente-apos-reclamacao-sobre-compra-em-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T16:12:00-03:00"
-  },
-  {
-   "t": "VÍDEO: Mulher leva soco no rosto após confusão entre cães em condomínio de luxo em Campinas",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/13/video-mulher-leva-soco-no-rosto-apos-confusao-entre-caes-em-condominio-de-luxo-em-campinas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T16:12:00-03:00"
-  },
-  {
-   "t": "Presidente do IBGE defende criação de 'big tech' pública nacional englobando Correios, Telebras, Serpro e Dataprev",
-   "u": "https://g1.globo.com/economia/noticia/2026/12/13/presidente-do-ibge-defende-criacao-de-big-tech-publica-nacional-englobando-correios-telebras-serpro-e-dataprev.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T16:11:00-03:00"
-  },
-  {
-   "t": "Aposta de Guarujá é premiada na Mega-Sena; confira os números sorteados",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/13/aposta-de-guaruja-e-premiada-na-mega-sena-confira-os-numeros-sorteados.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T16:10:00-03:00"
-  },
-  {
-   "t": "Nova ferramenta permite monitorar reservatórios de hidrelétricas e vazão dos rios no interior de SP; confira",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/13/nova-ferramenta-permite-monitorar-reservatorios-de-hidreletricas-e-vazao-dos-rios-no-interior-de-sp-confira.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T16:09:00-03:00"
-  },
-  {
-   "t": "Samu atende mais de 50 mil ocorrências em MT neste ano; 20,5 mil foram casos de trauma",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/13/samu-atende-mais-de-50-mil-ocorrencias-em-mt-neste-ano-205-mil-foram-casos-de-trauma.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T16:06:00-03:00"
-  },
-  {
-   "t": "Motociclista é morto a tiros em Nossa Senhora do Socorro",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/13/motociclista-e-morto-a-tiros-em-nossa-senhora-do-socorro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T16:06:00-03:00"
-  },
-  {
-   "t": "Jovem morre após carro dirigido por motorista alcoolizado capotar em Pedregulho, SP",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/13/jovem-morre-apos-carro-dirigido-por-motorista-alcoolizado-capotar-em-pedregulho-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T16:02:00-03:00"
-  },
-  {
-   "t": "Mãe de menino que morreu antes de se formar se comove com homenagem em formatura: 'Queria tanto ter você aqui'",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/13/mae-de-menino-que-morreu-antes-de-se-formar-se-comove-com-homenagem-em-formatura-queria-tanto-ter-voce-aqui.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T16:01:00-03:00"
-  },
-  {
-   "t": "'Conduta deliberada, violenta e criminosa', diz PRF sobre motociclista bêbado que atropelou policial durante operação de combate à embriaguez ao volante no Paraná",
-   "u": "https://g1.globo.com/pr/parana/noticia/2026/12/13/prf-motociclista-bebado-que-atropelou-policial-operacao-parana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T15:59:00-03:00"
-  },
-  {
-   "t": "Bitcoin cai abaixo da média de 200 semanas, pressionado por juros dos EUA",
-   "u": "https://www.cnnbrasil.com.br/economia/money/mercado/bitcoin-cai-abaixo-da-media-de-200-semanas-pressionado-por-juros-dos-eua/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T15:55:00-03:00"
   }
  ]
 }
