@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T09:48:00-03:00",
+ "atualizado": "2026-12-13T09:58:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -593,7 +593,7 @@
    [
     "2026-12-13",
     26,
-    37,
+    38,
     "Garoa",
     55
    ],
@@ -601,14 +601,14 @@
     "2026-12-14",
     26,
     39,
-    "Garoa",
+    "Sol com muitas nuvens",
     27
    ],
    [
     "2026-12-15",
     27,
-    38,
-    "Garoa",
+    39,
+    "Sol com muitas nuvens",
     14
    ],
    [
@@ -622,7 +622,7 @@
     "2026-12-17",
     28,
     39,
-    "Sol com algumas nuvens",
+    "Garoa",
     24
    ]
   ]
@@ -776,6 +776,12 @@
   }
  ],
  "nacional": [
+  {
+   "t": "Ponte sobre o Rio Iguatemi é interditada após cabeceira começar a ceder na MS-180",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/13/ponte-sobre-o-rio-iguatemi-e-interditada-apos-cabeceira-comecar-a-ceder-na-ms-180.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T09:55:00-03:00"
+  },
   {
    "t": "Aprenda a fazer o 'Peixe Abençoado': filé de beijupirá com molho de capim-santo e arroz de sururu",
    "u": "https://g1.globo.com/ce/ceara/receitas/noticia/2026/12/13/aprenda-a-fazer-o-peixe-abencoado-file-de-beijupira-com-molho-de-capim-santo-e-arroz-de-sururu.ghtml",
@@ -949,12 +955,6 @@
    "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/13/homem-nu-invade-quarto-de-menina-de-6-anos-durante-a-madrugada-no-interior-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-13T08:32:00-03:00"
-  },
-  {
-   "t": "Poatan nocauteia russo e conquista primeira vitória no peso-pesado do UFC",
-   "u": "https://www.cnnbrasil.com.br/esportes/lutas/poatan-nocauteia-russo-e-conquista-primeira-vitoria-no-peso-pesado-do-ufc/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T08:29:00-03:00"
   }
  ]
 }
