@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T15:04:00-03:00",
+ "atualizado": "2026-12-13T15:14:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,24 @@
  ],
  "nacional": [
   {
+   "t": "Presidente da Comissão Europeia, Ursula von der Leyen parabeniza novo premiê de Israel e sinaliza retomada das relações",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/13/von-der-leyen-europa-israel.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T15:10:00-03:00"
+  },
+  {
+   "t": "Cearense desaparecido após naufrágio de barco no RS já sobreviveu a outros acidentes no mar",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/13/cearense-desaparecido-apos-naufragio-de-barco-no-rs-ja-sobreviveu-a-outros-acidentes-no-mar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T15:10:00-03:00"
+  },
+  {
+   "t": "MSC Seaview muda roteiro de Réveillon por problema técnico; veja novo itinerário",
+   "u": "https://g1.globo.com/sp/santos-regiao/porto-mar/noticia/2026/12/13/msc-seaview-muda-roteiro-de-reveillon-por-problema-tecnico-veja-novo-itinerario.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T15:05:00-03:00"
+  },
+  {
    "t": "Advogada morre e marido fica gravemente ferido em colisão entre carro e moto na BR-230, no Ceará",
    "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/13/advogada-morre-e-marido-fica-gravemente-ferido-em-colisao-entre-carro-e-moto-na-br-230-no-ceara.ghtml",
    "f": "g1",
@@ -937,24 +955,6 @@
    "u": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-celebra-os-91-anos-da-cantora-alaide-costa-neste-domingo",
    "f": "Agência Brasil",
    "dt": "2026-12-13T14:05:00-03:00"
-  },
-  {
-   "t": "Feridos em tombamento de ônibus na Serra das Araras seguem internados; crianças receberam alta",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/13/feridos-em-tombamento-de-onibus-na-serra-das-araras-seguem-internados-criancas-receberam-alta.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T14:05:00-03:00"
-  },
-  {
-   "t": "Sarney apresenta boa evolução e segue sem previsão de alta, diz boletim",
-   "u": "https://www.cnnbrasil.com.br/politica/sarney-apresenta-boa-evolucao-e-segue-sem-previsao-de-alta-diz-boletim/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T14:04:00-03:00"
-  },
-  {
-   "t": "Como o TikTok Shop transformou uma rede social na loja favorita da Gen-Z",
-   "u": "https://www.cnnbrasil.com.br/economia/money/tecnologia/como-o-tiktok-shop-transformou-uma-rede-social-na-loja-favorita-da-gen-z/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T14:04:00-03:00"
   }
  ]
 }
