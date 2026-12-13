@@ -1,6 +1,21 @@
 {
- "atualizado": "2026-12-13T10:59:00-03:00",
+ "atualizado": "2026-12-13T11:09:00-03:00",
  "noticias": [
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-13",
+   "h": "10h51",
+   "t": "Pernambucano é vice-campeão brasileiro de xadrez e garante vaga olímpica",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "Folha PE",
+   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdmZDMGJhdi0zV09Xd1ZqN1ZZZUcwcjBrMEdmamVmVktLRThyNG9pcWcyZkVvMGdOUGxod0JJYWhfbkxQRFd5RVh0WTZlY3dCa05IS2hYTW9yWGN2V29NNnZCeEctakVWeHdXWDh4eFk0S2ZIZkpMMDgtbmlleUpWNXN3dTJ0TG91QTJoeW5jb2x6aHI3M2w3Wm9DR0liSHhvRmlxbEtWR25LRlHSAa8BQVVfeXFMTWQwTFV3d0pmQU41dUFuTEstM1hxN1VVSFkwYTRpUVVwRkxPc3lFck9MMkpnTTh3el8zeEtuYXhSNzFtUXdxQ1A5UGlsNXEzaFFSY1RhZ3Z5bG1GTE5GQkxyNkh0M1JMVS1kX1k0TTZJQ0pNeEVWNTdEVmZVdGFvTGJvT1c3dnhhekd4YUJwRVdjdHVmcTEtSkRXTnE0eENsTUlFbHJoUlF4My1MZVRFVQ?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 120,
+   "p": "n/120-pernambucano-e-vice-campeao-brasileiro-de-xadrez-e-garante-vaga-olimpi.html",
+   "pi": "n/120.jpg"
+  },
   {
    "c": "Região",
    "lo": 0,
@@ -87,21 +102,6 @@
    "id": 111,
    "p": "n/111-tjal-promove-3-edicao-do-torneio-de-xadrez-da-justica-alagoana.html",
    "pi": "n/111.jpg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-12",
-   "h": "13h59",
-   "t": "Torneio das Lendas do xadrez é atração neste sábado em Aracaju",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "Futebol Sergipano",
-   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaDBvWUdiVHRWSmRYa19IOGRUSm04T2tDMk9hZS0wYzlMZURUOFdfUWt2NG9PTmZnZ2k5T3o0MlUwUlNvY0sxQzdaOGNGdUdCLUFsZGI2YzJkcjFvcEtFWjZWNF91RWpGYmRVczlvUy1yaDBZZ3U5OWJreTF2S0hyU1Vvc1oxbnM1bVlXWEVOOFpEVlRNOHF3VGhYUQ?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 113,
-   "p": "n/113-torneio-das-lendas-do-xadrez-e-atracao-neste-sabado-em-aracaju.html",
-   "pi": "n/113.jpg"
   },
   {
    "c": "Polícia",
@@ -715,8 +715,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612131028",
- "voz_t": "b714cb7f13",
+ "voz": "202612131109",
+ "voz_t": "03f6cb52ae",
  "urgente": [
   {
    "t": "Colisão frontal entre dois carros deixa quatro feridos na Rio-Santos, em Caraguatatuba",
@@ -776,6 +776,36 @@
   }
  ],
  "nacional": [
+  {
+   "t": "Pedestre morre após ser atropelado por carro de luxo em rodovia de Rio Preto",
+   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/13/pedestre-morre-apos-ser-atropelado-por-carro-de-luxo-em-rodovia-de-rio-preto.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T11:05:00-03:00"
+  },
+  {
+   "t": "Mega-Sena, concurso 3.098: confira os números sorteados",
+   "u": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/13/mega-sena-concurso-3098-confira-os-numeros-sorteados.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T11:05:00-03:00"
+  },
+  {
+   "t": "Homem é encontrado morto com indícios de violência em Teresina",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/13/homem-encontrado-morto-teresina.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T10:58:00-03:00"
+  },
+  {
+   "t": "Vai viajar com crianças? Veja como emitir autorização pela internet e quando ela é obrigatória em RO",
+   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/13/vai-viajar-com-criancas-veja-como-emitir-autorizacao-pela-internet-e-quando-ela-e-obrigatoria-em-ro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T10:57:00-03:00"
+  },
+  {
+   "t": "Evelyn Bastos, Anitta, Viviane Araújo e Bianca Monteiro: rainhas de bateria ensaiam na reta final de preparação para o carnaval",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/carnaval/2027/noticia/2026/12/13/rainhas-de-bateria-ensaiam-nas-escolas-de-samba-na-reta-final-de-preparacao-para-o-carnaval.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T10:54:00-03:00"
+  },
   {
    "t": "Bruno Reis sofre lesão em jogo de confraternização da Prefeitura de Salvador",
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/13/bruno-reis-sofre-lesao-em-jogo-de-confraternizacao-da-prefeitura-de-salvador.ghtml",
@@ -925,36 +955,6 @@
    "u": "https://www.cnnbrasil.com.br/internacional/zelensky-critica-parceiros-que-recebem-a-russia-de-bracos-abertos/",
    "f": "CNN Brasil",
    "dt": "2026-12-13T09:55:00-03:00"
-  },
-  {
-   "t": "Ponte sobre o Rio Iguatemi é interditada após cabeceira começar a ceder na MS-180",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/13/ponte-sobre-o-rio-iguatemi-e-interditada-apos-cabeceira-comecar-a-ceder-na-ms-180.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T09:55:00-03:00"
-  },
-  {
-   "t": "Alcaraz vence Guto Miguel em exibição no São Paulo Super Match",
-   "u": "https://www.cnnbrasil.com.br/esportes/tenis/alcaraz-vence-guto-miguel-em-exibicao-no-sao-paulo-super-match/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T09:51:00-03:00"
-  },
-  {
-   "t": "Aprenda a fazer o 'Peixe Abençoado': filé de beijupirá com molho de capim-santo e arroz de sururu",
-   "u": "https://g1.globo.com/ce/ceara/receitas/noticia/2026/12/13/aprenda-a-fazer-o-peixe-abencoado-file-de-beijupira-com-molho-de-capim-santo-e-arroz-de-sururu.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T09:41:00-03:00"
-  },
-  {
-   "t": "Saiba como escolher brinquedos seguros para as crianças neste Natal",
-   "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/saiba-como-escolher-brinquedos-seguros-para-as-criancas-neste-natal",
-   "f": "Agência Brasil",
-   "dt": "2026-12-13T09:40:00-03:00"
-  },
-  {
-   "t": "Policiais militares trocam tiros após discussão durante partida de futebol na Grande Natal",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/13/policiais-militares-trocam-tiros-apos-discussao-durante-partida-de-futebol-na-grande-natal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T09:39:00-03:00"
   }
  ]
 }
