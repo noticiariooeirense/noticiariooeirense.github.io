@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T21:27:00-03:00",
+ "atualizado": "2026-12-12T21:37:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -593,27 +593,27 @@
    [
     "2026-12-12",
     26,
-    36,
-    "Garoa",
+    37,
+    "Sol e pancadas de chuva",
     49
    ],
    [
     "2026-12-13",
-    23,
+    24,
     37,
-    "Sol, pancadas de chuva",
+    "Sol e pancadas de chuva",
     46
    ],
    [
     "2026-12-14",
     25,
     37,
-    "Garoa",
+    "Sol, pancadas de chuva",
     45
    ],
    [
     "2026-12-15",
-    25,
+    26,
     37,
     "Garoa",
     30
@@ -621,7 +621,7 @@
    [
     "2026-12-16",
     26,
-    38,
+    39,
     "Sol com muitas nuvens",
     35
    ]
@@ -777,10 +777,34 @@
  ],
  "nacional": [
   {
+   "t": "Acidente entre caminhão e quatro carros mata motorista em rodovia de Caldas Novas",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/12/acidente-entre-caminhao-e-quatro-carros-mata-motorista-em-rodovia-de-caldas-novas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T21:26:00-03:00"
+  },
+  {
+   "t": "Mudanças climáticas e guerra na Ucrânia levam governos de países europeus a preparar população para situações de emergência",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/mudancas-climaticas-e-guerra-na-ucrania-levam-governos-de-paises-europeus-a-preparar-populacao-para-situacoes-de-emergencia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T21:25:00-03:00"
+  },
+  {
+   "t": "Profissional desaparece no mar durante evento esportivo em Copacabana (RJ)",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/profissional-desaparece-no-mar-durante-evento-esportivo-em-copacabana-rj/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T21:21:00-03:00"
+  },
+  {
    "t": "Cavalgadas do Bem mobilizam 150 grupos em 94 cidades gaúchas",
    "u": "https://g1.globo.com/rs/rio-grande-do-sul/blog/reporter-farroupilha/post/2026/12/12/cavalgadas-do-bem-mobilizam-150-grupos-em-94-cidades-gauchas.ghtml",
    "f": "g1",
    "dt": "2026-12-12T21:21:00-03:00"
+  },
+  {
+   "t": "Hackers usaram IA para atacar 80 sites do governo dos EUA, diz apuração",
+   "u": "https://www.cnnbrasil.com.br/internacional/hackers-usaram-ia-para-atacar-80-sites-do-governo-dos-eua-diz-apuracao/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T21:16:00-03:00"
   },
   {
    "t": "Tragédia em fábrica de explosivos na Sérvia mata 11 pessoas e fere mais de 1,7 mil",
@@ -879,6 +903,12 @@
    "dt": "2026-12-12T19:51:00-03:00"
   },
   {
+   "t": "Assista ao Boa Noite Espírito Santo",
+   "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-boa-noite-espirito-santo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T19:46:00-03:00"
+  },
+  {
    "t": "Siga o EPTV 2 Ribeirão e Franca",
    "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
    "f": "g1",
@@ -925,36 +955,6 @@
    "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/12/cooperados-da-casmil-votam-dissolucao-da-cooperativa-para-tentar-quitar-divida-milionaria.ghtml",
    "f": "g1",
    "dt": "2026-12-12T19:33:00-03:00"
-  },
-  {
-   "t": "Dr. Kalil: Especialista explica o que é escoliose e quando fazer cirurgia",
-   "u": "https://www.cnnbrasil.com.br/saude/dr-kalil-especialista-explica-o-que-e-escoliose-e-quando-fazer-cirurgia/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T19:30:00-03:00"
-  },
-  {
-   "t": "Polícia Civil faz operação contra linhas de pipa com cerol em Piracicaba após morte de sobrinha do prefeito",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/12/policia-civil-faz-operacao-contra-linhas-de-pipa-com-cerol-em-piracicaba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T19:30:00-03:00"
-  },
-  {
-   "t": "Ciclista de 65 anos morre em batida com moto na Estrada 8 em Belterra",
-   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/12/ciclista-de-65-anos-morre-em-batida-com-moto-na-estrada-8-em-belterra.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T19:27:00-03:00"
-  },
-  {
-   "t": "Dois homens são detidos suspeitos de assaltar comércio em São José dos Campos",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/12/dois-homens-sao-detidos-suspeitos-de-assaltar-comercio-em-sao-jose-dos-campos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T19:26:00-03:00"
-  },
-  {
-   "t": "Troféu Brasil de Triathlon interdita vias de Santos neste domingo; confira rotas alternativas",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/12/trofeu-brasil-de-triathlon-interdita-vias-de-santos-neste-domingo-confira-rotas-alternativas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T19:24:00-03:00"
   }
  ]
 }
