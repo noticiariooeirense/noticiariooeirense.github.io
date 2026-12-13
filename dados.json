@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T11:40:00-03:00",
+ "atualizado": "2026-12-13T11:50:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,24 @@
  ],
  "nacional": [
   {
+   "t": "Papa Leão XIV reza por vítimas de explosões em fábrica na Sérvia",
+   "u": "https://www.cnnbrasil.com.br/internacional/papa-leao-xiv-reza-por-vitimas-de-explosoes-em-fabrica-na-servia/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T11:45:00-03:00"
+  },
+  {
+   "t": "Peão espancado pelo atual da ex ao deixar filha em casa morre no Acre; família doa órgãos",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/13/peao-espancado-pelo-atual-da-ex-ao-deixar-filha-em-casa-morre-no-acre-familia-doa-orgaos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T11:42:00-03:00"
+  },
+  {
+   "t": "Buscas por 15 desaparecidos em naufrágio no RS seguem neste domingo (13)",
+   "u": "https://www.cnnbrasil.com.br/nacional/sul/rs/buscas-por-15-desaparecidos-em-naufragio-no-rs-seguem-neste-domingo-13/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T11:37:00-03:00"
+  },
+  {
    "t": "Sargento da PM é suspeito de invadir área de 99 hectares destinada à reforma agrária em RO",
    "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/13/sargento-da-pm-e-suspeito-de-invadir-area-destinada-a-reforma-agraria-em-ro.ghtml",
    "f": "g1",
@@ -811,6 +829,12 @@
    "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/13/dezembro-vermelho-paraiba-registra-mais-de-37-mil-casos-de-sifilis-em-2026.ghtml",
    "f": "g1",
    "dt": "2026-12-13T11:27:00-03:00"
+  },
+  {
+   "t": "Com preços recordes, criação de búfalos vê espaço no mercado de proteínas",
+   "u": "https://www.cnnbrasil.com.br/agro/com-precos-recordes-criacao-de-bufalos-ve-espaco-no-mercado-de-proteinas/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T11:25:00-03:00"
   },
   {
    "t": "Prefeitura de Natal abre licitação para concessão do Deck da Avenida Getúlio Vargas",
@@ -859,6 +883,12 @@
    "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/13/bebe-prisao-mae-teresina.ghtml",
    "f": "g1",
    "dt": "2026-12-13T11:12:00-03:00"
+  },
+  {
+   "t": "Lula viaja para o G20 e prevê reuniões com China, México e Canadá",
+   "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-viaja-para-o-g20-e-preve-reunioes-com-china-mexico-e-canada",
+   "f": "Agência Brasil",
+   "dt": "2026-12-13T11:07:00-03:00"
   },
   {
    "t": "Michelle rebate críticas de Flávio e diz que aliança é com Jair Bolsonaro",
@@ -925,36 +955,6 @@
    "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/13/vc-viu-jose-sarney-internado-taxa-de-turismo-nos-lencois-maranhenses-e-liberacao-da-estatua-da-havan-em-sao-luis.ghtml",
    "f": "g1",
    "dt": "2026-12-13T10:50:00-03:00"
-  },
-  {
-   "t": "Homem é preso suspeito de matar ex-companheira e irmão dela a golpes de facão em Boa Vista",
-   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/13/homem-e-preso-suspeito-de-matar-ex-companheira-e-irmao-dela-a-golpes-de-facao-em-boa-vista.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T10:49:00-03:00"
-  },
-  {
-   "t": "Mamelodi faz o “L” após vitória contra Palmeiras no Mundial; entenda",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/mamelodi-faz-o-l-apos-vitoria-contra-palmeiras-no-mundial-entenda/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T10:48:00-03:00"
-  },
-  {
-   "t": "O que fazer em Cuiabá? Veja opções de lazer gratuitas para as férias escolares",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/13/o-que-fazer-em-cuiaba-veja-opcoes-de-lazer-gratuitas-para-as-ferias-escolares.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T10:48:00-03:00"
-  },
-  {
-   "t": "Morre vilão de “Duro de Matar” e “Máquina Mortífera” aos 74 anos",
-   "u": "https://www.cnnbrasil.com.br/pop/celebridades/morre-vilao-de-duro-de-matar-e-maquina-mortifera-aos-74-anos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T10:45:00-03:00"
-  },
-  {
-   "t": "Resultados das Loterias Caixa",
-   "u": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T10:41:00-03:00"
   }
  ]
 }
