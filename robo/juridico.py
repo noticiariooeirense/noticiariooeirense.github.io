@@ -61,8 +61,8 @@ def motivos(n, sensivel=None):
 
 
 # ---------- vigia das fontes ----------
-def vigiar_fontes(d, agora, baixar_status=None, intervalo_min=60):
-    """De hora em hora, abre a matéria original de cada notícia. Se a fonte apagou (erro 404 ou 410)
+def vigiar_fontes(d, agora, baixar_status=None, intervalo_min=1):
+    """A cada rodada do robô (de 2 em 2 minutos), abre a matéria original de cada notícia. Se a fonte apagou (erro 404 ou 410)
     duas vezes seguidas, a notícia sai do ar e vai para a lista "removidas". Devolve quantas saíram."""
     ultimo = d.get("fontes_vistas_em", "")
     if ultimo and ultimo > (agora - timedelta(minutes=intervalo_min)).strftime("%Y-%m-%dT%H:%M"):
