@@ -24,7 +24,15 @@ jobs:
               r = Request(f"https://www.youtube.com/channel/{c}/live", headers={"User-Agent": aovivo.UA, "Accept-Language": "pt-BR,pt;q=0.9", "Cookie": "CONSENT=YES+1; SOCS=CAI"})
               with urlopen(r, timeout=20) as f:
                   h = f.read().decode("utf-8", "replace"); u = f.geturl()
-              marcas = {k: h.count(k) for k in ['"isLiveNow":true', '"isLiveNow":false', '"isLive":true', 'hlsManifestUrl', 'consent.youtube', '"isUpcoming":true', 'watch?v=', '"style":"LIVE"', 'LIVE_STREAM_OFFLINE', '"liveBroadcastDetails"']}
-              can = re.search(r'<link rel="canonical" href="([^"]+)"', h)
-              print(c, u[:60], len(h), can.group(1) if can else None, marcas, aovivo.esta_ao_vivo(h))
+              i = h.find("ytInitialPlayerResponse = ")
+              info = None
+              if i >= 0:
+                  import json
+                  try:
+                      pr, _ = json.JSONDecoder().raw_decode(h[i+len("ytInitialPlayerResponse = "):])
+                      vd = pr.get("videoDetails", {}); ps = pr.get("playabilityStatus", {})
+                      info = {"id": vd.get("videoId"), "isLive": vd.get("isLive"), "isLiveContent": vd.get("isLiveContent"), "isUpcoming": vd.get("isUpcoming"), "status": ps.get("status"), "lsb": "liveStreamability" in ps, "micro": pr.get("microformat", {}).get("playerMicroformatRenderer", {}).get("liveBroadcastDetails")}
+                  except Exception as e:
+                      info = "erro " + str(e)
+              print(c, len(h), "player:", info)
           PY
