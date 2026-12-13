@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T01:00:00-03:00",
+ "atualizado": "2026-12-13T01:10:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,6 +777,18 @@
  ],
  "nacional": [
   {
+   "t": "Previsão do tempo hoje para Maceió (AL): sol com algumas nuvens e chuva passageira durante o dia; à noite o tempo fica firme",
+   "u": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/13/previsao-do-tempo-hoje-para-maceio-al-sol-com-algumas-nuvens-e-chuva-passageira-durante-o-dia-a-noite-o-tempo-fica-firme.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T01:06:00-03:00"
+  },
+  {
+   "t": "Previsão do tempo hoje para Palmas (TO): sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal",
+   "u": "https://g1.globo.com/to/tocantins/previsao-do-tempo/noticia/2026/12/13/previsao-do-tempo-hoje-para-palmas-to-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-no-fim-da-manha-e-a-tarde-a-noite-temporal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T01:02:00-03:00"
+  },
+  {
    "t": "Trump diz que não planeja ação militar contra Cuba 'por enquanto' e vê situação da ilha como 'muito grave'",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/13/trump-diz-que-nao-planeja-acao-militar-contra-cuba.ghtml",
    "f": "g1",
@@ -943,18 +955,6 @@
    "u": "https://g1.globo.com/rs/rio-grande-do-sul/blog/reporter-farroupilha/post/2026/12/12/cavalgadas-do-bem-mobilizam-150-grupos-em-94-cidades-gauchas.ghtml",
    "f": "g1",
    "dt": "2026-12-12T21:21:00-03:00"
-  },
-  {
-   "t": "Hackers usaram IA para atacar 80 sites do governo dos EUA, diz apuração",
-   "u": "https://www.cnnbrasil.com.br/internacional/hackers-usaram-ia-para-atacar-80-sites-do-governo-dos-eua-diz-apuracao/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T21:16:00-03:00"
-  },
-  {
-   "t": "Tragédia em fábrica de explosivos na Sérvia mata 11 pessoas e fere mais de 1,7 mil",
-   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/tragedia-em-fabrica-de-explosivos-na-servia-mata-11-pessoas-e-fere-mais-de-17-mil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T21:12:00-03:00"
   }
  ]
 }
