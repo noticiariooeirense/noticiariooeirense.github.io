@@ -1,5 +1,5 @@
 /* Login de leitores do Noticiário Oeirense: criar conta (nome de usuário, e-mail e senha), entrar, trocar senha e excluir conta. */
-import { CONFIG, ADMIN_EMAIL } from "./conta-config.js";
+import { CONFIG, ADMIN_HASH } from "./conta-config.js";
 
 const $ = s => document.querySelector(s);
 const telas = ["#vDesligado", "#vEntrar", "#vCriar", "#vEsqueci", "#vConta"];
@@ -33,9 +33,12 @@ export function validarCadastro(nome, email, senha, senha2, aceite) {
   return "";
 }
 
-export function ehAdmin(user) {
-  return !!(user && ADMIN_EMAIL && String(user.email).toLowerCase() === ADMIN_EMAIL.trim().toLowerCase());
+export async function ehAdmin(user) {
+  if (!user || !user.email || !ADMIN_HASH || !globalThis.crypto || !crypto.subtle) return false;
+  const b = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(String(user.email).trim().toLowerCase()));
+  return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, "0")).join("") === ADMIN_HASH;
 }
+const marcarAdmin = user => { $("#admin").hidden = true; ehAdmin(user).then(a => { $("#admin").hidden = !a; }).catch(() => {}); };
 
 export async function iniciar(fb) {
   if (!CONFIG.apiKey || !CONFIG.authDomain) { mostrar("#vDesligado"); return null; }
@@ -50,7 +53,7 @@ export async function iniciar(fb) {
     try { await user.reload(); } catch (e) {}
     $("#nomeConta").textContent = user.displayName || "leitor";
     $("#emailConta").textContent = user.email;
-    $("#admin").hidden = !ehAdmin(user);
+    marcarAdmin(user);
     mostrar("#vConta");
   });
 
@@ -63,7 +66,7 @@ export async function iniciar(fb) {
     if (p) { aviso(p, "er"); return; }
     ocupado(b, async () => { const r = await fb.createUserWithEmailAndPassword(auth, email, s1);
       await fb.updateProfile(r.user, { displayName: nome });
-      $("#nomeConta").textContent = nome; $("#emailConta").textContent = email; $("#admin").hidden = !ehAdmin(r.user);
+      $("#nomeConta").textContent = nome; $("#emailConta").textContent = email; marcarAdmin(r.user);
       mostrar("#vConta"); aviso("Conta criada! Bem-vindo, " + nome + ".", "ok"); }); };
 
   $("#fEsqueci").onsubmit = ev => { ev.preventDefault(); const b = ev.submitter || $("#fEsqueci button");
