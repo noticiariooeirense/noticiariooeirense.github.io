@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T01:11:00-03:00",
+ "atualizado": "2026-12-13T01:21:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "Previsão do tempo hoje para Feira de Santana (BA): sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+   "u": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/13/previsao-do-tempo-hoje-para-feira-de-santana-ba-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T01:07:00-03:00"
+  },
+  {
    "t": "Previsão do tempo hoje para Maceió (AL): sol com algumas nuvens e chuva passageira durante o dia; à noite o tempo fica firme",
    "u": "https://g1.globo.com/al/alagoas/previsao-do-tempo/noticia/2026/12/13/previsao-do-tempo-hoje-para-maceio-al-sol-com-algumas-nuvens-e-chuva-passageira-durante-o-dia-a-noite-o-tempo-fica-firme.ghtml",
    "f": "g1",
@@ -841,6 +847,12 @@
    "u": "https://g1.globo.com/economia/noticia/2026/12/13/ajuste-fiscal-mira-concessoes-de-beneficios-sociais-por-decisao-judicial-entenda.ghtml",
    "f": "g1",
    "dt": "2026-12-13T00:00:00-03:00"
+  },
+  {
+   "t": "Israel tem protestos pró e contra novo governo, após queda de Netanyahu",
+   "u": "https://www.cnnbrasil.com.br/internacional/israel-tem-protestos-pro-e-contra-novo-governo-apos-queda-de-netanyahu/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T23:35:00-03:00"
   },
   {
    "t": "Natal no Alvorada vira palco para Lula acenar ao centrão e ampliar base",
@@ -921,6 +933,12 @@
    "dt": "2026-12-12T21:43:00-03:00"
   },
   {
+   "t": "PRF é atropelado por homem bêbado durante ação contra embriaguez ao volante",
+   "u": "https://www.cnnbrasil.com.br/nacional/sul/pr/prf-e-atropelado-por-homem-bebado-durante-acao-contra-embriaguez-ao-volante/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T21:38:00-03:00"
+  },
+  {
    "t": "Brasil tem mais de 20 milhões de superendividados",
    "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/brasil-tem-mais-de-20-milhoes-de-superendividados.ghtml",
    "f": "g1",
@@ -937,24 +955,6 @@
    "u": "https://g1.globo.com/go/goias/noticia/2026/12/12/acidente-entre-caminhao-e-quatro-carros-mata-motorista-em-rodovia-de-caldas-novas.ghtml",
    "f": "g1",
    "dt": "2026-12-12T21:26:00-03:00"
-  },
-  {
-   "t": "Mudanças climáticas e guerra na Ucrânia levam governos de países europeus a preparar população para situações de emergência",
-   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/mudancas-climaticas-e-guerra-na-ucrania-levam-governos-de-paises-europeus-a-preparar-populacao-para-situacoes-de-emergencia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T21:25:00-03:00"
-  },
-  {
-   "t": "Profissional desaparece no mar durante evento esportivo em Copacabana (RJ)",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/profissional-desaparece-no-mar-durante-evento-esportivo-em-copacabana-rj/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-12T21:21:00-03:00"
-  },
-  {
-   "t": "Cavalgadas do Bem mobilizam 150 grupos em 94 cidades gaúchas",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/blog/reporter-farroupilha/post/2026/12/12/cavalgadas-do-bem-mobilizam-150-grupos-em-94-cidades-gauchas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T21:21:00-03:00"
   }
  ]
 }
