@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T15:45:00-03:00",
+ "atualizado": "2026-12-13T15:55:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,24 @@
  ],
  "nacional": [
   {
+   "t": "VÍDEO: sucuri de 1,6 metro é resgatada após tentar entrar em mercearia no interior de SP",
+   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/13/video-sucuri-de-16-metro-e-resgatada-apos-tentar-entrar-em-mercearia-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T15:47:00-03:00"
+  },
+  {
+   "t": "Picape sai da pista, capota em ribanceira e fica de cabeça para baixo em Manaus",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/13/picape-sai-da-pista-capota-em-ribanceira-e-fica-de-cabeca-para-baixo-em-manaus.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T15:42:00-03:00"
+  },
+  {
+   "t": "Justiça decreta prisão preventiva de homem suspeito de matar ex-companheira e irmão dela a golpes de facão em Roraima",
+   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/13/justica-decreta-prisao-preventiva-de-homem-suspeito-de-matar-ex-companheira-e-irmao-dela-a-golpes-de-facao-em-roraima.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T15:40:00-03:00"
+  },
+  {
    "t": "Karts furtados na Orla da Atalaia são recuperados em Aracaju",
    "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/13/karts-orla-da-atalaia-aracaju.ghtml",
    "f": "g1",
@@ -937,24 +955,6 @@
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/13/praia-turistica-de-salvador-tera-palco-flutuante-com-shows-durante-o-verao.ghtml",
    "f": "g1",
    "dt": "2026-12-13T14:36:00-03:00"
-  },
-  {
-   "t": "Pesquisa desenvolve método para identificar resíduos de produtos de higiene e quimioterápicos nas águas da Paraíba",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/13/pesquisa-desenvolve-metodo-para-identificar-residuos-de-produtos-de-higiene-e-quimioterapicos-nas-aguas-da-paraiba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T14:32:00-03:00"
-  },
-  {
-   "t": "Caçamba de caminhão de lixo pega fogo na Marginal Tietê",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/13/cacamba-de-caminhao-de-lixo-pega-fogo-na-marginal-tiete.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T14:31:00-03:00"
-  },
-  {
-   "t": "Após IPO, Anthropic tem data marcada para virar uma gigante de tecnologia",
-   "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/apos-ipo-anthropic-tem-data-marcada-para-virar-uma-gigante-de-tecnologia/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T14:30:00-03:00"
   }
  ]
 }
