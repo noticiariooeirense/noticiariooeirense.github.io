@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T22:48:00-03:00",
+ "atualizado": "2026-12-12T22:59:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "Em Curitiba, pequenos artistas dão vida a um dos espetáculos de Natal mais tradicionais do país",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/em-curitiba-pequenos-artistas-dao-vida-a-um-dos-espetaculos-de-natal-mais-tradicionais-do-pais.ghtml",
+   "f": "g1",
+   "dt": "2026-12-12T22:50:00-03:00"
+  },
+  {
    "t": "Tradicional objeto da cultura nordestina movimenta economia do Ceará e faz parte da decoração de Natal de Fortaleza",
    "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/tradicional-objeto-da-cultura-nordestina-movimenta-economia-do-ceara-e-faz-parte-da-decoracao-de-natal-de-fortaleza.ghtml",
    "f": "g1",
@@ -949,12 +955,6 @@
    "u": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/12/temporal-provoca-alagamentos-e-deslizamentos-em-barra-alegre-distrito-de-bom-jardim.ghtml",
    "f": "g1",
    "dt": "2026-12-12T20:17:00-03:00"
-  },
-  {
-   "t": "Assista aos telejornais da TV Bahia",
-   "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T20:12:00-03:00"
   }
  ]
 }
