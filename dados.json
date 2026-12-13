@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T12:31:00-03:00",
+ "atualizado": "2026-12-13T12:36:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,18 @@
  ],
  "nacional": [
   {
+   "t": "Caramelo que 'escreveu' carta pedindo um novo lar é adotado no TO",
+   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/13/caramelo-que-escreveu-carta-pedindo-um-novo-lar-e-adotado-em-palmas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T12:25:00-03:00"
+  },
+  {
+   "t": "Homem é preso suspeito de roubar carro para pagar dívida com agiota após perder dinheiro no 'jogo do tigrinho'",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/13/homem-e-preso-suspeito-de-roubar-carro-para-pagar-divida-com-agiota-apos-perder-dinheiro-no-jogo-do-tigrinho.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T12:24:00-03:00"
+  },
+  {
    "t": "Professora morre atropelada na calçada por táxi desgovernado em Itirapuã, SP",
    "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/13/professora-morre-atropelada-na-calcada-por-taxi-desgovernado-em-itirapua-sp.ghtml",
    "f": "g1",
@@ -835,6 +847,12 @@
    "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/13/tres-suspeitos-morrem-durante-intervencao-policial-em-chacara-no-ceara.ghtml",
    "f": "g1",
    "dt": "2026-12-13T12:03:00-03:00"
+  },
+  {
+   "t": "Mega-Sena acumula para R$ 34 milhões; confira dezenas sorteadas",
+   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mega-sena-acumula-para-r-34-milhoes-confira-dezenas-sorteadas",
+   "f": "Agência Brasil",
+   "dt": "2026-12-13T11:57:00-03:00"
   },
   {
    "t": "Resultados das Loterias Caixa",
@@ -937,24 +955,6 @@
    "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/13/dezembro-vermelho-paraiba-registra-mais-de-37-mil-casos-de-sifilis-em-2026.ghtml",
    "f": "g1",
    "dt": "2026-12-13T11:27:00-03:00"
-  },
-  {
-   "t": "Com preços recordes, criação de búfalos vê espaço no mercado de proteínas",
-   "u": "https://www.cnnbrasil.com.br/agro/com-precos-recordes-criacao-de-bufalos-ve-espaco-no-mercado-de-proteinas/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T11:25:00-03:00"
-  },
-  {
-   "t": "Prefeitura de Natal abre licitação para concessão do Deck da Avenida Getúlio Vargas",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/13/prefeitura-de-natal-abre-licitacao-para-concessao-do-deck-da-avenida-getulio-vargas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T11:21:00-03:00"
-  },
-  {
-   "t": "Rodoviária de Florianópolis registra princípio de incêndio, e fumaça pôde ser vista do lado de fora do terminal",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/13/rodoviaria-florianopolis-principio-incendio-fumaca.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T11:19:00-03:00"
   }
  ]
 }
