@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T23:39:00-03:00",
+ "atualizado": "2026-12-12T23:49:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -777,6 +777,18 @@
  ],
  "nacional": [
   {
+   "t": "Natal no Alvorada vira palco para Lula acenar ao centrão e ampliar base",
+   "u": "https://www.cnnbrasil.com.br/politica/natal-no-alvorada-vira-palco-para-lula-acenar-ao-centrao-e-ampliar-base/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T23:20:00-03:00"
+  },
+  {
+   "t": "Trump diz que “algo provavelmente acontecerá em Cuba” em um futuro próximo",
+   "u": "https://www.cnnbrasil.com.br/internacional/trump-diz-que-algo-provavelmente-acontecera-em-cuba-em-um-futuro-proximo/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-12T23:14:00-03:00"
+  },
+  {
    "t": "Trump diz que Putin participará do G20 por vídeo; Zelensky fica de fora",
    "u": "https://www.cnnbrasil.com.br/internacional/trump-diz-que-putin-participara-do-g20-por-video-zelensky-fica-de-fora/",
    "f": "CNN Brasil",
@@ -943,18 +955,6 @@
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/12/mppa-aciona-tome-acu-na-justica-para-encerrar-lixao-a-ceu-aberto-no-municipio.ghtml",
    "f": "g1",
    "dt": "2026-12-12T20:30:00-03:00"
-  },
-  {
-   "t": "Baixada Santista terá semana de tempo instável; veja a previsão por cidade",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/12/baixada-santista-tera-semana-de-tempo-instavel-veja-a-previsao-por-cidade.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T20:30:00-03:00"
-  },
-  {
-   "t": "Douglas Ruas anuncia Paulo Vasquez como diretor-geral da Polícia Penal do RJ",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/douglas-ruas-anuncia-paulo-vasquez-como-diretor-geral-da-policia-penal-do-rj.ghtml",
-   "f": "g1",
-   "dt": "2026-12-12T20:27:00-03:00"
   }
  ]
 }
