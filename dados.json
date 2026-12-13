@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T08:57:00-03:00",
+ "atualizado": "2026-12-13T09:07:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "Mulher morre atropelada na faixa de pedestres após carro invadir terminal do transporte coletivo de Campo Grande",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/13/mulher-morre-atropelada-na-faixa-de-pedestres-apos-carro-invadir-terminal-do-transporte-coletivo-de-campo-grande.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T08:59:00-03:00"
+  },
+  {
    "t": "Papa Leão XIV anuncia primeiros novos cardeais de seu pontificado",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/13/papa-leao-xiv-anuncia-novos-cardeais-de-seu-pontificado.ghtml",
    "f": "g1",
@@ -817,6 +823,12 @@
    "u": "https://www.cnnbrasil.com.br/economia/money/mercado/tokenizacao-pode-ser-impulso-para-renda-fixa-diz-economista/",
    "f": "CNN Brasil",
    "dt": "2026-12-13T08:25:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: Jornal do Campo deste domingo, 13 de dezembro de 2026",
+   "u": "https://g1.globo.com/go/goias/edicao/2026/12/13/videos-jornal-do-campo-deste-domingo-13-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T08:20:00-03:00"
   },
   {
    "t": "Artesãs da Paraíba produzem faixa presidencial em renda renascença para presentear Lula",
@@ -943,18 +955,6 @@
    "u": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/13/receita-nosso-campo-aprenda-a-preparar-um-bolo-de-nozes.ghtml",
    "f": "g1",
    "dt": "2026-12-13T07:30:00-03:00"
-  },
-  {
-   "t": "Trump diz que Putin participará do G20 por vídeo; Zelensky lamenta exclusão da Ucrânia",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/13/trump-diz-que-putin-participara-do-g20-por-video-zelensky-lamenta-exclusao-da-ucrania.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T07:28:00-03:00"
-  },
-  {
-   "t": "Maraisa chora ao falar sobre Marília Mendonça durante show em Goiânia: ‘Nunca vai saber quando vai dar o último abraço’",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/13/maraisa-chora-ao-falar-sobre-marilia-mendonca-durante-show-em-goiania.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T07:21:00-03:00"
   }
  ]
 }
