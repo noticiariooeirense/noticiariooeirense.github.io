@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T15:35:00-03:00",
+ "atualizado": "2026-12-13T15:45:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,10 +777,34 @@
  ],
  "nacional": [
   {
+   "t": "Karts furtados na Orla da Atalaia são recuperados em Aracaju",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/13/karts-orla-da-atalaia-aracaju.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T15:38:00-03:00"
+  },
+  {
+   "t": "Baía da Traição tem maior separação racial da Paraíba, aponta levantamento; veja dados de outras cidades da PB",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/13/baia-da-traicao-tem-maior-separacao-racial-da-paraiba-aponta-levantamento.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T15:37:00-03:00"
+  },
+  {
+   "t": "Homem é preso em flagrante por sequestrar e manter jovem dentro de ônibus na Bahia",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/13/homem-e-preso-em-flagrante-por-sequestro-na-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T15:34:00-03:00"
+  },
+  {
    "t": "Mergulhador encontra ruínas de antigo balneário a 12 metros de profundidade no Lago de Palmas; VÍDEO",
    "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/13/mergulhador-encontra-ruinas-de-antigo-balneario-a-12-metros-de-profundidade-no-lago-de-palmas-video.ghtml",
    "f": "g1",
    "dt": "2026-12-13T15:32:00-03:00"
+  },
+  {
+   "t": "Líder do Fed descarta bolha de IA e aposta em “impulso para a economia”",
+   "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/lider-do-fed-descarta-bolha-de-ia-e-aposta-em-impulso-para-a-economia/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T15:30:00-03:00"
   },
   {
    "t": "Cadela ferida é resgatada após ficar presa em bueiro sem tampa em Boa Vista",
@@ -931,30 +955,6 @@
    "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/apos-ipo-anthropic-tem-data-marcada-para-virar-uma-gigante-de-tecnologia/",
    "f": "CNN Brasil",
    "dt": "2026-12-13T14:30:00-03:00"
-  },
-  {
-   "t": "Cajutone: confeitaria piauiense cria panetone com doce, suco e castanha de caju",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/13/panetone-caju.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T14:29:00-03:00"
-  },
-  {
-   "t": "Novo chanceler de Israel promete mudanças drásticas em primeira declaração",
-   "u": "https://www.cnnbrasil.com.br/internacional/novo-chanceler-de-israel-promete-mudancas-drasticas-em-primeira-declaracao/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T14:28:00-03:00"
-  },
-  {
-   "t": "Governo dos EUA ameaça prender imigrantes no Natal com imagem de 'Papai Noel do ICE'",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/13/governo-dos-eua-ameaca-prender-imigrantes-no-natal-com-imagem-de-papai-noel-do-ice.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T14:26:00-03:00"
-  },
-  {
-   "t": "Presidente de Cuba diz que, enquanto partido estiver unido, nenhuma força no mundo será capaz de derrotá-lo",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/13/presidente-de-cuba-diz-que-enquanto-partido-estiver-unido-nenhuma-forca-no-mundo-sera-capaz-de-derrota-lo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T14:25:00-03:00"
   }
  ]
 }
