@@ -1,6 +1,21 @@
 {
- "atualizado": "2026-12-13T14:33:00-03:00",
+ "atualizado": "2026-12-13T14:43:00-03:00",
  "noticias": [
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-13",
+   "h": "12h58",
+   "t": "No.1 - Torneio de Xadrez ao Vivo",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "Chess.com",
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3WVduY0JZMV9OU0JqbldCRWYxRGdJQW1VUl9HRTJHMi0zR3dHNHAzVUFqYmktM2FrY0tpNTdldVFfM0ZpcjZSQXJiekEtdWs1LTA3YUFBTjRRYldjQk05eGE5M2h6dXMwcDhHYUZ2c1I?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 123,
+   "p": "n/123-no-1-torneio-de-xadrez-ao-vivo.html",
+   "pi": "n/123.jpg"
+  },
   {
    "c": "Esporte",
    "lo": 0,
@@ -73,21 +88,6 @@
    "id": 116,
    "p": "n/116-policia-militar-apreende-arma-de-fogo-no-bairro-varzea-em-oeiras.html",
    "pi": "n/116.jpg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-12",
-   "h": "21h17",
-   "t": "Campeonato xadrez pinheira",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "Chess.com",
-   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTVVnRzA2SDNpVWdSemUtSGtsQXlYWGRhRVE4M0Ffcng3Z2p5ZGlaV2ZkMGRRU25uUTk4QVFYbHQtNzRkbmcwNldrRkkxNDJ3QWhxeWVuSklVbUJTVnNDWXRCbFphU2NXU3doZUNYLXpmNVktY3lueExrRUJRc3pEVkRlSlJZY1o5aENDTjln?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 115,
-   "p": "n/115-campeonato-xadrez-pinheira.html",
-   "pi": "n/115.jpg"
   },
   {
    "c": "Cultura",
@@ -715,8 +715,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612131433",
- "voz_t": "6498d4b6a2",
+ "voz": "202612131443",
+ "voz_t": "a2fb9b97be",
  "urgente": [
   {
    "t": "Atrasos nos repasses ameaçam tratamento de câncer no AM; Justiça ordena pagamento urgente de R$ 3 milhões",
@@ -777,16 +777,46 @@
  ],
  "nacional": [
   {
+   "t": "Detentos celebram missa e reencontram familiares em evento que marca 10 anos de projeto de reintegração em Juiz de Fora",
+   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/13/detentos-celebram-missa-e-reencontram-familiares-em-evento-que-marca-10-anos-de-projeto-de-reintegracao-em-juiz-de-fora.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T14:37:00-03:00"
+  },
+  {
+   "t": "Praia turística de Salvador terá palco flutuante com shows durante o verão",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/13/praia-turistica-de-salvador-tera-palco-flutuante-com-shows-durante-o-verao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T14:36:00-03:00"
+  },
+  {
+   "t": "Pesquisa desenvolve método para identificar resíduos de produtos de higiene e quimioterápicos nas águas da Paraíba",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/13/pesquisa-desenvolve-metodo-para-identificar-residuos-de-produtos-de-higiene-e-quimioterapicos-nas-aguas-da-paraiba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T14:32:00-03:00"
+  },
+  {
    "t": "Caçamba de caminhão de lixo pega fogo na Marginal Tietê",
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/13/cacamba-de-caminhao-de-lixo-pega-fogo-na-marginal-tiete.ghtml",
    "f": "g1",
    "dt": "2026-12-13T14:31:00-03:00"
   },
   {
+   "t": "Após IPO, Anthropic tem data marcada para virar uma gigante de tecnologia",
+   "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/apos-ipo-anthropic-tem-data-marcada-para-virar-uma-gigante-de-tecnologia/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T14:30:00-03:00"
+  },
+  {
    "t": "Cajutone: confeitaria piauiense cria panetone com doce, suco e castanha de caju",
    "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/13/panetone-caju.ghtml",
    "f": "g1",
    "dt": "2026-12-13T14:29:00-03:00"
+  },
+  {
+   "t": "Novo chanceler de Israel promete mudanças drásticas em primeira declaração",
+   "u": "https://www.cnnbrasil.com.br/internacional/novo-chanceler-de-israel-promete-mudancas-drasticas-em-primeira-declaracao/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T14:28:00-03:00"
   },
   {
    "t": "Governo dos EUA ameaça prender imigrantes no Natal com imagem de 'Papai Noel do ICE'",
@@ -831,6 +861,12 @@
    "dt": "2026-12-13T14:13:00-03:00"
   },
   {
+   "t": "Inmet emite três alertas de tempestade para o Sul; RS tem risco máximo",
+   "u": "https://www.cnnbrasil.com.br/nacional/sul/inmet-emite-tres-alertas-de-tempestade-para-o-sul-rs-tem-risco-maximo/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T14:11:00-03:00"
+  },
+  {
    "t": "Carro de luxo bate em semáforo e fica destruído no litoral de SP; VÍDEO",
    "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/13/carro-de-luxo-bate-em-semaforo-e-fica-destruido-no-litoral-de-sp-video.ghtml",
    "f": "g1",
@@ -847,6 +883,24 @@
    "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/13/feridos-em-tombamento-de-onibus-na-serra-das-araras-seguem-internados-criancas-receberam-alta.ghtml",
    "f": "g1",
    "dt": "2026-12-13T14:05:00-03:00"
+  },
+  {
+   "t": "Sarney apresenta boa evolução e segue sem previsão de alta, diz boletim",
+   "u": "https://www.cnnbrasil.com.br/politica/sarney-apresenta-boa-evolucao-e-segue-sem-previsao-de-alta-diz-boletim/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T14:04:00-03:00"
+  },
+  {
+   "t": "Como o TikTok Shop transformou uma rede social na loja favorita da Gen-Z",
+   "u": "https://www.cnnbrasil.com.br/economia/money/tecnologia/como-o-tiktok-shop-transformou-uma-rede-social-na-loja-favorita-da-gen-z/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T14:04:00-03:00"
+  },
+  {
+   "t": "Charles do Bronxs fala após nocaute no UFC: “Ele foi melhor”",
+   "u": "https://www.cnnbrasil.com.br/esportes/lutas/charles-do-bronxs-fala-apos-nocaute-no-ufc-ele-foi-melhor/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T14:03:00-03:00"
   },
   {
    "t": "Carreta carregada de peixe tomba e interdita a Fernão Dias, em Carmo da Cachoeira, MG",
@@ -901,60 +955,6 @@
    "u": "https://g1.globo.com/pop-arte/noticia/2026/12/13/deen-castronovo-morre-aos-62-anos.ghtml",
    "f": "g1",
    "dt": "2026-12-13T13:52:00-03:00"
-  },
-  {
-   "t": "Cinco apostas do Paraná acertam a quina da Mega-Sena e levam R$ 26 mil; veja cidades",
-   "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/13/apostas-do-parana-acertam-a-quina-da-mega-sena.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T13:51:00-03:00"
-  },
-  {
-   "t": "'Pantaninho Paulista' ganha 419 hectares e conclui plantio de 240 mil mudas nativas no interior de SP",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/13/pantaninho-paulista-ganha-419-hectares-e-conclui-plantio-de-240-mil-mudas-nativas-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T13:47:00-03:00"
-  },
-  {
-   "t": "Crianças são responsáveis por 73% dos trotes aos bombeiros em MT",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/13/criancas-sao-responsaveis-por-73percent-dos-trotes-aos-bombeiros-em-mt.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T13:46:00-03:00"
-  },
-  {
-   "t": "INFOGRÁFICO: por que Santarém está há dois meses encoberta pela fumaça",
-   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/13/infografico-por-que-santarem-esta-ha-dois-meses-encoberta-pela-fumaca.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T13:40:00-03:00"
-  },
-  {
-   "t": "Condenado por estupro de vulnerável é preso no Centro de Barra Mansa",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/13/condenado-por-estupro-de-vulneravel-e-preso-no-centro-de-barra-mansa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T13:40:00-03:00"
-  },
-  {
-   "t": "Corrida espacial expõe falhas nas leis que regulam o espaço",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/13/corrida-espacial-expoe-falhas-nas-leis-que-regulam-o-espaco.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T13:39:00-03:00"
-  },
-  {
-   "t": "Alto Tietê tem queda de 22,7% nos casos de leptospirose em 2026",
-   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/13/alto-tiete-tem-queda-de-227percent-nos-casos-de-leptospirose-em-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T13:35:00-03:00"
-  },
-  {
-   "t": "Pai é morto na frente das filhas gêmeas após discussão com atual companheiro da mãe das crianças em SC",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/13/pai-morto-frente-filhas-discussao-atual-companheiro-mae-lages.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T13:32:00-03:00"
-  },
-  {
-   "t": "Buscas por “The Office” atingem pico histórico após reunião de elenco; veja",
-   "u": "https://www.cnnbrasil.com.br/pop/streaming/buscas-por-the-office-atingem-pico-historico-apos-reuniao-de-elenco-veja/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T13:30:00-03:00"
   }
  ]
 }
