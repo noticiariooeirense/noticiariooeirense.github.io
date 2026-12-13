@@ -63,7 +63,8 @@ footer{{text-align:center;font-size:.85rem;color:#4a5868;padding:20px}}
 def gerar(d, agora, gravar_audio=True):
     """Gera o resumo uma vez por dia, a partir das 18h. Devolve 1 se gerou (para publicar)."""
     hoje = agora.strftime("%Y-%m-%d")
-    if agora.hour < HORA or (d.get("resumo") or {}).get("data") == hoje:
+    feito = (d.get("resumo") or {}).get("data") == hoje and os.path.exists(os.path.join(RAIZ, "resumo.html"))
+    if agora.hour < HORA or feito:
         return 0
     itens = escolher(d, hoje)
     if not itens:
