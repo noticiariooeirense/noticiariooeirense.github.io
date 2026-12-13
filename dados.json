@@ -1,6 +1,21 @@
 {
- "atualizado": "2026-12-13T05:54:00-03:00",
+ "atualizado": "2026-12-13T06:04:00-03:00",
  "noticias": [
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-13",
+   "h": "01h00",
+   "t": "Campeão mundial de Xadrez ganha AWP Dragon Lore",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "Dust2",
+   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWndKNFZPakZkTkd2X05STjFlM1EyeUNIZFY3ZkppNDJEZDNNOHhYMVBJUXJRckJNVlNxdTNMbVBXSkJ2MmtwTVU0d0x4ZERuUUNjc082UkVSdVRDaXpwcFlyZmVpU0pYWENReGZkMC1rQXR6NXE5TnJ1eHdRZHZXMm1MNGdaSV9oYTRMRzFfdUs?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 118,
+   "p": "n/118-campeao-mundial-de-xadrez-ganha-awp-dragon-lore.html",
+   "pi": "n/118.jpg"
+  },
   {
    "c": "Polícia",
    "lo": 1,
@@ -87,21 +102,6 @@
    "id": 109,
    "p": "n/109-moradores-do-entorno-do-caic-denunciam-sucessivos-furtos-em-oeiras.html",
    "pi": "n/109.jpg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-12",
-   "h": "12h58",
-   "t": "Victor Tupac, fenômeno do xadrez e do jiu-jitsu do Amapá",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "ge",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOejBEYTg3VEdhZ05yUV8zcGVTSm9fRFZiN3lSMVNkbGZQWUJGTGNLTHJlN3hrU05SV3lScTNjQXcwYkM0aUlGMDhZQnJQOEZBR0RZV3Y1cG12SWV5QnNsWXJycTByYmNxYTBWUDVTV29pWjRINkhFYVRjME9yVlJmeTF6d2lDVmIzRzlnWHItNjV6c3FsVDdzaDZ0TEIzUjFuakHSAbABQVVfeXFMTmg3MnhUeVhZUHlIbHNoUXJWQ1hhMnhyTmw1Y3RoMHNrWC02NElPMzd5M3VyYTVfaEE0V2tvV3hsWndteVgxZmd0QmNkSVB1dnh1VWlhRnlJWHdORUliemdTeENsUE5taE5peVlYVjZBZ1gzRnczc2RVOXZ1T2Y3dnpBTVluYWF4Z3BQVEVjZHdYaXU4cWtCNTBjOUI0ZjFnaFlpRkx0ckczalBrVVdPaG8?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 106,
-   "p": "n/106-victor-tupac-fenomeno-do-xadrez-e-do-jiu-jitsu-do-amapa.html",
-   "pi": "n/106.jpg"
   },
   {
    "c": "Cultura",
@@ -715,8 +715,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612122158",
- "voz_t": "0fe27496b4",
+ "voz": "202612130604",
+ "voz_t": "9a0cbaeaa1",
  "urgente": [
   {
    "t": "Após mais de 70 dias de chuva, Grande SP registra nove deslizamentos e desabamentos em uma semana",
@@ -885,6 +885,36 @@
    "dt": "2026-12-13T05:00:00-03:00"
   },
   {
+   "t": "O que você faria se descobrisse que tem um câncer em estágio avançado?",
+   "u": "https://g1.globo.com/bemestar/blog/longevidade-modo-de-usar/post/2026/12/13/o-que-voce-faria-se-descobrisse-que-tem-um-cancer-em-estagio-avancado.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T04:00:00-03:00"
+  },
+  {
+   "t": "O que fazer se alguém for atingido por raio? Caso em MG acende alerta sobre socorro",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/13/o-que-fazer-se-alguem-for-atingido-por-raio-caso-em-mg-acende-alerta-sobre-socorro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T04:00:00-03:00"
+  },
+  {
+   "t": "Taboão da Serra inaugura canil com 20 baias para cães que aguardam adoção",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/13/taboao-da-serra-inaugura-canil-com-20-baias-para-caes-que-aguardam-adocao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T04:00:00-03:00"
+  },
+  {
+   "t": "De sobrenomes exclusivos a sorvete de lavanda: veja curiosidades de Holambra, cidade na lista da ONU de melhores vilas do mundo",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/13/de-sobrenomes-exclusivos-a-sorvete-de-lavanda-veja-curiosidades-de-holambra-cidade-na-lista-da-onu-de-melhores-vilas-do-mundo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T04:00:00-03:00"
+  },
+  {
+   "t": "Ajuste fiscal aprofunda crise social na Argentina após três anos de governo Milei",
+   "u": "https://g1.globo.com/economia/noticia/2026/12/13/ajuste-fiscal-aprofunda-crise-social-na-argentina-apos-tres-anos-de-governo-milei.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T04:00:00-03:00"
+  },
+  {
    "t": "Conheça o clube do livro para mulheres sediado na Biblioteca Nacional de Brasília",
    "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/13/conheca-o-clube-do-livro-para-mulheres-sediado-na-biblioteca-nacional-de-brasilia.ghtml",
    "f": "g1",
@@ -923,36 +953,6 @@
   {
    "t": "Quanto é preciso investir para viver de renda com R$ 5 mil por mês? Veja simulação",
    "u": "https://g1.globo.com/g1-explica/noticia/2026/12/13/quanto-e-preciso-investir-para-viver-de-renda-com-r-5-mil-por-mes-veja-simulacao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T04:00:00-03:00"
-  },
-  {
-   "t": "Mega-Sena 3098: concurso deve pagar R$ 12 milhões neste domingo (13)",
-   "u": "https://www.cnnbrasil.com.br/economia/seu-bolso/loterias/mega-sena-3098-13-dezembro-2026/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T04:00:00-03:00"
-  },
-  {
-   "t": "Alas digitais do bolsonarismo disputam poder na direita, diz pesquisadora",
-   "u": "https://www.cnnbrasil.com.br/politica/alas-digitais-do-bolsonarismo-disputam-poder-na-direita-diz-pesquisadora/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T04:00:00-03:00"
-  },
-  {
-   "t": "Agente da Meta, Muse supera ChatGPT e soma 51% das compras feitas por IA",
-   "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/agente-da-meta-muse-supera-chatgpt-e-soma-51-das-compras-feitas-por-ia/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T04:00:00-03:00"
-  },
-  {
-   "t": "Brasileiro ganha destaque na Nature por projeto inédito, mas alerta para desafios da ciência no país",
-   "u": "https://g1.globo.com/ciencia/noticia/2026/12/13/brasileiro-ganha-destaque-na-nature-por-projeto-inedito-mas-alerta-para-desafios-da-ciencia-no-pais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T04:00:00-03:00"
-  },
-  {
-   "t": "Por que uma compra de R$ 1 mil parece mais barata em 10 parcelas de R$ 100?",
-   "u": "https://g1.globo.com/g1-explica/noticia/2026/12/13/por-que-uma-compra-de-r-1-mil-parece-mais-barata-em-10-parcelas-de-r-100.ghtml",
    "f": "g1",
    "dt": "2026-12-13T04:00:00-03:00"
   }
