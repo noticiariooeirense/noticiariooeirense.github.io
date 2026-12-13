@@ -34,6 +34,14 @@ jobs:
       - name: Instalar o montador
         working-directory: robo/app
         run: npm install --no-audit --no-fund
+      - name: Preparar o Android SDK
+        run: |
+          SDKM="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          yes | "$SDKM" --licenses > /dev/null || true
+          "$SDKM" --install "build-tools;36.1.0" "platform-tools" > /dev/null
+          # o montador procura as ferramentas em $ANDROID_HOME/bin
+          [ -e "$ANDROID_HOME/bin" ] || sudo ln -s "$ANDROID_HOME/cmdline-tools/latest/bin" "$ANDROID_HOME/bin"
+          ls "$ANDROID_HOME/build-tools"
       - name: Instalar a criação da chave
         run: pip install "pycryptodome==4.8.0" "cryptography==50.0.1"
       - name: Montar e publicar
