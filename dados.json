@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T17:36:00-03:00",
+ "atualizado": "2026-12-13T18:06:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,90 @@
  ],
  "nacional": [
   {
+   "t": "Shoppings da Baixada Santista ampliam horários para o Natal e o Ano Novo; confira",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/13/shoppings-baixada-santista-horarios-fim-de-ano.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T18:00:00-03:00"
+  },
+  {
+   "t": "Acidente entre carreta e carro deixa feridos e interdita totalmente trecho da BR-101, em Rio das Ostras",
+   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/13/acidente-entre-carreta-e-carro-deixa-feridos-e-interdita-totalmente-trecho-da-br-101-em-rio-das-ostras.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T17:58:00-03:00"
+  },
+  {
+   "t": "Morte de cantora sertaneja de 25 anos causa comoção na região de Marília",
+   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/13/morte-de-cantora-sertaneja-de-25-anos-causa-comocao-na-regiao-de-marilia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T17:54:00-03:00"
+  },
+  {
+   "t": "Dino antecipa voto e propõe manter início da escala 5x2 para dia 16, com jornada de 8 horas e 24 minutos durante transição",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/13/dino-antecipa-voto-e-propoe-manter-inicio-da-escala-5x2-para-dia-16-com-jornada-de-8-horas-e-24-minutos-durante-transicao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T17:50:00-03:00"
+  },
+  {
+   "t": "Após 42 anos de união, gari realiza sonho e se casa em jardim que ele mesmo criou em área degrada em Manaus",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/13/apos-42-anos-de-uniao-gari-realiza-sonho-e-se-casa-em-jardim-que-ele-mesmo-criou-em-area-degrada-em-manaus.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T17:47:00-03:00"
+  },
+  {
+   "t": "Corpo em decomposição é encontrado em lago durante limpeza de terreno na Serra",
+   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/13/corpo-em-decomposicao-e-encontrado-em-lago-durante-limpeza-de-terreno-na-serra.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T17:46:00-03:00"
+  },
+  {
+   "t": "Funcionários chineses sobem em telhado da fábrica da BYD na Bahia para cobrar salários",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/13/funcionarios-sobem-em-telhado-da-byd-em-protesto-na-ba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T17:45:00-03:00"
+  },
+  {
+   "t": "Familiares e amigos se despedem em Sergipe de homem que morreu após ser atingido por raio em SP",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/13/familiares-e-amigos-se-despedem-em-sao-domingos-de-sergipano-que-morreu-apos-ser-atingido-por-raio-em-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T17:43:00-03:00"
+  },
+  {
+   "t": "Conheça a vereadora eleita para comandar a Câmara de Rio Branco após 26 anos sem mulheres na presidência",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/13/conheca-a-vereadora-eleita-para-comandar-a-camara-de-rio-branco.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T17:39:00-03:00"
+  },
+  {
+   "t": "FOTOS: veja os bastidores da 'Caravana do Vinho', programa especial da EPTV",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/13/fotos-veja-os-bastidores-da-caravana-do-vinho-programa-especial-da-eptv.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T17:35:00-03:00"
+  },
+  {
+   "t": "Policial suspeito de atirar na ex-esposa e na irmã dela se entrega à PM em Sete Lagoas",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/13/policial-suspeito-de-atirar-na-ex-esposa-e-na-irma-dela-se-entrega-a-pm-em-sete-lagoas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T17:32:00-03:00"
+  },
+  {
+   "t": "Com milho de pipoca no pulmão há uma semana, criança do Acre viaja para Santa Catarina para retirada de caroço",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/13/com-milho-de-pipoca-no-pulmao-ha-uma-semana-crianca-do-acre-viaja-para-santa-catarina-para-retirada-de-caroco.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T17:31:00-03:00"
+  },
+  {
+   "t": "Motociclista morre em hospital após acidente envolvendo veículo de trilha no TO",
+   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/13/motociclista-morre-em-hospital-apos-acidente-envolvendo-veiculo-de-trilha-no-to.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T17:31:00-03:00"
+  },
+  {
+   "t": "'Sandy ou Juninho Sangalo'? Em Campinas, Ivete se declara à dupla",
+   "u": "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/13/sandy-ou-juninho-sangalo-em-campinas-ivete-se-declara-a-dupla.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T17:30:00-03:00"
+  },
+  {
    "t": "Drone é interceptado ao lançar pacote em presídio de Cajazeiras, no Sertão da Paraíba",
    "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/13/drone-e-interceptado-ao-lancar-pacote-em-presidio-de-cajazeiras-no-sertao-da-paraiba.ghtml",
    "f": "g1",
@@ -787,6 +871,12 @@
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/13/dr-daniel-anuncia-leila-freire-como-nova-secretaria-de-educacao-do-para.ghtml",
    "f": "g1",
    "dt": "2026-12-13T17:28:00-03:00"
+  },
+  {
+   "t": "PA: Força Nacional do SUS amplia assistência a atingidos por queimadas",
+   "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/pa-forca-nacional-do-sus-amplia-assistencia-atingidos-por-queimadas",
+   "f": "Agência Brasil",
+   "dt": "2026-12-13T17:25:00-03:00"
   },
   {
    "t": "Programa oferece inseminação artificial gratuita para melhorar genética do rebanho em MG",
@@ -825,6 +915,12 @@
    "dt": "2026-12-13T17:08:00-03:00"
   },
   {
+   "t": "Premiê de Israel montará comissão de inquérito sobre ataque do Hamas",
+   "u": "https://www.cnnbrasil.com.br/internacional/premie-de-israel-montara-comissao-de-inquerito-sobre-ataque-do-hamas/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T17:07:00-03:00"
+  },
+  {
    "t": "Compras de Natal de última hora exigem atenção contra golpes online",
    "u": "https://www.cnnbrasil.com.br/economia/seu-bolso/meu-dinheiro/compras-de-natal-de-ultima-hora-exigem-atencao-contra-golpes-online/",
    "f": "CNN Brasil",
@@ -859,102 +955,6 @@
    "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/13/cachorrinha-atropelada-e-socorrida-por-agentes-do-seguranca-presente-em-rio-das-ostras.ghtml",
    "f": "g1",
    "dt": "2026-12-13T16:58:00-03:00"
-  },
-  {
-   "t": "\"Foi desesperador\": diz passageira de ônibus que tombou na Serra das Araras; uma mulher morreu",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/13/foi-desesperador-diz-passageira-de-onibus-que-tombou-na-serra-das-araras-uma-mulher-morreu.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T16:58:00-03:00"
-  },
-  {
-   "t": "Sobreviventes do naufrágio no RS se recuperam com fisioterapia ao ar livre",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/13/sobreviventes-naufragio-fisioterapia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T16:55:00-03:00"
-  },
-  {
-   "t": "Chuva isola cidade de MS, deixa moradores sem água e no escuro e força produtores a descartar leite",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/13/chuva-isola-cidade-de-ms-deixa-moradores-sem-agua-e-no-escuro-e-forca-produtores-a-descartar-leite.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T16:53:00-03:00"
-  },
-  {
-   "t": "Mega-Sena 3098: 21 apostas de Sergipe acerta a quadra; confira cidades",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/13/mega-sena-3098-sergipe.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T16:53:00-03:00"
-  },
-  {
-   "t": "Brasil terá CEP Digital para identificar endereços com mais precisão",
-   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasil-tera-cep-digital-para-identificar-enderecos-com-mais-precisao",
-   "f": "Agência Brasil",
-   "dt": "2026-12-13T16:51:00-03:00"
-  },
-  {
-   "t": "Yorkshire passa por atendimento após inalar fumaça em incêndio no Paraná; IMAGENS",
-   "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/13/cachorro-atendimento-bombeiros-apos-inalar-fumaca-incendio-parana-imagens.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T16:50:00-03:00"
-  },
-  {
-   "t": "A 12 dias do Natal, homem conhecido como 'Papai Noel de Botuverá' é achado morto às margens de estrada em SC",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/13/papai-noel-botuvera-achado-morto.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T16:50:00-03:00"
-  },
-  {
-   "t": "Naufrágio no RS: buscas por 15 pescadores continuam neste domingo",
-   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/naufragio-no-rs-buscas-por-15-pescadores-continuam-neste-domingo",
-   "f": "Agência Brasil",
-   "dt": "2026-12-13T16:37:00-03:00"
-  },
-  {
-   "t": "Chefe da Anthropic critica executivos que ignoram perigos da IA",
-   "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/chefe-da-anthropic-critica-executivos-que-ignoram-perigos-da-ia/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T16:30:00-03:00"
-  },
-  {
-   "t": "Piloto sofre acidente durante competição internacional de motociclismo em Goiânia; veja resgate",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/13/piloto-sofre-acidente-durante-competicao-internacional-de-motociclismo-em-goiania-veja-resgate.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T16:22:00-03:00"
-  },
-  {
-   "t": "Campanha alerta para riscos de fogos com estampido a autistas, idosos e animais em Sorocaba; saiba denunciar",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/13/campanha-alerta-para-riscos-de-fogos-com-estampido-a-autistas-idosos-e-animais-em-sorocaba-saiba-denunciar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T16:21:00-03:00"
-  },
-  {
-   "t": "Presidente de Cuba reconhece ineficiência interna e alerta para ano difícil",
-   "u": "https://www.cnnbrasil.com.br/internacional/presidente-de-cuba-reconhece-ineficiencia-interna-e-alerta-para-ano-dificil/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T16:19:00-03:00"
-  },
-  {
-   "t": "Suspeito de participar de execução em Macapá é preso ao tentar fugir para o Rio de Janeiro",
-   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/13/suspeito-de-participar-de-execucao-em-macapa-e-preso-ao-tentar-fugir-para-o-rio-de-janeiro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T16:19:00-03:00"
-  },
-  {
-   "t": "O cachorro também estava lá: animal que acompanhava suspeito durante furto de bicicleta também aparece em abordagem policial em Porciúncula",
-   "u": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/13/o-cachorro-tambem-estava-la-animal-que-acompanhava-suspeito-durante-furto-de-bicicleta-tambem-aparece-em-abordagem-policial-em-porciuncula.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T16:18:00-03:00"
-  },
-  {
-   "t": "Saiba quem é o socorrista que desapareceu durante evento esportivo no RJ",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/quem-e-o-socorrista-que-desapareceu-durante-evento-esportivo-no-rj/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T16:17:00-03:00"
-  },
-  {
-   "t": "VÍDEO: Duas jiboias são capturadas por brigadistas em casas do interior de SP",
-   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/13/video-duas-jiboias-sao-capturadas-por-brigadistas-em-casas-do-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T16:17:00-03:00"
   }
  ]
 }
