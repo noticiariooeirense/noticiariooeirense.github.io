@@ -303,6 +303,32 @@ a.bt.az{{border-color:#0a2463;background:linear-gradient(#5b9cf2,#1d4fb8)}}small
     return pagina_
 
 
+def _data_rss(n):
+    try:
+        h = (n.get("h") or "00h00").replace("h", ":")
+        dt = datetime.strptime(f'{n.get("d","")} {h}', "%Y-%m-%d %H:%M")
+        dias = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"][dt.weekday()]
+        meses = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][dt.month - 1]
+        return f"{dias}, {dt.day:02d} {meses} {dt.year} {dt.hour:02d}:{dt.minute:02d}:00 -0300"
+    except ValueError:
+        return ""
+
+
+def feed(N):
+    """Feed RSS: quem usa leitor de notícias (ou o Google Notícias) recebe as manchetes sozinho."""
+    x = lambda t: html.escape(str(t or ""), quote=True)
+    itens = []
+    for n in N[:30]:
+        itens.append(
+            f"<item><title>{x(n.get('t'))}</title><link>{x(SITE + n['p'])}</link><guid>{x(SITE + n['p'])}</guid>"
+            f"<category>{x(n.get('c'))}</category><description>{x(n.get('s'))} (Fonte: {x(n.get('f'))})</description>"
+            + (f"<pubDate>{_data_rss(n)}</pubDate>" if _data_rss(n) else "") + "</item>")
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel>'
+            f"<title>Noticiário Oeirense</title><link>{SITE}</link><language>pt-BR</language>"
+            "<description>Notícias de Oeiras e região, atualizadas ao longo do dia.</description>"
+            + "".join(itens) + "</channel></rss>\n")
+
+
 def gerar(d):
     pasta = os.path.join(RAIZ, "n")
     os.makedirs(pasta, exist_ok=True)
@@ -320,7 +346,8 @@ def gerar(d):
                 print("imagem falhou:", ex)
                 n["pi"] = "capa.jpg"
     for i, n in enumerate(N):
-        outras = [o for o in N if o is not n][:6]
+        mesma = [o for o in N if o is not n and o.get("c") == n.get("c")]
+        outras = (mesma + [o for o in N if o is not n and o not in mesma])[:6]
         txt = pagina(n, outras)
         if n["pi"] == "capa.jpg":
             txt = txt.replace('src="capa.jpg"', 'src="../capa.jpg"')
@@ -340,6 +367,13 @@ def gerar(d):
     itens = [f' <url><loc>{SITE}</loc><changefreq>hourly</changefreq><priority>1.0</priority></url>']
     for n in N:
         itens.append(f' <url><loc>{SITE}{n["p"]}</loc><lastmod>{n.get("d","")}</lastmod><priority>0.7</priority></url>')
+    for fixa in ("quem-somos.html", "privacidade.html", "enviar.html", "leve.html"):
+        if os.path.exists(os.path.join(RAIZ, fixa)):
+            itens.append(f' <url><loc>{SITE}{fixa}</loc><priority>0.3</priority></url>')
+    try:
+        open(os.path.join(RAIZ, "feed.xml"), "w", encoding="utf-8").write(feed(N))
+    except Exception as ex:
+        print("feed falhou:", ex)
     open(os.path.join(RAIZ, "sitemap.xml"), "w", encoding="utf-8").write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(itens) + "\n</urlset>\n")
 

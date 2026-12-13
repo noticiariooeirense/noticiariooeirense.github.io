@@ -33,7 +33,7 @@ jobs:
           while :; do
             git pull -q --rebase --autostash origin main || true
             python robo/atualizar.py || echo "falhou nesta rodada"
-            git add dados.json manchetes.mp3 sitemap.xml n leve.html post.html
+            git add dados.json manchetes.mp3 sitemap.xml n leve.html post.html feed.xml
             if ! git diff --cached --quiet; then
               git commit -q -m "Atualização automática $(TZ=America/Fortaleza date '+%d/%m %H:%M')"
               git pull -q --rebase --autostash origin main && git push -q || echo "push falhou"
