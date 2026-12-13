@@ -220,7 +220,7 @@ footer{background:#07122e}
 <button class="novas" id="novas" type="button" hidden></button>
 <div class="agora" id="agora" hidden><div class="w"><b>AGORA</b><div class="tk"><div id="tk"></div></div></div></div>
 
-<div class="baixe" id="baixe" hidden><div class="w"><img src="no-icone-192.png" alt=""><p><b>Baixe o app do Noticiário.</b> Receba notificação de cada notícia nova e leia sem internet.</p><a href="baixar.html">Baixar grátis</a><button type="button" id="baixeFecha" aria-label="Fechar o aviso">×</button></div></div>
+<div class="baixe" id="baixe" hidden><div class="w"><img src="no-icone-192.png" alt=""><p><b>Instale o app do Noticiário.</b> Abre direto da tela do celular, salva notícias para ler sem internet e deixa a letra maior.</p><a href="baixar.html">Instalar grátis</a><button type="button" id="baixeFecha" aria-label="Fechar o aviso">×</button></div></div>
 <main id="main" class="w">
  <p class="lento" id="lento">Carregando as notícias… Internet fraca? <a href="leve.html">Abra a versão leve</a>, que carrega mais rápido.</p>
  <section class="sec" id="inicio" aria-label="Destaques"><div class="hero"><article class="mch" id="mch"></article><div class="lado" id="lado"></div></div></section>
@@ -271,9 +271,9 @@ footer{background:#07122e}
 <div class="painel" id="painel" hidden role="dialog" aria-modal="true" aria-labelledby="pTit"><div>
  <button class="fecha" type="button" id="pFecha" aria-label="Fechar">×</button>
  <h2 id="pTit">Opções do app</h2>
- <h3>Notificações</h3>
+ <div id="nBloco" hidden><h3>Notificações</h3>
  <div class="lin"><button class="bt pri" type="button" id="nBot">Receber notificação de notícia nova</button></div>
- <p class="st" id="nSt"></p>
+ <p class="st" id="nSt"></p></div>
  <h3>Tamanho da letra</h3>
  <div class="lin" id="fsLin"><button class="bt" type="button" data-fs="90">A−</button><button class="bt" type="button" data-fs="100">A</button><button class="bt" type="button" data-fs="115">A+</button><button class="bt" type="button" data-fs="130">A++</button></div>
  <h3>Notícias salvas para ler sem internet</h3>
@@ -399,12 +399,12 @@ setInterval(confere,60000);
  const marcaFs=()=>{const f=A().tamanho?A().tamanho():100;document.querySelectorAll("#fsLin [data-fs]").forEach(b=>b.setAttribute("aria-pressed",String(+b.dataset.fs===f)))};
  let N=null;const notif=()=>N||(N=new Function("u","return import(u)")("./notificacoes.js"));
  const estadoNotif=async()=>{const b=$("#nBot"),st=$("#nSt");try{const m=await notif();
-   if(!m.pronto()){b.hidden=true;st.textContent="As notificações vão ser ligadas em breve.";return}
-   b.hidden=false;
+   if(!m.pronto()){$("#nBloco").hidden=true;return}
+   $("#nBloco").hidden=false;b.hidden=false;
    if(m.iphone()&&!m.instalado()){b.disabled=true;st.textContent="No iPhone, adicione o Noticiário à Tela de Início para receber notificações.";return}
    if(!m.suportado()){b.disabled=true;st.textContent="Este aparelho não aceita notificações.";return}
    b.disabled=false;b.textContent=m.ligado()?"Desligar as notificações":"Receber notificação de notícia nova";
-   st.textContent=m.ligado()?"Ligadas: você recebe um aviso a cada notícia nova (menos das 23h às 6h).":""}catch(e){b.hidden=true;st.textContent="Não consegui carregar as notificações agora."}};
+   st.textContent=m.ligado()?"Ligadas: você recebe um aviso a cada notícia nova (menos das 23h às 6h).":""}catch(e){$("#nBloco").hidden=true}};
  $("#nBot").onclick=async()=>{const b=$("#nBot"),st=$("#nSt");b.disabled=true;st.textContent="Um momento…";
   try{const m=await notif();if(m.ligado()){await m.desligar();st.textContent="Notificações desligadas."}else{await m.ligar();st.textContent="Pronto! Você vai receber um aviso a cada notícia nova."}}
   catch(e){st.textContent="Não deu certo: "+(e&&e.message?e.message:"tente de novo")+"."}
