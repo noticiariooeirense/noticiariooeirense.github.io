@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T15:14:00-03:00",
+ "atualizado": "2026-12-13T15:24:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -777,6 +777,12 @@
  ],
  "nacional": [
   {
+   "t": "Homem despenca de mais de 10 metros ao fazer fotos em cachoeira e é resgatado por força-tarefa após 6 horas em MS",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/13/homem-despenca-de-mais-de-10-metros-ao-fazer-fotos-em-cachoeira-e-e-resgatado-por-forca-tarefa-apos-6-horas-em-ms.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T15:16:00-03:00"
+  },
+  {
    "t": "Presidente da Comissão Europeia, Ursula von der Leyen parabeniza novo premiê de Israel e sinaliza retomada das relações",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/13/von-der-leyen-europa-israel.ghtml",
    "f": "g1",
@@ -949,12 +955,6 @@
    "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/13/vitoria-e-a-capital-do-brasil-com-maior-separacao-entre-brancos-e-pretos-diz-pesquisa.ghtml",
    "f": "g1",
    "dt": "2026-12-13T14:06:00-03:00"
-  },
-  {
-   "t": "TV Brasil celebra os 91 anos da cantora Alaíde Costa neste domingo",
-   "u": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-celebra-os-91-anos-da-cantora-alaide-costa-neste-domingo",
-   "f": "Agência Brasil",
-   "dt": "2026-12-13T14:05:00-03:00"
   }
  ]
 }
