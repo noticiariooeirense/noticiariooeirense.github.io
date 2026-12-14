@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T15:23:00-03:00",
+ "atualizado": "2026-12-14T15:30:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,10 +857,70 @@
  ],
  "nacional": [
   {
+   "t": "'Minha primeira experiência foi essa': sobrevivente de naufrágio no RS era estreante na pesca de atum em alto-mar",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/14/sobrevivente-naufragio-rs-pesca-atum.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T15:26:00-03:00"
+  },
+  {
+   "t": "'Lista da vergonha', reuniões em mandarim e mais: multinacional é alvo de ação de R$ 3 milhões por assédio a funcionários",
+   "u": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/14/lista-da-vergonha-multinacional-alvo-acao-assedio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T15:25:00-03:00"
+  },
+  {
+   "t": "Justiça condena sete pessoas por esquema de mineração ilegal que simulava obras de terraplanagem em MG",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/14/justica-condena-sete-pessoas-por-esquema-de-mineracao-ilegal-que-simulava-obras-de-terraplanagem-em-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T15:24:00-03:00"
+  },
+  {
+   "t": "Morte do cacique Raoni repercute na imprensa internacional",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/14/morte-do-cacique-raoni-repercute-na-imprensa-internacional.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T15:24:00-03:00"
+  },
+  {
+   "t": "Câmera flagra homem que fez criança de escudo humano após roubar celular e ferir pedreiro invadindo farmácia",
+   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/14/camera-flagra-homem-que-fez-crianca-de-escudo-humano-apos-roubar-celular-e-ferir-pedreiro-invadindo-farmacia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T15:24:00-03:00"
+  },
+  {
+   "t": "Uberlândia terá orçamento de quase R$ 6 bilhões em 2027; Saúde e Educação lideram divisão de recursos",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/14/uberlandia-tera-orcamento-de-quase-r-6-bilhoes-em-2027-saude-e-educacao-lideram-divisao-de-recursos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T15:22:00-03:00"
+  },
+  {
+   "t": "Titãs anuncia show acústico em Fortaleza com formação original em 2027; veja data e preços",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/14/titas-anuncia-show-acustico-em-fortaleza-com-formacao-original-em-2027.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T15:20:00-03:00"
+  },
+  {
+   "t": "Banhistas relatam ataques de piranhas em praia de água doce no Paraná",
+   "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/14/banhistas-relatam-ataques-de-piranhas-em-praia-de-agua-doce-no-parana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T15:20:00-03:00"
+  },
+  {
+   "t": "Marcelo Falcão é a principal atração do réveillon de Fernando de Noronha",
+   "u": "https://g1.globo.com/pe/pernambuco/blog/viver-noronha/post/2026/12/14/marcelo-falcao-e-a-principal-atracao-do-reveillon-de-fernando-de-noronha.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T15:20:00-03:00"
+  },
+  {
    "t": "Licenciamento ambiental: por que as regras pesam nas obras",
    "u": "https://www.cnnbrasil.com.br/branded-content/nacional/licenciamento-ambiental-por-que-as-regras-pesam-nas-obras/",
    "f": "CNN Brasil",
    "dt": "2026-12-14T15:20:00-03:00"
+  },
+  {
+   "t": "Polícia suspeita que homem encontrado morto com 30 perfurações em Piracaia conhecia assassino",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/14/policia-suspeita-que-homem-encontrado-morto-com-30-perfuracoes-em-piracaia-conhecia-assassino.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T15:19:00-03:00"
   },
   {
    "t": "Governo divulga calendário de pagamento do IPVA 2027 no Maranhão; veja a tabela completa",
@@ -959,6 +1019,12 @@
    "dt": "2026-12-14T15:01:00-03:00"
   },
   {
+   "t": "Cuidados Paliativos aproximam aluno da UNITAU da prática humanizada no HC-USP",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/unitau/universidade-do-futuro-unitau/noticia/2026/12/14/cuidados-paliativos-aproximam-aluno-da-unitau-da-pratica-humanizada-no-hc-usp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T15:00:00-03:00"
+  },
+  {
    "t": "Marca catarinense de chocolates apresenta coleção de Natal com sabores do Brasil",
    "u": "https://g1.globo.com/sc/santa-catarina/especial-publicitario/gaafer/noticia/2026/12/14/marca-catarinense-de-chocolates-apresenta-colecao-de-natal-com-sabores-do-brasil.ghtml",
    "f": "g1",
@@ -969,72 +1035,6 @@
    "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/14/inmet-emite-avisos-para-calor-extremo-tempestades-e-baixa-umidade-ventos-podem-chegar-a-100-kmh.ghtml",
    "f": "g1",
    "dt": "2026-12-14T15:00:00-03:00"
-  },
-  {
-   "t": "Adolescente morre após acidente envolvendo moto em Panorama",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/14/adolescentes-sao-socorridos-apos-acidente-envolvendo-moto-em-panorama.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T15:00:00-03:00"
-  },
-  {
-   "t": "Cuidados Paliativos aproximam aluno da UNITAU da prática humanizada no HC-USP",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/unitau/universidade-do-futuro-unitau/noticia/2026/12/14/cuidados-paliativos-aproximam-aluno-da-unitau-da-pratica-humanizada-no-hc-usp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T15:00:00-03:00"
-  },
-  {
-   "t": "Empresário é suspeito de matar a ex-companheira e de atirar contra o ex-sogro no interior do Ceará",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/14/empresario-e-suspeito-de-matar-a-ex-companheira.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T14:58:00-03:00"
-  },
-  {
-   "t": "Homem morre dentro de sede da PM após ser baleado e tentar buscar ajuda em SC, diz polícia",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/14/homem-morre-dentro-sede-pm-apos-baleado-tentar-buscar-ajuda-sc-suspeita-policia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T14:58:00-03:00"
-  },
-  {
-   "t": "Briga de ex-casal termina com mulher ferida a pauladas e homem esfaqueado em MG",
-   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/14/briga-de-ex-casal-termina-com-mulher-ferida-a-pauladas-e-homem-esfaqueado-em-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T14:57:00-03:00"
-  },
-  {
-   "t": "PM de folga ameaça funcionários de mercado com arma após ser impedido de entrar em loja fechada para comprar cerveja em SP",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/pm-de-folga-ameaca-funcionarios-de-mercado-com-arma-apos-ser-impedido-de-entrar-em-loja-ja-fechada-para-comprar-cerveja-em-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T14:57:00-03:00"
-  },
-  {
-   "t": "O testamento de Warren Buffett: De secretária a parceira de cartas, veja quem dividirá a fortuna do bilionário",
-   "u": "https://g1.globo.com/tecnologia/noticia/2026/12/14/o-testamento-de-warren-buffett.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T14:56:00-03:00"
-  },
-  {
-   "t": "Prefeito de Nova Lima defende contrapartidas para ampliar investimentos",
-   "u": "https://www.cnnbrasil.com.br/infra/prefeito-de-nova-lima-defende-contrapartidas-para-ampliar-investimentos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T14:55:00-03:00"
-  },
-  {
-   "t": "Drogas são encontradas em área de mata em Paraíba do Sul",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/14/drogas-sao-encontradas-em-area-de-mata-em-paraiba-do-sul.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T14:55:00-03:00"
-  },
-  {
-   "t": "Devolução de R$ 1,27 bilhão a consumidores da Comgás em SP é suspensa após decisão do STJ",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/devolucao-de-r-127-bilhao-a-consumidores-da-comgas-em-sp-e-suspensa-apos-decisao-do-stj.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T14:52:00-03:00"
-  },
-  {
-   "t": "Onda de ataques com IA atinge Nasa e outros órgãos dos EUA",
-   "u": "https://g1.globo.com/tecnologia/noticia/2026/12/14/onda-de-ataques-com-ia-atinge-nasa-e-outros-orgaos-dos-eua.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T14:51:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T15:23",
+ "fontes_vistas_em": "2026-12-14T15:30",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 15:23",
+  "em": "2026-12-14 15:30",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
