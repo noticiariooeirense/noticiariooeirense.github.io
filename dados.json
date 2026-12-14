@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T16:03:00-03:00",
+ "atualizado": "2026-12-14T16:10:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -673,36 +673,36 @@
    [
     "2026-12-14",
     26,
-    38,
-    "Garoa",
+    37,
+    "Sol com poucas nuvens",
     22
    ],
    [
     "2026-12-15",
     26,
-    38,
+    36,
     "Garoa",
     47
    ],
    [
     "2026-12-16",
-    27,
-    39,
+    26,
+    38,
     "Sol com muitas nuvens",
     20
    ],
    [
     "2026-12-17",
-    28,
-    40,
-    "Garoa",
+    27,
+    39,
+    "Sol com muitas nuvens",
     26
    ],
    [
     "2026-12-18",
-    26,
+    27,
     39,
-    "Garoa",
+    "Sol e pancadas de chuva",
     37
    ]
   ]
@@ -799,6 +799,13 @@
  "voz_t": "42e3f5dd10",
  "urgente": [
   {
+   "t": "Ônibus tomba em São Gonçalo e deixa quatro feridos na RJ-104",
+   "s": "Um ônibus da Viação Fagundes tombou na tarde desta segunda-feira (14), na RJ-104.",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/onibus-tomba-em-sao-goncalo-e-deixa-feridos-na-rj-104.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T16:05:00-03:00"
+  },
+  {
    "t": "Google lança assistente do Gemini que destaca e-mails urgentes e organiza a agenda",
    "s": "DeepSeek, ChatGPT e Gemini: qual é a melhor inteligência artificial?",
    "u": "https://g1.globo.com/tecnologia/noticia/2026/12/14/google-ia-email.ghtml",
@@ -846,16 +853,69 @@
    "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/14/onibus-com-trabalhadores-rurais-bate-em-caminhao-de-combustivel-e-pega-fogo-na-br-235-em-petrolina.ghtml",
    "f": "g1",
    "dt": "2026-12-14T11:23:00-03:00"
-  },
-  {
-   "t": "Colômbia inicia extradição de acusados de atentado a presidente",
-   "s": "Decisão foi anunciada pelo ministro da Justiça após tentativa de homicídio contra Abelardo de La Espriella",
-   "u": "https://www.cnnbrasil.com.br/internacional/colombia-inicia-extradicao-de-acusados-de-atentado-a-presidente/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T11:14:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "O que é o disco labial que se tornou símbolo do cacique Raoni?",
+   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/14/o-que-e-o-disco-labial-que-se-tornou-simbolo-do-cacique-raoni.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T16:08:00-03:00"
+  },
+  {
+   "t": "Motoristas de ônibus fazem paralisação na Avenida Amazonas, em BH, após audiência no TRT terminar sem acordo",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/14/motoristas-de-onibus-fazem-paralisacao-na-avenida-amazonas-em-bh-apos-audiencia-no-trt-terminar-sem-acordo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T16:06:00-03:00"
+  },
+  {
+   "t": "Ônibus tomba em São Gonçalo e deixa quatro feridos na RJ-104",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/onibus-tomba-em-sao-goncalo-e-deixa-feridos-na-rj-104.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T16:05:00-03:00"
+  },
+  {
+   "t": "Dona de uma das maiores stablecoins do mundo, Circle pede licença ao BC e prepara escritório no Brasil",
+   "u": "https://g1.globo.com/economia/noticia/2026/12/14/dona-de-uma-das-maiores-stablecoins-do-mundo-circle-pede-licenca-ao-bc-e-prepara-escritorio-no-brasil.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T16:05:00-03:00"
+  },
+  {
+   "t": "Relembre as últimas visitas de celebridades ao cacique Raoni",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/relembre-as-ultimas-visitas-de-celebridades-ao-cacique-raoni.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T16:05:00-03:00"
+  },
+  {
+   "t": "Por que a educação em saúde bucal deve começar na infância?",
+   "u": "https://g1.globo.com/pr/parana/especial-publicitario/colegio-integrado/noticia/2026/12/14/por-que-a-educacao-em-saude-bucal-deve-comecar-na-infancia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T16:04:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: BPD de segunda-feira, 14 de dezembro de 2026",
+   "u": "https://g1.globo.com/pa/para/edicao/2026/12/14/videos-bpd-de-segunda-feira-14-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T16:01:00-03:00"
+  },
+  {
+   "t": "'Piscinões' da Marginal Botafogo e Cascavel: obras têm nova data para início",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/14/piscinoes-da-marginal-botafogo-e-cascavel-obras-tem-nova-data-para-inicio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T16:01:00-03:00"
+  },
+  {
+   "t": "Como Raoni fez com que o resto do mundo passasse a se importar com a Amazônia",
+   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/14/como-raoni-fez-com-que-o-resto-do-mundo-passasse-a-se-importar-com-a-amazonia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T16:00:00-03:00"
+  },
+  {
+   "t": "Salários de juízes aumentaram em 23 tribunais após decisão do STF sobre penduricalhos, diz estudo",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/14/salarios-de-juizes-aumentaram-em-23-tribunais-apos-decisao-do-stf-sobre-penduricalhos-diz-estudo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T16:00:00-03:00"
+  },
   {
    "t": "Sesc-MA abre seletivo com duas vagas para professores de Canto e Violão/Guitarra em São Luís",
    "u": "https://g1.globo.com/ma/maranhao/concursos-e-emprego/noticia/2026/12/14/sesc-ma-abre-seletivo-com-duas-vagas-para-professores-de-canto-e-violaoguitarra-em-sao-luis.ghtml",
@@ -975,66 +1035,6 @@
    "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/14/mppe-apura-aditivos-de-r-95-milhoes-na-iluminacao-natalina-de-caruaru.ghtml",
    "f": "g1",
    "dt": "2026-12-14T15:45:00-03:00"
-  },
-  {
-   "t": "Pai morre afogado após ser arrastado por correnteza enquanto brincava com filho em praia de Ubatuba",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/14/pai-morre-afogado-apos-ser-arrastado-por-correnteza-enquanto-brincava-com-filho-em-praia-de-ubatuba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T15:44:00-03:00"
-  },
-  {
-   "t": "Paradinhas de Natal da Acipi começam nesta segunda-feira (14)",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/especial-publicitario/acipi/associacao-comercial-e-industrial-de-piracicaba/noticia/2026/12/14/paradinhas-de-natal-da-acipi-comecam-nesta-segunda-feira-14.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T15:44:00-03:00"
-  },
-  {
-   "t": "Ministério dos Povos Indígenas manifesta pesar pela morte de Raoni: 'dedicou sua vida à proteção da floresta amazônica'",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/14/ministerio-dos-povos-indigenas-manifesta-pesar-pela-morte-de-raoni-dedicou-sua-vida-a-protecao-da-floresta-amazonica.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T15:43:00-03:00"
-  },
-  {
-   "t": "Detran-MS acaba com exigência de vistoria para emitir segunda via do CRV e reduz custo em 80%",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/detran-ms-acaba-com-exigencia-de-vistoria-para-emitir-segunda-via-do-crv-e-reduz-custo-em-80percent.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T15:42:00-03:00"
-  },
-  {
-   "t": "CNBB pede debate público sobre PL da Misoginia antes de votação",
-   "u": "https://www.cnnbrasil.com.br/politica/cnbb-pede-debate-publico-sobre-pl-da-misoginia-antes-de-votacao/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T15:41:00-03:00"
-  },
-  {
-   "t": "Casos confirmados de Mpox passam de 9 para 42 em menos de um mês no Maranhão",
-   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/14/casos-confirmados-de-mpox-passam-de-9-para-42-em-menos-de-um-mes-no-maranhao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T15:41:00-03:00"
-  },
-  {
-   "t": "Raoni enfrentava um câncer avançado e morreu de sepse; entenda o quadro de saúde do cacique",
-   "u": "https://g1.globo.com/saude/noticia/2026/12/14/morre-cacique-raoni-entenda-o-quadro-de-saude.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T15:40:00-03:00"
-  },
-  {
-   "t": "Bracell promove acesso à cultura com apresentação teatral em escola rural",
-   "u": "https://g1.globo.com/sp/bauru-marilia/especial-publicitario/bracell-fazer-a-diferenca-em-cada-detalhe/noticia/2026/12/14/bracell-promove-acesso-a-cultura-com-apresentacao-teatral-em-escola-rural.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T15:40:00-03:00"
-  },
-  {
-   "t": "Raoni usou influência e fama na luta por indígenas e proteção de florestas",
-   "u": "https://www.cnnbrasil.com.br/nacional/raoni-usou-influencia-e-fama-na-luta-por-indigenas-e-protecao-de-florestas/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T15:37:00-03:00"
-  },
-  {
-   "t": "Incêndio destrói salas da Câmara de Vereadores do município de Serra do Navio, no AP",
-   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/14/incendio-destroi-camara-de-vereadores-do-municipio-de-serra-do-navio-no-ap.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T15:37:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T16:03",
+ "fontes_vistas_em": "2026-12-14T16:10",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 16:03",
+  "em": "2026-12-14 16:10",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
