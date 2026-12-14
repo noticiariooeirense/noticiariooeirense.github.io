@@ -1,6 +1,23 @@
 {
- "atualizado": "2026-12-14T10:40:00-03:00",
+ "atualizado": "2026-12-14T10:48:00-03:00",
  "noticias": [
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-14",
+   "h": "10h45",
+   "t": "Alexandr Fier conquista em Teresina o sexto título brasileiro de xadrez absoluto",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "Folha Piauí",
+   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWmtPMFFsSDBHWDlmOHc0R0o0S2E4VE1kZ3prNTU5b19xU3ZUQVlOOENGXzN0Z1dMR0V3dkpHX1lJeEJHMS1wUjZqVG9tdXc5N0VQU1dydFM5bGxrRGlMRVo1dG1jcWdDQXZZZWhUTTVURC15TW56T0VzV2pRaS1kbWtmaDYtUUtNOEkzVlZMZzUwVjhub3JmVS1CWGRESE40dEdWdzZxWEJVMms?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 130,
+   "p": "n/130-alexandr-fier-conquista-em-teresina-o-sexto-titulo-brasileiro-de-xadre.html",
+   "pi": "n/130-a2.jpg",
+   "ig": "n/130-ig.jpg",
+   "sv": "n/130.svg"
+  },
   {
    "c": "Política",
    "lo": 1,
@@ -131,23 +148,6 @@
    "pi": "n/120-a2.jpg",
    "ig": "n/120-ig.jpg",
    "sv": "n/120.svg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-13",
-   "h": "10h45",
-   "t": "Piauiense João Vitor Leite termina Brasileiro de Xadrez entre os 14 melhores do país",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "GP1",
-   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbVZlM0ZuZ2R5aG5iUnFRUWpWbm82MFZaQ2E0VVZ0Z1JFbndHUE1oU2Rrczh6eEJ4eVRoa3NjWkJwREh6cDVaRlZuUUZ0MUpTRHp0RTlya1pmQkdZMEhrQnBKWG5sRjEtYjByV3d2QXFlR1pDNFA2dldXUlBTQ1h4cWlsYy11RkRsSmk1Yks5am5HMDUzYzdreGNOb05zcFRnellXYmt0NE5pQWtycTV1Y0NTanRLdFlWX25sbW5PN2ZtWHRjbGtKbHlIYTVZRjRlMmUyaTZjYTBHT0psOWlHVdIB5gFBVV95cUxOdWNWTk8xUjBBNmJXZ3ZYc1M5ZkZ4bGNCWFN5TC1ZSEVRMW95MUNDc0RVUk5uZThCQm1lbVh6U3dMZnRRaWdxMUlNRTJKeTlUbjQ3YlpmV0QyeGlBQ2djSkt6eTJpTnRPTE9aczNpSW9aazJfem80QkRIeG9mdXZSYnJmNnh6U2pNUDZyUUg1bDl1YU9NQnhjbG1VS1RhY2VtR0lGbkJ3dWthOTZIdW41ek51eG92eXJQZWd6TkdsZzBpSEh6VTdkd1lkUUpXWl94VGVxOFd5NGpROFRIUVZkZWgyQ2ZSZw?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 122,
-   "p": "n/122-piauiense-joao-vitor-leite-termina-brasileiro-de-xadrez-entre-os-14-me.html",
-   "pi": "n/122-a2.jpg",
-   "ig": "n/122-ig.jpg",
-   "sv": "n/122.svg"
   },
   {
    "c": "Região",
@@ -695,14 +695,14 @@
     "2026-12-17",
     28,
     40,
-    "Sol com muitas nuvens",
+    "Garoa",
     31
    ],
    [
     "2026-12-18",
-    28,
+    26,
     39,
-    "Sol com muitas nuvens",
+    "Garoa",
     39
    ]
   ]
@@ -799,6 +799,20 @@
  "voz_t": "8797136326",
  "urgente": [
   {
+   "t": "Ataque a tiros em bar deixa um morto e três feridos no interior de SP",
+   "s": "Homem é morto e três ficam feridos após ataque a tiros em bar de Aguaí Um homem de 47 anos morreu e outras três pessoas ficaram feridas após um ataque a tiros...",
+   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/14/ataque-a-tiros-em-bar-deixa-um-morto-e-tres-feridos-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:38:00-03:00"
+  },
+  {
+   "t": "Ataque armado na Colômbia deixa 13 mortos e sete feridos, diz presidente",
+   "s": "Homens em duas caminhonetes dispararam contra pessoas reunidas em uma casa no departamento de Cauca",
+   "u": "https://www.cnnbrasil.com.br/internacional/ataque-armado-na-colombia-deixa-mortos-e-sete-feridos-diz-presidente/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T10:26:00-03:00"
+  },
+  {
    "t": "VÍDEO mostra explosão em centro de detenção do Iêmen após ataque saudita",
    "s": "A Al Masirah TV, mídia controlada pelos Houthis, grupo extremista do Iêmen, exibiu imagens de um ataque aéreo realizada na sexta-feira (11) contra um centro de...",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/14/video-mostra-explosao-em-centro-de-detencao-do-iemen-apos-ataque-saudita.ghtml",
@@ -813,6 +827,20 @@
    "dt": "2026-12-14T10:19:00-03:00"
   },
   {
+   "t": "Três pessoas morrem e duas ficam feridas após acidente na BR-364 em RO",
+   "s": "Acidente da Br-364 em RO Reprodução/Internet Um acidente entre um carro e uma caminhonete deixou três pessoas mortas e duas gravemente feridas na noite de...",
+   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/14/tres-pessoas-morrem-e-duas-ficam-feridas-apos-acidente-na-br-364-em-ro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:09:00-03:00"
+  },
+  {
+   "t": "Incêndio de grandes proporções atinge região da 25 de Março, em SP; acompanhe",
+   "s": "Incêndio de grandes proporções atinge região da 25 de Março, em SP; acompanhe Quatro imóveis foram atingidos pelas chamas e um prédio de sete andares corre...",
+   "u": "https://g1.globo.com/sp/sao-paulo/ao-vivo/fogo-25-marco.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:06:00-03:00"
+  },
+  {
    "t": "Polícia de cidade dos EUA renuncia após agressão de agente contra idosa",
    "s": "Todos os quatro agentes de Howe deixaram os cargos depois que um policial usou arma de choque e spray de pimenta em uma mulher de 70 anos",
    "u": "https://www.cnnbrasil.com.br/internacional/policia-de-cidade-dos-eua-renuncia-apos-agressao-de-agente-contra-idosa/",
@@ -825,37 +853,93 @@
    "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/terremoto-na-china-mata-pelo-menos-61-pessoas-e-danifica-casas",
    "f": "Agência Brasil",
    "dt": "2026-12-14T09:39:00-03:00"
-  },
-  {
-   "t": "Acidente com carro deixa três mortos e três feridos no Ceará",
-   "s": "Acidente com carro deixa três mortos e três feridos em Quixadá Um acidente com um carro deixou três pessoas mortas e outras três feridas CE-265, em Quixadá, no...",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/14/acidente-com-carro-deixa-tres-mortos-e-tres-feridos-no-ceara.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:29:00-03:00"
-  },
-  {
-   "t": "El Niño provoca emergências no Peru e no Equador; dengue deixa 193 mortos e chuvas matam 63",
-   "s": "Enfermeira cobre a cama de paciente com dengue com mosquiteiro no Hospital EsSalud II Ramon Castilla em Cercado de Lima Connie FRANCE / AFP Os governos do Peru...",
-   "u": "https://g1.globo.com/saude/noticia/2026/12/14/peru-declara-emergencia-sanitaria-por-surto-de-dengue-associado-a-efeitos-do-el-nino.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:28:00-03:00"
-  },
-  {
-   "t": "Incêndio de grandes proporções atinge região da 25 de Março, em SP; acompanhe",
-   "s": "Incêndio de grandes proporções atinge região da 25 de Março, em SP; acompanhe Seis imóveis foram atingidos pelas chamas, incluindo um prédio de sete andares...",
-   "u": "https://g1.globo.com/sp/sao-paulo/ao-vivo/fogo-25-marco.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:27:00-03:00"
-  },
-  {
-   "t": "Três pessoas morrem e seis ficam feridas em acidentes nas rodovias estaduais de SE no fim de semana",
-   "s": "Pedrestre morre atropelado em Simão Dias.",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/14/acidentes-nas-rodovias-estaduais-de-se-no-fim-de-semana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:14:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Cuiabá é a capital menos desigual do Brasil, aponta IBGE",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/cuiaba-e-a-capital-menos-desigual-do-brasil-aponta-ibge.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:42:00-03:00"
+  },
+  {
+   "t": "Thiago Monteiro anuncia aposentadoria e João Fonseca reage: “Monstro”",
+   "u": "https://www.cnnbrasil.com.br/esportes/tenis/thiago-monteiro-anuncia-aposentadoria-e-joao-fonseca-reage-monstro/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T10:42:00-03:00"
+  },
+  {
+   "t": "Motoristas são resgatados após batida entre carros na Avenida do Povo, em Taubaté",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/14/motoristas-sao-resgatados-apos-batida-entre-carros-na-avenida-do-povo-em-taubate.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:41:00-03:00"
+  },
+  {
+   "t": "Ciclista fica em estado grave após ser atingido por carro e cair em córrego em Ribeirão Preto, SP",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/14/ciclista-fica-em-estado-grave-apos-ser-atingido-por-carro-e-cair-em-corrego-em-ribeirao-preto-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:41:00-03:00"
+  },
+  {
+   "t": "Enquete da TV Integração: O que não pode faltar em uma decoração de Natal?",
+   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/14/enquete-da-tv-integracao-o-que-nao-pode-faltar-em-uma-decoracao-de-natal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:40:00-03:00"
+  },
+  {
+   "t": "Cinco trechos de rodovias são liberados após chuvas em MS; veja quais",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/cinco-trechos-de-rodovias-sao-liberados-apos-chuvas-em-ms-veja-quais.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:39:00-03:00"
+  },
+  {
+   "t": "Ataque a tiros em bar deixa um morto e três feridos no interior de SP",
+   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/14/ataque-a-tiros-em-bar-deixa-um-morto-e-tres-feridos-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:38:00-03:00"
+  },
+  {
+   "t": "Surfista de 24 anos morre após se afogar na praia de Miami, em Natal",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/14/homem-morte-afogamento-praia-miami-natal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:38:00-03:00"
+  },
+  {
+   "t": "Escala 5x2: veja como empresas do Tocantins estão se preparando para mudança",
+   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/14/escala-5x2-veja-como-empresas-do-tocantins-estao-se-preparando-para-mudanca.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:38:00-03:00"
+  },
+  {
+   "t": "Israel sinaliza retomar diálogo com Brasil após saída de Netanyahu",
+   "u": "https://www.cnnbrasil.com.br/internacional/israel-sinaliza-retomar-dialogo-com-brasil-apos-saida-de-netanyahu/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T10:38:00-03:00"
+  },
+  {
+   "t": "Trio é preso com 600 kg de cassiterita ao tentar fugir de fiscalização na BR-174 em Roraima",
+   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/14/trio-e-preso-com-600-kg-de-cassiterita-ao-tentar-fugir-de-fiscalizacao-na-br-174-em-roraima.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:37:00-03:00"
+  },
+  {
+   "t": "Saiba quem era mulher que morreu em tombamento de ônibus na Serra das Araras",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/14/saiba-quem-era-mulher-que-morreu-em-tombamento-de-onibus-na-serra-das-araras.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:37:00-03:00"
+  },
+  {
+   "t": "Cantelle oferece internet via satélite gratuita em 100% da frota",
+   "u": "https://g1.globo.com/pr/parana/especial-publicitario/cantelle/noticia/2026/12/14/cantelle-oferece-internet-via-satelite-gratuita-em-100percent-da-frota.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:37:00-03:00"
+  },
+  {
+   "t": "Mau cheiro de escombros de supermercado incomoda trabalhadores e pacientes em BH após incêndio",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/14/mau-cheiro-de-escombros-de-supermercado-incomoda-trabalhadores-e-pacientes-em-bh-apos-incendio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:37:00-03:00"
+  },
   {
    "t": "Corpo de sergipano que morreu atingido por raio em SP é sepultado em São Domingos",
    "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/14/corpo-de-sergipano-que-morreu-atingido-por-raio-em-sp-e-sepultado-em-sao-domingos.ghtml",
@@ -891,6 +975,12 @@
    "u": "https://g1.globo.com/go/goias/noticia/2026/12/14/perto-da-chapada-dos-veadeiros-e-previsao-de-2-mil-postos-de-trabalho-veja-projeto-de-mineradora-que-preve-investir-r-417-bilhoes-em-terras-raras.ghtml",
    "f": "g1",
    "dt": "2026-12-14T10:28:00-03:00"
+  },
+  {
+   "t": "Ataque armado na Colômbia deixa 13 mortos e sete feridos, diz presidente",
+   "u": "https://www.cnnbrasil.com.br/internacional/ataque-armado-na-colombia-deixa-mortos-e-sete-feridos-diz-presidente/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T10:26:00-03:00"
   },
   {
    "t": "Graduação em Odontologia: Facop une tecnologia, prática e apoio ao aluno",
@@ -945,96 +1035,6 @@
    "u": "https://g1.globo.com/politica/noticia/2026/12/14/durigan-diz-que-governo-deve-encaminhar-projeto-para-combater-supersalarios-ao-congresso-nesta-segunda.ghtml",
    "f": "g1",
    "dt": "2026-12-14T10:12:00-03:00"
-  },
-  {
-   "t": "'Caminho não é aquisição pela Caixa', diz Dario Durigan sobre federalização do BRB",
-   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/14/caixa-dario-durigan-federalizacao-do-brb.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:10:00-03:00"
-  },
-  {
-   "t": "Firjan SENAI abre inscrições para cursos gratuitos em Três Rios",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/14/firjan-senai-abre-inscricoes-para-cursos-gratuitos-em-tres-rios.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:10:00-03:00"
-  },
-  {
-   "t": "Três pessoas morrem e duas ficam feridas após acidente na BR-364 em RO",
-   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/14/tres-pessoas-morrem-e-duas-ficam-feridas-apos-acidente-na-br-364-em-ro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:09:00-03:00"
-  },
-  {
-   "t": "Mãe perde 60% do couro cabeludo após ser arrastada e agredida pelo filho em Uberlândia",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/14/mae-perde-60percent-do-couro-cabeludo-apos-ser-arrastada-e-agredida-pelo-filho-em-uberlandia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:09:00-03:00"
-  },
-  {
-   "t": "Polícia faz operação para interditar clínica psiquiátrica suspeita de maus-tratos em Jacarepaguá",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/policia-faz-operacao-clinica-psiquiatrica-jacarepagua.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:07:00-03:00"
-  },
-  {
-   "t": "Incêndio de grandes proporções atinge região da 25 de Março, em SP; acompanhe",
-   "u": "https://g1.globo.com/sp/sao-paulo/ao-vivo/fogo-25-marco.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:06:00-03:00"
-  },
-  {
-   "t": "Multas por dirigir com CNH vencida somam R$ 60 milhões em 2026; veja prazo para renovação",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/14/multas-cnh-vencida-prazo-renovacao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:05:00-03:00"
-  },
-  {
-   "t": "Temporal alaga ruas, destelha casas e faz rios transbordarem no Noroeste Fluminense",
-   "u": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/14/temporal-alaga-ruas-destelha-casas-e-faz-rios-transbordarem-no-noroeste-fluminense.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:03:00-03:00"
-  },
-  {
-   "t": "Trabalhadores que tomavam água barrenta em alojamento com banheiro quebrado vão receber R$ 15 mil em indenizações",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/14/trabalhadores-que-tomavam-agua-barrenta-em-alojamento-com-banheiro-quebrado-vao-receber-r-15-mil-em-indenizacoes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:01:00-03:00"
-  },
-  {
-   "t": "Votuporanga encerra 2026 com conquistas históricas e sonhos realizados",
-   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/especial-publicitario/prefeitura-de-votuporanga/noticia/2026/12/14/votuporanga-encerra-2026-com-conquistas-historicas-e-sonhos-realizados.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:01:00-03:00"
-  },
-  {
-   "t": "BYD tem na Bahia a maior fábrica de carros elétricos da América Latina",
-   "u": "https://g1.globo.com/carros/noticia/2026/12/14/perfil-byd.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:00:00-03:00"
-  },
-  {
-   "t": "Paraíba tem mais de 2,3 mil vagas de emprego oferecidas pelos Sines",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/14/paraiba-tem-mais-de-23-mil-vagas-de-emprego-oferecidas-pelos-sines.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:00:00-03:00"
-  },
-  {
-   "t": "Pinda revitaliza entrada da cidade e inaugura mosaico da padroeira",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/prefeitura-de-pindamonhangaba/mais-noticias-pinda/noticia/2026/12/14/pinda-revitaliza-entrada-da-cidade-e-inaugura-mosaico-da-padroeira.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:00:00-03:00"
-  },
-  {
-   "t": "G20: carne bovina e soja estão no centro dos interesses do agro brasileiro",
-   "u": "https://www.cnnbrasil.com.br/agro/g20-carne-bovina-e-soja-estao-no-centro-dos-interesses-do-agro-brasileiro/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T09:59:00-03:00"
-  },
-  {
-   "t": "Kremlin diz que Putin falará ao G20, mas não sobre a Ucrânia",
-   "u": "https://www.cnnbrasil.com.br/internacional/kremlin-diz-que-putin-falara-ao-g20-mas-nao-sobre-a-ucrania/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T09:58:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T10:40",
+ "fontes_vistas_em": "2026-12-14T10:48",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 10:40",
+  "em": "2026-12-14 10:48",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
