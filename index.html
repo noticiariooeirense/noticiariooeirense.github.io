@@ -38,13 +38,18 @@ a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:po
 .serif{font-family:Newsreader,Georgia,"Times New Roman",serif}
 /* topo */
 .top{background:var(--navy);color:#fff;position:sticky;top:0;z-index:50;box-shadow:0 8px 24px rgba(11,31,77,.25)}
-.bar{display:flex;align-items:center;gap:14px;min-height:64px}
-.logo{display:flex;align-items:center;gap:10px;flex:none}
-.logo img{width:40px;height:40px;border-radius:10px;box-shadow:0 0 0 2px var(--ouro)}
-.logo span{font:800 1.5rem/1 Newsreader,Georgia,serif;font-size:clamp(1.2rem,4.6vw,1.7rem);letter-spacing:-.02em}.logo b{color:var(--ouro);font-weight:800}
+.bar{display:flex;align-items:center;gap:10px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;flex:0 1 auto;min-width:0;overflow:hidden}
+.logo img{flex:none;width:40px;height:40px;border-radius:10px;box-shadow:0 0 0 2px var(--ouro)}
+.logo span{font:800 1.5rem/1.1 Newsreader,Georgia,serif;font-size:clamp(1rem,4.2vw,1.7rem);letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}.logo b{color:var(--ouro);font-weight:800}
 .hoje{margin-left:auto;font-size:.8125rem;color:#c9d4ee;text-align:right;line-height:1.3}.hoje b{color:#fff;font-size:1rem}
-.ic{width:42px;height:42px;display:grid;place-items:center;border-radius:12px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18)}
+.ic{flex:none;width:42px;height:42px;display:grid;place-items:center;border-radius:12px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18)}
 .ic:hover{background:rgba(255,255,255,.2)}
+@media(max-width:640px){#abreBusca{margin-left:auto}}
+@media(max-width:480px){.logo{flex-shrink:0;overflow:visible}.logo span{font-size:1.15rem;line-height:1.05;white-space:nowrap;overflow:visible;text-overflow:clip}.logo span b{display:block}}
+.ic.conta{width:auto;padding:0 12px;display:flex;align-items:center;gap:6px;font-weight:700;font-size:.875rem;color:#fff}
+.top{padding-top:env(safe-area-inset-top,0px)}
+@media(max-width:359px){.ic.conta span{display:none}.ic.conta{width:42px;padding:0;justify-content:center}}
 .busca{padding:0 0 12px}.busca input{width:100%;font:16px Inter,sans-serif;padding:12px 14px;border-radius:12px;border:0;color:var(--ink)}
 .nav{border-top:1px solid rgba(255,255,255,.12);background:var(--navy2)}
 .nav ul{list-style:none;margin:0;padding:0;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}.nav ul::-webkit-scrollbar{display:none}
@@ -216,7 +221,7 @@ footer{background:#07122e}
   <a class="logo" href="./" aria-label="Noticiário Oeirense, página inicial"><img src="no-icone-192.png" alt=""><span>Noticiário <b>Oeirense</b></span></a>
   <div class="hoje" id="hoje"></div>
   <button class="ic" id="abreBusca" type="button" aria-label="Buscar notícias" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
-  <a class="ic" href="conta.html" aria-label="Minha conta"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></a>
+  <a class="ic conta" href="conta.html" aria-label="Entrar ou ver minha conta"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span>Entrar</span></a>
  </div>
  <div class="w busca" id="busca" hidden><label class="sr" for="q">Buscar notícias</label><input id="q" type="search" placeholder="Buscar notícias (ex.: escola, prefeitura, chuva)" autocomplete="off"></div>
  <nav class="nav" aria-label="Editorias"><div class="w"><ul id="eds"></ul></div></nav>
