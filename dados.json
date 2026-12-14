@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T13:39:00-03:00",
+ "atualizado": "2026-12-14T13:46:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,30 @@
  ],
  "nacional": [
   {
+   "t": "AO VIVO: Assista ao JAC1 com Murilo Lima",
+   "u": "https://g1.globo.com/ac/acre/ao-vivo/ao-vivo-assista-ao-jac1-com-murilo-lima.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T13:42:00-03:00"
+  },
+  {
+   "t": "Jovem é preso suspeito de estupro coletivo de adolescente de 16 anos em Teresina",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/jovem-preso-suspeito-teresina.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T13:42:00-03:00"
+  },
+  {
+   "t": "Moradores montam decoração de Natal com materiais reaproveitados em Natividade",
+   "u": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/14/moradores-montam-decoracao-de-natal-com-materiais-reaproveitados-em-natividade.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T13:40:00-03:00"
+  },
+  {
+   "t": "Donas de casas de bronze são denunciadas à Justiça por expor clientes a riscos de queimaduras em cabines, em Roraima",
+   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/14/donas-de-casas-de-bronze-sao-denunciadas-a-justica-por-expor-clientes-a-riscos-de-queimaduras-em-cabines-em-roraima.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T13:33:00-03:00"
+  },
+  {
    "t": "Reunião com comerciantes anuncia alteração no horário de funcionamento",
    "u": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/prefeitura-municipal-de-rio-das-ostras-rio-das-ostras-trabalho-e-responsabilidade/noticia/2026/12/14/reuniao-com-comerciantes-anuncia-alteracao-no-horario-de-funcionamento.ghtml",
    "f": "g1",
@@ -1011,30 +1035,6 @@
    "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/nasa-esta-entre-as-80-vitimas-da-nova-onda-de-ataques-hackers-feitos-com-ia/",
    "f": "CNN Brasil",
    "dt": "2026-12-14T13:07:00-03:00"
-  },
-  {
-   "t": "Mais de 30 metros de altura e queda em segundos: gameleira que caiu sobre padaria e hospital mal tinha raízes; vídeo",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/14/mais-de-30-metros-de-altura-e-queda-em-segundos-gameleira-que-caiu-sobre-padaria-e-hospital-mal-tinha-raizes-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T13:06:00-03:00"
-  },
-  {
-   "t": "Previsão do tempo hoje para o Recife (PE): sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
-   "u": "https://g1.globo.com/pe/pernambuco/previsao-do-tempo/noticia/2026/12/14/previsao-do-tempo-hoje-para-o-recife-pe-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T13:06:00-03:00"
-  },
-  {
-   "t": "Viatura do DNIT é atingida por carro durante atendimento na BR-324, na Bahia",
-   "u": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/14/viatura-do-dnit-e-atingida-por-carro-durante-atendimento-na-br-324-na-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T13:05:00-03:00"
-  },
-  {
-   "t": "Criminoso usa carro em marcha à ré para invadir açougue em Mogi das Cruzes",
-   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/14/criminoso-usa-carro-em-marcha-a-re-para-invadir-acougue-em-mogi-das-cruzes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T13:05:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T13:39",
+ "fontes_vistas_em": "2026-12-14T13:46",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 13:39",
+  "em": "2026-12-14 13:46",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
