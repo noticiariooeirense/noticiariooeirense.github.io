@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T01:06:00-03:00",
+ "atualizado": "2026-12-14T01:32:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -783,6 +783,13 @@
  "voz_t": "0a39c1d75c",
  "urgente": [
   {
+   "t": "Índia mobiliza resgate após explosão em mina deixar 40 trabalhadores presos",
+   "s": "Governo indiano mobiliza forças nacionais e estaduais, equipes médicas e companhias de mineração para atuar nas buscas e investigar as causas do acidente",
+   "u": "https://www.cnnbrasil.com.br/internacional/india-mobiliza-resgate-apos-explosao-em-mina-deixar-40-trabalhadores-presos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T01:07:00-03:00"
+  },
+  {
    "t": "Égua escolhida para ter filhote com Cavalo Caramelo, símbolo da enchente no RS, engorda 30 kg e se prepara para reprodução",
    "s": "'Hora Extra': como está a companheira de Caramelo 10 dias após chegada 🐴 A família do Cavalo Caramelo ainda não aumentou, mas os preparativos para a chegada de...",
    "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/14/egua-escolhida-filhote-cavalo-caramelo-simbolo-enchente-rs-reproducao.ghtml",
@@ -830,16 +837,21 @@
    "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/oscar-do-turismo-rio-e-eleito-melhor-destino-de-praia-sul-americano",
    "f": "Agência Brasil",
    "dt": "2026-12-13T13:28:00-03:00"
-  },
-  {
-   "t": "Dupla invade farmácia no Acre, faz funcionários reféns e acaba presa pela PM",
-   "s": "Assalto ocorreu neste domingo (13) no bairro Floresta, em Rio Branco Pedro Marcelo/Rede Amazônica Acre Dois homens foram presos pela Polícia Militar do Acre...",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/13/dupla-e-presa-apos-assalto-em-farmacia-no-acre.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T12:16:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Índia mobiliza resgate após explosão em mina deixar 40 trabalhadores presos",
+   "u": "https://www.cnnbrasil.com.br/internacional/india-mobiliza-resgate-apos-explosao-em-mina-deixar-40-trabalhadores-presos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T01:07:00-03:00"
+  },
+  {
+   "t": "Trump sugere Ivanka como próxima embaixadora na ONU; filha recusa",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/14/trump-sugere-ivanka-como-proxima-embaixadora-na-onu.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T01:06:00-03:00"
+  },
   {
    "t": "Duas apostas que acertaram a quina da Mega-Sena foram feitas na mesma lotérica do Paraná: 'Surpresa para nós também', diz gerente",
    "u": "https://g1.globo.com/pr/parana/noticia/2026/12/14/apostas-que-acertaram-a-quina-da-mega-sena-mesma-loterica-parana.ghtml",
@@ -1007,18 +1019,6 @@
    "u": "https://g1.globo.com/go/goias/transito/noticia/2026/12/13/acidente-mata-homem-e-parte-carro-ao-meio-em-goias-fotos.ghtml",
    "f": "g1",
    "dt": "2026-12-13T21:57:00-03:00"
-  },
-  {
-   "t": "Morre Paul Martin, ex-primeiro-ministro do Canadá, aos 88 anos",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/13/paul-martin-morre.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T21:43:00-03:00"
-  },
-  {
-   "t": "Tati Machado e marido falam sobre chegada de Rafael após perda do primeiro filho: 'O sonho acontecendo'",
-   "u": "https://g1.globo.com/fantastico/noticia/2026/12/13/tati-machado-e-marido-falam-sobre-chegada-de-rafael-apos-perda-do-primeiro-filho-o-sonho-acontecendo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T21:37:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1049,7 +1049,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T01:06",
+ "fontes_vistas_em": "2026-12-14T01:32",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1063,7 +1063,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 01:06",
+  "em": "2026-12-14 01:32",
   "no_ar": 39,
   "esperando": 1,
   "removidas": 0,
