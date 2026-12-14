@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T17:19:00-03:00",
+ "atualizado": "2026-12-14T17:26:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,10 +857,40 @@
  ],
  "nacional": [
   {
+   "t": "Famosos lamentam a morte de Cacique Raoni, aos 94 anos",
+   "u": "https://www.cnnbrasil.com.br/pop/celebridades/famosos-lamentam-a-morte-de-cacique-raoni-aos-94-anos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T17:23:00-03:00"
+  },
+  {
+   "t": "FBI derruba grupo hacker que teria atacado hospitais e escolas dos EUA",
+   "u": "https://www.cnnbrasil.com.br/internacional/fbi-derruba-grupo-hacker-que-teria-atacado-hospitais-e-escolas-dos-eua/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T17:20:00-03:00"
+  },
+  {
+   "t": "Bebê vindo do Acre engasgado com milho de pipoca retira grão do pulmão e se recupera em UTI",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/14/bebe-acre-engasgado-milho-pipoca.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T17:19:00-03:00"
+  },
+  {
    "t": "Governo muda projeto para ampliar MT-251 e mantém túnel no Portão do Inferno",
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/governo-muda-projeto-para-ampliar-mt-251-e-mantem-tunel-no-portao-do-inferno.ghtml",
    "f": "g1",
    "dt": "2026-12-14T17:18:00-03:00"
+  },
+  {
+   "t": "Protecionismo não nos torna mais competitivos, diz Xi Jinping no G20",
+   "u": "https://www.cnnbrasil.com.br/internacional/protecionismo-nao-nos-torna-mais-competitivos-diz-xi-jinping-no-g20/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T17:17:00-03:00"
+  },
+  {
+   "t": "Consumidores cobram de Lula tarifa de Itaipu de até US$ 9 em 2027",
+   "u": "https://www.cnnbrasil.com.br/infra/consumidores-cobram-de-lula-tarifa-de-itaipu-de-ate-us-9-em-2027/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T17:15:00-03:00"
   },
   {
    "t": "Prefeitura no TO lança edital de concurso público para a Educação com salário de até R$ 5,1 mil",
@@ -905,10 +935,22 @@
    "dt": "2026-12-14T17:10:00-03:00"
   },
   {
+   "t": "Palmeiras ou Flamengo na liderança? Conmebol atualiza ranking de clubes",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras-ou-flamengo-na-lideranca-conmebol-atualiza-ranking-de-clubes/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T17:08:00-03:00"
+  },
+  {
    "t": "Polícia investiga suspeita de desvio de cargas e receptação de alimentos no interior de SP",
    "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/14/policia-investiga-suspeita-de-desvio-de-cargas-e-receptacao-de-alimentos-em-no-interior-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-14T17:08:00-03:00"
+  },
+  {
+   "t": "Quem matou Arthur Brandão? Autora revela nove suspeitos de “Quem Ama Cuida”",
+   "u": "https://www.cnnbrasil.com.br/pop/tv/quem-matou-arthur-brandao-autora-revela-nove-suspeitos-de-quem-ama-cuida/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T17:06:00-03:00"
   },
   {
    "t": "Homem morre após cair de edifício no bairro do Bessa durante confraternização, em João Pessoa",
@@ -953,6 +995,12 @@
    "dt": "2026-12-14T17:00:00-03:00"
   },
   {
+   "t": "Análise: Discurso no G20 mostra que Putin não quer “meio-termo” com Ucrânia",
+   "u": "https://www.cnnbrasil.com.br/internacional/analise-discurso-no-g20-mostra-que-putin-nao-quer-meio-termo-com-ucrania/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T16:59:00-03:00"
+  },
+  {
    "t": "Taxista fica gravemente ferido em batida com caminhão na BR-116, em Inhapim",
    "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/14/taxista-fica-gravemente-ferido-em-batida-com-caminhao-na-br-116-em-inhapim.ghtml",
    "f": "g1",
@@ -971,6 +1019,12 @@
    "dt": "2026-12-14T16:57:00-03:00"
   },
   {
+   "t": "VÍDEOS: JL1 de segunda-feira, 14 de dezembro de 2026",
+   "u": "https://g1.globo.com/pa/para/edicao/2026/12/14/videos-jl1-de-segunda-feira-14-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T16:56:00-03:00"
+  },
+  {
    "t": "Bombeiros escavam tubulação de esgoto para salvar filhote de cachorro preso em MS",
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/bombeiros-escavam-tubulacao-de-esgoto-para-salvar-filhote-de-cachorro-preso-em-ms.ghtml",
    "f": "g1",
@@ -981,60 +1035,6 @@
    "u": "https://g1.globo.com/es/espirito-santo/sul-es/noticia/2026/12/14/namorada-e-ex-companheiro-sao-indiciados-por-armar-emboscada-e-matar-lavrador-no-sul-do-es.ghtml",
    "f": "g1",
    "dt": "2026-12-14T16:54:00-03:00"
-  },
-  {
-   "t": "Justiça suspende aumento da passagem de ônibus para R$ 6 em Juiz de Fora",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/14/justica-suspende-aumento-da-passagem-de-onibus-para-r-6-em-juiz-de-fora.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T16:54:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: Jornal Anhanguera 1ª Edição Regiões de segunda-feira, 14 de dezembro de 2026",
-   "u": "https://g1.globo.com/go/goias/edicao/2026/12/14/videos-jornal-anhanguera-1-edicao-regioes-de-segunda-feira-14-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T16:52:00-03:00"
-  },
-  {
-   "t": "Por que o Réveillon no Morro de Ouro Preto do Oeste, RO, foi cancelado? Entenda",
-   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/14/por-que-o-reveillon-no-morro-de-ouro-preto-do-oeste-ro-foi-cancelado-entenda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T16:51:00-03:00"
-  },
-  {
-   "t": "Mulher desaparece após ser arrastada pela correnteza de rio em Divinópolis",
-   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/14/mulher-desaparece-apos-ser-arrastada-pela-correnteza-de-rio-em-divinopolis.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T16:51:00-03:00"
-  },
-  {
-   "t": "Adolescente de 16 anos morre após bater a cabeça no chão em jogo de futebol no interior de SP",
-   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/14/adolescente-de-16-anos-morre-apos-bater-a-cabeca-no-chao-em-jogo-de-futebol-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T16:51:00-03:00"
-  },
-  {
-   "t": "Alcolumbre lamenta morte de cacique Raoni: “Reconhecido mundialmente”",
-   "u": "https://www.cnnbrasil.com.br/politica/alcolumbre-lamenta-morte-de-cacique-raoni-reconhecido-mundialmente/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T16:50:00-03:00"
-  },
-  {
-   "t": "Mulher é encontrada morta em casa em Bauru; filha de 3 anos estava no imóvel",
-   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/14/mulher-e-encontrada-morta-em-casa-em-bauru-filha-de-3-anos-estava-no-imovel.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T16:49:00-03:00"
-  },
-  {
-   "t": "Nova gestão do São Paulo cancela cerimônia de posse para cortar gastos",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/nova-gestao-do-sao-paulo-cancela-cerimonia-de-posse-para-cortar-gastos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T16:46:00-03:00"
-  },
-  {
-   "t": "Antes de ser morta por irmão, jovem gravou áudios denunciando ameaças e tentativa de estupro; OUÇA",
-   "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/14/antes-de-ser-morta-por-irmao-jovem-gravou-audios-denunciando-ameacas-e-tentativa-de-estupro-ouca.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T16:46:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T17:19",
+ "fontes_vistas_em": "2026-12-14T17:26",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 17:19",
+  "em": "2026-12-14 17:26",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
