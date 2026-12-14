@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T11:35:00-03:00",
+ "atualizado": "2026-12-14T11:42:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -50,6 +50,23 @@
    "pi": "n/128-a2.jpg",
    "ig": "n/128-ig.jpg",
    "sv": "n/128.svg"
+  },
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-14",
+   "h": "09h51",
+   "t": "Notícia - NexT encerra semestre com três torneios de xadrez e define campeões na Udesc Joinville",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "Universidade do Estado de Santa Catarina (Udesc)",
+   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR0k0cld5dW44azg3MlhTekRCcTNTekN3OUxzRWJIbnBkRGo1VV9BUFduRGstZkFoVVBucm9MWWgyZGRHMW1QVk9rSVB3RmZVaGtTcEhjcy1nUU9fdy1LdERJTjhTMnV6LTk4MVIyMnJTMHdqTkRsX25aTGwyMDJTRVNnY0hGQTVRMnlTeVFFMWdXNE1Edm8wazBFcDFlQ2VTMzh5cmZES3BRcVV5dXNSSjZDYVdZT2FjTzhz?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 131,
+   "p": "n/131-noticia-next-encerra-semestre-com-tres-torneios-de-xadrez-e-define-cam.html",
+   "pi": "n/131-a2.jpg",
+   "ig": "n/131-ig.jpg",
+   "sv": "n/131.svg"
   },
   {
    "c": "Cidade",
@@ -131,23 +148,6 @@
    "pi": "n/123-a2.jpg",
    "ig": "n/123-ig.jpg",
    "sv": "n/123.svg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-13",
-   "h": "10h51",
-   "t": "Pernambucano é vice-campeão brasileiro de xadrez e garante vaga olímpica",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "Folha PE",
-   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdmZDMGJhdi0zV09Xd1ZqN1ZZZUcwcjBrMEdmamVmVktLRThyNG9pcWcyZkVvMGdOUGxod0JJYWhfbkxQRFd5RVh0WTZlY3dCa05IS2hYTW9yWGN2V29NNnZCeEctakVWeHdXWDh4eFk0S2ZIZkpMMDgtbmlleUpWNXN3dTJ0TG91QTJoeW5jb2x6aHI3M2w3Wm9DR0liSHhvRmlxbEtWR25LRlHSAa8BQVVfeXFMTWQwTFV3d0pmQU41dUFuTEstM1hxN1VVSFkwYTRpUVVwRkxPc3lFck9MMkpnTTh3el8zeEtuYXhSNzFtUXdxQ1A5UGlsNXEzaFFSY1RhZ3Z5bG1GTE5GQkxyNkh0M1JMVS1kX1k0TTZJQ0pNeEVWNTdEVmZVdGFvTGJvT1c3dnhhekd4YUJwRVdjdHVmcTEtSkRXTnE0eENsTUlFbHJoUlF4My1MZVRFVQ?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 120,
-   "p": "n/120-pernambucano-e-vice-campeao-brasileiro-de-xadrez-e-garante-vaga-olimpi.html",
-   "pi": "n/120-a2.jpg",
-   "ig": "n/120-ig.jpg",
-   "sv": "n/120.svg"
   },
   {
    "c": "Região",
@@ -857,6 +857,30 @@
  ],
  "nacional": [
   {
+   "t": "TV Integração de Uberaba ao vivo: assista aos telejornais",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/ao-vivo/assista-ao-vivo-a-tv-integracao-de-uberaba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:37:00-03:00"
+  },
+  {
+   "t": "Israel fala em 'novo capítulo da relação' com o Brasil após saída de Netanyahu do poder",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/14/israel-fala-em-novo-capitulo-da-relacao-com-o-brasil-apos-saida-de-netanyahu-do-poder.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:37:00-03:00"
+  },
+  {
+   "t": "Assista ao EPTV1",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv1.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:36:00-03:00"
+  },
+  {
+   "t": "Cinco membros de grupo que usava ameaças para expandir tráfico são presos em Rorainópolis",
+   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/14/cinco-membros-de-grupo-que-usava-ameacas-para-expandir-trafico-sao-presos-em-rorainopolis.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:35:00-03:00"
+  },
+  {
    "t": "Justiça manda intimar secretário de Saúde de após pacientes graves ficarem sem transferência",
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/justica-manda-intimar-secretario-de-saude-de-apos-pacientes-graves-ficarem-sem-transferencia.ghtml",
    "f": "g1",
@@ -1011,30 +1035,6 @@
    "u": "https://g1.globo.com/fantastico/noticia/2026/12/14/de-100-casos-meio-sobrevive-o-que-explica-a-sobrevivencia-de-mulher-atingida-por-quase-14-mil-volts.ghtml",
    "f": "g1",
    "dt": "2026-12-14T11:13:00-03:00"
-  },
-  {
-   "t": "'Meu pai não fala mais comigo': mulher contrai dívida de R$ 2 milhões após golpe das bolsas de luxo",
-   "u": "https://g1.globo.com/fantastico/noticia/2026/12/14/meu-pai-nao-fala-mais-comigo-mulher-contrai-divida-de-r-2-milhoes-apos-golpe-das-bolsas-de-luxo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:13:00-03:00"
-  },
-  {
-   "t": "Caminhonete atropela criança e três adolescentes em praia do litoral de SP",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/14/caminhonete-atropela-crianca-e-tres-adolescentes-em-praia-do-litoral-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:12:00-03:00"
-  },
-  {
-   "t": "Adolescente suspeito de render dono de concessionária com arma durante roubo de carro é apreendido em Teresina",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/adolescente-apreendido-teresina.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:10:00-03:00"
-  },
-  {
-   "t": "Cursinho pré-vestibular abre 80 vagas gratuitas para alunos de baixa renda em Jundiaí",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/cursinho-pre-vestibular-abre-80-vagas-gratuitas-para-alunos-de-baixa-renda-em-jundiai.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:08:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T11:35",
+ "fontes_vistas_em": "2026-12-14T11:42",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 11:35",
+  "em": "2026-12-14 11:42",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
