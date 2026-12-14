@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T10:48:00-03:00",
+ "atualizado": "2026-12-14T10:55:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -799,6 +799,13 @@
  "voz_t": "8797136326",
  "urgente": [
   {
+   "t": "Incêndio de grandes proporções atinge apartamento e prédio é evacuado em Uberlândia",
+   "s": "Interior do imóvel atingido pelo incêndio Corpo de Bombeiros/Divulgação Um incêndio de grandes proporções atingiu um apartamento no bairro Jardim Botânico, em...",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/14/incendio-de-grandes-proporcoes-atinge-apartamento-e-predio-e-evacuado-em-uberlandia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:51:00-03:00"
+  },
+  {
    "t": "Ataque a tiros em bar deixa um morto e três feridos no interior de SP",
    "s": "Homem é morto e três ficam feridos após ataque a tiros em bar de Aguaí Um homem de 47 anos morreu e outras três pessoas ficaram feridas após um ataque a tiros...",
    "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/14/ataque-a-tiros-em-bar-deixa-um-morto-e-tres-feridos-no-interior-de-sp.ghtml",
@@ -846,16 +853,111 @@
    "u": "https://www.cnnbrasil.com.br/internacional/policia-de-cidade-dos-eua-renuncia-apos-agressao-de-agente-contra-idosa/",
    "f": "CNN Brasil",
    "dt": "2026-12-14T09:54:00-03:00"
-  },
-  {
-   "t": "Terremoto na China mata pelo menos 61 pessoas e danifica casas",
-   "s": "Um terremoto de magnitude 5,8 matou pelo menos 61 pessoas, feriu mais de 100 e danificou milhares de casas no noroeste da China nesta segunda-feira (14),...",
-   "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/terremoto-na-china-mata-pelo-menos-61-pessoas-e-danifica-casas",
-   "f": "Agência Brasil",
-   "dt": "2026-12-14T09:39:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "UFCG vai abrir mais de 4 mil vagas no Sisu 2027",
+   "u": "https://g1.globo.com/pb/paraiba/la-vem-o-enem/noticia/2026/12/14/ufcg-vai-abrir-mais-de-4-mil-vagas-no-sisu-2027.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:52:00-03:00"
+  },
+  {
+   "t": "Cuiabá amanhece com chuva, mas calor pode chegar a 37°C; outros 83 municípios de MT têm alerta de tempestade",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/cuiaba-amanhece-com-chuva-mas-calor-pode-chegar-a-37c-outros-83-municipios-de-mt-tem-alerta-de-tempestade.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:51:00-03:00"
+  },
+  {
+   "t": "Incêndio de grandes proporções atinge apartamento e prédio é evacuado em Uberlândia",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/14/incendio-de-grandes-proporcoes-atinge-apartamento-e-predio-e-evacuado-em-uberlandia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:51:00-03:00"
+  },
+  {
+   "t": "Inmet emite alerta para baixa umidade do ar em mais de 120 municípios da Paraíba; veja locais",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/14/inmet-emite-alerta-para-baixa-umidade-do-ar-em-mais-de-120-municipios-da-paraiba-veja-locais.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:51:00-03:00"
+  },
+  {
+   "t": "PM prende casal após homem ser atingido com golpe de foice na cabeça em MG",
+   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/14/pm-prende-casal-apos-homem-ser-atingido-com-golpe-de-foice-na-cabeca-em-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:51:00-03:00"
+  },
+  {
+   "t": "Santarém passa de 790 atendimentos por inalação de fumaça de queimadas; duas mortes foram confirmadas",
+   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/14/santarem-passa-de-790-atendimentos-por-inalacao-de-fumaca-de-queimadas-duas-mortes-foram-confirmadas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:50:00-03:00"
+  },
+  {
+   "t": "Múltipla Incorporações lança UM Studios na Aldeota com entrega em dois anos",
+   "u": "https://g1.globo.com/ce/ceara/especial-publicitario/multipla-incorporacoes/noticia/2026/12/14/multipla-incorporacoes-lanca-um-studios-na-aldeota-com-entrega-em-dois-anos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:49:00-03:00"
+  },
+  {
+   "t": "Cúpula do G20 começa nesta segunda-feira nos EUA",
+   "u": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:47:00-03:00"
+  },
+  {
+   "t": "Jovem de 19 anos morre em colisão entre motos no interior do Ceará",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/14/jovem-de-19-anos-morre-em-colisao-entre-motos-no-interior-do-ceara.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:47:00-03:00"
+  },
+  {
+   "t": "Gêmeos de grupo de pagode são indiciados por estupro de vulnerável em MG",
+   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/14/gemeos-de-grupo-de-pagode-sao-indiciados-por-estupro-de-vulneravel-em-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:46:00-03:00"
+  },
+  {
+   "t": "Brasil tem 9,4 milhões de condutores com mais de 70 anos registrados, 57% a mais que há cinco anos",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/14/condutores-idosos-brasil.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:45:00-03:00"
+  },
+  {
+   "t": "Jovem que deu voadora em idoso bebia com a vítima antes da agressão; suspeito teve a prisão decretada",
+   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/14/jovem-que-deu-voadora-em-idoso-bebia-com-a-vitima-antes-da-agressao-suspeito-teve-a-prisao-decretada.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:45:00-03:00"
+  },
+  {
+   "t": "Homem é preso suspeito de matar namorada afogada em piscina após discussão no interior de SP",
+   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/14/homem-e-preso-suspeito-de-matar-namorada-afogada-em-piscina-apos-discussao-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:44:00-03:00"
+  },
+  {
+   "t": "Homem ateia fogo em casa após filha anunciar que iria morar com a mãe e sofre acidente durante fuga em Cachoeiro",
+   "u": "https://g1.globo.com/es/espirito-santo/sul-es/noticia/2026/12/14/homem-ateia-fogo-em-casa-apos-filha-anunciar-que-iria-morar-com-a-mae-e-sofre-acidente-durante-fuga-em-cachoeiro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:44:00-03:00"
+  },
+  {
+   "t": "Campanha de Natal que arrecada presentes para idosos termina hoje em Campo Grande",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/campanha-de-natal-que-arrecada-presentes-para-idosos-termina-hoje-em-campo-grande.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:43:00-03:00"
+  },
+  {
+   "t": "Governo Lula tem avaliação negativa maior que positiva em 8 de 9 áreas, aponta Ipsos-Ipec",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/14/avaliacao-governo-lula-areas-ipsos-ipec.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:43:00-03:00"
+  },
+  {
+   "t": "Idoso morre atropelado por caminhonete na BR-135, em Curvelo",
+   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/14/idoso-morre-atropelado-por-caminhonete-na-br-135-em-curvelo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:43:00-03:00"
+  },
   {
    "t": "Cuiabá é a capital menos desigual do Brasil, aponta IBGE",
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/cuiaba-e-a-capital-menos-desigual-do-brasil-aponta-ibge.ghtml",
@@ -933,108 +1035,6 @@
    "u": "https://g1.globo.com/pr/parana/especial-publicitario/cantelle/noticia/2026/12/14/cantelle-oferece-internet-via-satelite-gratuita-em-100percent-da-frota.ghtml",
    "f": "g1",
    "dt": "2026-12-14T10:37:00-03:00"
-  },
-  {
-   "t": "Mau cheiro de escombros de supermercado incomoda trabalhadores e pacientes em BH após incêndio",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/14/mau-cheiro-de-escombros-de-supermercado-incomoda-trabalhadores-e-pacientes-em-bh-apos-incendio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:37:00-03:00"
-  },
-  {
-   "t": "Corpo de sergipano que morreu atingido por raio em SP é sepultado em São Domingos",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/14/corpo-de-sergipano-que-morreu-atingido-por-raio-em-sp-e-sepultado-em-sao-domingos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:35:00-03:00"
-  },
-  {
-   "t": "Investigado por estupro de duas adolescentes é preso com drogas e dinheiro em Bacabal",
-   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/14/investigado-por-estupro-de-duas-adolescentes-e-preso-com-drogas-e-dinheiro-em-bacabal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:33:00-03:00"
-  },
-  {
-   "t": "Jovem é baleado em tentativa de homicídio em Valença",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/14/jovem-e-baleado-em-tentativa-de-homicidio-em-valenca.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:32:00-03:00"
-  },
-  {
-   "t": "Obra em ponte interdita trecho da avenida Autaz Mirim até 11 de janeiro em Manaus",
-   "u": "https://g1.globo.com/am/amazonas/utilidade-publica/noticia/2026/12/14/obra-em-ponte-interdita-trecho-da-avenida-autaz-mirim-ate-11-de-janeiro-em-manaus.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:29:00-03:00"
-  },
-  {
-   "t": "Senado aprova Dia Nacional do Sesc e Senac",
-   "u": "https://g1.globo.com/ac/acre/especial-publicitario/fecomercio-ac-transformando-vidas-fortalecendo-empresas-e-construindo-futuros/noticia/2026/12/14/senado-aprova-dia-nacional-do-sesc-e-senac.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:29:00-03:00"
-  },
-  {
-   "t": "Perto da Chapada dos Veadeiros e previsão de 2 mil postos de trabalho: veja projeto de mineradora que prevê investir R$ 4,17 bilhões em terras raras",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/14/perto-da-chapada-dos-veadeiros-e-previsao-de-2-mil-postos-de-trabalho-veja-projeto-de-mineradora-que-preve-investir-r-417-bilhoes-em-terras-raras.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:28:00-03:00"
-  },
-  {
-   "t": "Ataque armado na Colômbia deixa 13 mortos e sete feridos, diz presidente",
-   "u": "https://www.cnnbrasil.com.br/internacional/ataque-armado-na-colombia-deixa-mortos-e-sete-feridos-diz-presidente/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T10:26:00-03:00"
-  },
-  {
-   "t": "Graduação em Odontologia: Facop une tecnologia, prática e apoio ao aluno",
-   "u": "https://g1.globo.com/sp/bauru-marilia/especial-publicitario/facop/noticia/2026/12/14/graduacao-em-odontologia-facop-une-tecnologia-pratica-e-apoio-ao-aluno.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:26:00-03:00"
-  },
-  {
-   "t": "Mais de 100 cidades da Bahia estão com alerta de onda de calor",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/14/alerta-de-onda-de-calor-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:25:00-03:00"
-  },
-  {
-   "t": "VÍDEO mostra explosão em centro de detenção do Iêmen após ataque saudita",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/14/video-mostra-explosao-em-centro-de-detencao-do-iemen-apos-ataque-saudita.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:25:00-03:00"
-  },
-  {
-   "t": "IFRJ abre inscrições para processo seletivo com vagas para professor substituto em quatro cidades do Sul do RJ",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/14/ifrj-abre-inscricoes-para-processo-seletivo-com-vagas-para-professor-substituto-em-quatro-cidades-do-sul-do-rj.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:24:00-03:00"
-  },
-  {
-   "t": "Submetralhadora artesanal e barra de maconha são apreendidas no forro de casa em Governador Valadares",
-   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/14/submetralhadora-artesanal-e-barra-de-maconha-sao-apreendidas-no-forro-de-casa-em-governador-valadares.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:22:00-03:00"
-  },
-  {
-   "t": "Dois foragidos da Justiça são presos durante operação policial no litoral do Maranhão",
-   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/14/dois-foragidos-da-justica-sao-presos-durante-operacao-policial-no-litoral-do-maranhao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:19:00-03:00"
-  },
-  {
-   "t": "Mulher morre em acidente de moto na Fernão Dias em Camanducaia, MG",
-   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/14/mulher-morre-em-acidente-de-moto-na-fernao-dias-em-camanducaia-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:16:00-03:00"
-  },
-  {
-   "t": "Engavetamento entre cinco veículos causa congestionamento na Rodovia Anhanguera em Sumaré",
-   "u": "https://g1.globo.com/sp/campinas-regiao/transito/noticia/2026/12/14/engavetamento-entre-cinco-veiculos-causa-congestionamento-na-rodovia-anhanguera-em-sumare.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:12:00-03:00"
-  },
-  {
-   "t": "Governo deve encaminhar projeto para combater supersalários ao Congresso nesta segunda, diz ministro",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/14/durigan-diz-que-governo-deve-encaminhar-projeto-para-combater-supersalarios-ao-congresso-nesta-segunda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:12:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T10:48",
+ "fontes_vistas_em": "2026-12-14T10:55",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 10:48",
+  "em": "2026-12-14 10:55",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
