@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T17:40:00-03:00",
+ "atualizado": "2026-12-14T17:45:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -799,6 +799,13 @@
  "voz_t": "42e3f5dd10",
  "urgente": [
   {
+   "t": "Engavetamento entre caminhões e carreta deixa um morto e três feridos na Castello Branco em Sorocaba",
+   "s": "Engavetamento entre três caminhões e uma carreta deixou quatro pessoas feridas na SP-280, em Sorocaba (SP) Portal CCM – ARTESP...",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/engavetamento-entre-caminhoes-e-carreta-interdita-castello-branco-em-sorocaba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T17:24:00-03:00"
+  },
+  {
    "t": "Ônibus tomba em São Gonçalo e deixa quatro feridos na RJ-104",
    "s": "Um ônibus da Viação Fagundes tombou na tarde desta segunda-feira (14), na RJ-104.",
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/onibus-tomba-em-sao-goncalo-e-deixa-feridos-na-rj-104.ghtml",
@@ -846,16 +853,45 @@
    "u": "https://g1.globo.com/sp/sao-paulo/ao-vivo/fogo-25-marco.ghtml",
    "f": "g1",
    "dt": "2026-12-14T12:10:00-03:00"
-  },
-  {
-   "t": "Ônibus com trabalhadores bate em caminhão de combustível e pega fogo em Petrolina; HU atendeu 27 feridos",
-   "s": "Ônibus pega fogo na BR-235, próximo ao Aeroporto de Petrolina Um ônibus que transportava trabalhadores rurais pegou fogo na manhã desta segunda-feira (14), na...",
-   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/14/onibus-com-trabalhadores-rurais-bate-em-caminhao-de-combustivel-e-pega-fogo-na-br-235-em-petrolina.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:23:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Idoso cego que vivia em situação de rua é morto a pauladas em Maceió",
+   "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/14/idoso-cego-que-vivia-em-situacao-de-rua-e-morto-a-pauladas-em-maceio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T17:43:00-03:00"
+  },
+  {
+   "t": "TSE mantém condenação de ex-vereador por prometer cargo em gabinete de deputado do PL em troca de votos",
+   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/14/tse-mantem-condenacao-de-ex-vereador-por-prometer-cargo-em-gabinete-de-deputado-do-pl-em-troca-de-votos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T17:42:00-03:00"
+  },
+  {
+   "t": "Homem é preso por manter esposa, duas filhas e jovem em cárcere privado por cinco dias no Ceará",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/14/homem-e-preso-por-manter-esposa-duas-filhas-e-jovem-em-carcere-privado-por-cinco-dias-no-ceara.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T17:38:00-03:00"
+  },
+  {
+   "t": "Mar agitado faz barco quase virar e derruba tripulantes em SC; presidente de colônia de pescadores morreu",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/14/pescador-morre-apos-barco-quase-virar-tripulantes-cairem-mar-sc.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T17:37:00-03:00"
+  },
+  {
+   "t": "Desastres causam R$ 817 milhões em prejuízos e afetam quase 200 mil pessoas no Paraná durante intensificação do El Niño",
+   "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/14/desastres-causam-prejuizos-e-afetam-pessoas-no-parana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T17:36:00-03:00"
+  },
+  {
+   "t": "Empresa abre seletivo com 62 vagas para jovens aprendizes em Imperatriz e Açailândia",
+   "u": "https://g1.globo.com/ma/maranhao/regiao-tocantina/noticia/2026/12/14/empresa-abre-seletivo-com-62-vagas-para-jovens-aprendizes-em-imperatriz-e-acailandia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T17:36:00-03:00"
+  },
   {
    "t": "Prefeitura de Pedra Branca do Amapari suspende concurso público e avalia contratar nova banca",
    "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/14/prefeitura-de-pedra-branca-do-amapari-suspende-concurso-publico-e-avalia-contratar-nova-banca.ghtml",
@@ -999,42 +1035,6 @@
    "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/14/prefeitura-no-interior-do-to-lanca-edital-de-concurso-publico-para-a-educacao-com-salario-de-ate-r-51-mil.ghtml",
    "f": "g1",
    "dt": "2026-12-14T17:15:00-03:00"
-  },
-  {
-   "t": "EPTV 2 Piracicaba ao vivo",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/ao-vivo/eptv-2-piracicaba-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T17:15:00-03:00"
-  },
-  {
-   "t": "Xuxa anuncia show da turnê 'O Último Voo da Nave' em Brasília em setembro de 2027",
-   "u": "https://g1.globo.com/df/distrito-federal/o-que-fazer-no-distrito-federal/noticia/2026/12/14/xuxa-anuncia-show-da-turne-o-ultimo-voo-da-nave-em-brasilia-em-setembro-de-2027.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T17:14:00-03:00"
-  },
-  {
-   "t": "Governo da Argentina diz que vai classificar PCC e Comando Vermelho como grupos terroristas",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/14/governo-da-argentina-diz-que-vai-classificar-pcc-e-comando-vermelho-como-grupos-terroristas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T17:14:00-03:00"
-  },
-  {
-   "t": "Semob divulga lista atualizada de pontos de venda da Zona Azul em Presidente Prudente",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/14/semob-divulga-lista-atualizada-de-pontos-de-venda-da-zona-azul-em-presidente-prudente.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T17:13:00-03:00"
-  },
-  {
-   "t": "Cacique Raoni perdeu companheira em 2020 após oito décadas de união; relembre quem era Bekwyjkà Metuktire",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/cacique-raoni-perdeu-companheira-em-2020-apos-oito-decadas-de-uniao-relembre-quem-era-bekwyjka-metuktire.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T17:13:00-03:00"
-  },
-  {
-   "t": "Lula lamenta morte de cacique Raoni e decreta luto oficial de três dias",
-   "u": "https://www.cnnbrasil.com.br/politica/lula-lamenta-morte-de-cacique-raoni-e-decreta-luto-oficial-de-tres-dias/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T17:12:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T17:40",
+ "fontes_vistas_em": "2026-12-14T17:45",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 17:40",
+  "em": "2026-12-14 17:45",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
