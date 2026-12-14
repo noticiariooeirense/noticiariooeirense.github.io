@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T18:39:00-03:00",
+ "atualizado": "2026-12-14T18:40:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -869,6 +869,12 @@
    "dt": "2026-12-14T18:34:00-03:00"
   },
   {
+   "t": "UE aprova auxílio estatal de 600 milhões de euros para TV e cinema alemães",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/ue-aprova-auxilio-estatal-de-600-milhoes-de-euros-para-tv-e-cinema-alemaes/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T18:33:00-03:00"
+  },
+  {
    "t": "Vereador e agente licenciado da PF que aparece em vídeo imobilizando companheira tem mandato cassado em Marília",
    "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/14/vereador-e-agente-licenciado-da-pf-que-aparece-em-video-imobilizando-companheira-tem-mandato-cassado-em-marilia.ghtml",
    "f": "g1",
@@ -891,6 +897,12 @@
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/familias-de-assentamentos-ficam-isoladas-apos-enchurrada-abrir-buraco-na-ms-180.ghtml",
    "f": "g1",
    "dt": "2026-12-14T18:32:00-03:00"
+  },
+  {
+   "t": "No G20, Milei critica modelos econômicos tradicionais e defende inovação",
+   "u": "https://www.cnnbrasil.com.br/internacional/no-g20-milei-critica-modelos-economicos-tradicionais-e-defende-inovacao/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T18:28:00-03:00"
   },
   {
    "t": "'A gente está disposto a cooperar', diz Tarcísio ao elogiar novo Ministério da Segurança Pública de Lula",
@@ -939,6 +951,12 @@
    "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/eua-e-india-assinam-acordo-comercial-em-meio-ao-g20/",
    "f": "CNN Brasil",
    "dt": "2026-12-14T18:23:00-03:00"
+  },
+  {
+   "t": "Siga o EPTV 2 Ribeirão e Franca",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T18:19:00-03:00"
   },
   {
    "t": "Homem é preso suspeito de tentar matar outro a facadas em União, no PI",
@@ -1017,24 +1035,6 @@
    "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/14/transito-aracaju-sofre-alteracao-para-obras-na-ponte-godofredo-diniz.ghtml",
    "f": "g1",
    "dt": "2026-12-14T18:05:00-03:00"
-  },
-  {
-   "t": "Caicó registra 40,7°C, segunda maior temperatura do Brasil; Inmet emite alerta de baixa umidade",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/14/caico-registra-407c-segunda-maior-temperatura-do-brasil-inmet-emite-alerta-de-baixa-umidade.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T18:04:00-03:00"
-  },
-  {
-   "t": "Ucrânia confirma negociação para três períodos de trégua com Rússia",
-   "u": "https://www.cnnbrasil.com.br/internacional/ucrania-confirma-negociacao-para-tres-periodos-de-tregua-com-russia/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T18:03:00-03:00"
-  },
-  {
-   "t": "Acidentes deixam quatro feridos e tumultuam trânsito na região do Industrial em Campo Grande",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/acidentes-deixam-quatro-feridos-e-tumultuam-transito-na-regiao-do-industrial-em-campo-grande.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T18:03:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T18:39",
+ "fontes_vistas_em": "2026-12-14T18:40",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 18:39",
+  "em": "2026-12-14 18:40",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
