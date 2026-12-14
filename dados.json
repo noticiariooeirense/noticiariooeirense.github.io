@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T00:10:00-03:00",
+ "atualizado": "2026-12-14T00:40:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -841,6 +841,12 @@
  ],
  "nacional": [
   {
+   "t": "Quem é o dono do nosso tempo? - O Assunto #1865",
+   "u": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/14/quem-e-o-dono-do-nosso-tempo-o-assunto-1865.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T00:30:00-03:00"
+  },
+  {
    "t": "Como evitar infiltrações antes do período de chuvas",
    "u": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/vilarejo/vilarejo-solucao-em-casa/noticia/2026/12/14/como-evitar-infiltracoes-antes-do-periodo-de-chuvas.ghtml",
    "f": "g1",
@@ -1013,12 +1019,6 @@
    "u": "https://g1.globo.com/fantastico/noticia/2026/12/13/imagens-ineditas-mostram-os-ultimos-momentos-do-bicheiro-vinicius-drumond-antes-de-ser-executado-no-rio.ghtml",
    "f": "g1",
    "dt": "2026-12-13T20:45:00-03:00"
-  },
-  {
-   "t": "Isso é Fantástico — Tati Machado e a emoção de ser mãe, um ano e meio depois de perder o Rael",
-   "u": "https://g1.globo.com/fantastico/podcast/isso-e-fantastico/noticia/2026/12/13/isso-e-fantastico-tati-machado-e-a-emocao-de-ser-mae-um-ano-e-meio-depois-de-perder-o-rael.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T20:42:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1049,7 +1049,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T00:10",
+ "fontes_vistas_em": "2026-12-14T00:40",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1063,7 +1063,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 00:10",
+  "em": "2026-12-14 00:40",
   "no_ar": 39,
   "esperando": 1,
   "removidas": 0,
