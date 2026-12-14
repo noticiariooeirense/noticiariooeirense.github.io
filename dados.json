@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T20:02:00-03:00",
+ "atualizado": "2026-12-14T20:09:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -682,28 +682,28 @@
     26,
     36,
     "Garoa",
-    47
+    61
    ],
    [
     "2026-12-16",
     26,
     38,
     "Sol com muitas nuvens",
-    20
+    22
    ],
    [
     "2026-12-17",
     27,
     39,
     "Sol com muitas nuvens",
-    26
+    30
    ],
    [
     "2026-12-18",
     27,
     39,
     "Sol e pancadas de chuva",
-    37
+    52
    ]
   ]
  },
@@ -857,6 +857,72 @@
  ],
  "nacional": [
   {
+   "t": "Comerciante de 28 anos morre após ser esfaqueado durante briga no interior de SP",
+   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/14/comerciante-de-28-anos-morre-apos-ser-esfaqueado-durante-briga-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T20:05:00-03:00"
+  },
+  {
+   "t": "Cheia do Rio Apa afeta 40 famílias, mobiliza Exército e força moradores a serem abrigados em escolas de Bela Vista",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/cheia-do-rio-apa-afeta-40-familias-mobiliza-exercito-e-forca-moradores-a-serem-abrigados-em-escolas-de-bela-vista.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T20:04:00-03:00"
+  },
+  {
+   "t": "Advogado é condenado a 34 anos de prisão por atropelar e matar dois jovens em João Pessoa",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/14/advogado-e-condenado-prisao-por-atropelar-e-matar-dois-jovens-em-joao-pessoa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T20:03:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: GR2 de segunda-feira, 14 de dezembro",
+   "u": "https://g1.globo.com/pe/petrolina-regiao/playlist/videos-gr2-de-segunda-feira-14-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T20:02:00-03:00"
+  },
+  {
+   "t": "Linha 9-Esmeralda da ViaMobilidade tem nova falha, e circulação está parcialmente interrompida",
+   "u": "https://g1.globo.com/sp/sao-paulo/ao-vivo/passageiros-caminham-pelos-trilhos-e-lotam-plataformas-apos-falha-na-linha-9-esmeralda-da-viamobilidade.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T20:02:00-03:00"
+  },
+  {
+   "t": "Homem desaparece após cair de canoa em barragem no município de Malhador",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/14/homem-desaparece-barragem.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T20:02:00-03:00"
+  },
+  {
+   "t": "Homem morre após ser atropelado por caminhão em rodovia no interior de SP",
+   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/14/homem-morre-apos-ser-atropelado-por-caminhao-em-rodovia-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T20:02:00-03:00"
+  },
+  {
+   "t": "Homem é preso por violência doméstica suspeito de esfaquear mulher em Itatiba",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/homem-e-preso-por-violencia-domestica-suspeito-de-esfaquear-mulher-em-itatiba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T20:01:00-03:00"
+  },
+  {
+   "t": "Vídeo: criminosos atiram pelo menos 24 vezes contra casa no interior do Ceará",
+   "u": "https://g1.globo.com/ce/ceara/cariri/noticia/2026/12/14/video-criminosos-atiram-contra-casa-no-interior-do-ceara.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T20:01:00-03:00"
+  },
+  {
+   "t": "Construção civil do DF contesta intenção do governo de substituir secretaria por agência; veja carta",
+   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/14/construcao-civil-do-df-contesta-intencao-do-governo-de-substituir-secretaria-por-agencia-veja-carta.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T20:01:00-03:00"
+  },
+  {
+   "t": "Comércio varejista de cinco cidades do Alto Tietê tem escala 6x1 no fim do ano",
+   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/14/comercio-varejista-de-cinco-cidades-do-alto-tiete-tem-escala-6x1-no-fim-do-ano.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T19:58:00-03:00"
+  },
+  {
    "t": "Ministra Luciana Santos anuncia criação do Instituto Nacional de Inteligência Artificial no Recife",
    "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/14/ministra-luciana-santos-anuncia-criacao-do-instituto-nacional-de-inteligencia-artificial-no-recife.ghtml",
    "f": "g1",
@@ -969,72 +1035,6 @@
    "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-italiano/juventus-sofre-virada-em-dez-minutos-e-perde-para-o-monza-no-italiano/",
    "f": "CNN Brasil",
    "dt": "2026-12-14T19:40:00-03:00"
-  },
-  {
-   "t": "Assista ao Boa Noite Espírito Santo",
-   "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-boa-noite-espirito-santo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T19:40:00-03:00"
-  },
-  {
-   "t": "MP pede bloqueio de R$ 109 milhões em bens de ex-gestores de fundo de previdência de Itaguaí por investimentos no Banco Master",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/mp-pede-bloqueio-de-r-109-milhoes-em-bens-de-ex-gestores-de-fundo-de-previdencia-de-itaguai-por-investimentos-no-banco-master.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T19:40:00-03:00"
-  },
-  {
-   "t": "Siga o EPTV 2 Ribeirão e Franca",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T19:39:00-03:00"
-  },
-  {
-   "t": "Assista ao JAP2 desta segunda (14)",
-   "u": "https://g1.globo.com/ap/ao-vivo/assista-ao-jap1-deste-sabado-12.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T19:37:00-03:00"
-  },
-  {
-   "t": "Suprema Corte dos EUA rejeita caso sobre veto de importação do Apple Watch",
-   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/suprema-corte-dos-eua-rejeita-caso-sobre-veto-de-importacao-do-apple-watch/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T19:36:00-03:00"
-  },
-  {
-   "t": "Análise: Valdemar precisará equilibrar PL entre direita e bolsonarismo",
-   "u": "https://www.cnnbrasil.com.br/politica/analise-valdemar-precisara-equilibrar-pl-entre-direita-e-bolsonarismo/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T19:35:00-03:00"
-  },
-  {
-   "t": "EUA: Suprema Corte permite exigir exibição dos Dez Mandamentos em escolas",
-   "u": "https://www.cnnbrasil.com.br/internacional/eua-suprema-corte-permite-exigir-exibicao-dos-dez-mandamentos-em-escolas/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T19:34:00-03:00"
-  },
-  {
-   "t": "VÍDEO: mulher é atropelada ao atravessar rua no interior de SP",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/14/video-mulher-e-atropelada-ao-atravessar-rua-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T19:34:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: JL2 de segunda-feira, 14 de dezembro de 2026",
-   "u": "https://g1.globo.com/pa/para/edicao/2026/12/14/videos-jl2-de-segunda-feira-14-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T19:33:00-03:00"
-  },
-  {
-   "t": "Prefeitura de Caxias constrói escola e terminal em terreno contaminado por chumbo; obras de R$ 43 milhões estão interditadas pelo Inea",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/prefeitura-de-caxias-escola-e-terminal-inea.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T19:33:00-03:00"
-  },
-  {
-   "t": "Linha 9-Esmeralda da ViaMobilidade tem nova falha, e circulação está parcialmente interrompida",
-   "u": "https://g1.globo.com/sp/sao-paulo/ao-vivo/passageiros-caminham-pelos-trilhos-e-lotam-plataformas-apos-falha-na-linha-9-esmeralda-da-viamobilidade.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T19:31:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T20:02",
+ "fontes_vistas_em": "2026-12-14T20:09",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 20:02",
+  "em": "2026-12-14 20:09",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
