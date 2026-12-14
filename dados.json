@@ -1,6 +1,23 @@
 {
- "atualizado": "2026-12-14T10:26:00-03:00",
+ "atualizado": "2026-12-14T10:27:00-03:00",
  "noticias": [
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-14",
+   "h": "10h13",
+   "t": "No xadrez da Assembleia, adversários de ontem podem ser aliados de amanhã",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "Tribuna do Norte",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOby1UbVdFTUE4ekJIV0FpcGtNTmRMeU93ejZsQ1ZGX0JuQ1I5WkZYT0tqS0dOaE9XSzRXSDMxbWtUU3ZlZUVQVEJ4QjhCQUM2Q2gzcDE1SHlGdW9Fb3J3bUE2Y21vbm5oejNFazlxcTRGTFdpMk5Da2JTekNEaEJiVjBkeGY2NzZLeEphR0Z3QnFPVlJCb2dLVXRWMlRna2s3TmlWQjBhb2I2VmdiU3A2VlRtVURPWHdnZEVLQ28ybGtwQQ?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 128,
+   "p": "n/128-no-xadrez-da-assembleia-adversarios-de-ontem-podem-ser-aliados-de-aman.html",
+   "pi": "n/128-a2.jpg",
+   "ig": "n/128-ig.jpg",
+   "sv": "n/128.svg"
+  },
   {
    "c": "Cidade",
    "lo": 1,
@@ -131,23 +148,6 @@
    "pi": "n/119-a2.jpg",
    "ig": "n/119-ig.jpg",
    "sv": "n/119.svg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-13",
-   "h": "01h00",
-   "t": "Campeão mundial de Xadrez ganha AWP Dragon Lore",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "Dust2",
-   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWndKNFZPakZkTkd2X05STjFlM1EyeUNIZFY3ZkppNDJEZDNNOHhYMVBJUXJRckJNVlNxdTNMbVBXSkJ2MmtwTVU0d0x4ZERuUUNjc082UkVSdVRDaXpwcFlyZmVpU0pYWENReGZkMC1rQXR6NXE5TnJ1eHdRZHZXMm1MNGdaSV9oYTRMRzFfdUs?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 118,
-   "p": "n/118-campeao-mundial-de-xadrez-ganha-awp-dragon-lore.html",
-   "pi": "n/118-a2.jpg",
-   "ig": "n/118-ig.jpg",
-   "sv": "n/118.svg"
   },
   {
    "c": "Polícia",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T10:26",
+ "fontes_vistas_em": "2026-12-14T10:27",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 10:26",
+  "em": "2026-12-14 10:27",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
