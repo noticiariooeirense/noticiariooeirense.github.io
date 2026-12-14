@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T11:21:00-03:00",
+ "atualizado": "2026-12-14T11:28:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,10 +857,58 @@
  ],
  "nacional": [
   {
+   "t": "Ônibus com trabalhadores rurais bate em caminhão de combustível e pega fogo na BR-235, em Petrolina",
+   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/14/onibus-com-trabalhadores-rurais-bate-em-caminhao-de-combustivel-e-pega-fogo-na-br-235-em-petrolina.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:23:00-03:00"
+  },
+  {
+   "t": "Caminhoneiro desaparecido é encontrado a 140 km do veículo depois de ser sequestrado e ter carga de óleo diesel roubada no Paraná",
+   "u": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/14/caminhoneiro-desaparecido-sequestro-roubo-carga-oleo-diesel-parana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:23:00-03:00"
+  },
+  {
+   "t": "Piloto agrícola morre após perder controle de carro e capotar em MT",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/piloto-agricola-morre-apos-perder-controle-de-carro-e-capotar-em-mt.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:22:00-03:00"
+  },
+  {
+   "t": "EPTV 1 Campinas ao vivo",
+   "u": "https://g1.globo.com/sp/campinas-regiao/ao-vivo/veja-o-eptv-1-ao-vivo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:22:00-03:00"
+  },
+  {
+   "t": "Atleta que morreu durante prova de corrida em Brumadinho era morador de Divinópolis",
+   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/14/atleta-que-morreu-durante-prova-de-corrida-em-brumadinho-era-morador-de-divinopolis.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:20:00-03:00"
+  },
+  {
+   "t": "Polícia prende suspeito de tráfico com drogas e munições de fuzil em Macapá",
+   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/14/policia-prende-suspeito-de-trafico-com-drogas-e-municoes-de-fuzil-em-macapa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:19:00-03:00"
+  },
+  {
+   "t": "Administrador perde aliança em rodovia, esposa fica nervosa, e ele viaja mais de 30 km até encontrá-la em acostamento; vídeo",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/14/administrador-perde-alianca-em-rodovia-esposa-fica-nervosa-e-ele-viaja-mais-de-30-km-ate-encontra-la-em-acostamento-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:19:00-03:00"
+  },
+  {
    "t": "Governo Cleitinho prepara pacote de investimentos para infraestrutura",
    "u": "https://www.cnnbrasil.com.br/infra/governo-cleitinho-prepara-pacote-de-investimentos-para-infraestrutura/",
    "f": "CNN Brasil",
    "dt": "2026-12-14T11:19:00-03:00"
+  },
+  {
+   "t": "Árvore pega fogo dentro de cemitério em Belém",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/14/arvore-pega-fogo-dentro-de-cemiterio-em-belem.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:18:00-03:00"
   },
   {
    "t": "Vai ao posto buscar remédio? Site mostra onde encontrar o medicamento em Campo Grande",
@@ -987,54 +1035,6 @@
    "u": "https://www.cnnbrasil.com.br/ciencia/avioes-comerciais-poderao-voar-alinhados-como-voam-os-gansos-em-ate-uma-decada-entenda-como-funcionaria/",
    "f": "CNN Brasil",
    "dt": "2026-12-14T10:59:00-03:00"
-  },
-  {
-   "t": "Investigado por fornecer munições a facções criminosas comprou 17 mil projéteis em menos de 4 meses",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/operacao-desarme-faccoes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:57:00-03:00"
-  },
-  {
-   "t": "Estudante de agronomia morre após ser esfaqueado dentro de casa; vídeo",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/14/estudante-de-agronomia-morre-apos-ser-esfaqueado-dentro-de-casa-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:56:00-03:00"
-  },
-  {
-   "t": "Mega da Virada 2026: Veja quais os números mais sorteados desde a 1ª edição",
-   "u": "https://www.cnnbrasil.com.br/economia/seu-bolso/loterias/mega-da-virada-2026-veja-quais-os-numeros-mais-sorteados-desde-a-1a-edicao/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T10:55:00-03:00"
-  },
-  {
-   "t": "Classificados do Edimilson: veja as vagas de emprego da semana de 14 a 18 de dezembro",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/blog/edimilson-avila/post/2026/12/14/classificados-do-edimilson-veja-as-vagas-de-emprego-da-semana-de-14-a-18-de-dezembro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:55:00-03:00"
-  },
-  {
-   "t": "Pai é preso por suspeita de estupro de vulnerável após mãe rastrear celular e encontrar filha de 11 anos saindo de motel em Manaus",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/14/pai-e-preso-por-suspeita-de-estupro-de-vulneravel-apos-mae-rastrear-celular-e-encontrar-filha-de-11-anos-saindo-de-motel-em-manaus.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:55:00-03:00"
-  },
-  {
-   "t": "Microsoft e Meta sofreram apagão generalizado; redes voltaram a funcionar",
-   "u": "https://www.cnnbrasil.com.br/economia/money/tecnologia/microsoft-e-meta-sofreram-apagao-generalizado-redes-voltaram-a-funcionar/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T10:54:00-03:00"
-  },
-  {
-   "t": "UFCG vai abrir mais de 4 mil vagas no Sisu 2027",
-   "u": "https://g1.globo.com/pb/paraiba/la-vem-o-enem/noticia/2026/12/14/ufcg-vai-abrir-mais-de-4-mil-vagas-no-sisu-2027.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:52:00-03:00"
-  },
-  {
-   "t": "PM prende casal após homem ser atingido com golpe de foice na cabeça em MG",
-   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/14/pm-prende-casal-apos-homem-ser-atingido-com-golpe-de-foice-na-cabeca-em-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:51:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T11:21",
+ "fontes_vistas_em": "2026-12-14T11:28",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 11:21",
+  "em": "2026-12-14 11:28",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
