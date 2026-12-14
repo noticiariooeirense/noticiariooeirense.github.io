@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T09:54:00-03:00",
+ "atualizado": "2026-12-14T10:01:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -857,6 +857,78 @@
  ],
  "nacional": [
   {
+   "t": "BYD tem na Bahia a maior fábrica de carros elétricos da América Latina",
+   "u": "https://g1.globo.com/carros/noticia/2026/12/14/perfil-byd.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:00:00-03:00"
+  },
+  {
+   "t": "Paraíba tem mais de 2,3 mil vagas de emprego oferecidas pelos Sines",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/14/paraiba-tem-mais-de-23-mil-vagas-de-emprego-oferecidas-pelos-sines.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:00:00-03:00"
+  },
+  {
+   "t": "Pinda revitaliza entrada da cidade e inaugura mosaico da padroeira",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/prefeitura-de-pindamonhangaba/mais-noticias-pinda/noticia/2026/12/14/pinda-revitaliza-entrada-da-cidade-e-inaugura-mosaico-da-padroeira.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:00:00-03:00"
+  },
+  {
+   "t": "Vídeo mostra momento em que motociclista bêbado atropela PRF durante operação contra embriaguez ao volante no Paraná; policial morreu",
+   "u": "https://g1.globo.com/pr/parana/noticia/2026/12/14/video-mostra-motociclista-atropela-prf-parana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:58:00-03:00"
+  },
+  {
+   "t": "Antes do G20, UE anuncia novas sanções contra a Rússia e condena 'atividades híbridas' na Europa",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/14/ue-novas-sancoes-russia-g20.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:57:00-03:00"
+  },
+  {
+   "t": "Corpo é encontrado com marcas de tiros, amarrado e enrolado em lençol na Marginal Pinheiros em SP",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/corpo-e-encontrado-com-marcas-de-tiros-amarrado-e-enrolado-em-lencol-na-marginal-pinheiros-em-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:56:00-03:00"
+  },
+  {
+   "t": "Acidente entre carro e caminhão deixa uma pessoa morta na BR-381, em MG",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/14/acidente-entre-carro-e-caminhao-deixa-uma-pessoa-morta-na-br-381-em-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:55:00-03:00"
+  },
+  {
+   "t": "Homem de 27 anos é morto a tiros durante comemoração de aniversário de amigos no PI",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/homem-morto-tiros-comemoracao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:55:00-03:00"
+  },
+  {
+   "t": "Homem procurado por estelionato é preso na rodoviária de Feira de Santana",
+   "u": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/14/homem-preso-na-rodoviaria-de-feira-de-santana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:55:00-03:00"
+  },
+  {
+   "t": "Incêndio de grandes proporções atinge região da 25 de Março, em SP; acompanhe",
+   "u": "https://g1.globo.com/sp/sao-paulo/ao-vivo/fogo-25-marco.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:54:00-03:00"
+  },
+  {
+   "t": "Motorista foge da polícia e abandona carro com drogas após 30 km de perseguição, no Paraná",
+   "u": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/14/motorista-foge-da-policia-e-abandona-carro-com-drogas-apos-30-km-de-perseguicao-no-parana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:54:00-03:00"
+  },
+  {
+   "t": "Grupo Neder assume ativos do BioRossi Uberaba e amplia atuação em Minas",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/especial-publicitario/curso-bioneder-pre-vestibular/noticia/2026/12/14/grupo-neder-assume-ativos-do-biorossi-uberaba-e-amplia-atuacao-em-minas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:52:00-03:00"
+  },
+  {
    "t": "Pedestre morre após ser atropelado na Rodovia Francisco Alves Negrão",
    "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/14/pedestre-morre-apos-ser-atropelado-na-rodovia-francisco-alves-negrao.ghtml",
    "f": "g1",
@@ -963,78 +1035,6 @@
    "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/14/justica-condena-mulher-por-injuria-racial-em-posto-de-saude-de-vitoria-pena-foi-reduzida-por-transtorno-mental.ghtml",
    "f": "g1",
    "dt": "2026-12-14T09:36:00-03:00"
-  },
-  {
-   "t": "Homem desaparece após tomar banho no rio Amazonas",
-   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/14/homem-desaparece-apos-tomar-banho-no-rio-amazonas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:36:00-03:00"
-  },
-  {
-   "t": "VÍDEO: carro de motorista resgatado de enchente com hipotermia é retirado de mata com apoio de jipeiros no interior de SP",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/14/video-carro-de-motorista-resgatado-de-enchente-com-hipotermia-e-retirado-de-mata-com-apoio-de-jipeiros-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:34:00-03:00"
-  },
-  {
-   "t": "STF tem 2 a 1 contra atuação de delegados em gabinetes de ministros",
-   "u": "https://www.cnnbrasil.com.br/politica/stf-julga-atuacao-de-delegados-em-gabinetes-de-ministros/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T09:33:00-03:00"
-  },
-  {
-   "t": "Planta que captura insetos com pelos pegajosos confirma hipótese de 1875",
-   "u": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2026/12/14/planta-que-captura-insetos-com-pelos-pegajosos-confirma-hipotese-de-1875.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:33:00-03:00"
-  },
-  {
-   "t": "Jovem de 21 anos morre após carro capotar em trilha no interior de SP",
-   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/14/jovem-de-21-anos-morre-apos-carro-capotar-em-trilha-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:32:00-03:00"
-  },
-  {
-   "t": "Vítima de tentativa de feminicídio em Presidente Prudente recebe alta após duas semanas internada",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/14/vitima-de-tentativa-de-feminicidio-em-presidente-prudente-recebe-alta-apos-duas-semanas-internada.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:32:00-03:00"
-  },
-  {
-   "t": "Inflamar Israel, o último recurso de Netanyahu para retornar ao poder",
-   "u": "https://g1.globo.com/mundo/blog/sandra-cohen/post/2026/12/14/inflamar-israel-o-ultimo-recurso-de-netanyahu-para-retornar-ao-poder.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:32:00-03:00"
-  },
-  {
-   "t": "Roger Machado é internado após mal-estar e passa por cateterismo",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/roger-machado-e-internado-apos-mal-estar-e-passa-por-cateterismo/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T09:30:00-03:00"
-  },
-  {
-   "t": "Marcas que fazem parte da memória da casa brasileira",
-   "u": "https://www.cnnbrasil.com.br/comportamento/casa-e-decoracao/marcas-que-fazem-parte-da-memoria-da-casa-brasileira/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T09:30:00-03:00"
-  },
-  {
-   "t": "Jovens desaparecem após embarcação virar na Barragem do Bitury, em Belo Jardim",
-   "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/14/jovens-desaparecem-apos-embarcacao-virar-na-barragem-do-bitury-em-belo-jardim.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:30:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: Bom Dia Rio de segunda, 14 de dezembro de 2026",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/bom-dia-rio/playlist/videos-bom-dia-rio-de-segunda-14-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:29:00-03:00"
-  },
-  {
-   "t": "Acidente com carro deixa três mortos e três feridos no Ceará",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/14/acidente-com-carro-deixa-tres-mortos-e-tres-feridos-no-ceara.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:29:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T09:54",
+ "fontes_vistas_em": "2026-12-14T10:01",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 09:54",
+  "em": "2026-12-14 10:01",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
