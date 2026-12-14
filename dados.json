@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T09:11:00-03:00",
+ "atualizado": "2026-12-14T09:18:00-03:00",
  "noticias": [
   {
    "c": "Saúde",
@@ -799,6 +799,13 @@
  "voz_t": "630f772b35",
  "urgente": [
   {
+   "t": "Três pessoas morrem e seis ficam feridas em acidentes nas rodovias estaduais de SE no fim de semana",
+   "s": "Pedrestre morre atropelado em Simão Dias.",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/14/acidentes-nas-rodovias-estaduais-de-se-no-fim-de-semana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:14:00-03:00"
+  },
+  {
    "t": "Resumão diário #2264: STF retoma julgamento de regras da escala 5x2; Incêndio de grandes proporções na 25 de Março, em SP; Buscas por desaparecidos de naufrágio no RS e mais",
    "s": "Supremo Tribunal Federal retoma o julgamento de quatro ações que discutem as regras para a implementação da escala de trabalho 5x2, com cinco dias de trabalho...",
    "u": "https://g1.globo.com/podcast/resumao-diario/noticia/2026/12/14/resumao-diario-2264-stf-retoma-julgamento-de-regras-da-escala-5x2-incendio-de-grandes-proporcoes-na-25-de-marco-em-sp-buscas-por-desaparecidos-de-naufragio-no-rs-e-mais.ghtml",
@@ -846,16 +853,57 @@
    "u": "https://www.cnnbrasil.com.br/internacional/terremoto-deixa-mortos-na-china-e-frio-dificulta-operacao-de-resgate/",
    "f": "CNN Brasil",
    "dt": "2026-12-14T05:14:00-03:00"
-  },
-  {
-   "t": "Incêndio de grandes proporções atinge prédios na região da 25 de março, em São Paulo",
-   "s": "Dois incêndios atingiu prédios na região da 25 de março, no Centro de São Paulo, na madrugada desta segunda-feira (14).",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/incendio-de-grandes-proporcoes-atinge-predios-na-regiao-da-25-de-marco-em-sao-paulo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T04:07:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Três pessoas morrem e seis ficam feridas em acidentes nas rodovias estaduais de SE no fim de semana",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/14/acidentes-nas-rodovias-estaduais-de-se-no-fim-de-semana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:14:00-03:00"
+  },
+  {
+   "t": "Motorista bate carro, sobe em canteiro central e bloqueia via na Grande São Luís",
+   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/14/motorista-bate-carro-sobe-em-canteiro-central-e-bloqueia-via-na-grande-sao-luis.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:14:00-03:00"
+  },
+  {
+   "t": "Motociclista morre após bater na traseira de carreta estacionada em Araguari",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/14/motociclista-morre-apos-bater-na-traseira-de-carreta-estacionada-em-araguari.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:13:00-03:00"
+  },
+  {
+   "t": "Moraes acompanha Dino e STF tem 2x0 para manter regras de implementação da escala 5x2",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/14/julgamento-5x2-stf.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:10:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: Bom Dia Cidade Sul de Minas de segunda-feira, 14 de dezembro de 2026",
+   "u": "https://g1.globo.com/mg/sul-de-minas/edicao/2026/12/14/videos-bom-dia-cidade-sul-de-minas-de-segunda-feira-14-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:10:00-03:00"
+  },
+  {
+   "t": "Carro do assessor especial do prefeito de Glória de Goitá é alvejado com cinco tiros",
+   "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/14/carro-do-assessor-especial-do-prefeito-de-gloria-de-goita-e-alvejado-com-cinco-tiros.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:10:00-03:00"
+  },
+  {
+   "t": "Jovens de Juruti apresentam projetos e começam a conquistar espaço no mercado da comunicação digital",
+   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/14/jovens-de-juruti-apresentam-projetos-e-comecam-a-conquistar-espaco-no-mercado-da-comunicacao-digital.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:08:00-03:00"
+  },
+  {
+   "t": "13º salário: prazo para pagamento da 2ª parcela termina nesta semana; calculadora mostra o valor a receber",
+   "u": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/14/13o-salario-prazo-para-pagamento-da-2a-parcela-termina-nesta-semana-calculadora-mostra-o-valor-a-receber.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:08:00-03:00"
+  },
   {
    "t": "Sem cabines, pedágio nas BRs 116 e 251 começa nesta segunda (14); veja como pagar",
    "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/14/sem-cabines-pedagio-nas-brs-116-e-251-comeca-nesta-segunda-14-veja-como-pagar.ghtml",
@@ -987,54 +1035,6 @@
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/motociclista-morre-em-batida-com-carro-na-br-163-em-campo-grande.ghtml",
    "f": "g1",
    "dt": "2026-12-14T08:43:00-03:00"
-  },
-  {
-   "t": "Jovens de São Gonçalo vencem competição nacional de robótica com laboratório inspirado em colega com deficiência visual",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/jovens-de-sao-goncalo-robotica-competicao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T08:42:00-03:00"
-  },
-  {
-   "t": "Preços da ceia de Natal sobem até 83% na região, aponta Nupes; veja os valores",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/14/precos-da-ceia-de-natal-sobem-ate-83percent-na-regiao-aponta-nupes-veja-os-valores.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T08:42:00-03:00"
-  },
-  {
-   "t": "TV Integração de Divinópolis ao vivo: assista aos telejornais",
-   "u": "https://g1.globo.com/mg/centro-oeste/ao-vivo/tv-integracao-de-divinopolis-ao-vivo-assista-aos-telejornais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T08:40:00-03:00"
-  },
-  {
-   "t": "Da aliança ao racha: a participação de Vinícius Drumond, executado no Rio, na nova cúpula do bicho",
-   "u": "https://g1.globo.com/fantastico/noticia/2026/12/14/da-alianca-ao-racha-a-participacao-de-vinicius-drumond-executado-no-rio-na-nova-cupula-do-bicho.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T08:37:00-03:00"
-  },
-  {
-   "t": "Rio Grande do Sul tem aviso de grande perigo de tempestades",
-   "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/rio-grande-do-sul-tem-aviso-de-grande-perigo-de-tempestades",
-   "f": "Agência Brasil",
-   "dt": "2026-12-14T08:35:00-03:00"
-  },
-  {
-   "t": "'BBB 27' sorteia 10 pessoas para concorrer a vaga no reality",
-   "u": "https://g1.globo.com/pop-arte/tv-e-series/noticia/2026/12/14/bbb27-sorteia-10-pessoas-para-concorrer-a-vaga-no-reality.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T08:32:00-03:00"
-  },
-  {
-   "t": "Homem mata esposa na frente das filhas do casal, foge, e crianças pedem ajuda à avó paterna, no Paraná",
-   "u": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/14/feminicidio-jaguariaiva-parana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T08:32:00-03:00"
-  },
-  {
-   "t": "Vizinho é preso suspeito de matar colega de trabalho achado morto com sacola na cabeça em SP",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/14/vizinho-e-preso-suspeito-de-matar-colega-de-trabalho-achado-morto-com-sacola-na-cabeca-em-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T08:32:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T09:11",
+ "fontes_vistas_em": "2026-12-14T09:18",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 09:11",
+  "em": "2026-12-14 09:18",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
