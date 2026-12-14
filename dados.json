@@ -1,6 +1,22 @@
 {
- "atualizado": "2026-12-14T10:34:00-03:00",
+ "atualizado": "2026-12-14T10:40:00-03:00",
  "noticias": [
+  {
+   "c": "Política",
+   "lo": 1,
+   "d": "2026-12-14",
+   "h": "10h39",
+   "t": "Vereadores Gilmar Fontes e Calebe Boca Rica retomam mandatos em Oeiras",
+   "s": "Os vereadores Gilmar Fontes (PT) e Calebe Boca Rica (Solidariedade) retomam seus mandatos na Câmara Municipal de Oeiras nesta segunda-feira (14), durante a",
+   "f": "Portal Integração",
+   "u": "https://portalintegracao.com.br/vereadores-gilmar-fontes-e-calebe-boca-rica-retomam-mandatos-em-oeiras/",
+   "k": "court",
+   "id": 129,
+   "p": "n/129-vereadores-gilmar-fontes-e-calebe-boca-rica-retomam-mandatos-em-oeiras.html",
+   "pi": "n/129-a2.jpg",
+   "ig": "n/129-ig.jpg",
+   "sv": "n/129.svg"
+  },
   {
    "c": "Esporte",
    "lo": 0,
@@ -628,22 +644,6 @@
    "pi": "n/49-a2.jpg",
    "ig": "n/49-ig.jpg",
    "sv": "n/49.svg"
-  },
-  {
-   "c": "Polícia",
-   "lo": 0,
-   "d": "2026-12-09",
-   "h": "08h42",
-   "t": "Polícia prende homem pela segunda vez em uma semana em Pio IX",
-   "s": "Um homem de 54 anos foi preso pela segunda vez em menos de uma semana, na manhã de terça-feira (8), em Pio IX, município localizado a cerca de 425 km de",
-   "f": "Portal Integração",
-   "u": "https://portalintegracao.com.br/policia-prende-homem-pela-segunda-vez-em-uma-semana-em-pio-ix/",
-   "k": "police",
-   "id": 47,
-   "p": "n/47-policia-prende-homem-pela-segunda-vez-em-uma-semana-em-pio-ix.html",
-   "pi": "n/47-a2.jpg",
-   "ig": "n/47-ig.jpg",
-   "sv": "n/47.svg"
   }
  ],
  "agenda": [
@@ -688,14 +688,14 @@
     "2026-12-16",
     27,
     39,
-    "Sol com algumas nuvens",
+    "Sol com muitas nuvens",
     14
    ],
    [
     "2026-12-17",
     28,
     40,
-    "Sol com poucas nuvens",
+    "Sol com muitas nuvens",
     31
    ],
    [
@@ -795,8 +795,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612140929",
- "voz_t": "887a23b851",
+ "voz": "202612141040",
+ "voz_t": "8797136326",
  "urgente": [
   {
    "t": "VÍDEO mostra explosão em centro de detenção do Iêmen após ataque saudita",
@@ -856,6 +856,24 @@
   }
  ],
  "nacional": [
+  {
+   "t": "Corpo de sergipano que morreu atingido por raio em SP é sepultado em São Domingos",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/14/corpo-de-sergipano-que-morreu-atingido-por-raio-em-sp-e-sepultado-em-sao-domingos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:35:00-03:00"
+  },
+  {
+   "t": "Investigado por estupro de duas adolescentes é preso com drogas e dinheiro em Bacabal",
+   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/14/investigado-por-estupro-de-duas-adolescentes-e-preso-com-drogas-e-dinheiro-em-bacabal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:33:00-03:00"
+  },
+  {
+   "t": "Jovem é baleado em tentativa de homicídio em Valença",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/14/jovem-e-baleado-em-tentativa-de-homicidio-em-valenca.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:32:00-03:00"
+  },
   {
    "t": "Obra em ponte interdita trecho da avenida Autaz Mirim até 11 de janeiro em Manaus",
    "u": "https://g1.globo.com/am/amazonas/utilidade-publica/noticia/2026/12/14/obra-em-ponte-interdita-trecho-da-avenida-autaz-mirim-ate-11-de-janeiro-em-manaus.ghtml",
@@ -1017,24 +1035,6 @@
    "u": "https://www.cnnbrasil.com.br/internacional/kremlin-diz-que-putin-falara-ao-g20-mas-nao-sobre-a-ucrania/",
    "f": "CNN Brasil",
    "dt": "2026-12-14T09:58:00-03:00"
-  },
-  {
-   "t": "Vídeo mostra momento em que motociclista bêbado atropela PRF durante operação contra embriaguez ao volante no Paraná; policial morreu",
-   "u": "https://g1.globo.com/pr/parana/noticia/2026/12/14/video-mostra-motociclista-atropela-prf-parana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:58:00-03:00"
-  },
-  {
-   "t": "Antes do G20, UE anuncia novas sanções contra a Rússia e condena 'atividades híbridas' na Europa",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/14/ue-novas-sancoes-russia-g20.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:57:00-03:00"
-  },
-  {
-   "t": "Corpo é encontrado com marcas de tiros, amarrado e enrolado em lençol na Marginal Pinheiros em SP",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/corpo-e-encontrado-com-marcas-de-tiros-amarrado-e-enrolado-em-lencol-na-marginal-pinheiros-em-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:56:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T10:34",
+ "fontes_vistas_em": "2026-12-14T10:40",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 10:34",
+  "em": "2026-12-14 10:40",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
