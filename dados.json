@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T19:28:00-03:00",
+ "atualizado": "2026-12-14T19:33:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,18 @@
  ],
  "nacional": [
   {
+   "t": "Linha 9-Esmeralda da ViaMobilidade tem nova falha, e circulação está parcialmente interrompida",
+   "u": "https://g1.globo.com/sp/sao-paulo/ao-vivo/passageiros-caminham-pelos-trilhos-e-lotam-plataformas-apos-falha-na-linha-9-esmeralda-da-viamobilidade.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T19:31:00-03:00"
+  },
+  {
+   "t": "Homem morre afogado e tem corpo localizado em represa no interior de MG",
+   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/14/homem-morre-afogado-e-tem-corpo-localizado-em-represa-no-interior-de-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T19:28:00-03:00"
+  },
+  {
    "t": "Atendimentos em unidade de saúde em Aracaju são suspensos após roubo de cabos de energia",
    "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/14/atendimentos-unidade-de-saude-aracaju.ghtml",
    "f": "g1",
@@ -1023,18 +1035,6 @@
    "u": "https://g1.globo.com/mundo/noticia/2026/12/14/adolescente-de-17-anos-acusado-de-matar-chines-no-metro-de-nova-york-sera-julgado-como-adulto.ghtml",
    "f": "g1",
    "dt": "2026-12-14T18:55:00-03:00"
-  },
-  {
-   "t": "Assista ao Jornal Vanguarda ao vivo no g1",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/ao-vivo/assista-ao-jornal-vanguarda-ao-vivo-no-g1.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T18:54:00-03:00"
-  },
-  {
-   "t": "Centenas de passageiros caminham pelos trilhos e lotam estação após falha na Linha 9-Esmeralda da ViaMobilidade",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/centenas-de-passageiros-caminham-pelos-trilhos-e-lotam-estacao-apos-falha-na-linha-9-esmeralda-da-viamobilidade.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T18:54:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T19:28",
+ "fontes_vistas_em": "2026-12-14T19:33",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 19:28",
+  "em": "2026-12-14 19:33",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
