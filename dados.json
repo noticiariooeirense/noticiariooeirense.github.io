@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T09:31:00-03:00",
+ "atualizado": "2026-12-14T09:32:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -857,6 +857,18 @@
  ],
  "nacional": [
   {
+   "t": "Peru declara emergência sanitária por surto de dengue associado a efeitos do El Niño",
+   "u": "https://g1.globo.com/saude/noticia/2026/12/14/peru-declara-emergencia-sanitaria-por-surto-de-dengue-associado-a-efeitos-do-el-nino.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:28:00-03:00"
+  },
+  {
+   "t": "Chuva no RS: estação de trem fica alagada após temporal e é interditada em Porto Alegre",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/14/chuva-no-rs-estacao-de-trem-trensurb-alagada-porto-alegre.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:28:00-03:00"
+  },
+  {
    "t": "Restaurantes da Rua do Porto reabrem após nova cheia do Rio Piracicaba e comerciantes tentam recuperar perdas: 'mais lento'",
    "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/14/restaurantes-da-rua-do-porto-reabrem-apos-nova-cheia-do-rio-piracicaba-e-comerciantes-tentam-recuperar-perdas-mais-lento.ghtml",
    "f": "g1",
@@ -953,6 +965,12 @@
    "dt": "2026-12-14T09:13:00-03:00"
   },
   {
+   "t": "Volkswagen perde ação judicial na Índia sobre cobrança de US$ 1,2 bilhão",
+   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/volkswagen-perde-acao-judicial-na-india-sobre-cobranca-de-us-12-bilhao/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T09:10:00-03:00"
+  },
+  {
    "t": "Moraes acompanha Dino e STF tem 2x0 para manter regras de implementação da escala 5x2",
    "u": "https://g1.globo.com/politica/noticia/2026/12/14/julgamento-5x2-stf.ghtml",
    "f": "g1",
@@ -1017,24 +1035,6 @@
    "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/maior-da-carreira-guerrero-decreta-apos-titulo-do-campeonato-peruano/",
    "f": "CNN Brasil",
    "dt": "2026-12-14T09:04:00-03:00"
-  },
-  {
-   "t": "Cadu Xavier anuncia gestores do Detran, Ipern, Ceasa, Idema, Potigás e Cehab",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/14/cadu-xavier-nomes-detran-ipern-ceasa-idema-potigas-cehab.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:04:00-03:00"
-  },
-  {
-   "t": "PF investiga grupo ligado a facção por tráfico de drogas e lavagem de dinheiro no Amazonas",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/14/pf-investiga-grupo-ligado-a-faccao-por-trafico-de-drogas-e-lavagem-de-dinheiro-no-amazonas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:02:00-03:00"
-  },
-  {
-   "t": "Mega-Sena 3.098: 15 apostas do interior de PE acertam quadra e prêmio principal vai a R$ 16 milhões",
-   "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/14/mega-sena-3098-15-apostas-do-interior-de-pe-acertam-quadra-e-premio-principal-vai-a-r-16-milhoes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:01:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T09:31",
+ "fontes_vistas_em": "2026-12-14T09:32",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 09:31",
+  "em": "2026-12-14 09:32",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
