@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T15:56:00-03:00",
+ "atualizado": "2026-12-14T16:03:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -17,6 +17,23 @@
    "pi": "n/140-a2.jpg",
    "ig": "n/140-ig.jpg",
    "sv": "n/140.svg"
+  },
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-14",
+   "h": "15h45",
+   "t": "Campeonato Acreano de Xadrez Blitz marca encerramento da temporada; veja campeões",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "ge",
+   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcG5BQUU5bGFaQklaYTY4Z3pvN2F6RTVNREQxbjZHQzE5SjVmZFEyYy1JM3VldmNMTjYzdzdtMDFyWEdwZk8xcm1IMnRfUzV2QjI5ZTdRd0lTV24yUDBXRGJEbG90aXBJbkRSUkN1V1dnSkR2YkpOSnpueHYzX184a2t6SEdoaGlJR0ptZUp5dmpla3JfaDlHQzdJM1NzV1NUSFprMnB6Uk02N3pERS0wZktCY0VWcmlucDBLdk92aGJ4bmtiR3dhR9IB1wFBVV95cUxNbVlhdEJ1QmY3cWY5TEQ2MnVGNWJOa2pvWms5VDdHQU1HQWZtaGRfd3dHd2RTSmN3NGFMVURaTWp2bXBKb3UxMjAtSHlDQXFHcUdJRXRFSTl6VlRabDZHbW5vb3BZMnF3ZlpPSTM4YjVwQ093TENkUWk0bWp4aVFvSFVFLUt6MUtyb2JiZTVmQjk2S1IyZXljTUNGRnJWWHVaMC1JZklGek1aT0UtcmZhTGJubUJkT3NzNl95cV9IRlI1dlFQelphTUhRV29rd052TUxVY0ktdw?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 141,
+   "p": "n/141-campeonato-acreano-de-xadrez-blitz-marca-encerramento-da-temporada-vej.html",
+   "pi": "n/141-a2.jpg",
+   "ig": "n/141-ig.jpg",
+   "sv": "n/141.svg"
   },
   {
    "c": "Esporte",
@@ -67,23 +84,6 @@
    "pi": "n/134-a2.jpg",
    "ig": "n/134-ig.jpg",
    "sv": "n/134.svg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-14",
-   "h": "11h37",
-   "t": "Partida de xadrez humano chama atenção em Palmas",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "G1",
-   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSnVUT1NyNDVweDdIdVVNV09jUUdyenJUUzNxbEVpaF8xZlBscUFOekllNlo4WHZoaTNLZnFRRy11anUyaXF1YjFTSGV0SW1acDB3aUVHQ1hqRGRhajZ1c1pYMTJhU0VXdHFBdzF1a2N1MG4ycEcxUnI4eElHd1Z1UkNmb2ViN20yTlZrU1NrcHh1aDdSYUs1bDRYQjFpM1AxaDFsUnFidnFVaGd0bmtvR3ZDZlA5dEI0SGpWT1FxUkRyc2RsOC1Z0gHWAUFVX3lxTE90M1hodWJNQUVVN3d0SjFCck8wZjJWZTJLLVptb25yeGFzdy1uYVJwZnpiY083ekZTdDBrMEJHX0ZXMFA4UGFxdEdkdUhTQWFSeGVCTW04V3ZJVy1XUXVmajdwWlZ2ZnNERkRCNkx3OTF5VWIwN1FNUHRTdG5aWUx6ejZ5elo2cjJta19lVHpUSFJILWdtQ3VIOU9wTnBFMEc5aXNfWUVad0ZncFZseUlwaU96ZWo2a0lha1NMU3BCNGVlblJrSzl3cWZ0NzdqV2hlaUhLR2c?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 132,
-   "p": "n/132-partida-de-xadrez-humano-chama-atencao-em-palmas.html",
-   "pi": "n/132-a2.jpg",
-   "ig": "n/132-ig.jpg",
-   "sv": "n/132.svg"
   },
   {
    "c": "Política",
@@ -857,6 +857,36 @@
  ],
  "nacional": [
   {
+   "t": "Sesc-MA abre seletivo com duas vagas para professores de Canto e Violão/Guitarra em São Luís",
+   "u": "https://g1.globo.com/ma/maranhao/concursos-e-emprego/noticia/2026/12/14/sesc-ma-abre-seletivo-com-duas-vagas-para-professores-de-canto-e-violaoguitarra-em-sao-luis.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T15:59:00-03:00"
+  },
+  {
+   "t": "Cacique Raoni: veja fotos da trajetória do líder indígena que morreu aos 94 anos",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/cacique-raoni-veja-fotos-da-trajetoria-do-lider-indigena-que-morreu.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T15:57:00-03:00"
+  },
+  {
+   "t": "Thássia Naves anuncia segunda gravidez: 'Deus nos abençoou'",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/14/thassia-naves-anuncia-segunda-gravidez-deus-nos-abencoou.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T15:57:00-03:00"
+  },
+  {
+   "t": "Leilão de rodovias entre RO e MT é suspenso; entenda os motivos",
+   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/14/leilao-de-rodovias-entre-ro-e-mt-e-suspenso-entenda-os-motivos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T15:57:00-03:00"
+  },
+  {
+   "t": "Antibiótico pode causar diarreia? Entenda o motivo e o que observar",
+   "u": "https://g1.globo.com/sp/campinas-regiao/especial-publicitario/rede-drogal/noticia/2026/12/14/antibiotico-pode-causar-diarreia-entenda-o-motivo-e-o-que-observar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T15:55:00-03:00"
+  },
+  {
    "t": "Google lança assistente do Gemini que destaca e-mails urgentes e organiza a agenda",
    "u": "https://g1.globo.com/tecnologia/noticia/2026/12/14/google-ia-email.ghtml",
    "f": "g1",
@@ -867,6 +897,12 @@
    "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/14/grupo-de-adolescentes-invade-piscina-de-centro-comunitario-e-ameaca-vigilante-no-litoral-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-14T15:54:00-03:00"
+  },
+  {
+   "t": "Macron lamenta morte de Raoni: 'O mundo perde um grande defensor da Amazônia'",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/14/macron-lamenta-morte-de-cacique-raoni.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T15:53:00-03:00"
   },
   {
    "t": "Bolsas da Europa fecham sem rumo definido à espera de decisões sobre juros",
@@ -999,42 +1035,6 @@
    "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/14/incendio-destroi-camara-de-vereadores-do-municipio-de-serra-do-navio-no-ap.ghtml",
    "f": "g1",
    "dt": "2026-12-14T15:37:00-03:00"
-  },
-  {
-   "t": "'Obrigado por tudo': neto que acompanhava Cacique Raoni lamenta morte de liderança indígena em MT",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/obrigado-por-tudo-neto-que-acompanhava-cacique-raoni-lamenta-morte-de-lideranca-indigena-em-mt.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T15:35:00-03:00"
-  },
-  {
-   "t": "Estudo revela bairros com maiores proporções de moradores brancos e negros em Teresina; veja quais",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/bairros-proporcoes-brancos-e-negros-teresina.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T15:35:00-03:00"
-  },
-  {
-   "t": "Hospital Erasto Gaertner alcança 39ª posição em ranking latino-americano",
-   "u": "https://g1.globo.com/pr/parana/especial-publicitario/hospital-erasto-gaetner-complexo-hospital-erasto-gaertner/noticia/2026/12/14/hospital-erasto-gaertner-alcanca-39a-posicao-em-ranking-latino-americano.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T15:35:00-03:00"
-  },
-  {
-   "t": "Jovem acusado de assassinar chef chinês em metrô de NY se declara inocente",
-   "u": "https://www.cnnbrasil.com.br/internacional/jovem-acusado-de-assassinar-chef-chines-em-metro-de-ny-se-declara-inocente/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T15:34:00-03:00"
-  },
-  {
-   "t": "Feijóo visitou Sánchez para acelerar a transição de governo na Espanha",
-   "u": "https://www.cnnbrasil.com.br/internacional/feijoo-visitou-sanchez-para-acelerar-a-transicao-de-governo-na-espanha/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T15:34:00-03:00"
-  },
-  {
-   "t": "Jovem de 18 anos suspeito de furtar caminhonete morre em confronto com DOF em rodovia de MS",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/jovem-de-18-anos-suspeito-de-furtar-caminhonete-morre-em-confronto-com-dof-em-rodovia-de-ms.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T15:32:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T15:56",
+ "fontes_vistas_em": "2026-12-14T16:03",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 15:56",
+  "em": "2026-12-14 16:03",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
