@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T08:21:00-03:00",
+ "atualizado": "2026-12-14T08:49:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -799,6 +799,13 @@
  "voz_t": "a3833df8c8",
  "urgente": [
   {
+   "t": "Três homens morrem e um fica ferido durante confusão e tiroteio em cavalgada no ES",
+   "s": "Três homens morrem e um fica ferido durante confusão em cavalgada em Viana Três homens morreram e outro ficou ferido durante uma confusão em uma cavalgada...",
+   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/14/tres-homens-morrem-e-um-fica-ferido-durante-confusao-e-tiroteio-em-cavalgada-no-es.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T08:47:00-03:00"
+  },
+  {
    "t": "Acidente entre carro e motos deixa 3 feridos no RN; motorista preso por embriaguez pagou fiança",
    "s": "Motorista registrou álcool no sangue quase quatro vezes acima do limite para crime de trânsito Divulgação/CPRE Três pessoas ficaram feridas após um acidente...",
    "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/14/acidente-carro-motos-feridos-motorista-preso-embriaguez-fianca.ghtml",
@@ -846,195 +853,188 @@
    "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/14/ciclone-sul-chuvas-parana-alerta-laranja.ghtml",
    "f": "g1",
    "dt": "2026-12-14T02:00:00-03:00"
-  },
-  {
-   "t": "Índia mobiliza resgate após explosão em mina deixar 40 trabalhadores presos",
-   "s": "Governo indiano mobiliza forças nacionais e estaduais, equipes médicas e companhias de mineração para atuar nas buscas e investigar as causas do acidente",
-   "u": "https://www.cnnbrasil.com.br/internacional/india-mobiliza-resgate-apos-explosao-em-mina-deixar-40-trabalhadores-presos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T01:07:00-03:00"
   }
  ],
  "nacional": [
   {
-   "t": "Inteligência da PM de Santarém monitora aeronave por meses e participa de operação que apreende 440 kg de droga em Itaituba",
-   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/14/inteligencia-da-pm-de-santarem-monitora-aeronave-por-meses-e-participa-de-operacao-que-apreende-440-kg-de-droga-em-itaituba.ghtml",
+   "t": "Mega-Sena 3098: 12 apostas do oeste do PA acertam a quadra; prêmio vai a R$ 16 milhões",
+   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/14/mega-sena-3098-12-apostas-do-oeste-do-pa-acertam-a-quadra-premio-vai-a-r-16-milhoes.ghtml",
    "f": "g1",
-   "dt": "2026-12-14T08:13:00-03:00"
+   "dt": "2026-12-14T08:47:00-03:00"
   },
   {
-   "t": "Acidente entre carro e motos deixa 3 feridos no RN; motorista preso por embriaguez pagou fiança",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/14/acidente-carro-motos-feridos-motorista-preso-embriaguez-fianca.ghtml",
+   "t": "Três homens morrem e um fica ferido durante confusão e tiroteio em cavalgada no ES",
+   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/14/tres-homens-morrem-e-um-fica-ferido-durante-confusao-e-tiroteio-em-cavalgada-no-es.ghtml",
    "f": "g1",
-   "dt": "2026-12-14T08:12:00-03:00"
+   "dt": "2026-12-14T08:47:00-03:00"
   },
   {
-   "t": "Autoridades investigam possível sabotagem russa em fábrica da Sérvia",
-   "u": "https://www.cnnbrasil.com.br/internacional/autoridades-investigam-possivel-sabotagem-russa-em-fabrica-da-servia/",
+   "t": "Motociclista morre em batida com carro na BR-163 em Campo Grande",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/motociclista-morre-em-batida-com-carro-na-br-163-em-campo-grande.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T08:43:00-03:00"
+  },
+  {
+   "t": "Jovens de São Gonçalo vencem competição nacional de robótica com laboratório inspirado em colega com deficiência visual",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/jovens-de-sao-goncalo-robotica-competicao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T08:42:00-03:00"
+  },
+  {
+   "t": "Preços da ceia de Natal sobem até 83% na região, aponta Nupes; veja os valores",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/14/precos-da-ceia-de-natal-sobem-ate-83percent-na-regiao-aponta-nupes-veja-os-valores.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T08:42:00-03:00"
+  },
+  {
+   "t": "Da aliança ao racha: a participação de Vinícius Drumond, executado no Rio, na nova cúpula do bicho",
+   "u": "https://g1.globo.com/fantastico/noticia/2026/12/14/da-alianca-ao-racha-a-participacao-de-vinicius-drumond-executado-no-rio-na-nova-cupula-do-bicho.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T08:37:00-03:00"
+  },
+  {
+   "t": "'BBB 27' sorteia 10 pessoas para concorrer a vaga no reality",
+   "u": "https://g1.globo.com/pop-arte/tv-e-series/noticia/2026/12/14/bbb27-sorteia-10-pessoas-para-concorrer-a-vaga-no-reality.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T08:32:00-03:00"
+  },
+  {
+   "t": "Homem mata esposa na frente das filhas do casal, foge, e crianças pedem ajuda à avó paterna, no Paraná",
+   "u": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/14/feminicidio-jaguariaiva-parana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T08:32:00-03:00"
+  },
+  {
+   "t": "Vizinho é preso suspeito de matar colega de trabalho achado morto com sacola na cabeça em SP",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/14/vizinho-e-preso-suspeito-de-matar-colega-de-trabalho-achado-morto-com-sacola-na-cabeca-em-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T08:32:00-03:00"
+  },
+  {
+   "t": "Acidente entre dois carros interdita parcialmente BR-316 e causa congestionamento em Teresina",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/br-interditada.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T08:32:00-03:00"
+  },
+  {
+   "t": "Homem morre e outro fica ferido em acidente entre duas motos no centro de Trindade",
+   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/14/homem-morre-e-outro-fica-ferido-em-acidente-entre-duas-motos-no-centro-de-trindade.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T08:31:00-03:00"
+  },
+  {
+   "t": "Menina de 6 anos morre em incêndio que destruiu casa na Vila Matilde, Zona Leste de SP",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/menina-de-6-anos-morre-em-incendio-que-destruiu-casa-na-vila-matilde-zona-leste-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T08:31:00-03:00"
+  },
+  {
+   "t": "Bom Dia Cidade",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/bom-dia-cidade-ribeirao-preto.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T08:30:00-03:00"
+  },
+  {
+   "t": "Falha na Linha 17-Ouro fecha estação Aeroporto de Congonhas e provoca tumulto na Zona Sul de SP",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/falha-na-linha-17-ouro-fecha-estacao-aeroporto-de-congonhas-e-provoca-tumulto-na-zona-sul-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T08:28:00-03:00"
+  },
+  {
+   "t": "Parque Augusto Franco tem horário especial durante o período natalino em Aracaju",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/14/parque-augusto-franco-tem-horario-especial-durante-o-periodo-natalino-em-aracaju.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T08:28:00-03:00"
+  },
+  {
+   "t": "Homem é preso após confronto com a polícia em Angra dos Reis",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/14/homem-e-preso-apos-confronto-com-a-policia-em-angra-dos-reis.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T08:28:00-03:00"
+  },
+  {
+   "t": "Bolsas da Ásia fecham em alta, com recuperação das ações de tecnologia",
+   "u": "https://www.cnnbrasil.com.br/economia/money/mercado/bolsas-da-asia-fecham-em-alta-com-recuperacao-das-acoes-de-tecnologia/",
    "f": "CNN Brasil",
-   "dt": "2026-12-14T08:10:00-03:00"
+   "dt": "2026-12-14T08:27:00-03:00"
   },
   {
-   "t": "Adolescente de 16 anos morre afogado em barragem na zona rural de Araripina",
-   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/14/adolescente-de-16-anos-morre-afogado-em-barragem-na-zona-rural-de-araripina.ghtml",
+   "t": "Justiça retoma audiência de acusados pela morte de três médicos em quiosque na Barra",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/justica-retoma-audiencia-de-morte-de-medicos-na-barra.ghtml",
    "f": "g1",
-   "dt": "2026-12-14T08:09:00-03:00"
+   "dt": "2026-12-14T08:26:00-03:00"
   },
   {
-   "t": "Rodovias continuam bloqueadas em MS após fortes chuvas; veja os trechos",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/rodovias-continuam-bloqueadas-em-ms-apos-fortes-chuvas-veja-os-trechos.ghtml",
+   "t": "Carro derruba postes e danifica iluminação de Natal no Jaraguá, em Maceió",
+   "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/14/carro-derruba-postes-e-danifica-iluminacao-de-natal-no-jaragua-em-maceio.ghtml",
    "f": "g1",
-   "dt": "2026-12-14T08:07:00-03:00"
+   "dt": "2026-12-14T08:24:00-03:00"
   },
   {
-   "t": "Primeiro dia de operação de segurança em praias do Rio tem 130 abordagens",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/primeiro-dia-de-operacao-de-seguranca-em-praias-do-rio-tem-130-abordagens/",
+   "t": "Paolla Oliveira e Anitta brilham em ensaios de rua da Imperatriz e da Grande Rio para o Carnaval",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/carnaval/2027/noticia/2026/12/14/paolla-oliveira-e-anitta-brilham-em-ensaios-de-rua-da-imperatriz-e-da-grande-rio-para-o-carnaval.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T08:24:00-03:00"
+  },
+  {
+   "t": "Prédio que pegou fogo no Centro de SP pode desabar, alertam Bombeiros",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/predio-que-pegou-fogo-no-centro-de-sp-pode-desabar-alertam-bombeiros/",
    "f": "CNN Brasil",
-   "dt": "2026-12-14T08:06:00-03:00"
+   "dt": "2026-12-14T08:24:00-03:00"
   },
   {
-   "t": "PRF atropelado por motociclista bêbado durante fiscalização contra embriaguez ao volante morre no Paraná: ‘Tristeza e indignação’, diz corporação",
-   "u": "https://g1.globo.com/pr/parana/noticia/2026/12/14/prf-atropelado-por-motociclista-bebado-morre-no-parana.ghtml",
+   "t": "Paralisação de motoristas deixa ônibus sem circular em Paulínia",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/14/paralisacao-de-motoristas-deixa-onibus-sem-circular-em-paulinia.ghtml",
    "f": "g1",
-   "dt": "2026-12-14T08:06:00-03:00"
+   "dt": "2026-12-14T08:23:00-03:00"
   },
   {
-   "t": "Frente fria traz risco de tempestade com granizo do Sul ao Centro-Oeste, mas calor continua a uma semana do verão",
-   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/14/frente-fria-traz-risco-de-tempestade-com-granizo-do-sul-ao-centro-oeste-mas-calor-continua-a-uma-semana-do-verao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T08:06:00-03:00"
-  },
-  {
-   "t": "Idoso de 79 anos desaparece em área de mata na zona rural de Nova Serrana",
-   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/14/idoso-de-79-anos-desaparece-em-area-de-mata-na-zona-rural-de-nova-serrana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T08:04:00-03:00"
-  },
-  {
-   "t": "Jovem morre após ataque a tiros no Piauí; polícia suspeita que ele tenha sido morto por engano",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/jovem-morto-piaui.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T08:04:00-03:00"
-  },
-  {
-   "t": "Motociclista sofre acidente e é autuado ao ser flagrado com 4 kg de maconha no litoral do PI",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/motociclista-acidente-autuado-maconha.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T08:02:00-03:00"
-  },
-  {
-   "t": "Homem é preso suspeito de matar outro com golpes de gargalo de garrafa no Ramal dos Coelhos, em Santarém",
-   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/14/homem-e-preso-suspeito-de-matar-outro-com-golpes-de-gargalo-de-garrafa-no-ramal-dos-coelhos-em-santarem.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T08:01:00-03:00"
-  },
-  {
-   "t": "Uma Copa do Mundo por dia: o desafio atual da operação no setor elétrico",
-   "u": "https://www.cnnbrasil.com.br/infra/uma-copa-do-mundo-por-dia-o-desafio-atual-da-operacao-no-setor-eletrico/",
+   "t": "Manchester City inicia recurso contra acusações de violações financeiras",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-ingles/manchester-city-inicia-recurso-contra-acusacoes-de-violacoes-financeiras/",
    "f": "CNN Brasil",
-   "dt": "2026-12-14T08:00:00-03:00"
+   "dt": "2026-12-14T08:23:00-03:00"
   },
   {
-   "t": "Imóvel econômico, médio e alto padrão: o que define cada segmento",
-   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/imovel-economico-medio-e-alto-padrao-o-que-define-cada-segmento/",
+   "t": "PT se antecipa ao Centrão e terá controle de conselho dos minerais críticos",
+   "u": "https://www.cnnbrasil.com.br/infra/pt-se-antecipa-ao-centrao-e-tera-controle-de-conselho-dos-minerais-criticos/",
    "f": "CNN Brasil",
-   "dt": "2026-12-14T08:00:00-03:00"
+   "dt": "2026-12-14T08:23:00-03:00"
   },
   {
-   "t": "Pai e filha ficam feridos após árvore cair sobre casa em Canela, na Serra Gaúcha",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/14/arvore-cai-casa-fere-pai-filha-canela-rs.ghtml",
+   "t": "VÍDEO: carro capota após colisão perto da rodoviária de Cabo Frio",
+   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/14/video-carro-capota-apos-colisao-perto-da-rodoviaria-de-cabo-frio.ghtml",
    "f": "g1",
-   "dt": "2026-12-14T07:56:00-03:00"
+   "dt": "2026-12-14T08:22:00-03:00"
   },
   {
-   "t": "Falsos CACs compravam fuzis para organizações criminosas; entenda como funcionava esquema investigado pela PF",
-   "u": "https://g1.globo.com/fantastico/noticia/2026/12/14/falsos-cacs-compravam-fuzis-para-organizacoes-criminosas-entenda-como-funcionava-esquema-investigado-pela-pf.ghtml",
+   "t": "Mulher é esfaqueada por outra após discussão motivada por ciúmes em Santarém",
+   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/14/mulher-e-esfaqueada-por-outra-apos-discussao-motivada-por-ciumes-em-santarem.ghtml",
    "f": "g1",
-   "dt": "2026-12-14T07:55:00-03:00"
+   "dt": "2026-12-14T08:22:00-03:00"
   },
   {
-   "t": "Veja quem tem direito à perícia médica domiciliar do INSS e como solicitar",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/14/veja-quem-tem-direito-a-pericia-medica-domiciliar-do-inss-e-como-solicitar.ghtml",
+   "t": "Nota Legal: confira período para indicar créditos para abatimento no IPTU ou IPVA",
+   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/14/nota-legal-confira-periodo-para-indicar-creditos-para-abatimento-no-iptu-ou-ipva.ghtml",
    "f": "g1",
-   "dt": "2026-12-14T07:51:00-03:00"
+   "dt": "2026-12-14T08:22:00-03:00"
   },
   {
-   "t": "VÍDEOS: Bom Dia Tocantins, de 14 de dezembro de 2026",
-   "u": "https://g1.globo.com/to/tocantins/edicao/2026/12/14/videos-bom-dia-tocantins-de-14-de-dezembro-de-2026.ghtml",
+   "t": "Jovem de 20 anos morre após bater moto em poste e árvore no RN",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/14/jovem-de-20-anos-morre-apos-bater-moto-em-poste-e-arvore-no-rn.ghtml",
    "f": "g1",
-   "dt": "2026-12-14T07:50:00-03:00"
+   "dt": "2026-12-14T08:17:00-03:00"
   },
   {
-   "t": "TV Integração de Divinópolis ao vivo: assista aos telejornais",
-   "u": "https://g1.globo.com/mg/centro-oeste/ao-vivo/tv-integracao-de-divinopolis-ao-vivo-assista-aos-telejornais.ghtml",
+   "t": "MP apura fraude e apreende gabaritos de concurso da Prefeitura de Mazagão",
+   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/14/mp-apura-fraude-e-apreende-gabaritos-de-concurso-da-prefeitura-de-mazagao.ghtml",
    "f": "g1",
-   "dt": "2026-12-14T07:49:00-03:00"
+   "dt": "2026-12-14T08:16:00-03:00"
   },
   {
-   "t": "Mell Muzzillo vence a Dança dos Famosos 2026",
-   "u": "https://g1.globo.com/pop-arte/tv-e-series/noticia/2026/12/14/mell-muzzillo-vence-a-danca-dos-famosos-2026.ghtml",
+   "t": "Mulher agredida por cirurgião em condomínio no interior de SP relata 'pavor': 'Fechou a mão e me socou'",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/14/mulher-agredida-por-cirurgiao-em-condominio-no-interior-de-sp-relata-pavor-fechou-a-mao-e-me-socou.ghtml",
    "f": "g1",
-   "dt": "2026-12-14T07:48:00-03:00"
-  },
-  {
-   "t": "Polícia mira grupo suspeito de repassar bilhetes entre presos e chefes do PCC no DF",
-   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/14/policia-mira-grupo-suspeito-de-repassar-bilhetes-entre-presos-e-chefes-do-pcc-no-df.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:46:00-03:00"
-  },
-  {
-   "t": "Incêndio na 25 de Março: entenda a importância de um dos maiores polos de comércio popular do Brasil",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/incendio-na-25-de-marco-entenda-a-importancia-de-um-dos-maiores-polos-de-comercio-popular-do-brasil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:46:00-03:00"
-  },
-  {
-   "t": "Feriados 2027: TO vai ter nove feriados no meio da semana; veja lista",
-   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/14/feriados-2027-to-vai-ter-nove-feriados-no-meio-da-semana-veja-lista.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:46:00-03:00"
-  },
-  {
-   "t": "Após divergência de Fux, Mendonça trava sessão sobre delegados em gabinetes",
-   "u": "https://www.cnnbrasil.com.br/politica/apos-divergencia-de-fux-mendonca-trava-sessao-sobre-delegados-em-gabinetes/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T07:45:00-03:00"
-  },
-  {
-   "t": "Cientistas criam a menor árvore de Natal do mundo, feita de uma única molécula; VEJA",
-   "u": "https://g1.globo.com/ciencia/noticia/2026/12/14/cientistas-criam-a-menor-arvore-de-natal-do-mundo-feita-de-uma-unica-molecula-veja.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:42:00-03:00"
-  },
-  {
-   "t": "Homens abandonam cachorro transportado dentro de panela no porta-malas de carro em Nova Iguaçu",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/cachorro-abandonado-nova-iguacu.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:42:00-03:00"
-  },
-  {
-   "t": "Incêndio na Rua 25 de Março: veja momento que parte de prédio atingido pelas chamas desaba no Centro de SP",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/incendio-na-rua-25-de-marco-veja-momento-que-parte-de-predio-atingido-pelas-chamas-desaba-no-centro-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:42:00-03:00"
-  },
-  {
-   "t": "Acesso à avenida Maranhão, em Aracaju, tem bloqueio temporário",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/14/acesso-a-avenida-maranhao-em-aracaju-tem-bloqueio-temporario.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:42:00-03:00"
-  },
-  {
-   "t": "Rússia ataca quatro navios ucranianos militares no Mar Negro",
-   "u": "https://www.cnnbrasil.com.br/internacional/russia-ataca-quatro-navios-ucranianos-militares-no-mar-negro/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T07:41:00-03:00"
-  },
-  {
-   "t": "Mulher é morta a facada em Rio Verde; companheiro é suspeito",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/14/mulher-e-morta-a-facada-em-rio-verde-companheiro-e-suspeito.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:40:00-03:00"
+   "dt": "2026-12-14T08:15:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T08:21",
+ "fontes_vistas_em": "2026-12-14T08:49",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 08:21",
+  "em": "2026-12-14 08:49",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
