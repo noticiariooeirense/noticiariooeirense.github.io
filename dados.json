@@ -1,6 +1,40 @@
 {
- "atualizado": "2026-12-14T12:03:00-03:00",
+ "atualizado": "2026-12-14T12:10:00-03:00",
  "noticias": [
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-14",
+   "h": "11h37",
+   "t": "Partida de xadrez humano chama atenção em Palmas",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "G1",
+   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSnVUT1NyNDVweDdIdVVNV09jUUdyenJUUzNxbEVpaF8xZlBscUFOekllNlo4WHZoaTNLZnFRRy11anUyaXF1YjFTSGV0SW1acDB3aUVHQ1hqRGRhajZ1c1pYMTJhU0VXdHFBdzF1a2N1MG4ycEcxUnI4eElHd1Z1UkNmb2ViN20yTlZrU1NrcHh1aDdSYUs1bDRYQjFpM1AxaDFsUnFidnFVaGd0bmtvR3ZDZlA5dEI0SGpWT1FxUkRyc2RsOC1Z0gHWAUFVX3lxTE90M1hodWJNQUVVN3d0SjFCck8wZjJWZTJLLVptb25yeGFzdy1uYVJwZnpiY083ekZTdDBrMEJHX0ZXMFA4UGFxdEdkdUhTQWFSeGVCTW04V3ZJVy1XUXVmajdwWlZ2ZnNERkRCNkx3OTF5VWIwN1FNUHRTdG5aWUx6ejZ5elo2cjJta19lVHpUSFJILWdtQ3VIOU9wTnBFMEc5aXNfWUVad0ZncFZseUlwaU96ZWo2a0lha1NMU3BCNGVlblJrSzl3cWZ0NzdqV2hlaUhLR2c?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 132,
+   "p": "n/132-partida-de-xadrez-humano-chama-atencao-em-palmas.html",
+   "pi": "n/132-a2.jpg",
+   "ig": "n/132-ig.jpg",
+   "sv": "n/132.svg"
+  },
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-14",
+   "h": "10h45",
+   "t": "123 - Torneio de Xadrez ao Vivo",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "Chess.com",
+   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5TERrWGtTSHhkZHAxek9lbXlKRDNqbWV5VHc2YWxpN0tCMXFUS0VDZUZzRHdmZjJEdlJiZWpxQVZwejZfRFZicnVacW4ySVA2OEJKeUtrWnZDdXRlbXN1R1hnNHdUVW90TU9iS3ZKbw?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 133,
+   "p": "n/133-123-torneio-de-xadrez-ao-vivo.html",
+   "pi": "n/133-a2.jpg",
+   "ig": "n/133-ig.jpg",
+   "sv": "n/133.svg"
+  },
   {
    "c": "Esporte",
    "lo": 0,
@@ -50,23 +84,6 @@
    "pi": "n/128-a2.jpg",
    "ig": "n/128-ig.jpg",
    "sv": "n/128.svg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-14",
-   "h": "09h51",
-   "t": "Notícia - NexT encerra semestre com três torneios de xadrez e define campeões na Udesc Joinville",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "Universidade do Estado de Santa Catarina (Udesc)",
-   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR0k0cld5dW44azg3MlhTekRCcTNTekN3OUxzRWJIbnBkRGo1VV9BUFduRGstZkFoVVBucm9MWWgyZGRHMW1QVk9rSVB3RmZVaGtTcEhjcy1nUU9fdy1LdERJTjhTMnV6LTk4MVIyMnJTMHdqTkRsX25aTGwyMDJTRVNnY0hGQTVRMnlTeVFFMWdXNE1Edm8wazBFcDFlQ2VTMzh5cmZES3BRcVV5dXNSSjZDYVdZT2FjTzhz?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 131,
-   "p": "n/131-noticia-next-encerra-semestre-com-tres-torneios-de-xadrez-e-define-cam.html",
-   "pi": "n/131-a2.jpg",
-   "ig": "n/131-ig.jpg",
-   "sv": "n/131.svg"
   },
   {
    "c": "Cidade",
@@ -131,23 +148,6 @@
    "pi": "n/124-a2.jpg",
    "ig": "n/124-ig.jpg",
    "sv": "n/124.svg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-13",
-   "h": "12h58",
-   "t": "No.1 - Torneio de Xadrez ao Vivo",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "Chess.com",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3WVduY0JZMV9OU0JqbldCRWYxRGdJQW1VUl9HRTJHMi0zR3dHNHAzVUFqYmktM2FrY0tpNTdldVFfM0ZpcjZSQXJiekEtdWs1LTA3YUFBTjRRYldjQk05eGE5M2h6dXMwcDhHYUZ2c1I?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 123,
-   "p": "n/123-no-1-torneio-de-xadrez-ao-vivo.html",
-   "pi": "n/123-a2.jpg",
-   "ig": "n/123-ig.jpg",
-   "sv": "n/123.svg"
   },
   {
    "c": "Região",
@@ -857,6 +857,24 @@
  ],
  "nacional": [
   {
+   "t": "2027 pode começar com um novo carro na garagem, e a escolha está na Autoconnection!",
+   "u": "https://g1.globo.com/sp/bauru-marilia/especial-publicitario/grupo-comauto-planeje-suas-conquistas-com-o-grupo-comauto/noticia/2026/12/14/2027-pode-comecar-com-um-novo-carro-na-garagem-e-a-escolha-esta-na-autoconnection.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T12:04:00-03:00"
+  },
+  {
+   "t": "Sargento Ednaldo é empossado presidente da Câmara de Uberlândia; nova diretoria assume em janeiro",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/14/sargento-ednaldo-e-empossado-presidente-da-camara-de-uberlandia-nova-diretoria-assume-em-janeiro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T12:03:00-03:00"
+  },
+  {
+   "t": "Mãe que deixou três filhos em rodoviária de Porciúncula ia visitar o namorado em Itaperuna, diz polícia",
+   "u": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/14/mae-que-deixou-tres-filhos-em-rodoviaria-de-porciuncula-ia-visitar-o-namorado-em-itaperuna.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T12:00:00-03:00"
+  },
+  {
    "t": "Pinda tem 17 escolas premiadas pelo segundo ano consecutivo",
    "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/prefeitura-de-pindamonhangaba/mais-noticias-pinda/noticia/2026/12/14/pinda-tem-17-escolas-premiadas-pelo-segundo-ano-consecutivo.ghtml",
    "f": "g1",
@@ -1017,24 +1035,6 @@
    "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/14/vitimas-acidente-orla-de-aracaju.ghtml",
    "f": "g1",
    "dt": "2026-12-14T11:45:00-03:00"
-  },
-  {
-   "t": "Tati Machado reflete sobre experiências marcantes da maternidade: 'Fui mãe enlutada e agora passei pela UTI'",
-   "u": "https://g1.globo.com/fantastico/noticia/2026/12/14/tati-machado-reflete-sobre-experiencias-marcantes-da-maternidade.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:44:00-03:00"
-  },
-  {
-   "t": "Governador eleito do ES, Lorenzo Pazolini recebe ameaça de morte no X e polícia cumpre mandado em Vila Velha",
-   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/14/governador-eleito-do-es-lorenzo-pazolini-recebe-ameaca-de-morte-no-x-e-policia-cumpre-mandado-em-vila-velha.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:44:00-03:00"
-  },
-  {
-   "t": "Falhas na prevenção ao assédio, no combate ao nepotismo e na segurança de sistemas levam Dmae a criar plano de integridade",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/14/falhas-na-prevencao-ao-assedio-no-combate-ao-nepotismo-e-na-seguranca-de-sistemas-levam-dmae-a-criar-plano-de-integridade.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:43:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T12:03",
+ "fontes_vistas_em": "2026-12-14T12:10",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 12:03",
+  "em": "2026-12-14 12:10",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
