@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T15:08:00-03:00",
+ "atualizado": "2026-12-14T15:16:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,24 @@
  ],
  "nacional": [
   {
+   "t": "Relembre a trajetória do cacique Raoni na defesa da Amazônia e dos povos indígenas",
+   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/14/relembre-a-trajetoria-do-cacique-raoni-na-defesa-da-amazonia-e-dos-povos-indigenas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T15:08:00-03:00"
+  },
+  {
+   "t": "Sebrae e parceiros debatem desenvolvimento econômico do Norte Baiano",
+   "u": "https://g1.globo.com/ba/bahia/especial-publicitario/sebrae-bahia/noticia/2026/12/14/sebrae-e-parceiros-debatem-desenvolvimento-economico-do-norte-baiano.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T15:07:00-03:00"
+  },
+  {
+   "t": "Cacique Raoni, uma das maiores lideranças indígenas do país, morre em Mato Grosso",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/cacique-raoni-uma-das-maiores-liderancas-indigenas-do-pais-morre-em-mato-grosso.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T15:05:00-03:00"
+  },
+  {
    "t": "Jovem morre afogado ao tentar socorrer família que caiu de jet ski em balneário no interior de SP",
    "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/14/jovem-morre-afogado-ao-tentar-socorrer-familia-que-caiu-de-jet-ski-em-balneario-no-interior-de-sp.ghtml",
    "f": "g1",
@@ -1017,24 +1035,6 @@
    "u": "https://g1.globo.com/am/amazonas/utilidade-publica/noticia/2026/12/14/prefeito-anuncia-concurso-publico-em-parintins.ghtml",
    "f": "g1",
    "dt": "2026-12-14T14:45:00-03:00"
-  },
-  {
-   "t": "Mulher usa falso pedido de delivery para pedir ajuda contra violência doméstica no interior de SP",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/14/mulher-usa-falso-pedido-de-delivery-para-pedir-ajuda-contra-violencia-domestica-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T14:43:00-03:00"
-  },
-  {
-   "t": "Após cair no samba, Ivete Sangalo volta a ir atrás do trio elétrico e acerta com single 'Salvador city', boa aposta da cantora para o Carnaval de 2027",
-   "u": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/14/apos-cair-no-samba-ivete-sangalo-volta-a-ir-atras-do-trio-eletrico-e-acerta-com-single-salvador-city-boa-aposta-da-cantora-para-o-carnaval-de-2027.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T14:42:00-03:00"
-  },
-  {
-   "t": "José Sarney recebe alta médica após quatro dias internado",
-   "u": "https://www.cnnbrasil.com.br/politica/jose-sarney-recebe-alta-medica-apos-quatro-dias-internado/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T14:40:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T15:08",
+ "fontes_vistas_em": "2026-12-14T15:16",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 15:08",
+  "em": "2026-12-14 15:16",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
