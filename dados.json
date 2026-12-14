@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T17:05:00-03:00",
+ "atualizado": "2026-12-14T17:12:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,36 @@
  ],
  "nacional": [
   {
+   "t": "Homem morre após cair de edifício no bairro do Bessa durante confraternização, em João Pessoa",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/14/homem-morre-apos-cair-de-edificio-no-bairro-do-bessa-durante-confraternizacao-em-joao-pessoa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T17:05:00-03:00"
+  },
+  {
+   "t": "Funcionário encontra corpo de mulher em captação do Rio Piracicaba na Avenida Beira Rio",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/14/funcionario-encontra-corpo-de-mulher-em-captacao-do-rio-piracicaba-na-avenida-beira-rio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T17:04:00-03:00"
+  },
+  {
+   "t": "Quadrilha é condenada a até 171 anos de prisão por sequestros e extorsões no interior de SP",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/14/quadrilha-e-condenada-a-ate-171-anos-de-prisao-por-sequestros-e-extorsoes-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T17:04:00-03:00"
+  },
+  {
+   "t": "Bertioga recebe festival com shows gratuitos de Turma do Pagode, Pixote, Mumuzinho e mais artistas; confira",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/14/bertioga-recebe-festival-com-shows-gratuitos-de-turma-do-pagode-pixote-mumuzinho-e-mais-artistas-confira.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T17:02:00-03:00"
+  },
+  {
+   "t": "Réveillon de Copacabana: 400 PMs são capacitados para prevenir desaparecimento de crianças",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/reveillon-de-copacabana-400-pms-sao-capacitados-para-prevenir-desaparecimento-de-criancas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T17:02:00-03:00"
+  },
+  {
    "t": "Campanha Árvore Solidária torna Natal inesquecível para 160 alunos da Apae com doação de brinquedos em Rio Preto",
    "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/14/campanha-arvore-solidaria-torna-natal-inesquecivel-para-160-alunos-da-apae-com-doacao-de-brinquedos-em-rio-preto.ghtml",
    "f": "g1",
@@ -1005,36 +1035,6 @@
    "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/14/luizinho-calixto-recebe-titulo-de-doutor-honoris-causa-da-ufcg.ghtml",
    "f": "g1",
    "dt": "2026-12-14T16:38:00-03:00"
-  },
-  {
-   "t": "Criança é encontrada dormindo em casa com drogas em Governador Valadares; 3 foram detidos",
-   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/14/crianca-e-encontrada-dormindo-em-casa-com-drogas-em-governador-valadares-3-foram-detidos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T16:37:00-03:00"
-  },
-  {
-   "t": "Grupo de criminosos invade, furta condomínio e assusta moradores em SP",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/grupo-de-criminosos-invade-furta-condominio-e-assusta-moradores-em-sp/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T16:36:00-03:00"
-  },
-  {
-   "t": "'Lacuna difícil de preencher', diz Hugo Motta sobre morte de cacique Raoni",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/14/repercussao-morte-raoni-presidentes-poderes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T16:36:00-03:00"
-  },
-  {
-   "t": "Motorista de van é feito refém durante roubo e liberado em canavial no interior de SP",
-   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/14/motorista-de-van-e-feito-refem-durante-roubo-e-liberado-em-canavial-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T16:35:00-03:00"
-  },
-  {
-   "t": "Nove pessoas ficam feridas em dois acidentes nas BR-101 e BR-356 em Campos e região",
-   "u": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/14/nove-pessoas-ficam-feridas-em-dois-acidentes-nas-br-101-e-br-356-em-campos-e-regiao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T16:34:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T17:05",
+ "fontes_vistas_em": "2026-12-14T17:12",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 17:05",
+  "em": "2026-12-14 17:12",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
