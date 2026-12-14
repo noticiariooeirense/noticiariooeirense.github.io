@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T19:48:00-03:00",
+ "atualizado": "2026-12-14T19:55:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,36 @@
  ],
  "nacional": [
   {
+   "t": "Ex-BBB Felipe Prior esgota recursos em processo por estupro e diz estar à disposição da Justiça para cumprir pena de 8 anos",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/ex-bbb-felipe-prior-esgota-recursos-em-processo-por-estupro-e-diz-estar-a-disposicao-da-justica-para-cumprir-pena-de-8-anos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T19:50:00-03:00"
+  },
+  {
+   "t": "Idoso morre após ser encontrado inconsciente em vala no litoral de SP",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/14/idoso-morre-apos-ser-encontrado-inconsciente-em-vala-no-litoral-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T19:50:00-03:00"
+  },
+  {
+   "t": "Mercado Livre aumenta preço de assinaturas em até 40%; veja quanto vai custar cada plano",
+   "u": "https://g1.globo.com/economia/noticia/2026/12/14/mercado-livre-plano.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T19:49:00-03:00"
+  },
+  {
+   "t": "Suspeito de integrar dupla que aplicava golpe do falso pastor contra idosas é preso em Cabo Frio",
+   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/14/suspeito-de-integrar-dupla-que-aplicava-golpe-do-falso-pastor-contra-idosas-e-preso-em-cabo-frio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T19:48:00-03:00"
+  },
+  {
+   "t": "Moraes nega suspender denúncia contra Flávio por calúnia a Lula; senador negocia acordo com PGR",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/14/moraes-nega-suspender-denuncia-contra-flavio-por-calunia-a-lula-senador-negocia-acordo-com-pgr.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T19:47:00-03:00"
+  },
+  {
    "t": "Justiça de SP absolve acusado de importunação sexual contra assessoras de vereadora do MBL após divergências em depoimentos",
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/justica-de-sp-absolve-acusado-de-importunacao-sexual-contra-assessoras-de-vereadora-do-mbl-apos-divergencias-em-depoimentos.ghtml",
    "f": "g1",
@@ -899,6 +929,12 @@
    "dt": "2026-12-14T19:41:00-03:00"
   },
   {
+   "t": "Assista ao Boa Noite Espírito Santo",
+   "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-boa-noite-espirito-santo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T19:40:00-03:00"
+  },
+  {
    "t": "MP pede bloqueio de R$ 109 milhões em bens de ex-gestores de fundo de previdência de Itaguaí por investimentos no Banco Master",
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/mp-pede-bloqueio-de-r-109-milhoes-em-bens-de-ex-gestores-de-fundo-de-previdencia-de-itaguai-por-investimentos-no-banco-master.ghtml",
    "f": "g1",
@@ -911,10 +947,22 @@
    "dt": "2026-12-14T19:39:00-03:00"
   },
   {
+   "t": "Assista ao JAP2 desta segunda (14)",
+   "u": "https://g1.globo.com/ap/ao-vivo/assista-ao-jap1-deste-sabado-12.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T19:37:00-03:00"
+  },
+  {
    "t": "VÍDEO: mulher é atropelada ao atravessar rua no interior de SP",
    "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/14/video-mulher-e-atropelada-ao-atravessar-rua-no-interior-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-14T19:34:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: JL2 de segunda-feira, 14 de dezembro de 2026",
+   "u": "https://g1.globo.com/pa/para/edicao/2026/12/14/videos-jl2-de-segunda-feira-14-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T19:33:00-03:00"
   },
   {
    "t": "Prefeitura de Caxias constrói escola e terminal em terreno contaminado por chumbo; obras de R$ 43 milhões estão interditadas pelo Inea",
@@ -987,54 +1035,6 @@
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/14/tecnologia-antidrone-na-bahia.ghtml",
    "f": "g1",
    "dt": "2026-12-14T19:16:00-03:00"
-  },
-  {
-   "t": "Faculdade do Pará é condenada a devolver dinheiro de alunos de cursos sem autorização do MEC",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/14/faculdade-do-para-e-condenada-a-devolver-dinheiro-de-alunos-de-cursos-sem-autorizacao-do-mec.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T19:16:00-03:00"
-  },
-  {
-   "t": "Demanda empresarial por crédito cai 0,5% em outubro, diz Serasa Experian",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/demanda-empresarial-por-credito-cai-05-em-outubro-diz-serasa-experian/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T19:15:00-03:00"
-  },
-  {
-   "t": "Operação Natal Seguro fiscaliza peso e certificação de produtos de fim de ano no Amapá",
-   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/14/operacao-natal-seguro-fiscaliza-peso-e-certificacao-de-produtos-de-fim-de-ano-no-amapa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T19:14:00-03:00"
-  },
-  {
-   "t": "EUA e México não assinarão acordo comercial no G20, diz Sheinbaum",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/eua-e-mexico-nao-assinarao-acordo-comercial-no-g20-diz-sheinbaum/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T19:12:00-03:00"
-  },
-  {
-   "t": "Operação em Altamira prende suspeito de envolvimento no assassinato de vendedor de lanches",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/14/operacao-em-altamira-prende-suspeito-de-envolvimento-no-assassinato-de-vendedor-de-lanches.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T19:09:00-03:00"
-  },
-  {
-   "t": "Assista ao Boa Noite Espírito Santo",
-   "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-boa-noite-espirito-santo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T19:08:00-03:00"
-  },
-  {
-   "t": "Setor de livros movimentou R$ 4 bi de massa salarial em 2025, diz CBL",
-   "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-de-livros-movimentou-r-4-bi-de-massa-salarial-em-2025-diz-cbl",
-   "f": "Agência Brasil",
-   "dt": "2026-12-14T19:07:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: MG2 de segunda-feira, 14 de dezembro de 2026",
-   "u": "https://g1.globo.com/mg/minas-gerais/videos-mg2/playlist/videos-mg2-de-segunda-feira-14-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T19:06:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T19:48",
+ "fontes_vistas_em": "2026-12-14T19:55",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 19:48",
+  "em": "2026-12-14 19:55",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
