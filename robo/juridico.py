@@ -23,7 +23,28 @@ MENOR = re.compile(r"\b(crianca|adolescente|menor de idade|menor infrator|menino
 CULPA = re.compile(r"\b(bandid[oa]s?|assassin[oa]s?|ladr(ao|oes|ona)|estuprador(es)?|criminos[oa]s?|traficantes?|vagabund[oa]s?|"
                    r"marginal|marginais|meliantes?|pedofil[oa]s?)\b")
 CRIME = re.compile(r"\b(crime|preso|presa|prisao|apreendid[oa]|apreensao|homicidio|estupro|abuso|assalto|roubo|furto|droga|"
-                   r"trafico|policia|delegacia|morte|morreu|morto|morta|acidente|agress|violencia|ato infracional)")
+                   r"trafico|policia|delegacia|morte|morreu|morto|morta|acidente|agress|violencia|ato infracional|maus.tratos|negligencia|abandon)")
+
+
+SEXUAL = re.compile(r"\b(estupr|abuso sexual|abusad[oa] sexualmente|importunacao sexual|assedio sexual|exploracao sexual)")
+ACUSADO = r"(?:suspeit[oa]s?|acusad[oa]s?|pres[oa]s?|detid[oa]s?|investigad[oa]s?|denunciad[oa]s?|indiciad[oa]s?|autuad[oa]s?|capturad[oa]s?)"
+NOME = r"([A-ZÁÉÍÓÚÂÊÔÃÕÇ][a-záéíóúâêôãõç]{2,}(?:\s+(?:d[aeo]s?\s+)?[A-ZÁÉÍÓÚÂÊÔÃÕÇ][a-záéíóúâêôãõç]{2,})+)"
+NOME_ACUSADO = re.compile(r"\b" + NOME + r"(?:,\s*(?:de\s+)?\d{1,3}\s+anos,?)?\s+(?:foi|é|e|segue|está|esta|ficou)\s+" + ACUSADO
+                          + r"|\b" + ACUSADO + r"[^.]{0,40}?(?:identificad[oa]\s+como|chamad[oa]|conhecid[oa]\s+como)\s+" + NOME)
+NAO_PESSOA = {"policia", "militar", "civil", "federal", "rodoviaria", "piaui", "oeiras", "teresina", "picos", "floriano", "brasil",
+              "justica", "ministerio", "publico", "tribunal", "delegacia", "batalhao", "prefeitura", "camara", "estado", "governo",
+              "sao", "santa", "santo", "rua", "avenida", "praca", "bairro", "operacao", "secretaria", "hospital", "regional",
+              "pio", "elesbao", "veloso", "fidalgo", "colonia", "nacional", "guarda", "municipal"}
+
+
+def nome_de_acusado(texto):
+    """Procura nome completo de suspeito ou preso (ex.: "João Silva foi preso"). Iniciais (F.D.S.) não contam."""
+    for m in NOME_ACUSADO.finditer(texto):
+        nome = m.group(1) or m.group(2) or ""
+        partes = [sem_acento(p) for p in nome.split() if len(p) > 2]
+        if len(partes) >= 2 and not any(p in NAO_PESSOA for p in partes):
+            return nome
+    return ""
 
 
 def _lista_ofensas():
@@ -38,7 +59,9 @@ OFENSAS = _lista_ofensas()
 
 
 def motivos(n, sensivel=None):
-    """Lista de motivos para a notícia esperar o dono. Vazia = pode publicar."""
+    """Lista de motivos para a notícia esperar o dono. Vazia = pode publicar.
+    Regra do dono (14/12): notícia de polícia é publicada normalmente; o robô só segura o que tem
+    risco real de processo. O parâmetro "sensivel" fica só por compatibilidade e não é mais usado."""
     if n.get("ex"):
         return []  # notícia própria: foi o dono que escreveu e publicou
     texto = " ".join(str(n.get(k) or "") for k in ("t", "s", "txt"))
@@ -50,13 +73,14 @@ def motivos(n, sensivel=None):
         m.append("Pode identificar criança ou adolescente em caso de crime ou violência. ECA, art. 143 e 247")
     if CULPA.search(s):
         m.append("Chama alguém de criminoso antes da condenação. Constituição, art. 5º, LVII (presunção de inocência)")
+    nome = nome_de_acusado(texto)
+    if nome:
+        m.append(f"Cita o nome de suspeito ou preso ({nome}) antes da condenação. Constituição, art. 5º, X e LVII")
+    if SEXUAL.search(s) and re.search(NOME, texto):
+        m.append("Crime sexual com nome de pessoa: pode expor a vítima. Código Penal, art. 234-B")
     palavras = re.sub(r"[^a-z]", " ", s).split()
     if any(any(p.startswith(o) for o in OFENSAS) for p in palavras):
         m.append("Tem palavrão ou ofensa. Código Penal, arts. 138 a 140 (calúnia, difamação e injúria)")
-    if sensivel and sensivel(n) and not m:
-        m.append("Crime, morte, acidente ou processo: precisa de revisão humana")
-    elif sensivel and sensivel(n):
-        m.append("Assunto sensível: crime, morte, acidente ou processo")
     return m
 
 
@@ -180,7 +204,8 @@ def varrer_antigas(d, aprovadas, sensivel, agora):
     As que hoje precisariam de revisão saem do ar e ficam listadas no painel. Devolve quantas."""
     import glob
     vivas = {str(n.get("p")) for n in d.get("noticias", [])}
-    ret = d.get("retiradas", [])
+    existentes = {os.path.basename(c).split("-", 1)[0] for c in glob.glob(os.path.join(RAIZ, "n", "*.html"))}
+    ret = [r for r in d.get("retiradas", []) if str(r.get("id")) not in existentes]  # página que voltou sai da lista
     saiu = 0
     for cam in sorted(glob.glob(os.path.join(RAIZ, "n", "*.html"))):
         p = "n/" + os.path.basename(cam)
