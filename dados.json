@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T08:19:00-03:00",
+ "atualizado": "2026-12-14T08:21:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -820,6 +820,13 @@
    "dt": "2026-12-14T07:00:00-03:00"
   },
   {
+   "t": "Terremoto deixa 61 mortos na China e frio dificulta operação de resgate",
+   "s": "Tremor de magnitude 5,4 atingiu a província de Gansu, danificou quase 6.400 casas e deixou mais de 120 feridos; dezenas de pessoas seguem soterradas",
+   "u": "https://www.cnnbrasil.com.br/internacional/terremoto-deixa-mortos-na-china-e-frio-dificulta-operacao-de-resgate/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T05:14:00-03:00"
+  },
+  {
    "t": "Incêndio de grandes proporções atinge prédios na região da 25 de março, em São Paulo",
    "s": "Dois incêndios atingiu prédios na região da 25 de março, no Centro de São Paulo, na madrugada desta segunda-feira (14).",
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/incendio-de-grandes-proporcoes-atinge-predios-na-regiao-da-25-de-marco-em-sao-paulo.ghtml",
@@ -846,13 +853,6 @@
    "u": "https://www.cnnbrasil.com.br/internacional/india-mobiliza-resgate-apos-explosao-em-mina-deixar-40-trabalhadores-presos/",
    "f": "CNN Brasil",
    "dt": "2026-12-14T01:07:00-03:00"
-  },
-  {
-   "t": "Égua escolhida para ter filhote com Cavalo Caramelo, símbolo da enchente no RS, engorda 30 kg e se prepara para reprodução",
-   "s": "'Hora Extra': como está a companheira de Caramelo 10 dias após chegada 🐴 A família do Cavalo Caramelo ainda não aumentou, mas os preparativos para a chegada de...",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/14/egua-escolhida-filhote-cavalo-caramelo-simbolo-enchente-rs-reproducao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T01:00:00-03:00"
   }
  ],
  "nacional": [
@@ -869,6 +869,12 @@
    "dt": "2026-12-14T08:12:00-03:00"
   },
   {
+   "t": "Autoridades investigam possível sabotagem russa em fábrica da Sérvia",
+   "u": "https://www.cnnbrasil.com.br/internacional/autoridades-investigam-possivel-sabotagem-russa-em-fabrica-da-servia/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T08:10:00-03:00"
+  },
+  {
    "t": "Adolescente de 16 anos morre afogado em barragem na zona rural de Araripina",
    "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/14/adolescente-de-16-anos-morre-afogado-em-barragem-na-zona-rural-de-araripina.ghtml",
    "f": "g1",
@@ -879,6 +885,12 @@
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/rodovias-continuam-bloqueadas-em-ms-apos-fortes-chuvas-veja-os-trechos.ghtml",
    "f": "g1",
    "dt": "2026-12-14T08:07:00-03:00"
+  },
+  {
+   "t": "Primeiro dia de operação de segurança em praias do Rio tem 130 abordagens",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/primeiro-dia-de-operacao-de-seguranca-em-praias-do-rio-tem-130-abordagens/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T08:06:00-03:00"
   },
   {
    "t": "PRF atropelado por motociclista bêbado durante fiscalização contra embriaguez ao volante morre no Paraná: ‘Tristeza e indignação’, diz corporação",
@@ -915,6 +927,18 @@
    "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/14/homem-e-preso-suspeito-de-matar-outro-com-golpes-de-gargalo-de-garrafa-no-ramal-dos-coelhos-em-santarem.ghtml",
    "f": "g1",
    "dt": "2026-12-14T08:01:00-03:00"
+  },
+  {
+   "t": "Uma Copa do Mundo por dia: o desafio atual da operação no setor elétrico",
+   "u": "https://www.cnnbrasil.com.br/infra/uma-copa-do-mundo-por-dia-o-desafio-atual-da-operacao-no-setor-eletrico/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T08:00:00-03:00"
+  },
+  {
+   "t": "Imóvel econômico, médio e alto padrão: o que define cada segmento",
+   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/imovel-economico-medio-e-alto-padrao-o-que-define-cada-segmento/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T08:00:00-03:00"
   },
   {
    "t": "Pai e filha ficam feridos após árvore cair sobre casa em Canela, na Serra Gaúcha",
@@ -1011,30 +1035,6 @@
    "u": "https://g1.globo.com/go/goias/noticia/2026/12/14/mulher-e-morta-a-facada-em-rio-verde-companheiro-e-suspeito.ghtml",
    "f": "g1",
    "dt": "2026-12-14T07:40:00-03:00"
-  },
-  {
-   "t": "'Perdemos uma vida de trabalho', diz comerciante que teve loja destruída por incêndio na região da Rua 25 de Março, Centro de SP",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/perdemos-uma-vida-de-trabalho-diz-comerciante-que-teve-loja-destruida-por-incendio-na-regiao-da-rua-25-de-marco-centro-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:36:00-03:00"
-  },
-  {
-   "t": "Bombeiros localizam corpo próximo à praia, em Ubatuba; IML vai confirmar se vítima é mulher que desapareceu em temporal",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/14/bombeiros-localizam-corpo-proximo-a-praia-em-ubatuba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:35:00-03:00"
-  },
-  {
-   "t": "Jogador de flag football morre após torneio em Brasília; polícia investiga",
-   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/14/jogador-de-flag-football-morre-apos-torneio-em-brasilia-policia-investiga.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:33:00-03:00"
-  },
-  {
-   "t": "Mulher morre após ser atropelada por carro que fugiu sem prestar socorro em Corumbá",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/mulher-morre-apos-ser-atropelada-por-carro-que-fugiu-sem-prestar-socorro-em-corumba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:29:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T08:19",
+ "fontes_vistas_em": "2026-12-14T08:21",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 08:19",
+  "em": "2026-12-14 08:21",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
