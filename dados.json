@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T22:38:00-03:00",
+ "atualizado": "2026-12-13T23:08:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -86,6 +86,22 @@
    "sv": "n/118.svg"
   },
   {
+   "c": "Polícia",
+   "lo": 1,
+   "d": "2026-12-12",
+   "h": "21h52",
+   "t": "Polícia Militar apreende arma de fogo no bairro Várzea, em Oeiras",
+   "s": "Policiais militares do 14º Batalhão de Polícia Militar (BPM) apreenderam uma arma de fogo e cinco munições intactas na noite deste sábado (12), durante uma",
+   "f": "Portal Integração",
+   "u": "https://portalintegracao.com.br/policia-militar-apreende-arma-de-fogo-no-bairro-varzea-em-oeiras/",
+   "k": "police",
+   "id": 116,
+   "p": "n/116-policia-militar-apreende-arma-de-fogo-no-bairro-varzea-em-oeiras.html",
+   "pi": "n/116-a2.jpg",
+   "ig": "n/116-ig.jpg",
+   "sv": "n/116.svg"
+  },
+  {
    "c": "Cultura",
    "lo": 0,
    "d": "2026-12-12",
@@ -100,6 +116,22 @@
    "pi": "n/114-a2.jpg",
    "ig": "n/114-ig.jpg",
    "sv": "n/114.svg"
+  },
+  {
+   "c": "Polícia",
+   "lo": 1,
+   "d": "2026-12-12",
+   "h": "13h41",
+   "t": "Moradores do entorno do CAIC denunciam sucessivos furtos em Oeiras",
+   "s": "Na madrugada deste sábado (12), cerca de 20 metros de fio da bomba do poço da escola foram levados.",
+   "f": "O Oeirense",
+   "u": "https://ooeirense.com.br/seguranca/moradores-do-entorno-do-caic-denunciam-sucessivos-furtos-em-oeiras",
+   "k": "police",
+   "id": 109,
+   "p": "n/109-moradores-do-entorno-do-caic-denunciam-sucessivos-furtos-em-oeiras.html",
+   "pi": "n/109-a2.jpg",
+   "ig": "n/109-ig.jpg",
+   "sv": "n/109.svg"
   },
   {
    "c": "Cultura",
@@ -118,6 +150,38 @@
    "sv": "n/104.svg"
   },
   {
+   "c": "Polícia",
+   "lo": 1,
+   "d": "2026-12-12",
+   "h": "10h56",
+   "t": "Prêmio Marcas Essenciais 2026 celebra profissionais e empresas que se destacaram em Oeiras",
+   "s": "Cerimônia realizada no Auditório do Frei Jordão reuniu vencedores escolhidos por votação popular",
+   "f": "Mural da Vila",
+   "u": "https://www.muraldavila.com.br/noticias/premio-marcas-essenciais-2026-celebra-profissionais-e-empresas-que-se-destacaram-em-oeiras-89271.html",
+   "k": "police",
+   "id": 103,
+   "p": "n/103-premio-marcas-essenciais-2026-celebra-profissionais-e-empresas-que-se.html",
+   "pi": "n/103-a2.jpg",
+   "ig": "n/103-ig.jpg",
+   "sv": "n/103.svg"
+  },
+  {
+   "c": "Polícia",
+   "lo": 0,
+   "d": "2026-12-12",
+   "h": "10h41",
+   "t": "Piauí confirma 10 casos de Mpox em 2026 e investiga outros 34 pacientes suspeitos",
+   "s": "O painel epidemiológico do Ministério da Saúde registrou o 10º caso positivo no estado nesta sexta-feira (11).",
+   "f": "O Oeirense",
+   "u": "https://ooeirense.com.br/saude/piaui-confirma-10-casos-de-mpox-em-2026-e-investiga-outros-34-pacientes-suspeitos",
+   "k": "police",
+   "id": 102,
+   "p": "n/102-piaui-confirma-10-casos-de-mpox-em-2026-e-investiga-outros-34-paciente.html",
+   "pi": "n/102-a2.jpg",
+   "ig": "n/102-ig.jpg",
+   "sv": "n/102.svg"
+  },
+  {
    "c": "Cidade",
    "lo": 1,
    "d": "2026-12-12",
@@ -132,6 +196,38 @@
    "pi": "n/101-a2.jpg",
    "ig": "n/101-ig.jpg",
    "sv": "n/101.svg"
+  },
+  {
+   "c": "Polícia",
+   "lo": 1,
+   "d": "2026-12-12",
+   "h": "09h15",
+   "t": "Homem fica gravemente ferido em acidente de moto em Oeiras",
+   "s": "Um homem de 32 anos ficou gravemente ferido após sofrer um acidente de motocicleta na tarde desta sexta-feira (11), na Avenida Transamazônica, no bairro",
+   "f": "Portal Integração",
+   "u": "https://portalintegracao.com.br/homem-fica-gravemente-ferido-em-acidente-de-moto-em-oeiras/",
+   "k": "road",
+   "id": 100,
+   "p": "n/100-homem-fica-gravemente-ferido-em-acidente-de-moto-em-oeiras.html",
+   "pi": "n/100-a2.jpg",
+   "ig": "n/100-ig.jpg",
+   "sv": "n/100.svg"
+  },
+  {
+   "c": "Polícia",
+   "lo": 1,
+   "d": "2026-12-12",
+   "h": "07h55",
+   "t": "Homem de 32 anos sofre múltiplas fraturas no rosto após acidente de moto em Oeiras",
+   "s": "Vítima foi socorrida inconsciente, com sangramento no rosto e ferimentos graves na região de um dos olhos",
+   "f": "Mural da Vila",
+   "u": "https://www.muraldavila.com.br/noticias/homem-de-32-anos-sofre-multiplas-fraturas-no-rosto-apos-acidente-de-moto-em-oeiras-89269.html",
+   "k": "road",
+   "id": 99,
+   "p": "n/99-homem-de-32-anos-sofre-multiplas-fraturas-no-rosto-apos-acidente-de-mo.html",
+   "pi": "n/99-a2.jpg",
+   "ig": "n/99-ig.jpg",
+   "sv": "n/99.svg"
   },
   {
    "c": "Educação",
@@ -164,6 +260,22 @@
    "pi": "n/93-a2.jpg",
    "ig": "n/93-ig.jpg",
    "sv": "n/93.svg"
+  },
+  {
+   "c": "Polícia",
+   "lo": 0,
+   "d": "2026-12-11",
+   "h": "11h49",
+   "t": "Polícia prende suspeito de agredir companheira em Pio IX",
+   "s": "Um homem de 51 anos foi preso em flagrante na tarde desta quinta-feira (10), em Pio IX, no Piauí, após ser denunciado pela própria companheira por suspeita de",
+   "f": "Portal Integração",
+   "u": "https://portalintegracao.com.br/policia-prende-suspeito-de-agredir-companheira-em-pio-ix/",
+   "k": "police",
+   "id": 84,
+   "p": "n/84-policia-prende-suspeito-de-agredir-companheira-em-pio-ix.html",
+   "pi": "n/84-a2.jpg",
+   "ig": "n/84-ig.jpg",
+   "sv": "n/84.svg"
   },
   {
    "c": "Cultura",
@@ -246,6 +358,22 @@
    "sv": "n/78.svg"
   },
   {
+   "c": "Polícia",
+   "lo": 0,
+   "d": "2026-12-11",
+   "h": "08h55",
+   "t": "Suspeito de ameaçar a própria mãe é detido em Elesbão Veloso",
+   "s": "Um homem identificado pelas iniciais F.D.S.",
+   "f": "Portal Integração",
+   "u": "https://portalintegracao.com.br/suspeito-de-ameacar-a-propria-mae-e-detido-em-elesbao-veloso/",
+   "k": "police",
+   "id": 77,
+   "p": "n/77-suspeito-de-ameacar-a-propria-mae-e-detido-em-elesbao-veloso.html",
+   "pi": "n/77-a2.jpg",
+   "ig": "n/77-ig.jpg",
+   "sv": "n/77.svg"
+  },
+  {
    "c": "Região",
    "lo": 0,
    "d": "2026-12-11",
@@ -326,6 +454,22 @@
    "sv": "n/66.svg"
   },
   {
+   "c": "Polícia",
+   "lo": 0,
+   "d": "2026-12-09",
+   "h": "15h38",
+   "t": "Operação no Piauí mira esquema de tráfico e lavagem de dinheiro",
+   "s": "Movimentações financeiras que ultrapassam R$ 20,4 milhões estão entre os elementos de uma investigação que resultou no cumprimento de 13 mandados de prisão",
+   "f": "Portal Integração",
+   "u": "https://portalintegracao.com.br/operacao-no-piaui-mira-esquema-de-trafico-e-lavagem-de-dinheiro/",
+   "k": "police",
+   "id": 63,
+   "p": "n/63-operacao-no-piaui-mira-esquema-de-trafico-e-lavagem-de-dinheiro.html",
+   "pi": "n/63-a2.jpg",
+   "ig": "n/63-ig.jpg",
+   "sv": "n/63.svg"
+  },
+  {
    "c": "Cidade",
    "lo": 1,
    "d": "2026-12-09",
@@ -374,6 +518,38 @@
    "sv": "n/51.svg"
   },
   {
+   "c": "Polícia",
+   "lo": 0,
+   "d": "2026-12-09",
+   "h": "10h42",
+   "t": "Acidente entre Floriano e Jerumenha deixa um homem morto",
+   "s": "Uma viagem de São Paulo ao Piauí terminou em um grave acidente na segunda-feira (7), na BR-343, no trecho que liga os municípios de Floriano e Jerumenha.",
+   "f": "Portal Integração",
+   "u": "https://portalintegracao.com.br/acidente-entre-floriano-e-jerumenha-deixa-um-homem-morto/",
+   "k": "road",
+   "id": 46,
+   "p": "n/46-acidente-entre-floriano-e-jerumenha-deixa-um-homem-morto.html",
+   "pi": "n/46-a2.jpg",
+   "ig": "n/46-ig.jpg",
+   "sv": "n/46.svg"
+  },
+  {
+   "c": "Polícia",
+   "lo": 1,
+   "d": "2026-12-09",
+   "h": "09h04",
+   "t": "World Viagens e Consultoria celebra um ano de sede física em Oeiras com crescimento e pacotes quase esgotados",
+   "s": "Empresa comemorou a data neste domingo (6), reunindo familiares e clientes para celebrar os resultados e agradecer a confiança do público",
+   "f": "Mural da Vila",
+   "u": "https://www.muraldavila.com.br/noticias/world-viagens-e-consultoria-celebra-um-ano-de-sede-fisica-em-oeiras-com-crescimento-e-pacotes-quase-esgotados-89262.html",
+   "k": "police",
+   "id": 52,
+   "p": "n/52-world-viagens-e-consultoria-celebra-um-ano-de-sede-fisica-em-oeiras-co.html",
+   "pi": "n/52-a2.jpg",
+   "ig": "n/52-ig.jpg",
+   "sv": "n/52.svg"
+  },
+  {
    "c": "Cidade",
    "lo": 1,
    "d": "2026-12-09",
@@ -388,6 +564,38 @@
    "pi": "n/49-a2.jpg",
    "ig": "n/49-ig.jpg",
    "sv": "n/49.svg"
+  },
+  {
+   "c": "Polícia",
+   "lo": 0,
+   "d": "2026-12-09",
+   "h": "08h42",
+   "t": "Polícia prende homem pela segunda vez em uma semana em Pio IX",
+   "s": "Um homem de 54 anos foi preso pela segunda vez em menos de uma semana, na manhã de terça-feira (8), em Pio IX, município localizado a cerca de 425 km de",
+   "f": "Portal Integração",
+   "u": "https://portalintegracao.com.br/policia-prende-homem-pela-segunda-vez-em-uma-semana-em-pio-ix/",
+   "k": "police",
+   "id": 47,
+   "p": "n/47-policia-prende-homem-pela-segunda-vez-em-uma-semana-em-pio-ix.html",
+   "pi": "n/47-a2.jpg",
+   "ig": "n/47-ig.jpg",
+   "sv": "n/47.svg"
+  },
+  {
+   "c": "Polícia",
+   "lo": 0,
+   "d": "2026-12-09",
+   "h": "08h41",
+   "t": "Idoso sai para atender suspeitos que chamavam filha e é morto a tiros no Piauí",
+   "s": "Eles chamaram pela mulher, e Luís decidiu levantar para atender, apesar dos pedidos da filha para que não fosse até o portão.",
+   "f": "Mural da Vila",
+   "u": "https://www.muraldavila.com.br/noticias/idoso-sai-para-atender-suspeitos-que-chamavam-filha-e-e-morto-a-tiros-no-piaui-89259.html",
+   "k": "police",
+   "id": 56,
+   "p": "n/56-idoso-sai-para-atender-suspeitos-que-chamavam-filha-e-e-morto-a-tiros.html",
+   "pi": "n/56-a2.jpg",
+   "ig": "n/56-ig.jpg",
+   "sv": "n/56.svg"
   },
   {
    "c": "Cidade",
@@ -633,6 +841,24 @@
  ],
  "nacional": [
   {
+   "t": "'Gota a gota': agiotas colombianos ameaçam até juiz em esquema de empréstimos ilegais no Brasil",
+   "u": "https://g1.globo.com/fantastico/noticia/2026/12/13/gota-a-gota-agiotas-colombianos-ameacam-ate-juiz-em-esquema-de-emprestimos-ilegais-no-brasil.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T22:55:00-03:00"
+  },
+  {
+   "t": "Análise: Operação dos EUA em Cuba seria diferente da Venezuela",
+   "u": "https://www.cnnbrasil.com.br/internacional/analise-operacao-dos-eua-em-cuba-seria-diferente-da-venezuela/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T22:33:00-03:00"
+  },
+  {
+   "t": "Intervenção artística resgata memória das lavadeiras em túnel de BH",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/intervencao-artistica-resgata-memoria-das-lavadeiras-em-tunel-de-bh/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T22:23:00-03:00"
+  },
+  {
    "t": "Terceirizado da PF ajudou criminosos a obter licenças para comprar fuzis no RJ, diz investigação",
    "u": "https://g1.globo.com/fantastico/noticia/2026/12/13/terceirizado-da-pf-ajudou-criminosos-a-obter-licencas-para-comprar-fuzis-no-rj-diz-investigacao.ghtml",
    "f": "g1",
@@ -793,275 +1019,10 @@
    "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/13/adriano-imperador-e-luva-de-pedreiro-vivem-experiencia-indigena-em-comunidade-no-amazonas.ghtml",
    "f": "g1",
    "dt": "2026-12-13T19:35:00-03:00"
-  },
-  {
-   "t": "“Caminhando para o abismo”: investidor pede pausa no treinamento de IA",
-   "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/caminhando-para-o-abismo-investidor-pede-pausa-no-treinamento-de-ia/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T19:32:00-03:00"
-  },
-  {
-   "t": "Família nos EUA lucra no período de festas com instalação de luzes de Natal",
-   "u": "https://www.cnnbrasil.com.br/economia/seu-bolso/empreendedorismo-e-trabalho/familia-nos-eua-lucra-no-periodo-de-festas-com-instalacao-de-luzes-de-natal-2/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T19:24:00-03:00"
-  },
-  {
-   "t": "VÍDEO mostra momento em que menina autista de 11 anos é atropelada ao atravessar faixa de segurança no RS",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/13/video-menina-11-anos-atropelada-ao-atravessar-faixa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T19:15:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
  "pendentes": [
-  {
-   "c": "Polícia",
-   "lo": 1,
-   "d": "2026-12-12",
-   "h": "21h52",
-   "t": "Polícia Militar apreende arma de fogo no bairro Várzea, em Oeiras",
-   "s": "Policiais militares do 14º Batalhão de Polícia Militar (BPM) apreenderam uma arma de fogo e cinco munições intactas na noite deste sábado (12), durante uma",
-   "f": "Portal Integração",
-   "u": "https://portalintegracao.com.br/policia-militar-apreende-arma-de-fogo-no-bairro-varzea-em-oeiras/",
-   "k": "police",
-   "id": 116,
-   "p": "n/116-policia-militar-apreende-arma-de-fogo-no-bairro-varzea-em-oeiras.html",
-   "pi": "n/116-a2.jpg",
-   "ig": "n/116-ig.jpg",
-   "sv": "n/116.svg",
-   "motivo": [
-    "Página com erro: falta o aviso de presunção de inocência"
-   ]
-  },
-  {
-   "c": "Polícia",
-   "lo": 1,
-   "d": "2026-12-12",
-   "h": "13h41",
-   "t": "Moradores do entorno do CAIC denunciam sucessivos furtos em Oeiras",
-   "s": "Na madrugada deste sábado (12), cerca de 20 metros de fio da bomba do poço da escola foram levados.",
-   "f": "O Oeirense",
-   "u": "https://ooeirense.com.br/seguranca/moradores-do-entorno-do-caic-denunciam-sucessivos-furtos-em-oeiras",
-   "k": "police",
-   "id": 109,
-   "p": "n/109-moradores-do-entorno-do-caic-denunciam-sucessivos-furtos-em-oeiras.html",
-   "pi": "n/109-a2.jpg",
-   "ig": "n/109-ig.jpg",
-   "sv": "n/109.svg",
-   "motivo": [
-    "Página com erro: falta o aviso de presunção de inocência"
-   ]
-  },
-  {
-   "c": "Polícia",
-   "lo": 1,
-   "d": "2026-12-12",
-   "h": "10h56",
-   "t": "Prêmio Marcas Essenciais 2026 celebra profissionais e empresas que se destacaram em Oeiras",
-   "s": "Cerimônia realizada no Auditório do Frei Jordão reuniu vencedores escolhidos por votação popular",
-   "f": "Mural da Vila",
-   "u": "https://www.muraldavila.com.br/noticias/premio-marcas-essenciais-2026-celebra-profissionais-e-empresas-que-se-destacaram-em-oeiras-89271.html",
-   "k": "police",
-   "id": 103,
-   "p": "n/103-premio-marcas-essenciais-2026-celebra-profissionais-e-empresas-que-se.html",
-   "pi": "n/103-a2.jpg",
-   "ig": "n/103-ig.jpg",
-   "sv": "n/103.svg",
-   "motivo": [
-    "Página com erro: falta o aviso de presunção de inocência"
-   ]
-  },
-  {
-   "c": "Polícia",
-   "lo": 0,
-   "d": "2026-12-12",
-   "h": "10h41",
-   "t": "Piauí confirma 10 casos de Mpox em 2026 e investiga outros 34 pacientes suspeitos",
-   "s": "O painel epidemiológico do Ministério da Saúde registrou o 10º caso positivo no estado nesta sexta-feira (11).",
-   "f": "O Oeirense",
-   "u": "https://ooeirense.com.br/saude/piaui-confirma-10-casos-de-mpox-em-2026-e-investiga-outros-34-pacientes-suspeitos",
-   "k": "police",
-   "id": 102,
-   "p": "n/102-piaui-confirma-10-casos-de-mpox-em-2026-e-investiga-outros-34-paciente.html",
-   "pi": "n/102-a2.jpg",
-   "ig": "n/102-ig.jpg",
-   "sv": "n/102.svg",
-   "motivo": [
-    "Página com erro: falta o aviso de presunção de inocência"
-   ]
-  },
-  {
-   "c": "Polícia",
-   "lo": 1,
-   "d": "2026-12-12",
-   "h": "09h15",
-   "t": "Homem fica gravemente ferido em acidente de moto em Oeiras",
-   "s": "Um homem de 32 anos ficou gravemente ferido após sofrer um acidente de motocicleta na tarde desta sexta-feira (11), na Avenida Transamazônica, no bairro",
-   "f": "Portal Integração",
-   "u": "https://portalintegracao.com.br/homem-fica-gravemente-ferido-em-acidente-de-moto-em-oeiras/",
-   "k": "road",
-   "id": 100,
-   "p": "n/100-homem-fica-gravemente-ferido-em-acidente-de-moto-em-oeiras.html",
-   "pi": "n/100-a2.jpg",
-   "ig": "n/100-ig.jpg",
-   "sv": "n/100.svg",
-   "motivo": [
-    "Página com erro: falta o aviso de presunção de inocência"
-   ]
-  },
-  {
-   "c": "Polícia",
-   "lo": 1,
-   "d": "2026-12-12",
-   "h": "07h55",
-   "t": "Homem de 32 anos sofre múltiplas fraturas no rosto após acidente de moto em Oeiras",
-   "s": "Vítima foi socorrida inconsciente, com sangramento no rosto e ferimentos graves na região de um dos olhos",
-   "f": "Mural da Vila",
-   "u": "https://www.muraldavila.com.br/noticias/homem-de-32-anos-sofre-multiplas-fraturas-no-rosto-apos-acidente-de-moto-em-oeiras-89269.html",
-   "k": "road",
-   "id": 99,
-   "p": "n/99-homem-de-32-anos-sofre-multiplas-fraturas-no-rosto-apos-acidente-de-mo.html",
-   "pi": "n/99-a2.jpg",
-   "ig": "n/99-ig.jpg",
-   "sv": "n/99.svg",
-   "motivo": [
-    "Página com erro: falta o aviso de presunção de inocência"
-   ]
-  },
-  {
-   "c": "Polícia",
-   "lo": 0,
-   "d": "2026-12-11",
-   "h": "11h49",
-   "t": "Polícia prende suspeito de agredir companheira em Pio IX",
-   "s": "Um homem de 51 anos foi preso em flagrante na tarde desta quinta-feira (10), em Pio IX, no Piauí, após ser denunciado pela própria companheira por suspeita de",
-   "f": "Portal Integração",
-   "u": "https://portalintegracao.com.br/policia-prende-suspeito-de-agredir-companheira-em-pio-ix/",
-   "k": "police",
-   "id": 84,
-   "p": "n/84-policia-prende-suspeito-de-agredir-companheira-em-pio-ix.html",
-   "pi": "n/84-a2.jpg",
-   "ig": "n/84-ig.jpg",
-   "sv": "n/84.svg",
-   "motivo": [
-    "Página com erro: falta o aviso de presunção de inocência"
-   ]
-  },
-  {
-   "c": "Polícia",
-   "lo": 0,
-   "d": "2026-12-11",
-   "h": "08h55",
-   "t": "Suspeito de ameaçar a própria mãe é detido em Elesbão Veloso",
-   "s": "Um homem identificado pelas iniciais F.D.S.",
-   "f": "Portal Integração",
-   "u": "https://portalintegracao.com.br/suspeito-de-ameacar-a-propria-mae-e-detido-em-elesbao-veloso/",
-   "k": "police",
-   "id": 77,
-   "p": "n/77-suspeito-de-ameacar-a-propria-mae-e-detido-em-elesbao-veloso.html",
-   "pi": "n/77-a2.jpg",
-   "ig": "n/77-ig.jpg",
-   "sv": "n/77.svg",
-   "motivo": [
-    "Página com erro: falta o aviso de presunção de inocência"
-   ]
-  },
-  {
-   "c": "Polícia",
-   "lo": 0,
-   "d": "2026-12-09",
-   "h": "15h38",
-   "t": "Operação no Piauí mira esquema de tráfico e lavagem de dinheiro",
-   "s": "Movimentações financeiras que ultrapassam R$ 20,4 milhões estão entre os elementos de uma investigação que resultou no cumprimento de 13 mandados de prisão",
-   "f": "Portal Integração",
-   "u": "https://portalintegracao.com.br/operacao-no-piaui-mira-esquema-de-trafico-e-lavagem-de-dinheiro/",
-   "k": "police",
-   "id": 63,
-   "p": "n/63-operacao-no-piaui-mira-esquema-de-trafico-e-lavagem-de-dinheiro.html",
-   "pi": "n/63-a2.jpg",
-   "ig": "n/63-ig.jpg",
-   "sv": "n/63.svg",
-   "motivo": [
-    "Página com erro: falta o aviso de presunção de inocência"
-   ]
-  },
-  {
-   "c": "Polícia",
-   "lo": 0,
-   "d": "2026-12-09",
-   "h": "10h42",
-   "t": "Acidente entre Floriano e Jerumenha deixa um homem morto",
-   "s": "Uma viagem de São Paulo ao Piauí terminou em um grave acidente na segunda-feira (7), na BR-343, no trecho que liga os municípios de Floriano e Jerumenha.",
-   "f": "Portal Integração",
-   "u": "https://portalintegracao.com.br/acidente-entre-floriano-e-jerumenha-deixa-um-homem-morto/",
-   "k": "road",
-   "id": 46,
-   "p": "n/46-acidente-entre-floriano-e-jerumenha-deixa-um-homem-morto.html",
-   "pi": "n/46-a2.jpg",
-   "ig": "n/46-ig.jpg",
-   "sv": "n/46.svg",
-   "motivo": [
-    "Página com erro: falta o aviso de presunção de inocência"
-   ]
-  },
-  {
-   "c": "Polícia",
-   "lo": 1,
-   "d": "2026-12-09",
-   "h": "09h04",
-   "t": "World Viagens e Consultoria celebra um ano de sede física em Oeiras com crescimento e pacotes quase esgotados",
-   "s": "Empresa comemorou a data neste domingo (6), reunindo familiares e clientes para celebrar os resultados e agradecer a confiança do público",
-   "f": "Mural da Vila",
-   "u": "https://www.muraldavila.com.br/noticias/world-viagens-e-consultoria-celebra-um-ano-de-sede-fisica-em-oeiras-com-crescimento-e-pacotes-quase-esgotados-89262.html",
-   "k": "police",
-   "id": 52,
-   "p": "n/52-world-viagens-e-consultoria-celebra-um-ano-de-sede-fisica-em-oeiras-co.html",
-   "pi": "n/52-a2.jpg",
-   "ig": "n/52-ig.jpg",
-   "sv": "n/52.svg",
-   "motivo": [
-    "Página com erro: falta o aviso de presunção de inocência"
-   ]
-  },
-  {
-   "c": "Polícia",
-   "lo": 0,
-   "d": "2026-12-09",
-   "h": "08h42",
-   "t": "Polícia prende homem pela segunda vez em uma semana em Pio IX",
-   "s": "Um homem de 54 anos foi preso pela segunda vez em menos de uma semana, na manhã de terça-feira (8), em Pio IX, município localizado a cerca de 425 km de",
-   "f": "Portal Integração",
-   "u": "https://portalintegracao.com.br/policia-prende-homem-pela-segunda-vez-em-uma-semana-em-pio-ix/",
-   "k": "police",
-   "id": 47,
-   "p": "n/47-policia-prende-homem-pela-segunda-vez-em-uma-semana-em-pio-ix.html",
-   "pi": "n/47-a2.jpg",
-   "ig": "n/47-ig.jpg",
-   "sv": "n/47.svg",
-   "motivo": [
-    "Página com erro: falta o aviso de presunção de inocência"
-   ]
-  },
-  {
-   "c": "Polícia",
-   "lo": 0,
-   "d": "2026-12-09",
-   "h": "08h41",
-   "t": "Idoso sai para atender suspeitos que chamavam filha e é morto a tiros no Piauí",
-   "s": "Eles chamaram pela mulher, e Luís decidiu levantar para atender, apesar dos pedidos da filha para que não fosse até o portão.",
-   "f": "Mural da Vila",
-   "u": "https://www.muraldavila.com.br/noticias/idoso-sai-para-atender-suspeitos-que-chamavam-filha-e-e-morto-a-tiros-no-piaui-89259.html",
-   "k": "police",
-   "id": 56,
-   "p": "n/56-idoso-sai-para-atender-suspeitos-que-chamavam-filha-e-e-morto-a-tiros.html",
-   "pi": "n/56-a2.jpg",
-   "ig": "n/56-ig.jpg",
-   "sv": "n/56.svg",
-   "motivo": [
-    "Página com erro: falta o aviso de presunção de inocência"
-   ]
-  },
   {
    "c": "Polícia",
    "lo": 0,
@@ -1088,7 +1049,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-13T22:38",
+ "fontes_vistas_em": "2026-12-13T23:08",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1102,9 +1063,9 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-13 22:38",
-  "no_ar": 26,
-  "esperando": 14,
+  "em": "2026-12-13 23:08",
+  "no_ar": 39,
+  "esperando": 1,
   "removidas": 0,
   "retiradas": 0
  }
