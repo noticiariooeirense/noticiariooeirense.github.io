@@ -1,6 +1,23 @@
 {
- "atualizado": "2026-12-14T20:42:00-03:00",
+ "atualizado": "2026-12-14T20:49:00-03:00",
  "noticias": [
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-14",
+   "h": "20h43",
+   "t": "Novo feed de atividades: Celebre os destaques do xadrez da sua comunidade",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "Chess.com",
+   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTzlUZlVNRXNydWhYQVp2eG1Zdm9VNjQtSS11bV83MzVWY3NFaTNGd3Z4WWRhZXBGVy1WMEktRm0temx0ZV9yNXJTLXhRb2lzUFdDV0lkY3VDSWtMbmdPUHo3UzRnZEJpWjI2MThpNldoeG82dE9raWQ1TkVHWEo5V1lUVnVDbnRiVEYxSg?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 144,
+   "p": "n/144-novo-feed-de-atividades-celebre-os-destaques-do-xadrez-da-sua-comunida.html",
+   "pi": "n/144-a2.jpg",
+   "ig": "n/144-ig.jpg",
+   "sv": "n/144.svg"
+  },
   {
    "c": "Esporte",
    "lo": 0,
@@ -51,23 +68,6 @@
    "pi": "n/141-a2.jpg",
    "ig": "n/141-ig.jpg",
    "sv": "n/141.svg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-14",
-   "h": "15h31",
-   "t": "Nathi é campeã catarinense de xadrez Sub-14 e fica entre as dez melhores no adulto",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "Testo Notícias",
-   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSF9iYzZQakJqY3JVLXpDM1ZvNGxkZldKUnBLdzRyRTZNYkxHeWdlUmM1OG1HRm52Z252YWVOY0hiWTBETnpRaDBpdlYzbW42TlRwczdtZEJFRkdXV0pkdjNrLWNvMHFwbW9Na2pwei01YkpGMldzWHFQb2pxclR6c1o4MTNydHQ1SGk3elhfbUd1cW9XSS1ZUkpxOVlSZV9LSm0tSUtkRVJoN0ctblZvbkpWcXVaUWozczBuZDR6RQ?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 138,
-   "p": "n/138-nathi-e-campea-catarinense-de-xadrez-sub-14-e-fica-entre-as-dez-melhor.html",
-   "pi": "n/138-a2.jpg",
-   "ig": "n/138-ig.jpg",
-   "sv": "n/138.svg"
   },
   {
    "c": "Política",
@@ -857,6 +857,24 @@
  ],
  "nacional": [
   {
+   "t": "Teresina terá emissão gratuita de segunda via de documentos e atendimento jurídico nesta terça (15)",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/teresina-emissao-documentos-atendimento-juridico.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T20:45:00-03:00"
+  },
+  {
+   "t": "Governo Lula cria grupo para propor 'cultura de paz' nos estádios de futebol com torcidas organizadas",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/14/governo-federal-debate-torcidas-organizadas-futebol.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T20:42:00-03:00"
+  },
+  {
+   "t": "Motorista é preso suspeito de espancar mulher a socos dentro de carro em Rio Verde",
+   "u": "https://g1.globo.com/go/goias/transito/noticia/2026/12/14/motorista-e-preso-suspeito-de-espancar-mulher-a-socos-dentro-de-carro-em-rio-verde.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T20:41:00-03:00"
+  },
+  {
    "t": "g1 vence prêmio de jornalismo com série de reportagens sobre exposição de dados sigilosos de crianças e adolescentes",
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/g1-vence-premio-de-jornalismo-com-serie-de-reportagens-sobre-exposicao-de-dados-sigilosos-de-criancas-e-adolescentes.ghtml",
    "f": "g1",
@@ -1017,24 +1035,6 @@
    "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/14/comercio-varejista-de-cinco-cidades-do-alto-tiete-tem-escala-6x1-no-fim-do-ano.ghtml",
    "f": "g1",
    "dt": "2026-12-14T19:58:00-03:00"
-  },
-  {
-   "t": "Ministra Luciana Santos anuncia criação do Instituto Nacional de Inteligência Artificial no Recife",
-   "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/14/ministra-luciana-santos-anuncia-criacao-do-instituto-nacional-de-inteligencia-artificial-no-recife.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T19:57:00-03:00"
-  },
-  {
-   "t": "Após ser absolvido por falta de provas, homem acaba condenado por violência sexual contra adolescente em RO",
-   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/14/apos-ser-absolvido-por-falta-de-provas-homem-acaba-condenado-por-violencia-sexual-contra-adolescente-em-ro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T19:57:00-03:00"
-  },
-  {
-   "t": "Corpo de cacique Raoni será velado em MT e levado para aldeia onde haverá ritual tradicional Kayapó",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/corpo-de-cacique-raoni-sera-velado-em-mt-e-levado-para-aldeia-onde-havera-ritual-tradicional-kayapo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T19:56:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T20:42",
+ "fontes_vistas_em": "2026-12-14T20:49",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 20:42",
+  "em": "2026-12-14 20:49",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
