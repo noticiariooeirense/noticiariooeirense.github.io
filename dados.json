@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T18:06:00-03:00",
+ "atualizado": "2026-12-14T18:14:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,24 @@
  ],
  "nacional": [
   {
+   "t": "Caminhão com carga de tijolos tomba e interdita alça sul do viaduto do Aeroporto do Recife",
+   "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/14/caminhao-com-carga-de-tijolos-tomba-e-interdita-alca-sul-do-viaduto-do-aeroporto-do-recife.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T18:08:00-03:00"
+  },
+  {
+   "t": "Trânsito na Zona Sul de Aracaju sofre alteração para obras na Ponte Godofredo Diniz",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/14/transito-aracaju-sofre-alteracao-para-obras-na-ponte-godofredo-diniz.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T18:05:00-03:00"
+  },
+  {
+   "t": "Caicó registra 40,7°C, segunda maior temperatura do Brasil; Inmet emite alerta de baixa umidade",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/14/caico-registra-407c-segunda-maior-temperatura-do-brasil-inmet-emite-alerta-de-baixa-umidade.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T18:04:00-03:00"
+  },
+  {
    "t": "Acidentes deixam quatro feridos e tumultuam trânsito na região do Industrial em Campo Grande",
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/acidentes-deixam-quatro-feridos-e-tumultuam-transito-na-regiao-do-industrial-em-campo-grande.ghtml",
    "f": "g1",
@@ -1017,24 +1035,6 @@
    "u": "https://www.cnnbrasil.com.br/economia/money/tecnologia/do-celular-a-tv-como-instagram-pode-mudar-a-forma-como-assistimos-a-videos/",
    "f": "CNN Brasil",
    "dt": "2026-12-14T17:38:00-03:00"
-  },
-  {
-   "t": "Homem é preso por manter esposa, duas filhas e jovem em cárcere privado por cinco dias no Ceará",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/14/homem-e-preso-por-manter-esposa-duas-filhas-e-jovem-em-carcere-privado-por-cinco-dias-no-ceara.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T17:38:00-03:00"
-  },
-  {
-   "t": "Trump provoca líderes na Cúpula do G20: “Alguns de vocês falaram demais”",
-   "u": "https://www.cnnbrasil.com.br/internacional/trump-provoca-lideres-na-cupula-do-g20-alguns-de-voces-falaram-demais/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T17:37:00-03:00"
-  },
-  {
-   "t": "Mar agitado faz barco quase virar e derruba tripulantes em SC; presidente de colônia de pescadores morreu",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/14/pescador-morre-apos-barco-quase-virar-tripulantes-cairem-mar-sc.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T17:37:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T18:06",
+ "fontes_vistas_em": "2026-12-14T18:14",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 18:06",
+  "em": "2026-12-14 18:14",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
