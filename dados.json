@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T04:11:00-03:00",
+ "atualizado": "2026-12-14T04:41:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -656,37 +656,37 @@
   "dias": [
    [
     "2026-12-14",
-    27,
+    26,
     38,
     "Garoa",
     24
    ],
    [
     "2026-12-15",
-    27,
+    26,
     38,
     "Garoa",
     24
    ],
    [
     "2026-12-16",
-    28,
+    27,
     39,
-    "Sol com poucas nuvens",
+    "Sol com algumas nuvens",
     10
    ],
    [
     "2026-12-17",
     28,
     40,
-    "Garoa",
+    "Sol com poucas nuvens",
     41
    ],
    [
     "2026-12-18",
-    27,
+    28,
     39,
-    "Garoa",
+    "Sol com muitas nuvens",
     35
    ]
   ]
@@ -840,6 +840,30 @@
   }
  ],
  "nacional": [
+  {
+   "t": "The Land Group planeja fundo de US$ 100 milhões para terras no Uruguai",
+   "u": "https://www.cnnbrasil.com.br/agro/the-land-group-planeja-fundo-de-us-100-milhoes-para-terras-no-uruguai/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T04:30:00-03:00"
+  },
+  {
+   "t": "Fuga de Flávio abriu espaço para novas lideranças na direita, diz filósofo",
+   "u": "https://www.cnnbrasil.com.br/politica/fuga-de-flavio-abriu-espaco-para-novas-liderancas-na-direita-diz-filosofo/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T04:10:00-03:00"
+  },
+  {
+   "t": "OpenAI usa IA para apresentar soluções a problemas históricos da matemática",
+   "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/openai-usa-ia-para-apresentar-solucoes-a-problemas-historicos-da-matematica/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T04:10:00-03:00"
+  },
+  {
+   "t": "Congresso vota nesta semana Orçamento de 2027 com medidas de ajuste fiscal",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/congresso-vota-nesta-semana-orcamento-de-2027-com-medidas-de-ajuste-fiscal/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T04:10:00-03:00"
+  },
   {
    "t": "'Gigantesco', 'monstruoso' e 'turbinado': Como o Super El Niño faz cientistas terem novas perguntas sobre as mudanças climáticas",
    "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/14/gigantesco-monstruoso-e-turbinado-como-o-super-el-nino-faz-cientistas-terem-novas-perguntas-sobre-as-mudancas-climaticas.ghtml",
@@ -995,30 +1019,6 @@
    "u": "https://g1.globo.com/g1-explica/noticia/2026/12/14/quem-ganha-mais-deve-pagar-mais-veja-como-dividir-as-contas-em-casal.ghtml",
    "f": "g1",
    "dt": "2026-12-14T02:00:00-03:00"
-  },
-  {
-   "t": "Índia mobiliza resgate após explosão em mina deixar 40 trabalhadores presos",
-   "u": "https://www.cnnbrasil.com.br/internacional/india-mobiliza-resgate-apos-explosao-em-mina-deixar-40-trabalhadores-presos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T01:07:00-03:00"
-  },
-  {
-   "t": "Trump sugere Ivanka como próxima embaixadora na ONU; filha recusa",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/14/trump-sugere-ivanka-como-proxima-embaixadora-na-onu.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T01:06:00-03:00"
-  },
-  {
-   "t": "Duas apostas que acertaram a quina da Mega-Sena foram feitas na mesma lotérica do Paraná: 'Surpresa para nós também', diz gerente",
-   "u": "https://g1.globo.com/pr/parana/noticia/2026/12/14/apostas-que-acertaram-a-quina-da-mega-sena-mesma-loterica-parana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T01:00:00-03:00"
-  },
-  {
-   "t": "VÍDEO: Tamanduá invade casa e se esconde atrás de árvore de Natal",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/14/video-tamandua-invade-casa-e-se-esconde-atras-de-arvore-de-natal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T01:00:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1049,7 +1049,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T04:11",
+ "fontes_vistas_em": "2026-12-14T04:41",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1063,7 +1063,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 04:11",
+  "em": "2026-12-14 04:41",
   "no_ar": 39,
   "esperando": 1,
   "removidas": 0,
