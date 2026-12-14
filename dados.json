@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T07:12:00-03:00",
+ "atualizado": "2026-12-14T07:42:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -783,6 +783,13 @@
  "voz_t": "0a39c1d75c",
  "urgente": [
   {
+   "t": "Monges e freira são feitos reféns em mosteiro na zona Sul do Rio",
+   "s": "Vinte religiosos e uma freira foram libertados na tarde deste domingo (13); três suspeitos foram presos e R$ 9 mil já tinham sido transferidos sob ameaça dos...",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/monges-e-freira-sao-feitos-refens-em-mosteiro-na-zona-sul-do-rio/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T07:23:00-03:00"
+  },
+  {
    "t": "Agências reguladoras não podem ficar reféns dos ciclos políticos",
    "s": "Em artigo à CNN Infra, Reginaldo Arcuri expõe preocupações com o conteúdo e a velocidade na tramitação do PL 2.896/2022",
    "u": "https://www.cnnbrasil.com.br/infra/agencias-reguladoras-nao-podem-ficar-refens-dos-ciclos-politicos/",
@@ -830,195 +837,188 @@
    "u": "https://g1.globo.com/mundo/noticia/2026/12/13/terremoto-china-gansu.ghtml",
    "f": "g1",
    "dt": "2026-12-13T22:00:00-03:00"
-  },
-  {
-   "t": "Acidente entre carreta e carro deixa 5 feridos e interdita totalmente trecho da BR-101, em Rio das Ostras",
-   "s": "Acidente deixa feridos e fecha trecho da BR-101, em Rio das Ostras Cinco pessoas ficaram feridas em um acidente envolvendo uma carreta e um carro, deixando um...",
-   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/13/acidente-entre-carreta-e-carro-deixa-feridos-e-interdita-totalmente-trecho-da-br-101-em-rio-das-ostras.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T17:58:00-03:00"
   }
  ],
  "nacional": [
   {
-   "t": "PF fará novas exigências para emissão de passaporte a partir de hoje; veja",
-   "u": "https://www.cnnbrasil.com.br/nacional/brasil/pf-fara-novas-exigencias-para-emissao-de-passaporte-a-partir-de-hoje-veja/",
+   "t": "Rússia ataca quatro navios ucranianos militares no Mar Negro",
+   "u": "https://www.cnnbrasil.com.br/internacional/russia-ataca-quatro-navios-ucranianos-militares-no-mar-negro/",
    "f": "CNN Brasil",
-   "dt": "2026-12-14T07:08:00-03:00"
+   "dt": "2026-12-14T07:41:00-03:00"
   },
   {
-   "t": "Previsão do tempo hoje para Salvador (BA): sol com muitas nuvens e pancadas de chuva à tarde; muitas nuvens à noite, sem chuva",
-   "u": "https://g1.globo.com/ba/bahia/previsao-do-tempo/noticia/2026/12/14/previsao-do-tempo-hoje-para-salvador-ba-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-muitas-nuvens-a-noite-sem-chuva.ghtml",
+   "t": "Jogador de flag football morre após torneio em Brasília; polícia investiga",
+   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/14/jogador-de-flag-football-morre-apos-torneio-em-brasilia-policia-investiga.ghtml",
    "f": "g1",
-   "dt": "2026-12-14T07:07:00-03:00"
+   "dt": "2026-12-14T07:33:00-03:00"
   },
   {
-   "t": "Assista ao Bom Dia Amapá desta segunda (14)",
-   "u": "https://g1.globo.com/ap/ao-vivo/assista-ao-jap1-deste-sabado-12.ghtml",
+   "t": "Mulher morre após ser atropelada por carro que fugiu sem prestar socorro em Corumbá",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/mulher-morre-apos-ser-atropelada-por-carro-que-fugiu-sem-prestar-socorro-em-corumba.ghtml",
    "f": "g1",
-   "dt": "2026-12-14T07:06:00-03:00"
+   "dt": "2026-12-14T07:29:00-03:00"
   },
   {
-   "t": "Milho no pulmão: caso de menino do Acre serve de alerta para problema comum em crianças; veja riscos da broncoaspiração",
-   "u": "https://g1.globo.com/saude/noticia/2026/12/14/milho-no-pulmao-caso-de-menino-do-acre-serve-de-alerta-para-problema-comum-em-criancas-veja-riscos-da-broncoaspiracao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:05:00-03:00"
-  },
-  {
-   "t": "Funcionária de escola morre após ser atingida por bala perdida na Bahia",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/14/mulher-morre-apos-ser-atingida-por-bala-perdida-na-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:04:00-03:00"
-  },
-  {
-   "t": "Previsão do tempo hoje para Teresina (PI): dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
-   "u": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/14/previsao-do-tempo-hoje-para-teresina-pi-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:03:00-03:00"
-  },
-  {
-   "t": "Jovem que teve reação alérgica grave após cheirar pimenta tem infecção e lesão na pele, diz padrasto",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/14/jovem-que-teve-reacao-alergica-grave-apos-cheirar-pimenta-tem-infeccao-e-lesao-na-pele-diz-padrasto.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:01:00-03:00"
-  },
-  {
-   "t": "Ferrari anuncia saída de Fred Vasseur do comando da equipe",
-   "u": "https://www.cnnbrasil.com.br/esportes/automobilismo/ferrari-anuncia-saida-de-fred-vasseur-do-comando-da-equipe/",
+   "t": "Vídeo mostra momento em que socorrista desaparece no mar em Copacabana (RJ)",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/video-mostra-momento-em-que-socorrista-desaparece-no-mar-em-copacabana-rj/",
    "f": "CNN Brasil",
-   "dt": "2026-12-14T07:01:00-03:00"
+   "dt": "2026-12-14T07:29:00-03:00"
   },
   {
-   "t": "Buscas por socorrista que desapareceu durante competição no mar de Copacabana continuam",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/buscas-por-socorrista-que-desapareceu-durante-competicao-no-mar-de-copacabana-continuam.ghtml",
+   "t": "Ônibus com mais de 30 passageiros tomba na BR-470 e deixa feridos em SC",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/14/onibus-passageiros-tomba-br-470-feridos-sc.ghtml",
    "f": "g1",
-   "dt": "2026-12-14T07:00:00-03:00"
+   "dt": "2026-12-14T07:28:00-03:00"
   },
   {
-   "t": "Mais de 2 mil candidatos se inscreveram no vestibular de medicina da Ufac para 2027",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/14/mais-de-2-mil-candidatos-se-inscreveram-no-vestibular-de-medicina-da-ufac-para-2027.ghtml",
+   "t": "Pesquisador de Sorocaba entra em lista dos cientistas mais influentes do mundo pelo 3º ano seguido",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/pesquisador-de-sorocaba-entra-em-lista-dos-cientistas-mais-influentes-do-mundo-pelo-3o-ano-seguido.ghtml",
    "f": "g1",
-   "dt": "2026-12-14T07:00:00-03:00"
+   "dt": "2026-12-14T07:28:00-03:00"
   },
   {
-   "t": "Operação Verão começa nesta segunda-feira com reforço de 578 policiais e 119 viaturas no Litoral Norte de SP",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/14/operacao-verao-comeca-nesta-segunda-feira-com-reforco-de-578-policiais-e-119-viaturas-no-litoral-norte-de-sp.ghtml",
+   "t": "Pedágio da SP-318 fica mais caro a partir de segunda-feira no interior de SP",
+   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/14/pedagio-da-sp-318-fica-mais-caro-a-partir-de-segunda-feira-no-interior-de-sp.ghtml",
    "f": "g1",
-   "dt": "2026-12-14T07:00:00-03:00"
+   "dt": "2026-12-14T07:28:00-03:00"
   },
   {
-   "t": "Conselho de Minerais Críticos e Estratégicos no MME: acerto de rota!",
-   "u": "https://www.cnnbrasil.com.br/infra/conselho-de-minerais-criticos-e-estrategicos-no-mme-acerto-de-rota/",
+   "t": "Três crianças são internadas após mãe usar produto contra pragas de plantas para combater piolhos na Grande BH",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/14/tres-criancas-sao-internadas-apos-mae-usar-produto-contra-pragas-de-plantas-para-combater-piolhos-na-grande-bh.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:27:00-03:00"
+  },
+  {
+   "t": "Motorista da saúde indígena é morto a tiros por dupla em moto em Santa Inês, no MA",
+   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/14/motorista-saude-indigena-morto-tiros-santa-ines-ma.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:26:00-03:00"
+  },
+  {
+   "t": "'Mamãe Noel' se emociona ao receber carta de idosa com pedido de cesta básica: 'A gente tenta atender'",
+   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/14/mamae-noel-se-emociona-ao-receber-carta-de-idosa-com-pedido-de-cesta-basica-a-gente-tenta-atender.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:25:00-03:00"
+  },
+  {
+   "t": "Assista ao Bom Dia Cidade Piracicaba",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/ao-vivo/bom-dia-cidade-piracicaba-ao-vivo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:25:00-03:00"
+  },
+  {
+   "t": "'Mandora': conheça o ex-jogador do XV de Jaú que viveu às margens do Tietê e resgatou mais de 70 corpos das águas",
+   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/14/mandora-conheca-o-ex-jogador-do-xv-de-jau-que-viveu-as-margens-do-tiete-e-resgatou-mais-de-70-corpos-das-aguas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:24:00-03:00"
+  },
+  {
+   "t": "Polícia Militar apreende cerca de 35 kg de maconha em Barra Mansa",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/14/policia-militar-apreende-cerca-de-35-kg-de-maconha-em-barra-mansa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:23:00-03:00"
+  },
+  {
+   "t": "Criminosos usam drone para lançar granada em viatura após ação da PM na Zona Sudoeste do Rio",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/ataque-acao-da-pm-na-zona-sudoeste-do-rio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:23:00-03:00"
+  },
+  {
+   "t": "'Poderia ter sido evitado', diz delegado sobre ônibus que tombou na Serra das Araras",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/14/poderia-ter-sido-evitado-diz-delegado-sobre-onibus-que-tombou-na-serra-das-araras.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:23:00-03:00"
+  },
+  {
+   "t": "Praça Tamandaré volta a ter túnel de Natal, diz prefeito de Goiânia",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/14/praca-tamandare-volta-a-ter-tunel-de-natal-diz-prefeito-de-goiania.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:23:00-03:00"
+  },
+  {
+   "t": "Monges e freira são feitos reféns em mosteiro na zona Sul do Rio",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/monges-e-freira-sao-feitos-refens-em-mosteiro-na-zona-sul-do-rio/",
    "f": "CNN Brasil",
-   "dt": "2026-12-14T07:00:00-03:00"
+   "dt": "2026-12-14T07:23:00-03:00"
   },
   {
-   "t": "O paradoxo de Cristiano Ronaldo na Copa de 2026 que mudou Portugal",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-portugues/o-paradoxo-de-cristiano-ronaldo-na-copa-de-2026-que-mudou-portugal/",
+   "t": "Jogador morre após sofrer mal súbito durante partida de futebol no Piauí",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/jogador-morre-piaui.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:21:00-03:00"
+  },
+  {
+   "t": "Golpe usa nome do Bolsa Família para roubar dados bancários e dinheiro de vítimas no PI, alerta delegado",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/golpe-bolsa-familia-delegado.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:21:00-03:00"
+  },
+  {
+   "t": "Mãe e filho morrem após acidente entre caminhonete e moto, na PB",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/14/mae-e-filho-morrem-apos-acidente-entre-caminhonete-e-moto-na-pb.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:19:00-03:00"
+  },
+  {
+   "t": "Dono de propriedade rural é multado em R$ 10 mil por desmatamento em área de preservação, no Paraná",
+   "u": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/14/dono-de-propriedade-rural-e-multado-em-r-10-mil-por-desmatamento-em-area-de-preservacao-no-parana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:19:00-03:00"
+  },
+  {
+   "t": "Ataque em restaurante perto da rodoviária deixa um morto em Petrolina",
+   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/14/crime-restaurante-rodoviaria-petrolina.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:18:00-03:00"
+  },
+  {
+   "t": "Uruguaiana (RS) tem estragos após 140 milímetros de chuva em 24 horas",
+   "u": "https://www.cnnbrasil.com.br/nacional/sul/rs/uruguaiana-rs-tem-estragos-apos-140-milimetros-de-chuva-em-24-horas/",
    "f": "CNN Brasil",
-   "dt": "2026-12-14T07:00:00-03:00"
+   "dt": "2026-12-14T07:16:00-03:00"
   },
   {
-   "t": "Infraestrutura terá “supersemana” de leilões e deve contratar R$ 21 bi",
-   "u": "https://www.cnnbrasil.com.br/infra/infraestrutura-tera-supersemana-de-leiloes-e-deve-contratar-r-21-bi/",
+   "t": "Câmara faz nesta segunda votação final da reforma da Previdência de Piracicaba",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/14/camara-faz-nesta-segunda-votacao-final-da-reforma-da-previdencia-de-piracicaba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:15:00-03:00"
+  },
+  {
+   "t": "Homem suspeito de aplicar 'golpe do amor' em app é reconhecido por mais vítimas após reportagem: 'Mudei minha vida'",
+   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/14/homem-suspeito-de-aplicar-golpe-do-amor-em-app-e-reconhecido-por-mais-vitimas-apos-reportagem-mudei-minha-vida.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:15:00-03:00"
+  },
+  {
+   "t": "Rio tem semana de calor e temperatura pode chegar aos 40°C, diz Climatempo",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/rio-tem-semana-de-calor-diz-climatempo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:15:00-03:00"
+  },
+  {
+   "t": "Espaço com santos gigantes ganha decoração de Natal com itens de até 12 metros no interior de SP",
+   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/14/espaco-com-santos-gigantes-ganha-decoracao-de-natal-com-itens-de-ate-12-metros-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:14:00-03:00"
+  },
+  {
+   "t": "Como as cidades lidam com a água da chuva? Veja o que a região de Campinas declarou ao IBGE",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/14/como-as-cidades-lidam-com-a-agua-da-chuva-veja-o-que-a-regiao-de-campinas-declarou-ao-ibge.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:13:00-03:00"
+  },
+  {
+   "t": "Israel abre investigação sobre 7/10 após três anos de recusa de Netanyahu",
+   "u": "https://www.cnnbrasil.com.br/internacional/israel-abre-investigacao-sobre-7-10-apos-tres-anos-de-recusa-de-netanyahu/",
    "f": "CNN Brasil",
-   "dt": "2026-12-14T07:00:00-03:00"
+   "dt": "2026-12-14T07:13:00-03:00"
   },
   {
-   "t": "Agências reguladoras não podem ficar reféns dos ciclos políticos",
-   "u": "https://www.cnnbrasil.com.br/infra/agencias-reguladoras-nao-podem-ficar-refens-dos-ciclos-politicos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T07:00:00-03:00"
-  },
-  {
-   "t": "Vereador de Santa Rita, na Grande João Pessoa, é vítima de ataque a tiros; VÍDEO",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/14/vereador-de-santa-rita-na-grande-joao-pessoa-e-vitima-de-ataque-a-tiros.ghtml",
+   "t": "Obras interditam parcialmente duas pontes da MT-494 a partir desta segunda (14)",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/obras-interditam-parcialmente-duas-pontes-da-mt-494-a-partir-desta-segunda-14.ghtml",
    "f": "g1",
-   "dt": "2026-12-14T06:59:00-03:00"
-  },
-  {
-   "t": "Homem é morto a tiros e outro é baleado em Volta Redonda",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/14/homem-e-morto-a-tiros-e-outro-e-baleado-em-volta-redonda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T06:59:00-03:00"
-  },
-  {
-   "t": "Lula e Trump: as arestas entre os presidentes que irão se encontrar no G20",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/14/lula-e-trump-as-arestas-entre-os-presidentes-que-irao-se-encontrar-no-g20.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T06:57:00-03:00"
-  },
-  {
-   "t": "Eleição para diretores de escolas e Cmeis é realizada em Goiânia; veja como votar",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/14/eleicao-para-diretores-de-escolas-e-cmeis-e-realizada-em-goiania-veja-como-votar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T06:56:00-03:00"
-  },
-  {
-   "t": "Girafas retornam ao Zoológico de BH após 11 anos; veja quando será possível visitar",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/14/girafas-retornam-ao-zoologico-de-bh-apos-11-anos-veja-quando-sera-possivel-visitar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T06:55:00-03:00"
-  },
-  {
-   "t": "Gêmeas siamesas nascem em Colatina e são transferidas para hospital em Vila Velha, no ES",
-   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/14/gemeas-siamesas-nascem-em-colatina-e-sao-transferidas-para-hospital-em-vila-velha-no-es.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T06:54:00-03:00"
-  },
-  {
-   "t": "Vídeos do g1 Bahia e TV Bahia – segunda-feira, 14 de dezembro de 2026",
-   "u": "https://g1.globo.com/ba/bahia/edicao/2026/12/14/videos-do-g1-bahia-e-tv-bahia-segunda-feira-14-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T06:49:00-03:00"
-  },
-  {
-   "t": "Incêndio de grandes proporções atinge região da 25 de Março, em SP; acompanhe",
-   "u": "https://g1.globo.com/sp/sao-paulo/ao-vivo/fogo-25-marco.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T06:45:00-03:00"
-  },
-  {
-   "t": "Alto Tietê tem mais de 4,7 mil vagas de emprego nesta segunda-feira; confira lista",
-   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/concursos-e-emprego/noticia/2026/12/14/alto-tiete-tem-mais-de-47-mil-vagas-de-emprego-nesta-segunda-feira-confira-lista.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T06:43:00-03:00"
-  },
-  {
-   "t": "Anvisa proíbe lotes falsificados de toxina botulínica e apreende ácido hialurônico clandestino",
-   "u": "https://g1.globo.com/saude/noticia/2026/12/14/anvisa-proibe-lotes-falsificados-de-toxina-botulinica-e-apreende-acido-hialuronico-clandestino.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T06:42:00-03:00"
-  },
-  {
-   "t": "Fachin vota para proibir delegados em gabinetes do STF; Mendonça vê direcionamento e suspende julgamento",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/14/fachin-vota-para-proibir-delegados-em-gabinetes-do-stf-mendonca-ve-direcionamento-e-suspende-julgamento.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T06:41:00-03:00"
-  },
-  {
-   "t": "Metrô Bahia abre mais de 20 vagas temporárias para profissionais da manutenção; veja como se inscrever",
-   "u": "https://g1.globo.com/ba/bahia/blogdoemprego/noticia/2026/12/14/metro-bahia-abre-vagas-temporarias.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T06:39:00-03:00"
-  },
-  {
-   "t": "Empresa oferece 28 vagas de emprego em São Luís nas áreas de saúde, comércio e serviços",
-   "u": "https://g1.globo.com/ma/maranhao/concursos-e-emprego/noticia/2026/12/14/sao-luis-vagas-de-emprego-como-se-inscrever.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T06:36:00-03:00"
-  },
-  {
-   "t": "Chuva no RS: carro tomba em avenida alagada, árvores bloqueiam vias e mais de 400 raios são registrados",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/14/chuva-rs-transtornos-porto-alegre-rs.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T06:34:00-03:00"
-  },
-  {
-   "t": "Reino Unido acusa Rússia de ataque cibernético contra sua infraestrutura energética",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/14/reino-unido-acusa-russia-ataque-cibernetico-infraestrutura-energetica.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T06:32:00-03:00"
+   "dt": "2026-12-14T07:10:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1049,7 +1049,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T07:12",
+ "fontes_vistas_em": "2026-12-14T07:42",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1063,7 +1063,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 07:12",
+  "em": "2026-12-14 07:42",
   "no_ar": 39,
   "esperando": 1,
   "removidas": 0,
