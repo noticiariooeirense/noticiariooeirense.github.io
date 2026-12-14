@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T09:18:00-03:00",
+ "atualizado": "2026-12-14T09:26:00-03:00",
  "noticias": [
   {
    "c": "Saúde",
@@ -834,6 +834,13 @@
    "dt": "2026-12-14T08:12:00-03:00"
   },
   {
+   "t": "Incêndio de grandes proporções atinge região da 25 de Março, em SP; acompanhe",
+   "s": "Incêndio de grandes proporções atinge região da 25 de Março, em SP; acompanhe Quatro imóveis foram atingidos pelas chamas e um prédio de sete andares corre...",
+   "u": "https://g1.globo.com/sp/sao-paulo/ao-vivo/fogo-25-marco.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:27:00-03:00"
+  },
+  {
    "t": "Monges e freira são feitos reféns em mosteiro na zona Sul do Rio",
    "s": "Vinte religiosos e uma freira foram libertados na tarde deste domingo (13); três suspeitos foram presos e R$ 9 mil já tinham sido transferidos sob ameaça dos...",
    "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/monges-e-freira-sao-feitos-refens-em-mosteiro-na-zona-sul-do-rio/",
@@ -846,16 +853,57 @@
    "u": "https://www.cnnbrasil.com.br/infra/agencias-reguladoras-nao-podem-ficar-refens-dos-ciclos-politicos/",
    "f": "CNN Brasil",
    "dt": "2026-12-14T07:00:00-03:00"
-  },
-  {
-   "t": "Terremoto deixa 61 mortos na China e frio dificulta operação de resgate",
-   "s": "Tremor de magnitude 5,4 atingiu a província de Gansu, danificou quase 6.400 casas e deixou mais de 120 feridos; dezenas de pessoas seguem soterradas",
-   "u": "https://www.cnnbrasil.com.br/internacional/terremoto-deixa-mortos-na-china-e-frio-dificulta-operacao-de-resgate/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T05:14:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Homem invade casa em Cabo Frio e diz à polícia que entrou para beber e descansar",
+   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/14/homem-invade-casa-em-cabo-frio-e-diz-a-policia-que-entrou-para-beber-e-descansar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:24:00-03:00"
+  },
+  {
+   "t": "Devido à fumaça e má qualidade do ar, Santarém prorroga suspensão de aulas presenciais na rede municipal",
+   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/14/devido-a-fumaca-e-ma-qualidade-do-ar-santarem-prorroga-suspensao-de-aulas-presenciais-na-rede-municipal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:24:00-03:00"
+  },
+  {
+   "t": "Ideias e cadernos de Chico Science são expostos em almanaque ilustrado com manuscritos e imagens do artista",
+   "u": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/14/ideias-e-cadernos-de-chico-science-sao-expostos-em-almanaque-ilustrado-com-manuscritos-e-imagens-do-artista.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:24:00-03:00"
+  },
+  {
+   "t": "Adolescente de 15 anos é apreendido suspeito de tentar matar irmão com golpes de faca em Campina Grande",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/14/adolescente-de-15-anos-e-apreendido-suspeito-de-tentar-matar-irmao-com-golpes-de-faca-em-campina-grande.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:22:00-03:00"
+  },
+  {
+   "t": "Sine oferece 428 vagas de emprego em quatro cidades do Piauí nesta segunda-feira (14); confira",
+   "u": "https://g1.globo.com/pi/piaui/trabalho-e-carreira/noticia/2026/12/14/sine-vagas-emprego-piaui.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:22:00-03:00"
+  },
+  {
+   "t": "Prefeitura de Poços de Caldas cancela festa do Réveillon de 2027",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/14/prefeitura-de-pocos-de-caldas-cancela-festa-do-reveillon-de-2027.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:20:00-03:00"
+  },
+  {
+   "t": "Região da 25 de Março teve ao menos sete incêndios em oito anos; relembre os casos",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/regiao-da-25-de-marco-teve-ao-menos-sete-incendios-em-oito-anos-relembre-os-casos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:20:00-03:00"
+  },
+  {
+   "t": "Abastecimento de água será suspenso temporariamente em quatro cidades do litoral do PI; veja data e horário",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/abastecimento-agua-suspenso-cidades-litoral.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:16:00-03:00"
+  },
   {
    "t": "Três pessoas morrem e seis ficam feridas em acidentes nas rodovias estaduais de SE no fim de semana",
    "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/14/acidentes-nas-rodovias-estaduais-de-se-no-fim-de-semana.ghtml",
@@ -953,6 +1001,12 @@
    "dt": "2026-12-14T09:02:00-03:00"
   },
   {
+   "t": "Mega-Sena 3.098: 15 apostas do interior de PE acertam quadra e prêmio principal vai a R$ 16 milhões",
+   "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/14/mega-sena-3098-15-apostas-do-interior-de-pe-acertam-quadra-e-premio-principal-vai-a-r-16-milhoes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:01:00-03:00"
+  },
+  {
    "t": "Loteca hoje: resultado do concurso 1289 e números sorteados",
    "u": "https://g1.globo.com/loterias/loteca/noticia/2026/12/14/loteca-hoje-resultado-do-concurso-1289-e-numeros-sorteados.ghtml",
    "f": "g1",
@@ -981,60 +1035,6 @@
    "u": "https://g1.globo.com/carros/noticia/2026/12/14/fiat-argo-x-tem-visual-diferentao-mas-esbarra-em-espaco-e-consumo-veja-os-pontos-fortes-e-fracos.ghtml",
    "f": "g1",
    "dt": "2026-12-14T09:00:00-03:00"
-  },
-  {
-   "t": "Campinas registra 415,5 mil multas por excesso de velocidade entre janeiro e novembro",
-   "u": "https://g1.globo.com/sp/campinas-regiao/transito/noticia/2026/12/14/campinas-registra-4155-mil-multas-por-excesso-de-velocidade-entre-janeiro-e-novembro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T08:59:00-03:00"
-  },
-  {
-   "t": "Tentativa de ultrapassagem causou acidente com capotamento na ponte de Palmas, diz PM",
-   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/14/tentativa-de-ultrapassagem-causou-acidente-com-capotamento-na-ponte-de-palmas-diz-pm.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T08:59:00-03:00"
-  },
-  {
-   "t": "Resumão diário #2264: STF retoma julgamento de regras da escala 5x2; Incêndio de grandes proporções na 25 de Março, em SP; Buscas por desaparecidos de naufrágio no RS e mais",
-   "u": "https://g1.globo.com/podcast/resumao-diario/noticia/2026/12/14/resumao-diario-2264-stf-retoma-julgamento-de-regras-da-escala-5x2-incendio-de-grandes-proporcoes-na-25-de-marco-em-sp-buscas-por-desaparecidos-de-naufragio-no-rs-e-mais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T08:56:00-03:00"
-  },
-  {
-   "t": "Sérvia reforça segurança após explosão em complexo industrial; número de mortos sobe para 14",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/14/servia-explosao-reforca-seguranca-mortos-sobe-para-14.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T08:53:00-03:00"
-  },
-  {
-   "t": "Engavetamento deixa motociclista gravemente ferido e interdita pista da Dutra em Arujá",
-   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/14/engavetamento-deixa-motociclista-gravemente-ferido-e-interdita-pista-da-dutra-em-aruja.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T08:51:00-03:00"
-  },
-  {
-   "t": "Como o consumo de cocaína explodiu no Reino Unido e passou a matar cada vez mais: 'Era nosso café da manhã'",
-   "u": "https://g1.globo.com/saude/noticia/2026/12/14/como-o-consumo-de-cocaina-explodiu-no-reino-unido-e-passou-a-matar-cada-vez-mais-era-nosso-cafe-da-manha.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T08:49:00-03:00"
-  },
-  {
-   "t": "Mega-Sena 3098: 12 apostas do oeste do PA acertam a quadra; prêmio vai a R$ 16 milhões",
-   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/14/mega-sena-3098-12-apostas-do-oeste-do-pa-acertam-a-quadra-premio-vai-a-r-16-milhoes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T08:47:00-03:00"
-  },
-  {
-   "t": "Três homens morrem e um fica ferido durante confusão e tiroteio em cavalgada no ES",
-   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/14/tres-homens-morrem-e-um-fica-ferido-durante-confusao-e-tiroteio-em-cavalgada-no-es.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T08:47:00-03:00"
-  },
-  {
-   "t": "Motociclista morre em batida com carro na BR-163 em Campo Grande",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/motociclista-morre-em-batida-com-carro-na-br-163-em-campo-grande.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T08:43:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T09:18",
+ "fontes_vistas_em": "2026-12-14T09:26",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 09:18",
+  "em": "2026-12-14 09:26",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
