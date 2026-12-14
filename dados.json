@@ -1,6 +1,22 @@
 {
- "atualizado": "2026-12-14T07:42:00-03:00",
+ "atualizado": "2026-12-14T07:51:00-03:00",
  "noticias": [
+  {
+   "c": "Esporte",
+   "lo": 1,
+   "d": "2026-12-14",
+   "h": "07h49",
+   "t": "Oeiras sediará final da Copa Piauiense de Motocross com R$ 15 mil em prêmios",
+   "s": "3º Motocross Capital da Fé acontecerá nos dias 19 e 20 de dezembro, com 15 categorias em disputa",
+   "f": "O Oeirense",
+   "u": "https://ooeirense.com.br/esportes/oeiras-sediara-final-da-copa-piauiense-de-motocross-com-r-15-mil-em-premios",
+   "k": "sport",
+   "id": 124,
+   "p": "n/124-oeiras-sediara-final-da-copa-piauiense-de-motocross-com-r-15-mil-em-pr.html",
+   "pi": "n/124-a2.jpg",
+   "ig": "n/124-ig.jpg",
+   "sv": "n/124.svg"
+  },
   {
    "c": "Esporte",
    "lo": 0,
@@ -779,8 +795,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612132144",
- "voz_t": "0a39c1d75c",
+ "voz": "202612140751",
+ "voz_t": "a3833df8c8",
  "urgente": [
   {
    "t": "Monges e freira são feitos reféns em mosteiro na zona Sul do Rio",
@@ -841,10 +857,76 @@
  ],
  "nacional": [
   {
+   "t": "Polícia mira grupo suspeito de repassar bilhetes entre presos e chefes do PCC no DF",
+   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/14/policia-mira-grupo-suspeito-de-repassar-bilhetes-entre-presos-e-chefes-do-pcc-no-df.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:46:00-03:00"
+  },
+  {
+   "t": "Incêndio na 25 de Março: entenda a importância de um dos maiores polos de comércio popular do Brasil",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/incendio-na-25-de-marco-entenda-a-importancia-de-um-dos-maiores-polos-de-comercio-popular-do-brasil.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:46:00-03:00"
+  },
+  {
+   "t": "Feriados 2027: TO vai ter nove feriados no meio da semana; veja lista",
+   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/14/feriados-2027-to-vai-ter-nove-feriados-no-meio-da-semana-veja-lista.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:46:00-03:00"
+  },
+  {
+   "t": "Após divergência de Fux, Mendonça trava sessão sobre delegados em gabinetes",
+   "u": "https://www.cnnbrasil.com.br/politica/apos-divergencia-de-fux-mendonca-trava-sessao-sobre-delegados-em-gabinetes/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T07:45:00-03:00"
+  },
+  {
+   "t": "Cientistas criam a menor árvore de Natal do mundo, feita de uma única molécula; VEJA",
+   "u": "https://g1.globo.com/ciencia/noticia/2026/12/14/cientistas-criam-a-menor-arvore-de-natal-do-mundo-feita-de-uma-unica-molecula-veja.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:42:00-03:00"
+  },
+  {
+   "t": "Homens abandonam cachorro transportado dentro de panela no porta-malas de carro em Nova Iguaçu",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/cachorro-abandonado-nova-iguacu.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:42:00-03:00"
+  },
+  {
+   "t": "Incêndio na Rua 25 de Março: veja momento que parte de prédio atingido pelas chamas desaba no Centro de SP",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/incendio-na-rua-25-de-marco-veja-momento-que-parte-de-predio-atingido-pelas-chamas-desaba-no-centro-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:42:00-03:00"
+  },
+  {
+   "t": "Acesso à avenida Maranhão, em Aracaju, tem bloqueio temporário",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/14/acesso-a-avenida-maranhao-em-aracaju-tem-bloqueio-temporario.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:42:00-03:00"
+  },
+  {
    "t": "Rússia ataca quatro navios ucranianos militares no Mar Negro",
    "u": "https://www.cnnbrasil.com.br/internacional/russia-ataca-quatro-navios-ucranianos-militares-no-mar-negro/",
    "f": "CNN Brasil",
    "dt": "2026-12-14T07:41:00-03:00"
+  },
+  {
+   "t": "Mulher é morta a facada em Rio Verde; companheiro é suspeito",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/14/mulher-e-morta-a-facada-em-rio-verde-companheiro-e-suspeito.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:40:00-03:00"
+  },
+  {
+   "t": "'Perdemos uma vida de trabalho', diz comerciante que teve loja destruída por incêndio na região da Rua 25 de Março, Centro de SP",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/perdemos-uma-vida-de-trabalho-diz-comerciante-que-teve-loja-destruida-por-incendio-na-regiao-da-rua-25-de-marco-centro-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:36:00-03:00"
+  },
+  {
+   "t": "Bombeiros localizam corpo próximo à praia, em Ubatuba; IML vai confirmar se vítima é mulher que desapareceu em temporal",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/14/bombeiros-localizam-corpo-proximo-a-praia-em-ubatuba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:35:00-03:00"
   },
   {
    "t": "Jogador de flag football morre após torneio em Brasília; polícia investiga",
@@ -881,6 +963,12 @@
    "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/14/pedagio-da-sp-318-fica-mais-caro-a-partir-de-segunda-feira-no-interior-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-14T07:28:00-03:00"
+  },
+  {
+   "t": "Incêndio de grandes proporções atinge região da 25 de Março, em SP; acompanhe",
+   "u": "https://g1.globo.com/sp/sao-paulo/ao-vivo/fogo-25-marco.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:27:00-03:00"
   },
   {
    "t": "Três crianças são internadas após mãe usar produto contra pragas de plantas para combater piolhos na Grande BH",
@@ -947,78 +1035,6 @@
    "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/jogador-morre-piaui.ghtml",
    "f": "g1",
    "dt": "2026-12-14T07:21:00-03:00"
-  },
-  {
-   "t": "Golpe usa nome do Bolsa Família para roubar dados bancários e dinheiro de vítimas no PI, alerta delegado",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/golpe-bolsa-familia-delegado.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:21:00-03:00"
-  },
-  {
-   "t": "Mãe e filho morrem após acidente entre caminhonete e moto, na PB",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/14/mae-e-filho-morrem-apos-acidente-entre-caminhonete-e-moto-na-pb.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:19:00-03:00"
-  },
-  {
-   "t": "Dono de propriedade rural é multado em R$ 10 mil por desmatamento em área de preservação, no Paraná",
-   "u": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/14/dono-de-propriedade-rural-e-multado-em-r-10-mil-por-desmatamento-em-area-de-preservacao-no-parana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:19:00-03:00"
-  },
-  {
-   "t": "Ataque em restaurante perto da rodoviária deixa um morto em Petrolina",
-   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/14/crime-restaurante-rodoviaria-petrolina.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:18:00-03:00"
-  },
-  {
-   "t": "Uruguaiana (RS) tem estragos após 140 milímetros de chuva em 24 horas",
-   "u": "https://www.cnnbrasil.com.br/nacional/sul/rs/uruguaiana-rs-tem-estragos-apos-140-milimetros-de-chuva-em-24-horas/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T07:16:00-03:00"
-  },
-  {
-   "t": "Câmara faz nesta segunda votação final da reforma da Previdência de Piracicaba",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/14/camara-faz-nesta-segunda-votacao-final-da-reforma-da-previdencia-de-piracicaba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:15:00-03:00"
-  },
-  {
-   "t": "Homem suspeito de aplicar 'golpe do amor' em app é reconhecido por mais vítimas após reportagem: 'Mudei minha vida'",
-   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/14/homem-suspeito-de-aplicar-golpe-do-amor-em-app-e-reconhecido-por-mais-vitimas-apos-reportagem-mudei-minha-vida.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:15:00-03:00"
-  },
-  {
-   "t": "Rio tem semana de calor e temperatura pode chegar aos 40°C, diz Climatempo",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/rio-tem-semana-de-calor-diz-climatempo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:15:00-03:00"
-  },
-  {
-   "t": "Espaço com santos gigantes ganha decoração de Natal com itens de até 12 metros no interior de SP",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/14/espaco-com-santos-gigantes-ganha-decoracao-de-natal-com-itens-de-ate-12-metros-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:14:00-03:00"
-  },
-  {
-   "t": "Como as cidades lidam com a água da chuva? Veja o que a região de Campinas declarou ao IBGE",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/14/como-as-cidades-lidam-com-a-agua-da-chuva-veja-o-que-a-regiao-de-campinas-declarou-ao-ibge.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:13:00-03:00"
-  },
-  {
-   "t": "Israel abre investigação sobre 7/10 após três anos de recusa de Netanyahu",
-   "u": "https://www.cnnbrasil.com.br/internacional/israel-abre-investigacao-sobre-7-10-apos-tres-anos-de-recusa-de-netanyahu/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T07:13:00-03:00"
-  },
-  {
-   "t": "Obras interditam parcialmente duas pontes da MT-494 a partir desta segunda (14)",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/obras-interditam-parcialmente-duas-pontes-da-mt-494-a-partir-desta-segunda-14.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:10:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1049,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T07:42",
+ "fontes_vistas_em": "2026-12-14T07:51",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1063,8 +1079,8 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 07:42",
-  "no_ar": 39,
+  "em": "2026-12-14 07:51",
+  "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
   "retiradas": 0
