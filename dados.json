@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T13:11:00-03:00",
+ "atualizado": "2026-12-14T13:18:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -799,6 +799,13 @@
  "voz_t": "8797136326",
  "urgente": [
   {
+   "t": "NASA está entre as 80 vítimas da nova onda de ataques hackers feitos com IA",
+   "s": "Invasores exploraram uma falha no sistema da Microsoft para invadir dados da agência espacial americana, além do Departamento de Energia e do Escritório de...",
+   "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/nasa-esta-entre-as-80-vitimas-da-nova-onda-de-ataques-hackers-feitos-com-ia/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T13:07:00-03:00"
+  },
+  {
    "t": "Quem são os Beneditinos Adoradores, monges feitos reféns durante assalto na Gávea",
    "s": "Os religiosos que foram feitos reféns durante um assalto a um mosteiro na Gávea, na Zona Sul do Rio, no último domingo (13), pertencem aos Beneditinos...",
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/quem-sao-os-beneditinos-adoradores-monges-feitos-refens.ghtml",
@@ -846,16 +853,57 @@
    "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/14/incendio-de-grandes-proporcoes-atinge-apartamento-e-predio-e-evacuado-em-uberlandia.ghtml",
    "f": "g1",
    "dt": "2026-12-14T10:51:00-03:00"
-  },
-  {
-   "t": "Ataque a tiros em bar deixa um morto e três feridos no interior de SP",
-   "s": "Homem é morto e três ficam feridos após ataque a tiros em bar de Aguaí Um homem de 47 anos morreu e outras três pessoas ficaram feridas após um ataque a tiros...",
-   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/14/ataque-a-tiros-em-bar-deixa-um-morto-e-tres-feridos-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:38:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Previsão do tempo hoje para São Paulo (SP): sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
+   "u": "https://g1.globo.com/sp/sao-paulo/previsao-do-tempo/noticia/2026/12/14/previsao-do-tempo-hoje-para-sao-paulo-sp-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T13:12:00-03:00"
+  },
+  {
+   "t": "Chacina da Candelária: reconhecimento oficial prevê reparação a vítimas 33 anos depois",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/chacina-da-candelaria-reconhecimento-reparacao-a-vitimas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T13:11:00-03:00"
+  },
+  {
+   "t": "MPE pede desaprovação de contas de Jair Renan e devolução de R$ 558,4 mil",
+   "u": "https://www.cnnbrasil.com.br/politica/mpe-pede-desaprovacao-de-contas-de-jair-renan-e-devolucao-de-r-5584-mil/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T13:09:00-03:00"
+  },
+  {
+   "t": "Previsão do tempo hoje para Niterói (RJ): dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/previsao-do-tempo/noticia/2026/12/14/previsao-do-tempo-hoje-para-niteroi-rj-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T13:09:00-03:00"
+  },
+  {
+   "t": "Olha o susto: vídeo registra momento em que cascavel tenta dar bote em MS",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/olha-o-susto-video-registra-momento-em-que-cascavel-tenta-dar-bote-em-ms.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T13:09:00-03:00"
+  },
+  {
+   "t": "Nova lei muda regras para criação e apreensão de animais em Presidente Prudente; entenda",
+   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/14/nova-lei-muda-regras-para-criacao-e-apreensao-de-animais-em-presidente-prudente-entenda.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T13:09:00-03:00"
+  },
+  {
+   "t": "Prefeitura de Aparecida (SP) abre licitação para contratar empresa que vai operar o transporte público",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/14/prefeitura-de-aparecida-sp-abre-licitacao-para-contratar-empresa-que-vai-operar-o-transporte-publico.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T13:09:00-03:00"
+  },
+  {
+   "t": "NASA está entre as 80 vítimas da nova onda de ataques hackers feitos com IA",
+   "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/nasa-esta-entre-as-80-vitimas-da-nova-onda-de-ataques-hackers-feitos-com-ia/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T13:07:00-03:00"
+  },
   {
    "t": "Mais de 30 metros de altura e queda em segundos: gameleira que caiu sobre padaria e hospital mal tinha raízes; vídeo",
    "u": "https://g1.globo.com/go/goias/noticia/2026/12/14/mais-de-30-metros-de-altura-e-queda-em-segundos-gameleira-que-caiu-sobre-padaria-e-hospital-mal-tinha-raizes-video.ghtml",
@@ -887,6 +935,12 @@
    "dt": "2026-12-14T13:05:00-03:00"
   },
   {
+   "t": "Futuro secretário de MG cita R$ 20 bi em concessões e aposta em gás natural",
+   "u": "https://www.cnnbrasil.com.br/infra/futuro-secretario-de-mg-cita-r-20-bi-em-concessoes-e-aposta-em-gas-natural/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T13:03:00-03:00"
+  },
+  {
    "t": "Incêndio de grandes proporções atinge região da 25 de Março, em SP; acompanhe",
    "u": "https://g1.globo.com/sp/sao-paulo/ao-vivo/fogo-25-marco.ghtml",
    "f": "g1",
@@ -903,6 +957,24 @@
    "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/14/justica-proibe-empresa-chinesa-de-biotecnologia-de-divulgar-lista-da-vergonha-e-praticar-assedio-moral-no-interior-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-14T13:03:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: RJ1 de segunda, 14 de dezembro de 2026",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/videos-rj1/playlist/videos-rj1-de-segunda-14-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T13:02:00-03:00"
+  },
+  {
+   "t": "Como comprar um apartamento MRV pelos canais oficiais",
+   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/como-comprar-um-apartamento-mrv-pelos-canais-oficiais/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T13:00:00-03:00"
+  },
+  {
+   "t": "Líderes do G20 se reúnem para “foto de família” em Miami, nos EUA; veja",
+   "u": "https://www.cnnbrasil.com.br/internacional/lideres-do-g20-se-reunem-para-foto-de-familia-em-miami-nos-eua-veja/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T13:00:00-03:00"
   },
   {
    "t": "Cúpula do G20: Trump posa ao lado de Xi Jinping em foto oficial",
@@ -941,6 +1013,12 @@
    "dt": "2026-12-14T12:54:00-03:00"
   },
   {
+   "t": "Após meses de conflito, CDC altera o total de mortes por sarampo nos EUA",
+   "u": "https://www.cnnbrasil.com.br/saude/apos-meses-de-conflito-cdc-altera-o-total-de-mortes-por-sarampo-nos-eua/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T12:53:00-03:00"
+  },
+  {
    "t": "Robótica e curiosidade impulsionam projetos inovadores no Colégio Santa Madalena Sofia",
    "u": "https://g1.globo.com/al/alagoas/especial-publicitario/colegio-santa-madalena-sofia-60-anos-de-historia/noticia/2026/12/14/robotica-e-curiosidade-impulsionam-projetos-inovadores-no-colegio-santa-madalena-sofia.ghtml",
    "f": "g1",
@@ -957,84 +1035,6 @@
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/quem-sao-os-beneditinos-adoradores-monges-feitos-refens.ghtml",
    "f": "g1",
    "dt": "2026-12-14T12:52:00-03:00"
-  },
-  {
-   "t": "Padrasto suspeito de envolvimento na morte de menina de 4 anos em São José é preso em Tremembé",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/14/padrasto-suspeito-de-envolvimento-na-morte-de-menina-de-4-anos-em-sao-jose-e-preso-em-tremembe.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T12:52:00-03:00"
-  },
-  {
-   "t": "Jovem morre após perder controle de motocicleta e bater em poste em Águas Belas",
-   "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/14/jovem-morre-apos-perder-controle-de-motocicleta-e-bater-em-poste-em-aguas-belas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T12:51:00-03:00"
-  },
-  {
-   "t": "Lula e líderes mundiais se reúnem na cúpula do G20; SIGA",
-   "u": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T12:50:00-03:00"
-  },
-  {
-   "t": "José Sarney recebe alta hospitalar após tratamento de infecção urinária em São Luís",
-   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/14/jose-sarney-recebe-alta-hospitalar-apos-tratamento-de-infeccao-urinaria-em-sao-luis.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T12:50:00-03:00"
-  },
-  {
-   "t": "Mulher é morta a pauladas pelo namorado na Grande BH; suspeito confessou o crime",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/14/mulher-e-morta-a-pauladas-pelo-namorado-na-grande-bh-suspeito-confessou-o-crime.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T12:49:00-03:00"
-  },
-  {
-   "t": "Sergio Moro anuncia últimos nomes para o secretariado do governo do Paraná em 2027; veja quem são",
-   "u": "https://g1.globo.com/pr/parana/noticia/2026/12/14/sergio-moro-anuncia-ultimos-nomes-parana-veja-quem-sao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T12:48:00-03:00"
-  },
-  {
-   "t": "Vazamento da Copasa provoca erosão e deixa mais de 100 clientes sem água em BH",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/14/vazamento-da-copasa-provoca-erosao-e-deixa-mais-de100-clientes-sem-agua-em-bh.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T12:48:00-03:00"
-  },
-  {
-   "t": "Homem é preso por descumprimento de medida protetiva de urgência em Barra Mansa",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/14/homem-e-preso-por-descumprimento-de-medida-protetiva-de-urgencia-em-barra-mansa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T12:47:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: Jornal Anhanguera 1ª Edição desta segunda-feira, 14 de dezembro de 2026",
-   "u": "https://g1.globo.com/go/goias/edicao/2026/12/14/videos-jornal-anhanguera-1-edicao-desta-segunda-feira-14-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T12:45:00-03:00"
-  },
-  {
-   "t": "PRF intensifica fiscalização nas rodovias do Pará para reduzir acidentes e mortes durante festas de fim de ano e Carnaval",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/14/prf-intensifica-fiscalizacao-nas-rodovias-do-para-para-reduzir-acidentes-e-mortes-durante-festas-de-fim-de-ano-e-carnaval.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T12:45:00-03:00"
-  },
-  {
-   "t": "Ações da Raízen sobem mais de 20% após empresa detalhar plano para renegociar dívida de R$ 61,4 bilhões",
-   "u": "https://g1.globo.com/economia/post/2026/12/14/raizen-divida-20.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T12:44:00-03:00"
-  },
-  {
-   "t": "Polícia recupera moto levada por quadrilha que invadiu condomínio na Zona Oeste de SP",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/policia-recupera-moto-levada-por-quadrilha-que-invadiu-condominio-na-zona-oeste-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T12:44:00-03:00"
-  },
-  {
-   "t": "Arquivos do antigo Itep são encontrados jogados na rua em Natal; Polícia Científica apura",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/14/arquivos-itep-encontrados-rua-natal-policia-cientifica-apura.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T12:43:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T13:11",
+ "fontes_vistas_em": "2026-12-14T13:18",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 13:11",
+  "em": "2026-12-14 13:18",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
