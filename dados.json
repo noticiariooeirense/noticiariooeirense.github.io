@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T12:43:00-03:00",
+ "atualizado": "2026-12-14T12:50:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,42 @@
  ],
  "nacional": [
   {
+   "t": "Ações da Raízen sobem mais de 20% após empresa detalhar plano para renegociar dívida de R$ 61,4 bilhões",
+   "u": "https://g1.globo.com/economia/post/2026/12/14/raizen-divida-20.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T12:44:00-03:00"
+  },
+  {
+   "t": "Polícia recupera moto levada por quadrilha que invadiu condomínio na Zona Oeste de SP",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/policia-recupera-moto-levada-por-quadrilha-que-invadiu-condominio-na-zona-oeste-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T12:44:00-03:00"
+  },
+  {
+   "t": "Arquivos do antigo Itep são encontrados jogados na rua em Natal; Polícia Científica apura",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/14/arquivos-itep-encontrados-rua-natal-policia-cientifica-apura.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T12:43:00-03:00"
+  },
+  {
+   "t": "Justiça mantém indenização de R$ 70 mil a vítima atropelada por motorista que usava celular em Natal",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/14/justica-mantem-indenizacao-de-r-70-mil-a-vitima-atropelada-por-motorista-que-usava-celular-em-natal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T12:41:00-03:00"
+  },
+  {
+   "t": "Rio entra no nível 3 de calor, com previsão de temperaturas de até 40°C",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/rio-nivel-calor.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T12:41:00-03:00"
+  },
+  {
+   "t": "Estudante de medicina é indiciado por injúria racial contra colega de faculdade no Ceará",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/14/estudante-de-medicina-e-indiciado-por-injuria-racial-contra-colega-de-faculdade-no-ceara.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T12:40:00-03:00"
+  },
+  {
    "t": "Pedro Sampaio bomba com música usando áudio viralizado de mãe de influenciadora goiana: 'Aonde você tá?'",
    "u": "https://g1.globo.com/go/goias/noticia/2026/12/14/pedro-sampaio-bomba-com-musica-usando-audio-viralizado-de-mae-de-influenciadora-goiana.ghtml",
    "f": "g1",
@@ -867,6 +903,12 @@
    "u": "https://g1.globo.com/economia/noticia/2026/12/14/como-tirar-o-passaporte-veja-o-passo-a-passo-e-o-que-muda-com-as-novas-regras-da-policia-federal.ghtml",
    "f": "g1",
    "dt": "2026-12-14T12:39:00-03:00"
+  },
+  {
+   "t": "Mourinho bate recorde em LaLiga e supera Guardiola em marca histórica",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-espanhol/mourinho-bate-recorde-em-laliga-e-supera-guardiola-em-marca-historica/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T12:38:00-03:00"
   },
   {
    "t": "Morre terceiro trabalhador vítima de incêndio em empresa de produtos químicos em Itajaí",
@@ -911,6 +953,12 @@
    "dt": "2026-12-14T12:31:00-03:00"
   },
   {
+   "t": "Novo ministro da Agricultura terá desafio de refazer ponte com Congresso",
+   "u": "https://www.cnnbrasil.com.br/agro/novo-ministro-da-agricultura-tera-desafio-de-refazer-ponte-com-congresso/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T12:30:00-03:00"
+  },
+  {
    "t": "Carreta com frutas tomba em Feira de Santana; carga é saqueada",
    "u": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/14/carreta-carregada-de-frutas-tomba-em-feira-de-santana.ghtml",
    "f": "g1",
@@ -953,6 +1001,12 @@
    "dt": "2026-12-14T12:24:00-03:00"
   },
   {
+   "t": "Supercomputador prevê rebaixamento do Manchester United na Premier League",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-ingles/supercomputador-preve-rebaixamento-do-manchester-united-na-premier-league/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T12:22:00-03:00"
+  },
+  {
    "t": "Como 'Trumpolândia' que recebe o G20 virou saia-justa para delegações",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/14/como-trumpolandia-que-recebe-o-g20-virou-saia-justa-para-delegacoes.ghtml",
    "f": "g1",
@@ -981,60 +1035,6 @@
    "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/14/video-motociclista-fica-ferido-ao-fazer-manobra-e-ser-atingido-por-carro-em-avenida-de-limeira.ghtml",
    "f": "g1",
    "dt": "2026-12-14T12:18:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: GR1 de segunda-feira, 14 de dezembro de 2026",
-   "u": "https://g1.globo.com/pe/petrolina-regiao/edicao/2026/12/14/videos-gr1-de-segunda-feira-14-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T12:17:00-03:00"
-  },
-  {
-   "t": "Homem de 58 anos é preso por violência sexual contra criança de 10 anos em Avaré",
-   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/14/homem-de-58-anos-e-preso-por-violencia-sexual-contra-crianca-de-10-anos-em-avare.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T12:16:00-03:00"
-  },
-  {
-   "t": "Polícia Civil investiga morte de servidor do DNIT no DF; suspeito não foi identificado",
-   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/14/policia-civil-investiga-morte-de-servidor-do-dnit-no-df-suspeito-nao-foi-identificado.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T12:15:00-03:00"
-  },
-  {
-   "t": "VÍDEO: Jiboia com 2 metros de comprimento é encontrada no telhado de casa em MG",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/14/video-jiboia-com-2-metros-de-comprimento-e-encontrada-no-telhado-de-casa-em-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T12:15:00-03:00"
-  },
-  {
-   "t": "Com Tony Bellotto, Titãs anuncia turnê de 30 anos do “Acústico MTV”",
-   "u": "https://www.cnnbrasil.com.br/pop/musica/com-tony-bellotto-titas-anuncia-turne-de-30-anos-do-acustico-mtv/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T12:14:00-03:00"
-  },
-  {
-   "t": "Justiça ouve testemunhas de atropelamento com carro de luxo que matou entregador em Cuiabá",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/justica-ouve-testemunhas-de-atropelamento-com-carro-de-luxo-que-matou-entregador-em-cuiaba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T12:13:00-03:00"
-  },
-  {
-   "t": "Motociclista e garupa morrem em grave acidente no interior de SP",
-   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/14/motociclista-e-garupa-morrem-em-grave-acidente-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T12:13:00-03:00"
-  },
-  {
-   "t": "Falta de água em Petrolina afeta mais de 60 bairros nesta segunda-feira (14)",
-   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/14/falta-de-agua-em-petrolina-afeta-mais-de-60-bairros-nesta-segunda-feira-14.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T12:12:00-03:00"
-  },
-  {
-   "t": "Índia e Canadá fecham acordo comercial: Quais os efeitos para os países?",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/india-e-canada-fecham-acordo-comercial-quais-os-efeitos-para-os-paises/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T12:10:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T12:43",
+ "fontes_vistas_em": "2026-12-14T12:50",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 12:43",
+  "em": "2026-12-14 12:50",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
