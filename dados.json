@@ -1,6 +1,22 @@
 {
- "atualizado": "2026-12-14T14:13:00-03:00",
+ "atualizado": "2026-12-14T14:21:00-03:00",
  "noticias": [
+  {
+   "c": "Política",
+   "lo": 0,
+   "d": "2026-12-14",
+   "h": "14h12",
+   "t": "Desde 2016, TCE do Piauí entende que presidente de Câmara não pode acumular outro cargo público",
+   "s": "Acórdão 983/2016 diz que comandar o Legislativo exige dedicação exclusiva.",
+   "f": "O Oeirense",
+   "u": "https://ooeirense.com.br/politica/desde-2016-tce-do-piaui-entende-que-presidente-de-camara-nao-pode-acumular-outro-cargo-publico",
+   "k": "court",
+   "id": 134,
+   "p": "n/134-desde-2016-tce-do-piaui-entende-que-presidente-de-camara-nao-pode-acum.html",
+   "pi": "n/134-a2.jpg",
+   "ig": "n/134-ig.jpg",
+   "sv": "n/134.svg"
+  },
   {
    "c": "Esporte",
    "lo": 0,
@@ -628,22 +644,6 @@
    "pi": "n/52-a2.jpg",
    "ig": "n/52-ig.jpg",
    "sv": "n/52.svg"
-  },
-  {
-   "c": "Cidade",
-   "lo": 1,
-   "d": "2026-12-09",
-   "h": "08h47",
-   "t": "Seu nome está na lista? Prefeitura divulga contribuintes que concorrem a uma casa e mais 14 prêmios no IPTU Premiado",
-   "s": "Relação com 2.476 imóveis já pode ser consultada no site da Prefeitura de Oeiras.",
-   "f": "O Oeirense",
-   "u": "https://ooeirense.com.br/oeiras/seu-nome-esta-na-lista-prefeitura-divulga-contribuintes-que-concorrem-a-uma-casa-no-iptu-premiado",
-   "k": "build",
-   "id": 49,
-   "p": "n/49-seu-nome-esta-na-lista-prefeitura-divulga-contribuintes-que-concorrem.html",
-   "pi": "n/49-a2.jpg",
-   "ig": "n/49-ig.jpg",
-   "sv": "n/49.svg"
   }
  ],
  "agenda": [
@@ -795,9 +795,16 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612141040",
- "voz_t": "8797136326",
+ "voz": "202612141416",
+ "voz_t": "42e3f5dd10",
  "urgente": [
+  {
+   "t": "Estado brasileiro reconhece responsabilidade por Chacina da Candelária",
+   "s": "Acordo foi assinado nesta segunda-feira (14), no Rio de Janeiro, em cumprimento a recomendações da Comissão Interamericana de Direitos Humanos",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/estado-brasileiro-reconhece-responsabilidade-por-chacina-da-candelaria/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T13:58:00-03:00"
+  },
   {
    "t": "NASA está entre as 80 vítimas da nova onda de ataques hackers feitos com IA",
    "s": "Invasores exploraram uma falha no sistema da Microsoft para invadir dados da agência espacial americana, além do Departamento de Energia e do Escritório de...",
@@ -846,16 +853,27 @@
    "u": "https://www.cnnbrasil.com.br/economia/money/tecnologia/microsoft-e-meta-sofreram-apagao-generalizado-redes-voltaram-a-funcionar/",
    "f": "CNN Brasil",
    "dt": "2026-12-14T10:54:00-03:00"
-  },
-  {
-   "t": "Incêndio de grandes proporções atinge apartamento e prédio é evacuado em Uberlândia",
-   "s": "Interior do imóvel atingido pelo incêndio Corpo de Bombeiros/Divulgação Um incêndio de grandes proporções atingiu um apartamento no bairro Jardim Botânico, em...",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/14/incendio-de-grandes-proporcoes-atinge-apartamento-e-predio-e-evacuado-em-uberlandia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:51:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Após temporada mágica, Rybakina é eleita melhor tenista do ano pela 1ª vez",
+   "u": "https://www.cnnbrasil.com.br/esportes/tenis/apos-temporada-magica-rybakina-e-eleita-melhor-tenista-do-ano-pela-1a-vez/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T14:18:00-03:00"
+  },
+  {
+   "t": "No G20, Lula critica guerras e tarifaço e condena ações unilaterais",
+   "u": "https://www.cnnbrasil.com.br/internacional/no-g20-lula-critica-guerras-e-tarifaco-e-condena-acoes-unilaterais/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T14:17:00-03:00"
+  },
+  {
+   "t": "Falta de aparelho pediátrico específico levou transferência de bebê que se engasgou com milho de pipoca no Acre",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/14/falta-de-aparelho-pediatrico-especifico-levou-transferencia-de-bebe-que-se-engasgou-com-milho-de-pipoca-no-acre.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T14:14:00-03:00"
+  },
   {
    "t": "Idosa de 72 anos é atacada por pitbull ao tentar proteger neta e passa por cirurgia no rosto no Paraná",
    "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/14/idosa-de-72-anos-e-atacada-por-pitbull.ghtml",
@@ -881,10 +899,28 @@
    "dt": "2026-12-14T14:08:00-03:00"
   },
   {
+   "t": "Fim da guerra na Ucrânia depende de Putin, diz premiê do Reino Unido ao G20",
+   "u": "https://www.cnnbrasil.com.br/internacional/fim-da-guerra-na-ucrania-depende-de-putin-diz-premie-do-reino-unido-ao-g20/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T14:07:00-03:00"
+  },
+  {
    "t": "Operação no Grande Recife prende foragido há quatro anos por estupro de vulnerável e recupera carros roubados",
    "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/14/operacao-no-grande-recife-recupera-carros-roubados-e-prende-foragido-ha-quatro-anos-por-estupro-de-vulneravel.ghtml",
    "f": "g1",
    "dt": "2026-12-14T14:07:00-03:00"
+  },
+  {
+   "t": "Ex-chefe da F1 questiona possível chegada de Horner à Ferrari: “Uma aposta”",
+   "u": "https://www.cnnbrasil.com.br/esportes/automobilismo/ex-chefe-da-f1-questiona-possivel-chegada-de-horner-a-ferrari-uma-aposta/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T14:06:00-03:00"
+  },
+  {
+   "t": "Ministros intensificam articulações para manter cargos no governo Lula",
+   "u": "https://www.cnnbrasil.com.br/politica/ministros-intensificam-articulacoes-para-manter-cargos-no-governo-lula/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T14:06:00-03:00"
   },
   {
    "t": "TSE aprova lista só de mulheres para vaga de juíza no TRE-MT",
@@ -911,6 +947,12 @@
    "dt": "2026-12-14T14:03:00-03:00"
   },
   {
+   "t": "Carro no nome de outra pessoa: dá para contratar seguro pelo app?",
+   "u": "https://www.cnnbrasil.com.br/economia/carro-no-nome-de-outra-pessoa-da-para-contratar-seguro-pelo-app/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T14:00:00-03:00"
+  },
+  {
    "t": "O Boticário leva perfumaria francesa e novas experiências de beleza a Joaçaba",
    "u": "https://g1.globo.com/especial-publicitario/o-boticario/noticia/2026/12/14/o-boticario-leva-perfumaria-francesa-e-novas-experiencias-de-beleza-a-joacaba.ghtml",
    "f": "g1",
@@ -921,6 +963,18 @@
    "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/14/confira-a-programacao-da-posse-de-vicentinho-junior-no-governo-do-tocantins.ghtml",
    "f": "g1",
    "dt": "2026-12-14T13:59:00-03:00"
+  },
+  {
+   "t": "Estado brasileiro reconhece responsabilidade por Chacina da Candelária",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/estado-brasileiro-reconhece-responsabilidade-por-chacina-da-candelaria/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T13:58:00-03:00"
+  },
+  {
+   "t": "Cade aprova fusão dos negócios de couro da JBS e da Viva",
+   "u": "https://www.cnnbrasil.com.br/agro/cade-aprova-combinacao-dos-negocios-de-couros-entre-jbs-e-viva/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T13:57:00-03:00"
   },
   {
    "t": "Mulher é baleada durante ataque à PM na Cidade de Deus",
@@ -953,6 +1007,12 @@
    "dt": "2026-12-14T13:53:00-03:00"
   },
   {
+   "t": "G20: Trump confirma terceiro período de cessar-fogo entre Ucrânia e Rússia",
+   "u": "https://www.cnnbrasil.com.br/internacional/g20-trump-confirma-terceiro-periodo-de-cessar-fogo-entre-ucrania-e-russia/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T13:52:00-03:00"
+  },
+  {
    "t": "VÍDEOS: EPTV 1 Sul de Minas de segunda-feira, 14 de dezembro de 2026",
    "u": "https://g1.globo.com/mg/sul-de-minas/edicao/2026/12/14/videos-eptv-1-sul-de-minas-de-segunda-feira-14-de-dezembro-de-2026.ghtml",
    "f": "g1",
@@ -975,66 +1035,6 @@
    "u": "https://g1.globo.com/mundo/noticia/2026/12/14/putin-discursa-no-g20-por-videoconferencia.ghtml",
    "f": "g1",
    "dt": "2026-12-14T13:48:00-03:00"
-  },
-  {
-   "t": "Santos anuncia renovação de contrato com o técnico Cuca",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/santos/santos-anuncia-renovacao-de-contrato-com-o-tecnico-cuca/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T13:46:00-03:00"
-  },
-  {
-   "t": "Turista de 16 anos morre afogado após entrar em trecho impróprio para banho em praia de SP",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/14/turista-de-16-anos-morre-afogado-apos-entrar-em-trecho-improprio-para-banho-em-praia-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T13:45:00-03:00"
-  },
-  {
-   "t": "Como funcionam as ranhuras que 'emitem sons' instaladas na BR-101 para evitar acidentes no ES",
-   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/14/como-funcionam-as-ranhuras-que-emitem-sons-instaladas-na-br-101-para-evitar-acidentes-no-es.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T13:44:00-03:00"
-  },
-  {
-   "t": "Temporal afeta cerca de 50 mil pessoas e destelha casas em cidade no RS",
-   "u": "https://www.cnnbrasil.com.br/nacional/sul/rs/temporal-afeta-cerca-de-50-mil-pessoas-e-destelha-casas-em-cidade-no-rs/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T13:44:00-03:00"
-  },
-  {
-   "t": "No G20, Trump diz que gostaria de encerrar guerras no Irã e Ucrânia",
-   "u": "https://www.cnnbrasil.com.br/internacional/no-g20-trump-diz-que-gostaria-de-encerrar-guerras-no-ira-e-ucrania/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T13:43:00-03:00"
-  },
-  {
-   "t": "AO VIVO: Assista ao JAC1 com Murilo Lima",
-   "u": "https://g1.globo.com/ac/acre/ao-vivo/ao-vivo-assista-ao-jac1-com-murilo-lima.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T13:42:00-03:00"
-  },
-  {
-   "t": "Jovem é preso suspeito de estupro coletivo de adolescente de 16 anos em Teresina",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/jovem-preso-suspeito-teresina.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T13:42:00-03:00"
-  },
-  {
-   "t": "Moradores montam decoração de Natal com materiais reaproveitados em Natividade",
-   "u": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/14/moradores-montam-decoracao-de-natal-com-materiais-reaproveitados-em-natividade.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T13:40:00-03:00"
-  },
-  {
-   "t": "Donas de casas de bronze são denunciadas à Justiça por expor clientes a riscos de queimaduras em cabines, em Roraima",
-   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/14/donas-de-casas-de-bronze-sao-denunciadas-a-justica-por-expor-clientes-a-riscos-de-queimaduras-em-cabines-em-roraima.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T13:33:00-03:00"
-  },
-  {
-   "t": "Reunião com comerciantes anuncia alteração no horário de funcionamento",
-   "u": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/prefeitura-municipal-de-rio-das-ostras-rio-das-ostras-trabalho-e-responsabilidade/noticia/2026/12/14/reuniao-com-comerciantes-anuncia-alteracao-no-horario-de-funcionamento.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T13:32:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T14:13",
+ "fontes_vistas_em": "2026-12-14T14:21",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 14:13",
+  "em": "2026-12-14 14:21",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
