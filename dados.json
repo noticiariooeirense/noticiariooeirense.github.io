@@ -1,6 +1,22 @@
 {
- "atualizado": "2026-12-14T08:49:00-03:00",
+ "atualizado": "2026-12-14T08:56:00-03:00",
  "noticias": [
+  {
+   "c": "Cultura",
+   "lo": 1,
+   "d": "2026-12-14",
+   "h": "08h48",
+   "t": "Oeiras 309 anos: confira a programação completa da semana de festa, de 19 a 26 de dezembro",
+   "s": "Primeira capital do Piauí terá inaugurações, entregas de obras, cultura, noite de fé e festa da cidade com Iguinho e Lulinha",
+   "f": "O Oeirense",
+   "u": "https://ooeirense.com.br/oeiras/oeiras-309-anos-confira-a-programacao-completa-da-semana-de-festa-de-19-a-26-de-dezembro",
+   "k": "stage",
+   "id": 125,
+   "p": "n/125-oeiras-309-anos-confira-a-programacao-completa-da-semana-de-festa-de-1.html",
+   "pi": "n/125-a2.jpg",
+   "ig": "n/125-ig.jpg",
+   "sv": "n/125.svg"
+  },
   {
    "c": "Esporte",
    "lo": 1,
@@ -628,22 +644,6 @@
    "pi": "n/50-a2.jpg",
    "ig": "n/50-ig.jpg",
    "sv": "n/50.svg"
-  },
-  {
-   "c": "Região",
-   "lo": 0,
-   "d": "2026-12-09",
-   "h": "08h13",
-   "t": "Colisão entre carretas mobiliza PRF em Dom Expedito Lopes",
-   "s": "Uma colisão lateral entre duas carretas comprometeu o trânsito na BR-316 durante a madrugada desta terça-feira (8), em Dom Expedito Lopes, a cerca de 290",
-   "f": "Portal Integração",
-   "u": "https://portalintegracao.com.br/colisao-entre-carretas-mobiliza-prf-em-dom-expedito-lopes/",
-   "k": "build",
-   "id": 48,
-   "p": "n/48-colisao-entre-carretas-mobiliza-prf-em-dom-expedito-lopes.html",
-   "pi": "n/48-a2.jpg",
-   "ig": "n/48-ig.jpg",
-   "sv": "n/48.svg"
   }
  ],
  "agenda": [
@@ -795,8 +795,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612140751",
- "voz_t": "a3833df8c8",
+ "voz": "202612140852",
+ "voz_t": "628d498ce1",
  "urgente": [
   {
    "t": "Três homens morrem e um fica ferido durante confusão e tiroteio em cavalgada no ES",
@@ -857,6 +857,18 @@
  ],
  "nacional": [
   {
+   "t": "Engavetamento deixa motociclista gravemente ferido e interdita pista da Dutra em Arujá",
+   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/14/engavetamento-deixa-motociclista-gravemente-ferido-e-interdita-pista-da-dutra-em-aruja.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T08:51:00-03:00"
+  },
+  {
+   "t": "Como o consumo de cocaína explodiu no Reino Unido e passou a matar cada vez mais: 'Era nosso café da manhã'",
+   "u": "https://g1.globo.com/saude/noticia/2026/12/14/como-o-consumo-de-cocaina-explodiu-no-reino-unido-e-passou-a-matar-cada-vez-mais-era-nosso-cafe-da-manha.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T08:49:00-03:00"
+  },
+  {
    "t": "Mega-Sena 3098: 12 apostas do oeste do PA acertam a quadra; prêmio vai a R$ 16 milhões",
    "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/14/mega-sena-3098-12-apostas-do-oeste-do-pa-acertam-a-quadra-premio-vai-a-r-16-milhoes.ghtml",
    "f": "g1",
@@ -885,6 +897,12 @@
    "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/14/precos-da-ceia-de-natal-sobem-ate-83percent-na-regiao-aponta-nupes-veja-os-valores.ghtml",
    "f": "g1",
    "dt": "2026-12-14T08:42:00-03:00"
+  },
+  {
+   "t": "TV Integração de Divinópolis ao vivo: assista aos telejornais",
+   "u": "https://g1.globo.com/mg/centro-oeste/ao-vivo/tv-integracao-de-divinopolis-ao-vivo-assista-aos-telejornais.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T08:40:00-03:00"
   },
   {
    "t": "Da aliança ao racha: a participação de Vinícius Drumond, executado no Rio, na nova cúpula do bicho",
@@ -965,6 +983,12 @@
    "dt": "2026-12-14T08:26:00-03:00"
   },
   {
+   "t": "VÍDEOS: Bom Dia Minas, de segunda-feira, 14 de dezembro de 2026",
+   "u": "https://g1.globo.com/mg/minas-gerais/videos-bom-dia-minas/playlist/videos-bom-dia-minas-de-segunda-feira-14-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T08:25:00-03:00"
+  },
+  {
    "t": "Carro derruba postes e danifica iluminação de Natal no Jaraguá, em Maceió",
    "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/14/carro-derruba-postes-e-danifica-iluminacao-de-natal-no-jaragua-em-maceio.ghtml",
    "f": "g1",
@@ -1001,40 +1025,16 @@
    "dt": "2026-12-14T08:23:00-03:00"
   },
   {
-   "t": "VÍDEO: carro capota após colisão perto da rodoviária de Cabo Frio",
-   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/14/video-carro-capota-apos-colisao-perto-da-rodoviaria-de-cabo-frio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T08:22:00-03:00"
-  },
-  {
-   "t": "Mulher é esfaqueada por outra após discussão motivada por ciúmes em Santarém",
-   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/14/mulher-e-esfaqueada-por-outra-apos-discussao-motivada-por-ciumes-em-santarem.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T08:22:00-03:00"
-  },
-  {
    "t": "Nota Legal: confira período para indicar créditos para abatimento no IPTU ou IPVA",
    "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/14/nota-legal-confira-periodo-para-indicar-creditos-para-abatimento-no-iptu-ou-ipva.ghtml",
    "f": "g1",
    "dt": "2026-12-14T08:22:00-03:00"
   },
   {
-   "t": "Jovem de 20 anos morre após bater moto em poste e árvore no RN",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/14/jovem-de-20-anos-morre-apos-bater-moto-em-poste-e-arvore-no-rn.ghtml",
+   "t": "VÍDEO: carro capota após colisão perto da rodoviária de Cabo Frio",
+   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/14/video-carro-capota-apos-colisao-perto-da-rodoviaria-de-cabo-frio.ghtml",
    "f": "g1",
-   "dt": "2026-12-14T08:17:00-03:00"
-  },
-  {
-   "t": "MP apura fraude e apreende gabaritos de concurso da Prefeitura de Mazagão",
-   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/14/mp-apura-fraude-e-apreende-gabaritos-de-concurso-da-prefeitura-de-mazagao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T08:16:00-03:00"
-  },
-  {
-   "t": "Mulher agredida por cirurgião em condomínio no interior de SP relata 'pavor': 'Fechou a mão e me socou'",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/14/mulher-agredida-por-cirurgiao-em-condominio-no-interior-de-sp-relata-pavor-fechou-a-mao-e-me-socou.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T08:15:00-03:00"
+   "dt": "2026-12-14T08:22:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T08:49",
+ "fontes_vistas_em": "2026-12-14T08:56",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 08:49",
+  "em": "2026-12-14 08:56",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
