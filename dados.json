@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T11:42:00-03:00",
+ "atualizado": "2026-12-14T11:49:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,78 @@
  ],
  "nacional": [
   {
+   "t": "MC Livinho revela decepção com alguns participantes da 'Dança dos Famosos': 'Torcendo para eu sair'",
+   "u": "https://g1.globo.com/pop-arte/tv-e-series/noticia/2026/12/14/mc-livinho-revela-decepcao-com-alguns-participantes-da-danca-dos-famosos-torcendo-para-eu-sair.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:47:00-03:00"
+  },
+  {
+   "t": "Assista ao Gazeta Meio Dia - edição regional",
+   "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-gazeta-meio-dia-edicao-regional.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:46:00-03:00"
+  },
+  {
+   "t": "Organizações fazem alerta à Unesco sobre ameaças às nascentes da Chapada dos Veadeiros e pedem monitoramento internacional",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/14/organizacoes-fazem-alerta-a-unesco-sobre-ameacas-as-nascentes-da-chapada-dos-veadeiros-e-pedem-monitoramento-internacional.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:46:00-03:00"
+  },
+  {
+   "t": "BH ganha segunda máquina automática para retirada de medicamentos de prevenção ao HIV; veja locais",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/14/bh-ganha-segunda-maquina-automatica-para-retirada-de-medicamentos-de-prevencao-ao-hiv-veja-locais.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:45:00-03:00"
+  },
+  {
+   "t": "Saiba o estado de saúde das vítimas da mesma família atropeladas por motociclista na Orla de Aracaju",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/14/vitimas-acidente-orla-de-aracaju.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:45:00-03:00"
+  },
+  {
+   "t": "Tati Machado reflete sobre experiências marcantes da maternidade: 'Fui mãe enlutada e agora passei pela UTI'",
+   "u": "https://g1.globo.com/fantastico/noticia/2026/12/14/tati-machado-reflete-sobre-experiencias-marcantes-da-maternidade.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:44:00-03:00"
+  },
+  {
+   "t": "Governador eleito do ES, Lorenzo Pazolini recebe ameaça de morte no X e polícia cumpre mandado em Vila Velha",
+   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/14/governador-eleito-do-es-lorenzo-pazolini-recebe-ameaca-de-morte-no-x-e-policia-cumpre-mandado-em-vila-velha.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:44:00-03:00"
+  },
+  {
+   "t": "Falhas na prevenção ao assédio, no combate ao nepotismo e na segurança de sistemas levam Dmae a criar plano de integridade",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/14/falhas-na-prevencao-ao-assedio-no-combate-ao-nepotismo-e-na-seguranca-de-sistemas-levam-dmae-a-criar-plano-de-integridade.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:43:00-03:00"
+  },
+  {
+   "t": "Caso Icaraíma: esposas de suspeitos de matar quatro cobradores de dívidas são presas no Paraná; outras oito pessoas também foram detidas",
+   "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/14/caso-icaraima-esposas-de-suspeitos-sao-presas-no-parana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:38:00-03:00"
+  },
+  {
+   "t": "Chuva forte e ventos provocam queda de árvores em Resende",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/14/chuva-forte-e-ventos-provocam-queda-de-arvores-em-resende.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:38:00-03:00"
+  },
+  {
+   "t": "O que fazer em Cuiabá? Veja opções de lazer gratuitas para as férias escolares",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/o-que-fazer-em-cuiaba-veja-opcoes-de-lazer-gratuitas-para-as-ferias-escolares.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:38:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: Bom Dia Amazônia de segunda-feira, 14 de dezembro de 2026",
+   "u": "https://g1.globo.com/am/amazonas/playlist/videos-bom-dia-amazonia-de-segunda-feira-14-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:38:00-03:00"
+  },
+  {
    "t": "TV Integração de Uberaba ao vivo: assista aos telejornais",
    "u": "https://g1.globo.com/mg/triangulo-mineiro/ao-vivo/assista-ao-vivo-a-tv-integracao-de-uberaba.ghtml",
    "f": "g1",
@@ -963,78 +1035,6 @@
    "u": "https://g1.globo.com/sp/campinas-regiao/ao-vivo/veja-o-eptv-1-ao-vivo.ghtml",
    "f": "g1",
    "dt": "2026-12-14T11:22:00-03:00"
-  },
-  {
-   "t": "Atleta que morreu durante prova de corrida em Brumadinho era morador de Divinópolis",
-   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/14/atleta-que-morreu-durante-prova-de-corrida-em-brumadinho-era-morador-de-divinopolis.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:20:00-03:00"
-  },
-  {
-   "t": "Polícia prende suspeito de tráfico com drogas e munições de fuzil em Macapá",
-   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/14/policia-prende-suspeito-de-trafico-com-drogas-e-municoes-de-fuzil-em-macapa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:19:00-03:00"
-  },
-  {
-   "t": "Administrador perde aliança em rodovia, esposa fica nervosa, e ele viaja mais de 30 km até encontrá-la em acostamento; vídeo",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/14/administrador-perde-alianca-em-rodovia-esposa-fica-nervosa-e-ele-viaja-mais-de-30-km-ate-encontra-la-em-acostamento-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:19:00-03:00"
-  },
-  {
-   "t": "Governo Cleitinho prepara pacote de investimentos para infraestrutura",
-   "u": "https://www.cnnbrasil.com.br/infra/governo-cleitinho-prepara-pacote-de-investimentos-para-infraestrutura/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T11:19:00-03:00"
-  },
-  {
-   "t": "Árvore pega fogo dentro de cemitério em Belém",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/14/arvore-pega-fogo-dentro-de-cemiterio-em-belem.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:18:00-03:00"
-  },
-  {
-   "t": "Vai ao posto buscar remédio? Site mostra onde encontrar o medicamento em Campo Grande",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/vai-ao-posto-buscar-remedio-site-mostra-onde-encontrar-o-medicamento-em-campo-grande.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:16:00-03:00"
-  },
-  {
-   "t": "Vencedor das eleições na Espanha diz que extrema direita participará de transição de poder",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/14/feijoo-conservador-diz-que-extrema-direita-participara-transicao-de-poder-espanha.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:16:00-03:00"
-  },
-  {
-   "t": "Rússia anuncia cessar-fogo de Natal e de Ano Novo na guerra da Ucrânia",
-   "u": "https://g1.globo.com/mundo/ucrania-russia/noticia/2026/12/14/russia-anuncia-cessar-fogo-natal-ano-novo-guerra-ucrania.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:15:00-03:00"
-  },
-  {
-   "t": "Alinne Rosa dá esporro em Kannário após cantor aproximar demais trio e comprometer som de show: 'Acho bom me respeitar'",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/14/alinne-rosa-reclama-apos-comprometimento-de-som-do-trio-eletrico-na-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:14:00-03:00"
-  },
-  {
-   "t": "Colômbia inicia extradição de acusados de atentado a presidente",
-   "u": "https://www.cnnbrasil.com.br/internacional/colombia-inicia-extradicao-de-acusados-de-atentado-a-presidente/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T11:14:00-03:00"
-  },
-  {
-   "t": "O dia prometia ser o melhor da minha carreira, mas então veio o diagnóstico inesperado de câncer; veja relato de jornalista",
-   "u": "https://www.cnnbrasil.com.br/curiosidades/o-dia-prometia-ser-o-melhor-da-minha-carreira-mas-entao-veio-o-diagnostico-inesperado-de-cancer-veja-relato-de-jornalista/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T11:14:00-03:00"
-  },
-  {
-   "t": "'De 100 casos, meio sobrevive': o que explica a sobrevivência de mulher atingida por quase 14 mil volts?",
-   "u": "https://g1.globo.com/fantastico/noticia/2026/12/14/de-100-casos-meio-sobrevive-o-que-explica-a-sobrevivencia-de-mulher-atingida-por-quase-14-mil-volts.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:13:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T11:42",
+ "fontes_vistas_em": "2026-12-14T11:49",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 11:42",
+  "em": "2026-12-14 11:49",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
