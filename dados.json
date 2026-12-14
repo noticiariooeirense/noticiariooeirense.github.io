@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T20:16:00-03:00",
+ "atualizado": "2026-12-14T20:23:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,24 @@
  ],
  "nacional": [
   {
+   "t": "Eucalipto cai sobre carro, deixa duas mulheres feridas e interdita estrada no interior de SP",
+   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/14/eucalipto-cai-sobre-carro-deixa-duas-mulheres-feridas-e-interdita-estrada-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T20:16:00-03:00"
+  },
+  {
+   "t": "Operação destrói dez máquinas de garimpo ilegal perto de unidade de conservação no AP; VÍDEO",
+   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/14/operacao-destroi-dez-maquinas-de-garimpo-ilegal-perto-de-unidade-de-conservacao-no-ap-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T20:15:00-03:00"
+  },
+  {
+   "t": "Mulher descobre ser três anos mais velha do que pensava ao solicitar nova carteira de identidade, em Goiás",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/14/mulher-descobre-ser-tres-anos-mais-velha-do-que-pensava-ao-solicitar-nova-carteira-de-identidade-em-goias.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T20:15:00-03:00"
+  },
+  {
    "t": "Fiscalização encontra estruturas precárias e falta de profissionais em abrigos para idosos no Tocantins",
    "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/14/fiscalizacao-encontra-estruturas-precarias-e-falta-de-profissionais-em-abrigos-para-idosos-no-tocantins.ghtml",
    "f": "g1",
@@ -1017,24 +1035,6 @@
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/condenado-por-improbidade-sera-secretario-de-douglas-ruas-no-rj.ghtml",
    "f": "g1",
    "dt": "2026-12-14T19:43:00-03:00"
-  },
-  {
-   "t": "Influenciador mexicano é morto a tiros durante transmissão ao vivo em loja",
-   "u": "https://www.cnnbrasil.com.br/internacional/influenciador-mexicano-e-morto-a-tiros-durante-transmissao-ao-vivo-em-loja/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T19:42:00-03:00"
-  },
-  {
-   "t": "Ceará acrescenta 13 municípios à lista de cidades em emergência por efeitos do El Niño; veja quais são",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/14/ceara-acrescenta-13-municipios-a-lista-de-cidades-em-emergencia-por-efeitos-do-el-nino.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T19:42:00-03:00"
-  },
-  {
-   "t": "TV Integração de Divinópolis ao vivo: assista aos telejornais",
-   "u": "https://g1.globo.com/mg/centro-oeste/ao-vivo/tv-integracao-de-divinopolis-ao-vivo-assista-aos-telejornais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T19:41:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T20:16",
+ "fontes_vistas_em": "2026-12-14T20:23",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 20:16",
+  "em": "2026-12-14 20:23",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
