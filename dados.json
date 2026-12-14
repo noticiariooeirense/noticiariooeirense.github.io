@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T20:23:00-03:00",
+ "atualizado": "2026-12-14T20:27:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,30 @@
  ],
  "nacional": [
   {
+   "t": "Câmara aprova em definitivo reforma da Previdência de Piracicaba; veja o que muda",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/14/camara-aprova-em-definitivo-reforma-da-previdencia-de-piracicaba-veja-o-que-muda.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T20:22:00-03:00"
+  },
+  {
+   "t": "Rafael Fonteles anuncia mais 15 nomes para secretarias e órgãos do PI em 2027; veja lista",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/rafael-fonteles-nomes-governo-do-piaui.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T20:21:00-03:00"
+  },
+  {
+   "t": "Leonardo DiCaprio lamenta morte do Cacique Raoni: 'mundo perdeu um de seus mais corajosos defensores da vida na Terra'",
+   "u": "https://g1.globo.com/pop-arte/noticia/2026/12/14/leonardo-dicaprio-lamenta-morte-do-cacique-raoni-mundo-perdeu-um-de-seus-mais-corajosos-defensores-da-vida-na-terra.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T20:19:00-03:00"
+  },
+  {
+   "t": "Aprovação de Trump fica perto do nível mais baixo da carreira, diz pesquisa",
+   "u": "https://www.cnnbrasil.com.br/internacional/aprovacao-de-trump-fica-perto-do-nivel-mais-baixo-da-carreira-diz-pesquisa/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T20:16:00-03:00"
+  },
+  {
    "t": "Eucalipto cai sobre carro, deixa duas mulheres feridas e interdita estrada no interior de SP",
    "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/14/eucalipto-cai-sobre-carro-deixa-duas-mulheres-feridas-e-interdita-estrada-no-interior-de-sp.ghtml",
    "f": "g1",
@@ -879,6 +903,18 @@
    "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/14/fiscalizacao-encontra-estruturas-precarias-e-falta-de-profissionais-em-abrigos-para-idosos-no-tocantins.ghtml",
    "f": "g1",
    "dt": "2026-12-14T20:10:00-03:00"
+  },
+  {
+   "t": "Não vamos incorporar o nós contra eles, diz CNI sobre críticas de Lula",
+   "u": "https://www.cnnbrasil.com.br/politica/nao-vamos-incorporar-o-nos-contra-eles-diz-cni-sobre-criticas-de-lula/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T20:07:00-03:00"
+  },
+  {
+   "t": "Peru declara emergência nacional por dengue, impulsionada pelo El Niño",
+   "u": "https://www.cnnbrasil.com.br/internacional/peru-declara-emergencia-nacional-por-dengue-impulsionada-pelo-el-nino/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T20:06:00-03:00"
   },
   {
    "t": "Comerciante de 28 anos morre após ser esfaqueado durante briga no interior de SP",
@@ -999,42 +1035,6 @@
    "u": "https://g1.globo.com/politica/noticia/2026/12/14/moraes-nega-suspender-denuncia-contra-flavio-por-calunia-a-lula-senador-negocia-acordo-com-pgr.ghtml",
    "f": "g1",
    "dt": "2026-12-14T19:47:00-03:00"
-  },
-  {
-   "t": "Justiça de SP absolve acusado de importunação sexual contra assessoras de vereadora do MBL após divergências em depoimentos",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/justica-de-sp-absolve-acusado-de-importunacao-sexual-contra-assessoras-de-vereadora-do-mbl-apos-divergencias-em-depoimentos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T19:47:00-03:00"
-  },
-  {
-   "t": "Homem joga garrafa em chamas contra casa com família reunida para almoço em SC; morador fica ferido",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/14/homem-joga-garrafa-chamas-casa-familia-reunida-sc-morador-ferido.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T19:46:00-03:00"
-  },
-  {
-   "t": "Filha de idoso encontrado em estado de decomposição dentro de casa é levada para atendimento psicológico por decisão judicial",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/14/filha-idoso-estado-de-decomposicao-dentro-de-casa-levada-atendimento-psicologico-decisao-judicial.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T19:45:00-03:00"
-  },
-  {
-   "t": "Após reunião na Fazenda, Celina indica solução sobre BRB em “poucos dias”",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/apos-reuniao-na-fazenda-celina-indica-solucao-sobre-brb-em-poucos-dias/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T19:44:00-03:00"
-  },
-  {
-   "t": "Homem é encontrado morto em caixa d'água no quintal de casa no PI; polícia investiga afogamento",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/homem-encontrado-morto-luzilandia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T19:43:00-03:00"
-  },
-  {
-   "t": "Condenado por improbidade em caso de suspeita de compra de votos, Jair Bittencourt será secretário de Douglas Ruas no RJ",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/condenado-por-improbidade-sera-secretario-de-douglas-ruas-no-rj.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T19:43:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T20:23",
+ "fontes_vistas_em": "2026-12-14T20:27",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 20:23",
+  "em": "2026-12-14 20:27",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
