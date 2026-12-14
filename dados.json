@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T21:44:00-03:00",
+ "atualizado": "2026-12-13T22:05:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -575,6 +575,13 @@
  "voz_t": "0a39c1d75c",
  "urgente": [
   {
+   "t": "Terremoto de magnitude 5,6 deixa 14 mortos na China, diz agência",
+   "s": "Agora no g1 Um terremoto de magnitude 5,6 atingiu a província de Gansu, no noroeste da China, nesta segunda-feira (14), e deixou pelo menos 14 mortos, segundo...",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/13/terremoto-china-gansu.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T22:00:00-03:00"
+  },
+  {
    "t": "Acidente entre carreta e carro deixa 5 feridos e interdita totalmente trecho da BR-101, em Rio das Ostras",
    "s": "Acidente deixa feridos e fecha trecho da BR-101, em Rio das Ostras Cinco pessoas ficaram feridas em um acidente envolvendo uma carreta e um carro, deixando um...",
    "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/13/acidente-entre-carreta-e-carro-deixa-feridos-e-interdita-totalmente-trecho-da-br-101-em-rio-das-ostras.ghtml",
@@ -622,16 +629,27 @@
    "u": "https://www.cnnbrasil.com.br/internacional/sobe-o-numero-de-mortos-em-explosao-em-fabrica-na-servia/",
    "f": "CNN Brasil",
    "dt": "2026-12-13T08:41:00-03:00"
-  },
-  {
-   "t": "Rio é eleito melhor destino de praia e turismo esportivo da América do Sul",
-   "s": "Praia do Arpoador, na Zona Sul do Rio Rafael Catarcione/RioTur O Rio de Janeiro foi eleito o melhor destino de praia e o melhor destino de turismo esportivo da...",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/13/rio-e-eleito-melhor-destino-de-praia-e-turismo-esportivo-da-america-do-sul.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T06:00:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Terremoto de magnitude 5,6 deixa 14 mortos na China, diz agência",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/13/terremoto-china-gansu.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T22:00:00-03:00"
+  },
+  {
+   "t": "Acidente mata homem e parte carro ao meio em Goiás; fotos",
+   "u": "https://g1.globo.com/go/goias/transito/noticia/2026/12/13/acidente-mata-homem-e-parte-carro-ao-meio-em-goias-fotos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T21:57:00-03:00"
+  },
+  {
+   "t": "Morre Paul Martin, ex-primeiro-ministro do Canadá, aos 88 anos",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/13/paul-martin-morre.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T21:43:00-03:00"
+  },
   {
    "t": "Tati Machado e marido falam sobre chegada de Rafael após perda do primeiro filho: 'O sonho acontecendo'",
    "u": "https://g1.globo.com/fantastico/noticia/2026/12/13/tati-machado-e-marido-falam-sobre-chegada-de-rafael-apos-perda-do-primeiro-filho-o-sonho-acontecendo.ghtml",
@@ -643,6 +661,12 @@
    "u": "https://g1.globo.com/mundo/noticia/2026/12/13/trump-g20.ghtml",
    "f": "g1",
    "dt": "2026-12-13T21:36:00-03:00"
+  },
+  {
+   "t": "Ex-Galáctico anuncia projeto para SAF de clube brasileiro; saiba detalhes",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/ex-galactico-anuncia-projeto-para-saf-de-clube-brasileiro-saiba-detalhes/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T21:30:00-03:00"
   },
   {
    "t": "Enxurrada arrasta carro e família fica presa em correnteza no meio da BR-163; veja vídeo",
@@ -787,30 +811,6 @@
    "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/13/porto-de-santos-regulamenta-abastecimento-de-navios-com-etanol-veja-o-que-muda.ghtml",
    "f": "g1",
    "dt": "2026-12-13T19:00:00-03:00"
-  },
-  {
-   "t": "Corpo de homem desaparecido é encontrado em rio na zona rural de Poço Fundo, MG",
-   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/13/corpo-de-homem-desaparecido-e-encontrado-em-rio-na-zona-rural-de-poco-fundo-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T18:58:00-03:00"
-  },
-  {
-   "t": "Homem é preso após denúncia de armazenamento de armas para o tráfico em Cabo Frio",
-   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/13/homem-e-autuado-apos-denuncia-de-armazenamento-de-armas-para-o-trafico-em-cabo-frio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T18:55:00-03:00"
-  },
-  {
-   "t": "Chuva forte deixa Comendador Levy Gasparian sem sinal da TV Rio Sul",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/13/chuva-forte-deixa-comendador-levy-gasparian-sem-sinal-da-tv-rio-sul.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T18:55:00-03:00"
-  },
-  {
-   "t": "Lula chega em Miami, nos EUA, para participar da cúpula do G20",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/13/lula-chega-em-miami-nos-eua-para-participar-da-cupula-do-g20.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T18:55:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1088,7 +1088,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-13T21:44",
+ "fontes_vistas_em": "2026-12-13T22:05",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1102,7 +1102,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-13 21:44",
+  "em": "2026-12-13 22:05",
   "no_ar": 26,
   "esperando": 14,
   "removidas": 0,
