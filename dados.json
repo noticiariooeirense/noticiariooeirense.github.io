@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T13:18:00-03:00",
+ "atualizado": "2026-12-14T13:25:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,36 @@
  ],
  "nacional": [
   {
+   "t": "Crianças das regiões de Sorocaba e Jundiaí recebem brinquedos arrecadados pela campanha Árvore Solidária",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/criancas-das-regioes-de-sorocaba-e-jundiai-recebem-brinquedos-arrecadados-pela-campanha-arvore-solidaria.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T13:17:00-03:00"
+  },
+  {
+   "t": "Suspeito de praticar zoofilia contra cachorro é preso em flagrante em Manaus",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/14/suspeito-de-praticar-zoofilia-contra-cachorro-e-preso-em-flagrante-em-manaus.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T13:16:00-03:00"
+  },
+  {
+   "t": "Avó de menina achada sozinha perto de rodovia em Franca, SP, diz que mãe da criança está internada",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/14/avo-de-menina-achada-sozinha-perto-de-rodovia-em-franca-sp-diz-que-mae-da-crianca-esta-internada.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T13:16:00-03:00"
+  },
+  {
+   "t": "Atingidos pela cheia do Rio Piracicaba podem ter isenção na conta de água, mas ficam de fora do auxílio de R$ 3 mil",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/14/atingidos-pela-cheia-do-rio-piracicaba-podem-ter-isencao-na-conta-de-agua-mas-ficam-de-fora-do-auxilio-de-r-3-mil.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T13:15:00-03:00"
+  },
+  {
+   "t": "Lula, Trump e líderes mundiais se reúnem na cúpula do G20; SIGA",
+   "u": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T13:14:00-03:00"
+  },
+  {
    "t": "Previsão do tempo hoje para São Paulo (SP): sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
    "u": "https://g1.globo.com/sp/sao-paulo/previsao-do-tempo/noticia/2026/12/14/previsao-do-tempo-hoje-para-sao-paulo-sp-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
    "f": "g1",
@@ -1005,36 +1035,6 @@
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/14/verao-da-bahia-e-el-nino.ghtml",
    "f": "g1",
    "dt": "2026-12-14T12:55:00-03:00"
-  },
-  {
-   "t": "Acidente entre moto e caminhonete deixa duas pessoas mortas na BR-010, em Ipixuna do Pará",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/14/acidente-entre-moto-e-caminhonete-deixa-duas-pessoas-mortas-na-br-010-em-ipixuna-do-para.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T12:54:00-03:00"
-  },
-  {
-   "t": "Após meses de conflito, CDC altera o total de mortes por sarampo nos EUA",
-   "u": "https://www.cnnbrasil.com.br/saude/apos-meses-de-conflito-cdc-altera-o-total-de-mortes-por-sarampo-nos-eua/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T12:53:00-03:00"
-  },
-  {
-   "t": "Robótica e curiosidade impulsionam projetos inovadores no Colégio Santa Madalena Sofia",
-   "u": "https://g1.globo.com/al/alagoas/especial-publicitario/colegio-santa-madalena-sofia-60-anos-de-historia/noticia/2026/12/14/robotica-e-curiosidade-impulsionam-projetos-inovadores-no-colegio-santa-madalena-sofia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T12:53:00-03:00"
-  },
-  {
-   "t": "Banda Titãs volta a se reunir em 2027 em turnê com a formação clássica, mas sem Arnaldo Antunes, para festejar os 30 anos do álbum 'Acústico MTV'",
-   "u": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/14/banda-titas-volta-a-se-reunir-em-2027-em-turne-com-a-formacao-classica-mas-sem-arnaldo-antunes-para-festejar-os-30-anos-do-album-acustico-mtv.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T12:53:00-03:00"
-  },
-  {
-   "t": "Quem são os Beneditinos Adoradores, monges feitos reféns durante assalto na Gávea",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/quem-sao-os-beneditinos-adoradores-monges-feitos-refens.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T12:52:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T13:18",
+ "fontes_vistas_em": "2026-12-14T13:25",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 13:18",
+  "em": "2026-12-14 13:25",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
