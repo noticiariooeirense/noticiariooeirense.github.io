@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T19:22:00-03:00",
+ "atualizado": "2026-12-14T19:28:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,36 @@
  ],
  "nacional": [
   {
+   "t": "Atendimentos em unidade de saúde em Aracaju são suspensos após roubo de cabos de energia",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/14/atendimentos-unidade-de-saude-aracaju.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T19:26:00-03:00"
+  },
+  {
+   "t": "Alckmin se reúne com Motta e Alcolumbre para discutir projeto contra supersalários",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/14/alckmin-se-reune-com-motta-e-alcolumbre-para-discutir-projeto-contra-supersalarios.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T19:26:00-03:00"
+  },
+  {
+   "t": "'Nasci de novo', afirma sobrevivente de naufrágio no RS que segue em tratamento intensivo",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/14/nasci-de-novo-afirma-sobrevivente-de-naufragio-no-rs.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T19:25:00-03:00"
+  },
+  {
+   "t": "Justiça determina bloqueio de 30% do salário do prefeito de Coari para pagar dívida de improbidade",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/14/justica-determina-bloqueio-de-30percent-do-salario-do-prefeito-de-coari-para-pagar-divida-de-improbidade.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T19:24:00-03:00"
+  },
+  {
+   "t": "Prefeitura de MS decreta emergência após chuvas destruírem estradas e isolarem comunidades",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/prefeitura-de-ms-decreta-emergencia-apos-chuvas-destruirem-estradas-e-isolarem-comunidades.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T19:19:00-03:00"
+  },
+  {
    "t": "Quadrilha armada invade casa e faz idosa refém durante assalto em Marília; vítima foi amarrada e amordaçada",
    "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/14/quadrilha-armada-invade-casa-e-faz-idosa-refem-durante-assalto-em-marilia-vitima-foi-amarrada-e-amordacada.ghtml",
    "f": "g1",
@@ -1005,36 +1035,6 @@
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/centenas-de-passageiros-caminham-pelos-trilhos-e-lotam-estacao-apos-falha-na-linha-9-esmeralda-da-viamobilidade.ghtml",
    "f": "g1",
    "dt": "2026-12-14T18:54:00-03:00"
-  },
-  {
-   "t": "Pela segunda vez, vereadora de Uberlândia recebe ameaça de morte e estupro por e-mail",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/14/pela-segunda-vez-vereadora-de-uberlandia-recebe-ameaca-de-morte-e-estupro-por-e-mail.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T18:54:00-03:00"
-  },
-  {
-   "t": "Reforma no Judiciário deve envolver os três Poderes, defende especialista",
-   "u": "https://www.cnnbrasil.com.br/politica/reforma-no-judiciario-deve-envolver-os-tres-poderes-defende-especialista/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T18:53:00-03:00"
-  },
-  {
-   "t": "Apesar de alta da agroindústria, embarque de commodities recua em dezembro",
-   "u": "https://www.cnnbrasil.com.br/agro/apesar-de-alta-da-agroindustria-embarque-de-commodities-recua-em-dezembro/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T18:52:00-03:00"
-  },
-  {
-   "t": "Falta de professores prejudica mais de 18 mil estudantes na rede estadual e governo firma acordo para concurso em Roraima",
-   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/14/falta-de-professores-prejudica-mais-de-18-mil-estudantes-na-rede-estadual-e-governo-firma-acordo-para-concurso-em-roraima.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T18:50:00-03:00"
-  },
-  {
-   "t": "Fundação assume Hospital João Penido, que vai reabrir pronto atendimento em Juiz de Fora",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/14/fundacao-assume-hospital-joao-penido-que-vai-reabrir-pronto-atendimento-em-juiz-de-fora.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T18:50:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T19:22",
+ "fontes_vistas_em": "2026-12-14T19:28",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 19:22",
+  "em": "2026-12-14 19:28",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
