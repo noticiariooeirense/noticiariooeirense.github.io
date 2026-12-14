@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T12:15:00-03:00",
+ "atualizado": "2026-12-14T12:16:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -799,6 +799,13 @@
  "voz_t": "8797136326",
  "urgente": [
   {
+   "t": "Incêndio de grandes proporções atinge região da 25 de Março, em SP; acompanhe",
+   "s": "Incêndio de grandes proporções atinge região da 25 de Março, em SP; acompanhe Quatro imóveis foram atingidos pelas chamas e um prédio de sete andares corre...",
+   "u": "https://g1.globo.com/sp/sao-paulo/ao-vivo/fogo-25-marco.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T12:10:00-03:00"
+  },
+  {
    "t": "Colômbia inicia extradição de acusados de atentado a presidente",
    "s": "Decisão foi anunciada pelo ministro da Justiça após tentativa de homicídio contra Abelardo de La Espriella",
    "u": "https://www.cnnbrasil.com.br/internacional/colombia-inicia-extradicao-de-acusados-de-atentado-a-presidente/",
@@ -846,16 +853,39 @@
    "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/14/dois-foragidos-da-justica-sao-presos-durante-operacao-policial-no-litoral-do-maranhao.ghtml",
    "f": "g1",
    "dt": "2026-12-14T10:19:00-03:00"
-  },
-  {
-   "t": "Três pessoas morrem e duas ficam feridas após acidente na BR-364 em RO",
-   "s": "Acidente da Br-364 em RO Reprodução/Internet Um acidente entre um carro e uma caminhonete deixou três pessoas mortas e duas gravemente feridas na noite de...",
-   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/14/tres-pessoas-morrem-e-duas-ficam-feridas-apos-acidente-na-br-364-em-ro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:09:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Justiça ouve testemunhas de atropelamento com carro de luxo que matou entregador em Cuiabá",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/justica-ouve-testemunhas-de-atropelamento-com-carro-de-luxo-que-matou-entregador-em-cuiaba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T12:13:00-03:00"
+  },
+  {
+   "t": "Motociclista e garupa morrem em grave acidente no interior de SP",
+   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/14/motociclista-e-garupa-morrem-em-grave-acidente-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T12:13:00-03:00"
+  },
+  {
+   "t": "Falta de água em Petrolina afeta mais de 60 bairros nesta segunda-feira (14)",
+   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/14/falta-de-agua-em-petrolina-afeta-mais-de-60-bairros-nesta-segunda-feira-14.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T12:12:00-03:00"
+  },
+  {
+   "t": "Incêndio de grandes proporções atinge região da 25 de Março, em SP; acompanhe",
+   "u": "https://g1.globo.com/sp/sao-paulo/ao-vivo/fogo-25-marco.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T12:10:00-03:00"
+  },
+  {
+   "t": "Bebê de 6 meses aparece como dono de 93% de empresa em investigação sobre sonegação de ICMS em MG",
+   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/14/bebe-de-6-meses-aparece-como-dono-de-93percent-de-empresa-em-investigacao-sobre-sonegacao-de-icms-em-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T12:10:00-03:00"
+  },
   {
    "t": "Na UTI, bebê vindo do Acre engasgado com milho de pipoca chega a SC para retirar grão do pulmão",
    "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/14/uti-bebe-engasgado-milho-de-pipoca-chega-santa-catarina.ghtml",
@@ -1005,36 +1035,6 @@
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/policia-investiga-golpe-da-maquininha-contra-turista.ghtml",
    "f": "g1",
    "dt": "2026-12-14T11:49:00-03:00"
-  },
-  {
-   "t": "Serasa Experian ajuda empresas a decidir sobre crédito",
-   "u": "https://www.cnnbrasil.com.br/branded-content/nacional/serasa-experian-ajuda-empresas-a-decidir-sobre-credito/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T11:49:00-03:00"
-  },
-  {
-   "t": "Engavetamento deixa duas pessoas feridas na Avenida Ivo do Prado em Aracaju",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/14/engavetamento-feridas-ivo-do-prado-em-aracaju.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:48:00-03:00"
-  },
-  {
-   "t": "Assista ao JRO1 desta segunda-feira, 14",
-   "u": "https://g1.globo.com/ro/rondonia/ao-vivo/assista-ao-jro1-desta-segunda-feira-14.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:48:00-03:00"
-  },
-  {
-   "t": "Deputado federal eleito Sérgio Zambiasi é hospitalizado após acidente de carro em Porto Alegre",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/14/sergio-zambiasi-acidente-carro-porto-alegre.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:48:00-03:00"
-  },
-  {
-   "t": "MC Livinho revela decepção com alguns participantes da 'Dança dos Famosos': 'Torcendo para eu sair'",
-   "u": "https://g1.globo.com/pop-arte/tv-e-series/noticia/2026/12/14/mc-livinho-revela-decepcao-com-alguns-participantes-da-danca-dos-famosos-torcendo-para-eu-sair.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:47:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T12:15",
+ "fontes_vistas_em": "2026-12-14T12:16",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 12:15",
+  "em": "2026-12-14 12:16",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
