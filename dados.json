@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T10:16:00-03:00",
+ "atualizado": "2026-12-14T10:23:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -799,6 +799,13 @@
  "voz_t": "887a23b851",
  "urgente": [
   {
+   "t": "Polícia de cidade dos EUA renuncia após agressão de agente contra idosa",
+   "s": "Todos os quatro agentes de Howe deixaram os cargos depois que um policial usou arma de choque e spray de pimenta em uma mulher de 70 anos",
+   "u": "https://www.cnnbrasil.com.br/internacional/policia-de-cidade-dos-eua-renuncia-apos-agressao-de-agente-contra-idosa/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T09:54:00-03:00"
+  },
+  {
    "t": "Acidente com carro deixa três mortos e três feridos no Ceará",
    "s": "Acidente com carro deixa três mortos e três feridos em Quixadá Um acidente com um carro deixou três pessoas mortas e outras três feridas CE-265, em Quixadá, no...",
    "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/14/acidente-com-carro-deixa-tres-mortos-e-tres-feridos-no-ceara.ghtml",
@@ -846,16 +853,21 @@
    "u": "https://g1.globo.com/mundo/noticia/2026/12/14/servia-explosao-reforca-seguranca-mortos-sobe-para-14.ghtml",
    "f": "g1",
    "dt": "2026-12-14T08:53:00-03:00"
-  },
-  {
-   "t": "Três homens morrem e um fica ferido durante confusão e tiroteio em cavalgada no ES",
-   "s": "Três homens morrem e um fica ferido durante confusão em cavalgada em Viana Três homens morreram e outro ficou ferido durante uma confusão em uma cavalgada...",
-   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/14/tres-homens-morrem-e-um-fica-ferido-durante-confusao-e-tiroteio-em-cavalgada-no-es.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T08:47:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Engavetamento entre cinco veículos causa congestionamento na Rodovia Anhanguera em Sumaré",
+   "u": "https://g1.globo.com/sp/campinas-regiao/transito/noticia/2026/12/14/engavetamento-entre-cinco-veiculos-causa-congestionamento-na-rodovia-anhanguera-em-sumare.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:12:00-03:00"
+  },
+  {
+   "t": "Governo deve encaminhar projeto para combater supersalários ao Congresso nesta segunda, diz ministro",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/14/durigan-diz-que-governo-deve-encaminhar-projeto-para-combater-supersalarios-ao-congresso-nesta-segunda.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:12:00-03:00"
+  },
   {
    "t": "'Caminho não é aquisição pela Caixa', diz Dario Durigan sobre federalização do BRB",
    "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/14/caixa-dario-durigan-federalizacao-do-brb.ghtml",
@@ -929,6 +941,18 @@
    "dt": "2026-12-14T10:00:00-03:00"
   },
   {
+   "t": "G20: carne bovina e soja estão no centro dos interesses do agro brasileiro",
+   "u": "https://www.cnnbrasil.com.br/agro/g20-carne-bovina-e-soja-estao-no-centro-dos-interesses-do-agro-brasileiro/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T09:59:00-03:00"
+  },
+  {
+   "t": "Kremlin diz que Putin falará ao G20, mas não sobre a Ucrânia",
+   "u": "https://www.cnnbrasil.com.br/internacional/kremlin-diz-que-putin-falara-ao-g20-mas-nao-sobre-a-ucrania/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T09:58:00-03:00"
+  },
+  {
    "t": "Vídeo mostra momento em que motociclista bêbado atropela PRF durante operação contra embriaguez ao volante no Paraná; policial morreu",
    "u": "https://g1.globo.com/pr/parana/noticia/2026/12/14/video-mostra-motociclista-atropela-prf-parana.ghtml",
    "f": "g1",
@@ -963,6 +987,12 @@
    "u": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/14/homem-preso-na-rodoviaria-de-feira-de-santana.ghtml",
    "f": "g1",
    "dt": "2026-12-14T09:55:00-03:00"
+  },
+  {
+   "t": "Polícia de cidade dos EUA renuncia após agressão de agente contra idosa",
+   "u": "https://www.cnnbrasil.com.br/internacional/policia-de-cidade-dos-eua-renuncia-apos-agressao-de-agente-contra-idosa/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T09:54:00-03:00"
   },
   {
    "t": "Incêndio de grandes proporções atinge região da 25 de Março, em SP; acompanhe",
@@ -1005,36 +1035,6 @@
    "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/14/basilica-de-nossa-senhora-do-pilar-e-reaberta-apos-mais-de-dois-anos-fechada-para-restauracao-em-mg.ghtml",
    "f": "g1",
    "dt": "2026-12-14T09:48:00-03:00"
-  },
-  {
-   "t": "Ataque saudita a hospital no Iêmen mata sete pessoas, diz Houthis",
-   "u": "https://www.cnnbrasil.com.br/internacional/ataque-saudita-a-hospital-no-iemen-mata-sete-pessoas-diz-houthis/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T09:45:00-03:00"
-  },
-  {
-   "t": "Menino de 11 anos é morto com tiro no peito na zona rural de Quebrangulo, em Alagoas",
-   "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/14/menino-de-11-anos-e-morto-com-tiro-no-peito-na-zona-rural-de-quebrangulo-em-alagoas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:45:00-03:00"
-  },
-  {
-   "t": "Casa Branca tenta ganhar tempo para travar investigações do Congresso",
-   "u": "https://www.cnnbrasil.com.br/internacional/casa-branca-tenta-ganhar-tempo-para-travar-investigacoes-do-congresso/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T09:44:00-03:00"
-  },
-  {
-   "t": "Taylor Swift está grávida? Travis Kelce alimenta rumores com reação",
-   "u": "https://www.cnnbrasil.com.br/pop/celebridades/taylor-swift-esta-gravida-travis-kelce-alimenta-rumores-com-reacao/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T09:43:00-03:00"
-  },
-  {
-   "t": "Saúde dos pais: plano de saúde que cabe no bolso e tranquiliza toda a família",
-   "u": "https://g1.globo.com/go/goias/especial-publicitario/novamed-planos-de-saude-plano-de-saude-em-goias/noticia/2026/12/14/saude-dos-pais-plano-de-saude-que-cabe-no-bolso-e-tranquiliza-toda-a-familia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:43:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T10:16",
+ "fontes_vistas_em": "2026-12-14T10:23",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 10:16",
+  "em": "2026-12-14 10:23",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
