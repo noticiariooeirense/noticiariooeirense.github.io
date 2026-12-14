@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T12:56:00-03:00",
+ "atualizado": "2026-12-14T13:03:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -799,6 +799,13 @@
  "voz_t": "8797136326",
  "urgente": [
   {
+   "t": "Quem são os Beneditinos Adoradores, monges feitos reféns durante assalto na Gávea",
+   "s": "Os religiosos que foram feitos reféns durante um assalto a um mosteiro na Gávea, na Zona Sul do Rio, no último domingo (13), pertencem aos Beneditinos...",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/quem-sao-os-beneditinos-adoradores-monges-feitos-refens.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T12:52:00-03:00"
+  },
+  {
    "t": "Explosão em fábrica de produtos químicos em Salto completa 1 mês; relembre",
    "s": "Incêndio com explosões em fábrica química de Salto completa um mês com duas mortes O incêndio de grande porte que atingiu uma fábrica de produtos químicos em...",
    "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/explosao-fabrica-de-produtos-quimicos-em-salto-completa-1-mes-relembre.ghtml",
@@ -846,16 +853,63 @@
    "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/14/ataque-a-tiros-em-bar-deixa-um-morto-e-tres-feridos-no-interior-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-14T10:38:00-03:00"
-  },
-  {
-   "t": "Ataque armado na Colômbia deixa 13 mortos e sete feridos, diz presidente",
-   "s": "Homens em duas caminhonetes dispararam contra pessoas reunidas em uma casa no departamento de Cauca",
-   "u": "https://www.cnnbrasil.com.br/internacional/ataque-armado-na-colombia-deixa-mortos-e-sete-feridos-diz-presidente/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T10:26:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Homem condenado a 18 anos de prisão por feminicídio é preso em Volta Redonda",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/14/homem-condenado-a-18-anos-de-prisao-por-feminicidio-e-preso-em-volta-redonda.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T12:59:00-03:00"
+  },
+  {
+   "t": "Assista ao EPTV1",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv1.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T12:58:00-03:00"
+  },
+  {
+   "t": "Assista aos telejornais da TV Liberal",
+   "u": "https://g1.globo.com/pa/para/ao-vivo/assista-aos-telejornais-da-tv-liberal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T12:55:00-03:00"
+  },
+  {
+   "t": "Verão da Bahia terá El Niño mais intenso para esta época do ano desde 1981, aponta Inema",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/14/verao-da-bahia-e-el-nino.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T12:55:00-03:00"
+  },
+  {
+   "t": "Acidente entre moto e caminhonete deixa duas pessoas mortas na BR-010, em Ipixuna do Pará",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/14/acidente-entre-moto-e-caminhonete-deixa-duas-pessoas-mortas-na-br-010-em-ipixuna-do-para.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T12:54:00-03:00"
+  },
+  {
+   "t": "Robótica e curiosidade impulsionam projetos inovadores no Colégio Santa Madalena Sofia",
+   "u": "https://g1.globo.com/al/alagoas/especial-publicitario/colegio-santa-madalena-sofia-60-anos-de-historia/noticia/2026/12/14/robotica-e-curiosidade-impulsionam-projetos-inovadores-no-colegio-santa-madalena-sofia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T12:53:00-03:00"
+  },
+  {
+   "t": "Banda Titãs volta a se reunir em 2027 em turnê com a formação clássica, mas sem Arnaldo Antunes, para festejar os 30 anos do álbum 'Acústico MTV'",
+   "u": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/14/banda-titas-volta-a-se-reunir-em-2027-em-turne-com-a-formacao-classica-mas-sem-arnaldo-antunes-para-festejar-os-30-anos-do-album-acustico-mtv.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T12:53:00-03:00"
+  },
+  {
+   "t": "Quem são os Beneditinos Adoradores, monges feitos reféns durante assalto na Gávea",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/quem-sao-os-beneditinos-adoradores-monges-feitos-refens.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T12:52:00-03:00"
+  },
+  {
+   "t": "Padrasto suspeito de envolvimento na morte de menina de 4 anos em São José é preso em Tremembé",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/14/padrasto-suspeito-de-envolvimento-na-morte-de-menina-de-4-anos-em-sao-jose-e-preso-em-tremembe.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T12:52:00-03:00"
+  },
   {
    "t": "Jovem morre após perder controle de motocicleta e bater em poste em Águas Belas",
    "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/14/jovem-morre-apos-perder-controle-de-motocicleta-e-bater-em-poste-em-aguas-belas.ghtml",
@@ -897,6 +951,12 @@
    "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/14/homem-e-preso-por-descumprimento-de-medida-protetiva-de-urgencia-em-barra-mansa.ghtml",
    "f": "g1",
    "dt": "2026-12-14T12:47:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: Jornal Anhanguera 1ª Edição desta segunda-feira, 14 de dezembro de 2026",
+   "u": "https://g1.globo.com/go/goias/edicao/2026/12/14/videos-jornal-anhanguera-1-edicao-desta-segunda-feira-14-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T12:45:00-03:00"
   },
   {
    "t": "PRF intensifica fiscalização nas rodovias do Pará para reduzir acidentes e mortes durante festas de fim de ano e Carnaval",
@@ -971,70 +1031,10 @@
    "dt": "2026-12-14T12:37:00-03:00"
   },
   {
-   "t": "Carro com dois adultos e quatro crianças cai em rio de RO",
-   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/14/carro-com-seis-pessoas-cai-em-rio-de-ro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T12:36:00-03:00"
-  },
-  {
    "t": "Motociclista de aplicativo tem moto furtada e ainda precisa pagar mais de R$ 42 mil em Cabo Frio",
    "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/14/motociclista-de-aplicativo-tem-moto-furtada-e-ainda-precisa-pagar-mais-de-r-42-mil-em-cabo-frio.ghtml",
    "f": "g1",
    "dt": "2026-12-14T12:36:00-03:00"
-  },
-  {
-   "t": "Travessia de balsas terão reforço para atender 3,7 milhões de embarques na temporada de verão",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/14/travessia-de-balsas-terao-reforco-para-atender-37-milhoes-de-embarques-no-verao-entenda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T12:33:00-03:00"
-  },
-  {
-   "t": "VÍDEO: Cleitinho, governador eleito de MG, resgata lado cantor e anima público em show de samba",
-   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/14/video-cleitinho-governador-eleito-de-mg-resgata-lado-cantor-e-anima-publico-em-show-de-samba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T12:33:00-03:00"
-  },
-  {
-   "t": "Mais de R$ 200 mil e 400 maços de cigarro são apreendidos em operação da PRF no litoral do PI",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/dinheiro-macos-cigarro-apreendidos-operacao-prf-litoral.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T12:31:00-03:00"
-  },
-  {
-   "t": "Novo ministro da Agricultura terá desafio de refazer ponte com Congresso",
-   "u": "https://www.cnnbrasil.com.br/agro/novo-ministro-da-agricultura-tera-desafio-de-refazer-ponte-com-congresso/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T12:30:00-03:00"
-  },
-  {
-   "t": "Carreta com frutas tomba em Feira de Santana; carga é saqueada",
-   "u": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/14/carreta-carregada-de-frutas-tomba-em-feira-de-santana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T12:30:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: Jornal da Manhã Alagoas de segunda-feira, 14 de dezembro de 2026",
-   "u": "https://g1.globo.com/al/alagoas/edicao/2026/12/14/videos-jornal-da-manha-alagoas-de-segunda-feira-14-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T12:28:00-03:00"
-  },
-  {
-   "t": "Incêndio de grande porte em fábrica de produtos químicos em Salto completa 1 mês; relembre",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/explosao-fabrica-de-produtos-quimicos-em-salto-completa-1-mes-relembre.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T12:28:00-03:00"
-  },
-  {
-   "t": "De área degradada a jardim: veja antes e depois do espaço criado por gari em área degradada onde ele se casou em Manaus",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/14/de-area-degradada-a-jardim-veja-antes-e-depois-do-espaco-criado-por-gari-em-area-degradada-onde-ele-se-casou-em-manaus.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T12:27:00-03:00"
-  },
-  {
-   "t": "Criança e pai ficam feridos após carro capotar em Januária",
-   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/14/crianca-e-pai-ficam-feridos-apos-carro-capotar-em-januaria.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T12:26:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T12:56",
+ "fontes_vistas_em": "2026-12-14T13:03",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 12:56",
+  "em": "2026-12-14 13:03",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
