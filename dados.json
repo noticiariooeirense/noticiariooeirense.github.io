@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T00:40:00-03:00",
+ "atualizado": "2026-12-14T01:03:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -783,6 +783,13 @@
  "voz_t": "0a39c1d75c",
  "urgente": [
   {
+   "t": "Égua escolhida para ter filhote com Cavalo Caramelo, símbolo da enchente no RS, engorda 30 kg e se prepara para reprodução",
+   "s": "'Hora Extra': como está a companheira de Caramelo 10 dias após chegada 🐴 A família do Cavalo Caramelo ainda não aumentou, mas os preparativos para a chegada de...",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/14/egua-escolhida-filhote-cavalo-caramelo-simbolo-enchente-rs-reproducao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T01:00:00-03:00"
+  },
+  {
    "t": "Terremoto de magnitude 5,6 deixa 14 mortos na China, diz agência",
    "s": "Agora no g1 Um terremoto de magnitude 5,6 atingiu a província de Gansu, no noroeste da China, nesta segunda-feira (14), e deixou pelo menos 14 mortos, segundo...",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/13/terremoto-china-gansu.ghtml",
@@ -830,16 +837,57 @@
    "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/13/colisao-frontal-entre-dois-carros-deixa-quatro-feridos-na-rio-santos-em-caraguatatuba.ghtml",
    "f": "g1",
    "dt": "2026-12-13T10:37:00-03:00"
-  },
-  {
-   "t": "Acidente com ônibus deixa um morto e 47 feridos na descida da Serra das Araras",
-   "s": "Interior de ônibus tombado na Via Dutra Reprodução Um ônibus tombou na madrugada deste domingo (13) na descida da Serra das Araras, na Rodovia Presidente...",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/13/acidente-com-onibus-deixa-morto-e-feridos-na-descida-da-serra-das-araras.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T08:45:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Duas apostas que acertaram a quina da Mega-Sena foram feitas na mesma lotérica do Paraná: 'Surpresa para nós também', diz gerente",
+   "u": "https://g1.globo.com/pr/parana/noticia/2026/12/14/apostas-que-acertaram-a-quina-da-mega-sena-mesma-loterica-parana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T01:00:00-03:00"
+  },
+  {
+   "t": "VÍDEO: Tamanduá invade casa e se esconde atrás de árvore de Natal",
+   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/14/video-tamandua-invade-casa-e-se-esconde-atras-de-arvore-de-natal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T01:00:00-03:00"
+  },
+  {
+   "t": "Égua escolhida para ter filhote com Cavalo Caramelo, símbolo da enchente no RS, engorda 30 kg e se prepara para reprodução",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/14/egua-escolhida-filhote-cavalo-caramelo-simbolo-enchente-rs-reproducao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T01:00:00-03:00"
+  },
+  {
+   "t": "Laudo desconsiderado e ausência de pólvora nas mãos de vítima: entenda reabertura de ação contra coronel Raiado e PM por morte de piloto e mecânicos",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/14/laudo-desconsiderado-e-ausencia-de-polvora-nas-maos-de-vitima-entenda-reabertura-de-acao-contra-coronel-raiado-e-pm-por-morte-de-piloto-e-mecanicos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T01:00:00-03:00"
+  },
+  {
+   "t": "De panelas a salada de jiló: negócios em feiras faturam até R$ 165 mil por mês",
+   "u": "https://g1.globo.com/empreendedorismo/pegn/noticia/2026/12/14/de-panelas-a-salada-de-jilo-negocios-em-feiras-faturam-ate-r-165-mil-por-mes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T01:00:00-03:00"
+  },
+  {
+   "t": "Espuma mais leve, pisada mais firme: veja como os tênis de corrida evoluíram em 2026 e conheça 5 modelos",
+   "u": "https://g1.globo.com/guia/guia-de-compras/lazer/esporte/espuma-mais-leve-pisada-mais-firme-veja-como-os-tenis-de-corrida-evoluiram-em-2026-e-conheca-5-modelos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T01:00:00-03:00"
+  },
+  {
+   "t": "Semana começa com sol e calor de 34ºC em SP, mas previsão indica temporais a partir de terça-feira (15)",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/semana-comeca-com-sol-e-calor-de-34oc-em-sp-mas-previsao-indica-temporais-a-partir-de-terca-feira-15.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T01:00:00-03:00"
+  },
+  {
+   "t": "Guarda Revolucionária Islâmica do Irã afirma ter atacado o centro de comunicações de drones dos EUA no Kuwait",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/14/guarda-revolucionaria-islamica-do-ira-afirma-ter-atacado-o-centro-de-comunicacoes-de-drones-dos-eua-no-kuwait.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T00:44:00-03:00"
+  },
   {
    "t": "Quem é o dono do nosso tempo? - O Assunto #1865",
    "u": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/14/quem-e-o-dono-do-nosso-tempo-o-assunto-1865.ghtml",
@@ -971,54 +1019,6 @@
    "u": "https://g1.globo.com/fantastico/noticia/2026/12/13/tati-machado-e-marido-falam-sobre-chegada-de-rafael-apos-perda-do-primeiro-filho-o-sonho-acontecendo.ghtml",
    "f": "g1",
    "dt": "2026-12-13T21:37:00-03:00"
-  },
-  {
-   "t": "Enfraquecido, Trump abre cúpula do G20 em busca de holofotes",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/13/trump-g20.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T21:36:00-03:00"
-  },
-  {
-   "t": "Ex-Galáctico anuncia projeto para SAF de clube brasileiro; saiba detalhes",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/ex-galactico-anuncia-projeto-para-saf-de-clube-brasileiro-saiba-detalhes/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T21:30:00-03:00"
-  },
-  {
-   "t": "Enxurrada arrasta carro e família fica presa em correnteza no meio da BR-163; veja vídeo",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/13/enxurrada-arrasta-carro-e-familia-fica-presa-em-correnteza-na-br-163-veja-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T21:30:00-03:00"
-  },
-  {
-   "t": "Sávio critica perda da essência da Seleção Brasileira: “Perdeu a admiração”",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/selecao-brasileira/savio-critica-perda-da-essencia-da-selecao-brasileira-perdeu-a-admiracao/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T21:15:00-03:00"
-  },
-  {
-   "t": "Vídeo inédito flagra fio elétrico se romper e atingir mulher com descarga de quase 14 mil volts; ela sobreviveu",
-   "u": "https://g1.globo.com/fantastico/noticia/2026/12/13/video-fio-eletrico-mulher-descarga-14-mil-volts.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T21:06:00-03:00"
-  },
-  {
-   "t": "Juíza bloqueia indefinidamente plano de Trump para novo campo de golfe",
-   "u": "https://www.cnnbrasil.com.br/internacional/juiza-bloqueia-indefinidamente-plano-de-trump-para-novo-campo-de-golfe/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T21:05:00-03:00"
-  },
-  {
-   "t": "Sem coletes e à deriva por 36 horas em jangada improvisada: como pescadores sobreviveram a naufrágio no RS; 15 seguem desaparecidos",
-   "u": "https://g1.globo.com/fantastico/noticia/2026/12/13/jangada-improvisada-pescadores-sobreviveram-naufragio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T20:55:00-03:00"
-  },
-  {
-   "t": "Imagens inéditas mostram os últimos momentos do bicheiro Vinícius Drumond antes de ser executado no Rio",
-   "u": "https://g1.globo.com/fantastico/noticia/2026/12/13/imagens-ineditas-mostram-os-ultimos-momentos-do-bicheiro-vinicius-drumond-antes-de-ser-executado-no-rio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T20:45:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1049,7 +1049,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T00:40",
+ "fontes_vistas_em": "2026-12-14T01:03",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1063,7 +1063,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 00:40",
+  "em": "2026-12-14 01:03",
   "no_ar": 39,
   "esperando": 1,
   "removidas": 0,
