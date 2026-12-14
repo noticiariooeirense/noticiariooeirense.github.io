@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T13:54:00-03:00",
+ "atualizado": "2026-12-14T14:01:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,12 @@
  ],
  "nacional": [
   {
+   "t": "Escala 5x2: comerciantes de Campinas mudam rotina com folgas extras e fechamento aos sábados",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/14/escala-5x2-comerciantes-de-campinas-mudam-rotina-com-folgas-extras-e-fechamento-aos-sabados.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T13:53:00-03:00"
+  },
+  {
    "t": "Amigos prestam homenagens a Bianca Almeida, cantora sertaneja que morreu aos 25 anos no interior de SP",
    "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/14/amigos-prestam-homenagens-a-bianca-almeida-cantora-sertaneja-que-morreu-aos-25-anos-no-interior-de-sp.ghtml",
    "f": "g1",
@@ -1025,12 +1031,6 @@
    "dt": "2026-12-14T13:19:00-03:00"
   },
   {
-   "t": "Prefeitos de MG cobram revisão do pacto federativo após reforma tributária",
-   "u": "https://www.cnnbrasil.com.br/infra/prefeitos-de-mg-cobram-revisao-do-pacto-federativo-apos-reforma-tributaria/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T13:18:00-03:00"
-  },
-  {
    "t": "Paraibano adotado por italianos busca ajuda para encontrar família biológica em João Pessoa",
    "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/14/paraibano-adotado-por-italianos-busca-ajuda-para-encontrar-familia-biologica-em-joao-pessoa.ghtml",
    "f": "g1",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T13:54",
+ "fontes_vistas_em": "2026-12-14T14:01",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 13:54",
+  "em": "2026-12-14 14:01",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
