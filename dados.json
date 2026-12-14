@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T20:35:00-03:00",
+ "atualizado": "2026-12-14T20:42:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,36 @@
  ],
  "nacional": [
   {
+   "t": "g1 vence prêmio de jornalismo com série de reportagens sobre exposição de dados sigilosos de crianças e adolescentes",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/g1-vence-premio-de-jornalismo-com-serie-de-reportagens-sobre-exposicao-de-dados-sigilosos-de-criancas-e-adolescentes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T20:38:00-03:00"
+  },
+  {
+   "t": "MP aguarda novos depoimentos para decidir se denuncia padre investigado por abusos em Ribeirão Preto",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/14/mp-aguarda-novos-depoimentos-para-decidir-se-denuncia-padre-investigado-por-abusos-em-ribeirao-preto.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T20:37:00-03:00"
+  },
+  {
+   "t": "Menino atropelado por caminhonete enquanto atravessava avenida morre em Boa Vista",
+   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/14/menino-atropelado-por-caminhonete-enquanto-atravessava-avenida-morre-em-boa-vista.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T20:37:00-03:00"
+  },
+  {
+   "t": "Praia Grande recebe musical de Natal com apresentações gratuitas no Palácio das Artes",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/14/praia-grande-recebe-musical-de-natal-com-apresentacoes-gratuitas-no-palacio-das-artes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T20:34:00-03:00"
+  },
+  {
+   "t": "Estudante de Medicina morto a tiros em Taubaté recebe homenagem de universidade",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/14/estudante-de-medicina-morto-a-tiros-em-taubate-recebe-homenagem-de-universidade.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T20:34:00-03:00"
+  },
+  {
    "t": "Câmara aprova em definitivo reforma da Previdência de Piracicaba; veja o que muda",
    "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/14/camara-aprova-em-definitivo-reforma-da-previdencia-de-piracicaba-veja-o-que-muda.ghtml",
    "f": "g1",
@@ -1005,36 +1035,6 @@
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/corpo-de-cacique-raoni-sera-velado-em-mt-e-levado-para-aldeia-onde-havera-ritual-tradicional-kayapo.ghtml",
    "f": "g1",
    "dt": "2026-12-14T19:56:00-03:00"
-  },
-  {
-   "t": "Conab e BNDES assinam contratos de R$ 77,4 milhões em projetos na Amazônia",
-   "u": "https://www.cnnbrasil.com.br/agro/conab-e-bndes-assinam-contratos-de-r-774-milhoes-em-projetos-na-amazonia/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T19:52:00-03:00"
-  },
-  {
-   "t": "Ex-BBB Felipe Prior esgota recursos em processo por estupro e diz estar à disposição da Justiça para cumprir pena de 8 anos",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/ex-bbb-felipe-prior-esgota-recursos-em-processo-por-estupro-e-diz-estar-a-disposicao-da-justica-para-cumprir-pena-de-8-anos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T19:50:00-03:00"
-  },
-  {
-   "t": "Idoso morre após ser encontrado inconsciente em vala no litoral de SP",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/14/idoso-morre-apos-ser-encontrado-inconsciente-em-vala-no-litoral-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T19:50:00-03:00"
-  },
-  {
-   "t": "Mercado Livre aumenta preço de assinaturas em até 40%; veja quanto vai custar cada plano",
-   "u": "https://g1.globo.com/economia/noticia/2026/12/14/mercado-livre-plano.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T19:49:00-03:00"
-  },
-  {
-   "t": "Suspeito de integrar dupla que aplicava golpe do falso pastor contra idosas é preso em Cabo Frio",
-   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/14/suspeito-de-integrar-dupla-que-aplicava-golpe-do-falso-pastor-contra-idosas-e-preso-em-cabo-frio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T19:48:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T20:35",
+ "fontes_vistas_em": "2026-12-14T20:42",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 20:35",
+  "em": "2026-12-14 20:42",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
