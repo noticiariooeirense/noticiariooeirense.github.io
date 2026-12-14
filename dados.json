@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T07:51:00-03:00",
+ "atualizado": "2026-12-14T08:19:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -675,35 +675,35 @@
     26,
     38,
     "Garoa",
-    24
+    22
    ],
    [
     "2026-12-15",
     26,
     38,
     "Garoa",
-    24
+    27
    ],
    [
     "2026-12-16",
     27,
     39,
     "Sol com algumas nuvens",
-    10
+    14
    ],
    [
     "2026-12-17",
     28,
     40,
     "Sol com poucas nuvens",
-    41
+    31
    ],
    [
     "2026-12-18",
     28,
     39,
     "Sol com muitas nuvens",
-    35
+    39
    ]
   ]
  },
@@ -799,6 +799,13 @@
  "voz_t": "a3833df8c8",
  "urgente": [
   {
+   "t": "Acidente entre carro e motos deixa 3 feridos no RN; motorista preso por embriaguez pagou fiança",
+   "s": "Motorista registrou álcool no sangue quase quatro vezes acima do limite para crime de trânsito Divulgação/CPRE Três pessoas ficaram feridas após um acidente...",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/14/acidente-carro-motos-feridos-motorista-preso-embriaguez-fianca.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T08:12:00-03:00"
+  },
+  {
    "t": "Monges e freira são feitos reféns em mosteiro na zona Sul do Rio",
    "s": "Vinte religiosos e uma freira foram libertados na tarde deste domingo (13); três suspeitos foram presos e R$ 9 mil já tinham sido transferidos sob ameaça dos...",
    "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/monges-e-freira-sao-feitos-refens-em-mosteiro-na-zona-sul-do-rio/",
@@ -846,16 +853,105 @@
    "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/14/egua-escolhida-filhote-cavalo-caramelo-simbolo-enchente-rs-reproducao.ghtml",
    "f": "g1",
    "dt": "2026-12-14T01:00:00-03:00"
-  },
-  {
-   "t": "Terremoto de magnitude 5,6 deixa 14 mortos na China, diz agência",
-   "s": "Agora no g1 Um terremoto de magnitude 5,6 atingiu a província de Gansu, no noroeste da China, nesta segunda-feira (14), e deixou pelo menos 14 mortos, segundo...",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/13/terremoto-china-gansu.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T22:00:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Inteligência da PM de Santarém monitora aeronave por meses e participa de operação que apreende 440 kg de droga em Itaituba",
+   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/14/inteligencia-da-pm-de-santarem-monitora-aeronave-por-meses-e-participa-de-operacao-que-apreende-440-kg-de-droga-em-itaituba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T08:13:00-03:00"
+  },
+  {
+   "t": "Acidente entre carro e motos deixa 3 feridos no RN; motorista preso por embriaguez pagou fiança",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/14/acidente-carro-motos-feridos-motorista-preso-embriaguez-fianca.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T08:12:00-03:00"
+  },
+  {
+   "t": "Adolescente de 16 anos morre afogado em barragem na zona rural de Araripina",
+   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/14/adolescente-de-16-anos-morre-afogado-em-barragem-na-zona-rural-de-araripina.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T08:09:00-03:00"
+  },
+  {
+   "t": "Rodovias continuam bloqueadas em MS após fortes chuvas; veja os trechos",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/rodovias-continuam-bloqueadas-em-ms-apos-fortes-chuvas-veja-os-trechos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T08:07:00-03:00"
+  },
+  {
+   "t": "PRF atropelado por motociclista bêbado durante fiscalização contra embriaguez ao volante morre no Paraná: ‘Tristeza e indignação’, diz corporação",
+   "u": "https://g1.globo.com/pr/parana/noticia/2026/12/14/prf-atropelado-por-motociclista-bebado-morre-no-parana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T08:06:00-03:00"
+  },
+  {
+   "t": "Frente fria traz risco de tempestade com granizo do Sul ao Centro-Oeste, mas calor continua a uma semana do verão",
+   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/14/frente-fria-traz-risco-de-tempestade-com-granizo-do-sul-ao-centro-oeste-mas-calor-continua-a-uma-semana-do-verao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T08:06:00-03:00"
+  },
+  {
+   "t": "Idoso de 79 anos desaparece em área de mata na zona rural de Nova Serrana",
+   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/14/idoso-de-79-anos-desaparece-em-area-de-mata-na-zona-rural-de-nova-serrana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T08:04:00-03:00"
+  },
+  {
+   "t": "Jovem morre após ataque a tiros no Piauí; polícia suspeita que ele tenha sido morto por engano",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/jovem-morto-piaui.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T08:04:00-03:00"
+  },
+  {
+   "t": "Motociclista sofre acidente e é autuado ao ser flagrado com 4 kg de maconha no litoral do PI",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/motociclista-acidente-autuado-maconha.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T08:02:00-03:00"
+  },
+  {
+   "t": "Homem é preso suspeito de matar outro com golpes de gargalo de garrafa no Ramal dos Coelhos, em Santarém",
+   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/14/homem-e-preso-suspeito-de-matar-outro-com-golpes-de-gargalo-de-garrafa-no-ramal-dos-coelhos-em-santarem.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T08:01:00-03:00"
+  },
+  {
+   "t": "Pai e filha ficam feridos após árvore cair sobre casa em Canela, na Serra Gaúcha",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/14/arvore-cai-casa-fere-pai-filha-canela-rs.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:56:00-03:00"
+  },
+  {
+   "t": "Falsos CACs compravam fuzis para organizações criminosas; entenda como funcionava esquema investigado pela PF",
+   "u": "https://g1.globo.com/fantastico/noticia/2026/12/14/falsos-cacs-compravam-fuzis-para-organizacoes-criminosas-entenda-como-funcionava-esquema-investigado-pela-pf.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:55:00-03:00"
+  },
+  {
+   "t": "Veja quem tem direito à perícia médica domiciliar do INSS e como solicitar",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/14/veja-quem-tem-direito-a-pericia-medica-domiciliar-do-inss-e-como-solicitar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:51:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: Bom Dia Tocantins, de 14 de dezembro de 2026",
+   "u": "https://g1.globo.com/to/tocantins/edicao/2026/12/14/videos-bom-dia-tocantins-de-14-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:50:00-03:00"
+  },
+  {
+   "t": "TV Integração de Divinópolis ao vivo: assista aos telejornais",
+   "u": "https://g1.globo.com/mg/centro-oeste/ao-vivo/tv-integracao-de-divinopolis-ao-vivo-assista-aos-telejornais.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:49:00-03:00"
+  },
+  {
+   "t": "Mell Muzzillo vence a Dança dos Famosos 2026",
+   "u": "https://g1.globo.com/pop-arte/tv-e-series/noticia/2026/12/14/mell-muzzillo-vence-a-danca-dos-famosos-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T07:48:00-03:00"
+  },
   {
    "t": "Polícia mira grupo suspeito de repassar bilhetes entre presos e chefes do PCC no DF",
    "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/14/policia-mira-grupo-suspeito-de-repassar-bilhetes-entre-presos-e-chefes-do-pcc-no-df.ghtml",
@@ -939,102 +1035,6 @@
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/mulher-morre-apos-ser-atropelada-por-carro-que-fugiu-sem-prestar-socorro-em-corumba.ghtml",
    "f": "g1",
    "dt": "2026-12-14T07:29:00-03:00"
-  },
-  {
-   "t": "Vídeo mostra momento em que socorrista desaparece no mar em Copacabana (RJ)",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/video-mostra-momento-em-que-socorrista-desaparece-no-mar-em-copacabana-rj/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T07:29:00-03:00"
-  },
-  {
-   "t": "Ônibus com mais de 30 passageiros tomba na BR-470 e deixa feridos em SC",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/14/onibus-passageiros-tomba-br-470-feridos-sc.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:28:00-03:00"
-  },
-  {
-   "t": "Pesquisador de Sorocaba entra em lista dos cientistas mais influentes do mundo pelo 3º ano seguido",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/pesquisador-de-sorocaba-entra-em-lista-dos-cientistas-mais-influentes-do-mundo-pelo-3o-ano-seguido.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:28:00-03:00"
-  },
-  {
-   "t": "Pedágio da SP-318 fica mais caro a partir de segunda-feira no interior de SP",
-   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/14/pedagio-da-sp-318-fica-mais-caro-a-partir-de-segunda-feira-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:28:00-03:00"
-  },
-  {
-   "t": "Incêndio de grandes proporções atinge região da 25 de Março, em SP; acompanhe",
-   "u": "https://g1.globo.com/sp/sao-paulo/ao-vivo/fogo-25-marco.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:27:00-03:00"
-  },
-  {
-   "t": "Três crianças são internadas após mãe usar produto contra pragas de plantas para combater piolhos na Grande BH",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/14/tres-criancas-sao-internadas-apos-mae-usar-produto-contra-pragas-de-plantas-para-combater-piolhos-na-grande-bh.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:27:00-03:00"
-  },
-  {
-   "t": "Motorista da saúde indígena é morto a tiros por dupla em moto em Santa Inês, no MA",
-   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/14/motorista-saude-indigena-morto-tiros-santa-ines-ma.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:26:00-03:00"
-  },
-  {
-   "t": "'Mamãe Noel' se emociona ao receber carta de idosa com pedido de cesta básica: 'A gente tenta atender'",
-   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/14/mamae-noel-se-emociona-ao-receber-carta-de-idosa-com-pedido-de-cesta-basica-a-gente-tenta-atender.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:25:00-03:00"
-  },
-  {
-   "t": "Assista ao Bom Dia Cidade Piracicaba",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/ao-vivo/bom-dia-cidade-piracicaba-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:25:00-03:00"
-  },
-  {
-   "t": "'Mandora': conheça o ex-jogador do XV de Jaú que viveu às margens do Tietê e resgatou mais de 70 corpos das águas",
-   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/14/mandora-conheca-o-ex-jogador-do-xv-de-jau-que-viveu-as-margens-do-tiete-e-resgatou-mais-de-70-corpos-das-aguas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:24:00-03:00"
-  },
-  {
-   "t": "Polícia Militar apreende cerca de 35 kg de maconha em Barra Mansa",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/14/policia-militar-apreende-cerca-de-35-kg-de-maconha-em-barra-mansa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:23:00-03:00"
-  },
-  {
-   "t": "Criminosos usam drone para lançar granada em viatura após ação da PM na Zona Sudoeste do Rio",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/ataque-acao-da-pm-na-zona-sudoeste-do-rio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:23:00-03:00"
-  },
-  {
-   "t": "'Poderia ter sido evitado', diz delegado sobre ônibus que tombou na Serra das Araras",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/14/poderia-ter-sido-evitado-diz-delegado-sobre-onibus-que-tombou-na-serra-das-araras.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:23:00-03:00"
-  },
-  {
-   "t": "Praça Tamandaré volta a ter túnel de Natal, diz prefeito de Goiânia",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/14/praca-tamandare-volta-a-ter-tunel-de-natal-diz-prefeito-de-goiania.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:23:00-03:00"
-  },
-  {
-   "t": "Monges e freira são feitos reféns em mosteiro na zona Sul do Rio",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/monges-e-freira-sao-feitos-refens-em-mosteiro-na-zona-sul-do-rio/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T07:23:00-03:00"
-  },
-  {
-   "t": "Jogador morre após sofrer mal súbito durante partida de futebol no Piauí",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/jogador-morre-piaui.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T07:21:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T07:51",
+ "fontes_vistas_em": "2026-12-14T08:19",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 07:51",
+  "em": "2026-12-14 08:19",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
