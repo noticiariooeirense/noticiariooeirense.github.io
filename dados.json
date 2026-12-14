@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T02:38:00-03:00",
+ "atualizado": "2026-12-14T03:10:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -841,6 +841,12 @@
  ],
  "nacional": [
   {
+   "t": "Incêndio atinge edifício e galerias na região da 25 de Março, em SP",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/incendio-atinge-edificio-e-galerias-na-regiao-da-25-de-marco-em-sp/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T02:34:00-03:00"
+  },
+  {
    "t": "Explosão em mina de carvão mata uma pessoa e deixa 50 desaparecidas na Índia",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/14/explosao-em-mina-de-carvao-na-india.ghtml",
    "f": "g1",
@@ -1013,12 +1019,6 @@
    "u": "https://g1.globo.com/mundo/noticia/2026/12/14/g20-comeca-nesta-2a-com-brasil-podendo-liderar-resistencia-a-agenda-de-trump.ghtml",
    "f": "g1",
    "dt": "2026-12-14T00:00:00-03:00"
-  },
-  {
-   "t": "Trump diz que EUA interviriam em Cuba se “vissem o país fazendo algo ruim”",
-   "u": "https://www.cnnbrasil.com.br/internacional/trump-diz-que-eua-interviriam-em-cuba-se-vissem-o-pais-fazendo-algo-ruim/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T23:20:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1049,7 +1049,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T02:38",
+ "fontes_vistas_em": "2026-12-14T03:10",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1063,7 +1063,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 02:38",
+  "em": "2026-12-14 03:10",
   "no_ar": 39,
   "esperando": 1,
   "removidas": 0,
