@@ -1,7 +1,7 @@
 // Liga e desliga as notificações de notícia nova neste aparelho.
 // O aparelho ganha um código do Firebase (token) que fica guardado no Firestore, na coleção "inscritos".
 // O robô do GitHub manda a notificação para esses códigos. Nenhum nome, e-mail ou localização é guardado.
-import { firebaseConfig } from "./conta-config.js";
+import { CONFIG as firebaseConfig } from "./conta-config.js";
 import { VAPID } from "./notif-config.js";
 
 const SDK = "https://www.gstatic.com/firebasejs/11.10.0/";

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex,nofollow">
+<title>Painel do administrador · Noticiário Oeirense</title>
+<link rel="icon" href="no-icone-192.png"><link rel="manifest" href="manifest.webmanifest">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f3f5f9;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Verdana,sans-serif;color:#111827}
+a{color:#12357f}
+.hd{background:#0a2463;border-bottom:3px solid #f5c542;color:#fff;padding:12px 16px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.hd a{color:#fff;text-decoration:none;font:800 1.15rem Georgia,serif}.hd b{color:#f5c542}.hd .q{margin-left:auto;font-size:.85rem;color:#c9d4ee}
+.hd button{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.25)}
+main{max-width:900px;margin:0 auto;padding:14px}
+.bx{background:#fff;border:1px solid #e5e8ee;border-radius:14px;padding:16px;margin:0 0 14px}
+h1{font:800 1.5rem Georgia,serif;color:#0a2463;margin:0 0 6px}h2{font:800 1.15rem Georgia,serif;color:#0a2463;margin:0 0 8px}h3{font-size:1rem;margin:14px 0 6px}
+.tag{background:#f5c542;color:#2b1d00;border-radius:999px;padding:1px 9px;font-size:.8rem;font-weight:800;vertical-align:2px}
+ul.l{list-style:none;margin:0;padding:0}ul.l li{padding:10px 0;border-bottom:1px solid #eef0f4}
+li .tx b{display:block}li small{display:block;color:#5d6879;font-size:.8rem}li .mot{color:#b45309}
+.bts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+button{font:600 .9rem system-ui,sans-serif;border:1px solid #cfd6e2;background:#f8fafc;color:#111827;border-radius:10px;padding:8px 12px;cursor:pointer}
+button.ok{background:#15803d;border-color:#15803d;color:#fff}button.ng{background:#b91c1c;border-color:#b91c1c;color:#fff}button.pri{background:#0a2463;border-color:#0a2463;color:#fff}
+button:disabled{opacity:.6}
+input,select,textarea{width:100%;font:16px system-ui,sans-serif;padding:10px;border-radius:10px;border:1px solid #cfd6e2;margin:4px 0 10px}
+label{display:block;font-weight:600;font-size:.9rem}
+.ed{background:#f8fafc;border:1px solid #e5e8ee;border-radius:12px;padding:12px;margin-top:8px}
+.msg{position:sticky;top:0;z-index:5;margin:0 0 12px;padding:10px 12px;border-radius:10px;font-weight:600}.msg:empty{display:none}
+.msg.ok{background:#dcfce7;color:#14532d}.msg.er{background:#fee2e2;color:#7f1d1d}.msg.in{background:#e0e7ff;color:#1e3a8a}
+.tg{background:#0a2463;color:#fff;border-radius:6px;padding:1px 6px;font-size:.7rem}.vm{color:#b91c1c}.vd{color:#15803d}
+.nota{font-size:.85rem;color:#4a5868}
+details summary{cursor:pointer;font-weight:700;color:#0a2463}
+@media(prefers-color-scheme:dark){body{background:#0a1020;color:#e8edf7}.bx,li .ed{background:#111a2e;border-color:#24324f}h1,h2,h3{color:#fff}a{color:#ffd96a}
+small,.nota{color:#a9b4c8}input,select,textarea{background:#0f1830;color:#e8edf7;border-color:#2f3f63}li{border-color:#24324f}button{background:#1a2642;color:#e8edf7;border-color:#2f3f63}}
+</style>
+</head>
+<body>
+<header class="hd"><a href="./">Noticiário <b>Oeirense</b></a><span>· Painel</span><span class="q" id="quem"></span><button type="button" id="sair">Sair</button></header>
+<main>
+<p class="msg" id="msg" role="status"></p>
+
+<section class="bx" id="tCarrega"><h1>Abrindo o painel…</h1><p>Só um instante.</p></section>
+
+<section class="bx" id="tEntrar" hidden><h1>Entrar no painel</h1><p class="nota">Use a mesma conta do site (e-mail e senha) do administrador.</p>
+<form id="fEnt"><label>E-mail<input name="e" type="email" autocomplete="email" required></label><label>Senha<input name="s" type="password" autocomplete="current-password" required></label><button class="pri">Entrar</button></form>
+<p class="nota"><a href="conta.html">Esqueci a senha</a></p></section>
+
+<section class="bx" id="tNao" hidden><h1>Painel só do administrador</h1><p>Esta conta não é a do administrador do Noticiário. <a href="./">Voltar para as notícias</a>.</p></section>
+
+<div id="tPainel" hidden>
+<section class="bx"><h1>Painel do administrador</h1><p class="nota" id="resumo"></p><button type="button" id="bAtual">Atualizar a lista</button></section>
+
+<section class="bx"><h2>Esperando sua aprovação <span class="tag" id="nPend">0</span></h2>
+<p class="nota">O robô jurídico segurou estas notícias. Abra a matéria original, confira e decida.</p><ul class="l" id="pend"></ul></section>
+
+<section class="bx"><h2>Notícias no ar</h2><input id="busca" type="search" placeholder="Procurar notícia"><ul class="l" id="noar"></ul></section>
+
+<section class="bx"><h2>Escrever uma notícia</h2>
+<form id="fEsc"><label>Título<input name="t" maxlength="200" required></label><label>Resumo (aparece na página inicial)<textarea name="s" rows="2" maxlength="400"></textarea></label>
+<label>Texto completo<textarea name="texto" rows="6" maxlength="8000"></textarea></label><label>Editoria<select name="c" id="c"></select></label>
+<label>Autor (opcional)<input name="a" maxlength="60"></label><button class="pri">Publicar notícia</button></form></section>
+
+<section class="bx"><h2>Ordens para os robôs</h2>
+<h3>Publicação automática</h3><p class="nota">Pausada, toda notícia nova espera sua aprovação.</p>
+<div class="bts"><button type="button" id="bPausar">Pausar</button><button type="button" id="bRetomar">Ligar de novo</button></div>
+<h3>Aviso no topo do site</h3><p class="nota" id="avisoAgora"></p>
+<form id="fAviso"><input name="v" maxlength="160" placeholder="Ex.: Live do aniversário dia 26 às 19h!"><label>Por quantas horas<select name="h"><option>6</option><option selected>12</option><option>24</option><option>48</option><option>72</option></select></label>
+<div class="bts"><button class="pri">Colocar aviso</button><button type="button" id="bTiraAviso">Tirar aviso</button></div></form>
+<h3>Bloquear uma fonte</h3><p class="nota">As notícias da fonte bloqueada saem do site e não voltam.</p>
+<select id="fonte"></select><div class="bts"><button type="button" class="ng" id="bBloq">Bloquear</button><button type="button" id="bLib">Liberar</button></div>
+<h3>Palavra para revisar</h3><p class="nota">Notícia com essa palavra espera sua aprovação antes de entrar.</p>
+<form id="fPal"><input name="p" maxlength="40" placeholder="Ex.: vereador"><div class="bts"><button class="pri">Mandar revisar</button><button type="button" id="bPalLib">Tirar da revisão</button></div></form>
+</section>
+
+<section class="bx"><h2>Últimas ordens aplicadas</h2><ul class="l" id="feitos"></ul></section>
+<section class="bx"><details><summary>Notícias que o robô jurídico tirou do ar</summary><ul class="l" id="retir"></ul></details></section>
+<p class="nota">As ordens chegam ao robô em até 2 minutos e aparecem no site em até 8. O robô jurídico segue regras automáticas e não substitui um advogado.</p>
+</div>
+</main>
+<script type="module" src="painel-inicio.js"></script>
+<script>try{if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(function(){})}catch(e){}</script>
+</body>
+</html>

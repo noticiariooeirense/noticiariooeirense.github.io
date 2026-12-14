@@ -32,7 +32,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           # junta só os arquivos que existem (o resumo do dia, por exemplo, só aparece às 18h)
           juntar() { for f in "$@"; do if [ -e "$f" ] || git ls-files --error-unmatch "$f" >/dev/null 2>&1; then git add -A -- "$f"; fi; done; }
-          ARQS="dados.json manchetes.mp3 sitemap.xml n leve.html post.html feed.xml arquivo.html resumo.html resumo.mp3"
+          ARQS="dados.json robo/controle.json manchetes.mp3 sitemap.xml n leve.html post.html feed.xml arquivo.html resumo.html resumo.mp3"
           fim=$(( $(date +%s) + 3300 ))
           ultimo=0
           while :; do

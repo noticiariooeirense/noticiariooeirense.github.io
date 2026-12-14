@@ -185,6 +185,8 @@ footer{background:#07122e}
 @supports not (aspect-ratio:1/1){.pic,.mch .pic,.tela{height:0;padding-top:56.25%}.pic img,.tela>*{position:absolute;top:0;left:0;width:100%;height:100%}.tela{position:relative}.mini .pic{height:auto;padding-top:0}.mini .pic img{position:static}}
 .lento{margin:14px 0;padding:12px 14px;border-radius:12px;background:#fff8e1;color:#4a3800;font-size:.9375rem}.lento a{color:#0b1f4d;font-weight:700;text-decoration:underline}
 @media(prefers-color-scheme:dark){.lento{background:#2a2410;color:#f5e6b8}.lento a{color:#ffd96a}}
+/* aviso do administrador */
+.avs{margin:16px 0 0;padding:14px 16px;border-radius:14px;background:var(--navy);color:#fff;font-weight:700;border-left:6px solid var(--ouro)}
 /* leitor de notícias em voz alta */
 .ouvir{margin:16px 0 4px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
 .ouvir button{border:0;background:var(--ouro);color:#2b1d00;font:800 1.125rem Inter,system-ui,sans-serif;padding:16px 22px;border-radius:16px;box-shadow:0 6px 18px rgba(11,31,77,.18);min-height:56px}
@@ -232,6 +234,7 @@ footer{background:#07122e}
 
 <div class="baixe" id="baixe" hidden><div class="w"><img src="no-icone-192.png" alt=""><p><b>Instale o app do Noticiário.</b> Abre direto da tela do celular, salva notícias para ler sem internet e deixa a letra maior.</p><a href="baixar.html">Instalar grátis</a><button type="button" id="baixeFecha" aria-label="Fechar o aviso">×</button></div></div>
 <main id="main" class="w">
+ <p class="avs" id="avisoSite" role="status" hidden></p>
  <div class="ouvir" id="ouvirTopo" hidden><button type="button" id="ouvirBt" aria-pressed="false"><span aria-hidden="true">🔊</span> Ouvir as 5 notícias mais recentes</button><small>Toque e escute as notícias, sem precisar ler.</small></div>
  <p class="lento" id="lento">Carregando as notícias… Internet fraca? <a href="leve.html">Abra a versão leve</a>, que carrega mais rápido.</p>
  <section class="sec" id="inicio" aria-label="Destaques"><div class="hero"><article class="mch" id="mch"></article><div class="lado" id="lado"></div></div></section>
@@ -317,7 +320,7 @@ const card=n=>`<article class="card">${pic(n)}<div class="ct">${tag(n)}<h3>${tit
 const mini=n=>`<article class="mini">${pic(n)}<div class="ct">${tag(n)}<h3>${tit(n)}</h3><span class="meta">${esc(quando(n))}</span></div></article>`;
 const ordem=(a,b)=>(String(b.d)+String(b.h||"")).localeCompare(String(a.d)+String(a.h||""));
 
-function render(D){AOVIVO=D&&D.aovivo||null;live();var _l=document.getElementById("lento");if(_l)_l.hidden=true;
+function render(D){{const av=D&&D.aviso,el=$("#avisoSite");if(av&&av.texto&&Date.parse(av.ate||"")>Date.now()){el.textContent=String(av.texto).slice(0,160);el.hidden=false}else el.hidden=true}AOVIVO=D&&D.aovivo||null;live();var _l=document.getElementById("lento");if(_l)_l.hidden=true;
  const N=(Array.isArray(D.noticias)?D.noticias:[]).filter(n=>n&&n.t).sort(ordem);
  const O=N.filter(n=>String(n.lo)==="1"), R=N.filter(n=>String(n.lo)!=="1");
  const dia=N.filter(n=>n.d===(O[0]||N[0]||{}).d);

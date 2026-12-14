@@ -516,6 +516,10 @@ def aplicar_controle(d):
     mudou = d.get("controle") != marca
     d["controle"] = marca
     fora = {str(x) for x in c.get("apagadas", [])}
+    bloq = [str(x).lower() for x in c.get("fontes_bloqueadas", []) if str(x).strip()]
+    def bloqueada(n):
+        alvo = (str(n.get("f", "")) + " " + str(n.get("u", ""))).lower()
+        return not n.get("ex") and any(b in alvo for b in bloq)
     lista = [n for n in d.get("noticias", []) if str(n.get("id")) not in fora and n.get("u", "") not in fora and not n.get("ex")]
     limite = (AGORA - timedelta(days=DIAS)).strftime("%Y-%m-%d")
     for p in c.get("proprias", []):
@@ -532,6 +536,22 @@ def aplicar_controle(d):
         n.pop("dest", None)
         if dest is not None and str(n.get("id")) == str(dest):
             n["dest"] = 1
+    # edições feitas no painel (título e resumo)
+    edic = c.get("edicoes", {}) or {}
+    for n in lista + d.get("pendentes", []):
+        e = edic.get(str(n.get("id")))
+        if e:
+            if e.get("t"):
+                n["t"] = str(e["t"])[:200]
+            if e.get("s"):
+                n["s"] = str(e["s"])[:400]
+    palavras = [sem_acento(x) for x in c.get("palavras_revisar", []) if str(x).strip()]
+    pausa = c.get("pausado_desde_id")
+    av = c.get("aviso")
+    if isinstance(av, dict) and av.get("texto") and str(av.get("ate", "")) > AGORA.strftime("%Y-%m-%dT%H:%M"):
+        d["aviso"] = {"texto": str(av["texto"])[:160], "ate": str(av["ate"])}
+    else:
+        d.pop("aviso", None)
     # revisão humana: o que é sensível e não foi aprovado vai para "pendentes"
     aprov = {str(x) for x in c.get("aprovadas", [])}
     todas = {}
@@ -539,9 +559,16 @@ def aplicar_controle(d):
         todas[str(n.get("id"))] = n
     lista, pend = [], []
     for k, n in todas.items():
-        if k in fora or n.get("u", "") in fora:
+        if k in fora or n.get("u", "") in fora or bloqueada(n):
             continue
         mot = juridico.motivos(n, sensivel) if k not in aprov else []
+        if k not in aprov and not n.get("ex"):
+            txt = sem_acento(str(n.get("t", "")) + " " + str(n.get("s", "")))
+            achou = [w for w in palavras if re.search(r"\b" + re.escape(w), txt)]
+            if achou:
+                mot = mot + [f"Tem a palavra que você mandou revisar: {achou[0]}"]
+            if isinstance(pausa, int) and str(k).isdigit() and int(k) > pausa:
+                mot = mot + ["Publicação automática pausada por você no painel"]
         if mot:
             if n.get("d", "") >= limite:
                 n.pop("dest", None)
@@ -562,6 +589,11 @@ def main():
     novas = atualizar_noticias(d)
     novas += atualizar_urgente(d)
     novas += atualizar_xadrez(d)
+    try:
+        import painel
+        novas += painel.rodar(d)
+    except Exception as e:
+        print("painel falhou:", e, file=sys.stderr)
     novas += aplicar_controle(d)
     try:
         novas += juridico.vigiar_fontes(d, AGORA)
