@@ -1,6 +1,22 @@
 {
- "atualizado": "2026-12-14T09:26:00-03:00",
+ "atualizado": "2026-12-14T09:31:00-03:00",
  "noticias": [
+  {
+   "c": "Cidade",
+   "lo": 1,
+   "d": "2026-12-14",
+   "h": "09h23",
+   "t": "Oeiras lidera ranking de calor extremo no Piauí com 59 dias de temperaturas acima ou iguais a 40°C em 2026",
+   "s": "Município também registrou a maior temperatura do levantamento estadual, com máxima de 42,1°C, segundo dados da Semarh.",
+   "f": "Mural da Vila",
+   "u": "https://www.muraldavila.com.br/noticias/oeiras-lidera-ranking-de-calor-extremo-no-piaui-com-59-dias-de-temperaturas-acima-ou-iguais-a-40c-em-2026-89275.html",
+   "k": "build",
+   "id": 127,
+   "p": "n/127-oeiras-lidera-ranking-de-calor-extremo-no-piaui-com-59-dias-de-tempera.html",
+   "pi": "n/127-a2.jpg",
+   "ig": "n/127-ig.jpg",
+   "sv": "n/127.svg"
+  },
   {
    "c": "Saúde",
    "lo": 0,
@@ -628,22 +644,6 @@
    "pi": "n/47-a2.jpg",
    "ig": "n/47-ig.jpg",
    "sv": "n/47.svg"
-  },
-  {
-   "c": "Polícia",
-   "lo": 0,
-   "d": "2026-12-09",
-   "h": "08h41",
-   "t": "Idoso sai para atender suspeitos que chamavam filha e é morto a tiros no Piauí",
-   "s": "Eles chamaram pela mulher, e Luís decidiu levantar para atender, apesar dos pedidos da filha para que não fosse até o portão.",
-   "f": "Mural da Vila",
-   "u": "https://www.muraldavila.com.br/noticias/idoso-sai-para-atender-suspeitos-que-chamavam-filha-e-e-morto-a-tiros-no-piaui-89259.html",
-   "k": "police",
-   "id": 56,
-   "p": "n/56-idoso-sai-para-atender-suspeitos-que-chamavam-filha-e-e-morto-a-tiros.html",
-   "pi": "n/56-a2.jpg",
-   "ig": "n/56-ig.jpg",
-   "sv": "n/56.svg"
   }
  ],
  "agenda": [
@@ -795,8 +795,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612140904",
- "voz_t": "630f772b35",
+ "voz": "202612140929",
+ "voz_t": "887a23b851",
  "urgente": [
   {
    "t": "Três pessoas morrem e seis ficam feridas em acidentes nas rodovias estaduais de SE no fim de semana",
@@ -856,6 +856,36 @@
   }
  ],
  "nacional": [
+  {
+   "t": "Restaurantes da Rua do Porto reabrem após nova cheia do Rio Piracicaba e comerciantes tentam recuperar perdas: 'mais lento'",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/14/restaurantes-da-rua-do-porto-reabrem-apos-nova-cheia-do-rio-piracicaba-e-comerciantes-tentam-recuperar-perdas-mais-lento.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:28:00-03:00"
+  },
+  {
+   "t": "Incêndio de grandes proporções atinge região da 25 de Março, em SP; acompanhe",
+   "u": "https://g1.globo.com/sp/sao-paulo/ao-vivo/fogo-25-marco.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:27:00-03:00"
+  },
+  {
+   "t": "Preso em saída temporária é detido suspeito de importunar sexualmente passageira que dormia em ônibus",
+   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/14/preso-em-saida-temporaria-e-detido-suspeito-de-importunar-sexualmente-passageira-que-dormia-em-onibus.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:27:00-03:00"
+  },
+  {
+   "t": "Ação em Delmiro Gouveia encerra ciclo de fiscalizações do TCE-AL",
+   "u": "https://g1.globo.com/al/alagoas/especial-publicitario/tribunal-de-contas-do-estado-de-alagoas/noticia/2026/12/14/acao-em-delmiro-gouveia-encerra-ciclo-de-fiscalizacoes-do-tce-al.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:27:00-03:00"
+  },
+  {
+   "t": "Estrelas de Jundiaí: veja famosos da TV e do esporte ligados à cidade",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/estrelas-de-jundiai-veja-famosos-da-tv-e-do-esporte-ligados-a-cidade.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:26:00-03:00"
+  },
   {
    "t": "Homem invade casa em Cabo Frio e diz à polícia que entrou para beber e descansar",
    "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/14/homem-invade-casa-em-cabo-frio-e-diz-a-policia-que-entrou-para-beber-e-descansar.ghtml",
@@ -1005,36 +1035,6 @@
    "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/14/mega-sena-3098-15-apostas-do-interior-de-pe-acertam-quadra-e-premio-principal-vai-a-r-16-milhoes.ghtml",
    "f": "g1",
    "dt": "2026-12-14T09:01:00-03:00"
-  },
-  {
-   "t": "Loteca hoje: resultado do concurso 1289 e números sorteados",
-   "u": "https://g1.globo.com/loterias/loteca/noticia/2026/12/14/loteca-hoje-resultado-do-concurso-1289-e-numeros-sorteados.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:01:00-03:00"
-  },
-  {
-   "t": "Redes da Meta apresentam instabilidade em diversos países, diz plataforma",
-   "u": "https://www.cnnbrasil.com.br/internacional/redes-da-meta-apresentam-instabilidade-em-diversos-paises-diz-plataforma/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T09:00:00-03:00"
-  },
-  {
-   "t": "Região da 25 de Março atingida por incêndio já entrou na mira de Trump; relembre",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/regiao-da-25-de-marco-atingida-por-incendio-ja-entrou-na-mira-de-trump-relembre.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:00:00-03:00"
-  },
-  {
-   "t": "Dólar abre sessão desta segunda-feira, com investidores de olho na cúpula do G20",
-   "u": "https://g1.globo.com/economia/noticia/2026/12/14/dolar-ibovespa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:00:00-03:00"
-  },
-  {
-   "t": "Fiat Argo X tem visual diferentão, mas esbarra em espaço e consumo; veja os pontos fortes e fracos",
-   "u": "https://g1.globo.com/carros/noticia/2026/12/14/fiat-argo-x-tem-visual-diferentao-mas-esbarra-em-espaco-e-consumo-veja-os-pontos-fortes-e-fracos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:00:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T09:26",
+ "fontes_vistas_em": "2026-12-14T09:31",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 09:26",
+  "em": "2026-12-14 09:31",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
