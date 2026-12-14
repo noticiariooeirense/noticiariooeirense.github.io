@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T09:47:00-03:00",
+ "atualizado": "2026-12-14T09:54:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -857,10 +857,52 @@
  ],
  "nacional": [
   {
+   "t": "Pedestre morre após ser atropelado na Rodovia Francisco Alves Negrão",
+   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/14/pedestre-morre-apos-ser-atropelado-na-rodovia-francisco-alves-negrao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:51:00-03:00"
+  },
+  {
+   "t": "VÍDEO: parte do teto de creche desaba em Santa Maria, no DF",
+   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/14/video-parte-do-teto-de-creche-desaba-em-santa-maria-no-df.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:50:00-03:00"
+  },
+  {
+   "t": "Mercado eleva pela 4ª vez projeção para inflação em 2026, aponta Focus",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/mercado-eleva-pela-4a-vez-projecao-para-inflacao-em-2026-aponta-focus/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T09:49:00-03:00"
+  },
+  {
+   "t": "Basílica de Nossa Senhora do Pilar é reaberta após mais de dois anos fechada para restauração em MG",
+   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/14/basilica-de-nossa-senhora-do-pilar-e-reaberta-apos-mais-de-dois-anos-fechada-para-restauracao-em-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:48:00-03:00"
+  },
+  {
+   "t": "Ataque saudita a hospital no Iêmen mata sete pessoas, diz Houthis",
+   "u": "https://www.cnnbrasil.com.br/internacional/ataque-saudita-a-hospital-no-iemen-mata-sete-pessoas-diz-houthis/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T09:45:00-03:00"
+  },
+  {
    "t": "Menino de 11 anos é morto com tiro no peito na zona rural de Quebrangulo, em Alagoas",
    "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/14/menino-de-11-anos-e-morto-com-tiro-no-peito-na-zona-rural-de-quebrangulo-em-alagoas.ghtml",
    "f": "g1",
    "dt": "2026-12-14T09:45:00-03:00"
+  },
+  {
+   "t": "Casa Branca tenta ganhar tempo para travar investigações do Congresso",
+   "u": "https://www.cnnbrasil.com.br/internacional/casa-branca-tenta-ganhar-tempo-para-travar-investigacoes-do-congresso/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T09:44:00-03:00"
+  },
+  {
+   "t": "Taylor Swift está grávida? Travis Kelce alimenta rumores com reação",
+   "u": "https://www.cnnbrasil.com.br/pop/celebridades/taylor-swift-esta-gravida-travis-kelce-alimenta-rumores-com-reacao/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T09:43:00-03:00"
   },
   {
    "t": "Saúde dos pais: plano de saúde que cabe no bolso e tranquiliza toda a família",
@@ -935,6 +977,12 @@
    "dt": "2026-12-14T09:34:00-03:00"
   },
   {
+   "t": "STF tem 2 a 1 contra atuação de delegados em gabinetes de ministros",
+   "u": "https://www.cnnbrasil.com.br/politica/stf-julga-atuacao-de-delegados-em-gabinetes-de-ministros/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T09:33:00-03:00"
+  },
+  {
    "t": "Planta que captura insetos com pelos pegajosos confirma hipótese de 1875",
    "u": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2026/12/14/planta-que-captura-insetos-com-pelos-pegajosos-confirma-hipotese-de-1875.ghtml",
    "f": "g1",
@@ -959,6 +1007,18 @@
    "dt": "2026-12-14T09:32:00-03:00"
   },
   {
+   "t": "Roger Machado é internado após mal-estar e passa por cateterismo",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/roger-machado-e-internado-apos-mal-estar-e-passa-por-cateterismo/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T09:30:00-03:00"
+  },
+  {
+   "t": "Marcas que fazem parte da memória da casa brasileira",
+   "u": "https://www.cnnbrasil.com.br/comportamento/casa-e-decoracao/marcas-que-fazem-parte-da-memoria-da-casa-brasileira/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T09:30:00-03:00"
+  },
+  {
    "t": "Jovens desaparecem após embarcação virar na Barragem do Bitury, em Belo Jardim",
    "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/14/jovens-desaparecem-apos-embarcacao-virar-na-barragem-do-bitury-em-belo-jardim.ghtml",
    "f": "g1",
@@ -975,66 +1035,6 @@
    "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/14/acidente-com-carro-deixa-tres-mortos-e-tres-feridos-no-ceara.ghtml",
    "f": "g1",
    "dt": "2026-12-14T09:29:00-03:00"
-  },
-  {
-   "t": "Naufrágio no RS: bote, colete salva-vidas e outros fragmentos do barco são encontrados no mar; buscas chegam ao 4º dia",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/14/militares-buscam-pescadores-naufragio-internados-tramandai.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:29:00-03:00"
-  },
-  {
-   "t": "Peru declara emergência sanitária por surto de dengue associado a efeitos do El Niño",
-   "u": "https://g1.globo.com/saude/noticia/2026/12/14/peru-declara-emergencia-sanitaria-por-surto-de-dengue-associado-a-efeitos-do-el-nino.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:28:00-03:00"
-  },
-  {
-   "t": "Chuva no RS: estação de trem fica alagada após temporal e é interditada em Porto Alegre",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/14/chuva-no-rs-estacao-de-trem-trensurb-alagada-porto-alegre.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:28:00-03:00"
-  },
-  {
-   "t": "Restaurantes da Rua do Porto reabrem após nova cheia do Rio Piracicaba e comerciantes tentam recuperar perdas: 'mais lento'",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/14/restaurantes-da-rua-do-porto-reabrem-apos-nova-cheia-do-rio-piracicaba-e-comerciantes-tentam-recuperar-perdas-mais-lento.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:28:00-03:00"
-  },
-  {
-   "t": "Incêndio de grandes proporções atinge região da 25 de Março, em SP; acompanhe",
-   "u": "https://g1.globo.com/sp/sao-paulo/ao-vivo/fogo-25-marco.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:27:00-03:00"
-  },
-  {
-   "t": "Preso em saída temporária é detido suspeito de importunar sexualmente passageira que dormia em ônibus",
-   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/14/preso-em-saida-temporaria-e-detido-suspeito-de-importunar-sexualmente-passageira-que-dormia-em-onibus.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:27:00-03:00"
-  },
-  {
-   "t": "Ação em Delmiro Gouveia encerra ciclo de fiscalizações do TCE-AL",
-   "u": "https://g1.globo.com/al/alagoas/especial-publicitario/tribunal-de-contas-do-estado-de-alagoas/noticia/2026/12/14/acao-em-delmiro-gouveia-encerra-ciclo-de-fiscalizacoes-do-tce-al.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:27:00-03:00"
-  },
-  {
-   "t": "Estrelas de Jundiaí: veja famosos da TV e do esporte ligados à cidade",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/estrelas-de-jundiai-veja-famosos-da-tv-e-do-esporte-ligados-a-cidade.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:26:00-03:00"
-  },
-  {
-   "t": "Homem invade casa em Cabo Frio e diz à polícia que entrou para beber e descansar",
-   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/14/homem-invade-casa-em-cabo-frio-e-diz-a-policia-que-entrou-para-beber-e-descansar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:24:00-03:00"
-  },
-  {
-   "t": "Devido à fumaça e má qualidade do ar, Santarém prorroga suspensão de aulas presenciais na rede municipal",
-   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/14/devido-a-fumaca-e-ma-qualidade-do-ar-santarem-prorroga-suspensao-de-aulas-presenciais-na-rede-municipal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:24:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T09:47",
+ "fontes_vistas_em": "2026-12-14T09:54",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 09:47",
+  "em": "2026-12-14 09:54",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
