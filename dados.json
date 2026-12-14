@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T11:56:00-03:00",
+ "atualizado": "2026-12-14T12:03:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,84 @@
  ],
  "nacional": [
   {
+   "t": "Pinda tem 17 escolas premiadas pelo segundo ano consecutivo",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/prefeitura-de-pindamonhangaba/mais-noticias-pinda/noticia/2026/12/14/pinda-tem-17-escolas-premiadas-pelo-segundo-ano-consecutivo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T12:00:00-03:00"
+  },
+  {
+   "t": "Motociclista morre bater de frente com carro em rodovia de Regente Feijó",
+   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/14/batida-carro-e-moto.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:56:00-03:00"
+  },
+  {
+   "t": "Homem é encontrado morto em praça de Ariquemes, RO",
+   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/14/homem-e-encontrado-morto-em-praca-de-ariquemes-ro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:56:00-03:00"
+  },
+  {
+   "t": "Santos define Rainha, Princesa e Rei Momo para o Carnaval 2027",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/14/santos-define-rainha-princesa-e-rei-momo-para-o-carnaval-2027.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:56:00-03:00"
+  },
+  {
+   "t": "VÍDEO: astrônomo amador registra pico de chuva de meteoros mais intensa do ano no interior de SP",
+   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/14/video-astronomo-amador-registra-pico-de-chuva-de-meteoros-mais-intensa-do-ano-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:55:00-03:00"
+  },
+  {
+   "t": "Brasil lidera cirurgias plásticas no mundo",
+   "u": "https://g1.globo.com/pr/oeste-sudoeste/especial-publicitario/clinica-dr-kelson-kawamura/noticia/2026/12/14/brasil-lidera-cirurgias-plasticas-no-mundo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:55:00-03:00"
+  },
+  {
+   "t": "'Estou apagando aos poucos as 250 tatuagens feitas durante relacionamento abusivo com meu ex'",
+   "u": "https://g1.globo.com/saude/noticia/2026/12/14/estou-apagando-aos-poucos-as-250-tatuagens-feitas-durante-relacionamento-abusivo-com-meu-ex.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:54:00-03:00"
+  },
+  {
+   "t": "Quatro homicídios são registrados em Natal em menos de 24 horas",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/14/quatro-homicidios-sao-registrados-em-natal-em-menos-de-24-horas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:53:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: MG1 de segunda-feira, 14 de dezembro de 2026",
+   "u": "https://g1.globo.com/mg/minas-gerais/videos-mg1/playlist/videos-mg1-de-segunda-feira-14-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:52:00-03:00"
+  },
+  {
+   "t": "Barbeiro é encontrado morto após ser sequestrado em Salvador",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/14/homem-e-encontrado-morto-em-salvador.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:52:00-03:00"
+  },
+  {
+   "t": "VÍDEO: homem é preso escondido no forro de shopping após tentar furtar joalheria em Campo Grande",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/video-homem-e-preso-escondido-no-forro-de-shopping-apos-tentar-furtar-joalheria-em-campo-grande.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:52:00-03:00"
+  },
+  {
+   "t": "Justiça manda cinco réus a júri popular por morte de alagoano sequestrado com a familía em MT",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/justica-manda-cinco-reus-a-juri-popular-por-morte-de-alagoano-sequestrado-com-a-familia-em-mt.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:51:00-03:00"
+  },
+  {
+   "t": "Dona de berçário é indiciada por tortura após agredir crianças, em João Pessoa",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/14/dona-de-bercario-e-indiciada-por-tortura-apos-agredir-criancas-em-joao-pessoa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:51:00-03:00"
+  },
+  {
    "t": "Previsão de déficit primário em 2026 cai para R$ 52,7 bi no Prisma Fiscal",
    "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/previsao-de-deficit-primario-em-2026-cai-de-r-53369-bi-para-r-52791-bi-no-prisma-fiscal/",
    "f": "CNN Brasil",
@@ -911,6 +989,12 @@
    "dt": "2026-12-14T11:47:00-03:00"
   },
   {
+   "t": "Assista aos telejornais da TV Liberal",
+   "u": "https://g1.globo.com/pa/para/ao-vivo/assista-aos-telejornais-da-tv-liberal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:46:00-03:00"
+  },
+  {
    "t": "Assista ao Gazeta Meio Dia - edição regional",
    "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-gazeta-meio-dia-edicao-regional.ghtml",
    "f": "g1",
@@ -951,90 +1035,6 @@
    "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/14/falhas-na-prevencao-ao-assedio-no-combate-ao-nepotismo-e-na-seguranca-de-sistemas-levam-dmae-a-criar-plano-de-integridade.ghtml",
    "f": "g1",
    "dt": "2026-12-14T11:43:00-03:00"
-  },
-  {
-   "t": "Caso Icaraíma: esposas de suspeitos de matar quatro cobradores de dívidas são presas no Paraná; outras oito pessoas também foram detidas",
-   "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/14/caso-icaraima-esposas-de-suspeitos-sao-presas-no-parana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:38:00-03:00"
-  },
-  {
-   "t": "Chuva forte e ventos provocam queda de árvores em Resende",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/14/chuva-forte-e-ventos-provocam-queda-de-arvores-em-resende.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:38:00-03:00"
-  },
-  {
-   "t": "O que fazer em Cuiabá? Veja opções de lazer gratuitas para as férias escolares",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/o-que-fazer-em-cuiaba-veja-opcoes-de-lazer-gratuitas-para-as-ferias-escolares.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:38:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: Bom Dia Amazônia de segunda-feira, 14 de dezembro de 2026",
-   "u": "https://g1.globo.com/am/amazonas/playlist/videos-bom-dia-amazonia-de-segunda-feira-14-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:38:00-03:00"
-  },
-  {
-   "t": "TV Integração de Uberaba ao vivo: assista aos telejornais",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/ao-vivo/assista-ao-vivo-a-tv-integracao-de-uberaba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:37:00-03:00"
-  },
-  {
-   "t": "Israel fala em 'novo capítulo da relação' com o Brasil após saída de Netanyahu do poder",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/14/israel-fala-em-novo-capitulo-da-relacao-com-o-brasil-apos-saida-de-netanyahu-do-poder.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:37:00-03:00"
-  },
-  {
-   "t": "BNDES aprova R$ 403,4 bilhões para indústria em 4 anos e supera meta da NIB",
-   "u": "https://www.cnnbrasil.com.br/infra/bndes-aprova-r-4034-bilhoes-para-industria-em-4-anos-e-supera-meta-da-nib/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T11:36:00-03:00"
-  },
-  {
-   "t": "Assista ao EPTV1",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv1.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:36:00-03:00"
-  },
-  {
-   "t": "A infraestrutura invisível da expansão dos serviços no Brasil",
-   "u": "https://www.cnnbrasil.com.br/noticias/a-infraestrutura-invisivel-da-expansao-dos-servicos-no-brasil/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T11:35:00-03:00"
-  },
-  {
-   "t": "Cinco membros de grupo que usava ameaças para expandir tráfico são presos em Rorainópolis",
-   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/14/cinco-membros-de-grupo-que-usava-ameacas-para-expandir-trafico-sao-presos-em-rorainopolis.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:35:00-03:00"
-  },
-  {
-   "t": "Justiça manda intimar secretário de Saúde de após pacientes graves ficarem sem transferência",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/justica-manda-intimar-secretario-de-saude-de-apos-pacientes-graves-ficarem-sem-transferencia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:34:00-03:00"
-  },
-  {
-   "t": "EPTV 1 Piracicaba ao vivo",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/ao-vivo/eptv-1-piracicaba-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:32:00-03:00"
-  },
-  {
-   "t": "Fernando de Noronha não tem decoração natalina e programação de eventos",
-   "u": "https://g1.globo.com/pe/pernambuco/blog/viver-noronha/post/2026/12/14/fernando-de-noronha-nao-tem-decoracao-natalina-e-programacao-de-eventos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:32:00-03:00"
-  },
-  {
-   "t": "Resposta da PGR sobre relatórios da PF sobre ministros do STF deve ficar para fevereiro, após o recesso",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/14/resposta-da-pgr-sobre-relaorios-da-pf-sobre-ministros-do-stf-deve-ficar-para-fevereiro-apos-o-recesso.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:31:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T11:56",
+ "fontes_vistas_em": "2026-12-14T12:03",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 11:56",
+  "em": "2026-12-14 12:03",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
