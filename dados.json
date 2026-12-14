@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T17:26:00-03:00",
+ "atualizado": "2026-12-14T17:33:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,10 +857,76 @@
  ],
  "nacional": [
   {
+   "t": "Série do MG1 de Juiz de Fora sobre Lei de Execução Penal conquista prêmio do CNJ",
+   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/14/serie-do-mg1-de-juiz-de-fora-sobre-lei-de-execucao-penal-conquista-premio-do-cnj.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T17:30:00-03:00"
+  },
+  {
+   "t": "Conheça as 14 finalistas à Deusa do Ébano 2027",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/14/conheca-as-14-finalistas-a-deusa-do-ebano-2027.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T17:29:00-03:00"
+  },
+  {
+   "t": "Líderes mundiais participam da cúpula do G20, na Flórida",
+   "u": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T17:29:00-03:00"
+  },
+  {
+   "t": "Barco com três pescadores vira na entrada da Galeta de Ponta Negra, em Maricá",
+   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/14/barco-com-tres-pescadores-vira-na-entrada-da-galeta-de-ponta-negra-em-marica.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T17:27:00-03:00"
+  },
+  {
+   "t": "Sergio Moro completa escolha de secretariado do Paraná, entre eles a própria esposa, e comenta: 'Pessoas muito preparadas e técnicas'; veja lista de nomes",
+   "u": "https://g1.globo.com/pr/parana/noticia/2026/12/14/lista-secretarios-estaduais-governo-parana-sergio-moro-2027.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T17:26:00-03:00"
+  },
+  {
+   "t": "Servidor municipal morre e outro fica ferido após serem atropelados por carro em MG; veja VÍDEO",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/14/servidor-municipal-morre-e-outro-fica-ferido-apos-serem-atropelados-por-carro-em-mg-veja-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T17:25:00-03:00"
+  },
+  {
+   "t": "Em meio a fortes chuvas na Grande BH, Defesa Civil emite alerta severo por risco de vendavais, enxurradas e alagamentos",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/14/fortes-chuvas-na-grande-bh-alerta-defesa-civil-risco-de-vendavais-enxurradas-e-alagamentos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T17:25:00-03:00"
+  },
+  {
+   "t": "Engavetamento entre caminhões e carreta interdita Castello Branco em Sorocaba",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/engavetamento-entre-caminhoes-e-carreta-interdita-castello-branco-em-sorocaba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T17:24:00-03:00"
+  },
+  {
+   "t": "Chuva derruba árvores sobre carro e casa e provoca queda de postes em Vinhedo",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/14/chuva-derruba-arvores-sobre-carro-e-casa-e-provoca-queda-de-postes-em-vinhedo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T17:23:00-03:00"
+  },
+  {
+   "t": "Você fala, a IA faz: OpenAI lança ferramenta que controla o computador por voz e promete ser 26 vezes mais rápida que o ChatGPT",
+   "u": "https://g1.globo.com/tecnologia/noticia/2026/12/14/voce-fala-a-ia-faz-openai-lanca-ferramenta-que-controla-o-computador-por-voz-e-promete-ser-26-vezes-mais-rapida-que-o-chatgpt.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T17:23:00-03:00"
+  },
+  {
    "t": "Famosos lamentam a morte de Cacique Raoni, aos 94 anos",
    "u": "https://www.cnnbrasil.com.br/pop/celebridades/famosos-lamentam-a-morte-de-cacique-raoni-aos-94-anos/",
    "f": "CNN Brasil",
    "dt": "2026-12-14T17:23:00-03:00"
+  },
+  {
+   "t": "Nunes rebate vice, defende troca de gestora do Bilhete Único em SP e diz que sistema atual é 'muito ruim' no combate a fraudes",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/nunes-rebate-vice-defende-troca-de-gestora-do-bilhete-unico-em-sp-e-diz-que-sistema-atual-e-muito-ruim-no-combate-a-fraudes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T17:22:00-03:00"
   },
   {
    "t": "FBI derruba grupo hacker que teria atacado hospitais e escolas dos EUA",
@@ -969,72 +1035,6 @@
    "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/14/quadrilha-e-condenada-a-ate-171-anos-de-prisao-por-sequestros-e-extorsoes-no-interior-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-14T17:04:00-03:00"
-  },
-  {
-   "t": "Bertioga recebe festival com shows gratuitos de Turma do Pagode, Pixote, Mumuzinho e mais artistas; confira",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/14/bertioga-recebe-festival-com-shows-gratuitos-de-turma-do-pagode-pixote-mumuzinho-e-mais-artistas-confira.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T17:02:00-03:00"
-  },
-  {
-   "t": "Réveillon de Copacabana: 400 PMs são capacitados para prevenir desaparecimento de crianças",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/reveillon-de-copacabana-400-pms-sao-capacitados-para-prevenir-desaparecimento-de-criancas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T17:02:00-03:00"
-  },
-  {
-   "t": "Campanha Árvore Solidária torna Natal inesquecível para 160 alunos da Apae com doação de brinquedos em Rio Preto",
-   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/14/campanha-arvore-solidaria-torna-natal-inesquecivel-para-160-alunos-da-apae-com-doacao-de-brinquedos-em-rio-preto.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T17:01:00-03:00"
-  },
-  {
-   "t": "Mulher cai de árvore e é resgatada pelo helicóptero da PM em Campinas",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/14/mulher-cai-de-arvore-e-e-resgatada-pelo-helicoptero-da-pm-em-campinas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T17:00:00-03:00"
-  },
-  {
-   "t": "Análise: Discurso no G20 mostra que Putin não quer “meio-termo” com Ucrânia",
-   "u": "https://www.cnnbrasil.com.br/internacional/analise-discurso-no-g20-mostra-que-putin-nao-quer-meio-termo-com-ucrania/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T16:59:00-03:00"
-  },
-  {
-   "t": "Taxista fica gravemente ferido em batida com caminhão na BR-116, em Inhapim",
-   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/14/taxista-fica-gravemente-ferido-em-batida-com-caminhao-na-br-116-em-inhapim.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T16:59:00-03:00"
-  },
-  {
-   "t": "UFCG anuncia 208 novas vagas para professores e servidores técnico-administrativos",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/14/ufcg-anuncia-208-novas-vagas-para-professores-e-servidores-tecnico-administrativos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T16:57:00-03:00"
-  },
-  {
-   "t": "Nova subestação de energia vai beneficiar 180 mil clientes no Noroeste Fluminense",
-   "u": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/14/nova-subestacao-de-energia-vai-beneficiar-180-mil-clientes-no-noroeste-fluminense.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T16:57:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: JL1 de segunda-feira, 14 de dezembro de 2026",
-   "u": "https://g1.globo.com/pa/para/edicao/2026/12/14/videos-jl1-de-segunda-feira-14-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T16:56:00-03:00"
-  },
-  {
-   "t": "Bombeiros escavam tubulação de esgoto para salvar filhote de cachorro preso em MS",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/bombeiros-escavam-tubulacao-de-esgoto-para-salvar-filhote-de-cachorro-preso-em-ms.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T16:56:00-03:00"
-  },
-  {
-   "t": "Namorada e ex-companheiro são indiciados por armar emboscada e matar lavrador no Sul do ES",
-   "u": "https://g1.globo.com/es/espirito-santo/sul-es/noticia/2026/12/14/namorada-e-ex-companheiro-sao-indiciados-por-armar-emboscada-e-matar-lavrador-no-sul-do-es.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T16:54:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T17:26",
+ "fontes_vistas_em": "2026-12-14T17:33",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 17:26",
+  "em": "2026-12-14 17:33",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
