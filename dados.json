@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T10:23:00-03:00",
+ "atualizado": "2026-12-14T10:26:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -799,11 +799,25 @@
  "voz_t": "887a23b851",
  "urgente": [
   {
+   "t": "Dois foragidos da Justiça são presos durante operação policial no litoral do Maranhão",
+   "s": "Dois foragidos da Justiça são presos durante operação policial no litoral do Maranhão Divulgação/PCMA Dois foragidos da Justiça foram presos na manhã desta...",
+   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/14/dois-foragidos-da-justica-sao-presos-durante-operacao-policial-no-litoral-do-maranhao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:19:00-03:00"
+  },
+  {
    "t": "Polícia de cidade dos EUA renuncia após agressão de agente contra idosa",
    "s": "Todos os quatro agentes de Howe deixaram os cargos depois que um policial usou arma de choque e spray de pimenta em uma mulher de 70 anos",
    "u": "https://www.cnnbrasil.com.br/internacional/policia-de-cidade-dos-eua-renuncia-apos-agressao-de-agente-contra-idosa/",
    "f": "CNN Brasil",
    "dt": "2026-12-14T09:54:00-03:00"
+  },
+  {
+   "t": "Terremoto na China mata pelo menos 61 pessoas e danifica casas",
+   "s": "Um terremoto de magnitude 5,8 matou pelo menos 61 pessoas, feriu mais de 100 e danificou milhares de casas no noroeste da China nesta segunda-feira (14),...",
+   "u": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/terremoto-na-china-mata-pelo-menos-61-pessoas-e-danifica-casas",
+   "f": "Agência Brasil",
+   "dt": "2026-12-14T09:39:00-03:00"
   },
   {
    "t": "Acidente com carro deixa três mortos e três feridos no Ceará",
@@ -839,23 +853,21 @@
    "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/predio-em-chamas-esta-sob-risco-de-desabamento-proximo-25-de-marco",
    "f": "Agência Brasil",
    "dt": "2026-12-14T08:58:00-03:00"
-  },
-  {
-   "t": "Resumão diário #2264: STF retoma julgamento de regras da escala 5x2; Incêndio de grandes proporções na 25 de Março, em SP; Buscas por desaparecidos de naufrágio no RS e mais",
-   "s": "Supremo Tribunal Federal retoma o julgamento de quatro ações que discutem as regras para a implementação da escala de trabalho 5x2, com cinco dias de trabalho...",
-   "u": "https://g1.globo.com/podcast/resumao-diario/noticia/2026/12/14/resumao-diario-2264-stf-retoma-julgamento-de-regras-da-escala-5x2-incendio-de-grandes-proporcoes-na-25-de-marco-em-sp-buscas-por-desaparecidos-de-naufragio-no-rs-e-mais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T08:56:00-03:00"
-  },
-  {
-   "t": "Sérvia reforça segurança após explosão em complexo industrial; número de mortos sobe para 14",
-   "s": "Explosões em fábrica na Sérvia deixam 14 mortos A Sérvia reforçou a segurança em instalações-chave do país relacionadas à indústria e à Defesa após uma série...",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/14/servia-explosao-reforca-seguranca-mortos-sobe-para-14.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T08:53:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Dois foragidos da Justiça são presos durante operação policial no litoral do Maranhão",
+   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/14/dois-foragidos-da-justica-sao-presos-durante-operacao-policial-no-litoral-do-maranhao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:19:00-03:00"
+  },
+  {
+   "t": "Mulher morre em acidente de moto na Fernão Dias em Camanducaia, MG",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/14/mulher-morre-em-acidente-de-moto-na-fernao-dias-em-camanducaia-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T10:16:00-03:00"
+  },
   {
    "t": "Engavetamento entre cinco veículos causa congestionamento na Rodovia Anhanguera em Sumaré",
    "u": "https://g1.globo.com/sp/campinas-regiao/transito/noticia/2026/12/14/engavetamento-entre-cinco-veiculos-causa-congestionamento-na-rodovia-anhanguera-em-sumare.ghtml",
@@ -1023,18 +1035,6 @@
    "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/14/video-parte-do-teto-de-creche-desaba-em-santa-maria-no-df.ghtml",
    "f": "g1",
    "dt": "2026-12-14T09:50:00-03:00"
-  },
-  {
-   "t": "Mercado eleva pela 4ª vez projeção para inflação em 2026, aponta Focus",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/mercado-eleva-pela-4a-vez-projecao-para-inflacao-em-2026-aponta-focus/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T09:49:00-03:00"
-  },
-  {
-   "t": "Basílica de Nossa Senhora do Pilar é reaberta após mais de dois anos fechada para restauração em MG",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/14/basilica-de-nossa-senhora-do-pilar-e-reaberta-apos-mais-de-dois-anos-fechada-para-restauracao-em-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:48:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T10:23",
+ "fontes_vistas_em": "2026-12-14T10:26",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 10:23",
+  "em": "2026-12-14 10:26",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
