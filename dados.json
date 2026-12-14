@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T11:08:00-03:00",
+ "atualizado": "2026-12-14T11:16:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -799,6 +799,20 @@
  "voz_t": "8797136326",
  "urgente": [
   {
+   "t": "Colômbia inicia extradição de acusados de atentado a presidente",
+   "s": "Decisão foi anunciada pelo ministro da Justiça após tentativa de homicídio contra Abelardo de La Espriella",
+   "u": "https://www.cnnbrasil.com.br/internacional/colombia-inicia-extradicao-de-acusados-de-atentado-a-presidente/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T11:14:00-03:00"
+  },
+  {
+   "t": "Microsoft e Meta sofreram apagão generalizado; redes voltaram a funcionar",
+   "s": "Problemas na plataforma de nuvem Azure e em redes como Instagram e WhatsApp duraram poucas horas; maioria já voltou a funcionar normalmente",
+   "u": "https://www.cnnbrasil.com.br/economia/money/tecnologia/microsoft-e-meta-sofreram-apagao-generalizado-redes-voltaram-a-funcionar/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T10:54:00-03:00"
+  },
+  {
    "t": "Incêndio de grandes proporções atinge apartamento e prédio é evacuado em Uberlândia",
    "s": "Interior do imóvel atingido pelo incêndio Corpo de Bombeiros/Divulgação Um incêndio de grandes proporções atingiu um apartamento no bairro Jardim Botânico, em...",
    "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/14/incendio-de-grandes-proporcoes-atinge-apartamento-e-predio-e-evacuado-em-uberlandia.ghtml",
@@ -839,28 +853,98 @@
    "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/14/tres-pessoas-morrem-e-duas-ficam-feridas-apos-acidente-na-br-364-em-ro.ghtml",
    "f": "g1",
    "dt": "2026-12-14T10:09:00-03:00"
-  },
-  {
-   "t": "Incêndio de grandes proporções atinge região da 25 de Março, em SP; acompanhe",
-   "s": "Incêndio de grandes proporções atinge região da 25 de Março, em SP; acompanhe Quatro imóveis foram atingidos pelas chamas e um prédio de sete andares corre...",
-   "u": "https://g1.globo.com/sp/sao-paulo/ao-vivo/fogo-25-marco.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:06:00-03:00"
-  },
-  {
-   "t": "Polícia de cidade dos EUA renuncia após agressão de agente contra idosa",
-   "s": "Todos os quatro agentes de Howe deixaram os cargos depois que um policial usou arma de choque e spray de pimenta em uma mulher de 70 anos",
-   "u": "https://www.cnnbrasil.com.br/internacional/policia-de-cidade-dos-eua-renuncia-apos-agressao-de-agente-contra-idosa/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T09:54:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Colômbia inicia extradição de acusados de atentado a presidente",
+   "u": "https://www.cnnbrasil.com.br/internacional/colombia-inicia-extradicao-de-acusados-de-atentado-a-presidente/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T11:14:00-03:00"
+  },
+  {
+   "t": "O dia prometia ser o melhor da minha carreira, mas então veio o diagnóstico inesperado de câncer; veja relato de jornalista",
+   "u": "https://www.cnnbrasil.com.br/curiosidades/o-dia-prometia-ser-o-melhor-da-minha-carreira-mas-entao-veio-o-diagnostico-inesperado-de-cancer-veja-relato-de-jornalista/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T11:14:00-03:00"
+  },
+  {
+   "t": "'Meu pai não fala mais comigo': mulher contrai dívida de R$ 2 milhões após golpe das bolsas de luxo",
+   "u": "https://g1.globo.com/fantastico/noticia/2026/12/14/meu-pai-nao-fala-mais-comigo-mulher-contrai-divida-de-r-2-milhoes-apos-golpe-das-bolsas-de-luxo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:13:00-03:00"
+  },
+  {
+   "t": "Caminhonete atropela criança e três adolescentes em praia do litoral de SP",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/14/caminhonete-atropela-crianca-e-tres-adolescentes-em-praia-do-litoral-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:12:00-03:00"
+  },
+  {
+   "t": "Adolescente suspeito de render dono de concessionária com arma durante roubo de carro é apreendido em Teresina",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/adolescente-apreendido-teresina.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:10:00-03:00"
+  },
+  {
+   "t": "Cursinho pré-vestibular abre 80 vagas gratuitas para alunos de baixa renda em Jundiaí",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/cursinho-pre-vestibular-abre-80-vagas-gratuitas-para-alunos-de-baixa-renda-em-jundiai.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:08:00-03:00"
+  },
+  {
+   "t": "Política externa do Lula 4 mira relação com EUA e atuação na África",
+   "u": "https://www.cnnbrasil.com.br/politica/politica-externa-do-lula-4-mira-relacao-com-eua-e-atuacao-na-africa/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T11:08:00-03:00"
+  },
+  {
+   "t": "Domingo sem cobradores de ônibus: g1 explica as principais dúvidas sobre a mudança no transporte de Salvador",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/14/domingo-sem-cobradores-de-onibus-g1-explica-as-principais-duvidas-sobre-a-mudanca-no-transporte-de-salvador.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:07:00-03:00"
+  },
+  {
+   "t": "Empresários veem inflação maior e pioram previsões para PIB, aponta BC",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/empresarios-veem-inflacao-maior-e-pioram-previsoes-para-pib-aponta-bc/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T11:06:00-03:00"
+  },
+  {
+   "t": "Casal de antas é flagrado 'namorando' em Foz do Iguaçu (PR); veja vídeo",
+   "u": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2026/12/14/casal-de-antas-e-flagrado-namorando-em-foz-do-iguacu-pr-veja-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:06:00-03:00"
+  },
+  {
+   "t": "Quando começam as chuvas no Piauí? Veja o que diz a previsão para o início do período chuvoso em todo o estado",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/quando-comecam-chuvas-piaui-previsao-periodo-chuvoso.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:05:00-03:00"
+  },
+  {
+   "t": "Moradores de bairros de Belém enfrentam altas temperaturas sem água nas torneiras",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/14/moradores-de-bairros-de-belem-enfrentam-altas-temperaturas-sem-agua-nas-torneiras.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:05:00-03:00"
+  },
+  {
+   "t": "Queda de árvore derruba poste, atinge rede elétrica e interdita Estrada dos Frades, em Teresópolis",
+   "u": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/14/queda-de-arvore-derruba-poste-atinge-rede-eletrica-e-interdita-estrada-dos-frades-em-teresopolis.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:03:00-03:00"
+  },
   {
    "t": "Fazendeiro é preso por abate clandestino de gado em local tomado por urubus em MS; Veja fotos",
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/fazendeiro-e-preso-por-abate-clandestino-de-gado-em-local-tomado-por-urubus-em-ms.ghtml",
    "f": "g1",
    "dt": "2026-12-14T11:00:00-03:00"
+  },
+  {
+   "t": "Aviões comerciais poderão voar alinhados como voam os gansos em até uma década; entenda como funcionaria",
+   "u": "https://www.cnnbrasil.com.br/ciencia/avioes-comerciais-poderao-voar-alinhados-como-voam-os-gansos-em-ate-uma-decada-entenda-como-funcionaria/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T10:59:00-03:00"
   },
   {
    "t": "Investigado por fornecer munições a facções criminosas comprou 17 mil projéteis em menos de 4 meses",
@@ -875,6 +959,12 @@
    "dt": "2026-12-14T10:56:00-03:00"
   },
   {
+   "t": "Mega da Virada 2026: Veja quais os números mais sorteados desde a 1ª edição",
+   "u": "https://www.cnnbrasil.com.br/economia/seu-bolso/loterias/mega-da-virada-2026-veja-quais-os-numeros-mais-sorteados-desde-a-1a-edicao/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T10:55:00-03:00"
+  },
+  {
    "t": "Classificados do Edimilson: veja as vagas de emprego da semana de 14 a 18 de dezembro",
    "u": "https://g1.globo.com/rj/rio-de-janeiro/blog/edimilson-avila/post/2026/12/14/classificados-do-edimilson-veja-as-vagas-de-emprego-da-semana-de-14-a-18-de-dezembro.ghtml",
    "f": "g1",
@@ -885,6 +975,12 @@
    "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/14/pai-e-preso-por-suspeita-de-estupro-de-vulneravel-apos-mae-rastrear-celular-e-encontrar-filha-de-11-anos-saindo-de-motel-em-manaus.ghtml",
    "f": "g1",
    "dt": "2026-12-14T10:55:00-03:00"
+  },
+  {
+   "t": "Microsoft e Meta sofreram apagão generalizado; redes voltaram a funcionar",
+   "u": "https://www.cnnbrasil.com.br/economia/money/tecnologia/microsoft-e-meta-sofreram-apagao-generalizado-redes-voltaram-a-funcionar/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T10:54:00-03:00"
   },
   {
    "t": "UFCG vai abrir mais de 4 mil vagas no Sisu 2027",
@@ -939,102 +1035,6 @@
    "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/14/jovem-de-19-anos-morre-em-colisao-entre-motos-no-interior-do-ceara.ghtml",
    "f": "g1",
    "dt": "2026-12-14T10:47:00-03:00"
-  },
-  {
-   "t": "Gêmeos de grupo de pagode são indiciados por estupro de vulnerável em MG",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/14/gemeos-de-grupo-de-pagode-sao-indiciados-por-estupro-de-vulneravel-em-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:46:00-03:00"
-  },
-  {
-   "t": "Brasil tem 9,4 milhões de condutores com mais de 70 anos registrados, 57% a mais que há cinco anos",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/14/condutores-idosos-brasil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:45:00-03:00"
-  },
-  {
-   "t": "Jovem que deu voadora em idoso bebia com a vítima antes da agressão; suspeito teve a prisão decretada",
-   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/14/jovem-que-deu-voadora-em-idoso-bebia-com-a-vitima-antes-da-agressao-suspeito-teve-a-prisao-decretada.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:45:00-03:00"
-  },
-  {
-   "t": "Homem é preso suspeito de matar namorada afogada em piscina após discussão no interior de SP",
-   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/14/homem-e-preso-suspeito-de-matar-namorada-afogada-em-piscina-apos-discussao-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:44:00-03:00"
-  },
-  {
-   "t": "Homem ateia fogo em casa após filha anunciar que iria morar com a mãe e sofre acidente durante fuga em Cachoeiro",
-   "u": "https://g1.globo.com/es/espirito-santo/sul-es/noticia/2026/12/14/homem-ateia-fogo-em-casa-apos-filha-anunciar-que-iria-morar-com-a-mae-e-sofre-acidente-durante-fuga-em-cachoeiro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:44:00-03:00"
-  },
-  {
-   "t": "Campanha de Natal que arrecada presentes para idosos termina hoje em Campo Grande",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/campanha-de-natal-que-arrecada-presentes-para-idosos-termina-hoje-em-campo-grande.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:43:00-03:00"
-  },
-  {
-   "t": "Governo Lula tem avaliação negativa maior que positiva em 8 de 9 áreas, aponta Ipsos-Ipec",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/14/avaliacao-governo-lula-areas-ipsos-ipec.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:43:00-03:00"
-  },
-  {
-   "t": "Idoso morre atropelado por caminhonete na BR-135, em Curvelo",
-   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/14/idoso-morre-atropelado-por-caminhonete-na-br-135-em-curvelo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:43:00-03:00"
-  },
-  {
-   "t": "Cuiabá é a capital menos desigual do Brasil, aponta IBGE",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/cuiaba-e-a-capital-menos-desigual-do-brasil-aponta-ibge.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:42:00-03:00"
-  },
-  {
-   "t": "Thiago Monteiro anuncia aposentadoria e João Fonseca reage: “Monstro”",
-   "u": "https://www.cnnbrasil.com.br/esportes/tenis/thiago-monteiro-anuncia-aposentadoria-e-joao-fonseca-reage-monstro/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T10:42:00-03:00"
-  },
-  {
-   "t": "Motoristas são resgatados após batida entre carros na Avenida do Povo, em Taubaté",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/14/motoristas-sao-resgatados-apos-batida-entre-carros-na-avenida-do-povo-em-taubate.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:41:00-03:00"
-  },
-  {
-   "t": "Ciclista fica em estado grave após ser atingido por carro e cair em córrego em Ribeirão Preto, SP",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/14/ciclista-fica-em-estado-grave-apos-ser-atingido-por-carro-e-cair-em-corrego-em-ribeirao-preto-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:41:00-03:00"
-  },
-  {
-   "t": "Enquete da TV Integração: O que não pode faltar em uma decoração de Natal?",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/14/enquete-da-tv-integracao-o-que-nao-pode-faltar-em-uma-decoracao-de-natal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:40:00-03:00"
-  },
-  {
-   "t": "Cinco trechos de rodovias são liberados após chuvas em MS; veja quais",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/cinco-trechos-de-rodovias-sao-liberados-apos-chuvas-em-ms-veja-quais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:39:00-03:00"
-  },
-  {
-   "t": "Ataque a tiros em bar deixa um morto e três feridos no interior de SP",
-   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/14/ataque-a-tiros-em-bar-deixa-um-morto-e-tres-feridos-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:38:00-03:00"
-  },
-  {
-   "t": "Israel sinaliza retomar diálogo com Brasil após saída de Netanyahu",
-   "u": "https://www.cnnbrasil.com.br/internacional/israel-sinaliza-retomar-dialogo-com-brasil-apos-saida-de-netanyahu/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T10:38:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T11:08",
+ "fontes_vistas_em": "2026-12-14T11:16",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 11:08",
+  "em": "2026-12-14 11:16",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
