@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T18:35:00-03:00",
+ "atualizado": "2026-12-14T18:39:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,42 @@
  ],
  "nacional": [
   {
+   "t": "Dr. Daniel anuncia jornalista Inara Soares para comandar Secretaria de Comunicação do Pará",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/14/dr-daniel-anuncia-jornalista-inara-soares-para-comandar-secretaria-de-comunicacao-do-para.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T18:36:00-03:00"
+  },
+  {
+   "t": "Festival diz ter sido 'pego de surpresa' e mantém evento para mesmo dia e local de show do Wu-Tang Clan em SP",
+   "u": "https://g1.globo.com/pop-arte/noticia/2026/12/14/festival-diz-ter-sido-pego-de-surpresa-e-mantem-evento-para-mesmo-dia-e-local-de-show-do-wu-tang-clan-em-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T18:34:00-03:00"
+  },
+  {
+   "t": "Vereador e agente licenciado da PF que aparece em vídeo imobilizando companheira tem mandato cassado em Marília",
+   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/14/vereador-e-agente-licenciado-da-pf-que-aparece-em-video-imobilizando-companheira-tem-mandato-cassado-em-marilia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T18:33:00-03:00"
+  },
+  {
+   "t": "Carga com 30 tipos de remédios sem registro é apreendida em táxi no interior do Acre",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/14/carga-com-30-tipos-de-remedios-sem-registro-e-apreendida-em-taxi-no-interior-do-acre.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T18:32:00-03:00"
+  },
+  {
+   "t": "Com foco no combate ao feminicídio, MP lança 15º Prêmio de Jornalismo no Acre",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/14/com-foco-no-combate-ao-feminicidio-mp-lanca-15o-premio-de-jornalismo-no-acre.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T18:32:00-03:00"
+  },
+  {
+   "t": "Famílias de assentamentos ficam isoladas após enxurrada engolir trecho da MS-180",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/familias-de-assentamentos-ficam-isoladas-apos-enchurrada-abrir-buraco-na-ms-180.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T18:32:00-03:00"
+  },
+  {
    "t": "'A gente está disposto a cooperar', diz Tarcísio ao elogiar novo Ministério da Segurança Pública de Lula",
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/a-gente-esta-disposto-a-cooperar-diz-tarcisio-ao-elogiar-novo-ministerio-da-seguranca-publica-de-lula.ghtml",
    "f": "g1",
@@ -999,42 +1035,6 @@
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/acidentes-deixam-quatro-feridos-e-tumultuam-transito-na-regiao-do-industrial-em-campo-grande.ghtml",
    "f": "g1",
    "dt": "2026-12-14T18:03:00-03:00"
-  },
-  {
-   "t": "Siga o EPTV 2 Ribeirão e Franca",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T18:02:00-03:00"
-  },
-  {
-   "t": "Homem é morto a tiros e esposa é presa em flagrante com arma em MG; polícia descarta participação no crime",
-   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/14/homem-e-morto-a-tiros-e-esposa-e-presa-em-flagrante-com-arma-em-mg-policia-descarta-participacao-no-crime.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T18:01:00-03:00"
-  },
-  {
-   "t": "Com tomate nas 'alturas' e só o leite em queda, cesta básica em Campinas se aproxima de R$ 1 mil",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/14/com-tomate-nas-alturas-e-so-o-leite-em-queda-cesta-basica-em-campinas-se-aproxima-de-r-1-mil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T18:01:00-03:00"
-  },
-  {
-   "t": "Vigilante teve mãos queimadas em grande incêndio na 25 de Março, em SP",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/vigilante-teve-maos-queimadas-em-grande-incendio-na-25-de-marco-em-sp/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T18:00:00-03:00"
-  },
-  {
-   "t": "Você sabe se proteger das fraudes bancárias? Veja como identificar golpes",
-   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/voce-sabe-se-proteger-das-fraudes-bancarias-veja-como-identificar-golpes/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T18:00:00-03:00"
-  },
-  {
-   "t": "UNITAU EAD oferece flexibilidade para conciliar estudos e rotina profissional",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/unitau/universidade-do-futuro-unitau/noticia/2026/12/14/unitau-ead-oferece-flexibilidade-para-conciliar-estudos-e-rotina-profissional.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T18:00:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T18:35",
+ "fontes_vistas_em": "2026-12-14T18:39",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 18:35",
+  "em": "2026-12-14 18:39",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
