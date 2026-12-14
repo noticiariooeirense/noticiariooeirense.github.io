@@ -1,6 +1,23 @@
 {
- "atualizado": "2026-12-14T15:30:00-03:00",
+ "atualizado": "2026-12-14T15:36:00-03:00",
  "noticias": [
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-14",
+   "h": "15h31",
+   "t": "Nathi é campeã catarinense de xadrez Sub-14 e fica entre as dez melhores no adulto",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "Testo Notícias",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSF9iYzZQakJqY3JVLXpDM1ZvNGxkZldKUnBLdzRyRTZNYkxHeWdlUmM1OG1HRm52Z252YWVOY0hiWTBETnpRaDBpdlYzbW42TlRwczdtZEJFRkdXV0pkdjNrLWNvMHFwbW9Na2pwei01YkpGMldzWHFQb2pxclR6c1o4MTNydHQ1SGk3elhfbUd1cW9XSS1ZUkpxOVlSZV9LSm0tSUtkRVJoN0ctblZvbkpWcXVaUWozczBuZDR6RQ?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 138,
+   "p": "n/138-nathi-e-campea-catarinense-de-xadrez-sub-14-e-fica-entre-as-dez-melhor.html",
+   "pi": "n/138-a2.jpg",
+   "ig": "n/138-ig.jpg",
+   "sv": "n/138.svg"
+  },
   {
    "c": "Esporte",
    "lo": 0,
@@ -67,23 +84,6 @@
    "pi": "n/133-a2.jpg",
    "ig": "n/133-ig.jpg",
    "sv": "n/133.svg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-14",
-   "h": "10h45",
-   "t": "Alexandr Fier conquista em Teresina o sexto título brasileiro de xadrez absoluto",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "Folha Piauí",
-   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWmtPMFFsSDBHWDlmOHc0R0o0S2E4VE1kZ3prNTU5b19xU3ZUQVlOOENGXzN0Z1dMR0V3dkpHX1lJeEJHMS1wUjZqVG9tdXc5N0VQU1dydFM5bGxrRGlMRVo1dG1jcWdDQXZZZWhUTTVURC15TW56T0VzV2pRaS1kbWtmaDYtUUtNOEkzVlZMZzUwVjhub3JmVS1CWGRESE40dEdWdzZxWEJVMms?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 130,
-   "p": "n/130-alexandr-fier-conquista-em-teresina-o-sexto-titulo-brasileiro-de-xadre.html",
-   "pi": "n/130-a2.jpg",
-   "ig": "n/130-ig.jpg",
-   "sv": "n/130.svg"
   },
   {
    "c": "Política",
@@ -857,6 +857,12 @@
  ],
  "nacional": [
   {
+   "t": "Homem é baleado e morre em calçada na Zona Sul de Teresina",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/homem-morto-teresina.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T15:29:00-03:00"
+  },
+  {
    "t": "'Minha primeira experiência foi essa': sobrevivente de naufrágio no RS era estreante na pesca de atum em alto-mar",
    "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/14/sobrevivente-naufragio-rs-pesca-atum.ghtml",
    "f": "g1",
@@ -1019,20 +1025,14 @@
    "dt": "2026-12-14T15:01:00-03:00"
   },
   {
+   "t": "Adolescente morre após acidente envolvendo moto em Panorama",
+   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/14/adolescentes-sao-socorridos-apos-acidente-envolvendo-moto-em-panorama.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T15:00:00-03:00"
+  },
+  {
    "t": "Cuidados Paliativos aproximam aluno da UNITAU da prática humanizada no HC-USP",
    "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/unitau/universidade-do-futuro-unitau/noticia/2026/12/14/cuidados-paliativos-aproximam-aluno-da-unitau-da-pratica-humanizada-no-hc-usp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T15:00:00-03:00"
-  },
-  {
-   "t": "Marca catarinense de chocolates apresenta coleção de Natal com sabores do Brasil",
-   "u": "https://g1.globo.com/sc/santa-catarina/especial-publicitario/gaafer/noticia/2026/12/14/marca-catarinense-de-chocolates-apresenta-colecao-de-natal-com-sabores-do-brasil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T15:00:00-03:00"
-  },
-  {
-   "t": "Inmet emite avisos para calor extremo, tempestades e baixa umidade; ventos podem chegar a 100 km/h",
-   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/14/inmet-emite-avisos-para-calor-extremo-tempestades-e-baixa-umidade-ventos-podem-chegar-a-100-kmh.ghtml",
    "f": "g1",
    "dt": "2026-12-14T15:00:00-03:00"
   }
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T15:30",
+ "fontes_vistas_em": "2026-12-14T15:36",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 15:30",
+  "em": "2026-12-14 15:36",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
