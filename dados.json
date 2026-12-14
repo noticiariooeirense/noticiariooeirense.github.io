@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T20:49:00-03:00",
+ "atualizado": "2026-12-14T20:56:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,18 @@
  ],
  "nacional": [
   {
+   "t": "Resultados das Loterias Caixa",
+   "u": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T20:51:00-03:00"
+  },
+  {
+   "t": "Três homens ficam feridos após carro bater de frente contra árvore no bairro Diamantino, em Santarém",
+   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/14/tres-homens-ficam-feridos-apos-carro-bater-de-frente-contra-arvore-no-bairro-diamantino-em-santarem.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T20:51:00-03:00"
+  },
+  {
    "t": "Teresina terá emissão gratuita de segunda via de documentos e atendimento jurídico nesta terça (15)",
    "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/teresina-emissao-documentos-atendimento-juridico.ghtml",
    "f": "g1",
@@ -947,6 +959,12 @@
    "dt": "2026-12-14T20:15:00-03:00"
   },
   {
+   "t": "Imprensa internacional destaca legado de Raoni na defesa da Amazônia",
+   "u": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/imprensa-internacional-destaca-legado-de-raoni-na-defesa-da-amazonia",
+   "f": "Agência Brasil",
+   "dt": "2026-12-14T20:11:00-03:00"
+  },
+  {
    "t": "Fiscalização encontra estruturas precárias e falta de profissionais em abrigos para idosos no Tocantins",
    "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/14/fiscalizacao-encontra-estruturas-precarias-e-falta-de-profissionais-em-abrigos-para-idosos-no-tocantins.ghtml",
    "f": "g1",
@@ -1017,24 +1035,6 @@
    "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/homem-e-preso-por-violencia-domestica-suspeito-de-esfaquear-mulher-em-itatiba.ghtml",
    "f": "g1",
    "dt": "2026-12-14T20:01:00-03:00"
-  },
-  {
-   "t": "Vídeo: criminosos atiram pelo menos 24 vezes contra casa no interior do Ceará",
-   "u": "https://g1.globo.com/ce/ceara/cariri/noticia/2026/12/14/video-criminosos-atiram-contra-casa-no-interior-do-ceara.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T20:01:00-03:00"
-  },
-  {
-   "t": "Construção civil do DF contesta intenção do governo de substituir secretaria por agência; veja carta",
-   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/14/construcao-civil-do-df-contesta-intencao-do-governo-de-substituir-secretaria-por-agencia-veja-carta.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T20:01:00-03:00"
-  },
-  {
-   "t": "Comércio varejista de cinco cidades do Alto Tietê tem escala 6x1 no fim do ano",
-   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/14/comercio-varejista-de-cinco-cidades-do-alto-tiete-tem-escala-6x1-no-fim-do-ano.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T19:58:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T20:49",
+ "fontes_vistas_em": "2026-12-14T20:56",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 20:49",
+  "em": "2026-12-14 20:56",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
