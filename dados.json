@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T15:36:00-03:00",
+ "atualizado": "2026-12-14T15:43:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,36 @@
  ],
  "nacional": [
   {
+   "t": "Incêndio destrói salas da Câmara de Vereadores do município de Serra do Navio, no AP",
+   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/14/incendio-destroi-camara-de-vereadores-do-municipio-de-serra-do-navio-no-ap.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T15:37:00-03:00"
+  },
+  {
+   "t": "'Obrigado por tudo': neto que acompanhava Cacique Raoni lamenta morte de liderança indígena em MT",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/obrigado-por-tudo-neto-que-acompanhava-cacique-raoni-lamenta-morte-de-lideranca-indigena-em-mt.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T15:35:00-03:00"
+  },
+  {
+   "t": "Estudo revela bairros com maiores proporções de moradores brancos e negros em Teresina; veja quais",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/bairros-proporcoes-brancos-e-negros-teresina.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T15:35:00-03:00"
+  },
+  {
+   "t": "Hospital Erasto Gaertner alcança 39ª posição em ranking latino-americano",
+   "u": "https://g1.globo.com/pr/parana/especial-publicitario/hospital-erasto-gaetner-complexo-hospital-erasto-gaertner/noticia/2026/12/14/hospital-erasto-gaertner-alcanca-39a-posicao-em-ranking-latino-americano.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T15:35:00-03:00"
+  },
+  {
+   "t": "Jovem de 18 anos suspeito de furtar caminhonete morre em confronto com DOF em rodovia de MS",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/jovem-de-18-anos-suspeito-de-furtar-caminhonete-morre-em-confronto-com-dof-em-rodovia-de-ms.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T15:32:00-03:00"
+  },
+  {
    "t": "Homem é baleado e morre em calçada na Zona Sul de Teresina",
    "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/homem-morto-teresina.ghtml",
    "f": "g1",
@@ -1005,36 +1035,6 @@
    "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/14/jovem-morre-afogado-ao-tentar-socorrer-familia-que-caiu-de-jet-ski-em-balneario-no-interior-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-14T15:03:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: AB1 de segunda-feira, 14 de dezembro de 2026",
-   "u": "https://g1.globo.com/al/alagoas/edicao/2026/12/14/videos-ab1-de-segunda-feira-14-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T15:02:00-03:00"
-  },
-  {
-   "t": "Cadastro para programas habitacionais de Teresina já reúne 22 mil famílias e passa a ser permanente",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/cadastro-para-programas-habitacionais-de-teresina.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T15:02:00-03:00"
-  },
-  {
-   "t": "Cacique Raoni volta a ser internado com quadro grave de infecção em MT",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/cacique-raoni-volta-a-ser-internado-com-quadro-grave-de-infeccao-em-mt.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T15:01:00-03:00"
-  },
-  {
-   "t": "Adolescente morre após acidente envolvendo moto em Panorama",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/14/adolescentes-sao-socorridos-apos-acidente-envolvendo-moto-em-panorama.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T15:00:00-03:00"
-  },
-  {
-   "t": "Cuidados Paliativos aproximam aluno da UNITAU da prática humanizada no HC-USP",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/unitau/universidade-do-futuro-unitau/noticia/2026/12/14/cuidados-paliativos-aproximam-aluno-da-unitau-da-pratica-humanizada-no-hc-usp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T15:00:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T15:36",
+ "fontes_vistas_em": "2026-12-14T15:43",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 15:36",
+  "em": "2026-12-14 15:43",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
