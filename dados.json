@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T19:33:00-03:00",
+ "atualizado": "2026-12-14T19:34:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -893,6 +893,18 @@
    "dt": "2026-12-14T19:24:00-03:00"
   },
   {
+   "t": "Polícia mira grupo suspeito de levar bilhetes do PCC a presos no DF",
+   "u": "https://www.cnnbrasil.com.br/nacional/centro-oeste/df/policia-mira-grupo-suspeito-de-levar-bilhetes-do-pcc-a-presos-no-df/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T19:23:00-03:00"
+  },
+  {
+   "t": "Autoridades citam desafio fiscal e oportunidades para infraestrutura em MG",
+   "u": "https://www.cnnbrasil.com.br/infra/autoridades-citam-desafio-fiscal-e-oportunidades-para-infraestrutura-em-mg/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T19:20:00-03:00"
+  },
+  {
    "t": "Prefeitura de MS decreta emergência após chuvas destruírem estradas e isolarem comunidades",
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/prefeitura-de-ms-decreta-emergencia-apos-chuvas-destruirem-estradas-e-isolarem-comunidades.ghtml",
    "f": "g1",
@@ -917,10 +929,22 @@
    "dt": "2026-12-14T19:16:00-03:00"
   },
   {
+   "t": "Demanda empresarial por crédito cai 0,5% em outubro, diz Serasa Experian",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/demanda-empresarial-por-credito-cai-05-em-outubro-diz-serasa-experian/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T19:15:00-03:00"
+  },
+  {
    "t": "Operação Natal Seguro fiscaliza peso e certificação de produtos de fim de ano no Amapá",
    "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/14/operacao-natal-seguro-fiscaliza-peso-e-certificacao-de-produtos-de-fim-de-ano-no-amapa.ghtml",
    "f": "g1",
    "dt": "2026-12-14T19:14:00-03:00"
+  },
+  {
+   "t": "EUA e México não assinarão acordo comercial no G20, diz Sheinbaum",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/eua-e-mexico-nao-assinarao-acordo-comercial-no-g20-diz-sheinbaum/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T19:12:00-03:00"
   },
   {
    "t": "Operação em Altamira prende suspeito de envolvimento no assassinato de vendedor de lanches",
@@ -1011,30 +1035,6 @@
    "u": "https://www.cnnbrasil.com.br/infra/bndes-aprova-r-746-milhoes-para-producao-de-cloreto-de-potassio-em-sergipe/",
    "f": "CNN Brasil",
    "dt": "2026-12-14T18:58:00-03:00"
-  },
-  {
-   "t": "O que se sabe sobre acidente que matou seis pessoas da mesma família em Entre Rios, na Bahia",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/14/o-que-se-sabe-sobre-acidente-que-matou-seis-pessoas-da-mesma-familia-na-ba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T18:58:00-03:00"
-  },
-  {
-   "t": "“Não tenho nada”: ex-Palmeiras relata dificuldades financeiras e pede ajuda",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/nao-tenho-nada-ex-palmeiras-relata-dificuldades-financeiras-e-pede-ajuda/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T18:57:00-03:00"
-  },
-  {
-   "t": "Preço da carne de primeira sobe mais de 19% em um ano e quilo chega a quase R$ 65 em Belém",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/14/preco-da-carne-de-primeira-sobe-mais-de-19percent-em-um-ano-e-quilo-chega-a-quase-r-65-em-belem.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T18:57:00-03:00"
-  },
-  {
-   "t": "Adolescente de 17 anos acusado de matar chinês no metrô de Nova York será julgado como adulto",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/14/adolescente-de-17-anos-acusado-de-matar-chines-no-metro-de-nova-york-sera-julgado-como-adulto.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T18:55:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T19:33",
+ "fontes_vistas_em": "2026-12-14T19:34",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 19:33",
+  "em": "2026-12-14 19:34",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
