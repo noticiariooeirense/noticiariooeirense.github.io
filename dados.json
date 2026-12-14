@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T11:49:00-03:00",
+ "atualizado": "2026-12-14T11:56:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,54 @@
  ],
  "nacional": [
   {
+   "t": "Previsão de déficit primário em 2026 cai para R$ 52,7 bi no Prisma Fiscal",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/previsao-de-deficit-primario-em-2026-cai-de-r-53369-bi-para-r-52791-bi-no-prisma-fiscal/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T11:51:00-03:00"
+  },
+  {
+   "t": "Chuva forte provoca alagamentos e destruição em casas de Areado, MG",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/14/chuva-forte-provoca-alagamentos-e-destruicao-em-casas-de-areado-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:49:00-03:00"
+  },
+  {
+   "t": "Polícia investiga bando especializado em golpes da maquininha; turista perdeu R$ 44 mil ao comprar bebida de R$ 20",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/policia-investiga-golpe-da-maquininha-contra-turista.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:49:00-03:00"
+  },
+  {
+   "t": "Serasa Experian ajuda empresas a decidir sobre crédito",
+   "u": "https://www.cnnbrasil.com.br/branded-content/nacional/serasa-experian-ajuda-empresas-a-decidir-sobre-credito/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T11:49:00-03:00"
+  },
+  {
+   "t": "Engavetamento deixa duas pessoas feridas na Avenida Ivo do Prado em Aracaju",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/14/engavetamento-feridas-ivo-do-prado-em-aracaju.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:48:00-03:00"
+  },
+  {
+   "t": "Assista ao JRO1 desta segunda-feira, 14",
+   "u": "https://g1.globo.com/ro/rondonia/ao-vivo/assista-ao-jro1-desta-segunda-feira-14.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:48:00-03:00"
+  },
+  {
+   "t": "Deputado federal eleito Sérgio Zambiasi é hospitalizado após acidente de carro em Porto Alegre",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/14/sergio-zambiasi-acidente-carro-porto-alegre.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:48:00-03:00"
+  },
+  {
+   "t": "“MG será o estado com mais investimentos privados da história”, diz ANTT",
+   "u": "https://www.cnnbrasil.com.br/infra/mg-sera-o-estado-com-mais-investimentos-privados-da-historia-diz-antt/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T11:47:00-03:00"
+  },
+  {
    "t": "MC Livinho revela decepção com alguns participantes da 'Dança dos Famosos': 'Torcendo para eu sair'",
    "u": "https://g1.globo.com/pop-arte/tv-e-series/noticia/2026/12/14/mc-livinho-revela-decepcao-com-alguns-participantes-da-danca-dos-famosos-torcendo-para-eu-sair.ghtml",
    "f": "g1",
@@ -941,10 +989,22 @@
    "dt": "2026-12-14T11:37:00-03:00"
   },
   {
+   "t": "BNDES aprova R$ 403,4 bilhões para indústria em 4 anos e supera meta da NIB",
+   "u": "https://www.cnnbrasil.com.br/infra/bndes-aprova-r-4034-bilhoes-para-industria-em-4-anos-e-supera-meta-da-nib/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T11:36:00-03:00"
+  },
+  {
    "t": "Assista ao EPTV1",
    "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv1.ghtml",
    "f": "g1",
    "dt": "2026-12-14T11:36:00-03:00"
+  },
+  {
+   "t": "A infraestrutura invisível da expansão dos serviços no Brasil",
+   "u": "https://www.cnnbrasil.com.br/noticias/a-infraestrutura-invisivel-da-expansao-dos-servicos-no-brasil/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T11:35:00-03:00"
   },
   {
    "t": "Cinco membros de grupo que usava ameaças para expandir tráfico são presos em Rorainópolis",
@@ -959,6 +1019,12 @@
    "dt": "2026-12-14T11:34:00-03:00"
   },
   {
+   "t": "EPTV 1 Piracicaba ao vivo",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/ao-vivo/eptv-1-piracicaba-ao-vivo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:32:00-03:00"
+  },
+  {
    "t": "Fernando de Noronha não tem decoração natalina e programação de eventos",
    "u": "https://g1.globo.com/pe/pernambuco/blog/viver-noronha/post/2026/12/14/fernando-de-noronha-nao-tem-decoracao-natalina-e-programacao-de-eventos.ghtml",
    "f": "g1",
@@ -969,72 +1035,6 @@
    "u": "https://g1.globo.com/politica/noticia/2026/12/14/resposta-da-pgr-sobre-relaorios-da-pf-sobre-ministros-do-stf-deve-ficar-para-fevereiro-apos-o-recesso.ghtml",
    "f": "g1",
    "dt": "2026-12-14T11:31:00-03:00"
-  },
-  {
-   "t": "Assista ao Bahia Meio Dia da TV Subaé",
-   "u": "https://g1.globo.com/ba/feira-de-santana-regiao/ao-vivo/assista-aos-telejornais-da-tv-subae.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:30:00-03:00"
-  },
-  {
-   "t": "Assista ao Link Vanguarda ao vivo no g1",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/ao-vivo/assista-ao-link-vanguarda-ao-vivo-no-g1.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:29:00-03:00"
-  },
-  {
-   "t": "Prefeitura de Fortaleza abre inscrições para cursos gratuitos de capacitação profissional",
-   "u": "https://g1.globo.com/ce/ceara/suachance/noticia/2026/12/14/prefeitura-de-fortaleza-abre-inscricoes-para-cursos-gratuitos-de-capacitacao-profissional.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:28:00-03:00"
-  },
-  {
-   "t": "Vai passar o verão no Litoral do Paraná? Veja como cuidar dos cabelos na praia",
-   "u": "https://g1.globo.com/pr/parana/especial-publicitario/h2o-evolution-h2o-evolution-tudo-comeca-na-cabeca/noticia/2026/12/14/vai-passar-o-verao-no-litoral-do-parana-veja-como-cuidar-dos-cabelos-na-praia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:27:00-03:00"
-  },
-  {
-   "t": "Cúpula do G20: Trump, Lula e outros líderes se reúnem em Miami",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/14/cupula-do-g20-trump-lula-e-outros-lideres-se-reunem-em-miami.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:25:00-03:00"
-  },
-  {
-   "t": "Motorista de aplicativo morre após bater em placa de trânsito em Caruaru",
-   "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/14/motorista-de-aplicativo-morre-apos-bater-em-placa-de-transito-em-caruaru.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:25:00-03:00"
-  },
-  {
-   "t": "‘2027 será um ano muito difícil para a região’, alerta ambientalista sobre crise climática no Amazonas",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/14/2027-sera-um-ano-muito-dificil-para-a-regiao-alerta-ambientalista-sobre-crise-climatica-no-amazonas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:24:00-03:00"
-  },
-  {
-   "t": "Ônibus com trabalhadores rurais bate em caminhão de combustível e pega fogo na BR-235, em Petrolina",
-   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/14/onibus-com-trabalhadores-rurais-bate-em-caminhao-de-combustivel-e-pega-fogo-na-br-235-em-petrolina.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:23:00-03:00"
-  },
-  {
-   "t": "Caminhoneiro desaparecido é encontrado a 140 km do veículo depois de ser sequestrado e ter carga de óleo diesel roubada no Paraná",
-   "u": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/14/caminhoneiro-desaparecido-sequestro-roubo-carga-oleo-diesel-parana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:23:00-03:00"
-  },
-  {
-   "t": "Piloto agrícola morre após perder controle de carro e capotar em MT",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/piloto-agricola-morre-apos-perder-controle-de-carro-e-capotar-em-mt.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:22:00-03:00"
-  },
-  {
-   "t": "EPTV 1 Campinas ao vivo",
-   "u": "https://g1.globo.com/sp/campinas-regiao/ao-vivo/veja-o-eptv-1-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:22:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T11:49",
+ "fontes_vistas_em": "2026-12-14T11:56",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 11:49",
+  "em": "2026-12-14 11:56",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
