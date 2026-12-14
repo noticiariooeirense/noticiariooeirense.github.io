@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T05:42:00-03:00",
+ "atualizado": "2026-12-14T06:13:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -841,6 +841,66 @@
  ],
  "nacional": [
   {
+   "t": "Quem é Amanda Azevedo, esposa de Cleitinho e futura primeira-dama de Minas Gerais",
+   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/14/quem-e-amanda-azevedo-esposa-de-cleitinho-e-futura-primeira-dama-de-minas-gerais.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T06:00:00-03:00"
+  },
+  {
+   "t": "Tocantins deve registrar pancadas de chuva e temperatura de até 35ºC durante a semana; veja a previsão",
+   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/14/tocantins-deve-registrar-pancadas-de-chuva-e-temperatura-de-ate-35oc-durante-a-semana-veja-a-previsao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T06:00:00-03:00"
+  },
+  {
+   "t": "Roraima tem a maior taxa de fecundidade do Brasil, com média de 2,2 filhos por mulher",
+   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/14/roraima-tem-a-maior-taxa-de-fecundidade-do-brasil-com-media-de-22-filhos-por-mulher.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T06:00:00-03:00"
+  },
+  {
+   "t": "O presente mais procurado e quanto gastar: veja o que diz pesquisa sobre o Natal em São José dos Campos",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/14/o-presente-mais-procurado-e-quanto-gastar-veja-o-que-diz-pesquisa-sobre-o-natal-em-sao-jose-dos-campos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T06:00:00-03:00"
+  },
+  {
+   "t": "Nova edição do Eloos debate os desafios da infraestrutura urbana em MG",
+   "u": "https://www.cnnbrasil.com.br/infra/nova-edicao-do-eloos-debate-os-desafios-da-infraestrutura-urbana-em-mg/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T06:00:00-03:00"
+  },
+  {
+   "t": "Mulheres apresentam menos complicações após cirurgia de prótese de joelho",
+   "u": "https://www.cnnbrasil.com.br/saude/mulheres-apresentam-menos-complicacoes-apos-cirurgia-de-protese-de-joelho/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T06:00:00-03:00"
+  },
+  {
+   "t": "Seedorf revela drama de Memphis Depay no Corinthians",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/seedorf-revela-drama-de-memphis-depay-no-corinthians/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T05:56:00-03:00"
+  },
+  {
+   "t": "Assista ao Jornal da Manhã",
+   "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T05:52:00-03:00"
+  },
+  {
+   "t": "Inter acerta com Jair Ventura e anuncia “pacotão” no futebol",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/internacional-futebol/inter-acerta-com-jair-ventura-e-anuncia-pacotao-no-futebol/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T05:52:00-03:00"
+  },
+  {
+   "t": "Paulinho recebe convite para trabalhar na seleção da China",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/cruzeiro/paulinho-recebe-convite-para-trabalhar-na-selecao-chinesa/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T05:48:00-03:00"
+  },
+  {
    "t": "Raios no litoral de SP: histórico de mortes, riscos e como se proteger",
    "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/14/raios-no-litoral-de-sp-historico-de-mortes-riscos-e-como-se-proteger.ghtml",
    "f": "g1",
@@ -959,66 +1019,6 @@
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/incendio-de-grandes-proporcoes-atinge-predios-na-regiao-da-25-de-marco-em-sao-paulo.ghtml",
    "f": "g1",
    "dt": "2026-12-14T04:07:00-03:00"
-  },
-  {
-   "t": "'Gigantesco', 'monstruoso' e 'turbinado': Como o Super El Niño faz cientistas terem novas perguntas sobre as mudanças climáticas",
-   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/14/gigantesco-monstruoso-e-turbinado-como-o-super-el-nino-faz-cientistas-terem-novas-perguntas-sobre-as-mudancas-climaticas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T04:00:00-03:00"
-  },
-  {
-   "t": "Quem é o cearense que está entre os desaparecidos após naufrágio de barco pesqueiro no RS",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/14/quem-e-o-cearense-que-esta-entre-os-desaparecidos-apos-naufragio-de-barco-pesqueiro-no-rs.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T04:00:00-03:00"
-  },
-  {
-   "t": "Emprego: confira as 81 vagas em Petrolina e Salgueiro",
-   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/14/emprego-confira-as-81-vagas-em-petrolina-e-salgueiro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T04:00:00-03:00"
-  },
-  {
-   "t": "Guarda compartilhada quadruplica em 12 anos na região de Ribeirão Preto, mas participação do pai ainda é baixa",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/14/guarda-compartilhada-quadruplica-em-12-anos-na-regiao-de-ribeirao-preto-mas-participacao-do-pai-ainda-e-baixa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T04:00:00-03:00"
-  },
-  {
-   "t": "Por que aceitar a solidão pode melhorar nossa saúde mental",
-   "u": "https://g1.globo.com/saude/noticia/2026/12/14/por-que-aceitar-a-solidao-pode-melhorar-nossa-saude-mental.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T04:00:00-03:00"
-  },
-  {
-   "t": "Rebecca Romijn apavora colegas de 'Doutor Destino' ao contar traumas da maquiagem da Mística: 'Criava bolhas'",
-   "u": "https://g1.globo.com/pop-arte/cinema/noticia/2026/12/14/rebecca-romijn-apavora-colegas-de-doutor-destino-ao-contar-traumas-da-maquiagem-da-mistica-criava-bolhas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T04:00:00-03:00"
-  },
-  {
-   "t": "'Tentei reduzir 10 anos da minha 'idade biológica' em 10 semanas'",
-   "u": "https://g1.globo.com/saude/noticia/2026/12/14/tentei-reduzir-10-anos-da-minha-idade-biologica-em-10-semanas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T04:00:00-03:00"
-  },
-  {
-   "t": "STF começa a analisar hoje veto a delegados da PF em gabinetes de ministros",
-   "u": "https://www.cnnbrasil.com.br/politica/stf-comeca-a-analisar-hoje-veto-a-delegados-da-pf-em-gabinetes-de-ministros/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T04:00:00-03:00"
-  },
-  {
-   "t": "Ex-Galáctico busca conselhos de Roberto Carlos para assumir SAF no Brasil",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/ex-galactico-busca-conselhos-de-roberto-carlos-para-assumir-saf-no-brasil/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T04:00:00-03:00"
-  },
-  {
-   "t": "STF começa a analisar hoje se mantém início da 5×2 no dia 16 de dezembro",
-   "u": "https://www.cnnbrasil.com.br/politica/stf-comeca-a-analisar-hoje-se-mantem-inicio-da-5x2-no-dia-16-de-dezembro/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T03:45:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1049,7 +1049,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T05:42",
+ "fontes_vistas_em": "2026-12-14T06:13",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1063,7 +1063,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 05:42",
+  "em": "2026-12-14 06:13",
   "no_ar": 39,
   "esperando": 1,
   "removidas": 0,
