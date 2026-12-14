@@ -159,7 +159,7 @@ def conferir_pagina(n):
             return f"falta {nome}"
     if not n.get("ex") and str(n.get("f") or "") and str(n.get("f")) not in h:
         return "falta o crédito da fonte"
-    if n.get("c") == "Polícia" and "presunção de inocência" not in h.lower() and "presuncao de inocencia" not in sem_acento(h):
+    if n.get("c") == "Polícia" and not re.search(r"presuncao de inocencia|consideradas inocentes", sem_acento(h).lower()):
         return "falta o aviso de presunção de inocência"
     if re.search(r">\s*None\s*<|\{e\(|\{n\[", h):
         return "texto quebrado na página"

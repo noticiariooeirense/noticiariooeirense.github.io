@@ -189,8 +189,8 @@ button.perigo{background:#c8102e!important;border-color:#c8102e!important}
 
 
 AVISO_POLICIA = ('<p class="nota" style="background:#fff8e1;border:1px solid #f1d27a;border-radius:10px;padding:10px 12px;margin:14px 0 0;color:#3b2a00">'
-                 'Pessoas citadas como suspeitas ou investigadas são consideradas inocentes até decisão final da Justiça '
-                 '(Constituição Federal, art. 5º, LVII). Esta notícia passou por revisão da redação antes de ser publicada.</p>')
+                 '<b>Presunção de inocência:</b> pessoas citadas como suspeitas ou investigadas são consideradas inocentes '
+                 'até decisão final da Justiça (Constituição Federal, art. 5º, LVII).</p>')
 
 
 def pagina(n, outras):
