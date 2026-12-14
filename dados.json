@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T22:08:00-03:00",
+ "atualizado": "2026-12-13T22:38:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -455,29 +455,29 @@
    ],
    [
     "2026-12-14",
-    26,
-    39,
-    "Sol com algumas nuvens",
+    27,
+    38,
+    "Garoa",
     13
    ],
    [
     "2026-12-15",
     27,
-    39,
+    38,
     "Garoa",
     23
    ],
    [
     "2026-12-16",
-    27,
-    40,
+    28,
+    39,
     "Sol com poucas nuvens",
     12
    ],
    [
     "2026-12-17",
     28,
-    39,
+    40,
     "Garoa",
     31
    ]
@@ -633,6 +633,18 @@
  ],
  "nacional": [
   {
+   "t": "Terceirizado da PF ajudou criminosos a obter licenças para comprar fuzis no RJ, diz investigação",
+   "u": "https://g1.globo.com/fantastico/noticia/2026/12/13/terceirizado-da-pf-ajudou-criminosos-a-obter-licencas-para-comprar-fuzis-no-rj-diz-investigacao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T22:19:00-03:00"
+  },
+  {
+   "t": "Golpe das bolsas de luxo: casal é investigado por captar até R$ 50 milhões com promessa de lucros de 300%",
+   "u": "https://g1.globo.com/fantastico/noticia/2026/12/13/golpe-das-bolsas-de-luxo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-13T22:05:00-03:00"
+  },
+  {
    "t": "Terremoto de magnitude 5,6 deixa 14 mortos na China, diz agência",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/13/terremoto-china-gansu.ghtml",
    "f": "g1",
@@ -771,6 +783,12 @@
    "dt": "2026-12-13T19:38:00-03:00"
   },
   {
+   "t": "Justiça converte em preventiva prisão de suspeito de matar prefeito no RJ",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/justica-converte-em-preventiva-prisao-de-suspeito-de-matar-prefeito-no-rj/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T19:37:00-03:00"
+  },
+  {
    "t": "Adriano Imperador e Luva de Pedreiro vivem experiência indígena em comunidade no Amazonas",
    "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/13/adriano-imperador-e-luva-de-pedreiro-vivem-experiencia-indigena-em-comunidade-no-amazonas.ghtml",
    "f": "g1",
@@ -793,24 +811,6 @@
    "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/13/video-menina-11-anos-atropelada-ao-atravessar-faixa.ghtml",
    "f": "g1",
    "dt": "2026-12-13T19:15:00-03:00"
-  },
-  {
-   "t": "Integrantes de torcida organizada se envolvem em confusão e destroem motocicletas na av. Almirante Barroso, em Belém",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/13/integrantes-de-torcida-organizada-se-envolvem-em-confusao-e-destroem-motocicletas-na-avenida-almirante-barroso-em-belem.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T19:04:00-03:00"
-  },
-  {
-   "t": "Após barrar candidatura de Aurelina Medeiros, TSE recebe pedido para diplomar Chico Mozart deputado em RR",
-   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/13/apos-barrar-candidatura-de-aurelina-medeiros-tse-recebe-pedido-para-diplomar-chico-mozart-deputado-em-rr.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T19:00:00-03:00"
-  },
-  {
-   "t": "Porto de Santos regulamenta abastecimento de navios com etanol; veja o que muda",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/13/porto-de-santos-regulamenta-abastecimento-de-navios-com-etanol-veja-o-que-muda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T19:00:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1088,7 +1088,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-13T22:08",
+ "fontes_vistas_em": "2026-12-13T22:38",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1102,7 +1102,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-13 22:08",
+  "em": "2026-12-13 22:38",
   "no_ar": 26,
   "esperando": 14,
   "removidas": 0,
