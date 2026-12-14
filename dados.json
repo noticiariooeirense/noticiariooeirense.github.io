@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T12:16:00-03:00",
+ "atualizado": "2026-12-14T12:22:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -682,28 +682,28 @@
     26,
     38,
     "Garoa",
-    27
+    47
    ],
    [
     "2026-12-16",
     27,
     39,
     "Sol com muitas nuvens",
-    14
+    20
    ],
    [
     "2026-12-17",
     28,
     40,
     "Garoa",
-    31
+    26
    ],
    [
     "2026-12-18",
     26,
     39,
     "Garoa",
-    39
+    37
    ]
   ]
  },
@@ -806,6 +806,13 @@
    "dt": "2026-12-14T12:10:00-03:00"
   },
   {
+   "t": "Ônibus com trabalhadores bate em caminhão de combustível e pega fogo em Petrolina; HU atendeu 27 feridos",
+   "s": "Ônibus pega fogo na BR-235, próximo ao Aeroporto de Petrolina Um ônibus que transportava trabalhadores rurais pegou fogo na manhã desta segunda-feira (14), na...",
+   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/14/onibus-com-trabalhadores-rurais-bate-em-caminhao-de-combustivel-e-pega-fogo-na-br-235-em-petrolina.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:23:00-03:00"
+  },
+  {
    "t": "Colômbia inicia extradição de acusados de atentado a presidente",
    "s": "Decisão foi anunciada pelo ministro da Justiça após tentativa de homicídio contra Abelardo de La Espriella",
    "u": "https://www.cnnbrasil.com.br/internacional/colombia-inicia-extradicao-de-acusados-de-atentado-a-presidente/",
@@ -846,16 +853,45 @@
    "u": "https://g1.globo.com/mundo/noticia/2026/12/14/video-mostra-explosao-em-centro-de-detencao-do-iemen-apos-ataque-saudita.ghtml",
    "f": "g1",
    "dt": "2026-12-14T10:25:00-03:00"
-  },
-  {
-   "t": "Dois foragidos da Justiça são presos durante operação policial no litoral do Maranhão",
-   "s": "Dois foragidos da Justiça são presos durante operação policial no litoral do Maranhão Divulgação/PCMA Dois foragidos da Justiça foram presos na manhã desta...",
-   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/14/dois-foragidos-da-justica-sao-presos-durante-operacao-policial-no-litoral-do-maranhao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:19:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Homem é picado por cobra ao buscar bola do filho em parque de Mogi das Cruzes e fica em estado grave",
+   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/14/homem-e-picado-por-cobra-ao-buscar-bola-do-filho-em-parque-de-mogi-das-cruzes-e-fica-em-estado-grave.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T12:18:00-03:00"
+  },
+  {
+   "t": "VÍDEO: motociclista fica ferido ao fazer manobra e ser atingido por carro em avenida de Limeira",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/14/video-motociclista-fica-ferido-ao-fazer-manobra-e-ser-atingido-por-carro-em-avenida-de-limeira.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T12:18:00-03:00"
+  },
+  {
+   "t": "Homem de 58 anos é preso por violência sexual contra criança de 10 anos em Avaré",
+   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/14/homem-de-58-anos-e-preso-por-violencia-sexual-contra-crianca-de-10-anos-em-avare.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T12:16:00-03:00"
+  },
+  {
+   "t": "Polícia Civil investiga morte de servidor do DNIT no DF; suspeito não foi identificado",
+   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/14/policia-civil-investiga-morte-de-servidor-do-dnit-no-df-suspeito-nao-foi-identificado.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T12:15:00-03:00"
+  },
+  {
+   "t": "VÍDEO: Jiboia com 2 metros de comprimento é encontrada no telhado de casa em MG",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/14/video-jiboia-com-2-metros-de-comprimento-e-encontrada-no-telhado-de-casa-em-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T12:15:00-03:00"
+  },
+  {
+   "t": "Com Tony Bellotto, Titãs anuncia turnê de 30 anos do “Acústico MTV”",
+   "u": "https://www.cnnbrasil.com.br/pop/musica/com-tony-bellotto-titas-anuncia-turne-de-30-anos-do-acustico-mtv/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T12:14:00-03:00"
+  },
   {
    "t": "Justiça ouve testemunhas de atropelamento com carro de luxo que matou entregador em Cuiabá",
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/justica-ouve-testemunhas-de-atropelamento-com-carro-de-luxo-que-matou-entregador-em-cuiaba.ghtml",
@@ -873,6 +909,12 @@
    "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/14/falta-de-agua-em-petrolina-afeta-mais-de-60-bairros-nesta-segunda-feira-14.ghtml",
    "f": "g1",
    "dt": "2026-12-14T12:12:00-03:00"
+  },
+  {
+   "t": "Índia e Canadá fecham acordo comercial: Quais os efeitos para os países?",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/india-e-canada-fecham-acordo-comercial-quais-os-efeitos-para-os-paises/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T12:10:00-03:00"
   },
   {
    "t": "Incêndio de grandes proporções atinge região da 25 de Março, em SP; acompanhe",
@@ -929,10 +971,22 @@
    "dt": "2026-12-14T12:04:00-03:00"
   },
   {
+   "t": "Opep reduz previsão da demanda global de petróleo em 2026 e mantém em 2027",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/opep-corta-previsao-de-avanco-da-demanda-global-por-petroleo-em-2026-e-mantem-para-2027/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T12:03:00-03:00"
+  },
+  {
    "t": "Sargento Ednaldo é empossado presidente da Câmara de Uberlândia; nova diretoria assume em janeiro",
    "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/14/sargento-ednaldo-e-empossado-presidente-da-camara-de-uberlandia-nova-diretoria-assume-em-janeiro.ghtml",
    "f": "g1",
    "dt": "2026-12-14T12:03:00-03:00"
+  },
+  {
+   "t": "Anthropic entra no Nasdaq-100 e CoreWeave deixa o índice em 21 de dezembro",
+   "u": "https://www.cnnbrasil.com.br/economia/money/mercado/anthropic-entra-no-nasdaq-100-e-coreweave-deixa-o-indice-em-21-de-dezembro/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T12:02:00-03:00"
   },
   {
    "t": "Mãe que deixou três filhos em rodoviária de Porciúncula ia visitar o namorado em Itaperuna, diz polícia",
@@ -945,6 +999,12 @@
    "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/prefeitura-de-pindamonhangaba/mais-noticias-pinda/noticia/2026/12/14/pinda-tem-17-escolas-premiadas-pelo-segundo-ano-consecutivo.ghtml",
    "f": "g1",
    "dt": "2026-12-14T12:00:00-03:00"
+  },
+  {
+   "t": "Opep mantém previsões de crescimento do PIB global, mas eleva as dos EUA",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/opep-mantem-previsoes-de-crescimento-do-pib-global-mas-eleva-as-dos-eua/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T11:57:00-03:00"
   },
   {
    "t": "Motociclista morre bater de frente com carro em rodovia de Regente Feijó",
@@ -975,66 +1035,6 @@
    "u": "https://g1.globo.com/pr/oeste-sudoeste/especial-publicitario/clinica-dr-kelson-kawamura/noticia/2026/12/14/brasil-lidera-cirurgias-plasticas-no-mundo.ghtml",
    "f": "g1",
    "dt": "2026-12-14T11:55:00-03:00"
-  },
-  {
-   "t": "'Estou apagando aos poucos as 250 tatuagens feitas durante relacionamento abusivo com meu ex'",
-   "u": "https://g1.globo.com/saude/noticia/2026/12/14/estou-apagando-aos-poucos-as-250-tatuagens-feitas-durante-relacionamento-abusivo-com-meu-ex.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:54:00-03:00"
-  },
-  {
-   "t": "Quatro homicídios são registrados em Natal em menos de 24 horas",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/14/quatro-homicidios-sao-registrados-em-natal-em-menos-de-24-horas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:53:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: MG1 de segunda-feira, 14 de dezembro de 2026",
-   "u": "https://g1.globo.com/mg/minas-gerais/videos-mg1/playlist/videos-mg1-de-segunda-feira-14-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:52:00-03:00"
-  },
-  {
-   "t": "Barbeiro é encontrado morto após ser sequestrado em Salvador",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/14/homem-e-encontrado-morto-em-salvador.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:52:00-03:00"
-  },
-  {
-   "t": "VÍDEO: homem é preso escondido no forro de shopping após tentar furtar joalheria em Campo Grande",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/video-homem-e-preso-escondido-no-forro-de-shopping-apos-tentar-furtar-joalheria-em-campo-grande.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:52:00-03:00"
-  },
-  {
-   "t": "Justiça manda cinco réus a júri popular por morte de alagoano sequestrado com a familía em MT",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/justica-manda-cinco-reus-a-juri-popular-por-morte-de-alagoano-sequestrado-com-a-familia-em-mt.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:51:00-03:00"
-  },
-  {
-   "t": "Dona de berçário é indiciada por tortura após agredir crianças, em João Pessoa",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/14/dona-de-bercario-e-indiciada-por-tortura-apos-agredir-criancas-em-joao-pessoa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:51:00-03:00"
-  },
-  {
-   "t": "Previsão de déficit primário em 2026 cai para R$ 52,7 bi no Prisma Fiscal",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/previsao-de-deficit-primario-em-2026-cai-de-r-53369-bi-para-r-52791-bi-no-prisma-fiscal/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T11:51:00-03:00"
-  },
-  {
-   "t": "Chuva forte provoca alagamentos e destruição em casas de Areado, MG",
-   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/14/chuva-forte-provoca-alagamentos-e-destruicao-em-casas-de-areado-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:49:00-03:00"
-  },
-  {
-   "t": "Polícia investiga bando especializado em golpes da maquininha; turista perdeu R$ 44 mil ao comprar bebida de R$ 20",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/policia-investiga-golpe-da-maquininha-contra-turista.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T11:49:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T12:16",
+ "fontes_vistas_em": "2026-12-14T12:22",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 12:16",
+  "em": "2026-12-14 12:22",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
