@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T11:20:00-03:00",
+ "atualizado": "2026-12-14T11:21:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,12 @@
  ],
  "nacional": [
   {
+   "t": "Governo Cleitinho prepara pacote de investimentos para infraestrutura",
+   "u": "https://www.cnnbrasil.com.br/infra/governo-cleitinho-prepara-pacote-de-investimentos-para-infraestrutura/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T11:19:00-03:00"
+  },
+  {
    "t": "Vai ao posto buscar remédio? Site mostra onde encontrar o medicamento em Campo Grande",
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/vai-ao-posto-buscar-remedio-site-mostra-onde-encontrar-o-medicamento-em-campo-grande.ghtml",
    "f": "g1",
@@ -947,6 +953,12 @@
    "dt": "2026-12-14T11:06:00-03:00"
   },
   {
+   "t": "Pará abre pré-matrícula para 16 mil vagas gratuitas em cursos técnicos nesta segunda-feira, 14",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/14/para-abre-pre-matricula-para-16-mil-vagas-gratuitas-em-cursos-tecnicos-nesta-segunda-feira-14.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T11:05:00-03:00"
+  },
+  {
    "t": "Quando começam as chuvas no Piauí? Veja o que diz a previsão para o início do período chuvoso em todo o estado",
    "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/quando-comecam-chuvas-piaui-previsao-periodo-chuvoso.ghtml",
    "f": "g1",
@@ -1019,20 +1031,8 @@
    "dt": "2026-12-14T10:52:00-03:00"
   },
   {
-   "t": "Cuiabá amanhece com chuva, mas calor pode chegar a 37°C; outros 83 municípios de MT têm alerta de tempestade",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/cuiaba-amanhece-com-chuva-mas-calor-pode-chegar-a-37c-outros-83-municipios-de-mt-tem-alerta-de-tempestade.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:51:00-03:00"
-  },
-  {
-   "t": "Incêndio de grandes proporções atinge apartamento e prédio é evacuado em Uberlândia",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/14/incendio-de-grandes-proporcoes-atinge-apartamento-e-predio-e-evacuado-em-uberlandia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T10:51:00-03:00"
-  },
-  {
-   "t": "Inmet emite alerta para baixa umidade do ar em mais de 120 municípios da Paraíba; veja locais",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/14/inmet-emite-alerta-para-baixa-umidade-do-ar-em-mais-de-120-municipios-da-paraiba-veja-locais.ghtml",
+   "t": "PM prende casal após homem ser atingido com golpe de foice na cabeça em MG",
+   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/14/pm-prende-casal-apos-homem-ser-atingido-com-golpe-de-foice-na-cabeca-em-mg.ghtml",
    "f": "g1",
    "dt": "2026-12-14T10:51:00-03:00"
   }
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T11:20",
+ "fontes_vistas_em": "2026-12-14T11:21",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 11:20",
+  "em": "2026-12-14 11:21",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
