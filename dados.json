@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T02:36:00-03:00",
+ "atualizado": "2026-12-14T02:38:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -783,6 +783,13 @@
  "voz_t": "0a39c1d75c",
  "urgente": [
   {
+   "t": "Explosão em mina de carvão mata uma pessoa e deixa 50 desaparecidas na Índia",
+   "s": "Familiares de mineiros presos aguardam informações após uma explosão na Mina de Carvão Chinakuri nº 3, perto de Asansol, Bengala Ocidental, Índia, em 14 de...",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/14/explosao-em-mina-de-carvao-na-india.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T02:31:00-03:00"
+  },
+  {
    "t": "Formação de ciclone sobre o Sul do país favorece instabilidades no Paraná e coloca estado em alerta para tempestades",
    "s": "A formação e intensificação de um ciclone sobre o sul do país nesta segunda-feira (14) favorece a instabilidade e pode causar chuvas fortes no Paraná, segundo...",
    "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/14/ciclone-sul-chuvas-parana-alerta-laranja.ghtml",
@@ -830,16 +837,15 @@
    "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/acidente-de-onibus-deixa-um-morto-e-46-feridos-na-serra-das-araras-no-rj/",
    "f": "CNN Brasil",
    "dt": "2026-12-13T14:41:00-03:00"
-  },
-  {
-   "t": "Atrasos nos repasses ameaçam tratamento de câncer no AM; Justiça ordena pagamento urgente de R$ 3 milhões",
-   "s": "Fundação Centro de Controle de Oncologia do Estado do Amazonas (FCecon) Divulgação O tratamento de pacientes com câncer no Amazonas corre risco de interrupção...",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/13/atrasos-nos-repasses-ameacam-tratamento-de-cancer-no-am-justica-ordena-pagamento-urgente-de-r-3-milhoes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T13:29:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Explosão em mina de carvão mata uma pessoa e deixa 50 desaparecidas na Índia",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/14/explosao-em-mina-de-carvao-na-india.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T02:31:00-03:00"
+  },
   {
    "t": "Bolinhas na roupa: por que elas aparecem e como tirar sem estragar a peça",
    "u": "https://g1.globo.com/guia/guia-de-compras/moda-e-beleza/vestuario/bolinhas-na-roupa-por-que-elas-aparecem-e-como-tirar-sem-estragar-a-peca.ghtml",
@@ -1013,12 +1019,6 @@
    "u": "https://www.cnnbrasil.com.br/internacional/trump-diz-que-eua-interviriam-em-cuba-se-vissem-o-pais-fazendo-algo-ruim/",
    "f": "CNN Brasil",
    "dt": "2026-12-13T23:20:00-03:00"
-  },
-  {
-   "t": "'Gota a gota': agiotas colombianos ameaçam até juiz em esquema de empréstimos ilegais no Brasil",
-   "u": "https://g1.globo.com/fantastico/noticia/2026/12/13/gota-a-gota-agiotas-colombianos-ameacam-ate-juiz-em-esquema-de-emprestimos-ilegais-no-brasil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T22:55:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1049,7 +1049,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T02:36",
+ "fontes_vistas_em": "2026-12-14T02:38",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1063,7 +1063,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 02:36",
+  "em": "2026-12-14 02:38",
   "no_ar": 39,
   "esperando": 1,
   "removidas": 0,
