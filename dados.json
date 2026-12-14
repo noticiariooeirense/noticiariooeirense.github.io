@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T14:42:00-03:00",
+ "atualizado": "2026-12-14T14:49:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,18 @@
  ],
  "nacional": [
   {
+   "t": "Mulher usa falso pedido de delivery para pedir ajuda contra violência doméstica no interior de SP",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/14/mulher-usa-falso-pedido-de-delivery-para-pedir-ajuda-contra-violencia-domestica-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T14:43:00-03:00"
+  },
+  {
+   "t": "Após cair no samba, Ivete Sangalo volta a ir atrás do trio elétrico e acerta com single 'Salvador city', boa aposta da cantora para o Carnaval de 2027",
+   "u": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/14/apos-cair-no-samba-ivete-sangalo-volta-a-ir-atras-do-trio-eletrico-e-acerta-com-single-salvador-city-boa-aposta-da-cantora-para-o-carnaval-de-2027.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T14:42:00-03:00"
+  },
+  {
    "t": "Adolescente suspeito de matar idosa e desenhar símbolo com sangue na parede riu durante abordagem da PM",
    "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/adolescente-suspeito-de-matar-idosa-e-desenhar-simbolo-com-sangue-na-parede-riu-durante-abordagem-da-pm.ghtml",
    "f": "g1",
@@ -1023,18 +1035,6 @@
    "u": "https://g1.globo.com/politica/noticia/2026/12/14/lula-g20.ghtml",
    "f": "g1",
    "dt": "2026-12-14T13:57:00-03:00"
-  },
-  {
-   "t": "Após oito tentativas, Suéllen Rosim é notificada e Câmara de Bauru marca julgamento de cassação",
-   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/14/apos-oito-tentativas-suellen-rosim-e-notificada-e-camara-de-bauru-marca-julgamento-de-cassacao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T13:55:00-03:00"
-  },
-  {
-   "t": "Mega-Sena 3098: 19 apostas de AL acertam quatro números no sorteio; confira",
-   "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/14/mega-sena-3098-19-apostas-de-al-acertam-quatro-numeros-no-sorteio-confira.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T13:54:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T14:42",
+ "fontes_vistas_em": "2026-12-14T14:49",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 14:42",
+  "em": "2026-12-14 14:49",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
