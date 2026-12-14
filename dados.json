@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T16:17:00-03:00",
+ "atualizado": "2026-12-14T16:24:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,10 +857,58 @@
  ],
  "nacional": [
   {
+   "t": "São Paulo começa semana com altas temperaturas antes de frente fria; veja",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/sao-paulo-comeca-semana-com-altas-temperaturas-antes-de-frente-fria-veja/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T16:21:00-03:00"
+  },
+  {
+   "t": "Filho de Ancelotti barra irmão de Mbappé por questão disciplinar",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/filho-de-ancelotti-barra-irmao-de-mbappe-por-questao-disciplinar/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T16:20:00-03:00"
+  },
+  {
+   "t": "'Kapôt Nhĩnore': conheça Terra Indígena do cacique Raoni reconhecida pelo presidente Lula há 20 dias",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/kapot-nhinore-conheca-terra-indigena-do-cacique-raoni-reconhecida-pelo-presidente-lula-ha-20-dias.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T16:18:00-03:00"
+  },
+  {
+   "t": "Câmera registra ataque a tiros contra homem sentado com amigos em frente a bar no PI",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/camera-ataque-a-tiros-homem-picos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T16:17:00-03:00"
+  },
+  {
+   "t": "MC Livinho desabafa sobre decepção com participantes da “Dança dos Famosos”",
+   "u": "https://www.cnnbrasil.com.br/pop/celebridades/mc-livinho-desabafa-sobre-decepcao-com-participantes-da-danca-dos-famosos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T16:17:00-03:00"
+  },
+  {
+   "t": "Plano de R$ 3,5 bi amplia capacidade do Porto de Santos",
+   "u": "https://www.cnnbrasil.com.br/branded-content/nacional/plano-de-r-35-bi-amplia-capacidade-do-porto-de-santos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T16:14:00-03:00"
+  },
+  {
+   "t": "Putin está impedindo a paz, diz chefe da União Europeia no G20",
+   "u": "https://www.cnnbrasil.com.br/internacional/putin-esta-impedindo-a-paz-diz-chefe-da-uniao-europeia-no-g20/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T16:12:00-03:00"
+  },
+  {
    "t": "Menina achada sozinha perto de rodovia em SP repetia 'papai me deixou aqui', diz mulher que a encontrou",
    "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/14/menina-achada-sozinha-perto-de-rodovia-em-sp-repetia-papai-me-deixou-aqui-diz-mulher-que-a-encontrou.ghtml",
    "f": "g1",
    "dt": "2026-12-14T16:11:00-03:00"
+  },
+  {
+   "t": "Câmeras identificam suspeitos após homem ser baleado em cartão-postal na BA",
+   "u": "https://www.cnnbrasil.com.br/nacional/nordeste/ba/cameras-identificam-suspeitos-apos-homem-ser-baleado-em-cartao-postal-na-ba/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T16:10:00-03:00"
   },
   {
    "t": "MPF investiga fazendeiros multados em R$ 108 milhões por incêndios ilegais no Pará; PF é acionada",
@@ -879,6 +927,12 @@
    "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/14/o-que-e-o-disco-labial-que-se-tornou-simbolo-do-cacique-raoni.ghtml",
    "f": "g1",
    "dt": "2026-12-14T16:08:00-03:00"
+  },
+  {
+   "t": "Perfumes árabes são falsificados em SP; duas pessoas foram presas",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/perfumes-arabes-sao-falsificados-em-sp-duas-pessoas-foram-presas/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T16:07:00-03:00"
   },
   {
    "t": "Motoristas de ônibus fazem paralisação na Avenida Amazonas, em BH, após audiência no TRT terminar sem acordo",
@@ -905,6 +959,12 @@
    "dt": "2026-12-14T16:05:00-03:00"
   },
   {
+   "t": "“Raoni”: documentário do cacique estreou em Cannes e concorreu ao Oscar",
+   "u": "https://www.cnnbrasil.com.br/pop/cinema/raoni-documentario-do-cacique-estreou-em-cannes-e-concorreu-ao-oscar/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T16:04:00-03:00"
+  },
+  {
    "t": "Por que a educação em saúde bucal deve começar na infância?",
    "u": "https://g1.globo.com/pr/parana/especial-publicitario/colegio-integrado/noticia/2026/12/14/por-que-a-educacao-em-saude-bucal-deve-comecar-na-infancia.ghtml",
    "f": "g1",
@@ -923,6 +983,12 @@
    "dt": "2026-12-14T16:01:00-03:00"
   },
   {
+   "t": "Polícia cumpre mandado contra suspeita de ameaçar governador eleito do ES",
+   "u": "https://www.cnnbrasil.com.br/politica/policia-cumpre-mandado-contra-suspeita-de-ameacar-governador-eleito-do-es/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T16:00:00-03:00"
+  },
+  {
    "t": "Como Raoni fez com que o resto do mundo passasse a se importar com a Amazônia",
    "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/14/como-raoni-fez-com-que-o-resto-do-mundo-passasse-a-se-importar-com-a-amazonia.ghtml",
    "f": "g1",
@@ -935,10 +1001,22 @@
    "dt": "2026-12-14T16:00:00-03:00"
   },
   {
+   "t": "Isa Energia mira até R$3 bi ao ano em reforços e melhorias na rede até 2033",
+   "u": "https://www.cnnbrasil.com.br/infra/isa-energia-mira-ate-r3-bi-ao-ano-em-reforcos-e-melhorias-na-rede-ate-2033/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T15:59:00-03:00"
+  },
+  {
    "t": "Sesc-MA abre seletivo com duas vagas para professores de Canto e Violão/Guitarra em São Luís",
    "u": "https://g1.globo.com/ma/maranhao/concursos-e-emprego/noticia/2026/12/14/sesc-ma-abre-seletivo-com-duas-vagas-para-professores-de-canto-e-violaoguitarra-em-sao-luis.ghtml",
    "f": "g1",
    "dt": "2026-12-14T15:59:00-03:00"
+  },
+  {
+   "t": "Parlamentares e outras autoridades lamentam morte de cacique Raoni",
+   "u": "https://www.cnnbrasil.com.br/politica/parlamentares-e-outras-autoridades-lamentam-morte-de-cacique-raoni/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T15:57:00-03:00"
   },
   {
    "t": "Cacique Raoni: veja fotos da trajetória do líder indígena que morreu aos 94 anos",
@@ -957,84 +1035,6 @@
    "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/14/leilao-de-rodovias-entre-ro-e-mt-e-suspenso-entenda-os-motivos.ghtml",
    "f": "g1",
    "dt": "2026-12-14T15:57:00-03:00"
-  },
-  {
-   "t": "Antibiótico pode causar diarreia? Entenda o motivo e o que observar",
-   "u": "https://g1.globo.com/sp/campinas-regiao/especial-publicitario/rede-drogal/noticia/2026/12/14/antibiotico-pode-causar-diarreia-entenda-o-motivo-e-o-que-observar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T15:55:00-03:00"
-  },
-  {
-   "t": "Google lança assistente do Gemini que destaca e-mails urgentes e organiza a agenda",
-   "u": "https://g1.globo.com/tecnologia/noticia/2026/12/14/google-ia-email.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T15:54:00-03:00"
-  },
-  {
-   "t": "Grupo de adolescentes invade piscina de centro comunitário e ameaça vigilante no litoral de SP",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/14/grupo-de-adolescentes-invade-piscina-de-centro-comunitario-e-ameaca-vigilante-no-litoral-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T15:54:00-03:00"
-  },
-  {
-   "t": "Macron lamenta morte de Raoni: 'O mundo perde um grande defensor da Amazônia'",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/14/macron-lamenta-morte-de-cacique-raoni.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T15:53:00-03:00"
-  },
-  {
-   "t": "Bolsas da Europa fecham sem rumo definido à espera de decisões sobre juros",
-   "u": "https://www.cnnbrasil.com.br/economia/money/mercado/bolsas-da-europa-fecham-sem-rumo-definido-a-espera-de-decisoes-sobre-juros/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T15:51:00-03:00"
-  },
-  {
-   "t": "G20: Líderes pedem regulamentação da IA e alertam para evento catastrófico",
-   "u": "https://www.cnnbrasil.com.br/internacional/g20-lideres-pedem-regulamentacao-da-ia-e-alertam-para-evento-catastrofico/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T15:51:00-03:00"
-  },
-  {
-   "t": "Idosa, mulher e crianças são mantidas em cárcere em Goiânia",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/14/idosa-mulher-e-criancas-sao-mantidas-em-carcere-em-goiania.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T15:50:00-03:00"
-  },
-  {
-   "t": "Sargento da PM é denunciado por agredir dona de bar e atirar para cima durante confusão em Pacaraima",
-   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/14/sargento-da-pm-e-denunciado-por-agredir-dona-de-bar-e-atirar-para-cima-durante-confusao-em-pacaraima.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T15:48:00-03:00"
-  },
-  {
-   "t": "Jovem é preso com cocaína na BR-393, em Barra do Piraí",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/14/jovem-e-preso-com-cocaina-na-br-393-em-barra-do-pirai.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T15:47:00-03:00"
-  },
-  {
-   "t": "Etnoturismo em Manaus: saiba como funciona o passeio em comunidade indígena feito por Adriano e Luva de Pedreiro",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/14/etnoturismo-em-manaus-saiba-como-funciona-o-passeio-em-comunidade-indigena-feito-por-adriano-e-luva-de-pedreiro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T15:46:00-03:00"
-  },
-  {
-   "t": "Justiça Federal anula licenças ambientais de mineradora para exploração na Serra do Curral",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/14/justica-federal-declara-nulidade-licencas-ambientais-mineradora-exploracao-serra-do-curral.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T15:46:00-03:00"
-  },
-  {
-   "t": "Calor ganha força em Juiz de Fora e região, mas tempo deve mudar no meio da semana",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/14/calor-ganha-forca-em-juiz-de-fora-e-regiao-mas-tempo-deve-mudar-no-meio-da-semana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T15:46:00-03:00"
-  },
-  {
-   "t": "Cadu Xavier anuncia Marina Marinho, Daniel Cabral e Luciana Daltro para secretariado do RN",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/14/cadu-xavier-anuncia-marina-marinho-daniel-cabral-e-luciana-daltro-para-secretariado-do-rn.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T15:46:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T16:17",
+ "fontes_vistas_em": "2026-12-14T16:24",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 16:17",
+  "em": "2026-12-14 16:24",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
