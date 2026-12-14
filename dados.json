@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T05:11:00-03:00",
+ "atualizado": "2026-12-14T05:42:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -841,6 +841,36 @@
  ],
  "nacional": [
   {
+   "t": "Raios no litoral de SP: histórico de mortes, riscos e como se proteger",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/14/raios-no-litoral-de-sp-historico-de-mortes-riscos-e-como-se-proteger.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T05:24:00-03:00"
+  },
+  {
+   "t": "Bebê ganha ensaio newborn em miniquarto temático do Santos FC; VÍDEO",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/14/bebe-ganha-ensaio-newborn-em-miniquarto-tematico-do-santos-fc-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T05:23:00-03:00"
+  },
+  {
+   "t": "Família busca nova casa após homem nu invadir quarto de menina de 6 anos no interior de SP",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/14/familia-busca-nova-casa-apos-homem-nu-invadir-quarto-de-menina-de-6-anos-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T05:22:00-03:00"
+  },
+  {
+   "t": "Ouro se destaca como estratégia de segurança diante de volatilidade mundial",
+   "u": "https://www.cnnbrasil.com.br/economia/investimentos/ouro-se-destaca-como-estrategia-de-seguranca-diante-de-volatilidade-mundial/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T05:01:00-03:00"
+  },
+  {
+   "t": "Cúpula do G20 começa hoje em Miami; saiba o que esperar do evento",
+   "u": "https://www.cnnbrasil.com.br/internacional/cupula-do-g20-comeca-hoje-em-miami-saiba-o-que-esperar-do-evento/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T05:00:00-03:00"
+  },
+  {
    "t": "Quando Lúcio Flávio, bandido mais procurado do país, reconheceu repórter ao assaltar restaurante e sentou para bater papo",
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/quando-lucio-flavio-bandido-mais-procurado-do-pais-reconheceu-reporter-ao-assaltar-restaurante-e-sentou-para-bater-papo.ghtml",
    "f": "g1",
@@ -925,6 +955,12 @@
    "dt": "2026-12-14T04:10:00-03:00"
   },
   {
+   "t": "Incêndio de grandes proporções atinge prédios na região da 25 de março, em São Paulo",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/incendio-de-grandes-proporcoes-atinge-predios-na-regiao-da-25-de-marco-em-sao-paulo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T04:07:00-03:00"
+  },
+  {
    "t": "'Gigantesco', 'monstruoso' e 'turbinado': Como o Super El Niño faz cientistas terem novas perguntas sobre as mudanças climáticas",
    "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/14/gigantesco-monstruoso-e-turbinado-como-o-super-el-nino-faz-cientistas-terem-novas-perguntas-sobre-as-mudancas-climaticas.ghtml",
    "f": "g1",
@@ -983,42 +1019,6 @@
    "u": "https://www.cnnbrasil.com.br/politica/stf-comeca-a-analisar-hoje-se-mantem-inicio-da-5x2-no-dia-16-de-dezembro/",
    "f": "CNN Brasil",
    "dt": "2026-12-14T03:45:00-03:00"
-  },
-  {
-   "t": "Instagram, WhatsApp e outras plataformas da Meta têm instabilidade ao redor do mundo",
-   "u": "https://g1.globo.com/tecnologia/noticia/2026/12/14/instagram-whatsapp-e-outras-plataformas-da-meta-tem-instabilidade.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T03:39:00-03:00"
-  },
-  {
-   "t": "Congresso terá semana de esforço para aprovar Orçamento de 2027",
-   "u": "https://www.cnnbrasil.com.br/politica/congresso-tera-semana-de-esforco-para-aprovar-orcamento-de-2027/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T03:30:00-03:00"
-  },
-  {
-   "t": "Papai Noel vai à barbearia e revela segredos da barba branca e macia: shampoo roxo e hidratação",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/14/papai-noel-vai-a-barbearia-e-revela-segredos-da-barba-branca-e-macia-shampoo-roxo-e-hidratacao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T03:30:00-03:00"
-  },
-  {
-   "t": "Frascos, caixas, etiquetas e recipientes com líquidos: o que foi apreendido em fábrica de emagrecedores falsificados no Paraguai",
-   "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/14/frascos-caixas-etiquetas-e-recipientes-com-liquidos-o-que-foi-apreendido-em-fabrica-de-emagrecedores-falsificados-no-paraguai.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T03:30:00-03:00"
-  },
-  {
-   "t": "Pai morto na frente das filhas em SC foi à casa da ex para levar as crianças; suspeito é atual companheiro dela",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/14/pai-morto-frente-filhas-foi-casa-ex-levar-criancas-lages.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T03:30:00-03:00"
-  },
-  {
-   "t": "Buscas por 15 desaparecidos após naufrágio no RS chegam ao quarto dia; confira linha do tempo",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/14/buscas-desaparecidos-naufragio-quarto-dia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T03:30:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1049,7 +1049,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T05:11",
+ "fontes_vistas_em": "2026-12-14T05:42",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1063,7 +1063,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 05:11",
+  "em": "2026-12-14 05:42",
   "no_ar": 39,
   "esperando": 1,
   "removidas": 0,
