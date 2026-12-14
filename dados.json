@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T19:15:00-03:00",
+ "atualizado": "2026-12-14T19:22:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,30 @@
  ],
  "nacional": [
   {
+   "t": "Quadrilha armada invade casa e faz idosa refém durante assalto em Marília; vítima foi amarrada e amordaçada",
+   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/14/quadrilha-armada-invade-casa-e-faz-idosa-refem-durante-assalto-em-marilia-vitima-foi-amarrada-e-amordacada.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T19:17:00-03:00"
+  },
+  {
+   "t": "Bahia terá tecnologia antidrone na Copa do Mundo Feminina e em festas populares",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/14/tecnologia-antidrone-na-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T19:16:00-03:00"
+  },
+  {
+   "t": "Faculdade do Pará é condenada a devolver dinheiro de alunos de cursos sem autorização do MEC",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/14/faculdade-do-para-e-condenada-a-devolver-dinheiro-de-alunos-de-cursos-sem-autorizacao-do-mec.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T19:16:00-03:00"
+  },
+  {
+   "t": "Operação Natal Seguro fiscaliza peso e certificação de produtos de fim de ano no Amapá",
+   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/14/operacao-natal-seguro-fiscaliza-peso-e-certificacao-de-produtos-de-fim-de-ano-no-amapa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T19:14:00-03:00"
+  },
+  {
    "t": "Operação em Altamira prende suspeito de envolvimento no assassinato de vendedor de lanches",
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/14/operacao-em-altamira-prende-suspeito-de-envolvimento-no-assassinato-de-vendedor-de-lanches.ghtml",
    "f": "g1",
@@ -1011,30 +1035,6 @@
    "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/14/fundacao-assume-hospital-joao-penido-que-vai-reabrir-pronto-atendimento-em-juiz-de-fora.ghtml",
    "f": "g1",
    "dt": "2026-12-14T18:50:00-03:00"
-  },
-  {
-   "t": "Caso Magó: sete anos após o crime, acusado de matar bailarina em cachoeira do Paraná vai à júri popular em fevereiro",
-   "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/14/caso-mago-sete-anos-apos-o-crime-acusado-de-matar-bailarina-em-cachoeira-do-parana-vai-a-juri-popular-em-fevereiro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T18:49:00-03:00"
-  },
-  {
-   "t": "Presidente da Câmara de Manaus, David Reis assume prefeitura durante viagem de Renato Junior",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/14/presidente-da-camara-de-manaus-david-reis-assume-prefeitura-durante-viagem-de-renato-junior.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T18:49:00-03:00"
-  },
-  {
-   "t": "Assista ao BATV",
-   "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T18:47:00-03:00"
-  },
-  {
-   "t": "Homem é socorrido em estado grave após ser baleado por dupla em moto em Jundiaí",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/homem-e-socorrido-em-estado-grave-apos-ser-baleado-por-dupla-em-moto-em-jundiai.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T18:46:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T19:15",
+ "fontes_vistas_em": "2026-12-14T19:22",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 19:15",
+  "em": "2026-12-14 19:22",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
