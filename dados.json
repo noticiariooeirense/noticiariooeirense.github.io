@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T22:05:00-03:00",
+ "atualizado": "2026-12-13T22:08:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -603,6 +603,13 @@
    "dt": "2026-12-13T13:29:00-03:00"
   },
   {
+   "t": "Oscar do Turismo: Rio é eleito melhor destino de praia sul-americano",
+   "s": "Conhecida no mundo pela orla de Copacabana, com seu calçado icônico de pedras portuguesas, a cidade do Rio de Janeiro recebeu nesse sábado (12) dois prêmios...",
+   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/oscar-do-turismo-rio-e-eleito-melhor-destino-de-praia-sul-americano",
+   "f": "Agência Brasil",
+   "dt": "2026-12-13T13:28:00-03:00"
+  },
+  {
    "t": "Dupla invade farmácia no Acre, faz funcionários reféns e acaba presa pela PM",
    "s": "Assalto ocorreu neste domingo (13) no bairro Floresta, em Rio Branco Pedro Marcelo/Rede Amazônica Acre Dois homens foram presos pela Polícia Militar do Acre...",
    "u": "https://g1.globo.com/ac/acre/noticia/2026/12/13/dupla-e-presa-apos-assalto-em-farmacia-no-acre.ghtml",
@@ -622,13 +629,6 @@
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/13/acidente-com-onibus-deixa-morto-e-feridos-na-descida-da-serra-das-araras.ghtml",
    "f": "g1",
    "dt": "2026-12-13T08:45:00-03:00"
-  },
-  {
-   "t": "Sobe para 13 o número de mortos em explosão em fábrica na Sérvia",
-   "s": "Moradores do subúrbio de Belgrado, capital do país, vasculham os escombros de casas destruídas, enquanto as autoridades investigam o que causou a tragédia",
-   "u": "https://www.cnnbrasil.com.br/internacional/sobe-o-numero-de-mortos-em-explosao-em-fabrica-na-servia/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T08:41:00-03:00"
   }
  ],
  "nacional": [
@@ -1088,7 +1088,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-13T22:05",
+ "fontes_vistas_em": "2026-12-13T22:08",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1102,7 +1102,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-13 22:05",
+  "em": "2026-12-13 22:08",
   "no_ar": 26,
   "esperando": 14,
   "removidas": 0,
