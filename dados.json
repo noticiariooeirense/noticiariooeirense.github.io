@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T09:32:00-03:00",
+ "atualizado": "2026-12-14T09:39:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -799,11 +799,25 @@
  "voz_t": "887a23b851",
  "urgente": [
   {
+   "t": "Acidente com carro deixa três mortos e três feridos no Ceará",
+   "s": "Acidente com carro deixa três mortos e três feridos em Quixadá Um acidente com um carro deixou três pessoas mortas e outras três feridas CE-265, em Quixadá, no...",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/14/acidente-com-carro-deixa-tres-mortos-e-tres-feridos-no-ceara.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:29:00-03:00"
+  },
+  {
    "t": "Três pessoas morrem e seis ficam feridas em acidentes nas rodovias estaduais de SE no fim de semana",
    "s": "Pedrestre morre atropelado em Simão Dias.",
    "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/14/acidentes-nas-rodovias-estaduais-de-se-no-fim-de-semana.ghtml",
    "f": "g1",
    "dt": "2026-12-14T09:14:00-03:00"
+  },
+  {
+   "t": "Prédio em chamas está sob risco de desabamento próximo à 25 de Março",
+   "s": "Três ruas foram interditadas pelo Corpo de Bombeiros no entorno da Rua 25 de Março, no centro da cidade de São Paulo, devido a um incêndio que atingiu pelo...",
+   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/predio-em-chamas-esta-sob-risco-de-desabamento-proximo-25-de-marco",
+   "f": "Agência Brasil",
+   "dt": "2026-12-14T08:58:00-03:00"
   },
   {
    "t": "Resumão diário #2264: STF retoma julgamento de regras da escala 5x2; Incêndio de grandes proporções na 25 de Março, em SP; Buscas por desaparecidos de naufrágio no RS e mais",
@@ -839,23 +853,57 @@
    "u": "https://g1.globo.com/sp/sao-paulo/ao-vivo/fogo-25-marco.ghtml",
    "f": "g1",
    "dt": "2026-12-14T07:27:00-03:00"
-  },
-  {
-   "t": "Monges e freira são feitos reféns em mosteiro na zona Sul do Rio",
-   "s": "Vinte religiosos e uma freira foram libertados na tarde deste domingo (13); três suspeitos foram presos e R$ 9 mil já tinham sido transferidos sob ameaça dos...",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/monges-e-freira-sao-feitos-refens-em-mosteiro-na-zona-sul-do-rio/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T07:23:00-03:00"
-  },
-  {
-   "t": "Agências reguladoras não podem ficar reféns dos ciclos políticos",
-   "s": "Em artigo à CNN Infra, Reginaldo Arcuri expõe preocupações com o conteúdo e a velocidade na tramitação do PL 2.896/2022",
-   "u": "https://www.cnnbrasil.com.br/infra/agencias-reguladoras-nao-podem-ficar-refens-dos-ciclos-politicos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T07:00:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "VÍDEO: carro de motorista resgatado de enchente com hipotermia é retirado de mata com apoio de jipeiros no interior de SP",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/14/video-carro-de-motorista-resgatado-de-enchente-com-hipotermia-e-retirado-de-mata-com-apoio-de-jipeiros-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:34:00-03:00"
+  },
+  {
+   "t": "Planta que captura insetos com pelos pegajosos confirma hipótese de 1875",
+   "u": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2026/12/14/planta-que-captura-insetos-com-pelos-pegajosos-confirma-hipotese-de-1875.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:33:00-03:00"
+  },
+  {
+   "t": "Jovem de 21 anos morre após carro capotar em trilha no interior de SP",
+   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/14/jovem-de-21-anos-morre-apos-carro-capotar-em-trilha-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:32:00-03:00"
+  },
+  {
+   "t": "Vítima de tentativa de feminicídio em Presidente Prudente recebe alta após duas semanas internada",
+   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/14/vitima-de-tentativa-de-feminicidio-em-presidente-prudente-recebe-alta-apos-duas-semanas-internada.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:32:00-03:00"
+  },
+  {
+   "t": "Inflamar Israel, o último recurso de Netanyahu para retornar ao poder",
+   "u": "https://g1.globo.com/mundo/blog/sandra-cohen/post/2026/12/14/inflamar-israel-o-ultimo-recurso-de-netanyahu-para-retornar-ao-poder.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:32:00-03:00"
+  },
+  {
+   "t": "Jovens desaparecem após embarcação virar na Barragem do Bitury, em Belo Jardim",
+   "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/14/jovens-desaparecem-apos-embarcacao-virar-na-barragem-do-bitury-em-belo-jardim.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:30:00-03:00"
+  },
+  {
+   "t": "Acidente com carro deixa três mortos e três feridos no Ceará",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/14/acidente-com-carro-deixa-tres-mortos-e-tres-feridos-no-ceara.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:29:00-03:00"
+  },
+  {
+   "t": "Naufrágio no RS: bote, colete salva-vidas e outros fragmentos do barco são encontrados no mar; buscas chegam ao 4º dia",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/14/militares-buscam-pescadores-naufragio-internados-tramandai.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T09:29:00-03:00"
+  },
   {
    "t": "Peru declara emergência sanitária por surto de dengue associado a efeitos do El Niño",
    "u": "https://g1.globo.com/saude/noticia/2026/12/14/peru-declara-emergencia-sanitaria-por-surto-de-dengue-associado-a-efeitos-do-el-nino.ghtml",
@@ -987,54 +1035,6 @@
    "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/14/carro-do-assessor-especial-do-prefeito-de-gloria-de-goita-e-alvejado-com-cinco-tiros.ghtml",
    "f": "g1",
    "dt": "2026-12-14T09:10:00-03:00"
-  },
-  {
-   "t": "Jovens de Juruti apresentam projetos e começam a conquistar espaço no mercado da comunicação digital",
-   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/14/jovens-de-juruti-apresentam-projetos-e-comecam-a-conquistar-espaco-no-mercado-da-comunicacao-digital.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:08:00-03:00"
-  },
-  {
-   "t": "13º salário: prazo para pagamento da 2ª parcela termina nesta semana; calculadora mostra o valor a receber",
-   "u": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/14/13o-salario-prazo-para-pagamento-da-2a-parcela-termina-nesta-semana-calculadora-mostra-o-valor-a-receber.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:08:00-03:00"
-  },
-  {
-   "t": "Sem cabines, pedágio nas BRs 116 e 251 começa nesta segunda (14); veja como pagar",
-   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/14/sem-cabines-pedagio-nas-brs-116-e-251-comeca-nesta-segunda-14-veja-como-pagar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:07:00-03:00"
-  },
-  {
-   "t": "Analistas elevam projeção de inflação e reduzem estimativa de crescimento do PIB em 2026",
-   "u": "https://g1.globo.com/economia/noticia/2026/12/14/analistas-elevam-projecao-de-inflacao-e-reduzem-estimativa-de-crescimento-do-pib-em-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:07:00-03:00"
-  },
-  {
-   "t": "PF passa a exigir conta no gov.br para emissão de passaporte, inclusive de crianças; veja o que muda",
-   "u": "https://g1.globo.com/economia/noticia/2026/12/14/pf-passa-a-exigir-conta-no-govbr-para-emissao-de-passaporte-inclusive-de-criancas-veja-o-que-muda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:06:00-03:00"
-  },
-  {
-   "t": "Trump diz que EUA podem realizar ofensiva para “encerrar” guerra com o Irã",
-   "u": "https://www.cnnbrasil.com.br/internacional/trump-diz-que-eua-podem-realizar-ofensiva-para-encerrar-guerra-com-o-ira/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T09:06:00-03:00"
-  },
-  {
-   "t": "Rogério Carvalho afirma que PT deve lançar candidatura própria à Prefeitura de Aracaju em 2028",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/14/rogerio-carvalho-afirma-que-pt-deve-lancar-candidatura-propria-a-prefeitura-de-aracaju-em-2028.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T09:05:00-03:00"
-  },
-  {
-   "t": "“Maior da carreira”: Guerrero decreta após título do Campeonato Peruano",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/maior-da-carreira-guerrero-decreta-apos-titulo-do-campeonato-peruano/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T09:04:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T09:32",
+ "fontes_vistas_em": "2026-12-14T09:39",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 09:32",
+  "em": "2026-12-14 09:39",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
