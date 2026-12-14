@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T14:05:00-03:00",
+ "atualizado": "2026-12-14T14:06:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -1031,9 +1031,9 @@
    "dt": "2026-12-14T13:27:00-03:00"
   },
   {
-   "t": "Anvisa determina apreensão de ácido hialurônico injetável sem registro",
-   "u": "https://www.cnnbrasil.com.br/saude/anvisa-determina-apreensao-de-acido-hialuronico-injetavel-sem-registro/",
-   "f": "CNN Brasil",
+   "t": "Entenda por que água dentro de cratera gigante na Bahia é azul-turquesa",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/14/por-que-agua-dentro-de-cratera-gigante-na-bahia-e-azul-turquesa.ghtml",
+   "f": "g1",
    "dt": "2026-12-14T13:22:00-03:00"
   }
  ],
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T14:05",
+ "fontes_vistas_em": "2026-12-14T14:06",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 14:05",
+  "em": "2026-12-14 14:06",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
