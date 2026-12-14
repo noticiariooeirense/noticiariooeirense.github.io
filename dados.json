@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T20:09:00-03:00",
+ "atualizado": "2026-12-14T20:16:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,12 @@
  ],
  "nacional": [
   {
+   "t": "Fiscalização encontra estruturas precárias e falta de profissionais em abrigos para idosos no Tocantins",
+   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/14/fiscalizacao-encontra-estruturas-precarias-e-falta-de-profissionais-em-abrigos-para-idosos-no-tocantins.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T20:10:00-03:00"
+  },
+  {
    "t": "Comerciante de 28 anos morre após ser esfaqueado durante briga no interior de SP",
    "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/14/comerciante-de-28-anos-morre-apos-ser-esfaqueado-durante-briga-no-interior-de-sp.ghtml",
    "f": "g1",
@@ -1029,12 +1035,6 @@
    "u": "https://g1.globo.com/mg/centro-oeste/ao-vivo/tv-integracao-de-divinopolis-ao-vivo-assista-aos-telejornais.ghtml",
    "f": "g1",
    "dt": "2026-12-14T19:41:00-03:00"
-  },
-  {
-   "t": "Juventus sofre virada em dez minutos e perde para o Monza no Italiano",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-italiano/juventus-sofre-virada-em-dez-minutos-e-perde-para-o-monza-no-italiano/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T19:40:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T20:09",
+ "fontes_vistas_em": "2026-12-14T20:16",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 20:09",
+  "em": "2026-12-14 20:16",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
