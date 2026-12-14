@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T03:41:00-03:00",
+ "atualizado": "2026-12-14T04:11:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -783,6 +783,13 @@
  "voz_t": "0a39c1d75c",
  "urgente": [
   {
+   "t": "Incêndio de grandes proporções atinge prédios na região da 25 de março, em São Paulo",
+   "s": "Dois incêndios atingiu prédios na região da 25 de março, no Centro de São Paulo, na madrugada desta segunda-feira (14).",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/incendio-de-grandes-proporcoes-atinge-predios-na-regiao-da-25-de-marco-em-sao-paulo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T04:07:00-03:00"
+  },
+  {
    "t": "Explosão em mina de carvão mata uma pessoa e deixa 50 desaparecidas na Índia",
    "s": "Familiares de mineiros presos aguardam informações após uma explosão na Mina de Carvão Chinakuri nº 3, perto de Asansol, Bengala Ocidental, Índia, em 14 de...",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/14/explosao-em-mina-de-carvao-na-india.ghtml",
@@ -830,16 +837,81 @@
    "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/13/ambulancia-atropela-cavalo-deixa-feridos-e-interdita-rodovia-no-interior-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-13T17:01:00-03:00"
-  },
-  {
-   "t": "Acidente de ônibus deixa um morto e 46 feridos na Serra das Araras, no RJ",
-   "s": "Veículo transportava 49 passageiros, entre eles, sete crianças, quando tombou na descida da Serra, em Piraí; duas pessoas ficaram gravemente feridas",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/acidente-de-onibus-deixa-um-morto-e-46-feridos-na-serra-das-araras-no-rj/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T14:41:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "'Gigantesco', 'monstruoso' e 'turbinado': Como o Super El Niño faz cientistas terem novas perguntas sobre as mudanças climáticas",
+   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/14/gigantesco-monstruoso-e-turbinado-como-o-super-el-nino-faz-cientistas-terem-novas-perguntas-sobre-as-mudancas-climaticas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T04:00:00-03:00"
+  },
+  {
+   "t": "Quem é o cearense que está entre os desaparecidos após naufrágio de barco pesqueiro no RS",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/14/quem-e-o-cearense-que-esta-entre-os-desaparecidos-apos-naufragio-de-barco-pesqueiro-no-rs.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T04:00:00-03:00"
+  },
+  {
+   "t": "Emprego: confira as 81 vagas em Petrolina e Salgueiro",
+   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/14/emprego-confira-as-81-vagas-em-petrolina-e-salgueiro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T04:00:00-03:00"
+  },
+  {
+   "t": "Guarda compartilhada quadruplica em 12 anos na região de Ribeirão Preto, mas participação do pai ainda é baixa",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/14/guarda-compartilhada-quadruplica-em-12-anos-na-regiao-de-ribeirao-preto-mas-participacao-do-pai-ainda-e-baixa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T04:00:00-03:00"
+  },
+  {
+   "t": "Por que aceitar a solidão pode melhorar nossa saúde mental",
+   "u": "https://g1.globo.com/saude/noticia/2026/12/14/por-que-aceitar-a-solidao-pode-melhorar-nossa-saude-mental.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T04:00:00-03:00"
+  },
+  {
+   "t": "Rebecca Romijn apavora colegas de 'Doutor Destino' ao contar traumas da maquiagem da Mística: 'Criava bolhas'",
+   "u": "https://g1.globo.com/pop-arte/cinema/noticia/2026/12/14/rebecca-romijn-apavora-colegas-de-doutor-destino-ao-contar-traumas-da-maquiagem-da-mistica-criava-bolhas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T04:00:00-03:00"
+  },
+  {
+   "t": "'Tentei reduzir 10 anos da minha 'idade biológica' em 10 semanas'",
+   "u": "https://g1.globo.com/saude/noticia/2026/12/14/tentei-reduzir-10-anos-da-minha-idade-biologica-em-10-semanas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T04:00:00-03:00"
+  },
+  {
+   "t": "STF começa a analisar hoje veto a delegados da PF em gabinetes de ministros",
+   "u": "https://www.cnnbrasil.com.br/politica/stf-comeca-a-analisar-hoje-veto-a-delegados-da-pf-em-gabinetes-de-ministros/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T04:00:00-03:00"
+  },
+  {
+   "t": "Ex-Galáctico busca conselhos de Roberto Carlos para assumir SAF no Brasil",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/ex-galactico-busca-conselhos-de-roberto-carlos-para-assumir-saf-no-brasil/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T04:00:00-03:00"
+  },
+  {
+   "t": "STF começa a analisar hoje se mantém início da 5×2 no dia 16 de dezembro",
+   "u": "https://www.cnnbrasil.com.br/politica/stf-comeca-a-analisar-hoje-se-mantem-inicio-da-5x2-no-dia-16-de-dezembro/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T03:45:00-03:00"
+  },
+  {
+   "t": "Instagram, WhatsApp e outras plataformas da Meta têm instabilidade ao redor do mundo",
+   "u": "https://g1.globo.com/tecnologia/noticia/2026/12/14/instagram-whatsapp-e-outras-plataformas-da-meta-tem-instabilidade.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T03:39:00-03:00"
+  },
+  {
+   "t": "Congresso terá semana de esforço para aprovar Orçamento de 2027",
+   "u": "https://www.cnnbrasil.com.br/politica/congresso-tera-semana-de-esforco-para-aprovar-orcamento-de-2027/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T03:30:00-03:00"
+  },
   {
    "t": "Papai Noel vai à barbearia e revela segredos da barba branca e macia: shampoo roxo e hidratação",
    "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/14/papai-noel-vai-a-barbearia-e-revela-segredos-da-barba-branca-e-macia-shampoo-roxo-e-hidratacao.ghtml",
@@ -947,78 +1019,6 @@
    "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/14/video-tamandua-invade-casa-e-se-esconde-atras-de-arvore-de-natal.ghtml",
    "f": "g1",
    "dt": "2026-12-14T01:00:00-03:00"
-  },
-  {
-   "t": "Égua escolhida para ter filhote com Cavalo Caramelo, símbolo da enchente no RS, engorda 30 kg e se prepara para reprodução",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/14/egua-escolhida-filhote-cavalo-caramelo-simbolo-enchente-rs-reproducao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T01:00:00-03:00"
-  },
-  {
-   "t": "Laudo desconsiderado e ausência de pólvora nas mãos de vítima: entenda reabertura de ação contra coronel Raiado e PM por morte de piloto e mecânicos",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/14/laudo-desconsiderado-e-ausencia-de-polvora-nas-maos-de-vitima-entenda-reabertura-de-acao-contra-coronel-raiado-e-pm-por-morte-de-piloto-e-mecanicos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T01:00:00-03:00"
-  },
-  {
-   "t": "De panelas a salada de jiló: negócios em feiras faturam até R$ 165 mil por mês",
-   "u": "https://g1.globo.com/empreendedorismo/pegn/noticia/2026/12/14/de-panelas-a-salada-de-jilo-negocios-em-feiras-faturam-ate-r-165-mil-por-mes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T01:00:00-03:00"
-  },
-  {
-   "t": "Espuma mais leve, pisada mais firme: veja como os tênis de corrida evoluíram em 2026 e conheça 5 modelos",
-   "u": "https://g1.globo.com/guia/guia-de-compras/lazer/esporte/espuma-mais-leve-pisada-mais-firme-veja-como-os-tenis-de-corrida-evoluiram-em-2026-e-conheca-5-modelos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T01:00:00-03:00"
-  },
-  {
-   "t": "Semana começa com sol e calor de 34ºC em SP, mas previsão indica temporais a partir de terça-feira (15)",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/semana-comeca-com-sol-e-calor-de-34oc-em-sp-mas-previsao-indica-temporais-a-partir-de-terca-feira-15.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T01:00:00-03:00"
-  },
-  {
-   "t": "Guarda Revolucionária Islâmica do Irã afirma ter atacado o centro de comunicações de drones dos EUA no Kuwait",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/14/guarda-revolucionaria-islamica-do-ira-afirma-ter-atacado-o-centro-de-comunicacoes-de-drones-dos-eua-no-kuwait.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T00:44:00-03:00"
-  },
-  {
-   "t": "Quem é o dono do nosso tempo? - O Assunto #1865",
-   "u": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/14/quem-e-o-dono-do-nosso-tempo-o-assunto-1865.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T00:30:00-03:00"
-  },
-  {
-   "t": "Como evitar infiltrações antes do período de chuvas",
-   "u": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/vilarejo/vilarejo-solucao-em-casa/noticia/2026/12/14/como-evitar-infiltracoes-antes-do-periodo-de-chuvas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T00:06:00-03:00"
-  },
-  {
-   "t": "Município entrega praças revitalizadas e inicia projeto de recuperação",
-   "u": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/prefeitura-municipal-de-rio-das-ostras-rio-das-ostras-trabalho-e-responsabilidade/noticia/2026/12/14/municipio-entrega-pracas-revitalizadas-e-inicia-projeto-de-recuperacao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T00:04:00-03:00"
-  },
-  {
-   "t": "Da cozinha à área gourmet, prepare a casa para as celebrações de fim de ano",
-   "u": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/vilarejo/vilarejo-solucao-em-casa/noticia/2026/12/14/da-cozinha-a-area-gourmet-prepare-a-casa-para-as-celebracoes-de-fim-de-ano.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T00:02:00-03:00"
-  },
-  {
-   "t": "Homem é condenado a indenizar vizinha após atingi-la com pedras e pedaços de telha em MG",
-   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/14/homem-e-condenado-a-indenizar-vizinha-apos-atingi-la-com-pedras-e-pedacos-de-telha-em-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T00:00:00-03:00"
-  },
-  {
-   "t": "STF retoma julgamento de ações que questionam regras da escala 5x2 nesta segunda",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/14/stf-retoma-julgamento-de-acoes-que-questionam-regras-da-escala-5x2-nesta-segunda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T00:00:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1049,7 +1049,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T03:41",
+ "fontes_vistas_em": "2026-12-14T04:11",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1063,7 +1063,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 03:41",
+  "em": "2026-12-14 04:11",
   "no_ar": 39,
   "esperando": 1,
   "removidas": 0,
