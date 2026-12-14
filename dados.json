@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T17:52:00-03:00",
+ "atualizado": "2026-12-14T17:59:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,10 +857,64 @@
  ],
  "nacional": [
   {
+   "t": "Falta de energia em captação afeta abastecimento em Hortolândia, Monte Mor e Paulínia",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/14/falta-energia-captacao-afeta-abastecimento-hortolandia-monte-mor-paulinia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T17:55:00-03:00"
+  },
+  {
+   "t": "Homem condenado a 22 anos de prisão por estuprar sobrinha é preso em João Pessoa",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/14/homem-condenado-a-22-anos-de-prisao-por-estuprar-sobrinha-e-preso-em-joao-pessoa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T17:55:00-03:00"
+  },
+  {
+   "t": "Morre irmão do cantor Bruno, da dupla com Marrone",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/14/morre-irmao-do-cantor-bruno-da-dupla-com-marrone.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T17:54:00-03:00"
+  },
+  {
+   "t": "Abel terá férias prolongadas e desfalcará Palmeiras no início do Paulistão",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/palmeiras/abel-tera-ferias-prolongadas-e-desfalcara-palmeiras-no-inicio-do-paulistao/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T17:53:00-03:00"
+  },
+  {
+   "t": "Israel cria comissão estatal de inquérito sobre ataque do Hamas de 2023",
+   "u": "https://www.cnnbrasil.com.br/internacional/israel-cria-comissao-estatal-de-inquerito-sobre-ataque-do-hamas-de-2023/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T17:52:00-03:00"
+  },
+  {
+   "t": "Após quase um ano sem solução, ouvidoria da Polícia Civil passa a acompanhar investigação da morte do chefe de gabinete de vereador",
+   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/14/apos-quase-um-ano-sem-solucao-ouvidoria-da-policia-civil-passa-a-acompanhar-investigacao-da-morte-do-chefe-de-gabinete-de-vereador.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T17:51:00-03:00"
+  },
+  {
+   "t": "Minoxidil para cabelo: como usar, o que esperar e os cuidados",
+   "u": "https://g1.globo.com/sp/campinas-regiao/especial-publicitario/rede-drogal/noticia/2026/12/14/minoxidil-para-cabelo-como-usar-o-que-esperar-e-os-cuidados.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T17:51:00-03:00"
+  },
+  {
    "t": "Quem são os 15 desaparecidos de naufrágio no RS",
    "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/14/desaparecidos-naufragio-rs.ghtml",
    "f": "g1",
    "dt": "2026-12-14T17:50:00-03:00"
+  },
+  {
+   "t": "Zelensky agradece aos líderes do G20 que criticaram Putin na cúpula",
+   "u": "https://www.cnnbrasil.com.br/internacional/zelensky-agradece-aos-lideres-do-g20-que-criticaram-putin-na-cupula/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T17:48:00-03:00"
+  },
+  {
+   "t": "TRT-MG aprova registro de risco de barragens no histórico dos trabalhadores",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/trt-mg-aprova-registro-de-risco-de-barragens-no-historico-dos-trabalhadores/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T17:47:00-03:00"
   },
   {
    "t": "Vídeo: mulher é agredida por marido em condomínio de MT onde houve feminicídio há 1 mês",
@@ -905,10 +959,22 @@
    "dt": "2026-12-14T17:42:00-03:00"
   },
   {
+   "t": "Do celular à TV: como Instagram pode mudar a forma como assistimos a vídeos",
+   "u": "https://www.cnnbrasil.com.br/economia/money/tecnologia/do-celular-a-tv-como-instagram-pode-mudar-a-forma-como-assistimos-a-videos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T17:38:00-03:00"
+  },
+  {
    "t": "Homem é preso por manter esposa, duas filhas e jovem em cárcere privado por cinco dias no Ceará",
    "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/14/homem-e-preso-por-manter-esposa-duas-filhas-e-jovem-em-carcere-privado-por-cinco-dias-no-ceara.ghtml",
    "f": "g1",
    "dt": "2026-12-14T17:38:00-03:00"
+  },
+  {
+   "t": "Trump provoca líderes na Cúpula do G20: “Alguns de vocês falaram demais”",
+   "u": "https://www.cnnbrasil.com.br/internacional/trump-provoca-lideres-na-cupula-do-g20-alguns-de-voces-falaram-demais/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T17:37:00-03:00"
   },
   {
    "t": "Mar agitado faz barco quase virar e derruba tripulantes em SC; presidente de colônia de pescadores morreu",
@@ -947,6 +1013,18 @@
    "dt": "2026-12-14T17:34:00-03:00"
   },
   {
+   "t": "Líderes mundiais participam da cúpula do G20, na Flórida; SIGA",
+   "u": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T17:33:00-03:00"
+  },
+  {
+   "t": "CSKA cancela contratação de Viveros, do Athletico-PR; saiba detalhes",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/athletico-paranaense/cska-cancela-contratacao-de-viveros-do-athletico-pr-saiba-detalhes/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T17:32:00-03:00"
+  },
+  {
    "t": "Crianças de Bauru recebem brinquedos arrecadados pela campanha Árvore Solidária",
    "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/14/criancas-de-bauru-recebem-brinquedos-arrecadados-pela-campanha-arvore-solidaria.ghtml",
    "f": "g1",
@@ -957,84 +1035,6 @@
    "u": "https://g1.globo.com/am/amazonas/playlist/videos-jornal-do-amazonas-1-edicao-14-de-dezembro-de-2026.ghtml",
    "f": "g1",
    "dt": "2026-12-14T17:32:00-03:00"
-  },
-  {
-   "t": "Crise do BRB: governadora do DF se reúne com Durigan e Trabuco e fala em 'convergência' por 'solução definitiva'",
-   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/14/crise-do-brb-governadora-do-df-se-reune-com-durigan-e-trabuco-e-fala-em-convergencia-e-solucao-definitiva.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T17:31:00-03:00"
-  },
-  {
-   "t": "Série do MG1 de Juiz de Fora sobre Lei de Execução Penal conquista prêmio do CNJ",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/14/serie-do-mg1-de-juiz-de-fora-sobre-lei-de-execucao-penal-conquista-premio-do-cnj.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T17:30:00-03:00"
-  },
-  {
-   "t": "Conheça as 14 finalistas à Deusa do Ébano 2027",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/14/conheca-as-14-finalistas-a-deusa-do-ebano-2027.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T17:29:00-03:00"
-  },
-  {
-   "t": "Líderes mundiais participam da cúpula do G20, na Flórida",
-   "u": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T17:29:00-03:00"
-  },
-  {
-   "t": "Barco com três pescadores vira na entrada da Galeta de Ponta Negra, em Maricá",
-   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/14/barco-com-tres-pescadores-vira-na-entrada-da-galeta-de-ponta-negra-em-marica.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T17:27:00-03:00"
-  },
-  {
-   "t": "Sergio Moro completa escolha de secretariado do Paraná, entre eles a própria esposa, e comenta: 'Pessoas muito preparadas e técnicas'; veja lista de nomes",
-   "u": "https://g1.globo.com/pr/parana/noticia/2026/12/14/lista-secretarios-estaduais-governo-parana-sergio-moro-2027.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T17:26:00-03:00"
-  },
-  {
-   "t": "Servidor municipal morre e outro fica ferido após serem atropelados por carro em MG; veja VÍDEO",
-   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/14/servidor-municipal-morre-e-outro-fica-ferido-apos-serem-atropelados-por-carro-em-mg-veja-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T17:25:00-03:00"
-  },
-  {
-   "t": "Em meio a fortes chuvas na Grande BH, Defesa Civil emite alerta severo por risco de vendavais, enxurradas e alagamentos",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/14/fortes-chuvas-na-grande-bh-alerta-defesa-civil-risco-de-vendavais-enxurradas-e-alagamentos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T17:25:00-03:00"
-  },
-  {
-   "t": "Engavetamento entre caminhões e carreta interdita Castello Branco em Sorocaba",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/engavetamento-entre-caminhoes-e-carreta-interdita-castello-branco-em-sorocaba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T17:24:00-03:00"
-  },
-  {
-   "t": "Chuva derruba árvores sobre carro e casa e provoca queda de postes em Vinhedo",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/14/chuva-derruba-arvores-sobre-carro-e-casa-e-provoca-queda-de-postes-em-vinhedo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T17:23:00-03:00"
-  },
-  {
-   "t": "Você fala, a IA faz: OpenAI lança ferramenta que controla o computador por voz e promete ser 26 vezes mais rápida que o ChatGPT",
-   "u": "https://g1.globo.com/tecnologia/noticia/2026/12/14/voce-fala-a-ia-faz-openai-lanca-ferramenta-que-controla-o-computador-por-voz-e-promete-ser-26-vezes-mais-rapida-que-o-chatgpt.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T17:23:00-03:00"
-  },
-  {
-   "t": "Famosos lamentam a morte de Cacique Raoni, aos 94 anos",
-   "u": "https://www.cnnbrasil.com.br/pop/celebridades/famosos-lamentam-a-morte-de-cacique-raoni-aos-94-anos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T17:23:00-03:00"
-  },
-  {
-   "t": "Nunes rebate vice, defende troca de gestora do Bilhete Único em SP e diz que sistema atual é 'muito ruim' no combate a fraudes",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/nunes-rebate-vice-defende-troca-de-gestora-do-bilhete-unico-em-sp-e-diz-que-sistema-atual-e-muito-ruim-no-combate-a-fraudes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T17:22:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T17:52",
+ "fontes_vistas_em": "2026-12-14T17:59",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 17:52",
+  "em": "2026-12-14 17:59",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
