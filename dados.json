@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T23:38:00-03:00",
+ "atualizado": "2026-12-14T00:10:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -655,39 +655,39 @@
   "u": "https://open-meteo.com/",
   "dias": [
    [
-    "2026-12-13",
-    26,
-    38,
-    "Garoa",
-    57
-   ],
-   [
     "2026-12-14",
     27,
     38,
     "Garoa",
-    13
+    24
    ],
    [
     "2026-12-15",
     27,
     38,
     "Garoa",
-    23
+    24
    ],
    [
     "2026-12-16",
     28,
     39,
     "Sol com poucas nuvens",
-    12
+    10
    ],
    [
     "2026-12-17",
     28,
     40,
     "Garoa",
-    31
+    41
+   ],
+   [
+    "2026-12-18",
+    27,
+    39,
+    "Garoa",
+    35
    ]
   ]
  },
@@ -841,6 +841,78 @@
  ],
  "nacional": [
   {
+   "t": "Como evitar infiltrações antes do período de chuvas",
+   "u": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/vilarejo/vilarejo-solucao-em-casa/noticia/2026/12/14/como-evitar-infiltracoes-antes-do-periodo-de-chuvas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T00:06:00-03:00"
+  },
+  {
+   "t": "Município entrega praças revitalizadas e inicia projeto de recuperação",
+   "u": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/prefeitura-municipal-de-rio-das-ostras-rio-das-ostras-trabalho-e-responsabilidade/noticia/2026/12/14/municipio-entrega-pracas-revitalizadas-e-inicia-projeto-de-recuperacao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T00:04:00-03:00"
+  },
+  {
+   "t": "Da cozinha à área gourmet, prepare a casa para as celebrações de fim de ano",
+   "u": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/vilarejo/vilarejo-solucao-em-casa/noticia/2026/12/14/da-cozinha-a-area-gourmet-prepare-a-casa-para-as-celebracoes-de-fim-de-ano.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T00:02:00-03:00"
+  },
+  {
+   "t": "Homem é condenado a indenizar vizinha após atingi-la com pedras e pedaços de telha em MG",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/14/homem-e-condenado-a-indenizar-vizinha-apos-atingi-la-com-pedras-e-pedacos-de-telha-em-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T00:00:00-03:00"
+  },
+  {
+   "t": "STF retoma julgamento de ações que questionam regras da escala 5x2 nesta segunda",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/14/stf-retoma-julgamento-de-acoes-que-questionam-regras-da-escala-5x2-nesta-segunda.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T00:00:00-03:00"
+  },
+  {
+   "t": "Chuva intensa de até 100m em 24h deve atingir o RS nesta semana",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/14/chuva-intensa-de-ate-100m-em-24h-deve-atingir-o-rs-nesta-semana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T00:00:00-03:00"
+  },
+  {
+   "t": "STF começa a discutir proposta de proibir policiais e militares como funcionários de gabinetes de ministros",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/14/stf-comeca-a-discutir-proposta-de-proibir-policiais-e-militares-como-funcionarios-de-gabinetes-de-ministros.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T00:00:00-03:00"
+  },
+  {
+   "t": "Alerj vota essa semana reajuste salarial para governador, vice e secretários",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/alerj-vota-essa-semana-reajuste-salarial-para-governador-vice-e-secretarios.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T00:00:00-03:00"
+  },
+  {
+   "t": "'Tolerância Zero' nas praias do Rio tem 130 checagens de ficha criminal, apreensão de faca e 1 detido com drogas no 1º dia",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/tolerancia-zero-nas-praias-do-rio-balanco-primeiro-dia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T00:00:00-03:00"
+  },
+  {
+   "t": "'Racismo' contra brancos, Israel e sanções: por que Trump barrou a África do Sul do G20 deste ano",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/14/racismo-contra-brancos-israel-e-sancoes-por-que-trump-barrou-a-africa-do-sul-do-g20-deste-ano.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T00:00:00-03:00"
+  },
+  {
+   "t": "G20 começa nesta 2ª com Brasil podendo liderar resistência à agenda de Trump",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/14/g20-comeca-nesta-2a-com-brasil-podendo-liderar-resistencia-a-agenda-de-trump.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T00:00:00-03:00"
+  },
+  {
+   "t": "Trump diz que EUA interviriam em Cuba se “vissem o país fazendo algo ruim”",
+   "u": "https://www.cnnbrasil.com.br/internacional/trump-diz-que-eua-interviriam-em-cuba-se-vissem-o-pais-fazendo-algo-ruim/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-13T23:20:00-03:00"
+  },
+  {
    "t": "'Gota a gota': agiotas colombianos ameaçam até juiz em esquema de empréstimos ilegais no Brasil",
    "u": "https://g1.globo.com/fantastico/noticia/2026/12/13/gota-a-gota-agiotas-colombianos-ameacam-ate-juiz-em-esquema-de-emprestimos-ilegais-no-brasil.ghtml",
    "f": "g1",
@@ -947,78 +1019,6 @@
    "u": "https://g1.globo.com/fantastico/podcast/isso-e-fantastico/noticia/2026/12/13/isso-e-fantastico-tati-machado-e-a-emocao-de-ser-mae-um-ano-e-meio-depois-de-perder-o-rael.ghtml",
    "f": "g1",
    "dt": "2026-12-13T20:42:00-03:00"
-  },
-  {
-   "t": "OPAS alerta para impacto do El Niño na saúde da América Latina",
-   "u": "https://www.cnnbrasil.com.br/nacional/brasil/opas-alerta-para-impacto-do-el-nino-na-saude-da-america-latina/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T20:42:00-03:00"
-  },
-  {
-   "t": "Motociclista perde o controle da direção e atropela sete pessoas na Orla da Atalaia em Aracaju",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/13/acidente-orla-aracaju.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T20:40:00-03:00"
-  },
-  {
-   "t": "Três homens são presos após invadirem mosteiro e renderem monges na Rocinha, diz PM",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/13/invasao-mosteiro-gavea.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T20:25:00-03:00"
-  },
-  {
-   "t": "VÍDEO: Homem usa barco e pá para remar nas ruas alagadas de cidade do RS atingida por temporal",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/13/homem-usa-barco-e-pa-para-remar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T20:16:00-03:00"
-  },
-  {
-   "t": "'Nem lembro o nome': motorista admite que bebeu antes de matar mulher atropelada em terminal de MS; VÍDEO",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/13/nem-lembro-o-nome-motorista-admite-que-bebeu-antes-de-matar-mulher-atropelada-em-terminal-de-ms-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T20:15:00-03:00"
-  },
-  {
-   "t": "São Vicente viabiliza recursos para investir mais de R$ 2,2 milhões contra alagamentos",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/13/sao-vicente-investimento-combate-alagamentos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T20:00:00-03:00"
-  },
-  {
-   "t": "Homem e duas crianças ficam feridas após carro capotar na ponte de Palmas",
-   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/13/homem-e-duas-criancas-ficam-feridas-apos-carro-capotar-na-ponte-de-palmas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T19:55:00-03:00"
-  },
-  {
-   "t": "Evento 'Órbita' tem clima de Planeta Atlântida com Comunidade Nin-Jitsu, Vitor Kley e outras atrações",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/planeta-atlantida/noticia/2026/12/13/evento-orbita-clima-planeta-atlantida.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T19:53:00-03:00"
-  },
-  {
-   "t": "Jericoacoara aparece em ranking das melhores praias do mundo; veja lista",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/13/jericoacoara-aparece-em-ranking-das-melhores-praias-do-mundo-veja-lista.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T19:51:00-03:00"
-  },
-  {
-   "t": "Temas da Unesp 2027: 2ª fase aborda circuito elétrico de air fryer, malária e Estreito de Ormuz",
-   "u": "https://g1.globo.com/sp/sao-carlos-regiao/educacao/noticia/2026/12/13/temas-da-unesp-2027-2a-fase-aborda-circuito-eletrico-de-air-fryer-malaria-e-estreito-de-ormuz.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T19:38:00-03:00"
-  },
-  {
-   "t": "Justiça converte em preventiva prisão de suspeito de matar prefeito no RJ",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/justica-converte-em-preventiva-prisao-de-suspeito-de-matar-prefeito-no-rj/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-13T19:37:00-03:00"
-  },
-  {
-   "t": "Adriano Imperador e Luva de Pedreiro vivem experiência indígena em comunidade no Amazonas",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/13/adriano-imperador-e-luva-de-pedreiro-vivem-experiencia-indigena-em-comunidade-no-amazonas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-13T19:35:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1049,7 +1049,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-13T23:38",
+ "fontes_vistas_em": "2026-12-14T00:10",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1063,7 +1063,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-13 23:38",
+  "em": "2026-12-14 00:10",
   "no_ar": 39,
   "esperando": 1,
   "removidas": 0,
