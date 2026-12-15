@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T21:22:00-03:00",
+ "atualizado": "2026-12-14T21:30:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,24 @@
  ],
  "nacional": [
   {
+   "t": "Premiê britânico acusa serviço secreto russo de ataque cibernético contra infraestrutura de energia do Reino Unido",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/premie-britanico-acusa-servico-secreto-russo-de-ataque-cibernetico-contra-infraestrutura-de-energia-do-reino-unido.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T21:28:00-03:00"
+  },
+  {
+   "t": "Carreta com ferragens tomba, e polícia apreende 142 pacotes de maconha na carga, no PA",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/14/carreta-com-ferragens-tomba-e-policia-apreende-142-pacotes-de-maconha-na-carga-no-pa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T21:25:00-03:00"
+  },
+  {
+   "t": "Presidência da Câmara de BH recebe pedido de cassação do prefeito Álvaro Damião",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/14/presidencia-da-camara-de-bh-recebe-pedido-de-cassacao-do-prefeito-alvaro-damiao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T21:24:00-03:00"
+  },
+  {
    "t": "Na abertura do G20, Lula afirma que adotar tarifaço é usar o comércio como arma",
    "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/na-abertura-do-g20-lula-afirma-que-adotar-tarifaco-e-usar-o-comercio-como-arma.ghtml",
    "f": "g1",
@@ -1017,24 +1035,6 @@
    "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/14/eucalipto-cai-sobre-carro-deixa-duas-mulheres-feridas-e-interdita-estrada-no-interior-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-14T20:16:00-03:00"
-  },
-  {
-   "t": "Operação destrói dez máquinas de garimpo ilegal perto de unidade de conservação no AP; VÍDEO",
-   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/14/operacao-destroi-dez-maquinas-de-garimpo-ilegal-perto-de-unidade-de-conservacao-no-ap-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T20:15:00-03:00"
-  },
-  {
-   "t": "Mulher descobre ser três anos mais velha do que pensava ao solicitar nova carteira de identidade, em Goiás",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/14/mulher-descobre-ser-tres-anos-mais-velha-do-que-pensava-ao-solicitar-nova-carteira-de-identidade-em-goias.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T20:15:00-03:00"
-  },
-  {
-   "t": "Imprensa internacional destaca legado de Raoni na defesa da Amazônia",
-   "u": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/imprensa-internacional-destaca-legado-de-raoni-na-defesa-da-amazonia",
-   "f": "Agência Brasil",
-   "dt": "2026-12-14T20:11:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T21:22",
+ "fontes_vistas_em": "2026-12-14T21:30",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 21:22",
+  "em": "2026-12-14 21:30",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
