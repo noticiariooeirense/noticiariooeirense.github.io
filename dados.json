@@ -1,6 +1,23 @@
 {
- "atualizado": "2026-12-15T15:12:00-03:00",
+ "atualizado": "2026-12-15T15:20:00-03:00",
  "noticias": [
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-15",
+   "h": "15h07",
+   "t": "BETBY vai trazer Magnus Carlsen e sete grandes mestres de elite à ICE Barcelona para um marcante evento beneficente de xadrez",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "BNLData",
+   "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVFJxVWFyRDVNeGp4ZEhkX3lYY1JkQ1hNZlkwUzJzNGxRUG1ZWHFyMGlDbEpDREFDQVlTeXdyOVhmbFE1amdoME1GMHEwMlBSZFZ4VVNfNzlZdjRrVnI4eGx6MXp1NGxaS3U5elExTEcwUFNTRndHc3JqTjRSYUtrdXZNYnpnb04zeEtWN1B0YXp4b29JNnNaRmtOSl9RbUc3SVZ6OU5UQTRORGFRU2ZLb0tXTGhwMlRsWUkxU2VPVTRhc3VsVWJXbFJDcjlEVUpCRy1LenFES3lkWTRYOHpOOFRNaw?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 168,
+   "p": "n/168-betby-vai-trazer-magnus-carlsen-e-sete-grandes-mestres-de-elite-a-ice.html",
+   "pi": "n/168-a2.jpg",
+   "ig": "n/168-ig.jpg",
+   "sv": "n/168.svg"
+  },
   {
    "c": "Esporte",
    "lo": 0,
@@ -259,23 +276,6 @@
    "pi": "n/148-a2.jpg",
    "ig": "n/148-ig.jpg",
    "sv": "n/148.svg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-15",
-   "h": "06h30",
-   "t": "Rafa Brites mostra o novo quarto dos filhos com decoração xadrez e esportiva",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "Casa e Jardim",
-   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcWFXeGNqdmRLOUlJRTQ2NnowR3p5TE5GR190bW1Cb1UwTlJycXlzNGl0aDFNNnRnU1BMNGxLdTZWelpCZU9PLUN2NUJkMHlnbjk0S2JzUUMyR1RCY1E4alRhMHB5TWJHSVVDRmlVNXAwUGZld0VPVVc4WFp2bE11V0xoeTUwelJDV2dwTlpFSTl0dEY5bkM0cWRR0gGoAUFVX3lxTE5yZnRpcDVweUJFdFdybm9OWTZDZENYek5IcHNiRmxYUzhjZ1FOM0VTdjUzaEFIRmdLM09mUDdnSVRXeHB6bFFrcm5VMHJ4RUJWMUJVYXhMZE54U2VCaV9PNWtkQWh5bUkzLUpuektuVkt1RlJPVGRWdVJWdlI1LTNCOWdEZHpXZFNUV29LazJDeEdqakhwdTREeko1djVrY2JzZnpDbVExdA?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 147,
-   "p": "n/147-rafa-brites-mostra-o-novo-quarto-dos-filhos-com-decoracao-xadrez-e-esp.html",
-   "pi": "n/147-a2.jpg",
-   "ig": "n/147-ig.jpg",
-   "sv": "n/147.svg"
   },
   {
    "c": "Política",
@@ -857,6 +857,24 @@
  ],
  "nacional": [
   {
+   "t": "Caminhão com ossos para obra de arte do Inhotim tomba em Brumadinho",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/15/caminhao-com-ossos-para-obra-de-arte-do-inhotim-tomba-em-brumadinho.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T15:13:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: Jornal Anhanguera 1ª Edição Regiões desta terça-feira, 15 de dezembro de 2026",
+   "u": "https://g1.globo.com/go/goias/edicao/2026/12/15/videos-jornal-anhanguera-1-edicao-regioes-desta-terca-feira-15-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T15:10:00-03:00"
+  },
+  {
+   "t": "Taubaté tem mudança no sentido do trânsito em rua próxima à Rodoviária Velha",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/15/taubate-tem-mudanca-no-sentido-do-transito-em-rua-proxima-a-rodoviaria-velha.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T15:09:00-03:00"
+  },
+  {
    "t": "As primeiras imagens de nova espécie de macaco descoberta em Mato Grosso",
    "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/15/as-primeiras-imagens-de-nova-especie-de-macaco-descoberta-em-mato-grosso.ghtml",
    "f": "g1",
@@ -1017,24 +1035,6 @@
    "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/especial-publicitario/santa-casa-presidente-prudente/noticia/2026/12/15/linha-de-credito-da-santa-casa-permite-planejar-cirurgias-em-ate-60-parcelas.ghtml",
    "f": "g1",
    "dt": "2026-12-15T14:36:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: JL1 de terça-feira, 15 de dezembro de 2026",
-   "u": "https://g1.globo.com/pa/para/edicao/2026/12/15/videos-jl1-de-terca-feira-15-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T14:35:00-03:00"
-  },
-  {
-   "t": "Grupo suspeito de traficar cobras píton, macacos e iguanas pelo WhatsApp é alvo de operação no Paraná e em SP",
-   "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/15/grupo-suspeito-de-traficar-animais-exoticos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T14:35:00-03:00"
-  },
-  {
-   "t": "Duas pessoas ficam presas às ferragens após caminhão tombar na PI-141, no Sul do Piauí",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/15/pessoas-ferragens-caminhao-tombar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T14:33:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T15:12",
+ "fontes_vistas_em": "2026-12-15T15:20",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 15:12",
+  "em": "2026-12-15 15:20",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
