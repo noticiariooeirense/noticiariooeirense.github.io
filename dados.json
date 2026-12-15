@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T12:46:00-03:00",
+ "atualizado": "2026-12-15T12:53:00-03:00",
  "noticias": [
   {
    "c": "Região",
@@ -799,6 +799,13 @@
  "voz_t": "3f1f45b24c",
  "urgente": [
   {
+   "t": "Santarém chega a 860 casos de intoxicação por fumaça e investiga 3 mortes",
+   "s": "Prefeitura de Santarém confirma terceira morte em decorrência das queimadas da fumaça no Pará Jornal Nacional/ Reprodução O município de Santarém, no oeste do...",
+   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/15/santarem-chega-a-860-casos-de-intoxicacao-por-fumaca-e-investiga-3-mortes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:41:00-03:00"
+  },
+  {
    "t": "João Jorge é eleito presidente da Câmara Municipal de São Paulo",
    "s": "Candidato único, o aliado do prefeito Ricardo Nunes (MDB) recebeu 46 votos dos 55 possíveis;",
    "u": "https://www.cnnbrasil.com.br/politica/joao-jorge-e-eleito-presidente-da-camara-municipal-de-sao-paulo/",
@@ -846,16 +853,21 @@
    "u": "https://www.cnnbrasil.com.br/internacional/chuvas-intensas-na-florida-provocam-inundacoes-e-risco-de-tornado/",
    "f": "CNN Brasil",
    "dt": "2026-12-15T08:37:00-03:00"
-  },
-  {
-   "t": "Explosão deixa pelo menos 60 feridos em festa em povoado na Colômbia",
-   "s": "Uma explosão, que está sendo tratada pela imprensa local como um atentado, deixou pelo menos 60 feridos em um evento na praça principal do município de Inzá,...",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/15/explosao-feridos-festa-povoado-colombia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:28:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Ex-BBB Felipe Prior ainda não teve mandado de prisão expedido pela Justiça após condenação definitiva a 8 anos por estupro, diz advogado",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/ex-bbb-felipe-prior-ainda-nao-teve-mandado-de-prisao-expedido-pela-justica-apos-condenacao-definitiva-a-8-anos-por-estupro-diz-advogado.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:42:00-03:00"
+  },
+  {
+   "t": "Santarém chega a 860 casos de intoxicação por fumaça e investiga 3 mortes",
+   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/15/santarem-chega-a-860-casos-de-intoxicacao-por-fumaca-e-investiga-3-mortes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:41:00-03:00"
+  },
   {
    "t": "Pai desaparece com filho de 4 anos após ameaçar matar criança em Campinas",
    "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/15/pai-desaparece-com-filho-de-4-anos-apos-ameacar-matar-crianca-em-campinas.ghtml",
@@ -1023,18 +1035,6 @@
    "u": "https://g1.globo.com/pr/parana/noticia/2026/12/15/ufpr-cursos-de-graduacao-pelo-enem.ghtml",
    "f": "g1",
    "dt": "2026-12-15T12:12:00-03:00"
-  },
-  {
-   "t": "PF faz operação contra grupo que aliciava gerentes da Caixa Econômica Federal para desviar dinheiro de correntistas",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/pf-faz-operacao-contra-criminosos-que-desviavam-dinheiro-de-correntistas-banco.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:10:00-03:00"
-  },
-  {
-   "t": "Corpo de homem é encontrado boiando no Rio Capibaribe, no Recife; VÍDEO",
-   "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/15/corpo-de-homem-e-encontrado-boiando-no-rio-capibaribe-no-recife-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:09:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T12:46",
+ "fontes_vistas_em": "2026-12-15T12:53",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 12:46",
+  "em": "2026-12-15 12:53",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
