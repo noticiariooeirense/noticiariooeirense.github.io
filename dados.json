@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T22:25:00-03:00",
+ "atualizado": "2026-12-14T22:32:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -674,7 +674,7 @@
     "2026-12-14",
     26,
     37,
-    "Sol com poucas nuvens",
+    "Sol com algumas nuvens",
     22
    ],
    [
@@ -701,7 +701,7 @@
    [
     "2026-12-18",
     27,
-    39,
+    40,
     "Sol e pancadas de chuva",
     52
    ]
@@ -856,6 +856,18 @@
   }
  ],
  "nacional": [
+  {
+   "t": "Suspeitos de integrar organização criminosa são presos em Palmas",
+   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/14/suspeitos-de-integrar-organizacao-criminosa-sao-presos-em-palmas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T22:23:00-03:00"
+  },
+  {
+   "t": "Motorista que fugiu após matar mulher atropelada e ferir criança de 4 anos em Corumbá se entrega à polícia, mas é liberado",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/motorista-que-fugiu-apos-matar-mulher-atropelada-e-ferir-crianca-de-4-anos-em-corumba-se-entrega-a-policia-mas-e-liberado.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T22:20:00-03:00"
+  },
   {
    "t": "Carro invade farmácia após motorista perder controle da direção no extremo sul da Bahia",
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/14/carro-invade-farmacia-na-bahia.ghtml",
@@ -1023,18 +1035,6 @@
    "u": "https://g1.globo.com/sc/santa-catarina/edicao/2026/12/14/videos-nsc-noticias-de-segunda-feira-14-de-dezembro-de-2026.ghtml",
    "f": "g1",
    "dt": "2026-12-14T21:07:00-03:00"
-  },
-  {
-   "t": "Assassinatos de crianças superam média global na América Latina",
-   "u": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/assassinatos-de-criancas-superam-media-global-na-america-latina",
-   "f": "Agência Brasil",
-   "dt": "2026-12-14T21:01:00-03:00"
-  },
-  {
-   "t": "Unicef: Crianças são mortas na América Latina três vezes mais que no mundo",
-   "u": "https://www.cnnbrasil.com.br/nacional/brasil/unicef-criancas-sao-mortas-na-america-latina-tres-vezes-mais-que-no-mundo/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T21:01:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T22:25",
+ "fontes_vistas_em": "2026-12-14T22:32",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 22:25",
+  "em": "2026-12-14 22:32",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
