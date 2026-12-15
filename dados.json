@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T06:15:00-03:00",
+ "atualizado": "2026-12-15T06:22:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -695,7 +695,7 @@
     "2026-12-18",
     26,
     40,
-    "Sol e pancadas de chuva",
+    "Garoa",
     39
    ],
    [
@@ -857,6 +857,30 @@
  ],
  "nacional": [
   {
+   "t": "Mais de 130 ex-funcionários da PixBet denunciam atraso no pagamento de rescisões na PB",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/15/mais-de-130-ex-funcionarios-da-pixbet-denunciam-atraso-no-pagamento-de-rescisoes-na-pb.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T06:17:00-03:00"
+  },
+  {
+   "t": "AO VIVO: assista à programação da NSC TV",
+   "u": "https://g1.globo.com/sc/santa-catarina/ao-vivo/assista-ao-vivo-aos-telejornais-da-nsc.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T06:13:00-03:00"
+  },
+  {
+   "t": "Mercado livre mira migração em massa, mas pode frustrar economia na conta",
+   "u": "https://www.cnnbrasil.com.br/infra/mercado-livre-mira-migracao-em-massa-mas-pode-frustrar-economia-na-conta/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T06:00:00-03:00"
+  },
+  {
+   "t": "Como consultar a situação de qualquer instituição financeira no BC",
+   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/como-consultar-a-situacao-de-qualquer-instituicao-financeira-no-bc/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T06:00:00-03:00"
+  },
+  {
    "t": "PGR pede o bloqueio de mais de R$ 15 bilhões de fundos ligados ao Banco Master",
    "u": "https://g1.globo.com/politica/noticia/2026/12/15/pgr-pede-o-bloqueio-de-mais-de-r-15-bilhoes-de-fundos-ligados-ao-banco-master.ghtml",
    "f": "g1",
@@ -1011,30 +1035,6 @@
    "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/15/reveillon-em-ilhabela-tera-shows-em-quatro-praias-da-cidade-e-queima-de-fogos-veja-a-programacao.ghtml",
    "f": "g1",
    "dt": "2026-12-15T04:30:00-03:00"
-  },
-  {
-   "t": "Vorcaro depõe à PF nesta terça (15) sobre relação com Jaques no caso Master",
-   "u": "https://www.cnnbrasil.com.br/politica/vorcaro-depoe-a-pf-nesta-terca-15-sobre-relacao-com-jaques-no-caso-master/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T04:30:00-03:00"
-  },
-  {
-   "t": "Como alerta numa noite de sábado impulsiona iniciativa de IA do Reino Unido",
-   "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/como-alerta-numa-noite-de-sabado-impulsiona-iniciativa-de-ia-do-reino-unido/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T04:10:00-03:00"
-  },
-  {
-   "t": "STF é visto como um tribunal político, e não de Justiça, diz especialista",
-   "u": "https://www.cnnbrasil.com.br/politica/stf-e-visto-como-um-tribunal-politico-e-nao-de-justica-diz-especialista/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T04:08:00-03:00"
-  },
-  {
-   "t": "Do veneno ao antídoto: veja como é feito o primeiro soro do mundo contra veneno de abelhas africanizadas",
-   "u": "https://g1.globo.com/fantastico/noticia/2026/12/15/do-veneno-ao-antidoto-veja-como-e-feito-o-primeiro-soro-do-mundo-contra-veneno-de-abelhas-africanizadas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T04:00:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T06:15",
+ "fontes_vistas_em": "2026-12-15T06:22",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 06:15",
+  "em": "2026-12-15 06:22",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
