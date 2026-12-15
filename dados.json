@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T15:30:00-03:00",
+ "atualizado": "2026-12-15T15:38:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -857,6 +857,36 @@
  ],
  "nacional": [
   {
+   "t": "Justiça autoriza feira livre de Aparecida a manter barracas montadas durante o período de Natal e Ano Novo",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/15/justica-autoriza-feira-livre-de-aparecida-a-manter-barracas-montadas-durante-o-periodo-de-natal-e-ano-novo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T15:35:00-03:00"
+  },
+  {
+   "t": "Procurador-geral de Justiça é reconduzido ao comando do MPMT",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/procurador-geral-de-justica-e-reconduzido-ao-comando-do-mpmt.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T15:32:00-03:00"
+  },
+  {
+   "t": "Caminhão carregado com 3 mil litros de leite tomba em córrego e deixa motorista preso às ferragens em Juiz de Fora",
+   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/15/caminhao-carregado-com-3-mil-litros-de-leite-tomba-em-corrego-e-deixa-motorista-preso-as-ferragens-em-juiz-de-fora.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T15:30:00-03:00"
+  },
+  {
+   "t": "Vídeo mostra homem armado perseguindo irmã dentro de padaria antes de matar vítima",
+   "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/15/video-mostra-homem-armado-perseguindo-irma-dentro-de-padaria-antes-de-matar-vitima.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T15:29:00-03:00"
+  },
+  {
+   "t": "Os 6 mistérios históricos mais memoráveis ​​resolvidos em 2026 e outros 3 que ainda intrigam os cientistas e seguem com respostas não desvendadas",
+   "u": "https://www.cnnbrasil.com.br/ciencia/os-6-misterios-historicos-mais-memoraveis-resolvidos-em-2026-e-outros-3-que-ainda-intrigam-os-cientistas-e-seguem-com-respostas-nao-desvendadas/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T15:28:00-03:00"
+  },
+  {
    "t": "Prefeitura de Presidente Prudente suspende cobrança da Zona Azul à noite até 31 de dezembro",
    "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/15/prefeitura-de-presidente-prudente-suspende-cobranca-da-zona-azul-a-noite-ate-31-de-dezembro.ghtml",
    "f": "g1",
@@ -875,6 +905,12 @@
    "dt": "2026-12-15T15:21:00-03:00"
   },
   {
+   "t": "Defesa de Felipe Prior afirma que ex-BBB está à disposição da Justiça",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/defesa-de-felipe-prior-afirma-que-ex-bbb-esta-a-disposicao-da-justica/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T15:20:00-03:00"
+  },
+  {
    "t": "Cadu mantém Mary Land na Cultura e anuncia Tanda Macêdo para Fundação José Augusto",
    "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/15/cadu-mantem-mary-land-na-cultura-e-anuncia-tanda-macedo-para-fundacao-jose-augusto.ghtml",
    "f": "g1",
@@ -887,10 +923,28 @@
    "dt": "2026-12-15T15:20:00-03:00"
   },
   {
+   "t": "De férias, Neymar batiza duas cabras com nomes de Messi e Cristiano Ronaldo",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/de-ferias-neymar-batiza-duas-cabras-com-nomes-de-messi-e-cristiano-ronaldo/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T15:19:00-03:00"
+  },
+  {
+   "t": "África do Sul chama exclusão do G20 de “ação punitiva” de Trump",
+   "u": "https://www.cnnbrasil.com.br/internacional/africa-do-sul-chama-exclusao-do-g20-de-acao-punitiva-de-trump/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T15:19:00-03:00"
+  },
+  {
    "t": "Delator do Master e Dark Horse simulou ganhar na loteria 920 vezes em 3 meses, diz PF",
    "u": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/15/delator-do-master-e-dark-horse-simulou-ganhar-na-loteria-920-vezes-diz-pf.ghtml",
    "f": "g1",
    "dt": "2026-12-15T15:19:00-03:00"
+  },
+  {
+   "t": "Ex-atriz de “Carrossel” responde teorias sobre entrada no BBB 27; veja",
+   "u": "https://www.cnnbrasil.com.br/pop/bbb/ex-atriz-de-carrossel-responde-teorias-sobre-entrada-no-bbb-27-veja/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T15:16:00-03:00"
   },
   {
    "t": "MP pede afastamento do prefeito de Buriticupu e do procurador-geral por suspeita de nepotismo",
@@ -917,16 +971,40 @@
    "dt": "2026-12-15T15:16:00-03:00"
   },
   {
+   "t": "Europa enfrenta “tsunami de cocaína” em novo auge de crise do narcotráfico",
+   "u": "https://www.cnnbrasil.com.br/internacional/europa-enfrenta-tsunami-de-cocaina-em-novo-auge-de-crise-do-narcotrafico/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T15:15:00-03:00"
+  },
+  {
+   "t": "Cacique Raoni: entenda câncer que atingiu líder indígena, morto aos 94 anos",
+   "u": "https://www.cnnbrasil.com.br/saude/cacique-raoni-entenda-cancer-que-atingiu-lider-indigena-morto-aos-94-anos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T15:14:00-03:00"
+  },
+  {
    "t": "Caminhão com ossos para obra de arte do Inhotim tomba em Brumadinho",
    "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/15/caminhao-com-ossos-para-obra-de-arte-do-inhotim-tomba-em-brumadinho.ghtml",
    "f": "g1",
    "dt": "2026-12-15T15:13:00-03:00"
   },
   {
+   "t": "Cacique Raoni será enterrado nesta quarta (16) em aldeia indígena de MT",
+   "u": "https://www.cnnbrasil.com.br/nacional/centro-oeste/mt/cacique-raoni-sera-enterrado-nesta-quarta-16-em-aldeia-indigena-de-mt/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T15:11:00-03:00"
+  },
+  {
    "t": "VÍDEOS: Jornal Anhanguera 1ª Edição Regiões desta terça-feira, 15 de dezembro de 2026",
    "u": "https://g1.globo.com/go/goias/edicao/2026/12/15/videos-jornal-anhanguera-1-edicao-regioes-desta-terca-feira-15-de-dezembro-de-2026.ghtml",
    "f": "g1",
    "dt": "2026-12-15T15:10:00-03:00"
+  },
+  {
+   "t": "Comissão aprova medida provisória do Desenrola 3.0 com ampliação para MEIs",
+   "u": "https://www.cnnbrasil.com.br/politica/comissao-aprova-medida-provisoria-do-desenrola-3-0-com-ampliacao-para-meis/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T15:09:00-03:00"
   },
   {
    "t": "Taubaté tem mudança no sentido do trânsito em rua próxima à Rodoviária Velha",
@@ -953,88 +1031,10 @@
    "dt": "2026-12-15T15:05:00-03:00"
   },
   {
-   "t": "União Europeia quer proibir demissões decididas por inteligência artificial",
-   "u": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/15/uniao-europeia-quer-proibir-demissoes-decididas-por-inteligencia-artificial.ghtml",
-   "f": "g1",
+   "t": "Brasileiros pagam na conta de luz por energia de Itaipu que não recebem",
+   "u": "https://www.cnnbrasil.com.br/infra/brasileiros-pagam-na-conta-de-luz-por-energia-de-itaipu-que-nao-recebem/",
+   "f": "CNN Brasil",
    "dt": "2026-12-15T15:04:00-03:00"
-  },
-  {
-   "t": "Homem é suspeito de envenenar ex-mulher após preparar jantar para ela",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/15/homem-e-suspeito-de-envenenar-ex-mulher-apos-preparar-jantar-para-ela.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T15:01:00-03:00"
-  },
-  {
-   "t": "Elymar Santos se apresenta no Natal da Cidadania, em Volta Redonda",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/15/elymar-santos-se-apresenta-no-natal-da-cidadania-em-volta-redonda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T14:59:00-03:00"
-  },
-  {
-   "t": "Combater a sonegação nas estradas ajudaria a enfrentar a crise fiscal",
-   "u": "https://www.cnnbrasil.com.br/infra/combater-a-sonegacao-nas-estradas-ajudaria-a-enfrentar-a-crise-fiscal/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T14:59:00-03:00"
-  },
-  {
-   "t": "Família é indenizada em R$ 67 mil por companhia aérea após perder voo para Nova Iorque e ter bagagens extraviadas",
-   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/15/familia-e-indenizada-por-companhia-aerea-apos-perder-voo-para-nova-iorque-e-ter-bagagens-extraviadas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T14:56:00-03:00"
-  },
-  {
-   "t": "Débora Falabella revela “fofoca” dos bastidores de “Avenida Brasil 2”",
-   "u": "https://www.cnnbrasil.com.br/pop/celebridades/debora-falabella-revela-fofoca-dos-bastidores-de-avenida-brasil-2/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T14:56:00-03:00"
-  },
-  {
-   "t": "Operação do Bope na Cidade de Deus afeta dez linhas de ônibus no Rio",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/operacao-do-bope-na-cidade-de-deus-afeta-dez-linhas-de-onibus-no-rio/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T14:55:00-03:00"
-  },
-  {
-   "t": "'No quintal de casa': observador flagra rara saíra-apunhalada em sítio no ES",
-   "u": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2026/12/15/no-quintal-de-casa-observador-flagra-rara-saira-apunhalada-em-sitio-no-es.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T14:54:00-03:00"
-  },
-  {
-   "t": "VÍDEO: corpo do cacique Raoni é recebido com ritual funerário e segue para 2ª aldeia em MT",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/video-corpo-do-cacique-raoni-e-recebido-com-ritual-funerario-e-segue-para-2a-aldeia-em-mt.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T14:54:00-03:00"
-  },
-  {
-   "t": "Empresário que ameaçou policiais tinha processos com desembargador preso",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/empresario-que-ameacou-policiais-tinha-processos-com-desembargador-preso/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T14:52:00-03:00"
-  },
-  {
-   "t": "Vera Cruz Norte-Sul terá espaço dedicado à saúde feminina",
-   "u": "https://g1.globo.com/sp/campinas-regiao/hospital-vera-cruz-de-norte-a-sul/noticia/2026/12/15/vera-cruz-norte-sul-tera-espaco-dedicado-a-saude-feminina.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T14:51:00-03:00"
-  },
-  {
-   "t": "Dr. Daniel é diplomado e critica falta de investimentos da União no Pará",
-   "u": "https://www.cnnbrasil.com.br/politica/dr-daniel-e-diplomado-e-critica-falta-de-investimentos-da-uniao-no-para/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T14:50:00-03:00"
-  },
-  {
-   "t": "Francesas relatam alterações menstruais e dores intensas após exposição a gás lacrimogêneo",
-   "u": "https://g1.globo.com/saude/noticia/2026/12/15/francesas-relatam-alteracoes-menstruais-e-dores-intensas-apos-exposicao-a-gas-lacrimogeneo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T14:50:00-03:00"
-  },
-  {
-   "t": "Manchas de óleo são identificadas no mar e na faixa de areia no Litoral Sul da Paraíba; VÍDEO",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/15/manchas-de-oleo-sao-identificadas-no-mar-e-na-faixa-de-areia-no-litoral-sul-da-paraiba-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T14:49:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T15:30",
+ "fontes_vistas_em": "2026-12-15T15:38",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 15:30",
+  "em": "2026-12-15 15:38",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
