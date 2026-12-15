@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T11:59:00-03:00",
+ "atualizado": "2026-12-15T12:06:00-03:00",
  "noticias": [
   {
    "c": "Região",
@@ -675,35 +675,35 @@
     25,
     37,
     "Garoa",
-    35
+    39
    ],
    [
     "2026-12-16",
     27,
     39,
     "Sol com muitas nuvens",
-    12
+    25
    ],
    [
     "2026-12-17",
     28,
     40,
     "Garoa",
-    32
+    29
    ],
    [
     "2026-12-18",
     27,
     39,
     "Garoa",
-    52
+    60
    ],
    [
     "2026-12-19",
     26,
     39,
     "Garoa",
-    43
+    39
    ]
   ]
  },
@@ -857,6 +857,78 @@
  ],
  "nacional": [
   {
+   "t": "Morre trabalhador que foi baleado na porta de fábrica em Laranjeiras",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/15/morre-trabalhador-que-foi-baleado-na-porta-de-fabrica-em-laranjeiras.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:04:00-03:00"
+  },
+  {
+   "t": "Notas de euro terão novo visual pela primeira vez em mais de 20 anos; veja como ficarão",
+   "u": "https://g1.globo.com/economia/noticia/2026/12/15/novas-notas-euro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:04:00-03:00"
+  },
+  {
+   "t": "Fumaça de queimadas muda rotina em Santarém e divide hábitos da população",
+   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/15/fumaca-de-queimadas-muda-rotina-em-santarem-e-divide-habitos-da-populacao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:04:00-03:00"
+  },
+  {
+   "t": "Corpo de homem é encontrado no Rio Pomba, em Cambuci, após 3 dias de buscas",
+   "u": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/15/corpo-de-homem-e-encontrado-no-rio-pomba-em-cambuci-apos-3-dias-de-buscas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:03:00-03:00"
+  },
+  {
+   "t": "'Sentença poderá dar a milhões de mulheres razão para acreditar que denunciar vale a pena', diz Cíntia Chagas sobre pedido para condenar ex-marido",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/sentenca-podera-dar-a-milhoes-de-mulheres-razao-para-acreditar-que-denunciar-vale-a-pena-diz-cintia-chagas-sobre-pedido-para-condenar-ex-marido.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:01:00-03:00"
+  },
+  {
+   "t": "Sem citar Trump, Lula defende que Brasil, México e Canadá reduzam dependência de parceiros comerciais",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/15/sem-citar-trump-lula-defende-que-brasil-mexico-e-canada-reduzam-dependencia-de-parceiros-comerciais.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:00:00-03:00"
+  },
+  {
+   "t": "The Town 2027: Vendas para o The Town Card começam nesta terça-feira; saiba como comprar",
+   "u": "https://g1.globo.com/pop-arte/musica/the-town/noticia/2026/12/15/the-town-2027-vendas-para-o-the-town-card-comecam-nesta-terca-feira-saiba-como-comprar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:00:00-03:00"
+  },
+  {
+   "t": "Crise do BRB: reunião entre Celina Leão e Durigan termina sem declarações",
+   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/15/crise-do-brb-reuniao-entre-celina-leao-e-durigan-termina-sem-declaracoes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T11:59:00-03:00"
+  },
+  {
+   "t": "Homem morre e outro é baleado dentro de casa durante ataque em MT",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/homem-morre-e-outro-e-baleado-dentro-de-casa-durante-ataque-em-mt.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T11:59:00-03:00"
+  },
+  {
+   "t": "Ex-tesoureira é condenada a 14 anos de prisão por desviar R$ 5,8 milhões de prefeitura do interior de SP",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/15/ex-tesoureira-e-condenada-a-14-anos-de-prisao-por-desviar-r-58-milhoes-de-prefeitura-do-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T11:57:00-03:00"
+  },
+  {
+   "t": "Criança pede socorro para vizinha após ser estuprada pelo padrasto enquanto a mãe trabalhava no interior de SP",
+   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/15/estupro-crianca-ibira.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T11:56:00-03:00"
+  },
+  {
+   "t": "Loja é alvo de ataque a tiros em Paty do Alferes",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/15/loja-e-alvo-de-ataque-a-tiros-em-paty-do-alferes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T11:56:00-03:00"
+  },
+  {
    "t": "Veja bairros que podem ficar sem água nesta quinta-feira em Uberlândia",
    "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/15/veja-bairros-que-podem-ficar-sem-agua-nesta-quinta-feira-em-uberlandia.ghtml",
    "f": "g1",
@@ -917,6 +989,12 @@
    "dt": "2026-12-15T11:49:00-03:00"
   },
   {
+   "t": "Assista aos telejornais da TV Liberal",
+   "u": "https://g1.globo.com/pa/para/ao-vivo/assista-aos-telejornais-da-tv-liberal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T11:48:00-03:00"
+  },
+  {
    "t": "Alvo de atentado no AP, agente de segurança acaba preso por ligação com facção criminosa",
    "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/15/alvo-de-atentado-no-ap-agente-de-seguranca-acaba-preso-por-ligacao-com-faccao-criminosa.ghtml",
    "f": "g1",
@@ -957,84 +1035,6 @@
    "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/cni-preve-enfraquecimento-da-industria-da-transformacao-pelo-3o-ano-seguido/",
    "f": "CNN Brasil",
    "dt": "2026-12-15T11:46:00-03:00"
-  },
-  {
-   "t": "Assista ao JAP1 desta terça (15)",
-   "u": "https://g1.globo.com/ap/ao-vivo/assista-ao-jap1-deste-sabado-12.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T11:45:00-03:00"
-  },
-  {
-   "t": "PF faz operação contra grupo suspeito de ameaçar policiais no RJ e em SP",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/pf-faz-operacao-contra-grupo-suspeito-de-ameacar-policiais-no-rj-e-em-sp/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T11:43:00-03:00"
-  },
-  {
-   "t": "Homem 'dribla' policiais e tenta fugir de abordagem no TO; VÍDEO",
-   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/15/homem-dribla-policiais-e-tenta-fugir-de-abordagem-no-to-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T11:43:00-03:00"
-  },
-  {
-   "t": "Investigação apura irregularidades trabalhistas em empresas contratadas para gestão de pessoas em prefeitura de MT",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/investigacao-apura-irregularidades-trabalhistas-em-empresas-contratadas-para-gestao-de-pessoas-em-prefeitura-de-mt.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T11:42:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: BDP de terça-feira, 15 de dezembro de 2026",
-   "u": "https://g1.globo.com/pa/para/edicao/2026/12/15/videos-bdp-de-terca-feira-15-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T11:42:00-03:00"
-  },
-  {
-   "t": "EPTV 1 Campinas ao vivo",
-   "u": "https://g1.globo.com/sp/campinas-regiao/ao-vivo/veja-o-eptv-1-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T11:41:00-03:00"
-  },
-  {
-   "t": "Assista ao Link Vanguarda ao vivo no g1",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/ao-vivo/assista-ao-link-vanguarda-ao-vivo-no-g1.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T11:41:00-03:00"
-  },
-  {
-   "t": "Grupo neonazista que levou adolescente à morte no Paraná é alvo de operação no RJ e CE, diz delegado",
-   "u": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/15/operacao-grupo-neonazista.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T11:39:00-03:00"
-  },
-  {
-   "t": "Fachin defende “diálogo prévio” entre os Poderes sobre supersalários",
-   "u": "https://www.cnnbrasil.com.br/politica/fachin-defende-dialogo-previo-entre-os-poderes-sobre-supersalarios/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T11:38:00-03:00"
-  },
-  {
-   "t": "Mulheres francesas afirmam que gás lacrimogêneo afeta o ciclo menstrual",
-   "u": "https://www.cnnbrasil.com.br/internacional/mulheres-francesas-afirmam-que-gas-lacrimogeneo-afeta-o-ciclo-menstrual/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T11:38:00-03:00"
-  },
-  {
-   "t": "TV Integração de Juiz de Fora ao vivo: assista aos telejornais",
-   "u": "https://g1.globo.com/mg/zona-da-mata/ao-vivo/assista-ao-vivo-a-tv-integracao-de-juiz-de-fora.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T11:38:00-03:00"
-  },
-  {
-   "t": "'Brutos, medíocres e ignorantes': síndica é indiciada por discriminação contra nordestinos e injúria homofóbica",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/15/sindica-indiciada-discriminacao-nordestinos-injuria-homofobica.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T11:37:00-03:00"
-  },
-  {
-   "t": "Paralisação de motoristas afeta passageiros e causa trânsito no Centro de BH; veja vídeo",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/15/paralisacao-de-motoristas-afeta-passageiros-e-causa-transito-no-centro-de-bh-veja-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T11:35:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T11:59",
+ "fontes_vistas_em": "2026-12-15T12:06",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 11:59",
+  "em": "2026-12-15 12:06",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
