@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T12:06:00-03:00",
+ "atualizado": "2026-12-15T12:14:00-03:00",
  "noticias": [
   {
    "c": "Região",
@@ -857,6 +857,18 @@
  ],
  "nacional": [
   {
+   "t": "Instituto Raoni amanhece com homenagens ao líder indígena em MT",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/instituto-raoni-amanhece-com-homenagens-ao-lider-indigena-em-mt.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:07:00-03:00"
+  },
+  {
+   "t": "Homem é preso suspeito de abuso sexual contra a enteada",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/15/suspeito-abuso-enteada.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:06:00-03:00"
+  },
+  {
    "t": "Morre trabalhador que foi baleado na porta de fábrica em Laranjeiras",
    "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/15/morre-trabalhador-que-foi-baleado-na-porta-de-fabrica-em-laranjeiras.ghtml",
    "f": "g1",
@@ -1023,18 +1035,6 @@
    "u": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/15/exportacoes-agricolas-brasil-novembro.ghtml",
    "f": "g1",
    "dt": "2026-12-15T11:48:00-03:00"
-  },
-  {
-   "t": "Menina de 6 anos é resgatada após se afogar em praia de SP",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/15/menina-de-6-anos-e-resgatada-apos-se-afogar-em-praia-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T11:47:00-03:00"
-  },
-  {
-   "t": "CNI prevê enfraquecimento da indústria da transformação pelo 3º ano seguido",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/cni-preve-enfraquecimento-da-industria-da-transformacao-pelo-3o-ano-seguido/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T11:46:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T12:06",
+ "fontes_vistas_em": "2026-12-15T12:14",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 12:06",
+  "em": "2026-12-15 12:14",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
