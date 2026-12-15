@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T11:12:00-03:00",
+ "atualizado": "2026-12-15T11:20:00-03:00",
  "noticias": [
   {
    "c": "Região",
@@ -857,6 +857,30 @@
  ],
  "nacional": [
   {
+   "t": "Novos alagamentos atingem moradores da região do Morumbi em Piracicaba após chuvas",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/15/novos-alagamentos-atingem-moradores-da-regiao-do-morumbi-em-piracicaba-apos-chuvas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T11:13:00-03:00"
+  },
+  {
+   "t": "Servidores de Sergipe recebem 2ª parcela do 13º salário a partir desta quinta-feira; confira o calendário",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/15/servidores-de-sergipe-recebem-2a-parcela-do-13o-salario.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T11:12:00-03:00"
+  },
+  {
+   "t": "Ônibus bate na traseira de carreta, deixa feridos e interdita trecho da SP-270 em Presidente Venceslau",
+   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/15/onibus-bate-na-traseira-de-carreta-deixa-feridos-e-interdita-trecho-da-sp-270-em-presidente-venceslau.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T11:10:00-03:00"
+  },
+  {
+   "t": "Quatro pessoas são presas e adolescente é apreendido com drogas em Volta Redonda",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/15/quatro-pessoas-sao-presas-e-adolescente-e-apreendido-com-drogas-em-volta-redonda.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T11:09:00-03:00"
+  },
+  {
    "t": "Rio transborda após chuvas, alaga ruas e famílias deixam casas em Capivari; veja locais afetados",
    "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/15/rio-transborda-apos-chuvas-alaga-ruas-e-familias-deixam-casas-em-capivari-veja-locais-afetados.ghtml",
    "f": "g1",
@@ -1011,30 +1035,6 @@
    "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/15/mulher-e-atropelada-por-carro-enquanto-atravessava-faixa-de-pedestres-em-timoteo.ghtml",
    "f": "g1",
    "dt": "2026-12-15T10:43:00-03:00"
-  },
-  {
-   "t": "CNI estima queda de 1,7% na indústria de transformação em 2027, o segundo tombo seguido",
-   "u": "https://g1.globo.com/economia/noticia/2026/12/15/cni-estima-queda-de-17percent-na-industria-de-transformacao-em-2027-o-segundo-tombo-seguido.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T10:42:00-03:00"
-  },
-  {
-   "t": "PF deflagra operação 'Nuvem Negra' para prender autores de ameaças contra policiais federais",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/pf-operacao-nuvem-negra.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T10:40:00-03:00"
-  },
-  {
-   "t": "Homem é preso após ser flagrado agredindo motorista de aplicativo durante briga de trânsito em Cuiabá",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/homem-e-preso-apos-ser-flagrado-agredindo-motorista-de-aplicativo-durante-briga-de-transito-em-cuiaba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T10:39:00-03:00"
-  },
-  {
-   "t": "Passagem a R$ 6, ônibus lotados e pagamentos atrasados: entenda a crise no transporte público de Juiz de Fora",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/15/passagem-a-r-6-onibus-lotados-e-pagamentos-atrasados-entenda-a-crise-no-transporte-publico-de-juiz-de-fora.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T10:37:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T11:12",
+ "fontes_vistas_em": "2026-12-15T11:20",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 11:12",
+  "em": "2026-12-15 11:20",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
