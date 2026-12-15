@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T13:55:00-03:00",
+ "atualizado": "2026-12-15T14:02:00-03:00",
  "noticias": [
   {
    "c": "Região",
@@ -857,10 +857,82 @@
  ],
  "nacional": [
   {
+   "t": "Grêmio anuncia renovação de contrato do técnico Renato Gaúcho",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/gremio/gremio-anuncia-renovacao-de-contrato-do-tecnico-renato-gaucho/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T14:00:00-03:00"
+  },
+  {
+   "t": "No G20, Trump diz que EUA rejeitam regulamentação excessiva da IA",
+   "u": "https://www.cnnbrasil.com.br/internacional/no-g20-trump-diz-que-eua-rejeitam-regulamentacao-excessiva-da-ia/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T13:56:00-03:00"
+  },
+  {
+   "t": "Tarcísio diz ser 'absolutamente contra' presidente do Republicanos assumir ministério no governo Lula",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/tarcisio-diz-ser-absolutamente-contra-presidente-do-republicanos-assumir-ministerio-no-governo-lula.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T13:55:00-03:00"
+  },
+  {
+   "t": "Governo do Pará divulga calendário para matrícula escolar de 2027; veja datas e documentos",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/15/governo-do-para-divulga-calendario-para-matricula-escolar-de-2027-veja-datas-e-documentos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T13:54:00-03:00"
+  },
+  {
+   "t": "Exportações do agro crescem 6% em 2026 e batem recorde em novembro",
+   "u": "https://www.cnnbrasil.com.br/agro/exportacoes-do-agro-crescem-6-em-2026-e-batem-recorde-em-novembro/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T13:54:00-03:00"
+  },
+  {
+   "t": "Lula ignora chegada de Trump no G20 e não levanta para cumprimentá-lo",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/15/lula-nao-se-levanta-para-cumprimentar-trump-durante-reuniao-do-g20.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T13:53:00-03:00"
+  },
+  {
+   "t": "MRV&CO realiza edição especial do Conselho de Clientes",
+   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/mrvco-realiza-edicao-especial-do-conselho-de-clientes/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T13:53:00-03:00"
+  },
+  {
+   "t": "VÍDEO: Corpo de peão morto após espancamento tem cortejo com caminhão dos bombeiros no Acre",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/15/video-corpo-de-peao-morto-apos-espancamento-tem-cortejo-com-caminhao-dos-bombeiros-no-acre.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T13:51:00-03:00"
+  },
+  {
+   "t": "VÍDEO: casal se agarra às arvores para não ser levado por correnteza e é salvo pela população, durante chuva no Paraná",
+   "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/15/resgate-casal-parana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T13:50:00-03:00"
+  },
+  {
+   "t": "Canil da PM deixa Parque do Sabiá; entenda a mudança",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/15/canil-da-pm-deixa-parque-do-sabia-entenda-a-mudanca.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T13:49:00-03:00"
+  },
+  {
+   "t": "Após calorão, frente fria muda o tempo e aumenta chance de chuva no Vale do Paraíba; veja a previsão",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/15/apos-calorao-frente-fria-muda-o-tempo-e-aumenta-chance-de-chuva-no-vale-do-paraiba-veja-a-previsao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T13:49:00-03:00"
+  },
+  {
    "t": "Reaplicação do Enem 2026: 'Adultização precoce como exploração da criança e do adolescente no Brasil' é tema da redação",
    "u": "https://g1.globo.com/educacao/enem/2026/noticia/2026/12/15/reaplicacao-do-enem-2026-adultizacao-precoce-como-exploracao-da-crianca-e-do-adolescente-no-brasil-e-tema-da-redacao.ghtml",
    "f": "g1",
    "dt": "2026-12-15T13:47:00-03:00"
+  },
+  {
+   "t": "CNI estima redução de 300 mil vagas no Senai após ajuste fiscal",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/cni-estima-reducao-de-300-mil-vagas-no-senai-apos-ajuste-fiscal/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T13:46:00-03:00"
   },
   {
    "t": "'São cinco anos sem a gente ver nada concreto; o estado perde a confiança na prestação de serviço', diz Tarcísio sobre ViaMobilidade",
@@ -873,6 +945,12 @@
    "u": "https://g1.globo.com/rj/rio-de-janeiro/eleicoes/2026/noticia/2026/12/15/votacao-stf-acao-2o-turno-no-rj.ghtml",
    "f": "g1",
    "dt": "2026-12-15T13:44:00-03:00"
+  },
+  {
+   "t": "Nos EUA, Lula lamenta ausência em velório do cacique Raoni",
+   "u": "https://www.cnnbrasil.com.br/politica/nos-eua-lula-lamenta-ausencia-em-velorio-do-cacique-raoni/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T13:40:00-03:00"
   },
   {
    "t": "L'Oréal e EssilorLuxottica negociam fatia da Armani, avaliada em R$ 33 bilhões",
@@ -957,84 +1035,6 @@
    "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/15/policia-prende-suspeitos-operacao-contra-faccoes-rn-ce.ghtml",
    "f": "g1",
    "dt": "2026-12-15T13:12:00-03:00"
-  },
-  {
-   "t": "ACOMPANHA o 2º dia da cúpula do G20",
-   "u": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T13:11:00-03:00"
-  },
-  {
-   "t": "Calor extremo em cidade do PI dobra conta de luz, triplica procura por climatizadores e muda rotina de moradores",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/15/calor-extremo-cidade.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T13:11:00-03:00"
-  },
-  {
-   "t": "VÍDEO: Morador segura sucuri de 2,5 metros encontrada em bueiro até chegada dos Bombeiros em RR",
-   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/15/video-morador-segura-sucuri-de-25-metros-encontrada-em-bueiro-ate-chegada-dos-bombeiros-em-rr.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T13:11:00-03:00"
-  },
-  {
-   "t": "Assista aos telejornais da TV Subaé",
-   "u": "https://g1.globo.com/ba/feira-de-santana-regiao/ao-vivo/assista-aos-telejornais-da-tv-subae.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T13:10:00-03:00"
-  },
-  {
-   "t": "Operação investiga grupo suspeito de desviar aposentadoria e pensão de idosos em RO",
-   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/15/operacao-investiga-grupo-suspeito-de-desviar-aposentadoria-e-pensao-de-idosos-em-ro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T13:10:00-03:00"
-  },
-  {
-   "t": "MP pede condenação de deputado Lucas Bove por agressões a Cíntia Chagas",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/mp-pede-condenacao-de-deputado-lucas-bove-por-agressoes-a-cintia-chagas/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T13:09:00-03:00"
-  },
-  {
-   "t": "Prestes a anunciar aumento da tarifa, gestão Nunes diz que mudança da escala 6x1 vai custar R$ 1 bi ao sistema de ônibus de SP",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/prestes-a-anunciar-aumento-da-tarifa-gestao-nunes-diz-que-mudanca-da-escala-6x1-vai-custar-r-1-bi-ao-sistema-de-onibus-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T13:09:00-03:00"
-  },
-  {
-   "t": "Polícia Federal realiza operação contra fraudes bancárias e cumpre mandados em Itapetininga",
-   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/15/policia-federal-realiza-operacao-contra-fraudes-bancarias-e-cumpre-mandados-em-itapetininga.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T13:08:00-03:00"
-  },
-  {
-   "t": "Suspeito de matar professor de ballet em Porto Alegre é preso",
-   "u": "https://www.cnnbrasil.com.br/nacional/sul/rs/suspeito-de-matar-professor-de-ballet-em-porto-alegre-e-preso/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T13:07:00-03:00"
-  },
-  {
-   "t": "Irmão de Bruno, da dupla com Marrone, morreu antes de lançar música, diz parceiro de dupla",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/15/irmao-de-bruno-da-dupla-com-marrone-morreu-antes-de-lancar-musica-diz-amigo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T13:06:00-03:00"
-  },
-  {
-   "t": "TJ autoriza abertura de investigação criminal contra a prefeita de Bauru na Operação Cavalo de Troia",
-   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/15/tj-autoriza-abertura-de-investigacao-criminal-contra-a-prefeita-de-bauru-na-operacao-cavalo-de-troia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T13:03:00-03:00"
-  },
-  {
-   "t": "Estudante que morreu afogado na Barragem do Bitury iria se formar no ensino médio: ‘era o mais animado’, diz amiga",
-   "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/15/estudante-que-morreu-afogado-na-barragem-do-bitury-iria-se-formar-no-ensino-medio-era-o-mais-animado-diz-amiga.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T13:03:00-03:00"
-  },
-  {
-   "t": "Fiscalização apreende embarcação, redes e 119 quilos de peixes no 1º mês da Piracema no interior de SP",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/15/fiscalizacao-apreende-embarcacao-redes-e-119-quilos-de-peixes-no-1o-mes-da-piracema-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T13:03:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T13:55",
+ "fontes_vistas_em": "2026-12-15T14:02",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 13:55",
+  "em": "2026-12-15 14:02",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
