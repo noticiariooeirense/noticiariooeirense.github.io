@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T09:34:00-03:00",
+ "atualizado": "2026-12-15T09:41:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -693,7 +693,7 @@
    ],
    [
     "2026-12-18",
-    26,
+    27,
     39,
     "Garoa",
     52
@@ -857,6 +857,54 @@
  ],
  "nacional": [
   {
+   "t": "Câmara aprova isenção de conta de água a atingidos pelas enchentes na região da Rua do Porto; entenda",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/15/camara-aprova-isencao-de-conta-de-agua-a-atingidos-pelas-enchentes-na-regiao-da-rua-do-porto-entenda.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T09:36:00-03:00"
+  },
+  {
+   "t": "Mpox na Paraíba: casos confirmados chegam a 83; João Pessoa concentra quase 75% das infecções",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/15/mpox-na-paraiba-casos-confirmados-chegam-a-83-joao-pessoa-concentra-quase-75percent-das-infeccoes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T09:35:00-03:00"
+  },
+  {
+   "t": "Pioneiro do triatlo, Núbio de Almeida Lima morre aos 68 anos",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/15/pioneiro-do-triatlo-nubio-de-almeida-lima-morre-aos-68-anos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T09:35:00-03:00"
+  },
+  {
+   "t": "Unidade de saúde permanece fechada em Aracaju após roubo de cabos de energia",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/15/unidade-de-saude-aracaju-roubo-de-cabos-de-energia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T09:34:00-03:00"
+  },
+  {
+   "t": "'Estou chorando de exaustão': passageira desabafa após dificuldade de usar Linha 9-Esmeralda durante falha que provocou caos em SP",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/estou-chorando-de-exaustao-passageira-desabafa-apos-dificuldade-de-usar-linha-9-esmeralda-durante-falha-que-provocou-caos-em-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T09:34:00-03:00"
+  },
+  {
+   "t": "São José e outras duas cidades da região entram no painel de alertas do Cemaden após chuvas",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/15/sao-jose-e-outras-duas-cidades-da-regiao-entram-no-painel-de-alertas-do-cemaden-apos-chuvas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T09:33:00-03:00"
+  },
+  {
+   "t": "Bebê do Acre engasgado com milho de pipoca segue na UTI em SC se recuperando de procedimento que retirou grão",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/15/bebe-do-acre-engasgado-milho-de-pipoca-segue-na-uti.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T09:33:00-03:00"
+  },
+  {
+   "t": "Oito cidades do Leste de Minas estão entre as 100 do país com mais divórcios do que casamentos",
+   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/15/oito-cidades-do-leste-de-minas-estao-entre-as-100-do-pais-com-mais-divorcios-do-que-casamentos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T09:31:00-03:00"
+  },
+  {
    "t": "Conab reduz projeção para safra de grãos a 365,3 milhões de toneladas",
    "u": "https://www.cnnbrasil.com.br/agro/conab-reduz-projecao-para-safra-de-graos-a-3653-milhoes-de-toneladas/",
    "f": "CNN Brasil",
@@ -903,6 +951,12 @@
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/15/incendio-atinge-teto-do-palacio-rio-branco-no-centro-historico-de-salvador.ghtml",
    "f": "g1",
    "dt": "2026-12-15T09:24:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: Bom Dia Rio de terça, 15 de dezembro de 2026",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/videos-bom-dia-rio/playlist/videos-bom-dia-rio-de-terca-15-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T09:23:00-03:00"
   },
   {
    "t": "Vídeos mostram momentos antes da morte de chef chinês no metrô de NY",
@@ -981,60 +1035,6 @@
    "u": "https://g1.globo.com/rj/rio-de-janeiro/bom-dia-rio/noticia/2026/12/15/motorista-se-veste-de-papai-noel-e-transforma-onibus-em-atracao-de-natal-em-niteroi.ghtml",
    "f": "g1",
    "dt": "2026-12-15T09:16:00-03:00"
-  },
-  {
-   "t": "Morre terceira vítima de carro desgovernado que atropelou vendedores em Várzea Grande (MT)",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/morre-terceira-vitima-de-carro-desgovernado-que-atropelou-vendedores-em-varzea-grande-mt.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:13:00-03:00"
-  },
-  {
-   "t": "Após polêmica e acusação de 'golpe', Câmara de Sorocaba elege Mesa Diretora nesta terça-feira",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/15/votacao-mesa-diretora-camara-sorocaba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:13:00-03:00"
-  },
-  {
-   "t": "PF faz operação contra esquema de fraudes bancárias na Caixa",
-   "u": "https://www.cnnbrasil.com.br/nacional/pf-faz-operacao-contra-esquema-de-fraudes-bancarias-na-caixa/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T09:12:00-03:00"
-  },
-  {
-   "t": "'Esqueço a tristeza': idosas jogam GTA 6 em casa de repouso na França; VÍDEO",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/15/video-idosas-jogam-gta-6-casa-de-repouso-franca.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:11:00-03:00"
-  },
-  {
-   "t": "BYD dá prazo de 48h para empregadora de chineses que subiram em telhado solucionar queixas de operários terceirizados",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/15/byd-exige-solucao-de-terceirizada-de-chineses-que-subiram-em-telhado.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:10:00-03:00"
-  },
-  {
-   "t": "Homem é preso em Grajaú após ser condenado a 15 anos por estupro de vulnerável",
-   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/15/homem-e-preso-em-grajau-apos-ser-condenado-a-15-anos-por-estupro-de-vulneravel.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:09:00-03:00"
-  },
-  {
-   "t": "Ao menos 14 voos da Latam são cancelados no Aeroporto de Congonhas, em SP",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/voos-da-latam-sao-cancelados-no-aeroporto-de-congonhas-em-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:09:00-03:00"
-  },
-  {
-   "t": "Operação em SP apura fraude em licitações de medicamentos com prefeituras",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/operacao-em-sp-apura-fraude-em-licitacoes-de-medicamentos-com-prefeituras/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T09:06:00-03:00"
-  },
-  {
-   "t": "Barriga de porco oriental vence o Festival Botecar 2026 em Juiz de Fora",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/15/barriga-de-porco-oriental-vence-o-festival-botecar-2026-em-juiz-de-fora.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:04:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T09:34",
+ "fontes_vistas_em": "2026-12-15T09:41",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 09:34",
+  "em": "2026-12-15 09:41",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
