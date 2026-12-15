@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T12:35:00-03:00",
+ "atualizado": "2026-12-15T12:42:00-03:00",
  "noticias": [
   {
    "c": "Região",
@@ -857,6 +857,66 @@
  ],
  "nacional": [
   {
+   "t": "Tarcísio anuncia intervenção na ViaMobilidade após falhas recorrentes nas linhas 8-Diamante e 9-Esmeralda em SP",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/tarcisio-anuncia-intervencao-na-viamobilidade-apos-falhas-recorrentes-nas-linhas-8-diamante-e-9-esmeralda.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:38:00-03:00"
+  },
+  {
+   "t": "Mosquitos com bactéria contra a dengue serão soltos em Maricá",
+   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/15/mosquitos-com-bacteria-contra-a-dengue-serao-soltos-em-marica.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:36:00-03:00"
+  },
+  {
+   "t": "Mulher que morreu em enxurrada em SP foi arrastada por 10 metros ao tentar ajudar amigas",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/mulher-que-morreu-em-enxurrada-em-sp-foi-arrastada-por-10-metros-ao-tentar-ajudar-amigas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:36:00-03:00"
+  },
+  {
+   "t": "Policial militar é preso suspeito de aplicar golpes de R$ 1,85 milhão com falsos leilões de veículos na Bahia",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/15/policial-militar-e-preso-suspeito-de-aplicar-golpes-de-r-185-milhao-com-falsos-leiloes-de-veiculos-na-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:34:00-03:00"
+  },
+  {
+   "t": "Caminhão com produto químico tóxico e carro batem na MG-441, em Lajinha",
+   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/15/caminhao-com-produto-quimico-toxico-e-carro-batem-na-mg-441-em-lajinha.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:33:00-03:00"
+  },
+  {
+   "t": "De polêmica com armas a denúncia por apologia a tortura: quem é Tatiane Costa, 1ª mulher a comandar a Câmara de Sorocaba",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/15/quem-e-tatiane-costa-1a-mulher-a-comandar-a-camara-de-sorocaba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:33:00-03:00"
+  },
+  {
+   "t": "Operação contra facção criminosa cumpre 23 mandados em um dos principais destinos turísticos de MS",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/15/operacao-contra-faccao-criminosa-cumpre-23-mandados-em-um-dos-principais-destinos-turisticos-de-ms.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:33:00-03:00"
+  },
+  {
+   "t": "Lula lamenta morte de Raoni: 'Lamento muito não estar no Brasil'",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/15/lula-lamenta-morte-de-raoni-lamento-muito-nao-estar-no-brasil.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:33:00-03:00"
+  },
+  {
+   "t": "Blitze em 300 km do maior rio do Paraná apreendem materiais ilegais e aplicam R$ 19,1 mil em multas por pesca predatória durante a Piracema",
+   "u": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/15/blitze-maior-rio-parana-pesca-predatoria-piracema.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:31:00-03:00"
+  },
+  {
+   "t": "Janeiro de Grandes Espetáculos divulga programação de 2027 com mais de cem apresentações e homenagem a Ariano Suassuna",
+   "u": "https://g1.globo.com/pe/pernambuco/o-que-fazer-no-recife/noticia/2026/12/15/janeiro-de-grandes-espetaculos-divulga-programacao-de-2027-com-mais-de-cem-apresentacoes-e-homenagem-a-ariano-suassuna.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:30:00-03:00"
+  },
+  {
    "t": "Veja quais rodovias estão interditadas em Mato Grosso do Sul",
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/15/veja-quais-rodovias-estao-interditadas-em-mato-grosso-do-sul.ghtml",
    "f": "g1",
@@ -975,66 +1035,6 @@
    "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/ata-do-copom-reforca-necessidade-de-politicas-fiscal-e-monetaria-harmoniosas/",
    "f": "CNN Brasil",
    "dt": "2026-12-15T12:07:00-03:00"
-  },
-  {
-   "t": "Instituto Raoni amanhece com homenagens ao líder indígena em MT",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/instituto-raoni-amanhece-com-homenagens-ao-lider-indigena-em-mt.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:07:00-03:00"
-  },
-  {
-   "t": "Homem é preso suspeito de abuso sexual contra a enteada",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/15/suspeito-abuso-enteada.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:06:00-03:00"
-  },
-  {
-   "t": "Morre trabalhador que foi baleado na porta de fábrica em Laranjeiras",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/15/morre-trabalhador-que-foi-baleado-na-porta-de-fabrica-em-laranjeiras.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:04:00-03:00"
-  },
-  {
-   "t": "Notas de euro terão novo visual pela primeira vez em mais de 20 anos; veja como ficarão",
-   "u": "https://g1.globo.com/economia/noticia/2026/12/15/novas-notas-euro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:04:00-03:00"
-  },
-  {
-   "t": "Fumaça de queimadas muda rotina em Santarém e divide hábitos da população",
-   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/15/fumaca-de-queimadas-muda-rotina-em-santarem-e-divide-habitos-da-populacao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:04:00-03:00"
-  },
-  {
-   "t": "Corpo de homem é encontrado no Rio Pomba, em Cambuci, após 3 dias de buscas",
-   "u": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/15/corpo-de-homem-e-encontrado-no-rio-pomba-em-cambuci-apos-3-dias-de-buscas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:03:00-03:00"
-  },
-  {
-   "t": "'Sentença poderá dar a milhões de mulheres razão para acreditar que denunciar vale a pena', diz Cíntia Chagas sobre pedido para condenar ex-marido",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/sentenca-podera-dar-a-milhoes-de-mulheres-razao-para-acreditar-que-denunciar-vale-a-pena-diz-cintia-chagas-sobre-pedido-para-condenar-ex-marido.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:01:00-03:00"
-  },
-  {
-   "t": "Sem citar Trump, Lula defende que Brasil, México e Canadá reduzam dependência de parceiros comerciais",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/15/sem-citar-trump-lula-defende-que-brasil-mexico-e-canada-reduzam-dependencia-de-parceiros-comerciais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:00:00-03:00"
-  },
-  {
-   "t": "The Town 2027: Vendas para o The Town Card começam nesta terça-feira; saiba como comprar",
-   "u": "https://g1.globo.com/pop-arte/musica/the-town/noticia/2026/12/15/the-town-2027-vendas-para-o-the-town-card-comecam-nesta-terca-feira-saiba-como-comprar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:00:00-03:00"
-  },
-  {
-   "t": "Homem morre e outro é baleado dentro de casa durante ataque em MT",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/homem-morre-e-outro-e-baleado-dentro-de-casa-durante-ataque-em-mt.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T11:59:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T12:35",
+ "fontes_vistas_em": "2026-12-15T12:42",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 12:35",
+  "em": "2026-12-15 12:42",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
