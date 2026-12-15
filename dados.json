@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T00:58:00-03:00",
+ "atualizado": "2026-12-15T01:05:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,18 @@
  ],
  "nacional": [
   {
+   "t": "O que se sabe e o que falta saber sobre condenação definitiva de Felipe Prior por estupro em SP",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/o-que-se-sabe-e-o-que-falta-saber-sobre-condenacao-definitiva-de-felipe-prior-por-estupro-em-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T01:00:00-03:00"
+  },
+  {
+   "t": "Cacique Raoni deixa legado de luta e memórias registradas em livro biográfico lançado em vida",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/cacique-raoni-deixa-legado-de-luta-e-memorias-registradas-em-livro-biografico-lancado-em-vida.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T01:00:00-03:00"
+  },
+  {
    "t": "O encontro do G20 sob a agenda de Trump – e os interesses do Brasil - O Assunto #1866",
    "u": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/15/o-encontro-do-g20-sob-a-agenda-de-trump-e-os-interesses-do-brasil-o-assunto-1866.ghtml",
    "f": "g1",
@@ -1023,18 +1035,6 @@
    "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/autoridades-artistas-e-liderancas-de-todo-planeta-prestam-homenagens-a-raoni.ghtml",
    "f": "g1",
    "dt": "2026-12-14T23:23:00-03:00"
-  },
-  {
-   "t": "Atleta mineiro Mayron Lucas, medalhista sul-americano de atletismo, morre aos 22 anos após AVC",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/14/atleta-mineiro-mayron-lucas-medalhista-sul-americano-de-atletismo-morre-aos-22-anos-apos-avc.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T23:17:00-03:00"
-  },
-  {
-   "t": "O armazenamento de energia pode dar origem a uma nova cadeia de fornecedores no Polo Industrial de Manaus?",
-   "u": "https://g1.globo.com/am/amazonas/amazonia-negocios/noticia/2026/12/14/o-armazenamento-de-energia-pode-dar-origem-a-uma-nova-cadeia-de-fornecedores-no-polo-industrial-de-manaus.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T23:04:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T00:58",
+ "fontes_vistas_em": "2026-12-15T01:05",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 00:58",
+  "em": "2026-12-15 01:05",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
