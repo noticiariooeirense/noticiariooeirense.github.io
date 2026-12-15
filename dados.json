@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T22:32:00-03:00",
+ "atualizado": "2026-12-14T22:39:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -686,7 +686,7 @@
    ],
    [
     "2026-12-16",
-    26,
+    27,
     38,
     "Sol com muitas nuvens",
     22
@@ -695,12 +695,12 @@
     "2026-12-17",
     27,
     39,
-    "Sol com muitas nuvens",
+    "Garoa",
     30
    ],
    [
     "2026-12-18",
-    27,
+    24,
     40,
     "Sol e pancadas de chuva",
     52
@@ -856,6 +856,18 @@
   }
  ],
  "nacional": [
+  {
+   "t": "'A todo momento passava na nossa cabeça não voltar para casa', diz sobrevivente de naufrágio no RS",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/a-todo-momento-passava-na-nossa-cabeca-nao-voltar-para-casa-diz-sobrevivente-de-naufragio-no-rs.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T22:30:00-03:00"
+  },
+  {
+   "t": "Velório do cacique Raoni acontece na aldeia Piaraçú nesta terça-feira (15)",
+   "u": "https://www.cnnbrasil.com.br/nacional/brasil/velorio-do-cacique-raoni-acontece-na-aldeia-piaracu-nesta-terca-feira-15/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T22:24:00-03:00"
+  },
   {
    "t": "Suspeitos de integrar organização criminosa são presos em Palmas",
    "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/14/suspeitos-de-integrar-organizacao-criminosa-sao-presos-em-palmas.ghtml",
@@ -1023,18 +1035,6 @@
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/corpo-ornamentado-choro-e-lamentos-como-e-o-ritual-funebre-dos-kayapo-povo-do-cacique-raoni.ghtml",
    "f": "g1",
    "dt": "2026-12-14T21:13:00-03:00"
-  },
-  {
-   "t": "Linha 9-Esmeralda da ViaMobilidade retoma circulação de trens após nova falha nesta segunda (14)",
-   "u": "https://g1.globo.com/sp/sao-paulo/ao-vivo/passageiros-caminham-pelos-trilhos-e-lotam-plataformas-apos-falha-na-linha-9-esmeralda-da-viamobilidade.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T21:12:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: NSC Notícias de segunda-feira, 14 de dezembro de 2026",
-   "u": "https://g1.globo.com/sc/santa-catarina/edicao/2026/12/14/videos-nsc-noticias-de-segunda-feira-14-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T21:07:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T22:32",
+ "fontes_vistas_em": "2026-12-14T22:39",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 22:32",
+  "em": "2026-12-14 22:39",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
