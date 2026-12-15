@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T04:46:00-03:00",
+ "atualizado": "2026-12-15T04:53:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -869,6 +869,30 @@
    "dt": "2026-12-15T04:08:00-03:00"
   },
   {
+   "t": "Quem é o 'Doutor Cria', pesquisador da periferia que viralizou de óculos Juliet e atraiu 14 mil pessoas para defesa de tese",
+   "u": "https://g1.globo.com/fantastico/noticia/2026/12/15/quem-e-o-doutor-cria-pesquisador-da-periferia-que-viralizou-de-oculos-juliet-e-atraiu-14-mil-pessoas-para-defesa-de-tese.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T04:00:00-03:00"
+  },
+  {
+   "t": "Menina de 3 anos achada sozinha perto de rodovia no interior de SP: o que se sabe e o que falta esclarecer",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/15/menina-de-3-anos-achada-sozinha-perto-de-rodovia-no-interior-de-sp-o-que-se-sabe-e-o-que-falta-esclarecer.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T04:00:00-03:00"
+  },
+  {
+   "t": "Calor extremo no Piauí: conheça Oeiras, cidade que teve mais de 60 dias com temperaturas acima de 40°C em 2026",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/15/calor-extremo-piaui-oeiras.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T04:00:00-03:00"
+  },
+  {
+   "t": "Com doença sem cura, ex-chefe de gabinete do Ministério da Justiça defende morte assistida em carta a Lula",
+   "u": "https://g1.globo.com/saude/noticia/2026/12/15/com-doenca-sem-cura-ex-chefe-de-gabinete-do-ministerio-da-justica-defende-morte-assistida-em-carta-a-lula.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T04:00:00-03:00"
+  },
+  {
    "t": "Emprego: confira as 75 vagas em Petrolina e Salgueiro",
    "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/15/emprego-confira-as-75-vagas-em-petrolina-e-salgueiro.ghtml",
    "f": "g1",
@@ -1011,30 +1035,6 @@
    "u": "https://g1.globo.com/pop-arte/noticia/2026/12/15/de-sting-a-avatar-relembre-como-o-cacique-raoni-marcou-a-cultura-pop.ghtml",
    "f": "g1",
    "dt": "2026-12-15T04:00:00-03:00"
-  },
-  {
-   "t": "Como a capacidade cognitiva vem melhorando ao longo das gerações",
-   "u": "https://g1.globo.com/bemestar/blog/longevidade-modo-de-usar/post/2026/12/15/como-a-capacidade-cognitiva-vem-melhorando-ao-longo-das-geracoes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T04:00:00-03:00"
-  },
-  {
-   "t": "'Viajei e voltei grávida': Mônica Martelli relata surpresa ao descobrir gravidez natural aos 40 anos",
-   "u": "https://g1.globo.com/fantastico/noticia/2026/12/15/viajei-e-voltei-gravida-monica-martelli-relata-surpresa-ao-descobrir-gravidez-natural-aos-40-anos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T04:00:00-03:00"
-  },
-  {
-   "t": "Quem é o 'Doutor Cria', pesquisador da periferia que viralizou de óculos Juliet e atraiu 14 mil pessoas para defesa de tese",
-   "u": "https://g1.globo.com/fantastico/noticia/2026/12/15/quem-e-o-doutor-cria-pesquisador-da-periferia-que-viralizou-de-oculos-juliet-e-atraiu-14-mil-pessoas-para-defesa-de-tese.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T04:00:00-03:00"
-  },
-  {
-   "t": "Menina de 3 anos achada sozinha perto de rodovia no interior de SP: o que se sabe e o que falta esclarecer",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/15/menina-de-3-anos-achada-sozinha-perto-de-rodovia-no-interior-de-sp-o-que-se-sabe-e-o-que-falta-esclarecer.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T04:00:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T04:46",
+ "fontes_vistas_em": "2026-12-15T04:53",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 04:46",
+  "em": "2026-12-15 04:53",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
