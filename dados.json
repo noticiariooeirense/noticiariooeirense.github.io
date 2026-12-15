@@ -1,6 +1,22 @@
 {
- "atualizado": "2026-12-15T07:21:00-03:00",
+ "atualizado": "2026-12-15T07:32:00-03:00",
  "noticias": [
+  {
+   "c": "Saúde",
+   "lo": 1,
+   "d": "2026-12-15",
+   "h": "07h25",
+   "t": "Colisão entre motocicletas deixa radialista e jovem feridos na Avenida Rui Barbosa, em Oeiras",
+   "s": "A jovem sofreu lesões graves. Duas ambulâncias do SAMU foram mobilizadas para o atendimento às vítimas.",
+   "f": "Mural da Vila",
+   "u": "https://www.muraldavila.com.br/noticias/colisao-entre-motocicletas-deixa-radialista-e-jovem-feridos-na-avenida-rui-barbosa-em-oeiras-89277.html",
+   "k": "health",
+   "id": 148,
+   "p": "n/148-colisao-entre-motocicletas-deixa-radialista-e-jovem-feridos-na-avenida.html",
+   "pi": "n/148-a2.jpg",
+   "ig": "n/148-ig.jpg",
+   "sv": "n/148.svg"
+  },
   {
    "c": "Esporte",
    "lo": 0,
@@ -628,22 +644,6 @@
    "pi": "n/46-a2.jpg",
    "ig": "n/46-ig.jpg",
    "sv": "n/46.svg"
-  },
-  {
-   "c": "Polícia",
-   "lo": 1,
-   "d": "2026-12-09",
-   "h": "09h04",
-   "t": "World Viagens e Consultoria celebra um ano de sede física em Oeiras com crescimento e pacotes quase esgotados",
-   "s": "Empresa comemorou a data neste domingo (6), reunindo familiares e clientes para celebrar os resultados e agradecer a confiança do público",
-   "f": "Mural da Vila",
-   "u": "https://www.muraldavila.com.br/noticias/world-viagens-e-consultoria-celebra-um-ano-de-sede-fisica-em-oeiras-com-crescimento-e-pacotes-quase-esgotados-89262.html",
-   "k": "police",
-   "id": 52,
-   "p": "n/52-world-viagens-e-consultoria-celebra-um-ano-de-sede-fisica-em-oeiras-co.html",
-   "pi": "n/52-a2.jpg",
-   "ig": "n/52-ig.jpg",
-   "sv": "n/52.svg"
   }
  ],
  "agenda": [
@@ -795,8 +795,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612141416",
- "voz_t": "42e3f5dd10",
+ "voz": "202612150732",
+ "voz_t": "9c1fe4dbdf",
  "urgente": [
   {
    "t": "Aviões colidem em pista de aeroporto de Nova York e deixam três feridos",
@@ -856,6 +856,36 @@
   }
  ],
  "nacional": [
+  {
+   "t": "Ator mirim do interior de SP assume papel de Roberto Carlos na adolescência em cinebiografia: 'Aproveitar cada momento', diz Miguel Martines",
+   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/15/ator-mirim-do-interior-de-sp-assume-papel-de-roberto-carlos-na-adolescencia-em-cinebiografia-aproveitar-cada-momento-diz-miguel-martines.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:28:00-03:00"
+  },
+  {
+   "t": "Homem é preso após confessar ter matado empresário goiano na Bahia",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/15/homem-e-preso-apos-confessar-ter-matado-empresario-goiano-na-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:24:00-03:00"
+  },
+  {
+   "t": "Assista ao Bom Dia Cidade Campinas",
+   "u": "https://g1.globo.com/sp/campinas-regiao/ao-vivo/assista-ao-bom-dia-cidade-campinas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:24:00-03:00"
+  },
+  {
+   "t": "Como Lula negocia com vizinhos de Trump para 'driblar' efeitos do tarifaço dos EUA",
+   "u": "https://g1.globo.com/economia/noticia/2026/12/15/como-lula-negocia-com-vizinhos-de-trump-para-driblar-efeitos-do-tarifaco-dos-eua.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:24:00-03:00"
+  },
+  {
+   "t": "VÍDEO: dupla joga rojão em homem em situação de rua que dormia na calçada em Vitória",
+   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/15/dupla-joga-rojao-contra-homem-em-situacao-de-rua-que-dormia-na-calcada-em-vitoria.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:21:00-03:00"
+  },
   {
    "t": "Rússia rebate críticas de europeus no G20 e diz que 'postura não colabora' para paz na Ucrânia",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/15/russia-rebate-criticas-europeus-g20.ghtml",
@@ -1005,36 +1035,6 @@
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/duas-pessoas-morrem-durante-fortes-chuvas-que-atingem-sao-paulo-mulher-foi-arrastada-por-enxurrada-casas-ficaram-alagadas-e-desabaram.ghtml",
    "f": "g1",
    "dt": "2026-12-15T06:46:00-03:00"
-  },
-  {
-   "t": "Mulher é morta a tiros após ter casa invadida, em João Pessoa",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/15/mulher-e-morta-a-tiros-apos-ter-casa-invadida-em-joao-pessoa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T06:45:00-03:00"
-  },
-  {
-   "t": "Duas mulheres morrem na capital paulista após fortes chuvas",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/duas-mulheres-morrem-na-capital-paulista-apos-fortes-chuvas/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T06:45:00-03:00"
-  },
-  {
-   "t": "Operação mira grupo suspeito de fraudar licitações de medicamentos em SP; Justiça bloqueia R$ 46 milhões",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/operacao-mira-grupo-suspeito-de-fraudar-licitacoes-de-medicamentos-em-sp-justica-bloqueia-r-46-milhoes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T06:44:00-03:00"
-  },
-  {
-   "t": "'Maior brasileiro vivo' e 'símbolo de luta': entidades lamentam a morte do cacique Raoni",
-   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/15/morte-cacique-raoni-repercussao-entidades.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T06:42:00-03:00"
-  },
-  {
-   "t": "Influencer acusado de fingir ser garota com câncer para tirar mais de R$ 200 mil de namorado virtual é condenado a 8 anos de prisão",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/influencer-acusado-de-fingir-ser-garota-com-cancer-para-tirar-mais-de-r-200-mil-de-namorado-virtual-e-condenado-a-8-anos-de-prisao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T06:40:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T07:21",
+ "fontes_vistas_em": "2026-12-15T07:32",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 07:21",
+  "em": "2026-12-15 07:32",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
