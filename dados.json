@@ -1,6 +1,38 @@
 {
- "atualizado": "2026-12-15T08:15:00-03:00",
+ "atualizado": "2026-12-15T08:23:00-03:00",
  "noticias": [
+  {
+   "c": "Política",
+   "lo": 1,
+   "d": "2026-12-15",
+   "h": "08h18",
+   "t": "Gilmar e Amilton disputam a presidência da Câmara de Oeiras",
+   "s": "Os 13 vereadores que compõem a Câmara Municipal de Oeiras estão divididos em dois grupos políticos na disputa pela presidência do Legislativo Municipal para o",
+   "f": "Portal Integração",
+   "u": "https://portalintegracao.com.br/gilmar-e-amilton-disputam-a-presidencia-da-camara-de-oeiras/",
+   "k": "court",
+   "id": 153,
+   "p": "n/153-gilmar-e-amilton-disputam-a-presidencia-da-camara-de-oeiras.html",
+   "pi": "n/153-a2.jpg",
+   "ig": "n/153-ig.jpg",
+   "sv": "n/153.svg"
+  },
+  {
+   "c": "Política",
+   "lo": 1,
+   "d": "2026-12-15",
+   "h": "08h16",
+   "t": "Amilton de Zé Moura reforça candidatura à reeleição na Câmara de Oeiras e destaca conquistas da gestão",
+   "s": "Presidente citou reforma do plenário, Escola do Legislativo com 1.500 atendidos, Procuradoria da Mulher e índice de 86,46% em transparência",
+   "f": "O Oeirense",
+   "u": "https://ooeirense.com.br/politica/amilton-de-ze-moura-reforca-candidatura-a-reeleicao-na-camara-de-oeiras-e-destaca-conquistas-da-gestao",
+   "k": "court",
+   "id": 154,
+   "p": "n/154-amilton-de-ze-moura-reforca-candidatura-a-reeleicao-na-camara-de-oeira.html",
+   "pi": "n/154-a2.jpg",
+   "ig": "n/154-ig.jpg",
+   "sv": "n/154.svg"
+  },
   {
    "c": "Polícia",
    "lo": 1,
@@ -612,38 +644,6 @@
    "pi": "n/63-a2.jpg",
    "ig": "n/63-ig.jpg",
    "sv": "n/63.svg"
-  },
-  {
-   "c": "Cidade",
-   "lo": 1,
-   "d": "2026-12-09",
-   "h": "14h20",
-   "t": "Premiação do Leão Amigo destaca solidariedade em Oeiras",
-   "s": "A Prefeitura de Oeiras realizou, na manhã desta quarta-feira (9), a cerimônia de premiação da Campanha Leão Amigo, com o reconhecimento dos escritórios de",
-   "f": "Portal Integração",
-   "u": "https://portalintegracao.com.br/premiacao-do-leao-amigo-destaca-solidariedade-em-oeiras/",
-   "k": "build",
-   "id": 62,
-   "p": "n/62-premiacao-do-leao-amigo-destaca-solidariedade-em-oeiras.html",
-   "pi": "n/62-a2.jpg",
-   "ig": "n/62-ig.jpg",
-   "sv": "n/62.svg"
-  },
-  {
-   "c": "Educação",
-   "lo": 1,
-   "d": "2026-12-09",
-   "h": "11h47",
-   "t": "Bolsa universitária de Oeiras: entenda o que muda com a nova lei",
-   "s": "Exigência de ter nascido em Oeiras deixa de existir, passa a valer o domicílio no município e a regra só alcança as próximas seleções",
-   "f": "O Oeirense",
-   "u": "https://ooeirense.com.br/educacao/bolsa-universitaria-de-oeiras-entenda-o-que-muda-com-a-nova-lei",
-   "k": "school",
-   "id": 55,
-   "p": "n/55-bolsa-universitaria-de-oeiras-entenda-o-que-muda-com-a-nova-lei.html",
-   "pi": "n/55-a2.jpg",
-   "ig": "n/55-ig.jpg",
-   "sv": "n/55.svg"
   }
  ],
  "agenda": [
@@ -795,8 +795,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612150805",
- "voz_t": "430a54b964",
+ "voz": "202612150820",
+ "voz_t": "5f343323f8",
  "urgente": [
   {
    "t": "Ciclones no litoral e frente fria deixam Goiás em alerta de tempestades, diz Cimehgo",
@@ -857,6 +857,54 @@
  ],
  "nacional": [
   {
+   "t": "Rússia e Ucrânia vão realizar maior troca de prisioneiros da guerra",
+   "u": "https://www.cnnbrasil.com.br/internacional/russia-e-ucrania-vao-realizar-maior-troca-de-prisioneiros-da-guerra/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T08:20:00-03:00"
+  },
+  {
+   "t": "Tocantins tem aumento de 37% na fila de espera por cirurgias, aponta relatório",
+   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/15/tocantins-tem-aumento-de-37percent-na-fila-de-espera-por-cirurgias-aponta-relatorio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T08:19:00-03:00"
+  },
+  {
+   "t": "Ju Moraes desabafa sobre atraso de pagamentos na Bahia",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/15/ju-moraes-desabafa-sobre-atraso-de-pagamentos-na-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T08:19:00-03:00"
+  },
+  {
+   "t": "Ibaneis Rocha, ex-governador do DF, é alvo de buscas da PF no caso Master",
+   "u": "https://www.cnnbrasil.com.br/politica/ibaneis-rocha-ex-governador-do-df-e-alvo-de-buscas-da-pf-no-caso-master/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T08:19:00-03:00"
+  },
+  {
+   "t": "Funcionários de fazenda são presos suspeitos de furtar e abater búfalos em área de mata no AP",
+   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/15/funcionarios-de-fazenda-sao-presos-suspeitos-de-furtar-e-abater-bufalos-em-area-de-mata-no-ap.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T08:16:00-03:00"
+  },
+  {
+   "t": "Homens são presos suspeitos de furtar 12 aparelhos de ar-condicionado da Prefeitura de Alagoa Grande, na PB",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/15/homens-sao-presos-suspeitos-de-furtar-12-aparelhos-de-ar-condicionado-da-prefeitura-de-alagoa-grande-na-pb.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T08:14:00-03:00"
+  },
+  {
+   "t": "Motociclista morre após bater na traseira de caminhão em BR no Piauí",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/15/motociclista-caminhao-pi.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T08:13:00-03:00"
+  },
+  {
+   "t": "Operação mira facção que “comprou” testemunha em julgamento no RS",
+   "u": "https://www.cnnbrasil.com.br/nacional/sul/rs/operacao-mira-faccao-que-comprou-testemunha-em-julgamento-no-rs/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T08:12:00-03:00"
+  },
+  {
    "t": "Compras de final de ano devem movimentar cerca de R$ 870 milhões na economia de MT, diz pesquisa",
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/compras-de-final-de-ano-devem-movimentar-cerca-de-r-870-milhoes-na-economia-de-mt-diz-pesquisa.ghtml",
    "f": "g1",
@@ -881,10 +929,22 @@
    "dt": "2026-12-15T08:07:00-03:00"
   },
   {
+   "t": "Análise: Mesmo com atritos comerciais, Xi recebe tratamento especial no G20",
+   "u": "https://www.cnnbrasil.com.br/internacional/analise-mesmo-com-atritos-comerciais-xi-recebe-tratamento-especial-no-g20/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T08:06:00-03:00"
+  },
+  {
    "t": "PF investiga grilagem de terras avaliadas em R$ 86 milhões no Pantanal de MS",
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/15/pf-investiga-grilagem-de-terras-avaliadas-em-r-86-milhoes-no-pantanal-de-ms.ghtml",
    "f": "g1",
    "dt": "2026-12-15T08:06:00-03:00"
+  },
+  {
+   "t": "Comissão aprova PL que barra agressores de mulheres em estádios",
+   "u": "https://www.cnnbrasil.com.br/politica/comissao-aprova-pl-que-barra-agressores-de-mulheres-em-estadios/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T08:04:00-03:00"
   },
   {
    "t": "PF deflagra nova fase da Operação Compliance Zero, que investiga o caso Master",
@@ -909,6 +969,12 @@
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/corpo-do-cacique-raoni-segue-para-aldeia-para-rituais-funebres-apos-velorio-em-mt.ghtml",
    "f": "g1",
    "dt": "2026-12-15T08:01:00-03:00"
+  },
+  {
+   "t": "Entenda o fluxo do reparo de veículos a partir de oficinas referenciadas",
+   "u": "https://www.cnnbrasil.com.br/economia/entenda-o-fluxo-do-reparo-de-veiculos-a-partir-de-oficinas-referenciadas/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T08:00:00-03:00"
   },
   {
    "t": "Operação contra prática do 'grau' termina com prisão e apreensão de motos e arma de fogo em Rurópolis",
@@ -941,6 +1007,18 @@
    "dt": "2026-12-15T07:57:00-03:00"
   },
   {
+   "t": "Assista ao Bom Dia Vanguarda ao vivo no g1",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/ao-vivo/assista-ao-bom-dia-vanguarda-ao-vivo-no-g1.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:54:00-03:00"
+  },
+  {
+   "t": "Mais de 140 presos são libertados na Venezuela após indulto, diz ONG",
+   "u": "https://www.cnnbrasil.com.br/internacional/mais-de-140-presos-sao-libertados-na-venezuela-apos-indulto-diz-ong/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T07:53:00-03:00"
+  },
+  {
    "t": "Morre mulher que sobreviveu a incêndio provocado pelo namorado em casa em Samambaia, no DF",
    "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/15/morre-mulher-que-sobreviveu-a-incendio-provocado-pelo-namorado-em-casa-em-samambaia-no-df.ghtml",
    "f": "g1",
@@ -957,84 +1035,6 @@
    "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/15/queda-de-arvores-outdoors-e-ruas-alagadas-veja-estragos-causados-pela-chuva-no-df-nesta-segunda.ghtml",
    "f": "g1",
    "dt": "2026-12-15T07:51:00-03:00"
-  },
-  {
-   "t": "Portal de entrada da cidade desaba em Redenção da Serra, no interior de SP",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/15/portal-de-entrada-da-cidade-desaba-em-redencao-da-serra-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T07:51:00-03:00"
-  },
-  {
-   "t": "Carreta bate em defensa metálica e interdita trecho da Rodovia Raposo Tavares",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/15/carreta-bate-em-defensa-metalica-e-interdita-trecho-da-rodovia-raposo-tavares.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T07:48:00-03:00"
-  },
-  {
-   "t": "Mundo soma 65 conflitos armados em 35 países, afirma comitê humanitário",
-   "u": "https://www.cnnbrasil.com.br/internacional/mundo-soma-65-conflitos-armados-em-35-paises-afirma-comite-humanitario/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T07:48:00-03:00"
-  },
-  {
-   "t": "Empresa de IA falida põe à venda chats privados de milhões de usuários",
-   "u": "https://g1.globo.com/tecnologia/noticia/2026/12/15/empresa-de-ia-falida-poe-a-venda-chats-privados-de-milhoes-de-usuarios.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T07:47:00-03:00"
-  },
-  {
-   "t": "Ídolo do United detona elenco: “Aos 55, posso jogar contra o Maguire”",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-ingles/idolo-do-united-detona-elenco-aos-55-posso-jogar-contra-o-maguire/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T07:47:00-03:00"
-  },
-  {
-   "t": "Premiê alemão de extrema-direita anuncia criação de escritório de 'reimigração'",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/15/premie-alemao-de-extrema-direita-anuncia-criacao-de-escritorio-de-reimigracao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T07:46:00-03:00"
-  },
-  {
-   "t": "Livro sobre história de jovem morto em recinto de leoa em zoológico de João Pessoa será lançado nesta terça (15)",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/15/livro-sobre-historia-de-jovem-morto-em-recinto-de-leoa-em-zoologico-de-joao-pessoa-sera-lancado-nesta-terca-15.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T07:45:00-03:00"
-  },
-  {
-   "t": "Palmeiras valoriza Flaco López e toma decisão sobre futuro do atacante",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-ingles/palmeiras-valoriza-flaco-lopez-e-toma-decisao-sobre-futuro-do-atacante/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T07:44:00-03:00"
-  },
-  {
-   "t": "Ciclones no litoral e frente fria deixam Goiás em alerta de tempestades, diz Cimehgo",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/15/ciclones-no-litoral-e-frente-fria-deixam-goias-em-alerta-de-tempestades-diz-cimehgo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T07:43:00-03:00"
-  },
-  {
-   "t": "TV Integração de Uberaba ao vivo: assista aos telejornais",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/ao-vivo/assista-ao-vivo-a-tv-integracao-de-uberaba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T07:42:00-03:00"
-  },
-  {
-   "t": "Governo do RJ divulga calendário de pagamento do IPVA 2027",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/governo-do-rj-divulga-calendario-de-pagamento-do-ipva-2027.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T07:39:00-03:00"
-  },
-  {
-   "t": "Polícia indicia motoristas de ônibus e van por morte de universitária de 19 anos atropelada no Leblon",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/policia-indicia-motoristas-por-atropelada-no-leblon.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T07:38:00-03:00"
-  },
-  {
-   "t": "Cerca de 8,4 mil porções de drogas, munições e materiais para o tráfico são apreendidos em Angra dos Reis",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/15/cerca-de-84-mil-porcoes-de-drogas-municoes-e-materiais-para-o-trafico-sao-apreendidos-em-angra-dos-reis.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T07:36:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T08:15",
+ "fontes_vistas_em": "2026-12-15T08:23",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 08:15",
+  "em": "2026-12-15 08:23",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
