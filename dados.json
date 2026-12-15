@@ -1,6 +1,23 @@
 {
- "atualizado": "2026-12-15T08:58:00-03:00",
+ "atualizado": "2026-12-15T09:04:00-03:00",
  "noticias": [
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-15",
+   "h": "08h57",
+   "t": "Esperantina conquista três pódios no I Torneio Escolar de Xadrez promovido em Batalha",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "CidadeVerde.com",
+   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMzFjY0I4NGM0WHgyWEdrNjBwUThJT1BiY1ZDRGQtQWhlMEx2d2dRZjdVY3JGR0IybHhMb0VPbWJNLW90SmdlRVNoWXlSMENPbkh3M2d4TXU1NnRPeXNuUWpFa01NMWt6cXJLTEJ5N2ZfWUQ0bE1QQURiY05KMmZYdFA5dHFjM2FaeDNQcU43b09hRm1IVkN4aEREZTNBd0l5NzhpWEZjY2R0N0RkdE13Yk9HRUNCd1dYTGwwdFVteDY3Z1ZObl84?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 158,
+   "p": "n/158-esperantina-conquista-tres-podios-no-i-torneio-escolar-de-xadrez-promo.html",
+   "pi": "n/158-a2.jpg",
+   "ig": "n/158-ig.jpg",
+   "sv": "n/158.svg"
+  },
   {
    "c": "Esporte",
    "lo": 0,
@@ -163,23 +180,6 @@
    "pi": "n/146-a2.jpg",
    "ig": "n/146-ig.jpg",
    "sv": "n/146.svg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-14",
-   "h": "20h49",
-   "t": "3+0 1h arena XADREZ DE SEGUNDA! Torneio semanal em homenagem ao SCC!",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "Chess.com",
-   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQTNKQ1dhU3hLamM5elE1dGFYaFRwcS1IOEJ6N1RuVFRTOXFRZVNsdUFfQmdYcEE1emxXZXF1cnV6Q0Z5SkY0cFNSZC1neFkwOXZ3X3htdU5HLUdiRm1wazd1elk5eXlRLWpoblh2M1o4X2J4V1Zwb2FBZGVldFAtbElnQmNHLWhlU3pUckctWXRTMXZWRkdWWlNjSXkwVHNiTlZsYVpjdjF1ampETUh5VWx4VGM2eGtfMjF0ZUl5SWxuMkU?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 151,
-   "p": "n/151-3-0-1h-arena-xadrez-de-segunda-torneio-semanal-em-homenagem-ao-scc.html",
-   "pi": "n/151-a2.jpg",
-   "ig": "n/151-ig.jpg",
-   "sv": "n/151.svg"
   },
   {
    "c": "Política",
@@ -857,6 +857,78 @@
  ],
  "nacional": [
   {
+   "t": "MS decreta situação de emergência em todo o estado após meses de temporais e estragos causados pelas chuvas",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/15/ms-decreta-situacao-de-emergencia-em-todo-o-estado-apos-meses-de-temporais-e-estragos-causados-pelas-chuvas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T09:01:00-03:00"
+  },
+  {
+   "t": "Dólar abre em leve queda, com foco em ata do Copom e novos dados de emprego nos EUA",
+   "u": "https://g1.globo.com/economia/noticia/2026/12/15/dolar-ibovespa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T09:00:00-03:00"
+  },
+  {
+   "t": "Mais da metade dos médicos brasileiros é especialista, mas profissionais se concentram nas capitais, aponta CFM",
+   "u": "https://g1.globo.com/saude/noticia/2026/12/15/mais-da-metade-dos-medicos-brasileiros-e-especialista-mas-profissionais-se-concentram-nas-capitais-aponta-cfm.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T09:00:00-03:00"
+  },
+  {
+   "t": "Engenheiro usa drones para monitorar margens do Rio Acre e identifica mais de 100 pontos de risco; VÍDEO",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/15/engenheiro-usa-drones-para-monitorar-margens-do-rio-acre-e-identifica-mais-de-100-pontos-de-risco-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T09:00:00-03:00"
+  },
+  {
+   "t": "Polícia Civil deflagra operação contra comércio ilegal de explosivos na Paraíba",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/15/policia-civil-deflagra-operacao-contra-comercio-ilegal-de-explosivos-na-paraiba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T08:58:00-03:00"
+  },
+  {
+   "t": "Resumão diário #2265: Julgamento no STF sobre prazo da escala 5x2 termina hoje; Cacique Raoni é velado em MT; Após mais de 30 horas, incêndio na 25 de Março ainda não foi extinto; e mais",
+   "u": "https://g1.globo.com/podcast/resumao-diario/noticia/2026/12/15/resumao-diario-2265-julgamento-no-stf-sobre-prazo-da-escala-5x2-termina-hoje-cacique-raoni-e-velado-em-mt-apos-mais-de-30-horas-incendio-na-25-de-marco-ainda-nao-foi-extinto-e-mais.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T08:55:00-03:00"
+  },
+  {
+   "t": "Funcionários chineses fazem novo protesto na fábrica da BYD na Bahia",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/15/funcionarios-chineses-fazem-novo-protesto-na-fabrica-da-byd-na-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T08:55:00-03:00"
+  },
+  {
+   "t": "Top of Mind 2026 premia hoje as marcas mais lembradas pelos consumidores de Manaus",
+   "u": "https://g1.globo.com/am/amazonas/amazonia-negocios/noticia/2026/12/15/top-of-mind-2026-premia-hoje-as-marcas-mais-lembradas-pelos-consumidores-de-manaus.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T08:55:00-03:00"
+  },
+  {
+   "t": "Suspeito de matar professor de ballet em estúdio é preso em Porto Alegre; VÍDEO mostra homem fugindo de prédio",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/15/suspeito-professor-ballet-porto-alegre-preso.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T08:53:00-03:00"
+  },
+  {
+   "t": "Vídeo: Passageiros ficam ilhados dentro de ônibus alagado durante temporal em SP; 16 são resgatados",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/video-passageiros-ficam-ilhados-dentro-de-onibus-alagado-durante-temporal-em-sp-16-sao-resgatados.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T08:53:00-03:00"
+  },
+  {
+   "t": "Auditor da Sefaz-RR é alvo de operação suspeito de cobrar propina para apagar dívidas de empresários",
+   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/15/auditor-da-sefaz-rr-e-empresario-operacao-propina-apagar-dividas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T08:53:00-03:00"
+  },
+  {
+   "t": "Site e app da Latam ficam fora do ar e geram reclamações nas redes; voos são cancelados",
+   "u": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/15/site-e-app-da-latam-ficam-fora-do-ar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T08:53:00-03:00"
+  },
+  {
    "t": "Temporal provoca transbordamentos, derruba muros e alaga ruas em cidades do Alto Tietê",
    "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/15/temporal-provoca-transbordamentos-derruba-muros-e-alaga-ruas-em-cidades-do-alto-tiete.ghtml",
    "f": "g1",
@@ -873,6 +945,18 @@
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/15/mulher-morre-em-acidente-grave-na-pa-275.ghtml",
    "f": "g1",
    "dt": "2026-12-15T08:48:00-03:00"
+  },
+  {
+   "t": "VÍDEO mostra momento em que portal de cidade do interior de SP desaba após chuva forte",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/15/video-mostra-momento-em-que-portal-de-cidade-do-interior-de-sp-desaba-apos-chuva-forte.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T08:47:00-03:00"
+  },
+  {
+   "t": "TV Integração de Divinópolis ao vivo: assista aos telejornais",
+   "u": "https://g1.globo.com/mg/centro-oeste/ao-vivo/tv-integracao-de-divinopolis-ao-vivo-assista-aos-telejornais.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T08:46:00-03:00"
   },
   {
    "t": "Surrealismo mágico, fauna, flora e brincantes compõem a identidade visual do Carnaval do Recife 2027",
@@ -951,90 +1035,6 @@
    "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/15/carro-cai-em-cratera-causada-por-vazamento-de-agua-na-zona-norte-de-natal.ghtml",
    "f": "g1",
    "dt": "2026-12-15T08:37:00-03:00"
-  },
-  {
-   "t": "Sete pessoas são presas durante operação contra organização criminosa em Picos",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/15/operacao-contra-organizacao-criminosa-pi.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:35:00-03:00"
-  },
-  {
-   "t": "Preço médio da ceia de Natal cai de R$ 486 para R$ 441 em Manaus, aponta pesquisa",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/15/preco-medio-da-ceia-de-natal-cai-de-r-486-para-r-441-em-manaus-aponta-pesquisa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:35:00-03:00"
-  },
-  {
-   "t": "PF cumpre mandado de busca e apreensão no Piauí durante nova fase de operação que investiga caso Master",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/15/pf-mandado-operacao-caso-master.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:34:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: Bom Dia Tocantins, de 15 de dezembro de 2026",
-   "u": "https://g1.globo.com/to/tocantins/edicao/2026/12/15/videos-bom-dia-tocantins-de-15-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:34:00-03:00"
-  },
-  {
-   "t": "Kremlin afirma que críticas a Putin no G20 eram previsíveis",
-   "u": "https://www.cnnbrasil.com.br/internacional/kremlin-afirma-que-criticas-a-putin-no-g20-eram-previsiveis/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T08:33:00-03:00"
-  },
-  {
-   "t": "Após temporal, avenida em Ribeirão Preto, SP, é parcialmente interditada e exige atenção de motoristas",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/15/apos-temporal-avenida-em-ribeirao-preto-sp-e-parcialmente-interditada-e-exige-atencao-de-motoristas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:31:00-03:00"
-  },
-  {
-   "t": "Preserve Urbanismo conquista o TOP Imobiliário 2026 com o Reserva dos Ipês",
-   "u": "https://g1.globo.com/go/goias/especial-publicitario/preserve-urbanismo/noticia/2026/12/15/preserve-urbanismo-conquista-o-top-imobiliario-2026-com-o-reserva-dos-ipes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:30:00-03:00"
-  },
-  {
-   "t": "Bom Dia Cidade",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/bom-dia-cidade-ribeirao-preto.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:30:00-03:00"
-  },
-  {
-   "t": "Assista aos telejornais da TV Bahia",
-   "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:30:00-03:00"
-  },
-  {
-   "t": "Presidente da Câmara de Guarujá é alvo de operação contra corrupção e lavagem de dinheiro",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/15/presidente-da-camara-de-guaruja-e-alvo-de-operacao-contra-corrupcao-e-lavagem-de-dinheiro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:30:00-03:00"
-  },
-  {
-   "t": "Seis trechos de rodovias federais continuam interditados por estragos causados pela chuva em MS",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/15/seis-trechos-de-rodovias-federais-continuam-interditados-por-estragos-causados-pela-chuva-em-ms.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:28:00-03:00"
-  },
-  {
-   "t": "Explosão deixa pelo menos 60 feridos em festa em povoado na Colômbia",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/15/explosao-feridos-festa-povoado-colombia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:28:00-03:00"
-  },
-  {
-   "t": "MP faz operação contra advogado e outros 3 suspeitos de atrapalhar investigações contra facção em Mossoró",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/15/mp-operacao-investigacao-advogado-outros-suspeitos-atrapalhar-apuracoes-faccao-mossoro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:28:00-03:00"
-  },
-  {
-   "t": "VÍDEO: tempestades com ventos de até 127 km/h levam telhado de UPA e de casas, arrancam árvores pela raiz e afetam mais de 700 pessoas no Paraná",
-   "u": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/15/estragos-tempestades-ventos-fortes-parana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:27:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T08:58",
+ "fontes_vistas_em": "2026-12-15T09:04",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 08:58",
+  "em": "2026-12-15 09:04",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
