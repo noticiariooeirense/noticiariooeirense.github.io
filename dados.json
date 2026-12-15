@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T16:25:00-03:00",
+ "atualizado": "2026-12-15T16:32:00-03:00",
  "noticias": [
   {
    "c": "Região",
@@ -857,6 +857,60 @@
  ],
  "nacional": [
   {
+   "t": "Após calor de 38,6°C, Rio tem previsão de pancadas de chuva, raios e ventos",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/apos-calor-de-386c-rio-pancadas-de-chuva-raios-e-ventos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T16:30:00-03:00"
+  },
+  {
+   "t": "Entenda por que Jean Oliveira ficou inelegível e não poderá assumir novo mandato como deputado em RO",
+   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/15/entenda-por-que-deputado-nao-podera-assumir-novo-mandato-em-ro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T16:28:00-03:00"
+  },
+  {
+   "t": "Paralisação de motoristas de ônibus continua em BH na tarde desta terça-feira; prefeitura diz que vai reduzir valor pago às empresas",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/15/paralisacao-motoristas-de-onibus-bh-tarde-terca-feira.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T16:28:00-03:00"
+  },
+  {
+   "t": "'Parece que muita gente esqueceu do acordo de Paris', diz Lula em reunião do G20",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/15/parece-que-muita-gente-esqueceu-do-acordo-de-paris-diz-lula-em-reuniao-do-g20.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T16:28:00-03:00"
+  },
+  {
+   "t": "Brasil está fora do Oscar 2027; veja a pré-lista da premiação",
+   "u": "https://www.cnnbrasil.com.br/pop/cinema/brasil-esta-fora-do-oscar-2027-veja-a-pre-lista-da-premiacao/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T16:25:00-03:00"
+  },
+  {
+   "t": "Polícia Federal investiga fraude em passaportes e esquema de tráfico humano em Sorocaba",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/15/pf-investiga-fraude-em-passaportes-e-esquema-de-trafico-humano-em-sorocaba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T16:25:00-03:00"
+  },
+  {
+   "t": "Escala 5x2 começa a valer amanhã: veja perguntas e respostas sobre as novas regras",
+   "u": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/15/escala-5x2-duvidas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T16:24:00-03:00"
+  },
+  {
+   "t": "Oba Hortifruti inaugura primeira loja em Rio Claro com conceito Farm",
+   "u": "https://g1.globo.com/sp/sao-carlos-regiao/especial-publicitario/oba-hortifruti/noticia/2026/12/15/oba-hortifruti-inaugura-primeira-loja-em-rio-claro-com-conceito-farm.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T16:23:00-03:00"
+  },
+  {
+   "t": "Livro da UNITAU reúne pesquisas sobre prevenção e controle de escorpiões",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/especial-publicitario/unitau/universidade-do-futuro-unitau/noticia/2026/12/15/livro-da-unitau-reune-pesquisas-sobre-prevencao-e-controle-de-escorpioes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T16:23:00-03:00"
+  },
+  {
    "t": "Adolpho Veloso, diretor de fotografia brasileiro, é pré-indicado ao Oscar 2027 por 'Rainha ao Mar'",
    "u": "https://g1.globo.com/pop-arte/cinema/noticia/2026/12/15/adolpho-veloso-diretor-de-fotografia-brasileiro-e-pre-indicado-ao-oscar-2027-por-rainha-ao-mar.ghtml",
    "f": "g1",
@@ -873,6 +927,18 @@
    "u": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml",
    "f": "g1",
    "dt": "2026-12-15T16:19:00-03:00"
+  },
+  {
+   "t": "Governo lança consulta pública sobre política nacional para táxis voadores",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-lanca-consulta-publica-sobre-politica-nacional-para-taxis-voadores/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T16:18:00-03:00"
+  },
+  {
+   "t": "SUS obtém aval para incorporar novo remédio no tratamento de câncer de mama",
+   "u": "https://www.cnnbrasil.com.br/saude/sus-obtem-aval-para-incorporar-novo-remedio-no-tratamento-de-cancer-de-mama/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T16:18:00-03:00"
   },
   {
    "t": "Vale do Paraíba registra aumento de 650% nos casos de Mpox em 2026",
@@ -911,6 +977,12 @@
    "dt": "2026-12-15T16:16:00-03:00"
   },
   {
+   "t": "STF tem 7×0 para validar Lei da Dosimetria; julgamento acaba hoje",
+   "u": "https://www.cnnbrasil.com.br/politica/stf-resultado-lei-da-dosimetria/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T16:15:00-03:00"
+  },
+  {
    "t": "Rua do Porto alaga em Piracicaba e comerciantes fazem apelo: ‘precisamos de planejamento’",
    "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/15/rua-do-porto-alaga-em-piracicaba-e-comerciantes-fazem-apelo-precisamos-de-planejamento.ghtml",
    "f": "g1",
@@ -929,112 +1001,40 @@
    "dt": "2026-12-15T16:11:00-03:00"
   },
   {
+   "t": "Troca de prisioneiros entre Rússia e Ucrânia tem 1 mil retornos em 1º dia",
+   "u": "https://www.cnnbrasil.com.br/internacional/troca-de-prisioneiros-entre-russia-e-ucrania-tem-1-mil-retornos-em-1o-dia/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T16:10:00-03:00"
+  },
+  {
+   "t": "Fachin sente indisposição e vai a hospital em Brasília para exames",
+   "u": "https://www.cnnbrasil.com.br/politica/fachin-sente-indisposicao-e-vai-a-hospital-em-brasilia-para-exames/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T16:09:00-03:00"
+  },
+  {
    "t": "Dois homens são investigados por golpes de R$ 134 mil com maquininhas de cartão em Natal",
    "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/15/dois-homens-sao-investigados-por-golpes-de-r-134-mil-com-maquininhas-de-cartao-em-natal.ghtml",
    "f": "g1",
    "dt": "2026-12-15T16:09:00-03:00"
   },
   {
+   "t": "Novas notas de euro terão pássaros e rios estampados após reformulação",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/novas-notas-de-euro-terao-passaros-e-rios-estampados-apos-reformulacao/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T16:08:00-03:00"
+  },
+  {
+   "t": "Técnico do PSG admite que esperava enfrentar Palmeiras no Intercontinental",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/tecnico-do-psg-admite-que-esperava-enfrentar-palmeiras-no-intercontinental/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T16:07:00-03:00"
+  },
+  {
    "t": "Após brigar com vizinho no Paraguai, homem foragido há 25 anos por homicídio no Paraná é localizado e preso",
    "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/15/apos-brigar-no-paraguai-homem-foragido-localizado.ghtml",
    "f": "g1",
    "dt": "2026-12-15T16:07:00-03:00"
-  },
-  {
-   "t": "Praia pública vira promessa de exclusividade na venda de imóveis em Milagres, em Alagoas",
-   "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/15/praia-publica-vira-promessa-de-exclusividade-na-venda-de-imoveis-em-milagres-em-alagoas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T16:07:00-03:00"
-  },
-  {
-   "t": "Dupla armada executa jovem de 24 anos em frente a conveniência de MS",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/15/dupla-armada-executa-jovem-de-24-anos-em-frente-a-conveniencia-de-ms.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T16:04:00-03:00"
-  },
-  {
-   "t": "'Feito Pipa' fica de fora da lista de pré-selecionados do Oscar 2027",
-   "u": "https://g1.globo.com/pop-arte/cinema/noticia/2026/12/15/feito-pipa-fica-de-fora-da-lista-de-pre-selecionados-do-oscar-2027.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T16:04:00-03:00"
-  },
-  {
-   "t": "Unoesc oferece condições especiais para quem quer começar a faculdade em 2027",
-   "u": "https://g1.globo.com/sc/santa-catarina/especial-publicitario/unoesc/noticia/2026/12/15/unoesc-oferece-condicoes-especiais-para-quem-quer-comecar-a-faculdade-em-2027.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T16:04:00-03:00"
-  },
-  {
-   "t": "Donas de cabines de bronze passavam ideia de serviço legalizado nas redes sociais para atrair clientes, diz MP em Roraima",
-   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/15/donas-de-cabines-de-bronze-passavam-ideia-de-servico-legalizado-nas-redes-sociais-para-atrair-clientes-diz-mp-em-roraima.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T16:04:00-03:00"
-  },
-  {
-   "t": "Assista ao Top of Mind ao vivo",
-   "u": "https://g1.globo.com/am/amazonas/ao-vivo/assista-ao-top-of-mind-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T16:04:00-03:00"
-  },
-  {
-   "t": "Em meio ao calor, Brasil supera 112 GW e bate recorde de demanda de energia",
-   "u": "https://www.cnnbrasil.com.br/infra/em-meio-ao-calor-brasil-supera-112-gw-e-bate-recorde-de-demanda-de-energia/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T16:00:00-03:00"
-  },
-  {
-   "t": "Enviados dos EUA se recusam a dizer se Rússia invadiu Ucrânia ilegalmente",
-   "u": "https://www.cnnbrasil.com.br/internacional/enviados-dos-eua-se-recusam-a-dizer-se-russia-invadiu-ucrania-ilegalmente/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T16:00:00-03:00"
-  },
-  {
-   "t": "Sucessor do cacique Raoni promete continuar luta pela preservação da Amazônia e dos povos indígenas",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/sucessor-do-cacique-raoni-promete-continuar-luta-pela-preservacao-da-amazonia-e-dos-povos-indigenas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T15:59:00-03:00"
-  },
-  {
-   "t": "Carlo Caiado (PSD) é reeleito presidente da Câmara do Rio, por unanimidade, para o quarto mandato consecutivo",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/carlo-caiado-psd-e-reeleito-presidente-da-camara-do-rio-para-quarto-mandato-consecutivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T15:56:00-03:00"
-  },
-  {
-   "t": "Internacional anuncia a contratação do técnico Jair Ventura, ex-Vitória",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/internacional-futebol/internacional-anuncia-a-contratacao-do-tecnico-jair-ventura-ex-vitoria/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T15:55:00-03:00"
-  },
-  {
-   "t": "Ainda sem doações, idosos da Casa do Vovô aguardam presentes de Natal em Ribeirão Preto, SP; veja como participar",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/15/ainda-sem-doacoes-idosos-da-casa-do-vovo-aguardam-presentes-de-natal-em-ribeirao-preto-sp-veja-como-participar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T15:54:00-03:00"
-  },
-  {
-   "t": "Homem é morto com golpes de machado em MG",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/15/homem-e-morto-com-golpes-de-machado-em-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T15:53:00-03:00"
-  },
-  {
-   "t": "Mulher mantida em cárcere privado é salva após fazer sinal universal de pedido de socorro em posto de gasolina do Paraná",
-   "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/15/mulher-mantida-em-carcere-privado-e-salva-apos-fazer-sinal-universal-de-pedido-de-socorro-em-posto-de-gasolina-do-parana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T15:53:00-03:00"
-  },
-  {
-   "t": "Florianópolis reforça coleta de resíduos nos balneários durante o verão",
-   "u": "https://g1.globo.com/sc/santa-catarina/especial-publicitario/prefeitura-municipal-de-florianopolis/florianopolis-uma-cidade-para-todos/noticia/2026/12/15/florianopolis-reforca-coleta-de-residuos-nos-balnearios-durante-o-verao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T15:53:00-03:00"
-  },
-  {
-   "t": "MPF cobra decisão urgente da Justiça sobre queimadas no Pará e cita mortes por fumaça em Santarém",
-   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/15/mpf-cobra-decisao-urgente-da-justica-sobre-queimadas-no-para-e-cita-mortes-por-fumaca-em-santarem.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T15:52:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T16:25",
+ "fontes_vistas_em": "2026-12-15T16:32",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 16:25",
+  "em": "2026-12-15 16:32",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
