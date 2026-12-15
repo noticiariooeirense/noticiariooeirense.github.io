@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T19:07:00-03:00",
+ "atualizado": "2026-12-15T19:14:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -857,6 +857,24 @@
  ],
  "nacional": [
   {
+   "t": "Assista ao JRO2 desta terça-feira, 15",
+   "u": "https://g1.globo.com/ro/rondonia/ao-vivo/assista-ao-jro2-desta-terca-feira-15.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:07:00-03:00"
+  },
+  {
+   "t": "Assista ao Boa Noite Espírito Santo",
+   "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-boa-noite-espirito-santo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:06:00-03:00"
+  },
+  {
+   "t": "OpenAI afirma que resolveu novo problema matemático de US$ 1 milhão",
+   "u": "https://g1.globo.com/inovacao/noticia/2026/12/15/openai-afirma-que-resolveu-novo-problema-matematico-de-us-1-milhao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:05:00-03:00"
+  },
+  {
    "t": "MP recomenda suspensão de festas bancadas pela Prefeitura de Regente Feijó após decreto de situação de emergência",
    "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/15/mp-recomenda-suspensao-de-festas-bancadas-pela-prefeitura-de-regente-feijo-apos-decreto-de-situacao-de-emergencia.ghtml",
    "f": "g1",
@@ -989,6 +1007,12 @@
    "dt": "2026-12-15T18:41:00-03:00"
   },
   {
+   "t": "A um dia da mudança, mais da metade de acordos prevê escala 5x2",
+   "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/um-dia-da-mudanca-mais-da-metade-de-acordos-preve-escala-5x2",
+   "f": "Agência Brasil",
+   "dt": "2026-12-15T18:38:00-03:00"
+  },
+  {
    "t": "Alerj aprova orçamento de 2027 do RJ e reduz previsão de déficit para R$ 12,29 bilhões",
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/alerj-aprova-orcamento-de-2027-do-rj.ghtml",
    "f": "g1",
@@ -1011,30 +1035,6 @@
    "u": "https://www.cnnbrasil.com.br/agro/familia-batista-retoma-comando-da-jbs-com-wesley-filho-como-ceo-global/",
    "f": "CNN Brasil",
    "dt": "2026-12-15T18:36:00-03:00"
-  },
-  {
-   "t": "Cigarros eletrônicos, drogas, bebidas e motos são apreendidas pela polícia em SE; três foram presos",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/15/cigarros-eletronicos-drogas-bebidas-e-motos-sao-apreendidas-pela-policia-em-se-tres-foram-presos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:36:00-03:00"
-  },
-  {
-   "t": "Motorista embriagado que matou menino de 5 anos é preso novamente em Nova Odessa",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/15/motorista-embriagado-que-matou-menino-de-5-anos-e-preso-novamente-em-nova-odessa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:36:00-03:00"
-  },
-  {
-   "t": "Claudia Leitte anuncia ensaio de verão em Salvador com show de mais de três horas",
-   "u": "https://g1.globo.com/ba/bahia/o-que-fazer-em-salvador/noticia/2026/12/15/claudia-leitte-anuncia-ensaio-de-verao-em-salvador.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:35:00-03:00"
-  },
-  {
-   "t": "Assista ao BATV da TV Subaé",
-   "u": "https://g1.globo.com/ba/feira-de-santana-regiao/ao-vivo/assista-aos-telejornais-da-tv-subae.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:34:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T19:07",
+ "fontes_vistas_em": "2026-12-15T19:14",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 19:07",
+  "em": "2026-12-15 19:14",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
