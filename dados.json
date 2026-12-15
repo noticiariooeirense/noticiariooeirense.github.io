@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T08:44:00-03:00",
+ "atualizado": "2026-12-15T08:51:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -799,6 +799,13 @@
  "voz_t": "53a36ffc62",
  "urgente": [
   {
+   "t": "Chuvas intensas na Flórida provocam inundações e risco de tornado",
+   "s": "Tempestades severas acumularam até 102 mm provocando visibilidade reduzida e vias alagadas",
+   "u": "https://www.cnnbrasil.com.br/internacional/chuvas-intensas-na-florida-provocam-inundacoes-e-risco-de-tornado/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T08:37:00-03:00"
+  },
+  {
    "t": "Explosão deixa pelo menos 60 feridos em festa em povoado na Colômbia",
    "s": "Uma explosão, que está sendo tratada pela imprensa local como um atentado, deixou pelo menos 60 feridos em um evento na praça principal do município de Inzá,...",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/15/explosao-feridos-festa-povoado-colombia.ghtml",
@@ -846,16 +853,81 @@
    "u": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/estado-pede-desculpas-pela-chacina-da-candelaria-e-anuncia-indenizacao",
    "f": "Agência Brasil",
    "dt": "2026-12-14T20:37:00-03:00"
-  },
-  {
-   "t": "Acidentes deixam quatro feridos e tumultuam trânsito na região do Industrial em Campo Grande",
-   "s": "Veículo destruído após capotar na Avenida Duque de Caxias.",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/acidentes-deixam-quatro-feridos-e-tumultuam-transito-na-regiao-do-industrial-em-campo-grande.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T18:03:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Mulher morre em acidente grave na PA-275",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/15/mulher-morre-em-acidente-grave-na-pa-275.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T08:48:00-03:00"
+  },
+  {
+   "t": "Surrealismo mágico, fauna, flora e brincantes compõem a identidade visual do Carnaval do Recife 2027",
+   "u": "https://g1.globo.com/pe/pernambuco/carnaval/2027/noticia/2026/12/15/surrealismo-magico-fauna-flora-e-brincantes-compoem-a-identidade-visual-do-carnaval-do-recife-2027.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T08:46:00-03:00"
+  },
+  {
+   "t": "Chuva forte causa alagamentos, queda de árvore e bloqueios em rodovias nas regiões de Jundiaí e Sorocaba",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/15/chuva-forte-causa-alagamentos-queda-de-arvore-e-bloqueios-em-rodovias-nas-regioes-de-jundiai-e-sorocaba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T08:44:00-03:00"
+  },
+  {
+   "t": "PF mira desvio milionário em fundação para crianças vulneráveis e cumpre mandados em SC e SP",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/15/pf-desvio-milionario-fundacao-criancas-vulneraveis-mandados-sc-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T08:44:00-03:00"
+  },
+  {
+   "t": "Produção industrial da China cresce 4,6% em novembro",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/producao-industrial-da-china-cresce-46-em-novembro/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T08:44:00-03:00"
+  },
+  {
+   "t": "IGP-10 sobe 0,65% em dezembro e fecha ano com alta acumulada de 6,27%",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/igp-10-sobe-065-em-dezembro-e-fecha-ano-com-alta-acumulada-de-627/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T08:42:00-03:00"
+  },
+  {
+   "t": "Rombo do BRB chega a R$ 30 bilhões, o que inviabiliza federalização",
+   "u": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/15/rombo-do-brb-chega-a-r-30-bilhoes-o-que-inviabiliza-federalizacao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T08:42:00-03:00"
+  },
+  {
+   "t": "Cantor e pai: saiba quem era o irmão de Bruno, dupla com Marrone, que morreu em Goiânia",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/15/cantor-e-pai-saiba-quem-era-o-irmao-de-bruno-dupla-com-marrone-que-morreu-em-goiania.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T08:41:00-03:00"
+  },
+  {
+   "t": "Incêndio atinge parte de casa e chamas chegam à altura do telhado em Ourinhos",
+   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/15/incendio-atinge-parte-de-casa-e-chamas-chegam-a-altura-do-telhado-em-ourinhos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T08:41:00-03:00"
+  },
+  {
+   "t": "Contratos de R$ 50 milhões são alvo de investigação que prendeu nove pessoas por golpes eletrônicos em MT",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/contratos-de-r-50-milhoes-sao-alvo-de-investigacao-que-prendeu-nove-pessoas-por-golpes-eletronicos-em-mt.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T08:41:00-03:00"
+  },
+  {
+   "t": "Ciclista é flagrado pegando ‘carona’ na traseira de ônibus em movimento em Niterói; VÍDEO",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/bom-dia-rio/noticia/2026/12/15/ciclista-flagrado-carona-traseira-de-onibus-em-movimento-em-niteroi.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T08:41:00-03:00"
+  },
+  {
+   "t": "Chuvas intensas na Flórida provocam inundações e risco de tornado",
+   "u": "https://www.cnnbrasil.com.br/internacional/chuvas-intensas-na-florida-provocam-inundacoes-e-risco-de-tornado/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T08:37:00-03:00"
+  },
   {
    "t": "Cerca de 250 mil filhotes de tartarugas são soltos em berçário gigante na Amazônia",
    "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/15/cerca-de-250-mil-filhotes-de-tartarugas-sao-soltos-em-bercario-gigante-na-amazonia.ghtml",
@@ -891,6 +963,12 @@
    "u": "https://g1.globo.com/to/tocantins/edicao/2026/12/15/videos-bom-dia-tocantins-de-15-de-dezembro-de-2026.ghtml",
    "f": "g1",
    "dt": "2026-12-15T08:34:00-03:00"
+  },
+  {
+   "t": "Kremlin afirma que críticas a Putin no G20 eram previsíveis",
+   "u": "https://www.cnnbrasil.com.br/internacional/kremlin-afirma-que-criticas-a-putin-no-g20-eram-previsiveis/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T08:33:00-03:00"
   },
   {
    "t": "Após temporal, avenida em Ribeirão Preto, SP, é parcialmente interditada e exige atenção de motoristas",
@@ -941,6 +1019,12 @@
    "dt": "2026-12-15T08:28:00-03:00"
   },
   {
+   "t": "Vozinha celebra 2026 mágico e revela clube que gostaria de defender",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/vozinha-celebra-2026-magico-e-revela-clube-que-gostaria-de-defender/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T08:27:00-03:00"
+  },
+  {
    "t": "VÍDEO: tempestades com ventos de até 127 km/h provocam série de estragos no Paraná",
    "u": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/15/estragos-tempestades-ventos-fortes-parana.ghtml",
    "f": "g1",
@@ -951,90 +1035,6 @@
    "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/15/operacao-da-pf-cumpre-mandado-contra-abuso-sexual-infantojuvenil-pela-internet-em-campina-grande.ghtml",
    "f": "g1",
    "dt": "2026-12-15T08:27:00-03:00"
-  },
-  {
-   "t": "Temporal provoca queda de árvores, alagamentos e bloqueio em rodovia de Limeira; veja pontos",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/15/temporal-provoca-queda-de-arvores-alagamentos-e-bloqueios-em-vias-de-limeira-veja-pontos-afetados.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:27:00-03:00"
-  },
-  {
-   "t": "Após 2 dias de caos, ViaMobilidade diz que não vai devolver concessão e negocia revisão de contrato com gestão Tarcísio para ampliar investimentos",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/apos-2-dias-de-caos-viamobilidade-diz-que-nao-vai-devolver-concessao-e-negocia-revisao-de-contrato-com-gestao-tarcisio-para-ampliar-investimentos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:25:00-03:00"
-  },
-  {
-   "t": "Coronel Sidney Barbosa assume o Comando-Geral da Polícia Militar de Sergipe",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/15/comando-geral-da-policia-militar-de-sergipe.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:23:00-03:00"
-  },
-  {
-   "t": "BAC apreende drogas durante ação em Barra Mansa",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/15/bac-apreende-drogas-durante-acao-em-barra-mansa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:23:00-03:00"
-  },
-  {
-   "t": "Doações de Natal: veja lista de instituições que recebem alimentos e brinquedos para pessoas em situação de vulnerabilidade, em Goiânia",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/15/doacoes-de-natal-veja-lista-de-instituicoes-que-recebem-alimentos-e-brinquedos-para-pessoas-em-situacao-de-vulnerabilidade-em-goiania.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:22:00-03:00"
-  },
-  {
-   "t": "PGR deixa para 2027 pareceres sobre ministros do STF no caso Master",
-   "u": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/15/pgr-deixa-para-2027-pareceres-sobre-ministros-do-stf-no-caso-master.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:21:00-03:00"
-  },
-  {
-   "t": "Rússia e Ucrânia vão realizar maior troca de prisioneiros da guerra",
-   "u": "https://www.cnnbrasil.com.br/internacional/russia-e-ucrania-vao-realizar-maior-troca-de-prisioneiros-da-guerra/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T08:20:00-03:00"
-  },
-  {
-   "t": "Tocantins tem aumento de 37% na fila de espera por cirurgias, aponta relatório",
-   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/15/tocantins-tem-aumento-de-37percent-na-fila-de-espera-por-cirurgias-aponta-relatorio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:19:00-03:00"
-  },
-  {
-   "t": "Ju Moraes desabafa sobre atraso de pagamentos na Bahia",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/15/ju-moraes-desabafa-sobre-atraso-de-pagamentos-na-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:19:00-03:00"
-  },
-  {
-   "t": "Ibaneis Rocha, ex-governador do DF, é alvo de buscas da PF no caso Master",
-   "u": "https://www.cnnbrasil.com.br/politica/ibaneis-rocha-ex-governador-do-df-e-alvo-de-buscas-da-pf-no-caso-master/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T08:19:00-03:00"
-  },
-  {
-   "t": "Funcionários de fazenda são presos suspeitos de furtar e abater búfalos em área de mata no AP",
-   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/15/funcionarios-de-fazenda-sao-presos-suspeitos-de-furtar-e-abater-bufalos-em-area-de-mata-no-ap.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:16:00-03:00"
-  },
-  {
-   "t": "Homens são presos suspeitos de furtar 12 aparelhos de ar-condicionado da Prefeitura de Alagoa Grande, na PB",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/15/homens-sao-presos-suspeitos-de-furtar-12-aparelhos-de-ar-condicionado-da-prefeitura-de-alagoa-grande-na-pb.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:14:00-03:00"
-  },
-  {
-   "t": "Motociclista morre após bater na traseira de caminhão em BR no Piauí",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/15/motociclista-caminhao-pi.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:13:00-03:00"
-  },
-  {
-   "t": "Compras de final de ano devem movimentar cerca de R$ 870 milhões na economia de MT, diz pesquisa",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/compras-de-final-de-ano-devem-movimentar-cerca-de-r-870-milhoes-na-economia-de-mt-diz-pesquisa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:12:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T08:44",
+ "fontes_vistas_em": "2026-12-15T08:51",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 08:44",
+  "em": "2026-12-15 08:51",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
