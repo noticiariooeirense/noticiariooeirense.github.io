@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T02:55:00-03:00",
+ "atualizado": "2026-12-15T03:03:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,12 @@
  ],
  "nacional": [
   {
+   "t": "'Você começou a guerra', 'não estão combatendo nazistas': a reação dos líderes europeus a Putin no G20",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/15/voce-comecou-a-guerra-nao-estao-combatendo-nazistas-a-reacao-dos-lideres-europeus-a-putin-no-g20.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T03:00:00-03:00"
+  },
+  {
    "t": "Juíza dos EUA barra exigências de Trump para liberar verbas antiterrorismo",
    "u": "https://www.cnnbrasil.com.br/internacional/juiza-dos-eua-barra-exigencias-de-trump-para-liberar-verbas-antiterrorismo/",
    "f": "CNN Brasil",
@@ -971,6 +977,12 @@
    "dt": "2026-12-15T00:01:00-03:00"
   },
   {
+   "t": "Dublador do Homem-Formiga conta o que esperar do herói em 'Vingadores: Doutor Destino'",
+   "u": "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/15/dublador-do-homem-formiga-conta-o-que-esperar-do-heroi-em-vingadores-doutor-destino.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T00:00:00-03:00"
+  },
+  {
    "t": "Luta pela Amazônia, encontros com líderes mundiais, turnê com Sting: infográfico relembra trajetória de Raoni",
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/infografico-trajetoria-de-raoni.ghtml",
    "f": "g1",
@@ -995,6 +1007,24 @@
    "dt": "2026-12-15T00:00:00-03:00"
   },
   {
+   "t": "STF deve concluir nesta terça julgamento que já tem maioria para validar Lei da Dosimetria",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/15/stf-deve-concluir-nesta-terca-julgamento-que-ja-tem-maioria-para-validar-lei-da-dosimetria.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T00:00:00-03:00"
+  },
+  {
+   "t": "De estátua gigante a garrafas d'água: Trump espalha imagem e marca pessoal pelo G20",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/15/de-estatua-gigante-a-garrafas-dagua-trump-espalha-imagem-e-marca-pessoal-pelo-g20.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T00:00:00-03:00"
+  },
+  {
+   "t": "Duas apostas que acertaram a quina da Mega-Sena no Paraná foram feitas na única lotérica da cidade",
+   "u": "https://g1.globo.com/pr/parana/noticia/2026/12/15/duas-apostas-que-acertaram-a-quina-da-mega-sena-no-parana-foram-feitas-na-unica-loterica-da-cidade.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T00:00:00-03:00"
+  },
+  {
    "t": "Julgamento no STF sobre prazo para implementação da escala 5x2 termina nesta terça-feira; placar é de 4x0 por início na quarta",
    "u": "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
    "f": "g1",
@@ -1003,36 +1033,6 @@
   {
    "t": "Quem era Caio Vieira, cineasta mineiro que trabalhou com Marina Sena e morreu aos 30 anos",
    "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/15/quem-era-caio-vieira-cineasta-mineiro-que-trabalhou-com-marina-sena-e-morreu-aos-30-anos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T00:00:00-03:00"
-  },
-  {
-   "t": "Rio pode chegar a 40°C nesta terça-feira após entrar no nível 3 de calor",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/rio-nivel-calor.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T00:00:00-03:00"
-  },
-  {
-   "t": "Último sorteio da Mega-Sena antes da Mega da Virada pode pagar R$ 16 milhões nesta terça; g1 transmite ao vivo",
-   "u": "https://g1.globo.com/loterias/noticia/2026/12/15/ultimo-sorteio-da-mega-sena-antes-da-mega-da-virada-pode-pagar-r-16-milhoes-nesta-terca-g1-transmite-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T00:00:00-03:00"
-  },
-  {
-   "t": "RS tem alerta para mais temporais, granizo e risco de inundação em diferentes regiões",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/15/rs-alerta-temporais-granizo-inundacao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T00:00:00-03:00"
-  },
-  {
-   "t": "Excesso de chuva preocupa produtores de café e pode reduzir próxima safra no Sul de Minas",
-   "u": "https://g1.globo.com/mg/sul-de-minas/grao-sagrado/noticia/2026/12/15/excesso-de-chuva-preocupa-produtores-de-cafe-e-pode-reduzir-proxima-safra-no-sul-de-minas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T00:00:00-03:00"
-  },
-  {
-   "t": "Família tem expectativa que bebê engasgado com milho de pipoca acorde nesta terça após extubação",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/15/familia-tem-expectativa-que-bebe-engasgado-com-milho-de-pipoca-acorde-nesta-terca-apos-extubacao.ghtml",
    "f": "g1",
    "dt": "2026-12-15T00:00:00-03:00"
   }
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T02:55",
+ "fontes_vistas_em": "2026-12-15T03:03",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 02:55",
+  "em": "2026-12-15 03:03",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
