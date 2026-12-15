@@ -1,6 +1,22 @@
 {
- "atualizado": "2026-12-15T08:23:00-03:00",
+ "atualizado": "2026-12-15T08:30:00-03:00",
  "noticias": [
+  {
+   "c": "Política",
+   "lo": 0,
+   "d": "2026-12-15",
+   "h": "08h28",
+   "t": "Governo do Piauí tem novos nomes confirmados para 2027",
+   "s": "O governador Rafael Fonteles (PT) anunciou, na noite de segunda-feira (1º), novos integrantes da equipe administrativa que assumirá funções no Governo do",
+   "f": "Portal Integração",
+   "u": "https://portalintegracao.com.br/governo-do-piaui-tem-novos-nomes-confirmados-para-2027/",
+   "k": "court",
+   "id": 155,
+   "p": "n/155-governo-do-piaui-tem-novos-nomes-confirmados-para-2027.html",
+   "pi": "n/155-a2.jpg",
+   "ig": "n/155-ig.jpg",
+   "sv": "n/155.svg"
+  },
   {
    "c": "Política",
    "lo": 1,
@@ -628,22 +644,6 @@
    "pi": "n/66-a2.jpg",
    "ig": "n/66-ig.jpg",
    "sv": "n/66.svg"
-  },
-  {
-   "c": "Polícia",
-   "lo": 0,
-   "d": "2026-12-09",
-   "h": "15h38",
-   "t": "Operação no Piauí mira esquema de tráfico e lavagem de dinheiro",
-   "s": "Movimentações financeiras que ultrapassam R$ 20,4 milhões estão entre os elementos de uma investigação que resultou no cumprimento de 13 mandados de prisão",
-   "f": "Portal Integração",
-   "u": "https://portalintegracao.com.br/operacao-no-piaui-mira-esquema-de-trafico-e-lavagem-de-dinheiro/",
-   "k": "police",
-   "id": 63,
-   "p": "n/63-operacao-no-piaui-mira-esquema-de-trafico-e-lavagem-de-dinheiro.html",
-   "pi": "n/63-a2.jpg",
-   "ig": "n/63-ig.jpg",
-   "sv": "n/63.svg"
   }
  ],
  "agenda": [
@@ -795,8 +795,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612150820",
- "voz_t": "5f343323f8",
+ "voz": "202612150830",
+ "voz_t": "50f22c22fc",
  "urgente": [
   {
    "t": "Ciclones no litoral e frente fria deixam Goiás em alerta de tempestades, diz Cimehgo",
@@ -1031,8 +1031,8 @@
    "dt": "2026-12-15T07:52:00-03:00"
   },
   {
-   "t": "Queda de árvores, outdoors e ruas alagadas: veja estragos causados pela chuva no DF nesta segunda",
-   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/15/queda-de-arvores-outdoors-e-ruas-alagadas-veja-estragos-causados-pela-chuva-no-df-nesta-segunda.ghtml",
+   "t": "Portal de entrada da cidade desaba em Redenção da Serra, no interior de SP",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/15/portal-de-entrada-da-cidade-desaba-em-redencao-da-serra-no-interior-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-15T07:51:00-03:00"
   }
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T08:23",
+ "fontes_vistas_em": "2026-12-15T08:30",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 08:23",
+  "em": "2026-12-15 08:30",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
