@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T21:03:00-03:00",
+ "atualizado": "2026-12-14T21:10:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,30 @@
  ],
  "nacional": [
   {
+   "t": "Trump transforma encontro do G20 em palco para enaltecer o próprio governo e a própria imagem",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/trump-transforma-encontro-do-g20-em-palco-para-enaltecer-o-proprio-governo-e-a-propria-imagem.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T21:01:00-03:00"
+  },
+  {
+   "t": "Homem de 56 anos é encontrado morto após forro de teto desabar em casa no PI",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/homem-morto-campo-maior.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T21:01:00-03:00"
+  },
+  {
+   "t": "PGR só deve se manifestar em 2027 sobre os relatórios da PF que mencionam ministros do STF no caso Master",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/pgr-so-deve-se-manifestar-em-2027-sobre-os-relatorios-da-pf-que-mencionam-ministros-do-stf-no-caso-master.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T21:00:00-03:00"
+  },
+  {
+   "t": "Supremo julga pedido para adiar início da escala 5x2, marcado para quarta-feira (16)",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/supremo-julga-pedido-para-adiar-inicio-da-escala-5x2-marcado-para-quarta-feira-16.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T20:58:00-03:00"
+  },
+  {
    "t": "Câmara de Campinas rejeita projeto para tornar aniversário da cidade feriado",
    "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/14/camara-de-campinas-rejeita-projeto-para-tornar-aniversario-da-cidade-feriado.ghtml",
    "f": "g1",
@@ -879,6 +903,12 @@
    "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/14/tres-homens-ficam-feridos-apos-carro-bater-de-frente-contra-arvore-no-bairro-diamantino-em-santarem.ghtml",
    "f": "g1",
    "dt": "2026-12-14T20:51:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: Jornal Anhanguera 2ª Edição-TO desta segunda-feira, 14 de dezembro de 2026",
+   "u": "https://g1.globo.com/to/tocantins/playlist/videos-jornal-anhanguera-2-edicao-to-desta-segunda-feira-14-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T20:47:00-03:00"
   },
   {
    "t": "Teresina terá emissão gratuita de segunda via de documentos e atendimento jurídico nesta terça (15)",
@@ -1005,36 +1035,6 @@
    "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/14/comerciante-de-28-anos-morre-apos-ser-esfaqueado-durante-briga-no-interior-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-14T20:05:00-03:00"
-  },
-  {
-   "t": "Cheia do Rio Apa afeta 40 famílias, mobiliza Exército e força moradores a serem abrigados em escolas de Bela Vista",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/cheia-do-rio-apa-afeta-40-familias-mobiliza-exercito-e-forca-moradores-a-serem-abrigados-em-escolas-de-bela-vista.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T20:04:00-03:00"
-  },
-  {
-   "t": "Advogado é condenado a 34 anos de prisão por atropelar e matar dois jovens em João Pessoa",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/14/advogado-e-condenado-prisao-por-atropelar-e-matar-dois-jovens-em-joao-pessoa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T20:03:00-03:00"
-  },
-  {
-   "t": "Homem morre após ser atropelado por caminhão em rodovia no interior de SP",
-   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/14/homem-morre-apos-ser-atropelado-por-caminhao-em-rodovia-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T20:02:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: GR2 de segunda-feira, 14 de dezembro",
-   "u": "https://g1.globo.com/pe/petrolina-regiao/playlist/videos-gr2-de-segunda-feira-14-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T20:02:00-03:00"
-  },
-  {
-   "t": "Linha 9-Esmeralda da ViaMobilidade tem nova falha, e circulação está parcialmente interrompida",
-   "u": "https://g1.globo.com/sp/sao-paulo/ao-vivo/passageiros-caminham-pelos-trilhos-e-lotam-plataformas-apos-falha-na-linha-9-esmeralda-da-viamobilidade.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T20:02:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T21:03",
+ "fontes_vistas_em": "2026-12-14T21:10",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 21:03",
+  "em": "2026-12-14 21:10",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
