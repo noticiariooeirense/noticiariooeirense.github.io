@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T22:15:00-03:00",
+ "atualizado": "2026-12-14T22:18:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,18 @@
  ],
  "nacional": [
   {
+   "t": "Carro invade farmácia após motorista perder controle da direção no extremo sul da Bahia",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/14/carro-invade-farmacia-na-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T22:12:00-03:00"
+  },
+  {
+   "t": "Rua 25 de Março: grande incêndio destrói pelo menos 9 imóveis",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/rua-25-de-marco-grande-incendio-destroi-pelo-menos-9-imoveis.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T22:12:00-03:00"
+  },
+  {
    "t": "Vereadora denuncia comentário machista de colega e pede investigação na Câmara de BH",
    "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/14/vereadora-denuncia-comentario-machista-de-colega-e-pede-investigacao-na-camara-de-bh.ghtml",
    "f": "g1",
@@ -867,6 +879,12 @@
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/quina-7186-aposta-unica-de-mt-acerta-quatro-numeros-e-ganha-r-138-mil.ghtml",
    "f": "g1",
    "dt": "2026-12-14T22:07:00-03:00"
+  },
+  {
+   "t": "Waack: Brasil insiste no multilateralismo de um mundo extinto",
+   "u": "https://www.cnnbrasil.com.br/internacional/waack-brasil-insiste-no-multilateralismo-de-um-mundo-extinto/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T22:01:00-03:00"
   },
   {
    "t": "Atleta de 10 anos homenageia Senna e conquista título paraense de ginástica",
@@ -1017,24 +1035,6 @@
    "u": "https://www.cnnbrasil.com.br/nacional/brasil/unicef-criancas-sao-mortas-na-america-latina-tres-vezes-mais-que-no-mundo/",
    "f": "CNN Brasil",
    "dt": "2026-12-14T21:01:00-03:00"
-  },
-  {
-   "t": "Trump transforma encontro do G20 em palco para enaltecer o próprio governo e a própria imagem",
-   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/trump-transforma-encontro-do-g20-em-palco-para-enaltecer-o-proprio-governo-e-a-propria-imagem.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T21:01:00-03:00"
-  },
-  {
-   "t": "Homem de 56 anos é encontrado morto após forro de teto desabar em casa no PI",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/homem-morto-campo-maior.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T21:01:00-03:00"
-  },
-  {
-   "t": "PGR só deve se manifestar em 2027 sobre os relatórios da PF que mencionam ministros do STF no caso Master",
-   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/pgr-so-deve-se-manifestar-em-2027-sobre-os-relatorios-da-pf-que-mencionam-ministros-do-stf-no-caso-master.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T21:00:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T22:15",
+ "fontes_vistas_em": "2026-12-14T22:18",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 22:15",
+  "em": "2026-12-14 22:18",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
