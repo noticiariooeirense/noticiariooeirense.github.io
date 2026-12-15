@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T18:55:00-03:00",
+ "atualizado": "2026-12-15T19:02:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -799,11 +799,25 @@
  "voz_t": "0baf2db1c7",
  "urgente": [
   {
+   "t": "Foragido do MA é preso no PA suspeito de planejar atentado contra agente de segurança",
+   "s": "Polícia Civil do Pará localiza em Belém foragido com mais de 31 anos de pena a cumprir.",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/15/foragido-do-ma-e-preso-no-pa-suspeito-de-planejar-atentado-contra-agente-de-seguranca.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T18:55:00-03:00"
+  },
+  {
    "t": "Waldir Teis renuncia à presidência do TCE-MT 47 dias após prisão de Sérgio Ricardo",
    "s": "Presidente do Tribunal de Contas de Mato Grosso, Waldir Júlio Teis Reprodução O conselheiro Waldir Júlio Teis renunciou à Presidência do Tribunal de Contas de...",
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/waldir-teis-renuncia-a-presidencia-do-tce-mt-47-dias-apos-prisao-de-sergio-ricardo.ghtml",
    "f": "g1",
    "dt": "2026-12-15T18:45:00-03:00"
+  },
+  {
+   "t": "Mpox: Brasil se aproxima de 3 mil casos no ano; quatro mortes confirmadas",
+   "s": "Levantamento do Ministério da Saúde aponta que todas as quatro vítimas fatais registradas em 2026 pertencem ao sexo masculino e foram registradas no Rio de...",
+   "u": "https://www.cnnbrasil.com.br/nacional/brasil/mpox-brasil-se-aproxima-de-3-mil-casos-no-ano-quatro-mortes-confirmadas/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T18:31:00-03:00"
   },
   {
    "t": "Justiça determina interdição total de ponte na PA-287 por risco de desabamento no sul do Pará",
@@ -839,23 +853,63 @@
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/tiroteio-na-cidade-de-deus.ghtml",
    "f": "g1",
    "dt": "2026-12-15T12:50:00-03:00"
-  },
-  {
-   "t": "Santarém chega a 860 casos de intoxicação por fumaça e investiga 3 mortes",
-   "s": "Prefeitura de Santarém confirma terceira morte em decorrência das queimadas da fumaça no Pará Jornal Nacional/ Reprodução O município de Santarém, no oeste do...",
-   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/15/santarem-chega-a-860-casos-de-intoxicacao-por-fumaca-e-investiga-3-mortes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:41:00-03:00"
-  },
-  {
-   "t": "João Jorge é eleito presidente da Câmara Municipal de São Paulo",
-   "s": "Candidato único, o aliado do prefeito Ricardo Nunes (MDB) recebeu 46 votos dos 55 possíveis;",
-   "u": "https://www.cnnbrasil.com.br/politica/joao-jorge-e-eleito-presidente-da-camara-municipal-de-sao-paulo/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T12:21:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Alcolumbre sinaliza votação da PEC do fim da reeleição ainda nesta semana",
+   "u": "https://www.cnnbrasil.com.br/politica/alcolumbre-sinaliza-votacao-da-pec-do-fim-da-reeleicao-ainda-nesta-semana/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T18:56:00-03:00"
+  },
+  {
+   "t": "Sul e Centro-Oeste concentram os desafios do agro com fim da escala 6×1",
+   "u": "https://www.cnnbrasil.com.br/agro/sul-e-centro-oeste-concentram-os-desafios-do-agro-com-fim-da-escala-6x1/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T18:56:00-03:00"
+  },
+  {
+   "t": "Foragido do MA é preso no PA suspeito de planejar atentado contra agente de segurança",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/15/foragido-do-ma-e-preso-no-pa-suspeito-de-planejar-atentado-contra-agente-de-seguranca.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T18:55:00-03:00"
+  },
+  {
+   "t": "Município com mais focos de calor no AM, Parintins fica sem apoio aéreo no combate a incêndios",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/15/municipio-com-mais-focos-de-calor-no-am-parintins-fica-sem-apoio-aereo-no-combate-a-incendios.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T18:52:00-03:00"
+  },
+  {
+   "t": "Trump discursa após encerramento da cúpula do G20; ASSISTA",
+   "u": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T18:52:00-03:00"
+  },
+  {
+   "t": "VÍDEO: ônibus pega fogo após árvore cair sobre fiação elétrica em Jundiaí",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/15/video-onibus-pega-fogo-apos-arvore-cair-sobre-fiacao-eletrica-em-jundiai.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T18:51:00-03:00"
+  },
+  {
+   "t": "STF põe fim ao pagamento do auxílio-transporte a membros do MPRJ",
+   "u": "https://www.cnnbrasil.com.br/politica/stf-poe-fim-ao-pagamento-do-auxilio-transporte-a-membros-do-mprj/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T18:50:00-03:00"
+  },
+  {
+   "t": "Volta Redonda registra caso de mpox em homem de 48 anos",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/15/volta-redonda-registra-caso-de-mpox-em-homem-de-48-anos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T18:50:00-03:00"
+  },
+  {
+   "t": "AO VIVO: Assista ao GR2",
+   "u": "https://g1.globo.com/pe/petrolina-regiao/ao-vivo/ao-vivo-assista-ao-gr2.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T18:49:00-03:00"
+  },
   {
    "t": "Siga o EPTV 2 Ribeirão e Franca",
    "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
@@ -887,6 +941,18 @@
    "dt": "2026-12-15T18:45:00-03:00"
   },
   {
+   "t": "Governo estima que rombo no BRB chega a quase R$ 30 bilhões",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-estima-que-rombo-no-brb-chega-a-quase-r-30-bilhoes/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T18:44:00-03:00"
+  },
+  {
+   "t": "Minerva Foods aprova aumento de capital social de R$ 3 mil",
+   "u": "https://www.cnnbrasil.com.br/agro/minerva-foods-aprova-aumento-de-capital-social-de-r-3-mil/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T18:42:00-03:00"
+  },
+  {
    "t": "Funcionários chineses da BYD afirmam que colegas que protestaram no teto de fábrica da Bahia foram ameaçados",
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/15/funcionarios-chineses-da-byd-afirmam-que-colegas-que-protestaram-no-teto-de-fabrica-da-bahia-foram-ameacados.ghtml",
    "f": "g1",
@@ -899,10 +965,22 @@
    "dt": "2026-12-15T18:38:00-03:00"
   },
   {
+   "t": "Senado aprova consolidação dos incentivos à indústria de reciclagem",
+   "u": "https://www.cnnbrasil.com.br/politica/senado-aprova-consolidacao-dos-incentivos-a-industria-de-reciclagem/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T18:37:00-03:00"
+  },
+  {
    "t": "Homem é condenado a 41 anos de prisão por matar ex-mulher a facadas em Osvaldo Cruz",
    "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/15/homem-e-condenado-a-41-anos-de-prisao-por-matar-ex-mulher-a-facadas-em-osvaldo-cruz.ghtml",
    "f": "g1",
    "dt": "2026-12-15T18:37:00-03:00"
+  },
+  {
+   "t": "Família Batista retoma comando da JBS com Wesley filho como CEO global",
+   "u": "https://www.cnnbrasil.com.br/agro/familia-batista-retoma-comando-da-jbs-com-wesley-filho-como-ceo-global/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T18:36:00-03:00"
   },
   {
    "t": "Cigarros eletrônicos, drogas, bebidas e motos são apreendidas pela polícia em SE; três foram presos",
@@ -929,6 +1007,12 @@
    "dt": "2026-12-15T18:34:00-03:00"
   },
   {
+   "t": "Mpox: Brasil se aproxima de 3 mil casos no ano; quatro mortes confirmadas",
+   "u": "https://www.cnnbrasil.com.br/nacional/brasil/mpox-brasil-se-aproxima-de-3-mil-casos-no-ano-quatro-mortes-confirmadas/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T18:31:00-03:00"
+  },
+  {
    "t": "Suspeito de extorquir vereador de Natal é preso após cobrar R$ 1 milhão e exigir cargos públicos",
    "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/15/suspeito-de-extorquir-vereador-de-natal-e-preso-apos-cobrar-r-1-milhao-e-exigir-cargos-publicos.ghtml",
    "f": "g1",
@@ -951,90 +1035,6 @@
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/15/falsos-policiais-civis-agridem-mulher-e-roubam-r-28-mil-de-casa-no-para.ghtml",
    "f": "g1",
    "dt": "2026-12-15T18:27:00-03:00"
-  },
-  {
-   "t": "Finais da Corte do Carnaval 2027 terão shows de Marvvila e Dilsinho na Cidade do Samba",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/carnaval/2027/noticia/2026/12/15/finais-da-corte-do-carnaval-2027-terao-shows-de-marvvila-e-dilsinho-na-cidade-do-samba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:27:00-03:00"
-  },
-  {
-   "t": "VÍDEO: Deputado estadual eleito preso em operação policial na Bahia arremessou celulares por cima de muro",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/15/deputado-estadual-eleito-preso-em-operacao-na-bahia-arremessou-celulares.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:25:00-03:00"
-  },
-  {
-   "t": "PRF e PM apreende mais de 300 tabletes de maconha na Via Dutra, em Barra Mansa",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/15/prf-e-pm-apreende-mais-de-300-tabletes-de-maconha-na-via-dutra-em-barra-mansa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:25:00-03:00"
-  },
-  {
-   "t": "Jovem é morto a tiros em Santana; suspeitos fugiram para área de pontes",
-   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/15/jovem-e-morto-a-tiros-em-santana-suspeitos-fugiram-para-area-de-pontes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:24:00-03:00"
-  },
-  {
-   "t": "Gol afirma ter sofrido ataque hacker nesta terça (15)",
-   "u": "https://www.cnnbrasil.com.br/infra/gol-afirma-ter-sofrido-ataque-hacker-nesta-terca-15/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T18:23:00-03:00"
-  },
-  {
-   "t": "Vizinho é preso por estuprar menina após atraí-la para jogo em casa",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/15/vizinho-e-preso-por-estuprar-menina-apos-atrai-la-para-jogo-em-casa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:21:00-03:00"
-  },
-  {
-   "t": "Corinthians consegue liminar e derruba rescisão do contrato de Yuri Alberto",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-consegue-liminar-e-derruba-rescisao-do-contrato-de-yuri-alberto/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T18:20:00-03:00"
-  },
-  {
-   "t": "Acreano morre após garrafa de álcool explodir enquanto acendia churrasqueira em Goiás",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/15/acreano-morre-apos-garrafa-de-alcool-explodir-enquanto-acendia-churrasqueira-em-goias.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:20:00-03:00"
-  },
-  {
-   "t": "Três pessoas são indiciadas pela Polícia Civil em caso de mutirão oftalmológico que deixou 30 pessoas cegas, em Campina Grande",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/15/tres-pessoas-indiciadas-policia-civilmutirao-oftalmologico-30-pessoas-cegas-campina-grande.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:19:00-03:00"
-  },
-  {
-   "t": "Villa de Natal em São Paulo: veja as atrações e horários de funcionamento",
-   "u": "https://www.cnnbrasil.com.br/pop/villa-de-natal-em-sao-paulo-veja-como-funcionara-evento-tematico-anual/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T18:18:00-03:00"
-  },
-  {
-   "t": "Câmara de Aracaju aprova em 2ª votação PL que proíbe lavar calçadas com água potável",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/15/camara-de-aracaju-aprova-em-2a-votacao-pl-que-proibe-lavar-calcadas-com-agua-potavel.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:17:00-03:00"
-  },
-  {
-   "t": "CNJ e Receita Federal fecham acordo para doar bens apreendidos",
-   "u": "https://www.cnnbrasil.com.br/nacional/brasil/cnj-e-receita-federal-fecham-acordo-para-doar-bens-apreendidos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T18:14:00-03:00"
-  },
-  {
-   "t": "Justiça determina interdição total de ponte na PA-287 por risco de desabamento no sul do Pará",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/15/justica-determina-interdicao-total-de-ponte-na-pa-287-por-risco-de-desabamento-no-sul-do-para.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:14:00-03:00"
-  },
-  {
-   "t": "Oscar 2027: veja a lista de pré-indicados ao maior prêmio do cinema",
-   "u": "https://www.cnnbrasil.com.br/pop/cinema/oscar-2027-veja-a-lista-de-pre-indicados-ao-maior-premio-do-cinema/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T18:13:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T18:55",
+ "fontes_vistas_em": "2026-12-15T19:02",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 18:55",
+  "em": "2026-12-15 19:02",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
