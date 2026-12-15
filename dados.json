@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T08:14:00-03:00",
+ "atualizado": "2026-12-15T08:15:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -1031,9 +1031,9 @@
    "dt": "2026-12-15T07:38:00-03:00"
   },
   {
-   "t": "Safra de trigo do Brasil deve ser a menor em nove anos no Brasil",
-   "u": "https://www.cnnbrasil.com.br/agro/safra-de-trigo-do-brasil-deve-ser-a-menor-em-nove-anos-no-brasil/",
-   "f": "CNN Brasil",
+   "t": "Cerca de 8,4 mil porções de drogas, munições e materiais para o tráfico são apreendidos em Angra dos Reis",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/15/cerca-de-84-mil-porcoes-de-drogas-municoes-e-materiais-para-o-trafico-sao-apreendidos-em-angra-dos-reis.ghtml",
+   "f": "g1",
    "dt": "2026-12-15T07:36:00-03:00"
   }
  ],
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T08:14",
+ "fontes_vistas_em": "2026-12-15T08:15",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 08:14",
+  "em": "2026-12-15 08:15",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
