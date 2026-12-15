@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T20:22:00-03:00",
+ "atualizado": "2026-12-15T20:29:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -857,6 +857,12 @@
  ],
  "nacional": [
   {
+   "t": "Casal que arrombou portão de cliente após reclamação sobre entrega é ouvido e liberado pela polícia em MG",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/15/casal-que-arrombou-portao-de-cliente-apos-reclamacao-sobre-entrega-e-ouvido-e-liberado-pela-policia-em-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T20:24:00-03:00"
+  },
+  {
    "t": "Água passa de um metro dentro de casa, e moradores cobram limpeza de córrego após temporal em Ribeirão Preto",
    "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/15/agua-passa-de-um-metro-dentro-de-casa-e-moradores-cobram-limpeza-de-corrego-apos-temporal-em-ribeirao-preto.ghtml",
    "f": "g1",
@@ -1029,12 +1035,6 @@
    "u": "https://g1.globo.com/go/goias/noticia/2026/12/15/justica-derruba-bloqueio-e-libera-r-273-milhoes-de-dividendos-da-saneago-para-o-governo.ghtml",
    "f": "g1",
    "dt": "2026-12-15T19:43:00-03:00"
-  },
-  {
-   "t": "Siga o EPTV 2 Ribeirão e Franca",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T19:41:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T20:22",
+ "fontes_vistas_em": "2026-12-15T20:29",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 20:22",
+  "em": "2026-12-15 20:29",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
