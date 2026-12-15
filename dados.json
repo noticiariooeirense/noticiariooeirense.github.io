@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T13:47:00-03:00",
+ "atualizado": "2026-12-15T13:55:00-03:00",
  "noticias": [
   {
    "c": "Região",
@@ -857,6 +857,24 @@
  ],
  "nacional": [
   {
+   "t": "Reaplicação do Enem 2026: 'Adultização precoce como exploração da criança e do adolescente no Brasil' é tema da redação",
+   "u": "https://g1.globo.com/educacao/enem/2026/noticia/2026/12/15/reaplicacao-do-enem-2026-adultizacao-precoce-como-exploracao-da-crianca-e-do-adolescente-no-brasil-e-tema-da-redacao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T13:47:00-03:00"
+  },
+  {
+   "t": "'São cinco anos sem a gente ver nada concreto; o estado perde a confiança na prestação de serviço', diz Tarcísio sobre ViaMobilidade",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/sao-cinco-anos-sem-a-gente-ver-nada-concreto-o-estado-perde-a-confianca-na-prestacao-de-servico-diz-tarcisio-sobre-viamobilidade.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T13:46:00-03:00"
+  },
+  {
+   "t": "Cármen Lúcia amplia para 4 a 1 placar no STF contra ação que pede 2º turno no RJ",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/eleicoes/2026/noticia/2026/12/15/votacao-stf-acao-2o-turno-no-rj.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T13:44:00-03:00"
+  },
+  {
    "t": "L'Oréal e EssilorLuxottica negociam fatia da Armani, avaliada em R$ 33 bilhões",
    "u": "https://g1.globo.com/economia/negocios/noticia/2026/12/15/loreal-e-essilorluxottica-negociam-fatia-da-armani.ghtml",
    "f": "g1",
@@ -1017,24 +1035,6 @@
    "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/15/fiscalizacao-apreende-embarcacao-redes-e-119-quilos-de-peixes-no-1o-mes-da-piracema-no-interior-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-15T13:03:00-03:00"
-  },
-  {
-   "t": "Chuva causa alagamentos, prejuízos e interdições em Itaquaquecetuba",
-   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/15/chuva-causa-alagamentos-prejuizos-e-interdicoes-em-itaquaquecetuba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T13:02:00-03:00"
-  },
-  {
-   "t": "Técnica de enfermagem desaparece após sair de casa para conversar com ex-companheiro na Bahia",
-   "u": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/15/tecnica-de-enfermagem-desaparece-apos-sair-de-casa-para-conversar-com-ex-companheiro-na-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T13:02:00-03:00"
-  },
-  {
-   "t": "Chuva alaga ONG em Ribeirão Preto, SP, e destrói brinquedos que seriam entregues em ação de Natal",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/15/chuva-alaga-ong-em-ribeirao-preto-sp-e-destroi-brinquedos-que-seriam-entregues-em-acao-de-natal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T13:01:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T13:47",
+ "fontes_vistas_em": "2026-12-15T13:55",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 13:47",
+  "em": "2026-12-15 13:55",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
