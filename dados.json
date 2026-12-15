@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T13:28:00-03:00",
+ "atualizado": "2026-12-15T13:35:00-03:00",
  "noticias": [
   {
    "c": "Região",
@@ -875,10 +875,22 @@
    "dt": "2026-12-15T13:23:00-03:00"
   },
   {
+   "t": "Hamilton agradece Vasseur: “Muito grato” após saída da Ferrari",
+   "u": "https://www.cnnbrasil.com.br/esportes/automobilismo/hamilton-agradece-vasseur-muito-grato-apos-saida-da-ferrari/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T13:18:00-03:00"
+  },
+  {
    "t": "VÍDEO: motociclista fica ferido após 'voar' sobre vala de obra no interior de SP",
    "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/15/video-motociclista-fica-ferido-apos-voar-sobre-vala-de-obra-no-interior-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-15T13:18:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: RJ1 de terça, 15 de dezembro de 2026",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/videos-rj1/playlist/videos-rj1-de-terca-15-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T13:13:00-03:00"
   },
   {
    "t": "TCE-MA faz vistoria em três terminais de integração de São Luís nesta terça-feira (15)",
@@ -923,6 +935,12 @@
    "dt": "2026-12-15T13:10:00-03:00"
   },
   {
+   "t": "MP pede condenação de deputado Lucas Bove por agressões a Cíntia Chagas",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/mp-pede-condenacao-de-deputado-lucas-bove-por-agressoes-a-cintia-chagas/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T13:09:00-03:00"
+  },
+  {
    "t": "Prestes a anunciar aumento da tarifa, gestão Nunes diz que mudança da escala 6x1 vai custar R$ 1 bi ao sistema de ônibus de SP",
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/prestes-a-anunciar-aumento-da-tarifa-gestao-nunes-diz-que-mudanca-da-escala-6x1-vai-custar-r-1-bi-ao-sistema-de-onibus-de-sp.ghtml",
    "f": "g1",
@@ -933,6 +951,12 @@
    "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/15/policia-federal-realiza-operacao-contra-fraudes-bancarias-e-cumpre-mandados-em-itapetininga.ghtml",
    "f": "g1",
    "dt": "2026-12-15T13:08:00-03:00"
+  },
+  {
+   "t": "Suspeito de matar professor de ballet em Porto Alegre é preso",
+   "u": "https://www.cnnbrasil.com.br/nacional/sul/rs/suspeito-de-matar-professor-de-ballet-em-porto-alegre-e-preso/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T13:07:00-03:00"
   },
   {
    "t": "Irmão de Bruno, da dupla com Marrone, morreu antes de lançar música, diz parceiro de dupla",
@@ -1011,30 +1035,6 @@
    "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/15/suspeito-homicidio-homem-sinuca.ghtml",
    "f": "g1",
    "dt": "2026-12-15T12:59:00-03:00"
-  },
-  {
-   "t": "Assista ao EPTV1",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv1.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:58:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: Jornal Anhanguera 1ª Edição desta terça-feira, 15 de dezembro de 2026",
-   "u": "https://g1.globo.com/go/goias/edicao/2026/12/15/videos-jornal-anhanguera-1-edicao-desta-terca-feira-15-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:57:00-03:00"
-  },
-  {
-   "t": "Caminhão carregado com laranjas tomba e pega fogo na MGC-479",
-   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/15/caminhao-carregado-com-laranjas-tomba-e-pega-fogo-na-mgc-479.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:56:00-03:00"
-  },
-  {
-   "t": "Mourinho escapa de suspensão de dois jogos na Copa do Rei",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-espanhol/mourinho-escapa-de-suspensao-de-dois-jogos-na-copa-do-rei/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T12:55:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T13:28",
+ "fontes_vistas_em": "2026-12-15T13:35",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 13:28",
+  "em": "2026-12-15 13:35",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
