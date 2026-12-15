@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T07:39:00-03:00",
+ "atualizado": "2026-12-15T07:46:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -16,6 +16,23 @@
    "pi": "n/149-a2.jpg",
    "ig": "n/149-ig.jpg",
    "sv": "n/149.svg"
+  },
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-15",
+   "h": "07h35",
+   "t": "Como Magnus Carlsen derrotou secretamente os jogadores de xadrez de rua de Nova Iorque",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "DAZN",
+   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPazBzR25MNTFtZlFYQmJhaGJWQWNzUTl4eHVGNnF2REt1U3RTR0xvXzIzVExTSXUtLVhLNDQ4Z3RTNkc1WkUzQk00UWV3NjlJWHJFMmZreVE0aHZqNGYxN0M0LWpvSldWUFJGUXRnYnFIandGamU2RnNSLUt6LWp6LXlQS1FDMzRkN1RJbGFldThwUGwyeDRqUDZtR0FCbEJMVDRhWXNQNl9DRTFBdFF0TnZkc0VxX095QlYxZGRqSnItYU5pMDI3a0hGdTNZalk2bW9ZLW53?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 150,
+   "p": "n/150-como-magnus-carlsen-derrotou-secretamente-os-jogadores-de-xadrez-de-ru.html",
+   "pi": "n/150-a2.jpg",
+   "ig": "n/150-ig.jpg",
+   "sv": "n/150.svg"
   },
   {
    "c": "Saúde",
@@ -71,35 +88,18 @@
    "c": "Esporte",
    "lo": 0,
    "d": "2026-12-14",
-   "h": "20h43",
-   "t": "Novo feed de atividades: Celebre os destaques do xadrez da sua comunidade",
+   "h": "20h49",
+   "t": "3+0 1h arena XADREZ DE SEGUNDA! Torneio semanal em homenagem ao SCC!",
    "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
    "f": "Chess.com",
-   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTzlUZlVNRXNydWhYQVp2eG1Zdm9VNjQtSS11bV83MzVWY3NFaTNGd3Z4WWRhZXBGVy1WMEktRm0temx0ZV9yNXJTLXhRb2lzUFdDV0lkY3VDSWtMbmdPUHo3UzRnZEJpWjI2MThpNldoeG82dE9raWQ1TkVHWEo5V1lUVnVDbnRiVEYxSg?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQTNKQ1dhU3hLamM5elE1dGFYaFRwcS1IOEJ6N1RuVFRTOXFRZVNsdUFfQmdYcEE1emxXZXF1cnV6Q0Z5SkY0cFNSZC1neFkwOXZ3X3htdU5HLUdiRm1wazd1elk5eXlRLWpoblh2M1o4X2J4V1Zwb2FBZGVldFAtbElnQmNHLWhlU3pUckctWXRTMXZWRkdWWlNjSXkwVHNiTlZsYVpjdjF1ampETUh5VWx4VGM2eGtfMjF0ZUl5SWxuMkU?oc=5",
    "k": "sport",
    "xz": 1,
-   "id": 144,
-   "p": "n/144-novo-feed-de-atividades-celebre-os-destaques-do-xadrez-da-sua-comunida.html",
-   "pi": "n/144-a2.jpg",
-   "ig": "n/144-ig.jpg",
-   "sv": "n/144.svg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-14",
-   "h": "16h50",
-   "t": "102 - Torneio de Xadrez ao Vivo",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "Chess.com",
-   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FSkU2N1hvQ0lmV09FQ2xKWWI2a3lzYVhfUWZhNW5wZlhkSWZHbm1TXy1jOUFJMjdmTk8zNkYxZmZGaHIzS3dxVUJtREI0Q0Y3VkF6LVgxNVc5VmZpdzlmYjFuVlByc1ZocjBJNTEzVQ?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 143,
-   "p": "n/143-102-torneio-de-xadrez-ao-vivo.html",
-   "pi": "n/143-a2.jpg",
-   "ig": "n/143-ig.jpg",
-   "sv": "n/143.svg"
+   "id": 151,
+   "p": "n/151-3-0-1h-arena-xadrez-de-segunda-torneio-semanal-em-homenagem-ao-scc.html",
+   "pi": "n/151-a2.jpg",
+   "ig": "n/151-ig.jpg",
+   "sv": "n/151.svg"
   },
   {
    "c": "Política",
@@ -857,6 +857,54 @@
  ],
  "nacional": [
   {
+   "t": "TV Integração de Uberaba ao vivo: assista aos telejornais",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/ao-vivo/assista-ao-vivo-a-tv-integracao-de-uberaba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:42:00-03:00"
+  },
+  {
+   "t": "Governo do RJ divulga calendário de pagamento do IPVA 2027",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/governo-do-rj-divulga-calendario-de-pagamento-do-ipva-2027.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:39:00-03:00"
+  },
+  {
+   "t": "Polícia indicia motoristas de ônibus e van por morte de universitária de 19 anos atropelada no Leblon",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/policia-indicia-motoristas-por-atropelada-no-leblon.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:38:00-03:00"
+  },
+  {
+   "t": "Cerca de 8,4 mil porções de drogas, munições e materiais para o tráfico são apreendidos em Angra dos Reis",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/15/cerca-de-84-mil-porcoes-de-drogas-municoes-e-materiais-para-o-trafico-sao-apreendidos-em-angra-dos-reis.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:36:00-03:00"
+  },
+  {
+   "t": "Polícia faz operação em 3 estados contra tráfico de animais silvestres que usava cerca de 50 grupos de mensagens",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/policia-faz-operacao-contra-trafico-de-animais-silvestres.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:36:00-03:00"
+  },
+  {
+   "t": "Operação investiga desvio de R$ 7,8 milhões na folha de pagamento do governo do MA",
+   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/15/operacao-desvio-folha-pagamento-governo-maranhao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:35:00-03:00"
+  },
+  {
+   "t": "Homem é preso em flagrante por agredir ex-companheira por 1 hora e mantê-la em cárcere privado no DF",
+   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/15/homem-e-preso-em-flagrante-por-agredir-ex-companheira-por-1-hora-e-mante-la-em-carcere-privado-no-df.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:35:00-03:00"
+  },
+  {
+   "t": "Homem é preso com e fuzil e espingarda em operação em Volta Redonda",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/15/homem-e-preso-com-e-fuzil-e-espingarda-em-operacao-em-volta-redonda.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:35:00-03:00"
+  },
+  {
    "t": "Justiça condena homem a 26 anos de prisão por latrocínio de mototaxista no interior do Ceará",
    "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/15/justica-condena-homem-a-26-anos-de-prisao-por-latrocinio-de-mototaxista-no-interior-do-ceara.ghtml",
    "f": "g1",
@@ -987,54 +1035,6 @@
    "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/15/paralisacao-de-motoristas-de-onibus-continua-em-bh-e-afeta-estacoes-nesta-terca-passageiros-sao-prejudicados.ghtml",
    "f": "g1",
    "dt": "2026-12-15T07:12:00-03:00"
-  },
-  {
-   "t": "Quem foi Jurandyr Bueno Filho, arquiteto que desenhou Parque Vitória Régia, Nações Unidas e outros marcos de Bauru",
-   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/15/quem-foi-jurandyr-bueno-filho-arquiteto-que-desenhou-parque-vitoria-regia-nacoes-unidas-e-outros-marcos-de-bauru.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T07:12:00-03:00"
-  },
-  {
-   "t": "O Grande Debate: Lula acerta estratégia ao criticar tarifaço no G20?",
-   "u": "https://www.cnnbrasil.com.br/internacional/o-grande-debate-lula-acerta-estrategia-ao-criticar-tarifaco-no-g20/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T07:11:00-03:00"
-  },
-  {
-   "t": "Como seria Teresina com mais árvores? Professor usa IA para simular ruas com mais sombra",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/15/teresina-com-mais-arvores.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T07:10:00-03:00"
-  },
-  {
-   "t": "Estudante de agronomia foi morto a menos de uma semana de apresentar o TCC, diz mãe",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/15/estudante-de-agronomia-foi-morto-a-menos-de-uma-semana-de-apresentar-o-tcc-diz-mae.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T07:07:00-03:00"
-  },
-  {
-   "t": "Novo governo de Israel reconhece violência de colonos na Cisjordânia; UE agradece reversão do 'extremismo'",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/15/novo-governo-israel-reconhece-violencia-colonos-cisjordania-ue-agradece.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T07:06:00-03:00"
-  },
-  {
-   "t": "Assista ao Bom Dia Amapá desta terça (15)",
-   "u": "https://g1.globo.com/ap/ao-vivo/assista-ao-jap1-deste-sabado-12.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T07:05:00-03:00"
-  },
-  {
-   "t": "Rússia condena cidadão americano a 7 anos e meio de prisão por tráfico de drogas",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/15/russia-condena-cidadao-americano-7-anos-e-meio-prisao-trafico-de-drogas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T07:05:00-03:00"
-  },
-  {
-   "t": "Vídeos do g1 Bahia e TV Bahia – terça-feira, 15 de dezembro de 2026",
-   "u": "https://g1.globo.com/ba/bahia/edicao/2026/12/15/videos-do-g1-bahia-e-tv-bahia-terca-feira-15-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T07:04:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T07:39",
+ "fontes_vistas_em": "2026-12-15T07:46",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 07:39",
+  "em": "2026-12-15 07:46",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
