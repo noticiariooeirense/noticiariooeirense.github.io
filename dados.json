@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T19:56:00-03:00",
+ "atualizado": "2026-12-15T20:00:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -857,6 +857,36 @@
  ],
  "nacional": [
   {
+   "t": "Mato Grosso deve produzir 16% mais etanol mesmo com safra menor de milho, prevê setor",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/mato-grosso-deve-produzir-16percent-mais-etanol-mesmo-com-safra-menor-de-milho-preve-setor.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:54:00-03:00"
+  },
+  {
+   "t": "Risco de queimadas cai em 15 cidades do Amapá, mas Santana segue em alerta",
+   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/15/risco-de-queimadas-cai-em-15-cidades-do-amapa-mas-santana-segue-em-alerta.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:53:00-03:00"
+  },
+  {
+   "t": "Hospital particulares suspendem atendimento para convênio de servidores do DF; sindicato aponta dívida de R$ 300 milhões do Inas",
+   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/15/hospital-particulares-suspendem-atendimento-para-convenio-de-servidores-do-df-sindicato-aponta-divida-de-r-300-milhoes-do-inas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:52:00-03:00"
+  },
+  {
+   "t": "Polícia investiga duas denúncias de estupro em haras de Tietê",
+   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/15/policia-investiga-duas-denuncias-de-estupro-em-haras-de-tiete.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:51:00-03:00"
+  },
+  {
+   "t": "Polícia localiza corpo de técnica de enfermagem desaparecida",
+   "u": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/15/policia-localiza-corpo-de-tecnica-de-enfermagem-desaparecida.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:51:00-03:00"
+  },
+  {
    "t": "Fazendeiro se aproxima de erosão em rodovia para tirar foto e morre soterrado após novo deslizamento de terra no Paraná",
    "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/15/fazendeiro-se-aproxima-de-erosao-em-rodovia-para-tirar-foto-e-morre-soterrado-apos-novo-deslizamento-de-terra-no-parana.ghtml",
    "f": "g1",
@@ -1005,36 +1035,6 @@
    "u": "https://g1.globo.com/politica/noticia/2026/12/15/senado-aprova-projeto-que-permite-que-lojas-divulguem-videos-de-furtos.ghtml",
    "f": "g1",
    "dt": "2026-12-15T19:21:00-03:00"
-  },
-  {
-   "t": "Mulher morre e motorista fica em estado gravíssimo após carro bater em árvore na AMG-3215",
-   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/15/mulher-morre-e-motorista-fica-em-estado-gravissimo-apos-carro-bater-em-arvore-na-amg-3215.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T19:20:00-03:00"
-  },
-  {
-   "t": "Jovem de 26 anos morre após ser baleado por PM durante atendimento de ocorrência de surto no RS",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/15/jovem-morte-abordagem-pm-surto-rs.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T19:17:00-03:00"
-  },
-  {
-   "t": "Campanha de Popularização das Artes da Cena terá 39 espetáculos em Campinas; veja programação",
-   "u": "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/15/campanha-de-popularizacao-das-artes-da-cena-tera-39-espetaculos-em-campinas-veja-programacao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T19:16:00-03:00"
-  },
-  {
-   "t": "Justiça manda soltar suspeitos de ligação com PCC e tráfico de drogas no litoral de SP",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/15/justica-manda-soltar-suspeitos-de-ligacao-com-pcc-e-trafico-de-drogas-no-litoral-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T19:15:00-03:00"
-  },
-  {
-   "t": "Após vazamento de amônia, frigorífico é notificado por falta de alvará em cozinha e ambulatório em MT",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/apos-vazamento-de-amonia-frigorifico-e-notificado-por-falta-de-alvara-em-cozinha-e-ambulatorio-em-mt.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T19:15:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T19:56",
+ "fontes_vistas_em": "2026-12-15T20:00",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 19:56",
+  "em": "2026-12-15 20:00",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
