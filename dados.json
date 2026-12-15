@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T16:00:00-03:00",
+ "atualizado": "2026-12-15T16:08:00-03:00",
  "noticias": [
   {
    "c": "Região",
@@ -680,29 +680,29 @@
    [
     "2026-12-16",
     27,
-    39,
-    "Sol com muitas nuvens",
+    38,
+    "Garoa",
     25
    ],
    [
     "2026-12-17",
-    28,
-    40,
+    27,
+    39,
     "Garoa",
     29
    ],
    [
     "2026-12-18",
-    27,
+    24,
     39,
-    "Garoa",
+    "Sol e pancadas de chuva",
     60
    ],
    [
     "2026-12-19",
-    26,
-    39,
-    "Garoa",
+    25,
+    38,
+    "Sol com muitas nuvens",
     39
    ]
   ]
@@ -857,6 +857,36 @@
  ],
  "nacional": [
   {
+   "t": "Em meio ao calor, Brasil supera 112 GW e bate recorde de demanda de energia",
+   "u": "https://www.cnnbrasil.com.br/infra/em-meio-ao-calor-brasil-supera-112-gw-e-bate-recorde-de-demanda-de-energia/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T16:00:00-03:00"
+  },
+  {
+   "t": "Enviados dos EUA se recusam a dizer se Rússia invadiu Ucrânia ilegalmente",
+   "u": "https://www.cnnbrasil.com.br/internacional/enviados-dos-eua-se-recusam-a-dizer-se-russia-invadiu-ucrania-ilegalmente/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T16:00:00-03:00"
+  },
+  {
+   "t": "Sucessor do cacique Raoni promete continuar luta pela preservação da Amazônia e dos povos indígenas",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/sucessor-do-cacique-raoni-promete-continuar-luta-pela-preservacao-da-amazonia-e-dos-povos-indigenas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T15:59:00-03:00"
+  },
+  {
+   "t": "Carlo Caiado (PSD) é reeleito presidente da Câmara do Rio, por unanimidade, para o quarto mandato consecutivo",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/carlo-caiado-psd-e-reeleito-presidente-da-camara-do-rio-para-quarto-mandato-consecutivo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T15:56:00-03:00"
+  },
+  {
+   "t": "Internacional anuncia a contratação do técnico Jair Ventura, ex-Vitória",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/internacional-futebol/internacional-anuncia-a-contratacao-do-tecnico-jair-ventura-ex-vitoria/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T15:55:00-03:00"
+  },
+  {
    "t": "Ainda sem doações, idosos da Casa do Vovô aguardam presentes de Natal em Ribeirão Preto, SP; veja como participar",
    "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/15/ainda-sem-doacoes-idosos-da-casa-do-vovo-aguardam-presentes-de-natal-em-ribeirao-preto-sp-veja-como-participar.ghtml",
    "f": "g1",
@@ -893,6 +923,12 @@
    "dt": "2026-12-15T15:50:00-03:00"
   },
   {
+   "t": "As pessoas estão pagando R$ 25 para tomar um litro de leite de camelo em um negócio impulsionado pela Geração Z",
+   "u": "https://www.cnnbrasil.com.br/ciencia/as-pessoas-estao-pagando-r-25-para-tomar-um-litro-de-leite-de-camelo-em-um-negocio-impulsionado-pela-geracao-z/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T15:47:00-03:00"
+  },
+  {
    "t": "Comandante dos Bombeiros no AM é multado em R$ 20 mil por usar estrutura pública para favorecer Roberto Cidade e Wilson Lima nas eleições",
    "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/15/comandante-dos-bombeiros-e-multado-em-r-20-mil-por-usar-estrutura-publica-para-favorecer-roberto-cidade-e-wilson-lima-nas-eleicoes.ghtml",
    "f": "g1",
@@ -903,6 +939,12 @@
    "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/15/rede-municipal-volta-as-aulas-presenciais-nesta-quarta-feira-em-santarem.ghtml",
    "f": "g1",
    "dt": "2026-12-15T15:45:00-03:00"
+  },
+  {
+   "t": "Candidatas a “Miss Rapunzel” fazem de tudo para vencer uma batalha bizarra por causa do cabelo",
+   "u": "https://www.cnnbrasil.com.br/curiosidades/candidatas-a-miss-rapunzel-fazem-de-tudo-para-vencer-uma-batalha-bizarra-por-causa-do-cabelo/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T15:43:00-03:00"
   },
   {
    "t": "Presidente do STF, Edson Fachin, é levado ao hospital após indisposição",
@@ -917,10 +959,22 @@
    "dt": "2026-12-15T15:40:00-03:00"
   },
   {
+   "t": "Abrasel: Setor de bares e restaurantes ainda não sabe como operar na 5×2",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/abrasel-setor-de-bares-e-restaurantes-ainda-nao-sabe-como-operar-na-5x2/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T15:39:00-03:00"
+  },
+  {
    "t": "Advogado perde rim e sofre traumatismo craniano após atropelamento em Cabo Frio",
    "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/15/advogado-perde-rim-e-sofre-traumatismo-craniano-apos-atropelamento-em-cabo-frio.ghtml",
    "f": "g1",
    "dt": "2026-12-15T15:39:00-03:00"
+  },
+  {
+   "t": "Einstein informa pacientes que sofreu ataque hacker e teve dados obtidos",
+   "u": "https://www.cnnbrasil.com.br/nacional/brasil/einstein-informa-pacientes-que-sofreu-ataque-hacker-e-teve-dados-obtidos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T15:38:00-03:00"
   },
   {
    "t": "Natal de Brilho de Maracanaú tem desfiles natalinos, shows de música gospel e programação cultural gratuita",
@@ -953,10 +1007,22 @@
    "dt": "2026-12-15T15:36:00-03:00"
   },
   {
+   "t": "Ex-Corinthians e Palmeiras relembra tempos como coveiro: “Enterrei meu pai”",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/ex-corinthians-e-palmeiras-relembra-tempos-como-coveiro-enterrei-meu-pai/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T15:35:00-03:00"
+  },
+  {
    "t": "Justiça autoriza feira livre de Aparecida a manter barracas montadas durante o período de Natal e Ano Novo",
    "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/15/justica-autoriza-feira-livre-de-aparecida-a-manter-barracas-montadas-durante-o-periodo-de-natal-e-ano-novo.ghtml",
    "f": "g1",
    "dt": "2026-12-15T15:35:00-03:00"
+  },
+  {
+   "t": "Fim da escala 6×1 pode elevar tarifa de ônibus de SP em até R$ 1,04",
+   "u": "https://www.cnnbrasil.com.br/infra/fim-da-escala-6x1-pode-elevar-tarifa-de-onibus-de-sp-em-ate-r-104/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T15:32:00-03:00"
   },
   {
    "t": "Procurador-geral de Justiça é reconduzido ao comando do MPMT",
@@ -969,72 +1035,6 @@
    "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/15/caminhao-carregado-com-3-mil-litros-de-leite-tomba-em-corrego-e-deixa-motorista-preso-as-ferragens-em-juiz-de-fora.ghtml",
    "f": "g1",
    "dt": "2026-12-15T15:30:00-03:00"
-  },
-  {
-   "t": "Vídeo mostra homem armado perseguindo irmã dentro de padaria antes de matar vítima",
-   "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/15/video-mostra-homem-armado-perseguindo-irma-dentro-de-padaria-antes-de-matar-vitima.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T15:29:00-03:00"
-  },
-  {
-   "t": "Os 6 mistérios históricos mais memoráveis ​​resolvidos em 2026 e outros 3 que ainda intrigam os cientistas e seguem com respostas não desvendadas",
-   "u": "https://www.cnnbrasil.com.br/ciencia/os-6-misterios-historicos-mais-memoraveis-resolvidos-em-2026-e-outros-3-que-ainda-intrigam-os-cientistas-e-seguem-com-respostas-nao-desvendadas/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T15:28:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: Jornal Anhanguera 1ª Edição-TO desta terça-feira, 15 de dezembro de 2026",
-   "u": "https://g1.globo.com/to/tocantins/playlist/videos-jornal-anhanguera-1-edicao-to-desta-terca-feira-15-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T15:25:00-03:00"
-  },
-  {
-   "t": "Prefeitura de Presidente Prudente suspende cobrança da Zona Azul à noite até 31 de dezembro",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/15/prefeitura-de-presidente-prudente-suspende-cobranca-da-zona-azul-a-noite-ate-31-de-dezembro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T15:25:00-03:00"
-  },
-  {
-   "t": "Homem e enteado são detidos suspeitos de envolvimento na morte de vizinho em Porteirinha",
-   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/15/homem-e-enteado-sao-detidos-suspeitos-de-envolvimento-na-morte-de-vizinho-em-porteirinha.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T15:24:00-03:00"
-  },
-  {
-   "t": "Cinco suspeitos morrem em confronto com a PM após suposto plano de invasão à casa de empresário em MT",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/cinco-suspeitos-morrem-em-confronto-com-a-pm-apos-suposto-plano-de-invasao-a-casa-de-empresario-em-mt.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T15:21:00-03:00"
-  },
-  {
-   "t": "Defesa de Felipe Prior afirma que ex-BBB está à disposição da Justiça",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/defesa-de-felipe-prior-afirma-que-ex-bbb-esta-a-disposicao-da-justica/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T15:20:00-03:00"
-  },
-  {
-   "t": "Cadu mantém Mary Land na Cultura e anuncia Tanda Macêdo para Fundação José Augusto",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/15/cadu-mantem-mary-land-na-cultura-e-anuncia-tanda-macedo-para-fundacao-jose-augusto.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T15:20:00-03:00"
-  },
-  {
-   "t": "Empresa russa usou IA para recrutar estrangeiros para guerra na Ucrânia, dizem OpenAI e Anthropic",
-   "u": "https://g1.globo.com/tecnologia/noticia/2026/12/15/empresa-russa-usou-ia-para-recrutar-estrangeiros-para-guerra-na-ucrania-dizem-openai-e-anthropic.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T15:20:00-03:00"
-  },
-  {
-   "t": "África do Sul chama exclusão do G20 de “ação punitiva” de Trump",
-   "u": "https://www.cnnbrasil.com.br/internacional/africa-do-sul-chama-exclusao-do-g20-de-acao-punitiva-de-trump/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T15:19:00-03:00"
-  },
-  {
-   "t": "Delator do Master simulou ganhar na loteria 920 vezes, diz PF; montante foi usado em propina a Ibaneis, diz PGR",
-   "u": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/15/delator-do-master-e-dark-horse-simulou-ganhar-na-loteria-920-vezes-diz-pf.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T15:19:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T16:00",
+ "fontes_vistas_em": "2026-12-15T16:08",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 16:00",
+  "em": "2026-12-15 16:08",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
