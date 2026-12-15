@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T10:02:00-03:00",
+ "atualizado": "2026-12-15T10:03:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -857,6 +857,36 @@
  ],
  "nacional": [
   {
+   "t": "Cidade mais quente do Piauí registrou máxima de 42,1°C em 2026 e teve mais de 60 dias acima dos 40°C",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/15/cidade-mais-quente-piaui.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T10:01:00-03:00"
+  },
+  {
+   "t": "Águas de Manaus altera horário do atendimento presencial a partir de quarta (16)",
+   "u": "https://g1.globo.com/am/amazonas/especial-publicitario/aguas-de-manaus/aguas-de-manaus/noticia/2026/12/15/aguas-de-manaus-altera-horario-do-atendimento-presencial-a-partir-de-quarta-16.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T10:00:00-03:00"
+  },
+  {
+   "t": "Buscas por ex-jogador de futebol desaparecido em barragem de Malhador são retomadas",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/15/desaparecido-em-barragem-de-malhador.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T09:59:00-03:00"
+  },
+  {
+   "t": "Brasil pode exportar menos soja com maior concorrência dos EUA, prevê Conab",
+   "u": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/15/brasil-exportacoes-soja.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T09:58:00-03:00"
+  },
+  {
+   "t": "Dupla é presa após ser flagrada despejando resíduos em frente a hospital no AP; VÍDEO",
+   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/15/dupla-e-presa-apos-ser-flagrada-despejando-residuos-em-frente-a-hospital-no-ap-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T09:58:00-03:00"
+  },
+  {
    "t": "Investigada pela PF, servidora Tuca pede exoneração da Câmara",
    "u": "https://g1.globo.com/politica/noticia/2026/12/15/investigada-pela-pf-servidora-tuca-pede-exoneracao-da-camara.ghtml",
    "f": "g1",
@@ -1005,36 +1035,6 @@
    "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/15/operacao-conjunta-do-mpf-e-receita-federal-apura-indicios-de-crimes-no-setor-de-apostas-online-com-mandados-em-pe-sp-e-mg.ghtml",
    "f": "g1",
    "dt": "2026-12-15T09:40:00-03:00"
-  },
-  {
-   "t": "Câmara aprova isenção de conta de água a atingidos pelas enchentes na região da Rua do Porto; entenda",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/15/camara-aprova-isencao-de-conta-de-agua-a-atingidos-pelas-enchentes-na-regiao-da-rua-do-porto-entenda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:36:00-03:00"
-  },
-  {
-   "t": "Mpox na Paraíba: casos confirmados chegam a 83; João Pessoa concentra quase 75% das infecções",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/15/mpox-na-paraiba-casos-confirmados-chegam-a-83-joao-pessoa-concentra-quase-75percent-das-infeccoes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:35:00-03:00"
-  },
-  {
-   "t": "Pioneiro do triatlo, Núbio de Almeida Lima morre aos 68 anos",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/15/pioneiro-do-triatlo-nubio-de-almeida-lima-morre-aos-68-anos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:35:00-03:00"
-  },
-  {
-   "t": "Unidade de saúde permanece fechada em Aracaju após roubo de cabos de energia",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/15/unidade-de-saude-aracaju-roubo-de-cabos-de-energia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:34:00-03:00"
-  },
-  {
-   "t": "'Estou chorando de exaustão': passageira desabafa após dificuldade de usar Linha 9-Esmeralda durante falha que provocou caos em SP",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/estou-chorando-de-exaustao-passageira-desabafa-apos-dificuldade-de-usar-linha-9-esmeralda-durante-falha-que-provocou-caos-em-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:34:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T10:02",
+ "fontes_vistas_em": "2026-12-15T10:03",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 10:02",
+  "em": "2026-12-15 10:03",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
