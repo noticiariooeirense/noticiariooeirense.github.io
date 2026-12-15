@@ -1,6 +1,22 @@
 {
- "atualizado": "2026-12-15T15:53:00-03:00",
+ "atualizado": "2026-12-15T16:00:00-03:00",
  "noticias": [
+  {
+   "c": "Região",
+   "lo": 0,
+   "d": "2026-12-15",
+   "h": "15h57",
+   "t": "Caminhão tomba e deixa dois feridos entre Brejo e São João do Piauí",
+   "s": "Um caminhão carregado de madeira tombou na manhã desta terça-feira (15), na PI-141, na altura da Ladeira Tamboril, entre os municípios de Brejo do Piauí e São",
+   "f": "Portal Integração",
+   "u": "https://portalintegracao.com.br/caminhao-tomba-e-deixa-dois-feridos-entre-brejo-e-sao-joao-do-piaui/",
+   "k": "build",
+   "id": 170,
+   "p": "n/170-caminhao-tomba-e-deixa-dois-feridos-entre-brejo-e-sao-joao-do-piaui.html",
+   "pi": "n/170-a2.jpg",
+   "ig": "n/170-ig.jpg",
+   "sv": "n/170.svg"
+  },
   {
    "c": "Cidade",
    "lo": 1,
@@ -628,22 +644,6 @@
    "pi": "n/88-a2.jpg",
    "ig": "n/88-ig.jpg",
    "sv": "n/88.svg"
-  },
-  {
-   "c": "Região",
-   "lo": 0,
-   "d": "2026-12-11",
-   "h": "11h09",
-   "t": "Prefeitura de Colônia do Piauí proporciona dias de alegria, inclusão e novas descobertas a pessoas com deficiência no litoral piauiense",
-   "s": "Viagem promovida pela SEMAS a Parnaíba e Luís Correia valoriza a convivência, a acessibilidade e o direito de todos a momentos de lazer e felicidade",
-   "f": "Mural da Vila",
-   "u": "https://www.muraldavila.com.br/noticias/prefeitura-de-colonia-do-piaui-proporciona-dias-de-alegria-inclusao-e-novas-descobertas-a-pessoas-com-deficiencia-no-litoral-piauiense-89266.html",
-   "k": "build",
-   "id": 83,
-   "p": "n/83-prefeitura-de-colonia-do-piaui-proporciona-dias-de-alegria-inclusao-e.html",
-   "pi": "n/83-a2.jpg",
-   "ig": "n/83-ig.jpg",
-   "sv": "n/83.svg"
   }
  ],
  "agenda": [
@@ -795,9 +795,16 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612151530",
- "voz_t": "8ed8e65b32",
+ "voz": "202612151557",
+ "voz_t": "721c54f358",
  "urgente": [
+  {
+   "t": "MPF cobra decisão urgente da Justiça sobre queimadas no Pará e cita mortes por fumaça em Santarém",
+   "s": "MPF cobra decisão urgente da Justiça sobre queimadas no Pará e cita mortes por fumaça em Santarém MPF/Ascom O Ministério Público Federal (MPF) voltou a cobrar...",
+   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/15/mpf-cobra-decisao-urgente-da-justica-sobre-queimadas-no-para-e-cita-mortes-por-fumaca-em-santarem.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T15:52:00-03:00"
+  },
   {
    "t": "Tiroteio na Cidade de Deus deixa 6 ônibus atravessados em ruas da comunidade; Rua Edgar Werneck está fechada",
    "s": "Um tiroteio atinge a Cidade de Deus, na Zona Sudoeste do Rio, nesta terça-feira (15).",
@@ -846,16 +853,39 @@
    "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/15/carro-cai-buraco-rodovia-parana.ghtml",
    "f": "g1",
    "dt": "2026-12-15T09:44:00-03:00"
-  },
-  {
-   "t": "Amazônia Legal concentrou 84,5% de massacres rurais entre 1985 e 2022",
-   "s": "Dos 58 massacres de trabalhadores rurais e indígenas que a Comissão Pastoral da Terra (CPT) registrou de 1985 a 2022, 49 (84,5% do total) ocorreram na Amazônia...",
-   "u": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/amazonia-legal-concentrou-845-de-massacres-rurais-entre-1985-e-2022",
-   "f": "Agência Brasil",
-   "dt": "2026-12-15T09:01:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Ainda sem doações, idosos da Casa do Vovô aguardam presentes de Natal em Ribeirão Preto, SP; veja como participar",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/15/ainda-sem-doacoes-idosos-da-casa-do-vovo-aguardam-presentes-de-natal-em-ribeirao-preto-sp-veja-como-participar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T15:54:00-03:00"
+  },
+  {
+   "t": "Homem é morto com golpes de machado em MG",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/15/homem-e-morto-com-golpes-de-machado-em-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T15:53:00-03:00"
+  },
+  {
+   "t": "Mulher mantida em cárcere privado é salva após fazer sinal universal de pedido de socorro em posto de gasolina do Paraná",
+   "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/15/mulher-mantida-em-carcere-privado-e-salva-apos-fazer-sinal-universal-de-pedido-de-socorro-em-posto-de-gasolina-do-parana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T15:53:00-03:00"
+  },
+  {
+   "t": "Florianópolis reforça coleta de resíduos nos balneários durante o verão",
+   "u": "https://g1.globo.com/sc/santa-catarina/especial-publicitario/prefeitura-municipal-de-florianopolis/florianopolis-uma-cidade-para-todos/noticia/2026/12/15/florianopolis-reforca-coleta-de-residuos-nos-balnearios-durante-o-verao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T15:53:00-03:00"
+  },
+  {
+   "t": "MPF cobra decisão urgente da Justiça sobre queimadas no Pará e cita mortes por fumaça em Santarém",
+   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/15/mpf-cobra-decisao-urgente-da-justica-sobre-queimadas-no-para-e-cita-mortes-por-fumaca-em-santarem.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T15:52:00-03:00"
+  },
   {
    "t": "Suspeito de matar padre no ES deixa hospital e é encaminhado ao presídio",
    "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/15/suspeito-de-matar-padre-no-es-deixa-hospital-e-e-encaminhado-ao-presidio.ghtml",
@@ -995,46 +1025,16 @@
    "dt": "2026-12-15T15:20:00-03:00"
   },
   {
-   "t": "De férias, Neymar batiza duas cabras com nomes de Messi e Cristiano Ronaldo",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/de-ferias-neymar-batiza-duas-cabras-com-nomes-de-messi-e-cristiano-ronaldo/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T15:19:00-03:00"
-  },
-  {
    "t": "África do Sul chama exclusão do G20 de “ação punitiva” de Trump",
    "u": "https://www.cnnbrasil.com.br/internacional/africa-do-sul-chama-exclusao-do-g20-de-acao-punitiva-de-trump/",
    "f": "CNN Brasil",
    "dt": "2026-12-15T15:19:00-03:00"
   },
   {
-   "t": "Delator do Master e Dark Horse simulou ganhar na loteria 920 vezes em 3 meses, diz PF",
+   "t": "Delator do Master simulou ganhar na loteria 920 vezes, diz PF; montante foi usado em propina a Ibaneis, diz PGR",
    "u": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/15/delator-do-master-e-dark-horse-simulou-ganhar-na-loteria-920-vezes-diz-pf.ghtml",
    "f": "g1",
    "dt": "2026-12-15T15:19:00-03:00"
-  },
-  {
-   "t": "Ex-atriz de “Carrossel” responde teorias sobre entrada no BBB 27; veja",
-   "u": "https://www.cnnbrasil.com.br/pop/bbb/ex-atriz-de-carrossel-responde-teorias-sobre-entrada-no-bbb-27-veja/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T15:16:00-03:00"
-  },
-  {
-   "t": "MP pede afastamento do prefeito de Buriticupu e do procurador-geral por suspeita de nepotismo",
-   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/15/mp-pede-afastamento-do-prefeito-de-buriticupu-e-do-procurador-geral-por-suspeita-de-nepotismo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T15:16:00-03:00"
-  },
-  {
-   "t": "Brasil tem 135 terras indígenas à espera de conclusão da demarcação, como região onde nasceu cacique Raoni",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/15/brasil-terras-indigenas-demarcacao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T15:16:00-03:00"
-  },
-  {
-   "t": "Carreta tomba e interdita parcialmente Rodovia Raposo Tavares em Itapetininga",
-   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/15/carreta-tomba-e-interdita-parcialmente-rodovia-raposo-tavares-em-itapetininga.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T15:16:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T15:53",
+ "fontes_vistas_em": "2026-12-15T16:00",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 15:53",
+  "em": "2026-12-15 16:00",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
