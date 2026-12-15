@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T16:24:00-03:00",
+ "atualizado": "2026-12-15T16:25:00-03:00",
  "noticias": [
   {
    "c": "Região",
@@ -857,6 +857,12 @@
  ],
  "nacional": [
   {
+   "t": "Adolpho Veloso, diretor de fotografia brasileiro, é pré-indicado ao Oscar 2027 por 'Rainha ao Mar'",
+   "u": "https://g1.globo.com/pop-arte/cinema/noticia/2026/12/15/adolpho-veloso-diretor-de-fotografia-brasileiro-e-pre-indicado-ao-oscar-2027-por-rainha-ao-mar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T16:20:00-03:00"
+  },
+  {
    "t": "Corpo do cacique Raoni Metuktire chega a aldeia no Pará e é recebido com ritual tradicional Kayapó",
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/15/corpo-do-cacique-raoni-metuktire-chega-a-aldeia-no-para-e-e-recebido-com-ritual-tradicional-kayapo.ghtml",
    "f": "g1",
@@ -1029,12 +1035,6 @@
    "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/15/mpf-cobra-decisao-urgente-da-justica-sobre-queimadas-no-para-e-cita-mortes-por-fumaca-em-santarem.ghtml",
    "f": "g1",
    "dt": "2026-12-15T15:52:00-03:00"
-  },
-  {
-   "t": "Suspeito de matar padre no ES deixa hospital e é encaminhado ao presídio",
-   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/15/suspeito-de-matar-padre-no-es-deixa-hospital-e-e-encaminhado-ao-presidio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T15:50:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T16:24",
+ "fontes_vistas_em": "2026-12-15T16:25",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 16:24",
+  "em": "2026-12-15 16:25",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
