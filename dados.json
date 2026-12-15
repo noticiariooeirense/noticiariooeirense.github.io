@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T07:16:00-03:00",
+ "atualizado": "2026-12-15T07:21:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,72 @@
  ],
  "nacional": [
   {
+   "t": "Rússia rebate críticas de europeus no G20 e diz que 'postura não colabora' para paz na Ucrânia",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/15/russia-rebate-criticas-europeus-g20.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:19:00-03:00"
+  },
+  {
+   "t": "Homem é encontrado morto com marcas de tiros ao lado de motocicleta em Teresina",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/15/homem-morto-teresina.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:18:00-03:00"
+  },
+  {
+   "t": "Homem é preso suspeito de atirar no irmão após discussão, no Sertão da Paraíba",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/15/homem-e-preso-suspeito-de-atirar-no-irmao-apos-discussao-no-sertao-da-paraiba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:15:00-03:00"
+  },
+  {
+   "t": "Coreia do Norte anuncia 'aceleração de atividades nucleares' para lidar com EUA e aliados",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/15/coreia-do-norte-anuncia-aceleracao-de-atividades-nucleares-para-lidar-com-eua-e-aliados.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:14:00-03:00"
+  },
+  {
+   "t": "Histórias de famílias mostram diferentes formas de amar, cuidar e construir laços no interior de SP",
+   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/15/historias-de-familias-mostram-diferentes-formas-de-amar-cuidar-e-construir-lacos-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:13:00-03:00"
+  },
+  {
+   "t": "Novo contrato para administrar UPAs de Votorantim aumenta R$ 1,2 milhão; veja o que muda",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/15/novo-contrato-upas-votorantim.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:13:00-03:00"
+  },
+  {
+   "t": "Orçamento de Itapetininga supera R$ 1 bilhão pela 1ª vez em 2027; veja para onde vai o dinheiro",
+   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/15/orcamento-de-itapetininga-supera-r-1-bilhao-pela-1a-vez-em-2027-veja-para-onde-vai-o-dinheiro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:13:00-03:00"
+  },
+  {
+   "t": "Papai Noel dos Correios: prazo para adoção de cartinhas termina nesta terça (15) na Paraíba",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/15/papai-noel-dos-correios-prazo-para-adocao-de-cartinhas-termina-nesta-terca-15-na-paraiba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:13:00-03:00"
+  },
+  {
+   "t": "Paralisação de motoristas de ônibus continua em BH e afeta estações nesta terça; passageiros são prejudicados",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/15/paralisacao-de-motoristas-de-onibus-continua-em-bh-e-afeta-estacoes-nesta-terca-passageiros-sao-prejudicados.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:12:00-03:00"
+  },
+  {
+   "t": "Quem foi Jurandyr Bueno Filho, arquiteto que desenhou Parque Vitória Régia, Nações Unidas e outros marcos de Bauru",
+   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/15/quem-foi-jurandyr-bueno-filho-arquiteto-que-desenhou-parque-vitoria-regia-nacoes-unidas-e-outros-marcos-de-bauru.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:12:00-03:00"
+  },
+  {
+   "t": "O Grande Debate: Lula acerta estratégia ao criticar tarifaço no G20?",
+   "u": "https://www.cnnbrasil.com.br/internacional/o-grande-debate-lula-acerta-estrategia-ao-criticar-tarifaco-no-g20/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T07:11:00-03:00"
+  },
+  {
    "t": "Como seria Teresina com mais árvores? Professor usa IA para simular ruas com mais sombra",
    "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/15/teresina-com-mais-arvores.ghtml",
    "f": "g1",
@@ -891,6 +957,12 @@
    "u": "https://g1.globo.com/go/goias/transito/noticia/2026/12/15/sargento-da-pm-morre-apos-carro-bater-em-van-na-go-236.ghtml",
    "f": "g1",
    "dt": "2026-12-15T07:04:00-03:00"
+  },
+  {
+   "t": "São Paulo faz primeiros cortes e mira redução da folha salarial do elenco",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/sao-paulo-faz-primeiros-cortes-e-mira-reducao-da-folha-salarial-do-elenco/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T07:01:00-03:00"
   },
   {
    "t": "Com déficit atual de R$ 747 milhões, Previdência do AC projeta rombo perto de R$ 1 bilhão em 2027",
@@ -963,78 +1035,6 @@
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/influencer-acusado-de-fingir-ser-garota-com-cancer-para-tirar-mais-de-r-200-mil-de-namorado-virtual-e-condenado-a-8-anos-de-prisao.ghtml",
    "f": "g1",
    "dt": "2026-12-15T06:40:00-03:00"
-  },
-  {
-   "t": "Mega da Virada 2026: Veja como proteger bilhete e receber prêmio de R$ 1 bi",
-   "u": "https://www.cnnbrasil.com.br/economia/seu-bolso/loterias/mega-da-virada-2026-veja-como-proteger-bilhete-e-receber-premio-de-r-1-bi/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T06:30:00-03:00"
-  },
-  {
-   "t": "Esporotricose: Justiça determina que governo do RS abra editais para financiar combate à doença que atinge animais e pessoas",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/15/justica-determina-editais-combate-esporotricose.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T06:29:00-03:00"
-  },
-  {
-   "t": "Após mais de 30 horas, incêndio em prédios na região da 25 de Março não foi extinto",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/apos-mais-de-30-horas-incendio-em-predios-na-regiao-da-25-de-marco-nao-foi-extinto.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T06:23:00-03:00"
-  },
-  {
-   "t": "Linha 8-Diamante opera com velocidade reduzida e maiores intervalos, em razão da falha da noite anterior; Linha 9-Esmeralda também tem reflexos",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/linha-8-diamante-opera-com-velocidade-reduzida-e-maiores-intervalos-em-razao-da-falha-da-noite-anterior-linha-9-esmeralda-tambem-tem-reflexos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T06:19:00-03:00"
-  },
-  {
-   "t": "Mais de 130 ex-funcionários da PixBet denunciam atraso no pagamento de rescisões na PB",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/15/mais-de-130-ex-funcionarios-da-pixbet-denunciam-atraso-no-pagamento-de-rescisoes-na-pb.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T06:17:00-03:00"
-  },
-  {
-   "t": "AO VIVO: assista à programação da NSC TV",
-   "u": "https://g1.globo.com/sc/santa-catarina/ao-vivo/assista-ao-vivo-aos-telejornais-da-nsc.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T06:13:00-03:00"
-  },
-  {
-   "t": "Esposa de Cleitinho, Amanda Azevedo quer assumir presidência do Servas: 'Sempre fez parte da minha essência'",
-   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/15/esposa-de-cleitinho-amanda-azevedo-quer-assumir-presidencia-do-servas-sempre-fez-parte-da-minha-essencia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T06:00:00-03:00"
-  },
-  {
-   "t": "Prefeituras no RN decretam recessos de fim de ano e suspendem expediente por até 47 dias",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/15/prefeituras-no-rn-decretam-recessos-de-fim-de-ano-e-suspendem-expediente-por-ate-47-dias.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T06:00:00-03:00"
-  },
-  {
-   "t": "Pré-matrícula para escolas estaduais de tempo integral inicia nesta terça (15) no Amapá",
-   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/15/pre-matricula-para-escolas-estaduais-de-tempo-integral-inicia-nesta-terca-15-no-amapa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T06:00:00-03:00"
-  },
-  {
-   "t": "Mercado livre mira migração em massa, mas pode frustrar economia na conta",
-   "u": "https://www.cnnbrasil.com.br/infra/mercado-livre-mira-migracao-em-massa-mas-pode-frustrar-economia-na-conta/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T06:00:00-03:00"
-  },
-  {
-   "t": "Como consultar a situação de qualquer instituição financeira no BC",
-   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/como-consultar-a-situacao-de-qualquer-instituicao-financeira-no-bc/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T06:00:00-03:00"
-  },
-  {
-   "t": "PGR pede o bloqueio de mais de R$ 15 bilhões de fundos ligados ao Banco Master",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/15/pgr-pede-o-bloqueio-de-mais-de-r-15-bilhoes-de-fundos-ligados-ao-banco-master.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T06:00:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T07:16",
+ "fontes_vistas_em": "2026-12-15T07:21",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 07:16",
+  "em": "2026-12-15 07:21",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
