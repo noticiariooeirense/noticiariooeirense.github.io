@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T22:39:00-03:00",
+ "atualizado": "2026-12-14T22:46:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -799,6 +799,13 @@
  "voz_t": "42e3f5dd10",
  "urgente": [
   {
+   "t": "Incêndio de grandes proporções atinge região da 25 de Março, em SP; acompanhe",
+   "s": "Incêndio de grandes proporções atinge região da 25 de Março, em SP; acompanhe Quatro imóveis foram atingidos pelas chamas e um prédio de sete andares corre...",
+   "u": "https://g1.globo.com/sp/sao-paulo/ao-vivo/fogo-25-marco.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T22:39:00-03:00"
+  },
+  {
    "t": "Novo governo de Israel aprova instalação de inquérito sobre falhas de segurança nos atentados do Hamas em outubro de 2023",
    "s": "Israel abre inquérito sobre falhas de segurança em atentado do Hamas O novo governo de Israel aprovou nesta segunda-feira (14) a instalação de um inquérito...",
    "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/novo-governo-de-israel-aprova-instalacao-de-inquerito-sobre-falhas-de-seguranca-nos-atentados-do-hamas-em-outubro-de-2023.ghtml",
@@ -846,16 +853,21 @@
    "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/estado-brasileiro-reconhece-responsabilidade-por-chacina-da-candelaria/",
    "f": "CNN Brasil",
    "dt": "2026-12-14T13:58:00-03:00"
-  },
-  {
-   "t": "NASA está entre as 80 vítimas da nova onda de ataques hackers feitos com IA",
-   "s": "Invasores exploraram uma falha no sistema da Microsoft para invadir dados da agência espacial americana, além do Departamento de Energia e do Escritório de...",
-   "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/nasa-esta-entre-as-80-vitimas-da-nova-onda-de-ataques-hackers-feitos-com-ia/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T13:07:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Incêndio de grandes proporções atinge região da 25 de Março, em SP; acompanhe",
+   "u": "https://g1.globo.com/sp/sao-paulo/ao-vivo/fogo-25-marco.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T22:39:00-03:00"
+  },
+  {
+   "t": "Após 22 horas, incêndio segue ativo na Rua 25 de Março; prédio corre risco de novo colapso",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/apos-22-horas-incendio-segue-ativo-na-rua-25-de-marco-predio-corre-risco-de-novo-colapso.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T22:38:00-03:00"
+  },
   {
    "t": "'A todo momento passava na nossa cabeça não voltar para casa', diz sobrevivente de naufrágio no RS",
    "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/a-todo-momento-passava-na-nossa-cabeca-nao-voltar-para-casa-diz-sobrevivente-de-naufragio-no-rs.ghtml",
@@ -983,6 +995,12 @@
    "dt": "2026-12-14T21:40:00-03:00"
   },
   {
+   "t": "Resumão diário do JN: Cacique Raoni morre aos 94 anos; Lula diz que aceitar o tarifaço é usar 'comércio como arma'; Supremo tem 3 votos para manter início da escala 5x2",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/resumao-diario-do-jn-cacique-raoni-morre-aos-94-anos-lula-diz-que-aceitar-o-tarifaco-e-usar-comercio-como-arma-supremo-tem-3-votos-para-manter-inicio-da-escala-5x2.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T21:37:00-03:00"
+  },
+  {
    "t": "Ônibus do BRT e caminhão de lixo batem na Almirante Barroso em Belém",
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/14/onibus-do-brt-e-caminhao-de-lixo-batem-na-almirante-barroso-em-belem.ghtml",
    "f": "g1",
@@ -1017,24 +1035,6 @@
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/14/carreta-com-ferragens-tomba-e-policia-apreende-142-pacotes-de-maconha-na-carga-no-pa.ghtml",
    "f": "g1",
    "dt": "2026-12-14T21:25:00-03:00"
-  },
-  {
-   "t": "Presidência da Câmara de BH recebe pedido de cassação do prefeito Álvaro Damião",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/14/presidencia-da-camara-de-bh-recebe-pedido-de-cassacao-do-prefeito-alvaro-damiao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T21:24:00-03:00"
-  },
-  {
-   "t": "Na abertura do G20, Lula afirma que adotar tarifaço é usar o comércio como arma",
-   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/na-abertura-do-g20-lula-afirma-que-adotar-tarifaco-e-usar-o-comercio-como-arma.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T21:17:00-03:00"
-  },
-  {
-   "t": "Corpo ornamentado, choro e lamentos: como é o ritual fúnebre dos Kayapó, povo do cacique Raoni",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/corpo-ornamentado-choro-e-lamentos-como-e-o-ritual-funebre-dos-kayapo-povo-do-cacique-raoni.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T21:13:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T22:39",
+ "fontes_vistas_em": "2026-12-14T22:46",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 22:39",
+  "em": "2026-12-14 22:46",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
