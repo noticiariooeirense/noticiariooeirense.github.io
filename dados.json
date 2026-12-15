@@ -1,6 +1,23 @@
 {
- "atualizado": "2026-12-15T14:58:00-03:00",
+ "atualizado": "2026-12-15T15:05:00-03:00",
  "noticias": [
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-15",
+   "h": "15h00",
+   "t": "Professor e Grupo de Xadrez da Escola João Carlos Rech recebem Moção Congratulatória",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "Portal Arauto",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU2J5Q1pMYnVmOVJ2Sm9GMDdQZ2lxSk1oUTRkS0dZdWpubjZjeENLU3lLWG5IcFRGQ3E5RXdlbmI0ZjQ1YmUtVXBwVjFQVHB2YnJPamo5WVNYa1FCb3BYWE5CeHhUdzM3UEt4Z1UzU1ZrZHQ5WDFUZlJGQ0N6RjFwNGxhRW4zSk0tWlJrQzJJQzNndE0yMTFVNGswbGxuVlB3aFUwMzJpU05vTy03Rk9zSmdMd0ozb0k1allQNVc1TFhBQQ?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 166,
+   "p": "n/166-professor-e-grupo-de-xadrez-da-escola-joao-carlos-rech-recebem-mocao-c.html",
+   "pi": "n/166-a2.jpg",
+   "ig": "n/166-ig.jpg",
+   "sv": "n/166.svg"
+  },
   {
    "c": "Educação",
    "lo": 0,
@@ -259,23 +276,6 @@
    "pi": "n/147-a2.jpg",
    "ig": "n/147-ig.jpg",
    "sv": "n/147.svg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-14",
-   "h": "23h32",
-   "t": "Moscou prepara final de liga de xadrez com participação de até 30 equipes",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "Tribuna do Sertão",
-   "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNblBvaV9uSm5EVlNybzdDX0x1T3JvUi1WNHBjbTFYdzVobFplODhIQmNHcDZlSmU4UGhNYmFMMk0wWEdFWW9LMExxcjlNbGZrREowdlc2V1NzczFTNFhYbGtZZlpUay03Vl9fWUx5U1NrdmJaZ0xSTkdIZ2FyemxsQTk3QUV3QnNQbllSeWhKZ0ZJZHI1VVFCMW1TTWFDR2tTZW1tYzFXN3hTbVAxN0NIQXp4UGNkRl9jblk1VWJkV05pTXJ5R0p3OXBmdU9kdw?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 146,
-   "p": "n/146-moscou-prepara-final-de-liga-de-xadrez-com-participacao-de-ate-30-equi.html",
-   "pi": "n/146-a2.jpg",
-   "ig": "n/146-ig.jpg",
-   "sv": "n/146.svg"
   },
   {
    "c": "Política",
@@ -857,10 +857,64 @@
  ],
  "nacional": [
   {
+   "t": "Elymar Santos se apresenta no Natal da Cidadania, em Volta Redonda",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/15/elymar-santos-se-apresenta-no-natal-da-cidadania-em-volta-redonda.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T14:59:00-03:00"
+  },
+  {
+   "t": "Combater a sonegação nas estradas ajudaria a enfrentar a crise fiscal",
+   "u": "https://www.cnnbrasil.com.br/infra/combater-a-sonegacao-nas-estradas-ajudaria-a-enfrentar-a-crise-fiscal/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T14:59:00-03:00"
+  },
+  {
+   "t": "Família é indenizada em R$ 67 mil por companhia aérea após perder voo para Nova Iorque e ter bagagens extraviadas",
+   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/15/familia-e-indenizada-por-companhia-aerea-apos-perder-voo-para-nova-iorque-e-ter-bagagens-extraviadas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T14:56:00-03:00"
+  },
+  {
+   "t": "Débora Falabella revela “fofoca” dos bastidores de “Avenida Brasil 2”",
+   "u": "https://www.cnnbrasil.com.br/pop/celebridades/debora-falabella-revela-fofoca-dos-bastidores-de-avenida-brasil-2/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T14:56:00-03:00"
+  },
+  {
+   "t": "Operação do Bope na Cidade de Deus afeta dez linhas de ônibus no Rio",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/operacao-do-bope-na-cidade-de-deus-afeta-dez-linhas-de-onibus-no-rio/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T14:55:00-03:00"
+  },
+  {
+   "t": "'No quintal de casa': observador flagra rara saíra-apunhalada em sítio no ES",
+   "u": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2026/12/15/no-quintal-de-casa-observador-flagra-rara-saira-apunhalada-em-sitio-no-es.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T14:54:00-03:00"
+  },
+  {
+   "t": "VÍDEO: corpo do cacique Raoni é recebido com ritual funerário e segue para 2ª aldeia em MT",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/video-corpo-do-cacique-raoni-e-recebido-com-ritual-funerario-e-segue-para-2a-aldeia-em-mt.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T14:54:00-03:00"
+  },
+  {
+   "t": "Empresário que ameaçou policiais tinha processos com desembargador preso",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/empresario-que-ameacou-policiais-tinha-processos-com-desembargador-preso/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T14:52:00-03:00"
+  },
+  {
    "t": "Vera Cruz Norte-Sul terá espaço dedicado à saúde feminina",
    "u": "https://g1.globo.com/sp/campinas-regiao/hospital-vera-cruz-de-norte-a-sul/noticia/2026/12/15/vera-cruz-norte-sul-tera-espaco-dedicado-a-saude-feminina.ghtml",
    "f": "g1",
    "dt": "2026-12-15T14:51:00-03:00"
+  },
+  {
+   "t": "Dr. Daniel é diplomado e critica falta de investimentos da União no Pará",
+   "u": "https://www.cnnbrasil.com.br/politica/dr-daniel-e-diplomado-e-critica-falta-de-investimentos-da-uniao-no-para/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T14:50:00-03:00"
   },
   {
    "t": "Francesas relatam alterações menstruais e dores intensas após exposição a gás lacrimogêneo",
@@ -909,6 +963,12 @@
    "u": "https://g1.globo.com/ma/maranhao/especial-publicitario/universidade-ceuma/noticia/2026/12/15/pioneira-no-ma-universidade-ceuma-leva-tecnica-fresh-frozen-a-odontologia.ghtml",
    "f": "g1",
    "dt": "2026-12-15T14:38:00-03:00"
+  },
+  {
+   "t": "CNI pede adiamento da escala 5×2 para evitar alta de preços no Natal",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/cni-pede-adiamento-da-escala-5x2-para-evitar-alta-de-precos-no-natal/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T14:37:00-03:00"
   },
   {
    "t": "Por que Lula está de óculos escuros no G20?",
@@ -975,66 +1035,6 @@
    "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/15/pm-e-baleado-por-guardas-municipais-durante-abordagem-em-mg.ghtml",
    "f": "g1",
    "dt": "2026-12-15T14:29:00-03:00"
-  },
-  {
-   "t": "Homem é preso suspeito de estuprar duas adolescentes durante atividades religiosas em Caxias",
-   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/15/homem-e-preso-suspeito-de-estuprar-duas-adolescentes-durante-atividades-religiosas-em-caxias.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T14:26:00-03:00"
-  },
-  {
-   "t": "HCFMB moderniza aplicativo HC em Casa com novas funcionalidades",
-   "u": "https://g1.globo.com/sp/bauru-marilia/especial-publicitario/hcfmb/noticia/2026/12/15/hcfmb-moderniza-aplicativo-hc-em-casa-com-novas-funcionalidades.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T14:24:00-03:00"
-  },
-  {
-   "t": "Professor da UFMS é condenado por estupro após investigação que levou ao afastamento da presidência do Coren-MS",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/15/professor-da-ufms-e-condenado-por-estupro-apos-investigacao-que-levou-ao-afastamento-da-presidencia-do-coren-ms.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T14:23:00-03:00"
-  },
-  {
-   "t": "Pista “abre” e carro é engolido após enxurrada em cidade do Paraná",
-   "u": "https://www.cnnbrasil.com.br/nacional/sul/pr/pista-abre-e-carro-e-engolido-apos-enxurrada-em-cidade-do-parana/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T14:23:00-03:00"
-  },
-  {
-   "t": "Defesa Civil emite aviso de onda de calor em BH; veja previsão do tempo para os próximos dias",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/15/defesa-civil-emite-aviso-de-onda-de-calor-em-bh-veja-previsao-do-tempo-para-os-proximos-dias.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T14:22:00-03:00"
-  },
-  {
-   "t": "Agente de saúde é presa suspeita de desviar R$ 500 mil de ao menos 60 moradores em SC; maioria era idosa",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/15/agente-saude-presa-suspeita-desviar-60-moradores-sc-idosos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T14:22:00-03:00"
-  },
-  {
-   "t": "Lula é o único líder do G20 a não comparecer ao jantar de Trump",
-   "u": "https://www.cnnbrasil.com.br/internacional/lula-e-o-unico-lider-do-g20-a-nao-comparecer-ao-jantar-de-trump/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T14:21:00-03:00"
-  },
-  {
-   "t": "Ministro defende estrutura do GSI e vê troca na chefia como “interessante”",
-   "u": "https://www.cnnbrasil.com.br/politica/ministro-defende-estrutura-do-gsi-e-ve-troca-na-chefia-como-interessante/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T14:19:00-03:00"
-  },
-  {
-   "t": "Dino segue divergência e STF tem 4×2 contra ação por 2º turno no RJ",
-   "u": "https://www.cnnbrasil.com.br/politica/stf-julgamento-acao-segundo-turno-rj/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T14:19:00-03:00"
-  },
-  {
-   "t": "Rede Amazônica firma parceria com Google para ampliar uso de inteligência artificial",
-   "u": "https://g1.globo.com/am/amazonas/amazonia-negocios/noticia/2026/12/15/rede-amazonica-firma-parceria-com-google-para-ampliar-uso-de-inteligencia-artificial.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T14:19:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T14:58",
+ "fontes_vistas_em": "2026-12-15T15:05",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 14:58",
+  "em": "2026-12-15 15:05",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
