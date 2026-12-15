@@ -1,6 +1,22 @@
 {
- "atualizado": "2026-12-15T14:50:00-03:00",
+ "atualizado": "2026-12-15T14:58:00-03:00",
  "noticias": [
+  {
+   "c": "Educação",
+   "lo": 0,
+   "d": "2026-12-15",
+   "h": "14h57",
+   "t": "Alunos de Santa Rosa do Piauí são homenageados por desempenho",
+   "s": "A Escola Francisco José dos Santos, em Santa Rosa do Piauí, promoveu o evento “Celebrando Talentos e Conquistas 2026”, em reconhecimento ao desenvolvimento e",
+   "f": "Portal Integração",
+   "u": "https://portalintegracao.com.br/alunos-de-santa-rosa-do-piaui-sao-homenageados-por-desempenho/",
+   "k": "school",
+   "id": 164,
+   "p": "n/164-alunos-de-santa-rosa-do-piaui-sao-homenageados-por-desempenho.html",
+   "pi": "n/164-a2.jpg",
+   "ig": "n/164-ig.jpg",
+   "sv": "n/164.svg"
+  },
   {
    "c": "Região",
    "lo": 0,
@@ -628,22 +644,6 @@
    "pi": "n/81-a2.jpg",
    "ig": "n/81-ig.jpg",
    "sv": "n/81.svg"
-  },
-  {
-   "c": "Educação",
-   "lo": 1,
-   "d": "2026-12-11",
-   "h": "09h13",
-   "t": "Oeiras recebe reconhecimento estadual na educação pública",
-   "s": "A rede municipal de ensino de Oeiras conquistou três premiações estaduais durante cerimônia realizada na quarta-feira (9), em Teresina.",
-   "f": "Portal Integração",
-   "u": "https://portalintegracao.com.br/oeiras-recebe-reconhecimento-estadual-na-educacao-publica/",
-   "k": "school",
-   "id": 78,
-   "p": "n/78-oeiras-recebe-reconhecimento-estadual-na-educacao-publica.html",
-   "pi": "n/78-a2.jpg",
-   "ig": "n/78-ig.jpg",
-   "sv": "n/78.svg"
   }
  ],
  "agenda": [
@@ -795,8 +795,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612151021",
- "voz_t": "3f1f45b24c",
+ "voz": "202612151458",
+ "voz_t": "13315afa1e",
  "urgente": [
   {
    "t": "Tiroteio na Cidade de Deus deixa 6 ônibus atravessados em ruas da comunidade; Rua Edgar Werneck está fechada",
@@ -856,6 +856,24 @@
   }
  ],
  "nacional": [
+  {
+   "t": "Vera Cruz Norte-Sul terá espaço dedicado à saúde feminina",
+   "u": "https://g1.globo.com/sp/campinas-regiao/hospital-vera-cruz-de-norte-a-sul/noticia/2026/12/15/vera-cruz-norte-sul-tera-espaco-dedicado-a-saude-feminina.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T14:51:00-03:00"
+  },
+  {
+   "t": "Francesas relatam alterações menstruais e dores intensas após exposição a gás lacrimogêneo",
+   "u": "https://g1.globo.com/saude/noticia/2026/12/15/francesas-relatam-alteracoes-menstruais-e-dores-intensas-apos-exposicao-a-gas-lacrimogeneo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T14:50:00-03:00"
+  },
+  {
+   "t": "Manchas de óleo são identificadas no mar e na faixa de areia no Litoral Sul da Paraíba; VÍDEO",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/15/manchas-de-oleo-sao-identificadas-no-mar-e-na-faixa-de-areia-no-litoral-sul-da-paraiba-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T14:49:00-03:00"
+  },
   {
    "t": "Impressoras 3D Bambu Lab abrem espaço para novos negócios em Goiânia",
    "u": "https://g1.globo.com/go/goias/especial-publicitario/pietrix/noticia/2026/12/15/impressoras-3d-bambu-lab-abrem-espaco-para-novos-negocios-em-goiania.ghtml",
@@ -1017,24 +1035,6 @@
    "u": "https://g1.globo.com/am/amazonas/amazonia-negocios/noticia/2026/12/15/rede-amazonica-firma-parceria-com-google-para-ampliar-uso-de-inteligencia-artificial.ghtml",
    "f": "g1",
    "dt": "2026-12-15T14:19:00-03:00"
-  },
-  {
-   "t": "Tripulantes do Buenavista deixam navio retido por dívida milionária e temem falta de pagamento",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/15/tripulantes-do-buenavista-deixam-navio-retido-por-divida-milionaria-e-temem-falta-de-pagamento.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T14:16:00-03:00"
-  },
-  {
-   "t": "Trilha de formigas pode ter ajudado a conter incêndio florestal na Amazônia",
-   "u": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2026/12/15/trilha-de-formigas-pode-ter-ajudado-a-conter-incendio-florestal-na-amazonia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T14:12:00-03:00"
-  },
-  {
-   "t": "É #FAKE que vídeo mostre macaco Punch ao lado de orangotango de pelúcia em 'velório'; cena foi criada inteligência artificial",
-   "u": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/15/e-fake-que-video-mostre-macaco-punch-ao-lado-de-orangotango-de-pelucia-em-velorio-cena-foi-criada-inteligencia-artificial.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T14:11:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T14:50",
+ "fontes_vistas_em": "2026-12-15T14:58",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 14:50",
+  "em": "2026-12-15 14:58",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
