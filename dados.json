@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T16:08:00-03:00",
+ "atualizado": "2026-12-15T16:15:00-03:00",
  "noticias": [
   {
    "c": "Região",
@@ -857,6 +857,54 @@
  ],
  "nacional": [
   {
+   "t": "Dois homens são investigados por golpes de R$ 134 mil com maquininhas de cartão em Natal",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/15/dois-homens-sao-investigados-por-golpes-de-r-134-mil-com-maquininhas-de-cartao-em-natal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T16:09:00-03:00"
+  },
+  {
+   "t": "Após brigar com vizinho no Paraguai, homem foragido há 25 anos por homicídio no Paraná é localizado e preso",
+   "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/15/apos-brigar-no-paraguai-homem-foragido-localizado.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T16:07:00-03:00"
+  },
+  {
+   "t": "Praia pública vira promessa de exclusividade na venda de imóveis em Milagres, em Alagoas",
+   "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/15/praia-publica-vira-promessa-de-exclusividade-na-venda-de-imoveis-em-milagres-em-alagoas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T16:07:00-03:00"
+  },
+  {
+   "t": "Dupla armada executa jovem de 24 anos em frente a conveniência de MS",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/15/dupla-armada-executa-jovem-de-24-anos-em-frente-a-conveniencia-de-ms.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T16:04:00-03:00"
+  },
+  {
+   "t": "'Feito Pipa' fica de fora da lista de pré-selecionados do Oscar 2027",
+   "u": "https://g1.globo.com/pop-arte/cinema/noticia/2026/12/15/feito-pipa-fica-de-fora-da-lista-de-pre-selecionados-do-oscar-2027.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T16:04:00-03:00"
+  },
+  {
+   "t": "Unoesc oferece condições especiais para quem quer começar a faculdade em 2027",
+   "u": "https://g1.globo.com/sc/santa-catarina/especial-publicitario/unoesc/noticia/2026/12/15/unoesc-oferece-condicoes-especiais-para-quem-quer-comecar-a-faculdade-em-2027.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T16:04:00-03:00"
+  },
+  {
+   "t": "Donas de cabines de bronze passavam ideia de serviço legalizado nas redes sociais para atrair clientes, diz MP em Roraima",
+   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/15/donas-de-cabines-de-bronze-passavam-ideia-de-servico-legalizado-nas-redes-sociais-para-atrair-clientes-diz-mp-em-roraima.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T16:04:00-03:00"
+  },
+  {
+   "t": "Assista ao Top of Mind ao vivo",
+   "u": "https://g1.globo.com/am/amazonas/ao-vivo/assista-ao-top-of-mind-ao-vivo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T16:04:00-03:00"
+  },
+  {
    "t": "Em meio ao calor, Brasil supera 112 GW e bate recorde de demanda de energia",
    "u": "https://www.cnnbrasil.com.br/infra/em-meio-ao-calor-brasil-supera-112-gw-e-bate-recorde-de-demanda-de-energia/",
    "f": "CNN Brasil",
@@ -971,24 +1019,6 @@
    "dt": "2026-12-15T15:39:00-03:00"
   },
   {
-   "t": "Einstein informa pacientes que sofreu ataque hacker e teve dados obtidos",
-   "u": "https://www.cnnbrasil.com.br/nacional/brasil/einstein-informa-pacientes-que-sofreu-ataque-hacker-e-teve-dados-obtidos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T15:38:00-03:00"
-  },
-  {
-   "t": "Natal de Brilho de Maracanaú tem desfiles natalinos, shows de música gospel e programação cultural gratuita",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/15/natal-de-brilho-de-maracanau-tem-desfiles-natalinos-shows-de-musica-gospel-e-programacao-cultural-gratuita.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T15:38:00-03:00"
-  },
-  {
-   "t": "Obras avançam na orla de Santos e chegam à Avenida Ana Costa; veja o que muda",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/15/obras-revitalizacao-orla-santos-avenida-ana-costa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T15:38:00-03:00"
-  },
-  {
    "t": "Justiça determina internação de mulher suspeita de cravar faca no pescoço do marido em MG",
    "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/15/justica-determina-internacao-de-mulher-suspeita-de-cravar-faca-no-pescoco-do-marido-em-mg.ghtml",
    "f": "g1",
@@ -1001,40 +1031,10 @@
    "dt": "2026-12-15T15:38:00-03:00"
   },
   {
-   "t": "Jovens que morreram na barragem do Bitury estavam em barco improvisado, diz delegado",
-   "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/15/jovens-que-morreram-na-barragem-do-bitury-estavam-em-barco-improvisado-diz-delegado.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T15:36:00-03:00"
-  },
-  {
-   "t": "Ex-Corinthians e Palmeiras relembra tempos como coveiro: “Enterrei meu pai”",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/ex-corinthians-e-palmeiras-relembra-tempos-como-coveiro-enterrei-meu-pai/",
+   "t": "Einstein informa pacientes que sofreu ataque hacker e teve dados obtidos",
+   "u": "https://www.cnnbrasil.com.br/nacional/brasil/einstein-informa-pacientes-que-sofreu-ataque-hacker-e-teve-dados-obtidos/",
    "f": "CNN Brasil",
-   "dt": "2026-12-15T15:35:00-03:00"
-  },
-  {
-   "t": "Justiça autoriza feira livre de Aparecida a manter barracas montadas durante o período de Natal e Ano Novo",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/15/justica-autoriza-feira-livre-de-aparecida-a-manter-barracas-montadas-durante-o-periodo-de-natal-e-ano-novo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T15:35:00-03:00"
-  },
-  {
-   "t": "Fim da escala 6×1 pode elevar tarifa de ônibus de SP em até R$ 1,04",
-   "u": "https://www.cnnbrasil.com.br/infra/fim-da-escala-6x1-pode-elevar-tarifa-de-onibus-de-sp-em-ate-r-104/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T15:32:00-03:00"
-  },
-  {
-   "t": "Procurador-geral de Justiça é reconduzido ao comando do MPMT",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/procurador-geral-de-justica-e-reconduzido-ao-comando-do-mpmt.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T15:32:00-03:00"
-  },
-  {
-   "t": "Caminhão carregado com 3 mil litros de leite tomba em córrego e deixa motorista preso às ferragens em Juiz de Fora",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/15/caminhao-carregado-com-3-mil-litros-de-leite-tomba-em-corrego-e-deixa-motorista-preso-as-ferragens-em-juiz-de-fora.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T15:30:00-03:00"
+   "dt": "2026-12-15T15:38:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T16:08",
+ "fontes_vistas_em": "2026-12-15T16:15",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 16:08",
+  "em": "2026-12-15 16:15",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
