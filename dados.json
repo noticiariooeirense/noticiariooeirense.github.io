@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T23:00:00-03:00",
+ "atualizado": "2026-12-14T23:07:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,12 @@
  ],
  "nacional": [
   {
+   "t": "Análise: Lula faz contraponto aos EUA sem citar Trump em discurso no G20",
+   "u": "https://www.cnnbrasil.com.br/internacional/analise-lula-faz-contraponto-aos-eua-sem-citar-trump-em-discurso-no-g20/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T22:49:00-03:00"
+  },
+  {
    "t": "Sting lamenta morte do cacique Raoni e presta homenagem: 'Jamais será esquecido'",
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/sting-lamenta-morte-do-cacique-raoni-e-presta-homenagem-jamais-sera-esquecido.ghtml",
    "f": "g1",
@@ -885,6 +891,12 @@
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/apos-22-horas-incendio-segue-ativo-na-rua-25-de-marco-predio-corre-risco-de-novo-colapso.ghtml",
    "f": "g1",
    "dt": "2026-12-14T22:38:00-03:00"
+  },
+  {
+   "t": "Veto a delegados em gabinetes do STF acirra embate entre Gilmar e Mendonça",
+   "u": "https://www.cnnbrasil.com.br/politica/veto-a-delegados-em-gabinetes-do-stf-acirra-embate-entre-gilmar-e-mendonca/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T22:33:00-03:00"
   },
   {
    "t": "'A todo momento passava na nossa cabeça não voltar para casa', diz sobrevivente de naufrágio no RS",
@@ -1023,18 +1035,6 @@
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/14/onibus-do-brt-e-caminhao-de-lixo-batem-na-almirante-barroso-em-belem.ghtml",
    "f": "g1",
    "dt": "2026-12-14T21:36:00-03:00"
-  },
-  {
-   "t": "Linha 8-Diamante tem circulação parcialmente interrompida; 9-Esmeralda e 17-Ouro também já tiveram falhas nesta segunda",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/linha-8-diamante-tem-circulacao-parcialmente-interrompida-9-esmeralda-e-17-ouro-tambem-ja-tiveram-falhas-nesta-segunda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T21:35:00-03:00"
-  },
-  {
-   "t": "Análise: O que crises dos anos 2000 ensinam sobre possível bolha da IA",
-   "u": "https://www.cnnbrasil.com.br/economia/money/mercado/analise-o-que-crises-dos-anos-2000-ensinam-sobre-possivel-bolha-da-ia/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T21:32:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T23:00",
+ "fontes_vistas_em": "2026-12-14T23:07",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 23:00",
+  "em": "2026-12-14 23:07",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
