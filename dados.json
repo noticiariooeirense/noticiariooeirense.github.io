@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T19:14:00-03:00",
+ "atualizado": "2026-12-15T19:21:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -857,6 +857,72 @@
  ],
  "nacional": [
   {
+   "t": "Jovem de 26 anos morre após ser baleado por PM durante atendimento de ocorrência de surto no RS",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/15/jovem-morte-abordagem-pm-surto-rs.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:17:00-03:00"
+  },
+  {
+   "t": "Campanha de Popularização das Artes da Cena terá 39 espetáculos em Campinas; veja programação",
+   "u": "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/15/campanha-de-popularizacao-das-artes-da-cena-tera-39-espetaculos-em-campinas-veja-programacao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:16:00-03:00"
+  },
+  {
+   "t": "Justiça manda soltar suspeitos de ligação com PCC e tráfico de drogas no litoral de SP",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/15/justica-manda-soltar-suspeitos-de-ligacao-com-pcc-e-trafico-de-drogas-no-litoral-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:15:00-03:00"
+  },
+  {
+   "t": "Após vazamento de amônia, frigorífico é notificado por falta de alvará em cozinha e ambulatório em MT",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/apos-vazamento-de-amonia-frigorifico-e-notificado-por-falta-de-alvara-em-cozinha-e-ambulatorio-em-mt.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:15:00-03:00"
+  },
+  {
+   "t": "PM apreende mais de 1900 pinos de cocaína, em Piraí",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/15/pm-apreende-mais-de-1900-pinos-de-cocaina-em-pirai.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:14:00-03:00"
+  },
+  {
+   "t": "Incêndio destrói ônibus municipal no Barreiro, em BH",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/15/incendio-onibus-vale-do-jatoba-barreiro-bh.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:13:00-03:00"
+  },
+  {
+   "t": "RJ lidera 'mercado' de roubos de carros elétricos no país com quase 60% dos casos; estado tem apenas 7% da frota",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/rj-roubos-de-carros-eletricos-no-pais.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:13:00-03:00"
+  },
+  {
+   "t": "Casas de praia devem informar aumento de carga elétrica antes do veraneio no RN; veja orientações",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/15/casas-de-praia-devem-informar-aumento-de-carga-eletrica-antes-do-veraneio-no-rn-veja-orientacoes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:12:00-03:00"
+  },
+  {
+   "t": "Assista aos telejornais da TV Liberal",
+   "u": "https://g1.globo.com/pa/para/ao-vivo/assista-aos-telejornais-da-tv-liberal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:11:00-03:00"
+  },
+  {
+   "t": "Metrô Rio tem intervalos irregulares na Linha 2 após telhas caírem nos trilhos",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/metro-rio-tem-intervalos-irregulares-na-linha-2-apos-telhas-cairem-nos-trilhos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:10:00-03:00"
+  },
+  {
+   "t": "Governador e vice eleitos do Pará, Daniel Santos e Elayne D'Almeida, são diplomados junto com parlamentares",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/15/governador-e-vice-eleitos-do-para-daniel-santos-e-elayne-dalmeida-sao-diplomados-junto-com-parlamentares.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:09:00-03:00"
+  },
+  {
    "t": "Assista ao JRO2 desta terça-feira, 15",
    "u": "https://g1.globo.com/ro/rondonia/ao-vivo/assista-ao-jro2-desta-terca-feira-15.ghtml",
    "f": "g1",
@@ -867,6 +933,12 @@
    "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-boa-noite-espirito-santo.ghtml",
    "f": "g1",
    "dt": "2026-12-15T19:06:00-03:00"
+  },
+  {
+   "t": "Trump ameaça encerrar relações comerciais com países que geram déficit aos EUA",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/15/trump-fala-apos-encerramento-da-cupula-o-g20.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:05:00-03:00"
   },
   {
    "t": "OpenAI afirma que resolveu novo problema matemático de US$ 1 milhão",
@@ -903,6 +975,12 @@
    "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/15/fortes-chuvas-causam-alagamentos-e-queda-de-arvores-em-barra-do-pirai.ghtml",
    "f": "g1",
    "dt": "2026-12-15T18:59:00-03:00"
+  },
+  {
+   "t": "Assista ao BATV",
+   "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T18:57:00-03:00"
   },
   {
    "t": "Alcolumbre sinaliza votação da PEC do fim da reeleição ainda nesta semana",
@@ -957,84 +1035,6 @@
    "u": "https://g1.globo.com/pe/petrolina-regiao/ao-vivo/ao-vivo-assista-ao-gr2.ghtml",
    "f": "g1",
    "dt": "2026-12-15T18:49:00-03:00"
-  },
-  {
-   "t": "Siga o EPTV 2 Ribeirão e Franca",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:47:00-03:00"
-  },
-  {
-   "t": "Manchas de óleo são encontradas em João Pessoa e outros cinco municípios do Litoral da Paraíba",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/15/manchas-de-oleo-sao-encontradas-em-joao-pessoa-e-outros-cinco-municipios-do-litoral-da-paraiba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:47:00-03:00"
-  },
-  {
-   "t": "VÍDEO: Trump tenta encerrar reunião do G20, mas Lula pede a palavra",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/15/video-trump-tenta-encerrar-reuniao-do-g20-mas-lula-pede-a-palavra.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:47:00-03:00"
-  },
-  {
-   "t": "Alemão é preso no aeroporto ao tentar embarcar para a Europa com quase mil ninhos de formigas brasileiras",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/alemao-e-preso-no-aeroporto-ao-tentar-embarcar-para-a-europa-com-quase-mil-ninhos-de-formigas-brasileiras.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:46:00-03:00"
-  },
-  {
-   "t": "Waldir Teis renuncia à presidência do TCE-MT 47 dias após prisão de Sérgio Ricardo",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/waldir-teis-renuncia-a-presidencia-do-tce-mt-47-dias-apos-prisao-de-sergio-ricardo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:45:00-03:00"
-  },
-  {
-   "t": "Governo estima que rombo no BRB chega a quase R$ 30 bilhões",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-estima-que-rombo-no-brb-chega-a-quase-r-30-bilhoes/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T18:44:00-03:00"
-  },
-  {
-   "t": "Minerva Foods aprova aumento de capital social de R$ 3 mil",
-   "u": "https://www.cnnbrasil.com.br/agro/minerva-foods-aprova-aumento-de-capital-social-de-r-3-mil/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T18:42:00-03:00"
-  },
-  {
-   "t": "Funcionários chineses da BYD afirmam que colegas que protestaram no teto de fábrica da Bahia foram ameaçados",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/15/funcionarios-chineses-da-byd-afirmam-que-colegas-que-protestaram-no-teto-de-fabrica-da-bahia-foram-ameacados.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:41:00-03:00"
-  },
-  {
-   "t": "A um dia da mudança, mais da metade de acordos prevê escala 5x2",
-   "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/um-dia-da-mudanca-mais-da-metade-de-acordos-preve-escala-5x2",
-   "f": "Agência Brasil",
-   "dt": "2026-12-15T18:38:00-03:00"
-  },
-  {
-   "t": "Alerj aprova orçamento de 2027 do RJ e reduz previsão de déficit para R$ 12,29 bilhões",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/alerj-aprova-orcamento-de-2027-do-rj.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:38:00-03:00"
-  },
-  {
-   "t": "Senado aprova consolidação dos incentivos à indústria de reciclagem",
-   "u": "https://www.cnnbrasil.com.br/politica/senado-aprova-consolidacao-dos-incentivos-a-industria-de-reciclagem/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T18:37:00-03:00"
-  },
-  {
-   "t": "Homem é condenado a 41 anos de prisão por matar ex-mulher a facadas em Osvaldo Cruz",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/15/homem-e-condenado-a-41-anos-de-prisao-por-matar-ex-mulher-a-facadas-em-osvaldo-cruz.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:37:00-03:00"
-  },
-  {
-   "t": "Família Batista retoma comando da JBS com Wesley filho como CEO global",
-   "u": "https://www.cnnbrasil.com.br/agro/familia-batista-retoma-comando-da-jbs-com-wesley-filho-como-ceo-global/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T18:36:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T19:14",
+ "fontes_vistas_em": "2026-12-15T19:21",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 19:14",
+  "em": "2026-12-15 19:21",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
