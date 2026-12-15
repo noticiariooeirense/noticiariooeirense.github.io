@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T18:20:00-03:00",
+ "atualizado": "2026-12-15T18:27:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -857,6 +857,24 @@
  ],
  "nacional": [
   {
+   "t": "Vizinho é preso por estuprar menina após atraí-la para jogo em casa",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/15/vizinho-e-preso-por-estuprar-menina-apos-atrai-la-para-jogo-em-casa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T18:21:00-03:00"
+  },
+  {
+   "t": "Acreano morre após garrafa de álcool explodir enquanto acendia churrasqueira em Goiás",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/15/acreano-morre-apos-garrafa-de-alcool-explodir-enquanto-acendia-churrasqueira-em-goias.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T18:20:00-03:00"
+  },
+  {
+   "t": "Três pessoas são indiciadas pela Polícia Civil em caso de mutirão oftalmológico que deixou 30 pessoas cegas, em Campina Grande",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/15/tres-pessoas-indiciadas-policia-civilmutirao-oftalmologico-30-pessoas-cegas-campina-grande.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T18:19:00-03:00"
+  },
+  {
    "t": "Câmara de Aracaju aprova em 2ª votação PL que proíbe lavar calçadas com água potável",
    "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/15/camara-de-aracaju-aprova-em-2a-votacao-pl-que-proibe-lavar-calcadas-com-agua-potavel.ghtml",
    "f": "g1",
@@ -1017,24 +1035,6 @@
    "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/15/produtos-da-ceia-natalina-apresentam-variacao-de-preco-de-ate-r-40-em-campina-grande-segundo-procon.ghtml",
    "f": "g1",
    "dt": "2026-12-15T17:57:00-03:00"
-  },
-  {
-   "t": "Após questionamentos, concurso da Polícia Civil do AC é retificado e flexibiliza laudo para PCDs",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/15/apos-questionamentos-concurso-da-policia-civil-do-ac-e-retificado-e-flexibiliza-laudo-para-pcds.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T17:56:00-03:00"
-  },
-  {
-   "t": "Salários de governador, vice e secretários do Paraná terão aumento em 2027",
-   "u": "https://g1.globo.com/pr/parana/noticia/2026/12/15/salarios-de-governador-vice-e-secretarios-do-parana-terao-aumento-em-2027.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T17:55:00-03:00"
-  },
-  {
-   "t": "Suspeito foragido do Iapen morre em confronto policial em Laranjal do Jari",
-   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/15/suspeito-foragido-do-iapen-morre-em-confronto-policial-em-laranjal-do-jari.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T17:55:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T18:20",
+ "fontes_vistas_em": "2026-12-15T18:27",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 18:20",
+  "em": "2026-12-15 18:27",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
