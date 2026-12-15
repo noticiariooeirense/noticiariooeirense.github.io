@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T13:35:00-03:00",
+ "atualizado": "2026-12-15T13:40:00-03:00",
  "noticias": [
   {
    "c": "Região",
@@ -857,6 +857,12 @@
  ],
  "nacional": [
   {
+   "t": "Arqueólogos encontram conjunto de urnas funerárias tupi-guarani em Conceição dos Ouros",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/15/arqueologos-encontram-conjunto-de-urnas-funerarias-tupi-guarani-em-conceicao-dos-ouros.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T13:32:00-03:00"
+  },
+  {
    "t": "Três pessoas são presas em imóvel usado para falsificar cervejas em Paulínia",
    "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/15/tres-pessoas-sao-presas-em-imovel-usado-para-falsificar-cervejas-em-paulinia.ghtml",
    "f": "g1",
@@ -1029,12 +1035,6 @@
    "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/15/carro-bate-em-poste-e-fica-com-para-choque-destruido-no-litoral-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-15T13:00:00-03:00"
-  },
-  {
-   "t": "Suspeito de participar de homicídio de homem a tiros enquanto jogava sinuca é preso; câmera gravou crime",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/15/suspeito-homicidio-homem-sinuca.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:59:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T13:35",
+ "fontes_vistas_em": "2026-12-15T13:40",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 13:35",
+  "em": "2026-12-15 13:40",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
