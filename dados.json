@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T10:31:00-03:00",
+ "atualizado": "2026-12-15T10:37:00-03:00",
  "noticias": [
   {
    "c": "Região",
@@ -806,6 +806,13 @@
    "dt": "2026-12-15T10:09:00-03:00"
   },
   {
+   "t": "Duas pessoas morrem durante fortes chuvas no Paraná; casos envolvem carro que caiu em buraco e desabamento de parede",
+   "s": "Morador que registrou a erosão conversa ao vivo com Bom Dia Paraná Duas pessoas morreram devido às fortes chuvas registradas no Paraná, entre segunda (14) e...",
+   "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/15/carro-cai-buraco-rodovia-parana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T09:44:00-03:00"
+  },
+  {
    "t": "Amazônia Legal concentrou 84,5% de massacres rurais entre 1985 e 2022",
    "s": "Dos 58 massacres de trabalhadores rurais e indígenas que a Comissão Pastoral da Terra (CPT) registrou de 1985 a 2022, 49 (84,5% do total) ocorreram na Amazônia...",
    "u": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/amazonia-legal-concentrou-845-de-massacres-rurais-entre-1985-e-2022",
@@ -846,16 +853,57 @@
    "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/15/rs-alerta-temporais-granizo-inundacao.ghtml",
    "f": "g1",
    "dt": "2026-12-15T00:00:00-03:00"
-  },
-  {
-   "t": "Incêndio de grandes proporções atinge região da 25 de Março, em SP; acompanhe",
-   "s": "Incêndio de grandes proporções atinge região da 25 de Março, em SP; acompanhe Quatro imóveis foram atingidos pelas chamas e um prédio de sete andares corre...",
-   "u": "https://g1.globo.com/sp/sao-paulo/ao-vivo/fogo-25-marco.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T22:39:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "'Ele disse que estava com medo': amigo relata socorro a universitário que fraturou a coluna no mar de Vila Velha",
+   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/15/ele-disse-que-estava-com-medo-amigo-relata-socorro-a-universitario-que-fraturou-a-coluna-no-mar-de-vila-velha.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T10:34:00-03:00"
+  },
+  {
+   "t": "Em contraponto a Trump, Lula se reúne nesta terça com líderes do México e do Canadá no G20",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/15/encontro-trilateral-lula-sheinbaum-carney-g20-contraponto-trump.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T10:34:00-03:00"
+  },
+  {
+   "t": "Brasil, México e Canadá formarão grupo para combater a influência de Trump, diz agência",
+   "u": "https://g1.globo.com/economia/noticia/2026/12/15/brasil-mexico-canada-grupo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T10:33:00-03:00"
+  },
+  {
+   "t": "'Doutrinação' de crianças ucranianas pela Rússia viola o direito internacional, diz ONU",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/15/doutrinacao-de-criancas-ucranianas-pela-russia-viola-o-direito-internacional-diz-onu.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T10:32:00-03:00"
+  },
+  {
+   "t": "Cresol premia agricultores e professor com R$ 1 milhão",
+   "u": "https://g1.globo.com/pr/parana/especial-publicitario/cresol/guia-de-solucoes-financeiras/noticia/2026/12/15/cresol-premia-agricultores-e-professor-com-r-1-milhao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T10:32:00-03:00"
+  },
+  {
+   "t": "Após falhas, MP pede vistoria urgente nas linhas 8 e 9 para avaliar se ViaMobilidade pode continuar como concessionária",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/apos-falhas-mp-pede-vistoria-urgente-nas-linhas-8-e-9-para-avaliar-se-viamobilidade-pode-continuar-como-concessionaria.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T10:31:00-03:00"
+  },
+  {
+   "t": "Prefeitura de Montes Claros divulga programação do Réveillon 2027; confira as atrações",
+   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/15/prefeitura-de-montes-claros-divulga-programacao-do-reveillon-2027-confira-as-atracoes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T10:31:00-03:00"
+  },
+  {
+   "t": "Suspeito de matar sargento da PM em Fortaleza é preso em Caucaia",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/15/suspeito-de-matar-sargento-da-pm-em-fortaleza-e-preso-em-caucaia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T10:30:00-03:00"
+  },
   {
    "t": "Rio transborda, destrói estrada e deixa moradores ilhados em Guararema",
    "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/15/rio-transborda-destroi-estrada-e-deixa-moradores-ilhados-em-guararema.ghtml",
@@ -987,54 +1035,6 @@
    "u": "https://g1.globo.com/pr/parana/especial-publicitario/porto-a-porto/guia-do-vinho-e-da-gastronomia/noticia/2026/12/15/12-vinhos-premiados-em-2026-para-voce-provar.ghtml",
    "f": "g1",
    "dt": "2026-12-15T10:13:00-03:00"
-  },
-  {
-   "t": "PGR aponta suspeita de que Ibaneis recebeu dinheiro vivo de operador ligado a Vorcaro",
-   "u": "https://g1.globo.com/politica/blog/camila-bomfim/post/2026/12/15/pgr-aponta-suspeita-de-que-ibaneis-recebeu-dinheiro-vivo-de-operador-ligado-a-vorcaro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T10:12:00-03:00"
-  },
-  {
-   "t": "Alex Poatan entra para lista seleta de brasileiros do UFC após nocaute",
-   "u": "https://www.cnnbrasil.com.br/esportes/lutas/alex-poatan-entra-para-lista-seleta-de-brasileiros-do-ufc-apos-nocaute/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T10:10:00-03:00"
-  },
-  {
-   "t": "Idosa de 82 anos morre atropelada por moto a caminho de igreja em Vitória",
-   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/15/idosa-de-82-anos-morre-atropelada-por-moto-a-caminho-de-igreja-em-vitoria.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T10:10:00-03:00"
-  },
-  {
-   "t": "Coronel premiado por preservar o Pantanal é alvo da PF por suspeita de grilagem e negócios milionários",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/15/coronel-premiado-por-preservar-o-pantanal-e-alvo-da-pf-por-suspeita-de-grilagem-e-negocios-milionarios.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T10:09:00-03:00"
-  },
-  {
-   "t": "Operação contra gangues no Haiti deixou quase 300 mortos em nove dias, diz ONU",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/15/operacao-governamental-contra-gangues-no-haiti-deixa-quase-300-mortos-em-nove-dias.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T10:09:00-03:00"
-  },
-  {
-   "t": "Greve afeta circulação de ônibus em Belo Horizonte nesta terça (15)",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/greve-afeta-circulacao-de-onibus-em-belo-horizonte-nesta-terca-15/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T10:08:00-03:00"
-  },
-  {
-   "t": "Lula escolhe Paulo Pimenta para Ministério da Previdência, dizem aliados",
-   "u": "https://www.cnnbrasil.com.br/politica/lula-escolhe-paulo-pimenta-para-ministerio-da-previdencia-dizem-aliados/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T10:07:00-03:00"
-  },
-  {
-   "t": "Marina Silva volta a ser defendida para reassumir Meio Ambiente com morte de Raoni",
-   "u": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/15/marina-silva-volta-a-ser-defendida-para-reassumir-meio-ambiente-com-morte-de-raoni.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T10:07:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T10:31",
+ "fontes_vistas_em": "2026-12-15T10:37",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 10:31",
+  "em": "2026-12-15 10:37",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
