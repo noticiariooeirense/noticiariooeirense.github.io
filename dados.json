@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T08:37:00-03:00",
+ "atualizado": "2026-12-15T08:44:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,42 @@
  ],
  "nacional": [
   {
+   "t": "Cerca de 250 mil filhotes de tartarugas são soltos em berçário gigante na Amazônia",
+   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/15/cerca-de-250-mil-filhotes-de-tartarugas-sao-soltos-em-bercario-gigante-na-amazonia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T08:37:00-03:00"
+  },
+  {
+   "t": "Carro cai em cratera causada por vazamento de água na Zona Norte de Natal",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/15/carro-cai-em-cratera-causada-por-vazamento-de-agua-na-zona-norte-de-natal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T08:37:00-03:00"
+  },
+  {
+   "t": "Sete pessoas são presas durante operação contra organização criminosa em Picos",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/15/operacao-contra-organizacao-criminosa-pi.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T08:35:00-03:00"
+  },
+  {
+   "t": "Preço médio da ceia de Natal cai de R$ 486 para R$ 441 em Manaus, aponta pesquisa",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/15/preco-medio-da-ceia-de-natal-cai-de-r-486-para-r-441-em-manaus-aponta-pesquisa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T08:35:00-03:00"
+  },
+  {
+   "t": "PF cumpre mandado de busca e apreensão no Piauí durante nova fase de operação que investiga caso Master",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/15/pf-mandado-operacao-caso-master.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T08:34:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: Bom Dia Tocantins, de 15 de dezembro de 2026",
+   "u": "https://g1.globo.com/to/tocantins/edicao/2026/12/15/videos-bom-dia-tocantins-de-15-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T08:34:00-03:00"
+  },
+  {
    "t": "Após temporal, avenida em Ribeirão Preto, SP, é parcialmente interditada e exige atenção de motoristas",
    "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/15/apos-temporal-avenida-em-ribeirao-preto-sp-e-parcialmente-interditada-e-exige-atencao-de-motoristas.ghtml",
    "f": "g1",
@@ -995,46 +1031,10 @@
    "dt": "2026-12-15T08:13:00-03:00"
   },
   {
-   "t": "Operação mira facção que “comprou” testemunha em julgamento no RS",
-   "u": "https://www.cnnbrasil.com.br/nacional/sul/rs/operacao-mira-faccao-que-comprou-testemunha-em-julgamento-no-rs/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T08:12:00-03:00"
-  },
-  {
    "t": "Compras de final de ano devem movimentar cerca de R$ 870 milhões na economia de MT, diz pesquisa",
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/compras-de-final-de-ano-devem-movimentar-cerca-de-r-870-milhoes-na-economia-de-mt-diz-pesquisa.ghtml",
    "f": "g1",
    "dt": "2026-12-15T08:12:00-03:00"
-  },
-  {
-   "t": "Índia e EUA fecham acordo comercial com meta de US$ 500 bilhões até 2030",
-   "u": "https://g1.globo.com/economia/noticia/2026/12/15/india-e-eua-fecham-acordo-comercial-com-meta-de-us-500-bilhoes-ate-2030.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:11:00-03:00"
-  },
-  {
-   "t": "Banco Central aponta crescimento nas estimativas de inflação e volta a pregar firmeza para conter as pressões",
-   "u": "https://g1.globo.com/economia/noticia/2026/12/15/banco-central-aponta-crescimento-nas-estimativas-de-inflacao-e-volta-a-pregar-firmeza-para-conter-as-pressoes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:08:00-03:00"
-  },
-  {
-   "t": "Criminosos invadem clube de tiro e furtam armas na Zona Sul do Rio",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/criminosos-furtam-armas-na-zona-sul-do-rio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:07:00-03:00"
-  },
-  {
-   "t": "Análise: Mesmo com atritos comerciais, Xi recebe tratamento especial no G20",
-   "u": "https://www.cnnbrasil.com.br/internacional/analise-mesmo-com-atritos-comerciais-xi-recebe-tratamento-especial-no-g20/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T08:06:00-03:00"
-  },
-  {
-   "t": "PF investiga grilagem de terras avaliadas em R$ 86 milhões no Pantanal de MS",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/15/pf-investiga-grilagem-de-terras-avaliadas-em-r-86-milhoes-no-pantanal-de-ms.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:06:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T08:37",
+ "fontes_vistas_em": "2026-12-15T08:44",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 08:37",
+  "em": "2026-12-15 08:44",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
