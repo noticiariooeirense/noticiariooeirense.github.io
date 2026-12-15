@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T20:44:00-03:00",
+ "atualizado": "2026-12-15T20:51:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -857,10 +857,46 @@
  ],
  "nacional": [
   {
+   "t": "Mulher é carregada em canoa por rua alagada de Mogi das Cruzes",
+   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/15/mulher-e-carregada-em-canoa-por-rua-alagada-de-mogi-das-cruzes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T20:45:00-03:00"
+  },
+  {
+   "t": "Com prorrogação do Gás do Povo, Câmara aprova texto-base de MP que cria o Desenrola Brasil 3.0",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/15/com-prorrogacao-do-gas-do-povo-camara-aprova-mp-que-cria-o-desenrola-brasil-30.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T20:44:00-03:00"
+  },
+  {
+   "t": "Lula faz balanço após cúpula do G20 nos EUA",
+   "u": "https://www.cnnbrasil.com.br/internacional/lula-faz-balanco-apos-cupula-do-g20-nos-eua/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T20:43:00-03:00"
+  },
+  {
+   "t": "Justiça do Rio mantém prisão de suspeitos de assalto a mosteiro",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/justica-do-rio-mantem-prisao-de-suspeitos-de-assalto-a-mosteiro/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T20:37:00-03:00"
+  },
+  {
+   "t": "Mendonça pede parecer da PGR sobre R$ 2,2 bi disputados por Master e BRB",
+   "u": "https://www.cnnbrasil.com.br/politica/mendonca-pede-parecer-da-pgr-sobre-r-22-bi-disputados-por-master-e-brb/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T20:36:00-03:00"
+  },
+  {
    "t": "Filme produzido no Agreste de Pernambuco ganha quatro prêmios internacionais",
    "u": "https://g1.globo.com/pe/caruaru-regiao/2026/filme-produzido-no-agreste-de-pernambuco-ganha-quatro-premios-internacionais.ghtml",
    "f": "g1",
    "dt": "2026-12-15T20:36:00-03:00"
+  },
+  {
+   "t": "Cacique Raoni: saiba o que significava o adorno labial que líder utilizava",
+   "u": "https://www.cnnbrasil.com.br/nacional/brasil/cacique-raoni-saiba-o-que-significava-o-adorno-labial-que-lider-utilizava/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T20:35:00-03:00"
   },
   {
    "t": "Fenômenos climáticos extremos afetam nove em cada dez moradores da RMC, aponta Seade",
@@ -875,10 +911,22 @@
    "dt": "2026-12-15T20:33:00-03:00"
   },
   {
+   "t": "Itália condiciona apoio ao Brasil na UE à liberação de queijo Grana Padano",
+   "u": "https://www.cnnbrasil.com.br/agro/italia-condiciona-apoio-ao-brasil-na-ue-a-liberacao-de-queijo-grana-padano/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T20:32:00-03:00"
+  },
+  {
    "t": "Sargento da PM acusado de matar capitã Michele Leão Azevedo em BH vai a júri popular",
    "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/15/sargento-da-pm-acusado-de-matar-capita-michele-leao-azevedo-em-bh-vai-a-juri-popular.ghtml",
    "f": "g1",
    "dt": "2026-12-15T20:32:00-03:00"
+  },
+  {
+   "t": "Análise: com prazo curto, escala 5×2 exige aporte financeiro das empresas",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/analise-com-prazo-curto-escala-5x2-exige-aporte-financeiro-das-empresas/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T20:27:00-03:00"
   },
   {
    "t": "Cachorro vira 'transporte' para macaco durante passeio turístico em cidade do Amazonas; veja vídeo",
@@ -983,58 +1031,10 @@
    "dt": "2026-12-15T20:00:00-03:00"
   },
   {
-   "t": "Baixada Santista registra abertura de 65 mil empresas em 2026; veja cidades com mais negócios",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/15/baixada-santista-registra-abertura-de-65-mil-empresas-em-2026-veja-cidades-com-mais-negocios.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T19:59:00-03:00"
-  },
-  {
    "t": "Sem poder trabalhar e com dores, pacientes relatam longa espera por cirurgias de ortopedia pelo SUS em Campinas",
    "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/15/sem-poder-trabalhar-e-com-dores-pacientes-relatam-longa-espera-por-cirurgias-de-ortopedia-pelo-sus-em-campinas.ghtml",
    "f": "g1",
    "dt": "2026-12-15T19:59:00-03:00"
-  },
-  {
-   "t": "Mato Grosso deve produzir 16% mais etanol mesmo com safra menor de milho, prevê setor",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/mato-grosso-deve-produzir-16percent-mais-etanol-mesmo-com-safra-menor-de-milho-preve-setor.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T19:54:00-03:00"
-  },
-  {
-   "t": "Risco de queimadas cai em 15 cidades do Amapá, mas Santana segue em alerta",
-   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/15/risco-de-queimadas-cai-em-15-cidades-do-amapa-mas-santana-segue-em-alerta.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T19:53:00-03:00"
-  },
-  {
-   "t": "Hospital particulares suspendem atendimento para convênio de servidores do DF; sindicato aponta dívida de R$ 300 milhões do Inas",
-   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/15/hospital-particulares-suspendem-atendimento-para-convenio-de-servidores-do-df-sindicato-aponta-divida-de-r-300-milhoes-do-inas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T19:52:00-03:00"
-  },
-  {
-   "t": "Polícia investiga duas denúncias de estupro em haras de Tietê",
-   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/15/policia-investiga-duas-denuncias-de-estupro-em-haras-de-tiete.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T19:51:00-03:00"
-  },
-  {
-   "t": "Polícia localiza corpo de técnica de enfermagem desaparecida",
-   "u": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/15/policia-localiza-corpo-de-tecnica-de-enfermagem-desaparecida.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T19:51:00-03:00"
-  },
-  {
-   "t": "Fazendeiro se aproxima de erosão em rodovia para tirar foto e morre soterrado após novo deslizamento de terra no Paraná",
-   "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/15/fazendeiro-se-aproxima-de-erosao-em-rodovia-para-tirar-foto-e-morre-soterrado-apos-novo-deslizamento-de-terra-no-parana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T19:49:00-03:00"
-  },
-  {
-   "t": "Trump diz a líderes no G20 que está orgulhoso da guerra contra o Irã",
-   "u": "https://www.cnnbrasil.com.br/internacional/trump-diz-a-lideres-no-g20-que-esta-orgulhoso-da-guerra-contra-o-ira/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T19:48:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T20:44",
+ "fontes_vistas_em": "2026-12-15T20:51",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 20:44",
+  "em": "2026-12-15 20:51",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
