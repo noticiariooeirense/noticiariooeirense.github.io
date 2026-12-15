@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T18:12:00-03:00",
+ "atualizado": "2026-12-15T18:13:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -1031,9 +1031,9 @@
    "dt": "2026-12-15T17:45:00-03:00"
   },
   {
-   "t": "Pai e filho são presos com 8 kg de drogas em caminhão no interior de Roraima",
-   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/15/pai-e-filho-sao-presos-com-8-kg-de-drogas-em-caminhao-no-interior-de-roraima.ghtml",
-   "f": "g1",
+   "t": "Vídeo mostra deputado baiano jogando celular em quintal em ação",
+   "u": "https://www.cnnbrasil.com.br/nacional/brasil/video-mostra-deputado-baiano-jogando-celular-em-quintal-em-acao/",
+   "f": "CNN Brasil",
    "dt": "2026-12-15T17:44:00-03:00"
   }
  ],
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T18:12",
+ "fontes_vistas_em": "2026-12-15T18:13",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 18:12",
+  "em": "2026-12-15 18:13",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
