@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T21:51:00-03:00",
+ "atualizado": "2026-12-14T21:58:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -799,6 +799,13 @@
  "voz_t": "42e3f5dd10",
  "urgente": [
   {
+   "t": "Novo governo de Israel aprova instalação de inquérito sobre falhas de segurança nos atentados do Hamas em outubro de 2023",
+   "s": "Israel abre inquérito sobre falhas de segurança em atentado do Hamas O novo governo de Israel aprovou nesta segunda-feira (14) a instalação de um inquérito...",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/novo-governo-de-israel-aprova-instalacao-de-inquerito-sobre-falhas-de-seguranca-nos-atentados-do-hamas-em-outubro-de-2023.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T21:54:00-03:00"
+  },
+  {
    "t": "Estado pede desculpas pela chacina da Candelária e anuncia indenização",
    "s": "O Estado brasileiro pediu desculpas pela Chacina da Candelária, ocorrida em 1993, e por atentados contra sobreviventes.",
    "u": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/estado-pede-desculpas-pela-chacina-da-candelaria-e-anuncia-indenizacao",
@@ -846,16 +853,27 @@
    "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/nasa-esta-entre-as-80-vitimas-da-nova-onda-de-ataques-hackers-feitos-com-ia/",
    "f": "CNN Brasil",
    "dt": "2026-12-14T13:07:00-03:00"
-  },
-  {
-   "t": "Quem são os Beneditinos Adoradores, monges feitos reféns durante assalto na Gávea",
-   "s": "Os religiosos que foram feitos reféns durante um assalto a um mosteiro na Gávea, na Zona Sul do Rio, no último domingo (13), pertencem aos Beneditinos...",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/quem-sao-os-beneditinos-adoradores-monges-feitos-refens.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T12:52:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Novo governo de Israel aprova instalação de inquérito sobre falhas de segurança nos atentados do Hamas em outubro de 2023",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/novo-governo-de-israel-aprova-instalacao-de-inquerito-sobre-falhas-de-seguranca-nos-atentados-do-hamas-em-outubro-de-2023.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T21:54:00-03:00"
+  },
+  {
+   "t": "Vereador Cássio Fala Pira é condenado a 22 anos de prisão por crimes sexuais em Piracicaba",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/14/vereador-cassio-fala-pira-e-condenado-a-22-anos-de-prisao-por-crimes-sexuais-em-piracicaba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T21:52:00-03:00"
+  },
+  {
+   "t": "TRE-SE desaprova contas de campanha do senador Alessandro Vieira por despesa de R$ 320,71",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/14/desaprova-contas-campanha-senador-alessandro-vieira.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T21:50:00-03:00"
+  },
   {
    "t": "Gigantes da tecnologia pedem ao governo americano regras mais rígidas para garantir segurança no desenvolvimento da IA",
    "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/gigantes-da-tecnologia-pedem-ao-governo-americano-regras-mais-rigidas-para-garantir-seguranca-no-desenvolvimento-da-ia.ghtml",
@@ -1017,24 +1035,6 @@
    "u": "https://g1.globo.com/go/goias/transito/noticia/2026/12/14/motorista-e-preso-suspeito-de-espancar-mulher-a-socos-dentro-de-carro-em-rio-verde.ghtml",
    "f": "g1",
    "dt": "2026-12-14T20:41:00-03:00"
-  },
-  {
-   "t": "g1 vence prêmio de jornalismo com série de reportagens sobre exposição de dados sigilosos de crianças e adolescentes",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/g1-vence-premio-de-jornalismo-com-serie-de-reportagens-sobre-exposicao-de-dados-sigilosos-de-criancas-e-adolescentes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T20:38:00-03:00"
-  },
-  {
-   "t": "Estado pede desculpas pela chacina da Candelária e anuncia indenização",
-   "u": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/estado-pede-desculpas-pela-chacina-da-candelaria-e-anuncia-indenizacao",
-   "f": "Agência Brasil",
-   "dt": "2026-12-14T20:37:00-03:00"
-  },
-  {
-   "t": "MP aguarda novos depoimentos para decidir se denuncia padre investigado por abusos em Ribeirão Preto",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/14/mp-aguarda-novos-depoimentos-para-decidir-se-denuncia-padre-investigado-por-abusos-em-ribeirao-preto.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T20:37:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T21:51",
+ "fontes_vistas_em": "2026-12-14T21:58",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 21:51",
+  "em": "2026-12-14 21:58",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
