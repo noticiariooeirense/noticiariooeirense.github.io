@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T19:02:00-03:00",
+ "atualizado": "2026-12-15T19:07:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -857,6 +857,30 @@
  ],
  "nacional": [
   {
+   "t": "Marcos Rogério e Rodrigo Camargo são diplomados pelo TRE-RO",
+   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/15/marcos-rogerio-e-rodrigo-camargo-sao-diplomados-pelo-tre-ro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:01:00-03:00"
+  },
+  {
+   "t": "Mais de 2,5 mil pares de tênis são apreendidos por suspeita de falsificação em Rio Preto",
+   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/15/mais-de-25-mil-pares-de-tenis-sao-apreendidos-por-suspeita-de-falsificacao-em-rio-preto.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:01:00-03:00"
+  },
+  {
+   "t": "Tarcísio anuncia Ricardo Cavalli como novo secretário da Saúde; Adriana Liporoni e Afif Domingos seguem no governo",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/tarcisio-anuncia-ricardo-cavalli-como-novo-secretario-da-saude-adriana-liporoni-e-afif-domingos-seguem-no-governo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T18:59:00-03:00"
+  },
+  {
+   "t": "Fortes chuvas causam alagamentos e queda de árvores em Barra do Piraí",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/15/fortes-chuvas-causam-alagamentos-e-queda-de-arvores-em-barra-do-pirai.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T18:59:00-03:00"
+  },
+  {
    "t": "Alcolumbre sinaliza votação da PEC do fim da reeleição ainda nesta semana",
    "u": "https://www.cnnbrasil.com.br/politica/alcolumbre-sinaliza-votacao-da-pec-do-fim-da-reeleicao-ainda-nesta-semana/",
    "f": "CNN Brasil",
@@ -1007,34 +1031,10 @@
    "dt": "2026-12-15T18:34:00-03:00"
   },
   {
-   "t": "Mpox: Brasil se aproxima de 3 mil casos no ano; quatro mortes confirmadas",
-   "u": "https://www.cnnbrasil.com.br/nacional/brasil/mpox-brasil-se-aproxima-de-3-mil-casos-no-ano-quatro-mortes-confirmadas/",
-   "f": "CNN Brasil",
+   "t": "Justiça mantém prisão de assaltantes de mosteiro no Rio",
+   "u": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/justica-mantem-prisao-de-assaltantes-de-mosteiro-no-rio",
+   "f": "Agência Brasil",
    "dt": "2026-12-15T18:31:00-03:00"
-  },
-  {
-   "t": "Suspeito de extorquir vereador de Natal é preso após cobrar R$ 1 milhão e exigir cargos públicos",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/15/suspeito-de-extorquir-vereador-de-natal-e-preso-apos-cobrar-r-1-milhao-e-exigir-cargos-publicos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:31:00-03:00"
-  },
-  {
-   "t": "Presépio gigante de areia ganha cores e brilho no litoral de SP",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/15/presepio-gigante-de-areia-ganha-cores-e-brilho-no-litoral-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:30:00-03:00"
-  },
-  {
-   "t": "Jovem é detido por apropriação indébita de veículo na Via Dutra, em Itatiaia",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/15/jovem-e-detido-por-apropriacao-indebita-de-veiculo-na-via-dutra-em-itatiaia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:29:00-03:00"
-  },
-  {
-   "t": "Falsos policiais civis agridem mulher e roubam R$ 28 mil de casa no Pará",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/15/falsos-policiais-civis-agridem-mulher-e-roubam-r-28-mil-de-casa-no-para.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:27:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T19:02",
+ "fontes_vistas_em": "2026-12-15T19:07",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 19:02",
+  "em": "2026-12-15 19:07",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
