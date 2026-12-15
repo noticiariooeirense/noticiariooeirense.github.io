@@ -1,6 +1,38 @@
 {
- "atualizado": "2026-12-15T09:26:00-03:00",
+ "atualizado": "2026-12-15T09:34:00-03:00",
  "noticias": [
+  {
+   "c": "Polícia",
+   "lo": 1,
+   "d": "2026-12-15",
+   "h": "09h29",
+   "t": "Polícia cumpre mandados e apreende arma e drogas em Oeiras",
+   "s": "Uma operação conjunta das Polícias Civil e Militar do Piauí resultou na apreensão de uma arma de fogo, munições e porções de uma substância suspeita de ser",
+   "f": "Portal Integração",
+   "u": "https://portalintegracao.com.br/policia-cumpre-mandados-e-apreende-arma-e-drogas-em-oeiras/",
+   "k": "police",
+   "id": 160,
+   "p": "n/160-policia-cumpre-mandados-e-apreende-arma-e-drogas-em-oeiras.html",
+   "pi": "n/160-a2.jpg",
+   "ig": "n/160-ig.jpg",
+   "sv": "n/160.svg"
+  },
+  {
+   "c": "Polícia",
+   "lo": 1,
+   "d": "2026-12-15",
+   "h": "09h21",
+   "t": "Polícias Civil e Militar prendem homem e apreendem arma, munições e drogas em Oeiras",
+   "s": "Mandados de busca e apreensão foram cumpridos em imóveis de dois irmãos investigados por supostas ameaças com uso de arma de fogo.",
+   "f": "Mural da Vila",
+   "u": "https://www.muraldavila.com.br/noticias/policias-civil-e-militar-prendem-homem-e-apreendem-arma-municoes-e-drogas-em-oeiras-89278.html",
+   "k": "police",
+   "id": 159,
+   "p": "n/159-policias-civil-e-militar-prendem-homem-e-apreendem-arma-municoes-e-dro.html",
+   "pi": "n/159-a2.jpg",
+   "ig": "n/159-ig.jpg",
+   "sv": "n/159.svg"
+  },
   {
    "c": "Esporte",
    "lo": 0,
@@ -612,38 +644,6 @@
    "pi": "n/74-a2.jpg",
    "ig": "n/74-ig.jpg",
    "sv": "n/74.svg"
-  },
-  {
-   "c": "Cidade",
-   "lo": 1,
-   "d": "2026-12-10",
-   "h": "09h38",
-   "t": "Oeiras conquista três premiações estaduais da Undime Piauí",
-   "s": "Município levou o IV Prêmio Gestor Educador nos Anos Iniciais e nos Anos Finais, além do Selo VAAR 2026",
-   "f": "O Oeirense",
-   "u": "https://ooeirense.com.br/educacao/oeiras-conquista-tres-premiacoes-estaduais-da-undime-piaui",
-   "k": "build",
-   "id": 69,
-   "p": "n/69-oeiras-conquista-tres-premiacoes-estaduais-da-undime-piaui.html",
-   "pi": "n/69-a2.jpg",
-   "ig": "n/69-ig.jpg",
-   "sv": "n/69.svg"
-  },
-  {
-   "c": "Cidade",
-   "lo": 1,
-   "d": "2026-12-09",
-   "h": "18h49",
-   "t": "Município de Oeiras institui lei de prevenção e contenção de incêndios rurais",
-   "s": "Lei nº 2.092/2026 prevê mapear as áreas de maior risco, fazer campanhas nas comunidades e apoiar aceiros coletivos, inclusive com máquinas públicas",
-   "f": "O Oeirense",
-   "u": "https://ooeirense.com.br/gestao-municipal/oeiras-ganha-lei-para-prevenir-e-conter-incendios-rurais",
-   "k": "build",
-   "id": 67,
-   "p": "n/67-municipio-de-oeiras-institui-lei-de-prevencao-e-contencao-de-incendios.html",
-   "pi": "n/67-a2.jpg",
-   "ig": "n/67-ig.jpg",
-   "sv": "n/67.svg"
   }
  ],
  "agenda": [
@@ -681,7 +681,7 @@
     "2026-12-16",
     27,
     39,
-    "Sol com algumas nuvens",
+    "Sol com muitas nuvens",
     12
    ],
    [
@@ -694,14 +694,14 @@
    [
     "2026-12-18",
     26,
-    40,
+    39,
     "Garoa",
     52
    ],
    [
     "2026-12-19",
     26,
-    38,
+    39,
     "Garoa",
     43
    ]
@@ -795,9 +795,16 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612150837",
- "voz_t": "53a36ffc62",
+ "voz": "202612150932",
+ "voz_t": "4b63e48c5b",
  "urgente": [
+  {
+   "t": "Amazônia Legal concentrou 84,5% de massacres rurais entre 1985 e 2022",
+   "s": "Dos 58 massacres de trabalhadores rurais e indígenas que a Comissão Pastoral da Terra (CPT) registrou de 1985 a 2022, 49 (84,5% do total) ocorreram na Amazônia...",
+   "u": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/amazonia-legal-concentrou-845-de-massacres-rurais-entre-1985-e-2022",
+   "f": "Agência Brasil",
+   "dt": "2026-12-15T09:01:00-03:00"
+  },
   {
    "t": "Chuvas intensas na Flórida provocam inundações e risco de tornado",
    "s": "Tempestades severas acumularam até 102 mm provocando visibilidade reduzida e vias alagadas",
@@ -846,16 +853,93 @@
    "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/novo-governo-de-israel-aprova-instalacao-de-inquerito-sobre-falhas-de-seguranca-nos-atentados-do-hamas-em-outubro-de-2023.ghtml",
    "f": "g1",
    "dt": "2026-12-14T21:54:00-03:00"
-  },
-  {
-   "t": "Estado pede desculpas pela chacina da Candelária e anuncia indenização",
-   "s": "O Estado brasileiro pediu desculpas pela Chacina da Candelária, ocorrida em 1993, e por atentados contra sobreviventes.",
-   "u": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/estado-pede-desculpas-pela-chacina-da-candelaria-e-anuncia-indenizacao",
-   "f": "Agência Brasil",
-   "dt": "2026-12-14T20:37:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Conab reduz projeção para safra de grãos a 365,3 milhões de toneladas",
+   "u": "https://www.cnnbrasil.com.br/agro/conab-reduz-projecao-para-safra-de-graos-a-3653-milhoes-de-toneladas/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T09:30:00-03:00"
+  },
+  {
+   "t": "Justiça determina internação provisória de adolescente suspeito de tentar matar irmão com golpe de faca, em Campina Grande",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/15/justica-determina-internacao-provisoria-de-adolescente-suspeito-de-tentar-matar-irmao-com-golpe-de-faca-em-campina-grande.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T09:29:00-03:00"
+  },
+  {
+   "t": "Mãe e padrasto são indiciados por crimes sexuais contra adolescente de 13 anos em Bocaiuva",
+   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/15/mae-e-padrasto-sao-indiciados-por-crimes-sexuais-contra-adolescente-de-13-anos-em-bocaiuva.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T09:28:00-03:00"
+  },
+  {
+   "t": "Ataque separatista em mina no Paquistão paralisa projeto com os EUA",
+   "u": "https://www.cnnbrasil.com.br/internacional/ataque-separatista-em-mina-no-paquistao-paralisa-projeto-com-os-eua/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T09:28:00-03:00"
+  },
+  {
+   "t": "Estado deve indenizar em R$ 112 mil família baleada por policial militar durante festa de formatura no Ceará",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/15/estado-deve-indenizar-em-r-112-mil-familia-baleada-por-policial-militar-durante-festa-de-formatura-no-ceara.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T09:27:00-03:00"
+  },
+  {
+   "t": "Corpo de PRF morto por motociclista bêbado durante fiscalização é acompanhando por cortejo de viaturas e motos no Paraná",
+   "u": "https://g1.globo.com/pr/parana/noticia/2026/12/15/prf-morto-parana-cortejo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T09:25:00-03:00"
+  },
+  {
+   "t": "Novo governo da AfD na Alemanha prevê criar escritório de “remigração”",
+   "u": "https://www.cnnbrasil.com.br/internacional/novo-governo-da-afd-na-alemanha-preve-criar-escritorio-de-remigracao/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T09:24:00-03:00"
+  },
+  {
+   "t": "Incêndio atinge teto do Palácio Rio Branco, no Centro Histórico de Salvador",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/15/incendio-atinge-teto-do-palacio-rio-branco-no-centro-historico-de-salvador.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T09:24:00-03:00"
+  },
+  {
+   "t": "Vídeos mostram momentos antes da morte de chef chinês no metrô de NY",
+   "u": "https://www.cnnbrasil.com.br/internacional/videos-mostram-momentos-antes-da-morte-de-chef-chines-no-metro-de-ny/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T09:22:00-03:00"
+  },
+  {
+   "t": "Entenda suposta relação de Ibaneis Rocha com caso Master e veja o que dizem os relatórios da PF",
+   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/15/entenda-suposta-relacao-de-ibaneis-rocha-com-caso-master-e-veja-o-que-dizem-os-relatorios-da-pf.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T09:22:00-03:00"
+  },
+  {
+   "t": "Natal em Petrolina deve ter crescimento de 5% nas vendas, aponta CDL",
+   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/15/vendas-natal-petrolina-5.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T09:22:00-03:00"
+  },
+  {
+   "t": "Cadu Xavier anuncia Virgínia Ferreira na presidência da Caern; veja nova diretoria",
+   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/15/cadu-xavier-anuncia-virginia-ferreira-presidencia-caern-diretoria.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T09:20:00-03:00"
+  },
+  {
+   "t": "Corinthians encaminha primeiro contrato profissional de Miguel Moscardo",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/corinthians-encaminha-primeiro-contrato-profissional-de-miguel-moscardo/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T09:19:00-03:00"
+  },
+  {
+   "t": "Norte concentra apenas 4% dos médicos especialistas do país, aponta CFM",
+   "u": "https://www.cnnbrasil.com.br/saude/norte-concentra-apenas-4-dos-medicos-especialistas-do-pais-aponta-cfm/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T09:19:00-03:00"
+  },
   {
    "t": "Temporal alaga creche e deixa 64 crianças sem aula em Ribeirão Preto, SP",
    "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/15/temporal-alaga-creche-e-deixa-64-criancas-sem-aula-em-ribeirao-preto-sp.ghtml",
@@ -869,10 +953,22 @@
    "dt": "2026-12-15T09:18:00-03:00"
   },
   {
+   "t": "Sobrevivente de injeção letal nos EUA enfrenta disputa judicial",
+   "u": "https://www.cnnbrasil.com.br/internacional/sobrevivente-de-injecao-letal-nos-eua-enfrenta-disputa-judicial/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T09:17:00-03:00"
+  },
+  {
    "t": "VÍDEO: criminosos armados rendem família e jogam motorista no chão durante assalto no Sampaio, Zona Norte do Rio",
    "u": "https://g1.globo.com/rj/rio-de-janeiro/bom-dia-rio/noticia/2026/12/15/criminosos-armados-assalto-zona-norte-do-rio.ghtml",
    "f": "g1",
    "dt": "2026-12-15T09:17:00-03:00"
+  },
+  {
+   "t": "Equipes de resgate enfrentam ar tóxico para tentar salvar mineiros na Índia",
+   "u": "https://www.cnnbrasil.com.br/internacional/equipes-de-resgate-enfrentam-ar-toxico-para-tentar-salvar-mineiros-na-india/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T09:16:00-03:00"
   },
   {
    "t": "Homem é preso suspeito de estuprar criança de 10 anos em Timon",
@@ -899,6 +995,12 @@
    "dt": "2026-12-15T09:13:00-03:00"
   },
   {
+   "t": "PF faz operação contra esquema de fraudes bancárias na Caixa",
+   "u": "https://www.cnnbrasil.com.br/nacional/pf-faz-operacao-contra-esquema-de-fraudes-bancarias-na-caixa/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T09:12:00-03:00"
+  },
+  {
    "t": "'Esqueço a tristeza': idosas jogam GTA 6 em casa de repouso na França; VÍDEO",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/15/video-idosas-jogam-gta-6-casa-de-repouso-franca.ghtml",
    "f": "g1",
@@ -923,118 +1025,16 @@
    "dt": "2026-12-15T09:09:00-03:00"
   },
   {
+   "t": "Operação em SP apura fraude em licitações de medicamentos com prefeituras",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/operacao-em-sp-apura-fraude-em-licitacoes-de-medicamentos-com-prefeituras/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T09:06:00-03:00"
+  },
+  {
    "t": "Barriga de porco oriental vence o Festival Botecar 2026 em Juiz de Fora",
    "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/15/barriga-de-porco-oriental-vence-o-festival-botecar-2026-em-juiz-de-fora.ghtml",
    "f": "g1",
    "dt": "2026-12-15T09:04:00-03:00"
-  },
-  {
-   "t": "Adolescente de 17 anos é apreendido suspeito de matar jovem a facada no interior de SP",
-   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/15/adolescente-de-17-anos-e-apreendido-suspeito-de-matar-jovem-a-facada-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:03:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: Bom Dia Cidade Sul de Minas de terça-feira, 15 de dezembro de 2026",
-   "u": "https://g1.globo.com/mg/sul-de-minas/edicao/2026/12/15/videos-bom-dia-cidade-sul-de-minas-de-terca-feira-15-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:02:00-03:00"
-  },
-  {
-   "t": "MS decreta situação de emergência em todo o estado após meses de temporais e estragos causados pelas chuvas",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/15/ms-decreta-situacao-de-emergencia-em-todo-o-estado-apos-meses-de-temporais-e-estragos-causados-pelas-chuvas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:01:00-03:00"
-  },
-  {
-   "t": "Dólar abre em leve queda, com foco em ata do Copom e novos dados de emprego nos EUA",
-   "u": "https://g1.globo.com/economia/noticia/2026/12/15/dolar-ibovespa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:00:00-03:00"
-  },
-  {
-   "t": "Mais da metade dos médicos brasileiros é especialista, mas profissionais se concentram nas capitais, aponta CFM",
-   "u": "https://g1.globo.com/saude/noticia/2026/12/15/mais-da-metade-dos-medicos-brasileiros-e-especialista-mas-profissionais-se-concentram-nas-capitais-aponta-cfm.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:00:00-03:00"
-  },
-  {
-   "t": "Engenheiro usa drones para monitorar margens do Rio Acre e identifica mais de 100 pontos de risco; VÍDEO",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/15/engenheiro-usa-drones-para-monitorar-margens-do-rio-acre-e-identifica-mais-de-100-pontos-de-risco-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:00:00-03:00"
-  },
-  {
-   "t": "Polícia Civil deflagra operação contra comércio ilegal de explosivos na Paraíba",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/15/policia-civil-deflagra-operacao-contra-comercio-ilegal-de-explosivos-na-paraiba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:58:00-03:00"
-  },
-  {
-   "t": "China pode levar até 6 anos para liberar tecnologias já aprovadas no Brasil",
-   "u": "https://www.cnnbrasil.com.br/agro/china-pode-levar-ate-6-anos-para-liberar-tecnologias-ja-aprovadas-no-brasil/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T08:55:00-03:00"
-  },
-  {
-   "t": "Resumão diário #2265: Julgamento no STF sobre prazo da escala 5x2 termina hoje; Cacique Raoni é velado em MT; Após mais de 30 horas, incêndio na 25 de Março ainda não foi extinto; e mais",
-   "u": "https://g1.globo.com/podcast/resumao-diario/noticia/2026/12/15/resumao-diario-2265-julgamento-no-stf-sobre-prazo-da-escala-5x2-termina-hoje-cacique-raoni-e-velado-em-mt-apos-mais-de-30-horas-incendio-na-25-de-marco-ainda-nao-foi-extinto-e-mais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:55:00-03:00"
-  },
-  {
-   "t": "Funcionários chineses fazem novo protesto na fábrica da BYD na Bahia",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/15/funcionarios-chineses-fazem-novo-protesto-na-fabrica-da-byd-na-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:55:00-03:00"
-  },
-  {
-   "t": "Top of Mind 2026 premia hoje as marcas mais lembradas pelos consumidores de Manaus",
-   "u": "https://g1.globo.com/am/amazonas/amazonia-negocios/noticia/2026/12/15/top-of-mind-2026-premia-hoje-as-marcas-mais-lembradas-pelos-consumidores-de-manaus.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:55:00-03:00"
-  },
-  {
-   "t": "Suspeito de matar professor de ballet em estúdio é preso em Porto Alegre; VÍDEO mostra homem fugindo de prédio",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/15/suspeito-professor-ballet-porto-alegre-preso.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:53:00-03:00"
-  },
-  {
-   "t": "Vídeo: Passageiros ficam ilhados dentro de ônibus alagado durante temporal em SP; 16 são resgatados",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/video-passageiros-ficam-ilhados-dentro-de-onibus-alagado-durante-temporal-em-sp-16-sao-resgatados.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:53:00-03:00"
-  },
-  {
-   "t": "Auditor da Sefaz-RR é alvo de operação suspeito de cobrar propina para apagar dívidas de empresários",
-   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/15/auditor-da-sefaz-rr-e-empresario-operacao-propina-apagar-dividas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:53:00-03:00"
-  },
-  {
-   "t": "Site e app da Latam ficam fora do ar e geram reclamações nas redes; voos são cancelados",
-   "u": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/15/site-e-app-da-latam-ficam-fora-do-ar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:53:00-03:00"
-  },
-  {
-   "t": "Temporal provoca transbordamentos, derruba muros e alaga ruas em cidades do Alto Tietê",
-   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/15/temporal-provoca-transbordamentos-derruba-muros-e-alaga-ruas-em-cidades-do-alto-tiete.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:49:00-03:00"
-  },
-  {
-   "t": "Polícia prende suspeito de ser mandante do sequestro de diretor em Passo de Camaragibe",
-   "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/15/policia-prende-suspeito-de-ser-mandante-do-sequestro-de-diretor-em-passo-de-camaragibe.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:49:00-03:00"
-  },
-  {
-   "t": "Mulher morre em acidente grave na PA-275",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/15/mulher-morre-em-acidente-grave-na-pa-275.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:48:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T09:26",
+ "fontes_vistas_em": "2026-12-15T09:34",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 09:26",
+  "em": "2026-12-15 09:34",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
