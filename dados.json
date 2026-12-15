@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T19:21:00-03:00",
+ "atualizado": "2026-12-15T19:28:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -857,6 +857,48 @@
  ],
  "nacional": [
   {
+   "t": "Família de empresário que fingiu desaparecimento no ES é presa por esquema de pirâmide; prejuízo é de R$ 5 milhões",
+   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/15/familia-de-empresario-que-fingiu-desaparecimento-no-es-e-presa-por-esquema-de-piramide-prejuizo-e-de-r-5-milhoes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:25:00-03:00"
+  },
+  {
+   "t": "Jovem de 21 anos morre em acidente entre carro e moto no Bairro São Pedro, em Juiz de Fora",
+   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/15/jovem-de-21-anos-morre-em-acidente-entre-carro-e-moto-no-bairro-sao-pedro-em-juiz-de-fora.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:25:00-03:00"
+  },
+  {
+   "t": "Motociclista que atropelou e matou policial rodoviário durante fiscalização contra embriaguez ao volante é preso no Paraná",
+   "u": "https://g1.globo.com/pr/parana/noticia/2026/12/15/motociclista-matou-prf-parana-preso-fiscalizacao-embriaguez.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:24:00-03:00"
+  },
+  {
+   "t": "Chuva coloca Zonas Sul e Oeste de SP, além da Marginal Pinheiros em estado de atenção para alagamentos",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/chuva-coloca-zonas-sul-e-oeste-de-sp-alem-da-marginal-pinheiros-em-estado-de-atencao-para-alagamentos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:23:00-03:00"
+  },
+  {
+   "t": "Manicure deve ser indenizada após cliente desmarcar horário e a chamar de 'ladra' por não devolver taxa de reserva de horário",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/15/manicure-deve-ser-indenizada-apos-cliente-desmarcar-horario-e-a-chamar-de-ladra-por-nao-devolver-taxa-de-reserva-de-horario.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:21:00-03:00"
+  },
+  {
+   "t": "Senado aprova projeto que permite que lojas divulguem vídeos de furtos",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/15/senado-aprova-projeto-que-permite-que-lojas-divulguem-videos-de-furtos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:21:00-03:00"
+  },
+  {
+   "t": "Mulher morre e motorista fica em estado gravíssimo após carro bater em árvore na AMG-3215",
+   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/15/mulher-morre-e-motorista-fica-em-estado-gravissimo-apos-carro-bater-em-arvore-na-amg-3215.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:20:00-03:00"
+  },
+  {
    "t": "Jovem de 26 anos morre após ser baleado por PM durante atendimento de ocorrência de surto no RS",
    "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/15/jovem-morte-abordagem-pm-surto-rs.ghtml",
    "f": "g1",
@@ -905,6 +947,12 @@
    "dt": "2026-12-15T19:12:00-03:00"
   },
   {
+   "t": "Siga o EPTV 2 Ribeirão e Franca",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:11:00-03:00"
+  },
+  {
    "t": "Assista aos telejornais da TV Liberal",
    "u": "https://g1.globo.com/pa/para/ao-vivo/assista-aos-telejornais-da-tv-liberal.ghtml",
    "f": "g1",
@@ -921,6 +969,12 @@
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/15/governador-e-vice-eleitos-do-para-daniel-santos-e-elayne-dalmeida-sao-diplomados-junto-com-parlamentares.ghtml",
    "f": "g1",
    "dt": "2026-12-15T19:09:00-03:00"
+  },
+  {
+   "t": "G20: Trump exalta seu próprio governo e defende tarifaço após cúpula de líderes nos EUA",
+   "u": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:07:00-03:00"
   },
   {
    "t": "Assista ao JRO2 desta terça-feira, 15",
@@ -953,6 +1007,12 @@
    "dt": "2026-12-15T19:04:00-03:00"
   },
   {
+   "t": "AO VIVO: Assista ao JAC2 com Quésia Melo",
+   "u": "https://g1.globo.com/ac/acre/ao-vivo/ao-vivo-assista-ao-jac2-com-quesia-melo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:01:00-03:00"
+  },
+  {
    "t": "Marcos Rogério e Rodrigo Camargo são diplomados pelo TRE-RO",
    "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/15/marcos-rogerio-e-rodrigo-camargo-sao-diplomados-pelo-tre-ro.ghtml",
    "f": "g1",
@@ -975,66 +1035,6 @@
    "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/15/fortes-chuvas-causam-alagamentos-e-queda-de-arvores-em-barra-do-pirai.ghtml",
    "f": "g1",
    "dt": "2026-12-15T18:59:00-03:00"
-  },
-  {
-   "t": "Assista ao BATV",
-   "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:57:00-03:00"
-  },
-  {
-   "t": "Alcolumbre sinaliza votação da PEC do fim da reeleição ainda nesta semana",
-   "u": "https://www.cnnbrasil.com.br/politica/alcolumbre-sinaliza-votacao-da-pec-do-fim-da-reeleicao-ainda-nesta-semana/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T18:56:00-03:00"
-  },
-  {
-   "t": "Sul e Centro-Oeste concentram os desafios do agro com fim da escala 6×1",
-   "u": "https://www.cnnbrasil.com.br/agro/sul-e-centro-oeste-concentram-os-desafios-do-agro-com-fim-da-escala-6x1/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T18:56:00-03:00"
-  },
-  {
-   "t": "Foragido do MA é preso no PA suspeito de planejar atentado contra agente de segurança",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/15/foragido-do-ma-e-preso-no-pa-suspeito-de-planejar-atentado-contra-agente-de-seguranca.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:55:00-03:00"
-  },
-  {
-   "t": "Município com mais focos de calor no AM, Parintins fica sem apoio aéreo no combate a incêndios",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/15/municipio-com-mais-focos-de-calor-no-am-parintins-fica-sem-apoio-aereo-no-combate-a-incendios.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:52:00-03:00"
-  },
-  {
-   "t": "Trump discursa após encerramento da cúpula do G20; ASSISTA",
-   "u": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:52:00-03:00"
-  },
-  {
-   "t": "VÍDEO: ônibus pega fogo após árvore cair sobre fiação elétrica em Jundiaí",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/15/video-onibus-pega-fogo-apos-arvore-cair-sobre-fiacao-eletrica-em-jundiai.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:51:00-03:00"
-  },
-  {
-   "t": "STF põe fim ao pagamento do auxílio-transporte a membros do MPRJ",
-   "u": "https://www.cnnbrasil.com.br/politica/stf-poe-fim-ao-pagamento-do-auxilio-transporte-a-membros-do-mprj/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T18:50:00-03:00"
-  },
-  {
-   "t": "Volta Redonda registra caso de mpox em homem de 48 anos",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/15/volta-redonda-registra-caso-de-mpox-em-homem-de-48-anos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:50:00-03:00"
-  },
-  {
-   "t": "AO VIVO: Assista ao GR2",
-   "u": "https://g1.globo.com/pe/petrolina-regiao/ao-vivo/ao-vivo-assista-ao-gr2.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:49:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T19:21",
+ "fontes_vistas_em": "2026-12-15T19:28",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 19:21",
+  "em": "2026-12-15 19:28",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
