@@ -1,6 +1,22 @@
 {
- "atualizado": "2026-12-15T15:29:00-03:00",
+ "atualizado": "2026-12-15T15:30:00-03:00",
  "noticias": [
+  {
+   "c": "Cidade",
+   "lo": 1,
+   "d": "2026-12-15",
+   "h": "15h30",
+   "t": "Vila São José ganha reforço no abastecimento de água em Oeiras",
+   "s": "Cerca de 200 famílias do bairro Vila São José, em Oeiras, serão beneficiadas com o aumento de 50% na produção de água do poço que abastece a comunidade.",
+   "f": "Portal Integração",
+   "u": "https://portalintegracao.com.br/vila-sao-jose-ganha-reforco-no-abastecimento-de-agua-em-oeiras/",
+   "k": "water",
+   "id": 169,
+   "p": "n/169-vila-sao-jose-ganha-reforco-no-abastecimento-de-agua-em-oeiras.html",
+   "pi": "n/169-a2.jpg",
+   "ig": "n/169-ig.jpg",
+   "sv": "n/169.svg"
+  },
   {
    "c": "Esporte",
    "lo": 0,
@@ -628,22 +644,6 @@
    "pi": "n/83-a2.jpg",
    "ig": "n/83-ig.jpg",
    "sv": "n/83.svg"
-  },
-  {
-   "c": "Região",
-   "lo": 0,
-   "d": "2026-12-11",
-   "h": "11h00",
-   "t": "Cajazeiras do Piauí reúne comunidade em celebração aos 31 anos",
-   "s": "A população de Cajazeiras do Piauí participa, nesta semana, das comemorações pelos 31 anos de emancipação política do município.",
-   "f": "Portal Integração",
-   "u": "https://portalintegracao.com.br/cajazeiras-do-piaui-reune-comunidade-em-celebracao-aos-31-anos/",
-   "k": "build",
-   "id": 81,
-   "p": "n/81-cajazeiras-do-piaui-reune-comunidade-em-celebracao-aos-31-anos.html",
-   "pi": "n/81-a2.jpg",
-   "ig": "n/81-ig.jpg",
-   "sv": "n/81.svg"
   }
  ],
  "agenda": [
@@ -795,8 +795,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612151458",
- "voz_t": "13315afa1e",
+ "voz": "202612151530",
+ "voz_t": "8ed8e65b32",
  "urgente": [
   {
    "t": "Tiroteio na Cidade de Deus deixa 6 ônibus atravessados em ruas da comunidade; Rua Edgar Werneck está fechada",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T15:29",
+ "fontes_vistas_em": "2026-12-15T15:30",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 15:29",
+  "em": "2026-12-15 15:30",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
