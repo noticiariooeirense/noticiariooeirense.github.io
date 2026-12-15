@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T02:48:00-03:00",
+ "atualizado": "2026-12-15T02:55:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -971,6 +971,18 @@
    "dt": "2026-12-15T00:01:00-03:00"
   },
   {
+   "t": "Luta pela Amazônia, encontros com líderes mundiais, turnê com Sting: infográfico relembra trajetória de Raoni",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/infografico-trajetoria-de-raoni.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T00:00:00-03:00"
+  },
+  {
+   "t": "Queixas de operários chineses da BYD na BA incluem jornadas de 80 horas semanais, falta de 13º, atrasos salariais e assédio",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/15/queixas-de-operarios-chineses-da-byd-na-ba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T00:00:00-03:00"
+  },
+  {
    "t": "Bebê engasgado com milho de pipoca: por que menino precisou cruzar o país para retirar grão do pulmão?",
    "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/15/bebe-engasgado-milho-pipoca-por-que-cruzar-pais-retirar-grao-pulmao.ghtml",
    "f": "g1",
@@ -995,6 +1007,12 @@
    "dt": "2026-12-15T00:00:00-03:00"
   },
   {
+   "t": "Rio pode chegar a 40°C nesta terça-feira após entrar no nível 3 de calor",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/rio-nivel-calor.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T00:00:00-03:00"
+  },
+  {
    "t": "Último sorteio da Mega-Sena antes da Mega da Virada pode pagar R$ 16 milhões nesta terça; g1 transmite ao vivo",
    "u": "https://g1.globo.com/loterias/noticia/2026/12/15/ultimo-sorteio-da-mega-sena-antes-da-mega-da-virada-pode-pagar-r-16-milhoes-nesta-terca-g1-transmite-ao-vivo.ghtml",
    "f": "g1",
@@ -1015,24 +1033,6 @@
   {
    "t": "Família tem expectativa que bebê engasgado com milho de pipoca acorde nesta terça após extubação",
    "u": "https://g1.globo.com/ac/acre/noticia/2026/12/15/familia-tem-expectativa-que-bebe-engasgado-com-milho-de-pipoca-acorde-nesta-terca-apos-extubacao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T00:00:00-03:00"
-  },
-  {
-   "t": "STF deve concluir nesta terça julgamento que já tem maioria para validar Lei da Dosimetria",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/15/stf-deve-concluir-nesta-terca-julgamento-que-ja-tem-maioria-para-validar-lei-da-dosimetria.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T00:00:00-03:00"
-  },
-  {
-   "t": "De estátua gigante a garrafas d'água: Trump espalha imagem e marca pessoal pelo G20",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/15/de-estatua-gigante-a-garrafas-dagua-trump-espalha-imagem-e-marca-pessoal-pelo-g20.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T00:00:00-03:00"
-  },
-  {
-   "t": "Duas apostas que acertaram a quina da Mega-Sena no Paraná foram feitas na única lotérica da cidade",
-   "u": "https://g1.globo.com/pr/parana/noticia/2026/12/15/duas-apostas-que-acertaram-a-quina-da-mega-sena-no-parana-foram-feitas-na-unica-loterica-da-cidade.ghtml",
    "f": "g1",
    "dt": "2026-12-15T00:00:00-03:00"
   }
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T02:48",
+ "fontes_vistas_em": "2026-12-15T02:55",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 02:48",
+  "em": "2026-12-15 02:55",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
