@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T03:03:00-03:00",
+ "atualizado": "2026-12-15T03:10:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,18 @@
  ],
  "nacional": [
   {
+   "t": "VÍDEO: Motoristas se surpreendem com estreitamento em ponte no RS e alertam para perigo de acidentes",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/15/video-motoristas-se-surpreendem-com-estreitamento-em-ponte-no-rs-e-alertam-para-perigo-de-acidentes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T03:00:00-03:00"
+  },
+  {
+   "t": "Festa da firma: sou obrigado a participar? Veja como recusar o convite sem prejudicar a carreira",
+   "u": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/15/festa-da-firma-sou-obrigado-a-participar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T03:00:00-03:00"
+  },
+  {
    "t": "'Você começou a guerra', 'não estão combatendo nazistas': a reação dos líderes europeus a Putin no G20",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/15/voce-comecou-a-guerra-nao-estao-combatendo-nazistas-a-reacao-dos-lideres-europeus-a-putin-no-g20.ghtml",
    "f": "g1",
@@ -977,6 +989,24 @@
    "dt": "2026-12-15T00:01:00-03:00"
   },
   {
+   "t": "Crise do BRB: Durigan e Celina Leão se reúnem com Banco Central, Caixa e FGC nesta terça; possível solução é mantida em segredo",
+   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/15/crise-do-brb-durigan-e-celina-leao-se-reunem-com-banco-central-caixa-e-fgc-nesta-terca-possivel-solucao-e-mantida-em-segredo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T00:00:00-03:00"
+  },
+  {
+   "t": "Após casamento em jardim que ele mesmo criou, gari revela como transforma lixo em arte em Manaus: 'Tudo serve pra alguma coisa'",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/15/apos-casamento-em-jardim-que-ele-mesmo-criou-gari-revela-como-transforma-lixo-em-arte-em-manaus-tudo-serve-pra-alguma-coisa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T00:00:00-03:00"
+  },
+  {
+   "t": "Semana terá chuva acima de 300 mm no Sul e onda de calor em cinco estados; veja previsão",
+   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/15/semana-tera-chuva-acima-de-300-mm-no-sul-e-onda-de-calor-em-cinco-estados-veja-previsao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T00:00:00-03:00"
+  },
+  {
    "t": "Dublador do Homem-Formiga conta o que esperar do herói em 'Vingadores: Doutor Destino'",
    "u": "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/15/dublador-do-homem-formiga-conta-o-que-esperar-do-heroi-em-vingadores-doutor-destino.ghtml",
    "f": "g1",
@@ -989,50 +1019,20 @@
    "dt": "2026-12-15T00:00:00-03:00"
   },
   {
-   "t": "Queixas de operários chineses da BYD na BA incluem jornadas de 80 horas semanais, falta de 13º, atrasos salariais e assédio",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/15/queixas-de-operarios-chineses-da-byd-na-ba.ghtml",
+   "t": "Último sorteio da Mega-Sena antes da Mega da Virada pode pagar R$ 16 milhões nesta terça; g1 transmite ao vivo",
+   "u": "https://g1.globo.com/loterias/noticia/2026/12/15/ultimo-sorteio-da-mega-sena-antes-da-mega-da-virada-pode-pagar-r-16-milhoes-nesta-terca-g1-transmite-ao-vivo.ghtml",
    "f": "g1",
    "dt": "2026-12-15T00:00:00-03:00"
   },
   {
-   "t": "Bebê engasgado com milho de pipoca: por que menino precisou cruzar o país para retirar grão do pulmão?",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/15/bebe-engasgado-milho-pipoca-por-que-cruzar-pais-retirar-grao-pulmao.ghtml",
+   "t": "RS tem alerta para mais temporais, granizo e risco de inundação em diferentes regiões",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/15/rs-alerta-temporais-granizo-inundacao.ghtml",
    "f": "g1",
    "dt": "2026-12-15T00:00:00-03:00"
   },
   {
-   "t": "Mais da metade dos brasileiros fecha o mês sem dinheiro ou no vermelho, diz pesquisa",
-   "u": "https://g1.globo.com/economia/noticia/2026/12/15/mais-da-metade-dos-brasileiros-fecha-o-mes-sem-dinheiro-ou-no-vermelho-diz-pesquisa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T00:00:00-03:00"
-  },
-  {
-   "t": "STF deve concluir nesta terça julgamento que já tem maioria para validar Lei da Dosimetria",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/15/stf-deve-concluir-nesta-terca-julgamento-que-ja-tem-maioria-para-validar-lei-da-dosimetria.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T00:00:00-03:00"
-  },
-  {
-   "t": "De estátua gigante a garrafas d'água: Trump espalha imagem e marca pessoal pelo G20",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/15/de-estatua-gigante-a-garrafas-dagua-trump-espalha-imagem-e-marca-pessoal-pelo-g20.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T00:00:00-03:00"
-  },
-  {
-   "t": "Duas apostas que acertaram a quina da Mega-Sena no Paraná foram feitas na única lotérica da cidade",
-   "u": "https://g1.globo.com/pr/parana/noticia/2026/12/15/duas-apostas-que-acertaram-a-quina-da-mega-sena-no-parana-foram-feitas-na-unica-loterica-da-cidade.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T00:00:00-03:00"
-  },
-  {
-   "t": "Julgamento no STF sobre prazo para implementação da escala 5x2 termina nesta terça-feira; placar é de 4x0 por início na quarta",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T00:00:00-03:00"
-  },
-  {
-   "t": "Quem era Caio Vieira, cineasta mineiro que trabalhou com Marina Sena e morreu aos 30 anos",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/15/quem-era-caio-vieira-cineasta-mineiro-que-trabalhou-com-marina-sena-e-morreu-aos-30-anos.ghtml",
+   "t": "Excesso de chuva preocupa produtores de café e pode reduzir próxima safra no Sul de Minas",
+   "u": "https://g1.globo.com/mg/sul-de-minas/grao-sagrado/noticia/2026/12/15/excesso-de-chuva-preocupa-produtores-de-cafe-e-pode-reduzir-proxima-safra-no-sul-de-minas.ghtml",
    "f": "g1",
    "dt": "2026-12-15T00:00:00-03:00"
   }
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T03:03",
+ "fontes_vistas_em": "2026-12-15T03:10",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 03:03",
+  "em": "2026-12-15 03:10",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
