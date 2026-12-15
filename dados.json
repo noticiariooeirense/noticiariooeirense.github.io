@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T14:35:00-03:00",
+ "atualizado": "2026-12-15T14:36:00-03:00",
  "noticias": [
   {
    "c": "Região",
@@ -1025,15 +1025,15 @@
    "dt": "2026-12-15T14:01:00-03:00"
   },
   {
-   "t": "MCMV ganha tração na Faixa 4, mas ainda fica abaixo da estimativa",
-   "u": "https://www.cnnbrasil.com.br/infra/mcmv-ganha-tracao-na-faixa-4-e-atinge-6-mil-contratos-mensais-diz-ministro/",
+   "t": "Grêmio anuncia renovação de contrato do técnico Renato Gaúcho",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/gremio/gremio-anuncia-renovacao-de-contrato-do-tecnico-renato-gaucho/",
    "f": "CNN Brasil",
    "dt": "2026-12-15T14:00:00-03:00"
   },
   {
-   "t": "Professor do Amapá passa a integrar rede da Unesco com especialistas de 110 países",
-   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/15/professor-do-amapa-passa-a-integrar-rede-da-unesco-com-especialistas-de-110-paises.ghtml",
-   "f": "g1",
+   "t": "MCMV ganha tração na Faixa 4, mas ainda fica abaixo da estimativa",
+   "u": "https://www.cnnbrasil.com.br/infra/mcmv-ganha-tracao-na-faixa-4-e-atinge-6-mil-contratos-mensais-diz-ministro/",
+   "f": "CNN Brasil",
    "dt": "2026-12-15T14:00:00-03:00"
   }
  ],
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T14:35",
+ "fontes_vistas_em": "2026-12-15T14:36",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 14:35",
+  "em": "2026-12-15 14:36",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
