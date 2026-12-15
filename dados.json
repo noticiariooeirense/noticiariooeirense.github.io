@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T21:37:00-03:00",
+ "atualizado": "2026-12-14T21:44:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,30 @@
  ],
  "nacional": [
   {
+   "t": "Venezuela concede anistia a cerca de 1.200 pessoas",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/14/venezuela-concede-anistia-a-cerca-de-1200-pessoas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T21:42:00-03:00"
+  },
+  {
+   "t": "Lotofácil hoje: resultado do concurso 3854 e números sorteados",
+   "u": "https://g1.globo.com/loterias/lotofacil/noticia/2026/12/14/lotofacil-hoje-resultado-do-concurso-3854-e-numeros-sorteados.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T21:40:00-03:00"
+  },
+  {
+   "t": "Ônibus do BRT e caminhão de lixo batem na Almirante Barroso em Belém",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/14/onibus-do-brt-e-caminhao-de-lixo-batem-na-almirante-barroso-em-belem.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T21:36:00-03:00"
+  },
+  {
+   "t": "Linha 8-Diamante tem circulação parcialmente interrompida; 9-Esmeralda e 17-Ouro também já tiveram falhas nesta segunda",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/linha-8-diamante-tem-circulacao-parcialmente-interrompida-9-esmeralda-e-17-ouro-tambem-ja-tiveram-falhas-nesta-segunda.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T21:35:00-03:00"
+  },
+  {
    "t": "Idosa recebe primeira certidão de nascimento no Ceará após viver cerca de 70 anos sem documentos",
    "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/14/idosa-recebe-primeira-certidao-de-nascimento-no-ceara-apos-viver-cerca-de-70-anos-sem-documentos.ghtml",
    "f": "g1",
@@ -897,6 +921,12 @@
    "u": "https://g1.globo.com/sp/sao-paulo/ao-vivo/passageiros-caminham-pelos-trilhos-e-lotam-plataformas-apos-falha-na-linha-9-esmeralda-da-viamobilidade.ghtml",
    "f": "g1",
    "dt": "2026-12-14T21:12:00-03:00"
+  },
+  {
+   "t": "Assassinatos de crianças superam média global na América Latina",
+   "u": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/assassinatos-de-criancas-superam-media-global-na-america-latina",
+   "f": "Agência Brasil",
+   "dt": "2026-12-14T21:01:00-03:00"
   },
   {
    "t": "Unicef: Crianças são mortas na América Latina três vezes mais que no mundo",
@@ -1005,36 +1035,6 @@
    "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/14/menino-atropelado-por-caminhonete-enquanto-atravessava-avenida-morre-em-boa-vista.ghtml",
    "f": "g1",
    "dt": "2026-12-14T20:37:00-03:00"
-  },
-  {
-   "t": "Praia Grande recebe musical de Natal com apresentações gratuitas no Palácio das Artes",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/14/praia-grande-recebe-musical-de-natal-com-apresentacoes-gratuitas-no-palacio-das-artes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T20:34:00-03:00"
-  },
-  {
-   "t": "Estudante de Medicina morto a tiros em Taubaté recebe homenagem de universidade",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/14/estudante-de-medicina-morto-a-tiros-em-taubate-recebe-homenagem-de-universidade.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T20:34:00-03:00"
-  },
-  {
-   "t": "Câmara aprova em definitivo reforma da Previdência de Piracicaba; veja o que muda",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/14/camara-aprova-em-definitivo-reforma-da-previdencia-de-piracicaba-veja-o-que-muda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T20:22:00-03:00"
-  },
-  {
-   "t": "Rafael Fonteles anuncia mais 15 nomes para secretarias e órgãos do PI em 2027; veja lista",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/14/rafael-fonteles-nomes-governo-do-piaui.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T20:21:00-03:00"
-  },
-  {
-   "t": "Leonardo DiCaprio lamenta morte do Cacique Raoni: 'mundo perdeu um de seus mais corajosos defensores da vida na Terra'",
-   "u": "https://g1.globo.com/pop-arte/noticia/2026/12/14/leonardo-dicaprio-lamenta-morte-do-cacique-raoni-mundo-perdeu-um-de-seus-mais-corajosos-defensores-da-vida-na-terra.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T20:19:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T21:37",
+ "fontes_vistas_em": "2026-12-14T21:44",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 21:37",
+  "em": "2026-12-14 21:44",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
