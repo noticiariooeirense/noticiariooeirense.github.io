@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T13:07:00-03:00",
+ "atualizado": "2026-12-15T13:14:00-03:00",
  "noticias": [
   {
    "c": "Região",
@@ -857,6 +857,84 @@
  ],
  "nacional": [
   {
+   "t": "ACOMPANHA o 2º dia da cúpula do G20",
+   "u": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T13:11:00-03:00"
+  },
+  {
+   "t": "Calor extremo em cidade do PI dobra conta de luz, triplica procura por climatizadores e muda rotina de moradores",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/15/calor-extremo-cidade.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T13:11:00-03:00"
+  },
+  {
+   "t": "VÍDEO: Morador segura sucuri de 2,5 metros encontrada em bueiro até chegada dos Bombeiros em RR",
+   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/15/video-morador-segura-sucuri-de-25-metros-encontrada-em-bueiro-ate-chegada-dos-bombeiros-em-rr.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T13:11:00-03:00"
+  },
+  {
+   "t": "Operação investiga grupo suspeito de desviar aposentadoria e pensão de idosos em RO",
+   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/15/operacao-investiga-grupo-suspeito-de-desviar-aposentadoria-e-pensao-de-idosos-em-ro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T13:10:00-03:00"
+  },
+  {
+   "t": "Prestes a anunciar aumento da tarifa, gestão Nunes diz que mudança da escala 6x1 vai custar R$ 1 bi ao sistema de ônibus de SP",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/prestes-a-anunciar-aumento-da-tarifa-gestao-nunes-diz-que-mudanca-da-escala-6x1-vai-custar-r-1-bi-ao-sistema-de-onibus-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T13:09:00-03:00"
+  },
+  {
+   "t": "Polícia Federal realiza operação contra fraudes bancárias e cumpre mandados em Itapetininga",
+   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/15/policia-federal-realiza-operacao-contra-fraudes-bancarias-e-cumpre-mandados-em-itapetininga.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T13:08:00-03:00"
+  },
+  {
+   "t": "Irmão de Bruno, da dupla com Marrone, morreu antes de lançar música, diz parceiro de dupla",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/15/irmao-de-bruno-da-dupla-com-marrone-morreu-antes-de-lancar-musica-diz-amigo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T13:06:00-03:00"
+  },
+  {
+   "t": "TJ autoriza abertura de investigação criminal contra a prefeita de Bauru na Operação Cavalo de Troia",
+   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/15/tj-autoriza-abertura-de-investigacao-criminal-contra-a-prefeita-de-bauru-na-operacao-cavalo-de-troia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T13:03:00-03:00"
+  },
+  {
+   "t": "Estudante que morreu afogado na Barragem do Bitury iria se formar no ensino médio: ‘era o mais animado’, diz amiga",
+   "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/15/estudante-que-morreu-afogado-na-barragem-do-bitury-iria-se-formar-no-ensino-medio-era-o-mais-animado-diz-amiga.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T13:03:00-03:00"
+  },
+  {
+   "t": "Fiscalização apreende embarcação, redes e 119 quilos de peixes no 1º mês da Piracema no interior de SP",
+   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/15/fiscalizacao-apreende-embarcacao-redes-e-119-quilos-de-peixes-no-1o-mes-da-piracema-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T13:03:00-03:00"
+  },
+  {
+   "t": "Chuva causa alagamentos, prejuízos e interdições em Itaquaquecetuba",
+   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/15/chuva-causa-alagamentos-prejuizos-e-interdicoes-em-itaquaquecetuba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T13:02:00-03:00"
+  },
+  {
+   "t": "Técnica de enfermagem desaparece após sair de casa para conversar com ex-companheiro na Bahia",
+   "u": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/15/tecnica-de-enfermagem-desaparece-apos-sair-de-casa-para-conversar-com-ex-companheiro-na-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T13:02:00-03:00"
+  },
+  {
+   "t": "Jornalistas do Grupo Integração são vencedores do Prêmio Triângulo de Comunicação organizado pela UFU",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/15/jornalistas-do-grupo-integracao-sao-vencedores-do-premio-triangulo-de-comunicacao-organizado-pela-ufu.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T13:01:00-03:00"
+  },
+  {
    "t": "Assista ao Gazeta Meio Dia - edição regional",
    "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-gazeta-meio-dia-edicao-regional.ghtml",
    "f": "g1",
@@ -897,6 +975,12 @@
    "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv1.ghtml",
    "f": "g1",
    "dt": "2026-12-15T12:58:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: Jornal Anhanguera 1ª Edição desta terça-feira, 15 de dezembro de 2026",
+   "u": "https://g1.globo.com/go/goias/edicao/2026/12/15/videos-jornal-anhanguera-1-edicao-desta-terca-feira-15-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:57:00-03:00"
   },
   {
    "t": "Caminhão carregado com laranjas tomba e pega fogo na MGC-479",
@@ -951,90 +1035,6 @@
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/tiroteio-na-cidade-de-deus.ghtml",
    "f": "g1",
    "dt": "2026-12-15T12:50:00-03:00"
-  },
-  {
-   "t": "Policial, empresário e servidor público são alvos de operação que investiga morte de dono de rádio em Fortaleza",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/15/policial-empresario-e-servidor-publico-sao-alvos-de-operacao-que-investiga-morte-de-dono-de-radio-em-fortaleza.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:50:00-03:00"
-  },
-  {
-   "t": "Empresária morre após ser encontrada baleada dentro de apartamento em SC; polícia investiga circunstâncias",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/15/empresaria-morre-baleada-dentro-apartamento-sc-policia-investiga.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:48:00-03:00"
-  },
-  {
-   "t": "Ex de diarista jogada viva de penhasco de 100 metros vai a júri por oito crimes em MG",
-   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/15/ex-de-diarista-jogada-viva-de-penhasco-de-100-metros-vai-a-juri-por-oito-crimes-em-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:48:00-03:00"
-  },
-  {
-   "t": "De macaco com corrente dourada no pescoço a cobras: polícia desmantela tráfico de animais vendidos na internet",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/policia-desmantela-trafico-de-animais-vendidos-na-internet.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:47:00-03:00"
-  },
-  {
-   "t": "Fiocruz investiga possível contaminação da água após queimadas no Tapajós",
-   "u": "https://www.cnnbrasil.com.br/saude/fiocruz-investiga-possivel-contaminacao-da-agua-apos-queimadas-no-tapajos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T12:46:00-03:00"
-  },
-  {
-   "t": "Ex-BBB Felipe Prior ainda não teve mandado de prisão expedido pela Justiça após condenação definitiva a 8 anos por estupro, diz advogado",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/ex-bbb-felipe-prior-ainda-nao-teve-mandado-de-prisao-expedido-pela-justica-apos-condenacao-definitiva-a-8-anos-por-estupro-diz-advogado.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:42:00-03:00"
-  },
-  {
-   "t": "Santarém chega a 860 casos de intoxicação por fumaça e investiga 3 mortes",
-   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/15/santarem-chega-a-860-casos-de-intoxicacao-por-fumaca-e-investiga-3-mortes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:41:00-03:00"
-  },
-  {
-   "t": "Pai desaparece com filho de 4 anos após ameaçar matar criança em Campinas",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/15/pai-desaparece-com-filho-de-4-anos-apos-ameacar-matar-crianca-em-campinas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:41:00-03:00"
-  },
-  {
-   "t": "Tarcísio anuncia intervenção na ViaMobilidade após falhas recorrentes nas linhas 8-Diamante e 9-Esmeralda em SP",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/tarcisio-anuncia-intervencao-na-viamobilidade-apos-falhas-recorrentes-nas-linhas-8-diamante-e-9-esmeralda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:38:00-03:00"
-  },
-  {
-   "t": "Mosquitos com bactéria contra a dengue serão soltos em Maricá",
-   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/15/mosquitos-com-bacteria-contra-a-dengue-serao-soltos-em-marica.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:36:00-03:00"
-  },
-  {
-   "t": "Mulher que morreu em enxurrada em SP foi arrastada por 10 metros ao tentar ajudar amigas",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/mulher-que-morreu-em-enxurrada-em-sp-foi-arrastada-por-10-metros-ao-tentar-ajudar-amigas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:36:00-03:00"
-  },
-  {
-   "t": "Aliado de Nunes, João Jorge é eleito presidente da Câmara de SP e encerra comando do União Brasil",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/aliado-de-nunes-joao-jorge-e-eleito-presidente-da-camara-de-sp-e-encerra-comando-do-uniao-brasil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:35:00-03:00"
-  },
-  {
-   "t": "Policial militar é preso suspeito de aplicar golpes de R$ 1,85 milhão com falsos leilões de veículos na Bahia",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/15/policial-militar-e-preso-suspeito-de-aplicar-golpes-de-r-185-milhao-com-falsos-leiloes-de-veiculos-na-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:34:00-03:00"
-  },
-  {
-   "t": "Caminhão com produto químico tóxico e carro batem na MG-441, em Lajinha",
-   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/15/caminhao-com-produto-quimico-toxico-e-carro-batem-na-mg-441-em-lajinha.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:33:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T13:07",
+ "fontes_vistas_em": "2026-12-15T13:14",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 13:07",
+  "em": "2026-12-15 13:14",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
