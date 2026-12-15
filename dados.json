@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T04:25:00-03:00",
+ "atualizado": "2026-12-15T04:32:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,36 @@
  ],
  "nacional": [
   {
+   "t": "Como alerta numa noite de sábado impulsiona iniciativa de IA do Reino Unido",
+   "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/como-alerta-numa-noite-de-sabado-impulsiona-iniciativa-de-ia-do-reino-unido/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T04:10:00-03:00"
+  },
+  {
+   "t": "STF é visto como um tribunal político, e não de Justiça, diz especialista",
+   "u": "https://www.cnnbrasil.com.br/politica/stf-e-visto-como-um-tribunal-politico-e-nao-de-justica-diz-especialista/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T04:08:00-03:00"
+  },
+  {
+   "t": "Veja antes e depois de cratera gigante e entenda por que comprimento quase dobrou de tamanho na BA",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/15/veja-antes-e-depois-de-cratera-gigante-na-ba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T04:00:00-03:00"
+  },
+  {
+   "t": "'Tenho fé que podem encontrar meu marido com vida': famílias de pescadores desaparecidos relatam angústia após naufrágio",
+   "u": "https://g1.globo.com/fantastico/noticia/2026/12/15/tenho-fe-que-podem-encontrar-meu-marido-com-vida-familias-de-pescadores-desaparecidos-relatam-angustia-apos-naufragio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T04:00:00-03:00"
+  },
+  {
+   "t": "Senado deve votar hoje projeto que pune bancos por negar conta a políticos",
+   "u": "https://www.cnnbrasil.com.br/politica/senado-deve-votar-hoje-projeto-que-pune-bancos-por-negar-conta-a-politicos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T04:00:00-03:00"
+  },
+  {
    "t": "Árvore de crochê gigante e vila feita de garrafas PET dão vida ao Natal em cidade no interior de MG",
    "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/15/arvore-de-croche-gigante-e-vila-feita-de-garrafas-pet-dao-vida-ao-natal-em-cidade-no-interior-de-mg.ghtml",
    "f": "g1",
@@ -1005,36 +1035,6 @@
    "u": "https://g1.globo.com/mundo/noticia/2026/12/15/cidade-de-o-poderoso-chefao-quer-acabar-com-turismo-macabro-e-selfies-em-tumulos-de-mafiosos.ghtml",
    "f": "g1",
    "dt": "2026-12-15T04:00:00-03:00"
-  },
-  {
-   "t": "Mata Maravilha: entenda o projeto que prevê torres de 80 andares na Zona Portuária",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/mata-maravilha-entenda-o-projeto-que-preve-torres-de-80-andares-na-zona-portuaria.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T04:00:00-03:00"
-  },
-  {
-   "t": "Diretora de escola no ES que disse que cabelo de influenciadora iria 'assustar crianças' é indiciada por racismo",
-   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/15/diretora-de-escola-no-es-que-disse-que-cabelo-de-influenciadora-iria-assustar-criancas-e-indiciada-por-racismo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T04:00:00-03:00"
-  },
-  {
-   "t": "Veja antes e depois de cratera gigante e entenda por que comprimento quase dobrou de tamanho na BA",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/15/veja-antes-e-depois-de-cratera-gigante-na-ba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T04:00:00-03:00"
-  },
-  {
-   "t": "'Tenho fé que podem encontrar meu marido com vida': famílias de pescadores desaparecidos relatam angústia após naufrágio",
-   "u": "https://g1.globo.com/fantastico/noticia/2026/12/15/tenho-fe-que-podem-encontrar-meu-marido-com-vida-familias-de-pescadores-desaparecidos-relatam-angustia-apos-naufragio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T04:00:00-03:00"
-  },
-  {
-   "t": "Câmara busca consenso para definir últimas pautas do ano",
-   "u": "https://www.cnnbrasil.com.br/politica/camara-busca-consenso-para-definir-ultimas-pautas-do-ano/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T03:50:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T04:25",
+ "fontes_vistas_em": "2026-12-15T04:32",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 04:25",
+  "em": "2026-12-15 04:32",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
