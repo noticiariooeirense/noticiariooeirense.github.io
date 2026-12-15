@@ -1,6 +1,38 @@
 {
- "atualizado": "2026-12-15T09:55:00-03:00",
+ "atualizado": "2026-12-15T10:02:00-03:00",
  "noticias": [
+  {
+   "c": "Cidade",
+   "lo": 1,
+   "d": "2026-12-15",
+   "h": "09h57",
+   "t": "Jovem é encontrado sem vida após dois dias de buscas em Oeiras",
+   "s": "As buscas pelo jovem Wemerson Ferreira de Sousa terminaram na tarde desta segunda-feira (14), após seu corpo ser encontrado na região do povoado Barra do",
+   "f": "Portal Integração",
+   "u": "https://portalintegracao.com.br/jovem-e-encontrado-sem-vida-apos-dois-dias-de-buscas-em-oeiras/",
+   "k": "build",
+   "id": 161,
+   "p": "n/161-jovem-e-encontrado-sem-vida-apos-dois-dias-de-buscas-em-oeiras.html",
+   "pi": "n/161-a2.jpg",
+   "ig": "n/161-ig.jpg",
+   "sv": "n/161.svg"
+  },
+  {
+   "c": "Polícia",
+   "lo": 1,
+   "d": "2026-12-15",
+   "h": "09h44",
+   "t": "Jovem desaparecido é encontrado morto após acidente de moto na zona rural de Oeiras",
+   "s": "Wemerson Ferreira de Sousa foi localizado em um barranco na região da Barra do Mucambo, após cerca de 48 horas de buscas.",
+   "f": "Mural da Vila",
+   "u": "https://www.muraldavila.com.br/noticias/jovem-desaparecido-e-encontrado-morto-apos-acidente-de-moto-na-zona-rural-de-oeiras-89279.html",
+   "k": "road",
+   "id": 162,
+   "p": "n/162-jovem-desaparecido-e-encontrado-morto-apos-acidente-de-moto-na-zona-ru.html",
+   "pi": "n/162-a2.jpg",
+   "ig": "n/162-ig.jpg",
+   "sv": "n/162.svg"
+  },
   {
    "c": "Polícia",
    "lo": 1,
@@ -612,38 +644,6 @@
    "pi": "n/77-a2.jpg",
    "ig": "n/77-ig.jpg",
    "sv": "n/77.svg"
-  },
-  {
-   "c": "Região",
-   "lo": 0,
-   "d": "2026-12-11",
-   "h": "08h20",
-   "t": "Aeronave cai perto da Rodovia Transcerrados, em Uruçuí, e é encontrada sem ocupantes",
-   "s": "O avião caiu por volta das 20h20 de quinta-feira (10), perto da localidade Nova Santa Rosa, no Sul do Piauí.",
-   "f": "O Oeirense",
-   "u": "https://ooeirense.com.br/cidades/aeronave-cai-perto-da-rodovia-transcerrados-em-urucui-e-e-encontrada-sem-ocupantes",
-   "k": "road",
-   "id": 76,
-   "p": "n/76-aeronave-cai-perto-da-rodovia-transcerrados-em-urucui-e-e-encontrada-s.html",
-   "pi": "n/76-a2.jpg",
-   "ig": "n/76-ig.jpg",
-   "sv": "n/76.svg"
-  },
-  {
-   "c": "Educação",
-   "lo": 1,
-   "d": "2026-12-10",
-   "h": "21h06",
-   "t": "Oeiras recebe três premiações estaduais na área da educação em cerimônia realizada em Teresina",
-   "s": "Município foi contemplado em duas categorias do Prêmio Gestor Educador e com o Selo VAAR 2026, concedidos pela Undime Piauí",
-   "f": "Mural da Vila",
-   "u": "https://www.muraldavila.com.br/noticias/oeiras-recebe-tres-premiacoes-estaduais-na-area-da-educacao-em-cerimonia-realizada-em-teresina-89265.html",
-   "k": "school",
-   "id": 74,
-   "p": "n/74-oeiras-recebe-tres-premiacoes-estaduais-na-area-da-educacao-em-cerimon.html",
-   "pi": "n/74-a2.jpg",
-   "ig": "n/74-ig.jpg",
-   "sv": "n/74.svg"
   }
  ],
  "agenda": [
@@ -795,8 +795,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612150932",
- "voz_t": "4b63e48c5b",
+ "voz": "202612151000",
+ "voz_t": "64e456ef97",
  "urgente": [
   {
    "t": "Amazônia Legal concentrou 84,5% de massacres rurais entre 1985 e 2022",
@@ -857,16 +857,88 @@
  ],
  "nacional": [
   {
+   "t": "Investigada pela PF, servidora Tuca pede exoneração da Câmara",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/15/investigada-pela-pf-servidora-tuca-pede-exoneracao-da-camara.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T09:56:00-03:00"
+  },
+  {
+   "t": "Água do mar ou piscina? Entenda como o sal e o cloro afetam os cabelos",
+   "u": "https://g1.globo.com/pr/parana/especial-publicitario/h2o-evolution-h2o-evolution-tudo-comeca-na-cabeca/noticia/2026/12/15/agua-do-mar-ou-piscina-entenda-como-o-sal-e-o-cloro-afetam-os-cabelos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T09:56:00-03:00"
+  },
+  {
+   "t": "Com SP no foco, grupo de rap Racionais Mc’s lança EP inédito",
+   "u": "https://www.cnnbrasil.com.br/pop/musica/com-sp-no-foco-grupo-de-rap-racionais-mcs-lanca-ep-inedito/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T09:54:00-03:00"
+  },
+  {
+   "t": "Lula mira presidentes de partido para Esplanada por fidelidade no Congresso",
+   "u": "https://www.cnnbrasil.com.br/politica/lula-mira-presidentes-de-partido-para-esplanada-por-fidelidade-no-congresso/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T09:54:00-03:00"
+  },
+  {
+   "t": "Funcionária de supermercado é esfaqueada ao questionar furto de cerveja, e suspeito é preso com ajuda de IA; vídeo",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/15/funcionaria-de-supermercado-e-esfaqueada-ao-questionar-furto-de-cerveja-e-suspeito-e-preso-com-ajuda-de-ia-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T09:54:00-03:00"
+  },
+  {
+   "t": "VÍDEO: Jacaré-de-papo-amarelo morre após ser resgatado em oficina em Volta Redonda",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/15/jacare-de-papo-amarelo-morre-apos-ser-resgatado-em-oficina-em-volta-redonda.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T09:54:00-03:00"
+  },
+  {
+   "t": "Fachin reage a cobranças de parlamentares para incluir Judiciário em cortes de gastos",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/15/fachin-reage-a-cobrancas-de-parlamentares-para-incluir-judiciario-em-cortes-de-gastos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T09:53:00-03:00"
+  },
+  {
+   "t": "Homem foge após colocar fogo em casa e ameaçar companheira em Uberlândia",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/15/homem-foge-apos-colocar-fogo-em-casa-e-ameacar-companheira-em-uberlandia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T09:53:00-03:00"
+  },
+  {
    "t": "OAB abre processo ético contra advogado suspeito de agredir ex-noiva grávida no DF",
    "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/15/oab-processo-etico-contra-advogado-suspeito-de-agredir-ex-noiva-gravida-df.ghtml",
    "f": "g1",
    "dt": "2026-12-15T09:52:00-03:00"
   },
   {
+   "t": "Abate de bovinos cai 13,4% no Brasil, mas frangos e suínos batem recorde",
+   "u": "https://www.cnnbrasil.com.br/agro/abate-de-bovinos-cai-134-no-brasil-mas-frangos-e-suinos-batem-recorde/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T09:51:00-03:00"
+  },
+  {
+   "t": "Por que colocar um pedaço de papel alumínio no casaco virou mania na Europa durante o frio?",
+   "u": "https://www.cnnbrasil.com.br/curiosidades/por-que-colocar-um-pedaco-de-papel-aluminio-no-casaco-virou-mania-na-europa-durante-o-frio/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T09:48:00-03:00"
+  },
+  {
+   "t": "Petrobras recebe R$ 9,7 bi de programas de subvenção ao diesel e gasolina",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/petrobras-recebe-r-97-bi-de-programas-de-subvencao-ao-diesel-e-gasolina/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T09:46:00-03:00"
+  },
+  {
    "t": "Embraer entrega primeiro avião militar C-390 Millennium à Coreia do Sul",
    "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/15/embraer-entrega-primeiro-aviao-militar-c-390-millennium-a-coreia-do-sul.ghtml",
    "f": "g1",
    "dt": "2026-12-15T09:46:00-03:00"
+  },
+  {
+   "t": "Rooney diz que Bruno Fernandes e Rashford não deveriam mais jogar no United",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-ingles/rooney-diz-que-bruno-fernandes-e-rashford-nao-deveriam-mais-jogar-no-united/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T09:44:00-03:00"
   },
   {
    "t": "Jovens vinham de batizado religioso antes de barco virar em barragem de Belo Jardim",
@@ -917,6 +989,12 @@
    "dt": "2026-12-15T09:42:00-03:00"
   },
   {
+   "t": "IBGE prevê queda de 2% na safra de 2027, para 348, 9 milhões de toneladas",
+   "u": "https://www.cnnbrasil.com.br/agro/ibge-preve-queda-de-2-na-safra-de-2027-para-348-9-milhoes-de-toneladas/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T09:41:00-03:00"
+  },
+  {
    "t": "Tubarões-martelo são registrados em Fernando de Noronha; VÍDEO",
    "u": "https://g1.globo.com/pe/pernambuco/blog/viver-noronha/post/2026/12/15/tubaroes-martelo-sao-registrados-em-fernando-de-noronha-video.ghtml",
    "f": "g1",
@@ -957,84 +1035,6 @@
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/estou-chorando-de-exaustao-passageira-desabafa-apos-dificuldade-de-usar-linha-9-esmeralda-durante-falha-que-provocou-caos-em-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-15T09:34:00-03:00"
-  },
-  {
-   "t": "São José e outras duas cidades da região entram no painel de alertas do Cemaden após chuvas",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/15/sao-jose-e-outras-duas-cidades-da-regiao-entram-no-painel-de-alertas-do-cemaden-apos-chuvas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:33:00-03:00"
-  },
-  {
-   "t": "Bebê do Acre engasgado com milho de pipoca segue na UTI em SC se recuperando de procedimento que retirou grão",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/15/bebe-do-acre-engasgado-milho-de-pipoca-segue-na-uti.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:33:00-03:00"
-  },
-  {
-   "t": "Oito cidades do Leste de Minas estão entre as 100 do país com mais divórcios do que casamentos",
-   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/15/oito-cidades-do-leste-de-minas-estao-entre-as-100-do-pais-com-mais-divorcios-do-que-casamentos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:31:00-03:00"
-  },
-  {
-   "t": "Conab reduz projeção para safra de grãos a 365,3 milhões de toneladas",
-   "u": "https://www.cnnbrasil.com.br/agro/conab-reduz-projecao-para-safra-de-graos-a-3653-milhoes-de-toneladas/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T09:30:00-03:00"
-  },
-  {
-   "t": "Justiça determina internação provisória de adolescente suspeito de tentar matar irmão com golpe de faca, em Campina Grande",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/15/justica-determina-internacao-provisoria-de-adolescente-suspeito-de-tentar-matar-irmao-com-golpe-de-faca-em-campina-grande.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:29:00-03:00"
-  },
-  {
-   "t": "Mãe e padrasto são indiciados por crimes sexuais contra adolescente de 13 anos em Bocaiuva",
-   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/15/mae-e-padrasto-sao-indiciados-por-crimes-sexuais-contra-adolescente-de-13-anos-em-bocaiuva.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:28:00-03:00"
-  },
-  {
-   "t": "Ataque separatista em mina no Paquistão paralisa projeto com os EUA",
-   "u": "https://www.cnnbrasil.com.br/internacional/ataque-separatista-em-mina-no-paquistao-paralisa-projeto-com-os-eua/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T09:28:00-03:00"
-  },
-  {
-   "t": "Estado deve indenizar em R$ 112 mil família baleada por policial militar durante festa de formatura no Ceará",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/15/estado-deve-indenizar-em-r-112-mil-familia-baleada-por-policial-militar-durante-festa-de-formatura-no-ceara.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:27:00-03:00"
-  },
-  {
-   "t": "Corpo de PRF morto por motociclista bêbado durante fiscalização é acompanhando por cortejo de viaturas e motos no Paraná",
-   "u": "https://g1.globo.com/pr/parana/noticia/2026/12/15/prf-morto-parana-cortejo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:25:00-03:00"
-  },
-  {
-   "t": "Novo governo da AfD na Alemanha prevê criar escritório de “remigração”",
-   "u": "https://www.cnnbrasil.com.br/internacional/novo-governo-da-afd-na-alemanha-preve-criar-escritorio-de-remigracao/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T09:24:00-03:00"
-  },
-  {
-   "t": "Incêndio atinge teto do Palácio Rio Branco, no Centro Histórico de Salvador",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/15/incendio-atinge-teto-do-palacio-rio-branco-no-centro-historico-de-salvador.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:24:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: Bom Dia Rio de terça, 15 de dezembro de 2026",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/videos-bom-dia-rio/playlist/videos-bom-dia-rio-de-terca-15-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:23:00-03:00"
-  },
-  {
-   "t": "Entenda suposta relação de Ibaneis Rocha com caso Master e veja o que dizem os relatórios da PF",
-   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/15/entenda-suposta-relacao-de-ibaneis-rocha-com-caso-master-e-veja-o-que-dizem-os-relatorios-da-pf.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:22:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T09:55",
+ "fontes_vistas_em": "2026-12-15T10:02",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 09:55",
+  "em": "2026-12-15 10:02",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
