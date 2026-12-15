@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T20:01:00-03:00",
+ "atualizado": "2026-12-15T20:08:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -857,6 +857,18 @@
  ],
  "nacional": [
   {
+   "t": "Oposição pede que Celina Leão apure responsabilidade de Ibaneis no caso Master e vá à Justiça por bloqueio de bens e ressarcimento",
+   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/15/oposicao-pede-que-celina-leao-apure-responsabilidade-de-ibaneis-no-caso-master-e-va-a-justica-por-bloqueio-de-bens-e-ressarcimento.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T20:00:00-03:00"
+  },
+  {
+   "t": "Assista ao Top of Mind ao vivo",
+   "u": "https://g1.globo.com/am/amazonas/ao-vivo/assista-ao-top-of-mind-ao-vivo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T20:00:00-03:00"
+  },
+  {
    "t": "Baixada Santista registra abertura de 65 mil empresas em 2026; veja cidades com mais negócios",
    "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/15/baixada-santista-registra-abertura-de-65-mil-empresas-em-2026-veja-cidades-com-mais-negocios.ghtml",
    "f": "g1",
@@ -1001,6 +1013,18 @@
    "dt": "2026-12-15T19:30:00-03:00"
   },
   {
+   "t": "Brasil chega a quase 3 mil casos de mpox em 2026",
+   "u": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-chega-quase-3-mil-casos-de-mpox-em-2026",
+   "f": "Agência Brasil",
+   "dt": "2026-12-15T19:29:00-03:00"
+  },
+  {
+   "t": "Bolsa volta a cair e fecha no menor nível desde janeiro",
+   "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bolsa-volta-cair-e-fecha-no-menor-nivel-desde-janeiro",
+   "f": "Agência Brasil",
+   "dt": "2026-12-15T19:28:00-03:00"
+  },
+  {
    "t": "Mais de R$ 4,5 milhões: Prefeitura contrata Hospital Albert Einstein para consultoria e capacitar profissionais de unidades de saúde",
    "u": "https://g1.globo.com/go/goias/noticia/2026/12/15/mais-de-r-45-milhoes-prefeitura-contrata-hospital-albert-einstein-para-consultoria-e-capacitar-profissionais-de-unidades-de-saude.ghtml",
    "f": "g1",
@@ -1011,30 +1035,6 @@
    "u": "https://www.cnnbrasil.com.br/internacional/trump-defende-esforcos-para-cultivar-relacao-pessoal-com-xi-jinping/",
    "f": "CNN Brasil",
    "dt": "2026-12-15T19:27:00-03:00"
-  },
-  {
-   "t": "Família de empresário que fingiu desaparecimento no ES é presa por esquema de pirâmide; prejuízo é de R$ 5 milhões",
-   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/15/familia-de-empresario-que-fingiu-desaparecimento-no-es-e-presa-por-esquema-de-piramide-prejuizo-e-de-r-5-milhoes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T19:25:00-03:00"
-  },
-  {
-   "t": "Jovem de 21 anos morre em acidente entre carro e moto no Bairro São Pedro, em Juiz de Fora",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/15/jovem-de-21-anos-morre-em-acidente-entre-carro-e-moto-no-bairro-sao-pedro-em-juiz-de-fora.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T19:25:00-03:00"
-  },
-  {
-   "t": "EUA diz não estar preocupado com acordo entre Brasil, Canadá e México",
-   "u": "https://www.cnnbrasil.com.br/infra/eua-diz-nao-estar-preocupado-com-acordo-entre-brasil-canada-e-mexico/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T19:24:00-03:00"
-  },
-  {
-   "t": "Motociclista que atropelou e matou policial rodoviário durante fiscalização contra embriaguez ao volante é preso no Paraná",
-   "u": "https://g1.globo.com/pr/parana/noticia/2026/12/15/motociclista-matou-prf-parana-preso-fiscalizacao-embriaguez.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T19:24:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T20:01",
+ "fontes_vistas_em": "2026-12-15T20:08",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 20:01",
+  "em": "2026-12-15 20:08",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
