@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T19:28:00-03:00",
+ "atualizado": "2026-12-15T19:35:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -16,6 +16,23 @@
    "pi": "n/172-a2.jpg",
    "ig": "n/172-ig.jpg",
    "sv": "n/172.svg"
+  },
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-15",
+   "h": "18h30",
+   "t": "Clube de Xadrez Feminino oferece aulas gratuitas e aulão solidário no Bairro do Recife",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "Folha PE",
+   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeUFZUlFMRm1UTGRnUTlXcC1JcUh2MUFEc0tlSUJiRmNDVUVjSk5xWUthcnYyX1BITndIZHduUG8wdkNqVlVMaVItR2NnWGIyX3VGWW92cUZ5dDhqYXBqcUh6czdETHRnYlBERFY3Um1aS29CZ2lfSEd2Z3gwal9ZaWpKTUozYU0yTlJlVnExMnRDYk1Ed1Ntb3A4MFFTMHFuYUszUkVEUGo0WTk5QVl2Z1htWdIBtwFBVV95cUxPTU9EblFCQTloOWlqWkhMWDZ2SVk5TUpWU2NXOUJqOVJWMXdtSTF6dWtMTVVFTVlsVDZDMXJ4YnFjX0NKMi0tdmpId2xITXM5alJpaUZZSzlqUElwVHozUXk4em1wSUtaM2YtWjR1b19kWXczcHFRS2UtMzQwRVp3U2lyRjJyX25RR0ZfTHUxWjRZODhYYTBueHdQZ0hyLVE5dzFKaFd1V1gyeWRjdVExbWoxNUJXSFE?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 173,
+   "p": "n/173-clube-de-xadrez-feminino-oferece-aulas-gratuitas-e-aulao-solidario-no.html",
+   "pi": "n/173-a2.jpg",
+   "ig": "n/173-ig.jpg",
+   "sv": "n/173.svg"
   },
   {
    "c": "Educação",
@@ -307,23 +324,6 @@
    "pi": "n/149-a2.jpg",
    "ig": "n/149-ig.jpg",
    "sv": "n/149.svg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-15",
-   "h": "07h35",
-   "t": "Como Magnus Carlsen derrotou secretamente os jogadores de xadrez de rua de Nova Iorque",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "DAZN",
-   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPazBzR25MNTFtZlFYQmJhaGJWQWNzUTl4eHVGNnF2REt1U3RTR0xvXzIzVExTSXUtLVhLNDQ4Z3RTNkc1WkUzQk00UWV3NjlJWHJFMmZreVE0aHZqNGYxN0M0LWpvSldWUFJGUXRnYnFIandGamU2RnNSLUt6LWp6LXlQS1FDMzRkN1RJbGFldThwUGwyeDRqUDZtR0FCbEJMVDRhWXNQNl9DRTFBdFF0TnZkc0VxX095QlYxZGRqSnItYU5pMDI3a0hGdTNZalk2bW9ZLW53?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 150,
-   "p": "n/150-como-magnus-carlsen-derrotou-secretamente-os-jogadores-de-xadrez-de-ru.html",
-   "pi": "n/150-a2.jpg",
-   "ig": "n/150-ig.jpg",
-   "sv": "n/150.svg"
   },
   {
    "c": "Saúde",
@@ -857,6 +857,24 @@
  ],
  "nacional": [
   {
+   "t": "VÍDEOS: NE2 de terça-feira, 15 de dezembro de 2026",
+   "u": "https://g1.globo.com/pe/pernambuco/videos-ne2/playlist/videos-ne2-de-terca-feira-15-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:30:00-03:00"
+  },
+  {
+   "t": "Mais de R$ 4,5 milhões: Prefeitura contrata Hospital Albert Einstein para consultoria e capacitar profissionais de unidades de saúde",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/15/mais-de-r-45-milhoes-prefeitura-contrata-hospital-albert-einstein-para-consultoria-e-capacitar-profissionais-de-unidades-de-saude.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:28:00-03:00"
+  },
+  {
+   "t": "Trump defende esforços para cultivar relação pessoal com Xi Jinping",
+   "u": "https://www.cnnbrasil.com.br/internacional/trump-defende-esforcos-para-cultivar-relacao-pessoal-com-xi-jinping/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T19:27:00-03:00"
+  },
+  {
    "t": "Família de empresário que fingiu desaparecimento no ES é presa por esquema de pirâmide; prejuízo é de R$ 5 milhões",
    "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/15/familia-de-empresario-que-fingiu-desaparecimento-no-es-e-presa-por-esquema-de-piramide-prejuizo-e-de-r-5-milhoes.ghtml",
    "f": "g1",
@@ -867,6 +885,12 @@
    "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/15/jovem-de-21-anos-morre-em-acidente-entre-carro-e-moto-no-bairro-sao-pedro-em-juiz-de-fora.ghtml",
    "f": "g1",
    "dt": "2026-12-15T19:25:00-03:00"
+  },
+  {
+   "t": "EUA diz não estar preocupado com acordo entre Brasil, Canadá e México",
+   "u": "https://www.cnnbrasil.com.br/infra/eua-diz-nao-estar-preocupado-com-acordo-entre-brasil-canada-e-mexico/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T19:24:00-03:00"
   },
   {
    "t": "Motociclista que atropelou e matou policial rodoviário durante fiscalização contra embriaguez ao volante é preso no Paraná",
@@ -971,6 +995,12 @@
    "dt": "2026-12-15T19:09:00-03:00"
   },
   {
+   "t": "Vitória anuncia saída de Marinho, que faz crítica em despedida",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/vitoria/vitoria-anuncia-saida-de-marinho-que-faz-critica-em-despedida/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T19:08:00-03:00"
+  },
+  {
    "t": "G20: Trump exalta seu próprio governo e defende tarifaço após cúpula de líderes nos EUA",
    "u": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml",
    "f": "g1",
@@ -989,6 +1019,12 @@
    "dt": "2026-12-15T19:06:00-03:00"
   },
   {
+   "t": "Milei diz no G20 que Argentina não irá regulamentar IA de forma preventiva",
+   "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/milei-diz-no-g20-que-argentina-nao-ira-regulamentar-ia-de-forma-preventiva/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T19:05:00-03:00"
+  },
+  {
    "t": "Trump ameaça encerrar relações comerciais com países que geram déficit aos EUA",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/15/trump-fala-apos-encerramento-da-cupula-o-g20.ghtml",
    "f": "g1",
@@ -999,42 +1035,6 @@
    "u": "https://g1.globo.com/inovacao/noticia/2026/12/15/openai-afirma-que-resolveu-novo-problema-matematico-de-us-1-milhao.ghtml",
    "f": "g1",
    "dt": "2026-12-15T19:05:00-03:00"
-  },
-  {
-   "t": "MP recomenda suspensão de festas bancadas pela Prefeitura de Regente Feijó após decreto de situação de emergência",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/15/mp-recomenda-suspensao-de-festas-bancadas-pela-prefeitura-de-regente-feijo-apos-decreto-de-situacao-de-emergencia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T19:04:00-03:00"
-  },
-  {
-   "t": "AO VIVO: Assista ao JAC2 com Quésia Melo",
-   "u": "https://g1.globo.com/ac/acre/ao-vivo/ao-vivo-assista-ao-jac2-com-quesia-melo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T19:01:00-03:00"
-  },
-  {
-   "t": "Marcos Rogério e Rodrigo Camargo são diplomados pelo TRE-RO",
-   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/15/marcos-rogerio-e-rodrigo-camargo-sao-diplomados-pelo-tre-ro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T19:01:00-03:00"
-  },
-  {
-   "t": "Mais de 2,5 mil pares de tênis são apreendidos por suspeita de falsificação em Rio Preto",
-   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/15/mais-de-25-mil-pares-de-tenis-sao-apreendidos-por-suspeita-de-falsificacao-em-rio-preto.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T19:01:00-03:00"
-  },
-  {
-   "t": "Tarcísio anuncia Ricardo Cavalli como novo secretário da Saúde; Adriana Liporoni e Afif Domingos seguem no governo",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/tarcisio-anuncia-ricardo-cavalli-como-novo-secretario-da-saude-adriana-liporoni-e-afif-domingos-seguem-no-governo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:59:00-03:00"
-  },
-  {
-   "t": "Fortes chuvas causam alagamentos e queda de árvores em Barra do Piraí",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/15/fortes-chuvas-causam-alagamentos-e-queda-de-arvores-em-barra-do-pirai.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:59:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T19:28",
+ "fontes_vistas_em": "2026-12-15T19:35",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 19:28",
+  "em": "2026-12-15 19:35",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
