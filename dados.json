@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T21:10:00-03:00",
+ "atualizado": "2026-12-14T21:17:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -799,6 +799,13 @@
  "voz_t": "42e3f5dd10",
  "urgente": [
   {
+   "t": "Estado pede desculpas pela chacina da Candelária e anuncia indenização",
+   "s": "O Estado brasileiro pediu desculpas pela Chacina da Candelária, ocorrida em 1993, e por atentados contra sobreviventes.",
+   "u": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/estado-pede-desculpas-pela-chacina-da-candelaria-e-anuncia-indenizacao",
+   "f": "Agência Brasil",
+   "dt": "2026-12-14T20:37:00-03:00"
+  },
+  {
    "t": "Acidentes deixam quatro feridos e tumultuam trânsito na região do Industrial em Campo Grande",
    "s": "Veículo destruído após capotar na Avenida Duque de Caxias.",
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/acidentes-deixam-quatro-feridos-e-tumultuam-transito-na-regiao-do-industrial-em-campo-grande.ghtml",
@@ -846,16 +853,21 @@
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/quem-sao-os-beneditinos-adoradores-monges-feitos-refens.ghtml",
    "f": "g1",
    "dt": "2026-12-14T12:52:00-03:00"
-  },
-  {
-   "t": "Explosão em fábrica de produtos químicos em Salto completa 1 mês; relembre",
-   "s": "Incêndio com explosões em fábrica química de Salto completa um mês com duas mortes O incêndio de grande porte que atingiu uma fábrica de produtos químicos em...",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/14/explosao-fabrica-de-produtos-quimicos-em-salto-completa-1-mes-relembre.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T12:28:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Corpo ornamentado, choro e lamentos: como é o ritual fúnebre dos Kayapó, povo do cacique Raoni",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/corpo-ornamentado-choro-e-lamentos-como-e-o-ritual-funebre-dos-kayapo-povo-do-cacique-raoni.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T21:13:00-03:00"
+  },
+  {
+   "t": "Linha 9-Esmeralda da ViaMobilidade retoma circulação de trens após nova falha nesta segunda (14)",
+   "u": "https://g1.globo.com/sp/sao-paulo/ao-vivo/passageiros-caminham-pelos-trilhos-e-lotam-plataformas-apos-falha-na-linha-9-esmeralda-da-viamobilidade.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T21:12:00-03:00"
+  },
   {
    "t": "Trump transforma encontro do G20 em palco para enaltecer o próprio governo e a própria imagem",
    "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/trump-transforma-encontro-do-g20-em-palco-para-enaltecer-o-proprio-governo-e-a-propria-imagem.ghtml",
@@ -941,6 +953,12 @@
    "dt": "2026-12-14T20:38:00-03:00"
   },
   {
+   "t": "Estado pede desculpas pela chacina da Candelária e anuncia indenização",
+   "u": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/estado-pede-desculpas-pela-chacina-da-candelaria-e-anuncia-indenizacao",
+   "f": "Agência Brasil",
+   "dt": "2026-12-14T20:37:00-03:00"
+  },
+  {
    "t": "MP aguarda novos depoimentos para decidir se denuncia padre investigado por abusos em Ribeirão Preto",
    "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/14/mp-aguarda-novos-depoimentos-para-decidir-se-denuncia-padre-investigado-por-abusos-em-ribeirao-preto.ghtml",
    "f": "g1",
@@ -1017,24 +1035,6 @@
    "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/14/fiscalizacao-encontra-estruturas-precarias-e-falta-de-profissionais-em-abrigos-para-idosos-no-tocantins.ghtml",
    "f": "g1",
    "dt": "2026-12-14T20:10:00-03:00"
-  },
-  {
-   "t": "Não vamos incorporar o nós contra eles, diz CNI sobre críticas de Lula",
-   "u": "https://www.cnnbrasil.com.br/politica/nao-vamos-incorporar-o-nos-contra-eles-diz-cni-sobre-criticas-de-lula/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T20:07:00-03:00"
-  },
-  {
-   "t": "Peru declara emergência nacional por dengue, impulsionada pelo El Niño",
-   "u": "https://www.cnnbrasil.com.br/internacional/peru-declara-emergencia-nacional-por-dengue-impulsionada-pelo-el-nino/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T20:06:00-03:00"
-  },
-  {
-   "t": "Comerciante de 28 anos morre após ser esfaqueado durante briga no interior de SP",
-   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/14/comerciante-de-28-anos-morre-apos-ser-esfaqueado-durante-briga-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T20:05:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T21:10",
+ "fontes_vistas_em": "2026-12-14T21:17",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 21:10",
+  "em": "2026-12-14 21:17",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
