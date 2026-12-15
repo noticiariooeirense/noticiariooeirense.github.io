@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T06:22:00-03:00",
+ "atualizado": "2026-12-15T06:27:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,12 @@
  ],
  "nacional": [
   {
+   "t": "Linha 8-Diamante opera com velocidade reduzida e maiores intervalos, em razão da falha da noite anterior; Linha 9-Esmeralda também tem reflexos",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/linha-8-diamante-opera-com-velocidade-reduzida-e-maiores-intervalos-em-razao-da-falha-da-noite-anterior-linha-9-esmeralda-tambem-tem-reflexos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T06:19:00-03:00"
+  },
+  {
    "t": "Mais de 130 ex-funcionários da PixBet denunciam atraso no pagamento de rescisões na PB",
    "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/15/mais-de-130-ex-funcionarios-da-pixbet-denunciam-atraso-no-pagamento-de-rescisoes-na-pb.ghtml",
    "f": "g1",
@@ -1029,12 +1035,6 @@
    "u": "https://www.cnnbrasil.com.br/nacional/nordeste/ce/juri-de-acusado-pelas-mortes-de-gege-e-paca-deve-comecar-nesta-terca-15/",
    "f": "CNN Brasil",
    "dt": "2026-12-15T04:44:00-03:00"
-  },
-  {
-   "t": "Réveillon em Ilhabela terá shows em quatro praias da cidade e queima de fogos; veja a programação",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/15/reveillon-em-ilhabela-tera-shows-em-quatro-praias-da-cidade-e-queima-de-fogos-veja-a-programacao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T04:30:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T06:22",
+ "fontes_vistas_em": "2026-12-15T06:27",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 06:22",
+  "em": "2026-12-15 06:27",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
