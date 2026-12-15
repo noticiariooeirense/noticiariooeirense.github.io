@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T04:53:00-03:00",
+ "atualizado": "2026-12-15T05:00:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -799,6 +799,13 @@
  "voz_t": "42e3f5dd10",
  "urgente": [
   {
+   "t": "Aviões colidem em pista de aeroporto de Nova York e deixam três feridos",
+   "s": "Caudas das aeronaves se chocaram durante a madrugada no JFK; passageiros foram retirados dos aviões e levados ao terminal",
+   "u": "https://www.cnnbrasil.com.br/internacional/avioes-colidem-em-pista-de-aeroporto-de-nova-york-e-deixam-tres-feridos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T04:58:00-03:00"
+  },
+  {
    "t": "RS tem alerta para mais temporais, granizo e risco de inundação em diferentes regiões",
    "s": "Chuva no RS Jeff Botega/Agência RBS O Rio Grande do Sul segue atento às condições climáticas severas que atuam sobre o estado.",
    "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/15/rs-alerta-temporais-granizo-inundacao.ghtml",
@@ -846,16 +853,27 @@
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/onibus-tomba-em-sao-goncalo-e-deixa-feridos-na-rj-104.ghtml",
    "f": "g1",
    "dt": "2026-12-14T16:05:00-03:00"
-  },
-  {
-   "t": "Google lança assistente do Gemini que destaca e-mails urgentes e organiza a agenda",
-   "s": "DeepSeek, ChatGPT e Gemini: qual é a melhor inteligência artificial?",
-   "u": "https://g1.globo.com/tecnologia/noticia/2026/12/14/google-ia-email.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T15:54:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Aviões colidem em pista de aeroporto de Nova York e deixam três feridos",
+   "u": "https://www.cnnbrasil.com.br/internacional/avioes-colidem-em-pista-de-aeroporto-de-nova-york-e-deixam-tres-feridos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T04:58:00-03:00"
+  },
+  {
+   "t": "Júri de acusado pelas mortes de Gegê e Paca deve começar nesta terça (15)",
+   "u": "https://www.cnnbrasil.com.br/nacional/nordeste/ce/juri-de-acusado-pelas-mortes-de-gege-e-paca-deve-comecar-nesta-terca-15/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T04:44:00-03:00"
+  },
+  {
+   "t": "Vorcaro depõe à PF nesta terça (15) sobre relação com Jaques no caso Master",
+   "u": "https://www.cnnbrasil.com.br/politica/vorcaro-depoe-a-pf-nesta-terca-15-sobre-relacao-com-jaques-no-caso-master/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T04:30:00-03:00"
+  },
   {
    "t": "Como alerta numa noite de sábado impulsiona iniciativa de IA do Reino Unido",
    "u": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/como-alerta-numa-noite-de-sabado-impulsiona-iniciativa-de-ia-do-reino-unido/",
@@ -1017,24 +1035,6 @@
    "u": "https://g1.globo.com/fantastico/noticia/2026/12/15/como-a-interpol-usa-tecnologia-para-combater-crimes-e-solucionar-casos-de-desaparecimento.ghtml",
    "f": "g1",
    "dt": "2026-12-15T04:00:00-03:00"
-  },
-  {
-   "t": "Mulher esfaqueia marido nas costas e alega legítima defesa ao ser presa em MG",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/15/mulher-esfaqueia-marido-nas-costas-e-alega-legitima-defesa-ao-ser-presa-em-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T04:00:00-03:00"
-  },
-  {
-   "t": "Pescador decide abandonar o mar após sobreviver a naufrágio no RS: 'Não quero mais'",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/15/pescador-decide-abandonar-o-mar-apos-sobreviver-a-naufragio-no-rs.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T04:00:00-03:00"
-  },
-  {
-   "t": "De Sting a 'Avatar': relembre como o cacique Raoni marcou a cultura pop",
-   "u": "https://g1.globo.com/pop-arte/noticia/2026/12/15/de-sting-a-avatar-relembre-como-o-cacique-raoni-marcou-a-cultura-pop.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T04:00:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T04:53",
+ "fontes_vistas_em": "2026-12-15T05:00",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 04:53",
+  "em": "2026-12-15 05:00",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
