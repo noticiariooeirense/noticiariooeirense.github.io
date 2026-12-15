@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T20:00:00-03:00",
+ "atualizado": "2026-12-15T20:01:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -857,6 +857,18 @@
  ],
  "nacional": [
   {
+   "t": "Baixada Santista registra abertura de 65 mil empresas em 2026; veja cidades com mais negócios",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/15/baixada-santista-registra-abertura-de-65-mil-empresas-em-2026-veja-cidades-com-mais-negocios.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:59:00-03:00"
+  },
+  {
+   "t": "Sem poder trabalhar e com dores, pacientes relatam longa espera por cirurgias de ortopedia pelo SUS em Campinas",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/15/sem-poder-trabalhar-e-com-dores-pacientes-relatam-longa-espera-por-cirurgias-de-ortopedia-pelo-sus-em-campinas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:59:00-03:00"
+  },
+  {
    "t": "Mato Grosso deve produzir 16% mais etanol mesmo com safra menor de milho, prevê setor",
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/mato-grosso-deve-produzir-16percent-mais-etanol-mesmo-com-safra-menor-de-milho-preve-setor.ghtml",
    "f": "g1",
@@ -933,6 +945,12 @@
    "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
    "f": "g1",
    "dt": "2026-12-15T19:41:00-03:00"
+  },
+  {
+   "t": "5×2 entra em vigor com dúvidas e insegurança jurídica, diz CNI",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/5x2-entra-em-vigor-com-duvidas-e-inseguranca-juridica-diz-cni/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T19:40:00-03:00"
   },
   {
    "t": "‘Território vivo, povo em luta’: Semana Chico Mendes debate sobre o futuro da Amazônia no Acre",
@@ -1017,24 +1035,6 @@
    "u": "https://g1.globo.com/pr/parana/noticia/2026/12/15/motociclista-matou-prf-parana-preso-fiscalizacao-embriaguez.ghtml",
    "f": "g1",
    "dt": "2026-12-15T19:24:00-03:00"
-  },
-  {
-   "t": "Chuva coloca Zonas Sul e Oeste de SP, além da Marginal Pinheiros em estado de atenção para alagamentos",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/chuva-coloca-zonas-sul-e-oeste-de-sp-alem-da-marginal-pinheiros-em-estado-de-atencao-para-alagamentos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T19:23:00-03:00"
-  },
-  {
-   "t": "Manicure deve ser indenizada após cliente desmarcar horário e a chamar de 'ladra' por não devolver taxa de reserva de horário",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/15/manicure-deve-ser-indenizada-apos-cliente-desmarcar-horario-e-a-chamar-de-ladra-por-nao-devolver-taxa-de-reserva-de-horario.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T19:21:00-03:00"
-  },
-  {
-   "t": "Senado aprova projeto que permite que lojas divulguem vídeos de furtos",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/15/senado-aprova-projeto-que-permite-que-lojas-divulguem-videos-de-furtos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T19:21:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T20:00",
+ "fontes_vistas_em": "2026-12-15T20:01",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 20:00",
+  "em": "2026-12-15 20:01",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
