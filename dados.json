@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T03:57:00-03:00",
+ "atualizado": "2026-12-15T04:04:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,42 @@
  ],
  "nacional": [
   {
+   "t": "Câmara busca consenso para definir últimas pautas do ano",
+   "u": "https://www.cnnbrasil.com.br/politica/camara-busca-consenso-para-definir-ultimas-pautas-do-ano/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T03:50:00-03:00"
+  },
+  {
+   "t": "Brasil, México e Canadá querem depender menos dos EUA, avalia especialista",
+   "u": "https://www.cnnbrasil.com.br/internacional/brasil-mexico-e-canada-querem-depender-menos-dos-eua-avalia-especialista/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T03:41:00-03:00"
+  },
+  {
+   "t": "STF conclui hoje análise da 5×2 a um dia da transição para nova jornada",
+   "u": "https://www.cnnbrasil.com.br/politica/stf-conclui-hoje-analise-da-5x2-a-um-dia-da-transicao-para-nova-jornada/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T03:40:00-03:00"
+  },
+  {
+   "t": "Pré-qualificação da OMS: entenda como funciona e o que muda para as vacinas",
+   "u": "https://www.cnnbrasil.com.br/saude/pre-qualificacao-da-oms-entenda-como-funciona-e-o-que-muda-para-as-vacinas/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T03:37:00-03:00"
+  },
+  {
+   "t": "Enem 2026: reaplicação da prova acontece nesta semana; saiba tudo",
+   "u": "https://www.cnnbrasil.com.br/educacao/enem-2026-reaplicacao-da-prova-acontece-nesta-semana-saiba-tudo/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T03:33:00-03:00"
+  },
+  {
+   "t": "Lula tenta conter desgaste antes de anunciar novos ministros",
+   "u": "https://www.cnnbrasil.com.br/politica/lula-tenta-conter-desgaste-antes-de-anunciar-novos-ministros/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T03:30:00-03:00"
+  },
+  {
    "t": "Coreia do Norte revisará planos nucleares e aponta Japão como alvo",
    "u": "https://www.cnnbrasil.com.br/internacional/coreia-do-norte-revisara-planos-nucleares-e-aponta-japao-como-alvo/",
    "f": "CNN Brasil",
@@ -999,42 +1035,6 @@
    "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/15/a-gente-quer-que-ele-seja-preso-diz-irma-de-jovem-assassinada-por-irmao-apos-denuncia-de-tentativa-estupro.ghtml",
    "f": "g1",
    "dt": "2026-12-15T00:01:00-03:00"
-  },
-  {
-   "t": "Queixas de operários chineses da BYD na BA incluem jornadas de 80 horas semanais, falta de 13º, atrasos salariais e assédio",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/15/queixas-de-operarios-chineses-da-byd-na-ba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T00:00:00-03:00"
-  },
-  {
-   "t": "Bebê engasgado com milho de pipoca: por que menino precisou cruzar o país para retirar grão do pulmão?",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/15/bebe-engasgado-milho-pipoca-por-que-cruzar-pais-retirar-grao-pulmao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T00:00:00-03:00"
-  },
-  {
-   "t": "Mais da metade dos brasileiros fecha o mês sem dinheiro ou no vermelho, diz pesquisa",
-   "u": "https://g1.globo.com/economia/noticia/2026/12/15/mais-da-metade-dos-brasileiros-fecha-o-mes-sem-dinheiro-ou-no-vermelho-diz-pesquisa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T00:00:00-03:00"
-  },
-  {
-   "t": "Julgamento no STF sobre prazo para implementação da escala 5x2 termina nesta terça-feira; placar é de 4x0 por início na quarta",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T00:00:00-03:00"
-  },
-  {
-   "t": "Quem era Caio Vieira, cineasta mineiro que trabalhou com Marina Sena e morreu aos 30 anos",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/15/quem-era-caio-vieira-cineasta-mineiro-que-trabalhou-com-marina-sena-e-morreu-aos-30-anos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T00:00:00-03:00"
-  },
-  {
-   "t": "RS tem alerta para mais temporais, granizo e risco de inundação em diferentes regiões",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/15/rs-alerta-temporais-granizo-inundacao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T00:00:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T03:57",
+ "fontes_vistas_em": "2026-12-15T04:04",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 03:57",
+  "em": "2026-12-15 04:04",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
