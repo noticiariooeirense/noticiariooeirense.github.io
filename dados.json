@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T10:10:00-03:00",
+ "atualizado": "2026-12-15T10:17:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -799,6 +799,13 @@
  "voz_t": "64e456ef97",
  "urgente": [
   {
+   "t": "Operação contra gangues no Haiti deixou quase 300 mortos em nove dias, diz ONU",
+   "s": "Cerca de 300 pessoas morreram e 150 ficaram feridas no Haiti entre 2 e 10 de dezembro em uma ampla ofensiva das autoridades contra as gangues que controlavam...",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/15/operacao-governamental-contra-gangues-no-haiti-deixa-quase-300-mortos-em-nove-dias.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T10:09:00-03:00"
+  },
+  {
    "t": "Amazônia Legal concentrou 84,5% de massacres rurais entre 1985 e 2022",
    "s": "Dos 58 massacres de trabalhadores rurais e indígenas que a Comissão Pastoral da Terra (CPT) registrou de 1985 a 2022, 49 (84,5% do total) ocorreram na Amazônia...",
    "u": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/amazonia-legal-concentrou-845-de-massacres-rurais-entre-1985-e-2022",
@@ -846,16 +853,39 @@
    "u": "https://g1.globo.com/sp/sao-paulo/ao-vivo/fogo-25-marco.ghtml",
    "f": "g1",
    "dt": "2026-12-14T22:39:00-03:00"
-  },
-  {
-   "t": "Novo governo de Israel aprova instalação de inquérito sobre falhas de segurança nos atentados do Hamas em outubro de 2023",
-   "s": "Israel abre inquérito sobre falhas de segurança em atentado do Hamas O novo governo de Israel aprovou nesta segunda-feira (14) a instalação de um inquérito...",
-   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/novo-governo-de-israel-aprova-instalacao-de-inquerito-sobre-falhas-de-seguranca-nos-atentados-do-hamas-em-outubro-de-2023.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T21:54:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "PGR aponta suspeita de que Ibaneis recebeu dinheiro vivo de operador ligado a Vorcaro",
+   "u": "https://g1.globo.com/politica/blog/camila-bomfim/post/2026/12/15/pgr-aponta-suspeita-de-que-ibaneis-recebeu-dinheiro-vivo-de-operador-ligado-a-vorcaro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T10:12:00-03:00"
+  },
+  {
+   "t": "Idosa de 82 anos morre atropelada por moto a caminho de igreja em Vitória",
+   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/15/idosa-de-82-anos-morre-atropelada-por-moto-a-caminho-de-igreja-em-vitoria.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T10:10:00-03:00"
+  },
+  {
+   "t": "Coronel premiado por preservar o Pantanal é alvo da PF por suspeita de grilagem e negócios milionários",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/15/coronel-premiado-por-preservar-o-pantanal-e-alvo-da-pf-por-suspeita-de-grilagem-e-negocios-milionarios.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T10:09:00-03:00"
+  },
+  {
+   "t": "Operação contra gangues no Haiti deixou quase 300 mortos em nove dias, diz ONU",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/15/operacao-governamental-contra-gangues-no-haiti-deixa-quase-300-mortos-em-nove-dias.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T10:09:00-03:00"
+  },
+  {
+   "t": "Marina Silva volta a ser defendida para reassumir Meio Ambiente com morte de Raoni",
+   "u": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/15/marina-silva-volta-a-ser-defendida-para-reassumir-meio-ambiente-com-morte-de-raoni.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T10:07:00-03:00"
+  },
   {
    "t": "A sargento trans que conquistou na Justiça direito de voltar à Marinha após 14 anos: 'Pessoas como eu não podem mais ser perseguidas nas Forças Armadas'",
    "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/15/a-sargento-trans-que-conquistou-na-justica-direito-de-voltar-a-marinha-apos-14-anos-pessoas-como-eu-nao-podem-mais-ser-perseguidas-nas-forcas-armadas.ghtml",
@@ -1005,36 +1035,6 @@
    "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/15/ultimos-dias-concurso-da-camara-de-paraiso-do-tocantins-tem-15-vagas-e-salarios-de-ate-r-62-mil.ghtml",
    "f": "g1",
    "dt": "2026-12-15T09:44:00-03:00"
-  },
-  {
-   "t": "Racionais MC’s mostram em EP coeso como é sobreviver no inferno da selva de São Paulo em busca de liberdade",
-   "u": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/15/racionais-mcs-mostram-em-ep-coeso-como-e-sobreviver-no-inferno-da-selva-de-sao-paulo-em-busca-de-liberdade.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:43:00-03:00"
-  },
-  {
-   "t": "Governo de MG divulga valores e datas de vencimento do IPVA 2027",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/15/governo-de-mg-divulga-valores-e-datas-de-vencimento-do-ipva-2027.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:43:00-03:00"
-  },
-  {
-   "t": "A reação de Trump ao discurso de Putin no G20 e às críticas de líderes europeus",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/15/a-reacao-de-trump-ao-discurso-de-putin-no-g20-e-as-criticas-de-lideres-europeus.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:42:00-03:00"
-  },
-  {
-   "t": "Carreta com sucata tomba em alça de acesso da Assis Chateaubriand e interdita trecho por mais de 3 horas em Martinópolis",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/15/carreta-com-sucata-tomba-em-alca-de-acesso-da-assis-chateaubriand-e-interdita-trecho-por-mais-de-3-horas-em-martinopolis.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:42:00-03:00"
-  },
-  {
-   "t": "Tubarões-martelo são registrados em Fernando de Noronha; VÍDEO",
-   "u": "https://g1.globo.com/pe/pernambuco/blog/viver-noronha/post/2026/12/15/tubaroes-martelo-sao-registrados-em-fernando-de-noronha-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:41:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T10:10",
+ "fontes_vistas_em": "2026-12-15T10:17",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 10:10",
+  "em": "2026-12-15 10:17",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
