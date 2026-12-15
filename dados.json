@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T23:24:00-03:00",
+ "atualizado": "2026-12-14T23:31:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,12 @@
  ],
  "nacional": [
   {
+   "t": "Autoridades, artistas e lideranças de todo planeta prestam homenagens a Raoni",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/autoridades-artistas-e-liderancas-de-todo-planeta-prestam-homenagens-a-raoni.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T23:23:00-03:00"
+  },
+  {
    "t": "Atleta mineiro Mayron Lucas, medalhista sul-americano de atletismo, morre aos 22 anos após AVC",
    "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/14/atleta-mineiro-mayron-lucas-medalhista-sul-americano-de-atletismo-morre-aos-22-anos-apos-avc.ghtml",
    "f": "g1",
@@ -1025,12 +1031,6 @@
    "dt": "2026-12-14T21:46:00-03:00"
   },
   {
-   "t": "Resultados das Loterias Caixa",
-   "u": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T21:43:00-03:00"
-  },
-  {
    "t": "Conselho barra orçamento do Corinthians para 2027; saiba detalhes",
    "u": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/conselho-barra-orcamento-do-corinthians-para-2027-saiba-detalhes/",
    "f": "CNN Brasil",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T23:24",
+ "fontes_vistas_em": "2026-12-14T23:31",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 23:24",
+  "em": "2026-12-14 23:31",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
