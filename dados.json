@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T21:17:00-03:00",
+ "atualizado": "2026-12-14T21:22:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,12 @@
  ],
  "nacional": [
   {
+   "t": "Na abertura do G20, Lula afirma que adotar tarifaço é usar o comércio como arma",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/na-abertura-do-g20-lula-afirma-que-adotar-tarifaco-e-usar-o-comercio-como-arma.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T21:17:00-03:00"
+  },
+  {
    "t": "Corpo ornamentado, choro e lamentos: como é o ritual fúnebre dos Kayapó, povo do cacique Raoni",
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/corpo-ornamentado-choro-e-lamentos-como-e-o-ritual-funebre-dos-kayapo-povo-do-cacique-raoni.ghtml",
    "f": "g1",
@@ -1029,12 +1035,6 @@
    "u": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/imprensa-internacional-destaca-legado-de-raoni-na-defesa-da-amazonia",
    "f": "Agência Brasil",
    "dt": "2026-12-14T20:11:00-03:00"
-  },
-  {
-   "t": "Fiscalização encontra estruturas precárias e falta de profissionais em abrigos para idosos no Tocantins",
-   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/14/fiscalizacao-encontra-estruturas-precarias-e-falta-de-profissionais-em-abrigos-para-idosos-no-tocantins.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T20:10:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T21:17",
+ "fontes_vistas_em": "2026-12-14T21:22",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 21:17",
+  "em": "2026-12-14 21:22",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
