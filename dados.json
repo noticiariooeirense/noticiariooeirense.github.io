@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T13:21:00-03:00",
+ "atualizado": "2026-12-15T13:28:00-03:00",
  "noticias": [
   {
    "c": "Região",
@@ -857,6 +857,30 @@
  ],
  "nacional": [
   {
+   "t": "Três pessoas são presas em imóvel usado para falsificar cervejas em Paulínia",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/15/tres-pessoas-sao-presas-em-imovel-usado-para-falsificar-cervejas-em-paulinia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T13:26:00-03:00"
+  },
+  {
+   "t": "Polícia prende homem que matou irmã com tiro dentro de padaria em Olinda após denúncia de tentativa de estupro",
+   "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/15/policia-prende-homem-que-matou-irma-com-tiro-em-padaria-em-olinda-apos-denuncia-de-tentativa-de-estupro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T13:24:00-03:00"
+  },
+  {
+   "t": "Limeira cita microexplosão atmosférica como causa de temporal que causou alagamentos e afetou serviços",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/15/limeira-cita-microexplosao-atmosferica-como-causa-de-temporal-que-causou-alagamentos-e-afetou-servicos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T13:23:00-03:00"
+  },
+  {
+   "t": "VÍDEO: motociclista fica ferido após 'voar' sobre vala de obra no interior de SP",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/15/video-motociclista-fica-ferido-apos-voar-sobre-vala-de-obra-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T13:18:00-03:00"
+  },
+  {
    "t": "TCE-MA faz vistoria em três terminais de integração de São Luís nesta terça-feira (15)",
    "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/15/tce-ma-faz-vistoria-em-tres-terminais-de-integracao-de-sao-luis-nesta-terca-feira-15.ghtml",
    "f": "g1",
@@ -1011,30 +1035,6 @@
    "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-espanhol/mourinho-escapa-de-suspensao-de-dois-jogos-na-copa-do-rei/",
    "f": "CNN Brasil",
    "dt": "2026-12-15T12:55:00-03:00"
-  },
-  {
-   "t": "Psicóloga morre em acidente quando ia para o trabalho",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/15/psicologa-morre-apos-acidente-entre-moto-e-carreta-na-go-222.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:53:00-03:00"
-  },
-  {
-   "t": "Casos de covid aumentam 33% em Campo Grande, e dezembro concentra mais da metade dos registros",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/15/casos-de-covid-aumentam-33percent-em-campo-grande-e-dezembro-concentra-mais-da-metade-dos-registros.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:52:00-03:00"
-  },
-  {
-   "t": "Corpo do cacique Raoni é transferido para aldeia indígena em Mato Grosso",
-   "u": "https://www.cnnbrasil.com.br/nacional/centro-oeste/mt/corpo-do-cacique-raoni-e-transferido-para-aldeia-indigena-em-mato-grosso/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T12:51:00-03:00"
-  },
-  {
-   "t": "Com penas somadas, Justiça condena a 29 anos de prisão acusados de matar motorista de aplicativo no Acre",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/15/com-penas-somadas-justica-condena-a-29-anos-de-prisao-acusados-de-matar-motorista-de-aplicativo-no-acre.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:51:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T13:21",
+ "fontes_vistas_em": "2026-12-15T13:28",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 13:21",
+  "em": "2026-12-15 13:28",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
