@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T18:41:00-03:00",
+ "atualizado": "2026-12-15T18:48:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -857,6 +857,12 @@
  ],
  "nacional": [
   {
+   "t": "Funcionários chineses da BYD afirmam que colegas que protestaram no teto de fábrica da Bahia foram ameaçados",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/15/funcionarios-chineses-da-byd-afirmam-que-colegas-que-protestaram-no-teto-de-fabrica-da-bahia-foram-ameacados.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T18:41:00-03:00"
+  },
+  {
    "t": "Alerj aprova orçamento de 2027 do RJ e reduz previsão de déficit para R$ 12,29 bilhões",
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/alerj-aprova-orcamento-de-2027-do-rj.ghtml",
    "f": "g1",
@@ -1019,20 +1025,14 @@
    "dt": "2026-12-15T18:12:00-03:00"
   },
   {
+   "t": "Compliance Zero: PF apreende carros de Ibaneis Rocha avaliados em quase R$ 1 milhão no DF; veja imagens",
+   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/15/compliance-zero-pf-apreende-carros-de-ibaneis-avaliados-em-quase-r-1-milhao-no-df-veja-imagens.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T18:11:00-03:00"
+  },
+  {
    "t": "Em 5 anos de concessão, ViaMobilidade registra uma falha a cada quatro dias e é alvo de quatro inquéritos do MP; veja histórico",
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/em-5-anos-de-concessao-viamobilidade-registra-uma-falha-a-cada-quatro-dias-e-e-alvo-de-quatro-inqueritos-do-mp-veja-historico.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:11:00-03:00"
-  },
-  {
-   "t": "Siga o EPTV 2 Ribeirão e Franca",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:11:00-03:00"
-  },
-  {
-   "t": "Compliance Zero: PF apreende carros de Ibaneis avaliados em quase R$ 1 milhão no DF; veja imagens",
-   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/15/compliance-zero-pf-apreende-carros-de-ibaneis-avaliados-em-quase-r-1-milhao-no-df-veja-imagens.ghtml",
    "f": "g1",
    "dt": "2026-12-15T18:11:00-03:00"
   }
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T18:41",
+ "fontes_vistas_em": "2026-12-15T18:48",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 18:41",
+  "em": "2026-12-15 18:48",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
