@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T14:02:00-03:00",
+ "atualizado": "2026-12-15T14:09:00-03:00",
  "noticias": [
   {
    "c": "Região",
@@ -857,6 +857,18 @@
  ],
  "nacional": [
   {
+   "t": "'Não sabemos para onde ir': 30 famílias deixam casas após ordem judicial no interior de SP",
+   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/15/nao-sabemos-para-onde-ir-30-familias-deixam-casas-apos-ordem-judicial-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T14:01:00-03:00"
+  },
+  {
+   "t": "Professor do Amapá passa a integrar rede da Unesco com especialistas de 110 países",
+   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/15/professor-do-amapa-passa-a-integrar-rede-da-unesco-com-especialistas-de-110-paises.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T14:00:00-03:00"
+  },
+  {
    "t": "Grêmio anuncia renovação de contrato do técnico Renato Gaúcho",
    "u": "https://www.cnnbrasil.com.br/esportes/futebol/gremio/gremio-anuncia-renovacao-de-contrato-do-tecnico-renato-gaucho/",
    "f": "CNN Brasil",
@@ -971,6 +983,12 @@
    "dt": "2026-12-15T13:37:00-03:00"
   },
   {
+   "t": "Site da Latam fica instável; empresa diz que voos seguem normais",
+   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/latam-pede-que-passageiros-cheguem-mais-cedo-apos-falha-em-site-e-app",
+   "f": "Agência Brasil",
+   "dt": "2026-12-15T13:33:00-03:00"
+  },
+  {
    "t": "Arqueólogos encontram conjunto de urnas funerárias tupi-guarani em Conceição dos Ouros",
    "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/15/arqueologos-encontram-conjunto-de-urnas-funerarias-tupi-guarani-em-conceicao-dos-ouros.ghtml",
    "f": "g1",
@@ -995,6 +1013,12 @@
    "dt": "2026-12-15T13:23:00-03:00"
   },
   {
+   "t": "ACOMPANHE o 2º dia da cúpula do G20",
+   "u": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T13:19:00-03:00"
+  },
+  {
    "t": "Hamilton agradece Vasseur: “Muito grato” após saída da Ferrari",
    "u": "https://www.cnnbrasil.com.br/esportes/automobilismo/hamilton-agradece-vasseur-muito-grato-apos-saida-da-ferrari/",
    "f": "CNN Brasil",
@@ -1007,34 +1031,10 @@
    "dt": "2026-12-15T13:18:00-03:00"
   },
   {
-   "t": "VÍDEOS: RJ1 de terça, 15 de dezembro de 2026",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/videos-rj1/playlist/videos-rj1-de-terca-15-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T13:13:00-03:00"
-  },
-  {
    "t": "TCE-MA faz vistoria em três terminais de integração de São Luís nesta terça-feira (15)",
    "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/15/tce-ma-faz-vistoria-em-tres-terminais-de-integracao-de-sao-luis-nesta-terca-feira-15.ghtml",
    "f": "g1",
    "dt": "2026-12-15T13:13:00-03:00"
-  },
-  {
-   "t": "Homem é preso suspeito de estuprar criança em Marabá",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/15/homem-e-preso-suspeito-de-estuprar-crianca-em-maraba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T13:13:00-03:00"
-  },
-  {
-   "t": "\"Ele nos abençoou\", diz estudante de música que tocou para o papa",
-   "u": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/ele-nos-abencoou-diz-estudante-de-musica-que-tocou-para-o-papa",
-   "f": "Agência Brasil",
-   "dt": "2026-12-15T13:12:00-03:00"
-  },
-  {
-   "t": "Polícia prende 13 suspeitos e apreende R$ 62 mil em espécie em operação contra facções no RN e no CE",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/15/policia-prende-suspeitos-operacao-contra-faccoes-rn-ce.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T13:12:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T14:02",
+ "fontes_vistas_em": "2026-12-15T14:09",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 14:02",
+  "em": "2026-12-15 14:09",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
