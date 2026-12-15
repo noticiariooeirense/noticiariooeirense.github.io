@@ -1,6 +1,22 @@
 {
- "atualizado": "2026-12-15T18:48:00-03:00",
+ "atualizado": "2026-12-15T18:55:00-03:00",
  "noticias": [
+  {
+   "c": "Política",
+   "lo": 1,
+   "d": "2026-12-15",
+   "h": "18h51",
+   "t": "Justiça determina que Equatorial adeque postes que obstruem calçadas e ruas de Oeiras",
+   "s": "Liminar a pedido do MPPI cita postes nas ruas Deputado Ubiraci Carvalho, Zé Brandão e Dona Graci, além do Conjunto Elizabeth Sá; multa é de R$ 1 mil por dia",
+   "f": "O Oeirense",
+   "u": "https://ooeirense.com.br/cidades/justica-determina-que-equatorial-adeque-postes-que-obstruem-calcadas-e-ruas-de-oeiras",
+   "k": "court",
+   "id": 172,
+   "p": "n/172-justica-determina-que-equatorial-adeque-postes-que-obstruem-calcadas-e.html",
+   "pi": "n/172-a2.jpg",
+   "ig": "n/172-ig.jpg",
+   "sv": "n/172.svg"
+  },
   {
    "c": "Educação",
    "lo": 0,
@@ -628,22 +644,6 @@
    "pi": "n/84-a2.jpg",
    "ig": "n/84-ig.jpg",
    "sv": "n/84.svg"
-  },
-  {
-   "c": "Cultura",
-   "lo": 0,
-   "d": "2026-12-11",
-   "h": "11h49",
-   "t": "Piauí tem 338 mil viagens em 2025, alta de 4,3%, mas segue abaixo do nível de 2020",
-   "s": "Dados da PNAD Contínua, do IBGE, mostram que o Piauí é o único estado do país que ainda não recuperou o volume de viagens do primeiro ano da pandemia.",
-   "f": "O Oeirense",
-   "u": "https://ooeirense.com.br/economia-agro/piaui-tem-338-mil-viagens-em-2025-alta-de-43-mas-segue-abaixo-do-nivel-de-2020",
-   "k": "stage",
-   "id": 85,
-   "p": "n/85-piaui-tem-338-mil-viagens-em-2025-alta-de-4-3-mas-segue-abaixo-do-nive.html",
-   "pi": "n/85-a2.jpg",
-   "ig": "n/85-ig.jpg",
-   "sv": "n/85.svg"
   }
  ],
  "agenda": [
@@ -795,9 +795,16 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612151706",
- "voz_t": "e2c45d5cb9",
+ "voz": "202612151855",
+ "voz_t": "0baf2db1c7",
  "urgente": [
+  {
+   "t": "Waldir Teis renuncia à presidência do TCE-MT 47 dias após prisão de Sérgio Ricardo",
+   "s": "Presidente do Tribunal de Contas de Mato Grosso, Waldir Júlio Teis Reprodução O conselheiro Waldir Júlio Teis renunciou à Presidência do Tribunal de Contas de...",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/waldir-teis-renuncia-a-presidencia-do-tce-mt-47-dias-apos-prisao-de-sergio-ricardo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T18:45:00-03:00"
+  },
   {
    "t": "Justiça determina interdição total de ponte na PA-287 por risco de desabamento no sul do Pará",
    "s": "A Justiça determinou, no dia 7 de dezembro, a interdição total da ponte sobre o Rio Arraia, localizada no km 36 da PA-287, entre Redenção e Conceição do...",
@@ -846,16 +853,39 @@
    "u": "https://www.cnnbrasil.com.br/politica/joao-jorge-e-eleito-presidente-da-camara-municipal-de-sao-paulo/",
    "f": "CNN Brasil",
    "dt": "2026-12-15T12:21:00-03:00"
-  },
-  {
-   "t": "Após novas falhas, MP pedirá vistoria urgente em linhas da ViaMobilidade",
-   "s": "Engenheiros vão avaliar se concessionária cumpriu obrigações contratuais; linhas 8 e 9, operadas pela concessionária, tiveram falhas seguidas nesta...",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/apos-novas-falhas-mp-pedira-vistoria-urgente-em-linhas-da-viamobilidade/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T12:14:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Siga o EPTV 2 Ribeirão e Franca",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T18:47:00-03:00"
+  },
+  {
+   "t": "Manchas de óleo são encontradas em João Pessoa e outros cinco municípios do Litoral da Paraíba",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/15/manchas-de-oleo-sao-encontradas-em-joao-pessoa-e-outros-cinco-municipios-do-litoral-da-paraiba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T18:47:00-03:00"
+  },
+  {
+   "t": "VÍDEO: Trump tenta encerrar reunião do G20, mas Lula pede a palavra",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/15/video-trump-tenta-encerrar-reuniao-do-g20-mas-lula-pede-a-palavra.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T18:47:00-03:00"
+  },
+  {
+   "t": "Alemão é preso no aeroporto ao tentar embarcar para a Europa com quase mil ninhos de formigas brasileiras",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/alemao-e-preso-no-aeroporto-ao-tentar-embarcar-para-a-europa-com-quase-mil-ninhos-de-formigas-brasileiras.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T18:46:00-03:00"
+  },
+  {
+   "t": "Waldir Teis renuncia à presidência do TCE-MT 47 dias após prisão de Sérgio Ricardo",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/waldir-teis-renuncia-a-presidencia-do-tce-mt-47-dias-apos-prisao-de-sergio-ricardo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T18:45:00-03:00"
+  },
   {
    "t": "Funcionários chineses da BYD afirmam que colegas que protestaram no teto de fábrica da Bahia foram ameaçados",
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/15/funcionarios-chineses-da-byd-afirmam-que-colegas-que-protestaram-no-teto-de-fabrica-da-bahia-foram-ameacados.ghtml",
@@ -1005,36 +1035,6 @@
    "u": "https://www.cnnbrasil.com.br/pop/cinema/oscar-2027-veja-a-lista-de-pre-indicados-ao-maior-premio-do-cinema/",
    "f": "CNN Brasil",
    "dt": "2026-12-15T18:13:00-03:00"
-  },
-  {
-   "t": "EPTV 2 Campinas ao vivo",
-   "u": "https://g1.globo.com/sp/campinas-regiao/ao-vivo/veja-o-eptv-2-campinas-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:13:00-03:00"
-  },
-  {
-   "t": "Lula defende ampliação da parceria com a China em encontro com Xi Jinping",
-   "u": "https://www.cnnbrasil.com.br/internacional/lula-defende-ampliacao-da-parceria-com-a-china-em-encontro-com-xi-jinping/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T18:12:00-03:00"
-  },
-  {
-   "t": "Lula se encontra com Xi Jinping nos Estados Unidos",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/15/lula-se-encontra-com-xi-jinping-nos-estados-unidos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:12:00-03:00"
-  },
-  {
-   "t": "Compliance Zero: PF apreende carros de Ibaneis Rocha avaliados em quase R$ 1 milhão no DF; veja imagens",
-   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/15/compliance-zero-pf-apreende-carros-de-ibaneis-avaliados-em-quase-r-1-milhao-no-df-veja-imagens.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:11:00-03:00"
-  },
-  {
-   "t": "Em 5 anos de concessão, ViaMobilidade registra uma falha a cada quatro dias e é alvo de quatro inquéritos do MP; veja histórico",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/em-5-anos-de-concessao-viamobilidade-registra-uma-falha-a-cada-quatro-dias-e-e-alvo-de-quatro-inqueritos-do-mp-veja-historico.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:11:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T18:48",
+ "fontes_vistas_em": "2026-12-15T18:55",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 18:48",
+  "em": "2026-12-15 18:55",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
