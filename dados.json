@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T09:19:00-03:00",
+ "atualizado": "2026-12-15T09:26:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,18 @@
  ],
  "nacional": [
   {
+   "t": "Temporal alaga creche e deixa 64 crianças sem aula em Ribeirão Preto, SP",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/15/temporal-alaga-creche-e-deixa-64-criancas-sem-aula-em-ribeirao-preto-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T09:18:00-03:00"
+  },
+  {
+   "t": "Vagas de emprego em Sergipe: veja 700 oportunidades para diversas áreas",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/15/vagas-de-emprego-em-sergipe-veja-700-oportunidades-para-diversas-areas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T09:18:00-03:00"
+  },
+  {
    "t": "VÍDEO: criminosos armados rendem família e jogam motorista no chão durante assalto no Sampaio, Zona Norte do Rio",
    "u": "https://g1.globo.com/rj/rio-de-janeiro/bom-dia-rio/noticia/2026/12/15/criminosos-armados-assalto-zona-norte-do-rio.ghtml",
    "f": "g1",
@@ -1023,18 +1035,6 @@
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/15/mulher-morre-em-acidente-grave-na-pa-275.ghtml",
    "f": "g1",
    "dt": "2026-12-15T08:48:00-03:00"
-  },
-  {
-   "t": "VÍDEO mostra momento em que portal de cidade do interior de SP desaba após chuva forte",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/15/video-mostra-momento-em-que-portal-de-cidade-do-interior-de-sp-desaba-apos-chuva-forte.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:47:00-03:00"
-  },
-  {
-   "t": "TV Integração de Divinópolis ao vivo: assista aos telejornais",
-   "u": "https://g1.globo.com/mg/centro-oeste/ao-vivo/tv-integracao-de-divinopolis-ao-vivo-assista-aos-telejornais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T08:46:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T09:19",
+ "fontes_vistas_em": "2026-12-15T09:26",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 09:19",
+  "em": "2026-12-15 09:26",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
