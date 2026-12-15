@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T21:30:00-03:00",
+ "atualizado": "2026-12-14T21:37:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,12 @@
  ],
  "nacional": [
   {
+   "t": "Idosa recebe primeira certidão de nascimento no Ceará após viver cerca de 70 anos sem documentos",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/14/idosa-recebe-primeira-certidao-de-nascimento-no-ceara-apos-viver-cerca-de-70-anos-sem-documentos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T21:30:00-03:00"
+  },
+  {
    "t": "Premiê britânico acusa serviço secreto russo de ataque cibernético contra infraestrutura de energia do Reino Unido",
    "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/premie-britanico-acusa-servico-secreto-russo-de-ataque-cibernetico-contra-infraestrutura-de-energia-do-reino-unido.ghtml",
    "f": "g1",
@@ -891,6 +897,12 @@
    "u": "https://g1.globo.com/sp/sao-paulo/ao-vivo/passageiros-caminham-pelos-trilhos-e-lotam-plataformas-apos-falha-na-linha-9-esmeralda-da-viamobilidade.ghtml",
    "f": "g1",
    "dt": "2026-12-14T21:12:00-03:00"
+  },
+  {
+   "t": "Unicef: Crianças são mortas na América Latina três vezes mais que no mundo",
+   "u": "https://www.cnnbrasil.com.br/nacional/brasil/unicef-criancas-sao-mortas-na-america-latina-tres-vezes-mais-que-no-mundo/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-14T21:01:00-03:00"
   },
   {
    "t": "Trump transforma encontro do G20 em palco para enaltecer o próprio governo e a própria imagem",
@@ -1023,18 +1035,6 @@
    "u": "https://g1.globo.com/pop-arte/noticia/2026/12/14/leonardo-dicaprio-lamenta-morte-do-cacique-raoni-mundo-perdeu-um-de-seus-mais-corajosos-defensores-da-vida-na-terra.ghtml",
    "f": "g1",
    "dt": "2026-12-14T20:19:00-03:00"
-  },
-  {
-   "t": "Aprovação de Trump fica perto do nível mais baixo da carreira, diz pesquisa",
-   "u": "https://www.cnnbrasil.com.br/internacional/aprovacao-de-trump-fica-perto-do-nivel-mais-baixo-da-carreira-diz-pesquisa/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T20:16:00-03:00"
-  },
-  {
-   "t": "Eucalipto cai sobre carro, deixa duas mulheres feridas e interdita estrada no interior de SP",
-   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/14/eucalipto-cai-sobre-carro-deixa-duas-mulheres-feridas-e-interdita-estrada-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T20:16:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T21:30",
+ "fontes_vistas_em": "2026-12-14T21:37",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 21:30",
+  "em": "2026-12-14 21:37",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
