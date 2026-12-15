@@ -1,6 +1,23 @@
 {
- "atualizado": "2026-12-14T23:44:00-03:00",
+ "atualizado": "2026-12-14T23:51:00-03:00",
  "noticias": [
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-14",
+   "h": "23h32",
+   "t": "Moscou prepara final de liga de xadrez com participação de até 30 equipes",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "Tribuna do Sertão",
+   "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNblBvaV9uSm5EVlNybzdDX0x1T3JvUi1WNHBjbTFYdzVobFplODhIQmNHcDZlSmU4UGhNYmFMMk0wWEdFWW9LMExxcjlNbGZrREowdlc2V1NzczFTNFhYbGtZZlpUay03Vl9fWUx5U1NrdmJaZ0xSTkdIZ2FyemxsQTk3QUV3QnNQbllSeWhKZ0ZJZHI1VVFCMW1TTWFDR2tTZW1tYzFXN3hTbVAxN0NIQXp4UGNkRl9jblk1VWJkV05pTXJ5R0p3OXBmdU9kdw?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 146,
+   "p": "n/146-moscou-prepara-final-de-liga-de-xadrez-com-participacao-de-ate-30-equi.html",
+   "pi": "n/146-a2.jpg",
+   "ig": "n/146-ig.jpg",
+   "sv": "n/146.svg"
+  },
   {
    "c": "Esporte",
    "lo": 0,
@@ -51,23 +68,6 @@
    "pi": "n/140-a2.jpg",
    "ig": "n/140-ig.jpg",
    "sv": "n/140.svg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-14",
-   "h": "15h45",
-   "t": "Campeonato Acreano de Xadrez Blitz marca encerramento da temporada; veja campeões",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "ge",
-   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcG5BQUU5bGFaQklaYTY4Z3pvN2F6RTVNREQxbjZHQzE5SjVmZFEyYy1JM3VldmNMTjYzdzdtMDFyWEdwZk8xcm1IMnRfUzV2QjI5ZTdRd0lTV24yUDBXRGJEbG90aXBJbkRSUkN1V1dnSkR2YkpOSnpueHYzX184a2t6SEdoaGlJR0ptZUp5dmpla3JfaDlHQzdJM1NzV1NUSFprMnB6Uk02N3pERS0wZktCY0VWcmlucDBLdk92aGJ4bmtiR3dhR9IB1wFBVV95cUxNbVlhdEJ1QmY3cWY5TEQ2MnVGNWJOa2pvWms5VDdHQU1HQWZtaGRfd3dHd2RTSmN3NGFMVURaTWp2bXBKb3UxMjAtSHlDQXFHcUdJRXRFSTl6VlRabDZHbW5vb3BZMnF3ZlpPSTM4YjVwQ093TENkUWk0bWp4aVFvSFVFLUt6MUtyb2JiZTVmQjk2S1IyZXljTUNGRnJWWHVaMC1JZklGek1aT0UtcmZhTGJubUJkT3NzNl95cV9IRlI1dlFQelphTUhRV29rd052TUxVY0ktdw?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 141,
-   "p": "n/141-campeonato-acreano-de-xadrez-blitz-marca-encerramento-da-temporada-vej.html",
-   "pi": "n/141-a2.jpg",
-   "ig": "n/141-ig.jpg",
-   "sv": "n/141.svg"
   },
   {
    "c": "Política",
@@ -857,6 +857,12 @@
  ],
  "nacional": [
   {
+   "t": "Cacique Raoni fez da palavra um instrumento de luta e levou ao planeta a voz da floresta",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/cacique-raoni-fez-da-palavra-um-instrumento-de-luta-e-levou-ao-planeta-a-voz-da-floresta.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T23:36:00-03:00"
+  },
+  {
    "t": "Autoridades, artistas e lideranças de todo planeta prestam homenagens a Raoni",
    "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/autoridades-artistas-e-liderancas-de-todo-planeta-prestam-homenagens-a-raoni.ghtml",
    "f": "g1",
@@ -1029,12 +1035,6 @@
    "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/gigantes-da-tecnologia-pedem-ao-governo-americano-regras-mais-rigidas-para-garantir-seguranca-no-desenvolvimento-da-ia.ghtml",
    "f": "g1",
    "dt": "2026-12-14T21:46:00-03:00"
-  },
-  {
-   "t": "Conselho barra orçamento do Corinthians para 2027; saiba detalhes",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/corinthians/conselho-barra-orcamento-do-corinthians-para-2027-saiba-detalhes/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T21:43:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T23:44",
+ "fontes_vistas_em": "2026-12-14T23:51",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 23:44",
+  "em": "2026-12-14 23:51",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
