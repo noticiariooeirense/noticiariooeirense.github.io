@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T06:28:00-03:00",
+ "atualizado": "2026-12-15T06:35:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,18 @@
  ],
  "nacional": [
   {
+   "t": "Esporotricose: Justiça determina que governo do RS abra editais para financiar combate à doença que atinge animais e pessoas",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/15/justica-determina-editais-combate-esporotricose.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T06:29:00-03:00"
+  },
+  {
+   "t": "Após mais de 30 horas, incêndio em prédios na região da 25 de Março não foi extinto",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/apos-mais-de-30-horas-incendio-em-predios-na-regiao-da-25-de-marco-nao-foi-extinto.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T06:23:00-03:00"
+  },
+  {
    "t": "Linha 8-Diamante opera com velocidade reduzida e maiores intervalos, em razão da falha da noite anterior; Linha 9-Esmeralda também tem reflexos",
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/linha-8-diamante-opera-com-velocidade-reduzida-e-maiores-intervalos-em-razao-da-falha-da-noite-anterior-linha-9-esmeralda-tambem-tem-reflexos.ghtml",
    "f": "g1",
@@ -1023,18 +1035,6 @@
    "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/15/cerca-de-16-mil-presos-fazem-o-enem-a-partir-desta-terca-feira-15-em-cadeias-do-vale-e-regiao.ghtml",
    "f": "g1",
    "dt": "2026-12-15T05:00:00-03:00"
-  },
-  {
-   "t": "Aviões colidem em pista de aeroporto de Nova York e deixam três feridos",
-   "u": "https://www.cnnbrasil.com.br/internacional/avioes-colidem-em-pista-de-aeroporto-de-nova-york-e-deixam-tres-feridos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T04:58:00-03:00"
-  },
-  {
-   "t": "Júri de acusado pelas mortes de Gegê e Paca deve começar nesta terça (15)",
-   "u": "https://www.cnnbrasil.com.br/nacional/nordeste/ce/juri-de-acusado-pelas-mortes-de-gege-e-paca-deve-comecar-nesta-terca-15/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T04:44:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T06:28",
+ "fontes_vistas_em": "2026-12-15T06:35",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 06:28",
+  "em": "2026-12-15 06:35",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
