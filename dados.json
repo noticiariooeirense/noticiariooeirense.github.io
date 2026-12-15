@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T21:44:00-03:00",
+ "atualizado": "2026-12-14T21:51:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,12 @@
  ],
  "nacional": [
   {
+   "t": "Gigantes da tecnologia pedem ao governo americano regras mais rígidas para garantir segurança no desenvolvimento da IA",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/gigantes-da-tecnologia-pedem-ao-governo-americano-regras-mais-rigidas-para-garantir-seguranca-no-desenvolvimento-da-ia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T21:46:00-03:00"
+  },
+  {
    "t": "Venezuela concede anistia a cerca de 1.200 pessoas",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/14/venezuela-concede-anistia-a-cerca-de-1200-pessoas.ghtml",
    "f": "g1",
@@ -1029,12 +1035,6 @@
    "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/14/mp-aguarda-novos-depoimentos-para-decidir-se-denuncia-padre-investigado-por-abusos-em-ribeirao-preto.ghtml",
    "f": "g1",
    "dt": "2026-12-14T20:37:00-03:00"
-  },
-  {
-   "t": "Menino atropelado por caminhonete enquanto atravessava avenida morre em Boa Vista",
-   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/14/menino-atropelado-por-caminhonete-enquanto-atravessava-avenida-morre-em-boa-vista.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T20:37:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T21:44",
+ "fontes_vistas_em": "2026-12-14T21:51",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 21:44",
+  "em": "2026-12-14 21:51",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
