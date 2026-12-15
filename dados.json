@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T11:52:00-03:00",
+ "atualizado": "2026-12-15T11:59:00-03:00",
  "noticias": [
   {
    "c": "Região",
@@ -799,6 +799,13 @@
  "voz_t": "3f1f45b24c",
  "urgente": [
   {
+   "t": "Alvo de atentado no AP, agente de segurança acaba preso por ligação com facção criminosa",
+   "s": "Alvo de atentado no AP, agente de segurança acaba preso por ligação com facção criminosa.",
+   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/15/alvo-de-atentado-no-ap-agente-de-seguranca-acaba-preso-por-ligacao-com-faccao-criminosa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T11:48:00-03:00"
+  },
+  {
    "t": "Operação contra gangues no Haiti deixou quase 300 mortos em nove dias, diz ONU",
    "s": "Cerca de 300 pessoas morreram e 150 ficaram feridas no Haiti entre 2 e 10 de dezembro em uma ampla ofensiva das autoridades contra as gangues que controlavam...",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/15/operacao-governamental-contra-gangues-no-haiti-deixa-quase-300-mortos-em-nove-dias.ghtml",
@@ -846,21 +853,122 @@
    "u": "https://www.cnnbrasil.com.br/internacional/avioes-colidem-em-pista-de-aeroporto-de-nova-york-e-deixam-tres-feridos/",
    "f": "CNN Brasil",
    "dt": "2026-12-15T04:58:00-03:00"
-  },
-  {
-   "t": "RS tem alerta para mais temporais, granizo e risco de inundação em diferentes regiões",
-   "s": "Chuva no RS Jeff Botega/Agência RBS O Rio Grande do Sul segue atento às condições climáticas severas que atuam sobre o estado.",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/15/rs-alerta-temporais-granizo-inundacao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T00:00:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Veja bairros que podem ficar sem água nesta quinta-feira em Uberlândia",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/15/veja-bairros-que-podem-ficar-sem-agua-nesta-quinta-feira-em-uberlandia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T11:54:00-03:00"
+  },
+  {
+   "t": "VÍDEO mostra jovens agredindo e intimidando chef em metrô de NY antes de matá-lo",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/15/video-mostra-jovens-agredindo-e-intimidando-chef-em-metro-de-ny.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T11:54:00-03:00"
+  },
+  {
+   "t": "Mãe que assumiu chefia do tráfico no lugar do filho é presa durante operação no Norte do ES",
+   "u": "https://g1.globo.com/es/espirito-santo/norte-noroeste-es/noticia/2026/12/15/mae-que-assumiu-chefia-do-trafico-no-lugar-do-filho-e-presa-durante-operacao-no-norte-do-es.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T11:54:00-03:00"
+  },
+  {
+   "t": "Morte de Raoni: líder indígena impediu que materiais contaminados pelo Césio-137 não fossem levados à Serra do Cachimbo",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/15/morte-de-raoni-lider-indigena-interveio-para-que-materiais-contaminados-pelo-cesio-137-nao-fossem-levados-a-serra-do-cachimbo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T11:54:00-03:00"
+  },
+  {
+   "t": "Projeto Dona Della, da Bracell, destina R$ 65 mil a 15 empreendedoras da região",
+   "u": "https://g1.globo.com/sp/bauru-marilia/especial-publicitario/bracell-fazer-a-diferenca-em-cada-detalhe/noticia/2026/12/15/projeto-dona-della-da-bracell-destina-r-65-mil-a-15-empreendedoras-da-regiao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T11:52:00-03:00"
+  },
+  {
+   "t": "Confusão deixa pessoas feridas em inauguração de loja de Manaus e PM ordena fechamento do estabelecimento",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/15/confusao-deixa-pessoas-feridas-em-inauguracao-de-loja-de-manaus-e-pm-ordena-fechamento-do-estabelecimento.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T11:51:00-03:00"
+  },
+  {
+   "t": "Via Dutra fica parcialmente interditada após carro pegar fogo em Barra Mansa",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/15/via-dutra-fica-parcialmente-interditada-apos-carro-pegar-fogo-em-barra-mansa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T11:50:00-03:00"
+  },
+  {
+   "t": "Bahia confirma pré-temporada em Manchester, na Inglaterra",
+   "u": "https://www.cnnbrasil.com.br/esportes/brasileirao/bahia-confirma-pre-temporada-em-manchester-na-inglaterra/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T11:50:00-03:00"
+  },
+  {
+   "t": "g1 Rondônia e Rede Amazônica conquistam dois prêmios de jornalismo no TJRO",
+   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/15/g1-rondonia-e-rede-amazonica-conquistam-dois-premios-de-jornalismo-no-tjro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T11:49:00-03:00"
+  },
+  {
+   "t": "Assista ao Bahia Meio Dia da TV Subaé",
+   "u": "https://g1.globo.com/ba/feira-de-santana-regiao/ao-vivo/assista-aos-telejornais-da-tv-subae.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T11:49:00-03:00"
+  },
+  {
+   "t": "Alvo de atentado no AP, agente de segurança acaba preso por ligação com facção criminosa",
+   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/15/alvo-de-atentado-no-ap-agente-de-seguranca-acaba-preso-por-ligacao-com-faccao-criminosa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T11:48:00-03:00"
+  },
+  {
+   "t": "Fundador de instituto de preservação do Pantanal é preso com armas ilegais em operação contra grilagem",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/15/fundador-de-instituto-de-preservacao-do-pantanal-e-preso-com-armas-ilegais-em-operacao-contra-grilagem.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T11:48:00-03:00"
+  },
+  {
+   "t": "Assista ao Gazeta Meio Dia - edição regional",
+   "u": "https://g1.globo.com/es/espirito-santo/ao-vivo/ao-vivo-assista-ao-gazeta-meio-dia-edicao-regional.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T11:48:00-03:00"
+  },
+  {
+   "t": "Prefeitura anuncia nova avenida em Feira de Santana com 7,5 km de extensão; entenda como será",
+   "u": "https://g1.globo.com/ba/feira-de-santana-regiao/noticia/2026/12/15/prefeitura-anuncia-nova-avenida-em-feira-de-santana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T11:48:00-03:00"
+  },
+  {
+   "t": "Exportações agrícolas do Brasil batem recorde para novembro, com US$ 15,4 bilhões",
+   "u": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/15/exportacoes-agricolas-brasil-novembro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T11:48:00-03:00"
+  },
+  {
+   "t": "Menina de 6 anos é resgatada após se afogar em praia de SP",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/15/menina-de-6-anos-e-resgatada-apos-se-afogar-em-praia-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T11:47:00-03:00"
+  },
+  {
+   "t": "CNI prevê enfraquecimento da indústria da transformação pelo 3º ano seguido",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/cni-preve-enfraquecimento-da-industria-da-transformacao-pelo-3o-ano-seguido/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T11:46:00-03:00"
+  },
   {
    "t": "Assista ao JAP1 desta terça (15)",
    "u": "https://g1.globo.com/ap/ao-vivo/assista-ao-jap1-deste-sabado-12.ghtml",
    "f": "g1",
    "dt": "2026-12-15T11:45:00-03:00"
+  },
+  {
+   "t": "PF faz operação contra grupo suspeito de ameaçar policiais no RJ e em SP",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/pf-faz-operacao-contra-grupo-suspeito-de-ameacar-policiais-no-rj-e-em-sp/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T11:43:00-03:00"
   },
   {
    "t": "Homem 'dribla' policiais e tenta fugir de abordagem no TO; VÍDEO",
@@ -899,6 +1007,18 @@
    "dt": "2026-12-15T11:39:00-03:00"
   },
   {
+   "t": "Fachin defende “diálogo prévio” entre os Poderes sobre supersalários",
+   "u": "https://www.cnnbrasil.com.br/politica/fachin-defende-dialogo-previo-entre-os-poderes-sobre-supersalarios/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T11:38:00-03:00"
+  },
+  {
+   "t": "Mulheres francesas afirmam que gás lacrimogêneo afeta o ciclo menstrual",
+   "u": "https://www.cnnbrasil.com.br/internacional/mulheres-francesas-afirmam-que-gas-lacrimogeneo-afeta-o-ciclo-menstrual/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T11:38:00-03:00"
+  },
+  {
    "t": "TV Integração de Juiz de Fora ao vivo: assista aos telejornais",
    "u": "https://g1.globo.com/mg/zona-da-mata/ao-vivo/assista-ao-vivo-a-tv-integracao-de-juiz-de-fora.ghtml",
    "f": "g1",
@@ -915,126 +1035,6 @@
    "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/15/paralisacao-de-motoristas-afeta-passageiros-e-causa-transito-no-centro-de-bh-veja-video.ghtml",
    "f": "g1",
    "dt": "2026-12-15T11:35:00-03:00"
-  },
-  {
-   "t": "Polícia Civil apreende mais de 11 mil comprimidos de anabolizantes em Porto Velho",
-   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/15/apreensao-anabolizantes-porto-velho.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T11:34:00-03:00"
-  },
-  {
-   "t": "Júri de acusado de matar GCM de Mogi das Cruzes é realizado nesta terça-feira, em Arujá",
-   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/15/juri-de-acusado-de-matar-gcm-de-mogi-das-cruzes-e-realizado-nesta-terca-feira-em-aruja.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T11:34:00-03:00"
-  },
-  {
-   "t": "14 pessoas podem perder R$ 1 mil em prêmios do Nota Paraná que expiram em janeiro; veja como resgatar",
-   "u": "https://g1.globo.com/pr/campos-gerais-sul/noticia/2026/12/15/premios-1-mil-nota-parana-expiram-resgate.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T11:33:00-03:00"
-  },
-  {
-   "t": "Assista ao EPTV1",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv1.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T11:33:00-03:00"
-  },
-  {
-   "t": "Lula tem dia de encontros com líderes mundiais às margens do G20, na Flórida; SIGA",
-   "u": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T11:28:00-03:00"
-  },
-  {
-   "t": "Rastreador de celular roubado leva polícia a casa com drogas, simulacro de pistola e munições em Montes Claros",
-   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/15/rastreador-de-celular-roubado-leva-policia-a-casa-com-drogas-simulacro-de-pistola-e-municoes-em-montes-claros.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T11:27:00-03:00"
-  },
-  {
-   "t": "Brasileiro morre engasgado durante confraternização com amigos no Chile",
-   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/15/engenheiro-de-itapetininga-morre-engasgado-no-chile.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T11:26:00-03:00"
-  },
-  {
-   "t": "Governador da Paraíba anuncia planejamento de novo concurso para Polícia Penal",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/15/governador-da-paraiba-anuncia-planejamento-de-novo-concurso-para-policia-penal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T11:25:00-03:00"
-  },
-  {
-   "t": "Termina hoje inscrições para seleção com 90 vagas e salários de até R$ 6 mil em MS",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/15/termina-hoje-inscricoes-para-selecao-com-90-vagas-e-salarios-de-ate-r-6-mil-em-ms.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T11:24:00-03:00"
-  },
-  {
-   "t": "Homem é atingido com golpes de faca após quebrar rosto de mulher na zona rural de Monte Horebe",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/15/homem-e-atingido-com-golpes-de-faca-apos-agredir-mulher-na-zona-rural-de-monte-horebe.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T11:24:00-03:00"
-  },
-  {
-   "t": "Homem é preso suspeito de usar inteligência artificial para aplicar golpes com Pix no interior de SP",
-   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/15/homem-e-preso-suspeito-de-usar-inteligencia-artificial-para-aplicar-golpes-com-pix-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T11:24:00-03:00"
-  },
-  {
-   "t": "Homem é suspeito de colocar cachorros para atacar outros filhotes em Vitória",
-   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/15/homem-e-suspeito-de-colocar-cachorros-para-atacar-outros-filhotes-em-vitoria.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T11:24:00-03:00"
-  },
-  {
-   "t": "Piraí registra primeiro caso de mpox em criança",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/15/pirai-registra-primeiro-caso-de-mpox-em-crianca.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T11:24:00-03:00"
-  },
-  {
-   "t": "Quatro funcionários de frigorífico recebem alta médica após intoxicação por amônia em MT",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/quatro-funcionarios-de-frigorifico-recebem-alta-medica-apos-intoxicacao-por-amonia-em-mt.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T11:22:00-03:00"
-  },
-  {
-   "t": "Paralisação de ônibus provoca retenções em avenidas de BH; veja os trechos afetados",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/15/paralisacao-de-onibus-provoca-retencoes-em-avenidas-de-bh-veja-os-trechos-afetados.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T11:22:00-03:00"
-  },
-  {
-   "t": "Espanha vai reabrir linha de trem que sofreu colisão fatal em outubro",
-   "u": "https://www.cnnbrasil.com.br/internacional/espanha-vai-reabrir-linha-de-trem-que-sofreu-colisao-fatal-em-outubro/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T11:22:00-03:00"
-  },
-  {
-   "t": "Léo Santana, Marina Sena e Pedro Sampaio são confirmados no Carnaval 2027 de São Luís; veja atrações",
-   "u": "https://g1.globo.com/ma/maranhao/cultura/noticia/2026/12/15/carnaval-2027-sao-luis-leo-santana-marina-sena.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T11:21:00-03:00"
-  },
-  {
-   "t": "Ministério Público aponta risco de contaminação da água que abastece 292 mil moradores em Palmas",
-   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/15/ministerio-publico-aponta-risco-de-contaminacao-da-agua-que-abastece-292-mil-moradores-em-palmas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T11:20:00-03:00"
-  },
-  {
-   "t": "MetrôRio inicia venda de passaporte especial para o Réveillon 2027",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/metrorio-inicia-venda-de-passaporte-especial-para-o-reveillon-2027/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T11:20:00-03:00"
-  },
-  {
-   "t": "Homem é preso em flagrante após agredir companheira em Americana; filha de 5 anos presenciou agressão",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/15/homem-e-preso-em-flagrante-apos-agredir-companheira-em-americana-filha-de-5-anos-presenciou-agressao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T11:19:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T11:52",
+ "fontes_vistas_em": "2026-12-15T11:59",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 11:52",
+  "em": "2026-12-15 11:59",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
