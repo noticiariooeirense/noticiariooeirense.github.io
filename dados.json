@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T12:53:00-03:00",
+ "atualizado": "2026-12-15T13:00:00-03:00",
  "noticias": [
   {
    "c": "Região",
@@ -799,6 +799,13 @@
  "voz_t": "3f1f45b24c",
  "urgente": [
   {
+   "t": "Tiroteio na Cidade de Deus deixa 6 ônibus atravessados em ruas da comunidade; Rua Edgar Werneck está fechada",
+   "s": "Um tiroteio atinge a Cidade de Deus, na Zona Sudoeste do Rio, nesta terça-feira (15).",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/tiroteio-na-cidade-de-deus.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:50:00-03:00"
+  },
+  {
    "t": "Santarém chega a 860 casos de intoxicação por fumaça e investiga 3 mortes",
    "s": "Prefeitura de Santarém confirma terceira morte em decorrência das queimadas da fumaça no Pará Jornal Nacional/ Reprodução O município de Santarém, no oeste do...",
    "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/15/santarem-chega-a-860-casos-de-intoxicacao-por-fumaca-e-investiga-3-mortes.ghtml",
@@ -846,16 +853,87 @@
    "u": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/amazonia-legal-concentrou-845-de-massacres-rurais-entre-1985-e-2022",
    "f": "Agência Brasil",
    "dt": "2026-12-15T09:01:00-03:00"
-  },
-  {
-   "t": "Chuvas intensas na Flórida provocam inundações e risco de tornado",
-   "s": "Tempestades severas acumularam até 102 mm provocando visibilidade reduzida e vias alagadas",
-   "u": "https://www.cnnbrasil.com.br/internacional/chuvas-intensas-na-florida-provocam-inundacoes-e-risco-de-tornado/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T08:37:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Mourinho escapa de suspensão de dois jogos na Copa do Rei",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-espanhol/mourinho-escapa-de-suspensao-de-dois-jogos-na-copa-do-rei/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T12:55:00-03:00"
+  },
+  {
+   "t": "Psicóloga morre em acidente quando ia para o trabalho",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/15/psicologa-morre-apos-acidente-entre-moto-e-carreta-na-go-222.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:53:00-03:00"
+  },
+  {
+   "t": "Casos de covid aumentam 33% em Campo Grande, e dezembro concentra mais da metade dos registros",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/15/casos-de-covid-aumentam-33percent-em-campo-grande-e-dezembro-concentra-mais-da-metade-dos-registros.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:52:00-03:00"
+  },
+  {
+   "t": "Corpo do cacique Raoni é transferido para aldeia indígena em Mato Grosso",
+   "u": "https://www.cnnbrasil.com.br/nacional/centro-oeste/mt/corpo-do-cacique-raoni-e-transferido-para-aldeia-indigena-em-mato-grosso/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T12:51:00-03:00"
+  },
+  {
+   "t": "Com penas somadas, Justiça condena a 29 anos de prisão acusados de matar motorista de aplicativo no Acre",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/15/com-penas-somadas-justica-condena-a-29-anos-de-prisao-acusados-de-matar-motorista-de-aplicativo-no-acre.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:51:00-03:00"
+  },
+  {
+   "t": "Homem é suspeito de incitar cachorro a atacar outros animais, no Sertão da Paraíba; VÍDEO",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/15/homem-e-suspeito-de-incitar-cachorro-a-atacar-outros-animais-no-sertao-da-paraiba-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:51:00-03:00"
+  },
+  {
+   "t": "Enredo e Samba: Mangueira exalta a força de Oyá e a resistência da mulher negra",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/carnaval/2027/noticia/2026/12/15/enredo-e-samba-mangueira-exalta-a-forca-de-oya-e-a-resistencia-da-mulher-negra.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:50:00-03:00"
+  },
+  {
+   "t": "Tiroteio na Cidade de Deus deixa 6 ônibus atravessados em ruas da comunidade; Rua Edgar Werneck está fechada",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/tiroteio-na-cidade-de-deus.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:50:00-03:00"
+  },
+  {
+   "t": "Policial, empresário e servidor público são alvos de operação que investiga morte de dono de rádio em Fortaleza",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/15/policial-empresario-e-servidor-publico-sao-alvos-de-operacao-que-investiga-morte-de-dono-de-radio-em-fortaleza.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:50:00-03:00"
+  },
+  {
+   "t": "Empresária morre após ser encontrada baleada dentro de apartamento em SC; polícia investiga circunstâncias",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/15/empresaria-morre-baleada-dentro-apartamento-sc-policia-investiga.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:48:00-03:00"
+  },
+  {
+   "t": "Ex de diarista jogada viva de penhasco de 100 metros vai a júri por oito crimes em MG",
+   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/15/ex-de-diarista-jogada-viva-de-penhasco-de-100-metros-vai-a-juri-por-oito-crimes-em-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:48:00-03:00"
+  },
+  {
+   "t": "De macaco com corrente dourada no pescoço a cobras: polícia desmantela tráfico de animais vendidos na internet",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/policia-desmantela-trafico-de-animais-vendidos-na-internet.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:47:00-03:00"
+  },
+  {
+   "t": "Fiocruz investiga possível contaminação da água após queimadas no Tapajós",
+   "u": "https://www.cnnbrasil.com.br/saude/fiocruz-investiga-possivel-contaminacao-da-agua-apos-queimadas-no-tapajos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T12:46:00-03:00"
+  },
   {
    "t": "Ex-BBB Felipe Prior ainda não teve mandado de prisão expedido pela Justiça após condenação definitiva a 8 anos por estupro, diz advogado",
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/ex-bbb-felipe-prior-ainda-nao-teve-mandado-de-prisao-expedido-pela-justica-apos-condenacao-definitiva-a-8-anos-por-estupro-diz-advogado.ghtml",
@@ -957,84 +1035,6 @@
    "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv1.ghtml",
    "f": "g1",
    "dt": "2026-12-15T12:26:00-03:00"
-  },
-  {
-   "t": "Grupo Vilarejo lança Vilarejo Reforma para transformar ambientes completos",
-   "u": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/vilarejo/vilarejo-solucao-em-casa/noticia/2026/12/15/grupo-vilarejo-lanca-vilarejo-reforma-para-transformar-ambientes-completos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:24:00-03:00"
-  },
-  {
-   "t": "Difícil ter tempo hábil para votar neste ano, diz Hugo sobre supersalários",
-   "u": "https://www.cnnbrasil.com.br/politica/dificil-ter-tempo-habil-para-votar-neste-ano-diz-hugo-sobre-supersalarios/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T12:21:00-03:00"
-  },
-  {
-   "t": "João Jorge é eleito presidente da Câmara Municipal de São Paulo",
-   "u": "https://www.cnnbrasil.com.br/politica/joao-jorge-e-eleito-presidente-da-camara-municipal-de-sao-paulo/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T12:21:00-03:00"
-  },
-  {
-   "t": "SUS incorpora ribociclibe contra câncer de mama; estudo aponta redução de quase 20% no risco de morte",
-   "u": "https://g1.globo.com/saude/noticia/2026/12/15/sus-incorpora-ribociclibe-contra-cancer-de-mama-estudo-aponta-reducao-de-quase-20percent-no-risco-de-morte.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:19:00-03:00"
-  },
-  {
-   "t": "Obra de centro de saúde no Jardim Myrian atrasa após descumprimento de contrato em Campinas",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/15/obra-de-centro-de-saude-no-jardim-myrian-atrasa-apos-descumprimento-de-contrato-em-campinas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:18:00-03:00"
-  },
-  {
-   "t": "Lula anuncia parceria com México e Canadá após encontrar Sheinbaum e Carney",
-   "u": "https://www.cnnbrasil.com.br/internacional/lula-anuncia-parceria-com-mexico-e-canada-apos-encontrar-sheinbaum-e-carney/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T12:16:00-03:00"
-  },
-  {
-   "t": "Após novas falhas, MP pedirá vistoria urgente em linhas da ViaMobilidade",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/apos-novas-falhas-mp-pedira-vistoria-urgente-em-linhas-da-viamobilidade/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T12:14:00-03:00"
-  },
-  {
-   "t": "Câmara de Santarém aprova projeto de lei que cria a Farmácia Viva e incentiva uso de plantas medicinais no SUS",
-   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/15/camara-de-santarem-aprova-projeto-de-lei-que-cria-a-farmacia-viva-e-incentiva-uso-de-plantas-medicinais-no-sus.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:14:00-03:00"
-  },
-  {
-   "t": "Análise: Líderes se tornam cada vez mais incisivos diante de Trump no G20",
-   "u": "https://www.cnnbrasil.com.br/internacional/analise-lideres-se-tornam-cada-vez-mais-incisivos-diante-de-trump-no-g20/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T12:13:00-03:00"
-  },
-  {
-   "t": "Motociclista derrapa moto na chuva, cai, e é atingido por carro em Ribeirão Preto, SP",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/15/motociclista-derrapa-moto-na-chuva-cai-e-e-atingido-por-carro-em-ribeirao-preto-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:13:00-03:00"
-  },
-  {
-   "t": "Campinas anuncia 165 ônibus novos após adiamento da licitação do transporte",
-   "u": "https://g1.globo.com/sp/campinas-regiao/transito/noticia/2026/12/15/campinas-anuncia-165-onibus-novos-apos-adiamento-da-licitacao-do-transporte.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:13:00-03:00"
-  },
-  {
-   "t": "Universidade Estadual de Sergipe recebe autorização do Conselho de Educação para funcionar",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/15/universidade-estadual-de-sergipe-recebe-autorizacao-do-conselho-de-educacao-para-funcionar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:13:00-03:00"
-  },
-  {
-   "t": "UFPR abre 366 vagas em 37 cursos de graduação pelo Enem; veja como se inscrever",
-   "u": "https://g1.globo.com/pr/parana/noticia/2026/12/15/ufpr-cursos-de-graduacao-pelo-enem.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:12:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T12:53",
+ "fontes_vistas_em": "2026-12-15T13:00",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 12:53",
+  "em": "2026-12-15 13:00",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
