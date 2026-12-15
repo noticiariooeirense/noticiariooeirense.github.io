@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T16:32:00-03:00",
+ "atualizado": "2026-12-15T16:40:00-03:00",
  "noticias": [
   {
    "c": "Região",
@@ -857,6 +857,24 @@
  ],
  "nacional": [
   {
+   "t": "Comissão do Congresso aprova medida provisória que cria o Desenrola Brasil 3.0",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/15/comissao-do-congresso-aprova-medida-provisoria-que-cria-o-desenrola-brasil-30.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T16:35:00-03:00"
+  },
+  {
+   "t": "MP investiga se assassinato de dono de rádio em Fortaleza tem relação com disputas por contratos públicos",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/15/mp-investiga-se-assassinato-de-dono-de-radio-em-fortaleza-tem-relacao-com-disputas-por-contratos-publicos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T16:34:00-03:00"
+  },
+  {
+   "t": "MPRJ cobra plano da operação 'Tolerância Zero' nas praias e respeito a acordo do STF sobre abordagens a menores",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/mprj-plano-tolerancia-zero-praias-abordagens-menores.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T16:31:00-03:00"
+  },
+  {
    "t": "Após calor de 38,6°C, Rio tem previsão de pancadas de chuva, raios e ventos",
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/apos-calor-de-386c-rio-pancadas-de-chuva-raios-e-ventos.ghtml",
    "f": "g1",
@@ -1017,24 +1035,6 @@
    "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/15/dois-homens-sao-investigados-por-golpes-de-r-134-mil-com-maquininhas-de-cartao-em-natal.ghtml",
    "f": "g1",
    "dt": "2026-12-15T16:09:00-03:00"
-  },
-  {
-   "t": "Novas notas de euro terão pássaros e rios estampados após reformulação",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/novas-notas-de-euro-terao-passaros-e-rios-estampados-apos-reformulacao/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T16:08:00-03:00"
-  },
-  {
-   "t": "Técnico do PSG admite que esperava enfrentar Palmeiras no Intercontinental",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/tecnico-do-psg-admite-que-esperava-enfrentar-palmeiras-no-intercontinental/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T16:07:00-03:00"
-  },
-  {
-   "t": "Após brigar com vizinho no Paraguai, homem foragido há 25 anos por homicídio no Paraná é localizado e preso",
-   "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/15/apos-brigar-no-paraguai-homem-foragido-localizado.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T16:07:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T16:32",
+ "fontes_vistas_em": "2026-12-15T16:40",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 16:32",
+  "em": "2026-12-15 16:40",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
