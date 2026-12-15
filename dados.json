@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-14T22:05:00-03:00",
+ "atualizado": "2026-12-14T22:13:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,18 @@
  ],
  "nacional": [
   {
+   "t": "Vereadora denuncia comentário machista de colega e pede investigação na Câmara de BH",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/14/vereadora-denuncia-comentario-machista-de-colega-e-pede-investigacao-na-camara-de-bh.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T22:09:00-03:00"
+  },
+  {
+   "t": "Quina 7186: aposta única de MT acerta quatro números e ganha R$ 13,8 mil",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/quina-7186-aposta-unica-de-mt-acerta-quatro-numeros-e-ganha-r-138-mil.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T22:07:00-03:00"
+  },
+  {
    "t": "Atleta de 10 anos homenageia Senna e conquista título paraense de ginástica",
    "u": "https://www.cnnbrasil.com.br/esportes/atleta-de-10-anos-homenageia-senna-e-conquista-titulo-paraense-de-ginastica/",
    "f": "CNN Brasil",
@@ -903,6 +915,12 @@
    "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/gigantes-da-tecnologia-pedem-ao-governo-americano-regras-mais-rigidas-para-garantir-seguranca-no-desenvolvimento-da-ia.ghtml",
    "f": "g1",
    "dt": "2026-12-14T21:46:00-03:00"
+  },
+  {
+   "t": "Resultados das Loterias Caixa",
+   "u": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-14T21:43:00-03:00"
   },
   {
    "t": "Conselho barra orçamento do Corinthians para 2027; saiba detalhes",
@@ -1017,24 +1035,6 @@
    "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/pgr-so-deve-se-manifestar-em-2027-sobre-os-relatorios-da-pf-que-mencionam-ministros-do-stf-no-caso-master.ghtml",
    "f": "g1",
    "dt": "2026-12-14T21:00:00-03:00"
-  },
-  {
-   "t": "Supremo julga pedido para adiar início da escala 5x2, marcado para quarta-feira (16)",
-   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/supremo-julga-pedido-para-adiar-inicio-da-escala-5x2-marcado-para-quarta-feira-16.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T20:58:00-03:00"
-  },
-  {
-   "t": "Câmara de Campinas rejeita projeto para tornar aniversário da cidade feriado",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/14/camara-de-campinas-rejeita-projeto-para-tornar-aniversario-da-cidade-feriado.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T20:56:00-03:00"
-  },
-  {
-   "t": "Unesp: 2ª fase tem questões sobre o Estreito de Ormuz, malária e air fryer",
-   "u": "https://www.cnnbrasil.com.br/educacao/unesp-2a-fase-tem-questoes-sobre-o-estreito-de-ormuz-malaria-e-air-fryer/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T20:56:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-14T22:05",
+ "fontes_vistas_em": "2026-12-14T22:13",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-14 22:05",
+  "em": "2026-12-14 22:13",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
