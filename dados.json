@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T10:24:00-03:00",
+ "atualizado": "2026-12-15T10:31:00-03:00",
  "noticias": [
   {
    "c": "Região",
@@ -857,6 +857,54 @@
  ],
  "nacional": [
   {
+   "t": "Rio transborda, destrói estrada e deixa moradores ilhados em Guararema",
+   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/15/rio-transborda-destroi-estrada-e-deixa-moradores-ilhados-em-guararema.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T10:27:00-03:00"
+  },
+  {
+   "t": "MP pede condenação do deputado Lucas Bove por violência doméstica contra ex-esposa e pede indenização R$ 100 mil",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/mp-pede-condenacao-do-deputado-lucas-bove-por-violencia-domestica-contra-ex-esposa-e-pede-indenizacao-r-100-mil.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T10:27:00-03:00"
+  },
+  {
+   "t": "Operação prende 10 suspeitos de integrar quadrilha que roubava 'canetas emagrecedoras' em Sorocaba",
+   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/15/policia-faz-operacao-contra-quadrilha-que-rouba-canetas-emagrecedoras-em-sorocaba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T10:26:00-03:00"
+  },
+  {
+   "t": "Homem é preso suspeito de invadir e assaltar casa em Santa Maria do Pará",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/15/homem-e-preso-suspeito-de-invadir-e-assaltar-casa-em-santa-maria-do-para.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T10:25:00-03:00"
+  },
+  {
+   "t": "Navio do Catar é atingido por objeto não identificado no Estreito de Ormuz",
+   "u": "https://www.cnnbrasil.com.br/internacional/navio-do-catar-e-atingido-por-objeto-nao-identificado-no-estreito-de-ormuz/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T10:24:00-03:00"
+  },
+  {
+   "t": "Cidade italiana multará turistas que tirarem selfies em túmulos de mafiosos",
+   "u": "https://www.cnnbrasil.com.br/internacional/cidade-italiana-multara-turistas-que-tirarem-selfies-em-tumulos-de-mafiosos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T10:23:00-03:00"
+  },
+  {
+   "t": "Papai Noel chega à New Zone para compartilhar a magia do Natal",
+   "u": "https://g1.globo.com/pr/parana/especial-publicitario/new-zone-importados/noticia/2026/12/15/papai-noel-chega-a-new-zone-para-compartilhar-a-magia-do-natal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T10:23:00-03:00"
+  },
+  {
+   "t": "Na Alemanha, Volkswagen prepara negociações diante de ameaça de greve",
+   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/na-alemanha-volkswagen-prepara-negociacoes-diante-de-ameaca-de-greve/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T10:21:00-03:00"
+  },
+  {
    "t": "Após ser flagrado saindo de motel com filha de 11 anos, pai suspeito de estupro de vulnerável tem prisão preventiva decretada em Manaus",
    "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/15/apos-ser-flagrado-saindo-de-motel-com-filha-de-11-anos-pai-suspeito-de-estupro-de-vulneravel-tem-prisao-preventiva-decretada-em-manaus.ghtml",
    "f": "g1",
@@ -881,10 +929,22 @@
    "dt": "2026-12-15T10:21:00-03:00"
   },
   {
+   "t": "Site da Latam fica fora do ar e empresa aponta instabilidade em sistemas",
+   "u": "https://www.cnnbrasil.com.br/economia/money/tecnologia/site-da-latam-fica-fora-do-ar-e-empresa-aponta-instabilidade-em-sistemas/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T10:18:00-03:00"
+  },
+  {
    "t": "Mais de 500 kg de drogas são encontrados escondidos na carga de abóboras de caminhão em MT",
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/mais-de-500-kg-de-drogas-sao-encontrados-escondidos-na-carga-de-aboboras-de-caminhao-em-mt.ghtml",
    "f": "g1",
    "dt": "2026-12-15T10:18:00-03:00"
+  },
+  {
+   "t": "Na Câmara, deputada critica futebol feminino: “Acho feio mulheres jogando”",
+   "u": "https://www.cnnbrasil.com.br/politica/na-camara-deputada-critica-futebol-feminino-acho-feio-mulheres-jogando/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T10:17:00-03:00"
   },
   {
    "t": "Fazendeiro é multado em R$ 14 mil por arrancar árvores pela raiz em área que estava em regeneração no Paraná",
@@ -935,6 +995,12 @@
    "dt": "2026-12-15T10:12:00-03:00"
   },
   {
+   "t": "Alex Poatan entra para lista seleta de brasileiros do UFC após nocaute",
+   "u": "https://www.cnnbrasil.com.br/esportes/lutas/alex-poatan-entra-para-lista-seleta-de-brasileiros-do-ufc-apos-nocaute/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T10:10:00-03:00"
+  },
+  {
    "t": "Idosa de 82 anos morre atropelada por moto a caminho de igreja em Vitória",
    "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/15/idosa-de-82-anos-morre-atropelada-por-moto-a-caminho-de-igreja-em-vitoria.ghtml",
    "f": "g1",
@@ -953,88 +1019,22 @@
    "dt": "2026-12-15T10:09:00-03:00"
   },
   {
+   "t": "Greve afeta circulação de ônibus em Belo Horizonte nesta terça (15)",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/greve-afeta-circulacao-de-onibus-em-belo-horizonte-nesta-terca-15/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T10:08:00-03:00"
+  },
+  {
+   "t": "Lula escolhe Paulo Pimenta para Ministério da Previdência, dizem aliados",
+   "u": "https://www.cnnbrasil.com.br/politica/lula-escolhe-paulo-pimenta-para-ministerio-da-previdencia-dizem-aliados/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T10:07:00-03:00"
+  },
+  {
    "t": "Marina Silva volta a ser defendida para reassumir Meio Ambiente com morte de Raoni",
    "u": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/15/marina-silva-volta-a-ser-defendida-para-reassumir-meio-ambiente-com-morte-de-raoni.ghtml",
    "f": "g1",
    "dt": "2026-12-15T10:07:00-03:00"
-  },
-  {
-   "t": "A sargento trans que conquistou na Justiça direito de voltar à Marinha após 14 anos: 'Pessoas como eu não podem mais ser perseguidas nas Forças Armadas'",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/15/a-sargento-trans-que-conquistou-na-justica-direito-de-voltar-a-marinha-apos-14-anos-pessoas-como-eu-nao-podem-mais-ser-perseguidas-nas-forcas-armadas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T10:05:00-03:00"
-  },
-  {
-   "t": "TCE aponta irregularidades nas contas da Câmara de Guarulhos, que tem quase 80% dos cargos ocupados por comissionados",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/tce-aponta-irregularidades-nas-contas-da-camara-de-guarulhos-que-tem-quase-80percent-dos-cargos-ocupados-por-comissionados.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T10:05:00-03:00"
-  },
-  {
-   "t": "Cidade mais quente do Piauí registrou máxima de 42,1°C em 2026 e teve mais de 60 dias acima dos 40°C",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/15/cidade-mais-quente-piaui.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T10:01:00-03:00"
-  },
-  {
-   "t": "Águas de Manaus altera horário do atendimento presencial a partir de quarta (16)",
-   "u": "https://g1.globo.com/am/amazonas/especial-publicitario/aguas-de-manaus/aguas-de-manaus/noticia/2026/12/15/aguas-de-manaus-altera-horario-do-atendimento-presencial-a-partir-de-quarta-16.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T10:00:00-03:00"
-  },
-  {
-   "t": "Buscas por ex-jogador de futebol desaparecido em barragem de Malhador são retomadas",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/15/desaparecido-em-barragem-de-malhador.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:59:00-03:00"
-  },
-  {
-   "t": "Brasil pode exportar menos soja com maior concorrência dos EUA, prevê Conab",
-   "u": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/15/brasil-exportacoes-soja.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:58:00-03:00"
-  },
-  {
-   "t": "Dupla é presa após ser flagrada despejando resíduos em frente a hospital no AP; VÍDEO",
-   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/15/dupla-e-presa-apos-ser-flagrada-despejando-residuos-em-frente-a-hospital-no-ap-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:58:00-03:00"
-  },
-  {
-   "t": "Investigada pela PF, servidora Tuca pede exoneração da Câmara",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/15/investigada-pela-pf-servidora-tuca-pede-exoneracao-da-camara.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:56:00-03:00"
-  },
-  {
-   "t": "Água do mar ou piscina? Entenda como o sal e o cloro afetam os cabelos",
-   "u": "https://g1.globo.com/pr/parana/especial-publicitario/h2o-evolution-h2o-evolution-tudo-comeca-na-cabeca/noticia/2026/12/15/agua-do-mar-ou-piscina-entenda-como-o-sal-e-o-cloro-afetam-os-cabelos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:56:00-03:00"
-  },
-  {
-   "t": "Com SP no foco, grupo de rap Racionais Mc’s lança EP inédito",
-   "u": "https://www.cnnbrasil.com.br/pop/musica/com-sp-no-foco-grupo-de-rap-racionais-mcs-lanca-ep-inedito/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T09:54:00-03:00"
-  },
-  {
-   "t": "Lula mira presidentes de partido para Esplanada por fidelidade no Congresso",
-   "u": "https://www.cnnbrasil.com.br/politica/lula-mira-presidentes-de-partido-para-esplanada-por-fidelidade-no-congresso/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T09:54:00-03:00"
-  },
-  {
-   "t": "Funcionária de supermercado é esfaqueada ao questionar furto de cerveja, e suspeito é preso com ajuda de IA; vídeo",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/15/funcionaria-de-supermercado-e-esfaqueada-ao-questionar-furto-de-cerveja-e-suspeito-e-preso-com-ajuda-de-ia-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:54:00-03:00"
-  },
-  {
-   "t": "VÍDEO: Jacaré-de-papo-amarelo morre após ser resgatado em oficina em Volta Redonda",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/15/jacare-de-papo-amarelo-morre-apos-ser-resgatado-em-oficina-em-volta-redonda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:54:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T10:24",
+ "fontes_vistas_em": "2026-12-15T10:31",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 10:24",
+  "em": "2026-12-15 10:31",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
