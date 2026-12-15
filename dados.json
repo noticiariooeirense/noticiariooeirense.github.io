@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T14:36:00-03:00",
+ "atualizado": "2026-12-15T14:43:00-03:00",
  "noticias": [
   {
    "c": "Região",
@@ -857,6 +857,36 @@
  ],
  "nacional": [
   {
+   "t": "Pioneira no MA, Universidade Ceuma leva técnica fresh frozen à Odontologia",
+   "u": "https://g1.globo.com/ma/maranhao/especial-publicitario/universidade-ceuma/noticia/2026/12/15/pioneira-no-ma-universidade-ceuma-leva-tecnica-fresh-frozen-a-odontologia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T14:38:00-03:00"
+  },
+  {
+   "t": "Por que Lula está de óculos escuros no G20?",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/15/por-que-lula-esta-de-oculos-escuros-no-g20.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T14:37:00-03:00"
+  },
+  {
+   "t": "Rio Capital do Carnaval confirma Fan Fest 2027 com dez dias de programação gratuita em Copacabana",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/carnaval/2027/noticia/2026/12/15/rio-capital-do-carnaval-confirma-fan-fest-2027-com-dez-dias-de-programacao-gratuita-em-copacabana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T14:36:00-03:00"
+  },
+  {
+   "t": "Linha de crédito da Santa Casa permite planejar cirurgias em até 60 parcelas",
+   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/especial-publicitario/santa-casa-presidente-prudente/noticia/2026/12/15/linha-de-credito-da-santa-casa-permite-planejar-cirurgias-em-ate-60-parcelas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T14:36:00-03:00"
+  },
+  {
+   "t": "Grupo suspeito de traficar cobras píton, macacos e iguanas pelo WhatsApp é alvo de operação no Paraná e em SP",
+   "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/15/grupo-suspeito-de-traficar-animais-exoticos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T14:35:00-03:00"
+  },
+  {
    "t": "Ministério do Trabalho investiga condições de trabalho em barco com 25 tripulantes que naufragou no RS",
    "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/15/ministerio-trabalho-investiga-condicoes-trabalho-barco-naufragou-rs.ghtml",
    "f": "g1",
@@ -1005,36 +1035,6 @@
    "u": "https://www.cnnbrasil.com.br/esportes/futebol/flamengo/bap-detalha-planos-do-flamengo-para-2027-brasileiro-e-libertadores/",
    "f": "CNN Brasil",
    "dt": "2026-12-15T14:03:00-03:00"
-  },
-  {
-   "t": "Aliados avaliam que Marcos Pereira rejeitará convite de Lula a ministério",
-   "u": "https://www.cnnbrasil.com.br/politica/aliados-avaliam-que-marcos-pereira-rejeitara-convite-de-lula-a-ministerio/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T14:02:00-03:00"
-  },
-  {
-   "t": "Projeto de data center de R$ 3 bilhões em Atibaia vira alvo de investigação do Ministério Público de SP",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/15/projeto-de-datacenter-de-r-3-bilhoes-em-atibaia-vira-alvo-de-investigacao-do-ministerio-publico-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T14:02:00-03:00"
-  },
-  {
-   "t": "'Não sabemos para onde ir': 30 famílias deixam casas após ordem judicial no interior de SP",
-   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/15/nao-sabemos-para-onde-ir-30-familias-deixam-casas-apos-ordem-judicial-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T14:01:00-03:00"
-  },
-  {
-   "t": "Grêmio anuncia renovação de contrato do técnico Renato Gaúcho",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/gremio/gremio-anuncia-renovacao-de-contrato-do-tecnico-renato-gaucho/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T14:00:00-03:00"
-  },
-  {
-   "t": "MCMV ganha tração na Faixa 4, mas ainda fica abaixo da estimativa",
-   "u": "https://www.cnnbrasil.com.br/infra/mcmv-ganha-tracao-na-faixa-4-e-atinge-6-mil-contratos-mensais-diz-ministro/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T14:00:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T14:36",
+ "fontes_vistas_em": "2026-12-15T14:43",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 14:36",
+  "em": "2026-12-15 14:43",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
