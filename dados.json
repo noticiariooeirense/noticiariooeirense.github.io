@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T10:58:00-03:00",
+ "atualizado": "2026-12-15T11:05:00-03:00",
  "noticias": [
   {
    "c": "Região",
@@ -857,6 +857,36 @@
  ],
  "nacional": [
   {
+   "t": "Trabalhadores do transporte público de Florianópolis paralisam atividades",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/15/trabalhadores-transporte-florianopolis-paralisam-atividades.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T11:02:00-03:00"
+  },
+  {
+   "t": "Belém faz nova entrega gratuita de sprays de pimenta para mulheres nesta terça-feira, 15",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/15/belem-faz-nova-entrega-gratuita-de-sprays-de-pimenta-para-mulheres-nesta-terca-feira-15.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T11:02:00-03:00"
+  },
+  {
+   "t": "Flagrou incêndio? Saiba como denunciar à Polícia Civil de forma anônima no oeste do Pará",
+   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/15/flagrou-incendio-saiba-como-denunciar-a-policia-civil-de-forma-anonima-no-oeste-do-para.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T11:01:00-03:00"
+  },
+  {
+   "t": "Crise no transporte coletivo: empresa paralisa 100% da frota e sindicato alega que prefeitura de Macapá descumpriu acordo",
+   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/15/crise-no-transporte-coletivo-empresa-paralisa-100percent-da-frota-e-sindicato-alega-que-prefeitura-de-macapa-descumpriu-acordo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T11:01:00-03:00"
+  },
+  {
+   "t": "Temporal provoca alagamentos, queda de árvores e destelhamentos em Congonhal e Guapé",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/15/temporal-sul-de-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T10:58:00-03:00"
+  },
+  {
    "t": "Tatiane Costa é eleita presidente da Câmara Municipal de Sorocaba",
    "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/15/tatiane-costa-e-eleita-presidente-da-camara-municipal-de-sorocaba.ghtml",
    "f": "g1",
@@ -989,6 +1019,12 @@
    "dt": "2026-12-15T10:33:00-03:00"
   },
   {
+   "t": "Estudo vê impactos do El Niño em sistemas elétricos da América Latina",
+   "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/estudo-ve-impactos-do-el-nino-em-sistemas-eletricos-da-america-latina",
+   "f": "Agência Brasil",
+   "dt": "2026-12-15T10:32:00-03:00"
+  },
+  {
    "t": "'Doutrinação' de crianças ucranianas pela Rússia viola o direito internacional, diz ONU",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/15/doutrinacao-de-criancas-ucranianas-pela-russia-viola-o-direito-internacional-diz-onu.ghtml",
    "f": "g1",
@@ -999,42 +1035,6 @@
    "u": "https://g1.globo.com/pr/parana/especial-publicitario/cresol/guia-de-solucoes-financeiras/noticia/2026/12/15/cresol-premia-agricultores-e-professor-com-r-1-milhao.ghtml",
    "f": "g1",
    "dt": "2026-12-15T10:32:00-03:00"
-  },
-  {
-   "t": "Após falhas, MP pede vistoria urgente nas linhas 8 e 9 para avaliar se ViaMobilidade pode continuar como concessionária",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/apos-falhas-mp-pede-vistoria-urgente-nas-linhas-8-e-9-para-avaliar-se-viamobilidade-pode-continuar-como-concessionaria.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T10:31:00-03:00"
-  },
-  {
-   "t": "Prefeitura de Montes Claros divulga programação do Réveillon 2027; confira as atrações",
-   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/15/prefeitura-de-montes-claros-divulga-programacao-do-reveillon-2027-confira-as-atracoes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T10:31:00-03:00"
-  },
-  {
-   "t": "Suspeito de matar sargento da PM em Fortaleza é preso em Caucaia",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/15/suspeito-de-matar-sargento-da-pm-em-fortaleza-e-preso-em-caucaia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T10:30:00-03:00"
-  },
-  {
-   "t": "Rio transborda, destrói estrada e deixa moradores ilhados em Guararema",
-   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/15/rio-transborda-destroi-estrada-e-deixa-moradores-ilhados-em-guararema.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T10:27:00-03:00"
-  },
-  {
-   "t": "MP pede condenação do deputado Lucas Bove por violência doméstica contra ex-esposa e pede indenização R$ 100 mil",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/mp-pede-condenacao-do-deputado-lucas-bove-por-violencia-domestica-contra-ex-esposa-e-pede-indenizacao-r-100-mil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T10:27:00-03:00"
-  },
-  {
-   "t": "Operação prende 10 suspeitos de integrar quadrilha que roubava 'canetas emagrecedoras' em Sorocaba",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/15/policia-faz-operacao-contra-quadrilha-que-rouba-canetas-emagrecedoras-em-sorocaba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T10:26:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T10:58",
+ "fontes_vistas_em": "2026-12-15T11:05",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 10:58",
+  "em": "2026-12-15 11:05",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
