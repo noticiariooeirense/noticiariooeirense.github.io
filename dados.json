@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T18:13:00-03:00",
+ "atualizado": "2026-12-15T18:20:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -799,6 +799,13 @@
  "voz_t": "e2c45d5cb9",
  "urgente": [
   {
+   "t": "Justiça determina interdição total de ponte na PA-287 por risco de desabamento no sul do Pará",
+   "s": "A Justiça determinou, no dia 7 de dezembro, a interdição total da ponte sobre o Rio Arraia, localizada no km 36 da PA-287, entre Redenção e Conceição do...",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/15/justica-determina-interdicao-total-de-ponte-na-pa-287-por-risco-de-desabamento-no-sul-do-para.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T18:14:00-03:00"
+  },
+  {
    "t": "MP investiga presidente de colônia de pescadores de Mazagão e eleitos por suspeita de coação eleitoral",
    "s": "MP Eleitoral investiga suspeita de coação e abuso de poder no Amapá Reprodução/TV Globo O Ministério Público Eleitoral no Amapá instaurou investigação para...",
    "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/15/mp-investiga-presidente-de-colonia-de-pescadores-de-mazagao-e-eleitos-por-suspeita-de-coacao-eleitoral.ghtml",
@@ -846,16 +853,87 @@
    "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/apos-novas-falhas-mp-pedira-vistoria-urgente-em-linhas-da-viamobilidade/",
    "f": "CNN Brasil",
    "dt": "2026-12-15T12:14:00-03:00"
-  },
-  {
-   "t": "Alvo de atentado no AP, agente de segurança acaba preso por ligação com facção criminosa",
-   "s": "Alvo de atentado no AP, agente de segurança acaba preso por ligação com facção criminosa.",
-   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/15/alvo-de-atentado-no-ap-agente-de-seguranca-acaba-preso-por-ligacao-com-faccao-criminosa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T11:48:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Câmara de Aracaju aprova em 2ª votação PL que proíbe lavar calçadas com água potável",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/15/camara-de-aracaju-aprova-em-2a-votacao-pl-que-proibe-lavar-calcadas-com-agua-potavel.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T18:17:00-03:00"
+  },
+  {
+   "t": "Justiça determina interdição total de ponte na PA-287 por risco de desabamento no sul do Pará",
+   "u": "https://g1.globo.com/pa/para/noticia/2026/12/15/justica-determina-interdicao-total-de-ponte-na-pa-287-por-risco-de-desabamento-no-sul-do-para.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T18:14:00-03:00"
+  },
+  {
+   "t": "EPTV 2 Campinas ao vivo",
+   "u": "https://g1.globo.com/sp/campinas-regiao/ao-vivo/veja-o-eptv-2-campinas-ao-vivo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T18:13:00-03:00"
+  },
+  {
+   "t": "Lula se encontra com Xi Jinping nos Estados Unidos",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/15/lula-se-encontra-com-xi-jinping-nos-estados-unidos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T18:12:00-03:00"
+  },
+  {
+   "t": "Em 5 anos de concessão, ViaMobilidade registra uma falha a cada quatro dias e é alvo de quatro inquéritos do MP; veja histórico",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/em-5-anos-de-concessao-viamobilidade-registra-uma-falha-a-cada-quatro-dias-e-e-alvo-de-quatro-inqueritos-do-mp-veja-historico.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T18:11:00-03:00"
+  },
+  {
+   "t": "Siga o EPTV 2 Ribeirão e Franca",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T18:11:00-03:00"
+  },
+  {
+   "t": "Compliance Zero: PF apreende carros de Ibaneis avaliados em quase R$ 1 milhão no DF; veja imagens",
+   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/15/compliance-zero-pf-apreende-carros-de-ibaneis-avaliados-em-quase-r-1-milhao-no-df-veja-imagens.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T18:11:00-03:00"
+  },
+  {
+   "t": "Mais de 50 bairros de Mogi das Cruzes podem ficar sem água nesta terça-feira",
+   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/15/mais-de-50-bairros-de-mogi-das-cruzes-podem-ficar-sem-agua-nesta-terca-feira.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T18:10:00-03:00"
+  },
+  {
+   "t": "Motociclista tenta ultrapassagem, cai embaixo de carreta e escapa com ferimentos no interior do TO; VÍDEO",
+   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/15/motociclista-tenta-ultrapassagem-cai-embaixo-de-carreta-e-escapa-com-ferimentos-no-interior-do-to-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T18:10:00-03:00"
+  },
+  {
+   "t": "Blocos de rua divulgam nota de repúdio conjunta após retirada de patrocínio do Carnaval de BH anunciada por Cleitinho",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/15/blocos-de-rua-divulgam-nota-de-repudio-conjunta-apos-retirada-de-patrocinio-do-carnaval-de-bh-anunciada-por-cleitinho.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T18:09:00-03:00"
+  },
+  {
+   "t": "Mulher sofre queimaduras após ficar 3h em câmera de bronzeamento no RJ; veja vídeo",
+   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/15/mulher-sofre-queimaduras-apos-ficar-3h-em-camera-de-bronzeamento-no-rj-veja-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T18:09:00-03:00"
+  },
+  {
+   "t": "Escala 5x2 no comércio de Teresina: Sindicatos chegam a acordo e definem prazo de 90 dias para adaptação",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/15/escala-5x2-teresina.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T18:09:00-03:00"
+  },
+  {
+   "t": "É #FAKE que vídeo de briga de funcionários em refeitório foi gravado na fábrica da BYD na Bahia; cena ocorreu na Rússia",
+   "u": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/15/e-fake-que-video-de-briga-de-funcionarios-em-refeitorio-foi-gravado-na-fabrica-da-byd-na-bahia-cena-ocorreu-na-russia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T18:08:00-03:00"
+  },
   {
    "t": "Homicídios no RJ sobem 21% em novembro, e roubos de veículos e carga caem mais de 50%, diz ISP",
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/isp-homicidios-no-rj-sobem-em-novembro-e-roubos-de-veiculos-e-carga-caem.ghtml",
@@ -957,84 +1035,6 @@
    "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/15/suspeito-foragido-do-iapen-morre-em-confronto-policial-em-laranjal-do-jari.ghtml",
    "f": "g1",
    "dt": "2026-12-15T17:55:00-03:00"
-  },
-  {
-   "t": "Petrolina pode registrar temperaturas de até 39°C e tem previsão de chuva fraca a partir de sexta (18)",
-   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/15/petrolina-pode-registrar-temperaturas-de-ate-39c-e-tem-previsao-de-chuva-fraca-a-partir-de-sexta-18.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T17:53:00-03:00"
-  },
-  {
-   "t": "Juros futuros recuam com ata do Copom e queda dos Treasuries",
-   "u": "https://www.cnnbrasil.com.br/economia/money/mercado/juros-futuros-recuam-com-ata-do-copom-e-queda-dos-treasuries/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T17:52:00-03:00"
-  },
-  {
-   "t": "G20 divulga declaração sem mencionar guerra na Ucrânia; Brasil não assina o documento",
-   "u": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T17:50:00-03:00"
-  },
-  {
-   "t": "Governo federal destina área de 30 mil hectares a povo indígena em MT",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/governo-federal-destina-area-de-30-mil-hectares-a-povo-indigena-em-mt.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T17:49:00-03:00"
-  },
-  {
-   "t": "Memória do samba: projeto da Ufam vai reunir fotos, vídeos e histórias do Carnaval de Manaus em acervo digital gratuito",
-   "u": "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/12/15/memoria-do-samba-projeto-da-ufam-vai-reunir-fotos-videos-e-historias-do-carnaval-de-manaus-em-acervo-digital-gratuito.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T17:48:00-03:00"
-  },
-  {
-   "t": "Chuva de quase 100 mm alaga ruas e causa transtornos em vários bairros de Campo Grande",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/15/chuva-de-quase-100-mm-alaga-ruas-e-causa-transtornos-em-varios-bairros-de-campo-grande.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T17:48:00-03:00"
-  },
-  {
-   "t": "Homem acusado de causar incêndio que matou 4 pessoas em abrigo de São José vai a júri popular",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/15/homem-acusado-de-causar-incendio-que-matou-4-pessoas-em-abrigo-de-sao-jose-vai-a-juri-popular.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T17:48:00-03:00"
-  },
-  {
-   "t": "Mpox: quais cuidados para evitar a doença no Natal e no Réveillon",
-   "u": "https://www.cnnbrasil.com.br/saude/mpox-quais-cuidados-para-evitar-a-doenca-no-natal-e-no-reveillon/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T17:47:00-03:00"
-  },
-  {
-   "t": "Três policiais militares são presos acusados de homicídio",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/15/tres-policiais-militares-sao-presos-acusados-de-homicidio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T17:47:00-03:00"
-  },
-  {
-   "t": "Suspeito de matar pai na frente de filhas gêmeas é preso em SC; polícia apreende revólver",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/15/suspeito-matar-pai-frente-filhas-gemeas-preso-sc-policia-apreende-revolver.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T17:46:00-03:00"
-  },
-  {
-   "t": "Suspeita de envolvimento na morte do ex-companheiro e em golpe de R$ 12 mil é presa no PI",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/15/suspeita-envolvimento-morte-ex-presa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T17:46:00-03:00"
-  },
-  {
-   "t": "Justiça manda soltar motorista de carro que capotou e causou morte de tratorista em Pedregulho, SP",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/15/justica-manda-soltar-motorista-de-carro-que-capotou-e-causou-morte-de-tratorista-em-pedregulho-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T17:45:00-03:00"
-  },
-  {
-   "t": "Vídeo mostra deputado baiano jogando celular em quintal em ação",
-   "u": "https://www.cnnbrasil.com.br/nacional/brasil/video-mostra-deputado-baiano-jogando-celular-em-quintal-em-acao/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T17:44:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T18:13",
+ "fontes_vistas_em": "2026-12-15T18:20",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 18:13",
+  "em": "2026-12-15 18:20",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
