@@ -675,35 +675,35 @@
     26,
     36,
     "Garoa",
-    61
+    65
    ],
    [
     "2026-12-16",
     27,
     38,
     "Sol com muitas nuvens",
-    22
+    24
    ],
    [
     "2026-12-17",
     27,
     39,
     "Garoa",
-    30
+    37
    ],
    [
     "2026-12-18",
     24,
     40,
     "Sol e pancadas de chuva",
-    52
+    39
    ],
    [
     "2026-12-19",
     24,
     37,
     "Garoa",
-    51
+    37
    ]
   ]
  },
@@ -799,6 +799,13 @@
  "voz_t": "42e3f5dd10",
  "urgente": [
   {
+   "t": "RS tem alerta para mais temporais, granizo e risco de inundação em diferentes regiões",
+   "s": "Chuva no RS Jeff Botega/Agência RBS O Rio Grande do Sul segue atento às condições climáticas severas que atuam sobre o estado.",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/15/rs-alerta-temporais-granizo-inundacao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T00:00:00-03:00"
+  },
+  {
    "t": "Incêndio de grandes proporções atinge região da 25 de Março, em SP; acompanhe",
    "s": "Incêndio de grandes proporções atinge região da 25 de Março, em SP; acompanhe Quatro imóveis foram atingidos pelas chamas e um prédio de sete andares corre...",
    "u": "https://g1.globo.com/sp/sao-paulo/ao-vivo/fogo-25-marco.ghtml",
@@ -846,16 +853,123 @@
    "u": "https://g1.globo.com/tecnologia/noticia/2026/12/14/google-ia-email.ghtml",
    "f": "g1",
    "dt": "2026-12-14T15:54:00-03:00"
-  },
-  {
-   "t": "Estado brasileiro reconhece responsabilidade por Chacina da Candelária",
-   "s": "Acordo foi assinado nesta segunda-feira (14), no Rio de Janeiro, em cumprimento a recomendações da Comissão Interamericana de Direitos Humanos",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/estado-brasileiro-reconhece-responsabilidade-por-chacina-da-candelaria/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T13:58:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "'A gente quer que ele seja preso', diz irmã de jovem assassinada por irmão após denúncia de tentativa estupro",
+   "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/15/a-gente-quer-que-ele-seja-preso-diz-irma-de-jovem-assassinada-por-irmao-apos-denuncia-de-tentativa-estupro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T00:01:00-03:00"
+  },
+  {
+   "t": "Crise do BRB: Durigan e Celina Leão se reúnem com Banco Central, Caixa e FGC nesta terça; possível solução é mantida em segredo",
+   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/15/crise-do-brb-durigan-e-celina-leao-se-reunem-com-banco-central-caixa-e-fgc-nesta-terca-possivel-solucao-e-mantida-em-segredo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T00:00:00-03:00"
+  },
+  {
+   "t": "Após casamento em jardim que ele mesmo criou, gari revela como transforma lixo em arte em Manaus: 'Tudo serve pra alguma coisa'",
+   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/15/apos-casamento-em-jardim-que-ele-mesmo-criou-gari-revela-como-transforma-lixo-em-arte-em-manaus-tudo-serve-pra-alguma-coisa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T00:00:00-03:00"
+  },
+  {
+   "t": "Semana terá chuva acima de 300 mm no Sul e onda de calor em cinco estados; veja previsão",
+   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/15/semana-tera-chuva-acima-de-300-mm-no-sul-e-onda-de-calor-em-cinco-estados-veja-previsao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T00:00:00-03:00"
+  },
+  {
+   "t": "Dublador do Homem-Formiga conta o que esperar do herói em 'Vingadores: Doutor Destino'",
+   "u": "https://g1.globo.com/sp/campinas-regiao/em-cena/noticia/2026/12/15/dublador-do-homem-formiga-conta-o-que-esperar-do-heroi-em-vingadores-doutor-destino.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T00:00:00-03:00"
+  },
+  {
+   "t": "Luta pela Amazônia, encontros com líderes mundiais, turnê com Sting: infográfico relembra trajetória de Raoni",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/infografico-trajetoria-de-raoni.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T00:00:00-03:00"
+  },
+  {
+   "t": "Queixas de operários chineses da BYD na BA incluem jornadas de 80 horas semanais, falta de 13º, atrasos salariais e assédio",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/15/queixas-de-operarios-chineses-da-byd-na-ba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T00:00:00-03:00"
+  },
+  {
+   "t": "Bebê engasgado com milho de pipoca: por que menino precisou cruzar o país para retirar grão do pulmão?",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/15/bebe-engasgado-milho-pipoca-por-que-cruzar-pais-retirar-grao-pulmao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T00:00:00-03:00"
+  },
+  {
+   "t": "Mais da metade dos brasileiros fecha o mês sem dinheiro ou no vermelho, diz pesquisa",
+   "u": "https://g1.globo.com/economia/noticia/2026/12/15/mais-da-metade-dos-brasileiros-fecha-o-mes-sem-dinheiro-ou-no-vermelho-diz-pesquisa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T00:00:00-03:00"
+  },
+  {
+   "t": "Julgamento no STF sobre prazo para implementação da escala 5x2 termina nesta terça-feira; placar é de 3x0 por início na quarta",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T00:00:00-03:00"
+  },
+  {
+   "t": "Quem era Caio Vieira, cineasta mineiro que trabalhou com Marina Sena e morreu aos 30 anos",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/15/quem-era-caio-vieira-cineasta-mineiro-que-trabalhou-com-marina-sena-e-morreu-aos-30-anos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T00:00:00-03:00"
+  },
+  {
+   "t": "Último sorteio da Mega-Sena antes da Mega da Virada pode pagar R$ 16 milhões nesta terça; g1 transmite ao vivo",
+   "u": "https://g1.globo.com/loterias/noticia/2026/12/15/ultimo-sorteio-da-mega-sena-antes-da-mega-da-virada-pode-pagar-r-16-milhoes-nesta-terca-g1-transmite-ao-vivo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T00:00:00-03:00"
+  },
+  {
+   "t": "RS tem alerta para mais temporais, granizo e risco de inundação em diferentes regiões",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/15/rs-alerta-temporais-granizo-inundacao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T00:00:00-03:00"
+  },
+  {
+   "t": "Excesso de chuva preocupa produtores de café e pode reduzir próxima safra no Sul de Minas",
+   "u": "https://g1.globo.com/mg/sul-de-minas/grao-sagrado/noticia/2026/12/15/excesso-de-chuva-preocupa-produtores-de-cafe-e-pode-reduzir-proxima-safra-no-sul-de-minas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T00:00:00-03:00"
+  },
+  {
+   "t": "Família tem expectativa que bebê engasgado com milho de pipoca acorde nesta terça após extubação",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/15/familia-tem-expectativa-que-bebe-engasgado-com-milho-de-pipoca-acorde-nesta-terca-apos-extubacao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T00:00:00-03:00"
+  },
+  {
+   "t": "STF deve concluir nesta terça julgamento que já tem maioria para validar Lei da Dosimetria",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/15/stf-deve-concluir-nesta-terca-julgamento-que-ja-tem-maioria-para-validar-lei-da-dosimetria.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T00:00:00-03:00"
+  },
+  {
+   "t": "De estátua gigante a garrafas d'água: Trump espalha imagem e marca pessoal pelo G20",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/15/de-estatua-gigante-a-garrafas-dagua-trump-espalha-imagem-e-marca-pessoal-pelo-g20.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T00:00:00-03:00"
+  },
+  {
+   "t": "Duas apostas que acertaram a quina da Mega-Sena no Paraná foram feitas na única lotérica da cidade",
+   "u": "https://g1.globo.com/pr/parana/noticia/2026/12/15/duas-apostas-que-acertaram-a-quina-da-mega-sena-no-parana-foram-feitas-na-unica-loterica-da-cidade.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T00:00:00-03:00"
+  },
+  {
+   "t": "Rio pode chegar a 40°C nesta terça-feira após entrar no nível 3 de calor",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/rio-nivel-calor.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T00:00:00-03:00"
+  },
   {
    "t": "Corpo de socorrista que desapareceu no mar de Copacabana durante competição é encontrado",
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/corpo-de-socorrista-que-desapareceu-no-mar-de-copacabana-durante-competicao-e-encontrado.ghtml",
@@ -921,120 +1035,6 @@
    "u": "https://g1.globo.com/sp/sao-paulo/ao-vivo/fogo-25-marco.ghtml",
    "f": "g1",
    "dt": "2026-12-14T22:39:00-03:00"
-  },
-  {
-   "t": "Após 22 horas, incêndio segue ativo na Rua 25 de Março; prédio corre risco de novo colapso",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/14/apos-22-horas-incendio-segue-ativo-na-rua-25-de-marco-predio-corre-risco-de-novo-colapso.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T22:38:00-03:00"
-  },
-  {
-   "t": "Veto a delegados em gabinetes do STF acirra embate entre Gilmar e Mendonça",
-   "u": "https://www.cnnbrasil.com.br/politica/veto-a-delegados-em-gabinetes-do-stf-acirra-embate-entre-gilmar-e-mendonca/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T22:33:00-03:00"
-  },
-  {
-   "t": "'A todo momento passava na nossa cabeça não voltar para casa', diz sobrevivente de naufrágio no RS",
-   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/a-todo-momento-passava-na-nossa-cabeca-nao-voltar-para-casa-diz-sobrevivente-de-naufragio-no-rs.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T22:30:00-03:00"
-  },
-  {
-   "t": "Velório do cacique Raoni acontece na aldeia Piaraçú nesta terça-feira (15)",
-   "u": "https://www.cnnbrasil.com.br/nacional/brasil/velorio-do-cacique-raoni-acontece-na-aldeia-piaracu-nesta-terca-feira-15/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T22:24:00-03:00"
-  },
-  {
-   "t": "Suspeitos de integrar organização criminosa são presos em Palmas",
-   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/14/suspeitos-de-integrar-organizacao-criminosa-sao-presos-em-palmas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T22:23:00-03:00"
-  },
-  {
-   "t": "Motorista que fugiu após matar mulher atropelada e ferir criança de 4 anos em Corumbá se entrega à polícia, mas é liberado",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/14/motorista-que-fugiu-apos-matar-mulher-atropelada-e-ferir-crianca-de-4-anos-em-corumba-se-entrega-a-policia-mas-e-liberado.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T22:20:00-03:00"
-  },
-  {
-   "t": "Carro invade farmácia após motorista perder controle da direção no extremo sul da Bahia",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/14/carro-invade-farmacia-na-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T22:12:00-03:00"
-  },
-  {
-   "t": "Rua 25 de Março: grande incêndio destrói pelo menos 9 imóveis",
-   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/rua-25-de-marco-grande-incendio-destroi-pelo-menos-9-imoveis.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T22:12:00-03:00"
-  },
-  {
-   "t": "Vereadora denuncia comentário machista de colega e pede investigação na Câmara de BH",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/14/vereadora-denuncia-comentario-machista-de-colega-e-pede-investigacao-na-camara-de-bh.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T22:09:00-03:00"
-  },
-  {
-   "t": "Quina 7186: aposta única de MT acerta quatro números e ganha R$ 13,8 mil",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/14/quina-7186-aposta-unica-de-mt-acerta-quatro-numeros-e-ganha-r-138-mil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T22:07:00-03:00"
-  },
-  {
-   "t": "Waack: Brasil insiste no multilateralismo de um mundo extinto",
-   "u": "https://www.cnnbrasil.com.br/internacional/waack-brasil-insiste-no-multilateralismo-de-um-mundo-extinto/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T22:01:00-03:00"
-  },
-  {
-   "t": "Atleta de 10 anos homenageia Senna e conquista título paraense de ginástica",
-   "u": "https://www.cnnbrasil.com.br/esportes/atleta-de-10-anos-homenageia-senna-e-conquista-titulo-paraense-de-ginastica/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T21:58:00-03:00"
-  },
-  {
-   "t": "Caso Caio Vieira: por que a mpox pode matar e quais são os riscos da doença?",
-   "u": "https://g1.globo.com/saude/noticia/2026/12/14/caso-caio-vieira-por-que-a-mpox-pode-matar-e-quais-sao-os-riscos-da-doenca.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T21:58:00-03:00"
-  },
-  {
-   "t": "Rio de Janeiro atinge nível 3 de alerta por calor extremo, perto de 40ºC",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/rio-de-janeiro-atinge-nivel-3-de-alerta-por-calor-extremo-perto-de-40oc/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-14T21:56:00-03:00"
-  },
-  {
-   "t": "Mega da Virada: grupos com mais de 1 mil pessoas em Goiás apostam em busca de prêmio de R$ 1 bilhão",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/14/mega-da-virada-grupos-com-mais-de-1-mil-pessoas-em-goias-apostam-em-busca-de-premio-de-r-1-bilhao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T21:56:00-03:00"
-  },
-  {
-   "t": "Novo governo de Israel aprova instalação de inquérito sobre falhas de segurança nos atentados do Hamas em outubro de 2023",
-   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/novo-governo-de-israel-aprova-instalacao-de-inquerito-sobre-falhas-de-seguranca-nos-atentados-do-hamas-em-outubro-de-2023.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T21:54:00-03:00"
-  },
-  {
-   "t": "Vereador Cássio Fala Pira é condenado a 22 anos de prisão por crimes sexuais em Piracicaba",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/14/vereador-cassio-fala-pira-e-condenado-a-22-anos-de-prisao-por-crimes-sexuais-em-piracicaba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T21:52:00-03:00"
-  },
-  {
-   "t": "TRE-SE desaprova contas de campanha do senador Alessandro Vieira por despesa de R$ 320,71",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/14/desaprova-contas-campanha-senador-alessandro-vieira.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T21:50:00-03:00"
-  },
-  {
-   "t": "Gigantes da tecnologia pedem ao governo americano regras mais rígidas para garantir segurança no desenvolvimento da IA",
-   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/gigantes-da-tecnologia-pedem-ao-governo-americano-regras-mais-rigidas-para-garantir-seguranca-no-desenvolvimento-da-ia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T21:46:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
