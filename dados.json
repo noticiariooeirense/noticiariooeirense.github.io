@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T01:53:00-03:00",
+ "atualizado": "2026-12-15T02:00:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,12 @@
  ],
  "nacional": [
   {
+   "t": "SP confirma 1ª morte por Mpox do ano; estado registra 897 casos",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/sp-confirma-1a-morte-de-por-mpox-do-ano-estado-registra-mais-de-897-casos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T01:45:00-03:00"
+  },
+  {
    "t": "O que se sabe e o que falta saber sobre condenação definitiva de Felipe Prior por estupro em SP",
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/o-que-se-sabe-e-o-que-falta-saber-sobre-condenacao-definitiva-de-felipe-prior-por-estupro-em-sp.ghtml",
    "f": "g1",
@@ -1029,12 +1035,6 @@
    "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/cacique-raoni-fez-da-palavra-um-instrumento-de-luta-e-levou-ao-planeta-a-voz-da-floresta.ghtml",
    "f": "g1",
    "dt": "2026-12-14T23:36:00-03:00"
-  },
-  {
-   "t": "Autoridades, artistas e lideranças de todo planeta prestam homenagens a Raoni",
-   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/14/autoridades-artistas-e-liderancas-de-todo-planeta-prestam-homenagens-a-raoni.ghtml",
-   "f": "g1",
-   "dt": "2026-12-14T23:23:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T01:53",
+ "fontes_vistas_em": "2026-12-15T02:00",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 01:53",
+  "em": "2026-12-15 02:00",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
