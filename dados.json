@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T07:53:00-03:00",
+ "atualizado": "2026-12-15T07:58:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -857,6 +857,30 @@
  ],
  "nacional": [
   {
+   "t": "Morre mulher que sobreviveu a incêndio provocado pelo namorado em casa em Samambaia, no DF",
+   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/15/morre-mulher-que-sobreviveu-a-incendio-provocado-pelo-namorado-em-casa-em-samambaia-no-df.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:52:00-03:00"
+  },
+  {
+   "t": "PRF apreende medicamentos e cosméticos sem nota fiscal na Via Dutra, em Piraí",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/15/prf-apreende-medicamentos-e-cosmeticos-sem-nota-fiscal-na-via-dutra-em-pirai.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:52:00-03:00"
+  },
+  {
+   "t": "Queda de árvores, outdoors e ruas alagadas: veja estragos causados pela chuva no DF nesta segunda",
+   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/15/queda-de-arvores-outdoors-e-ruas-alagadas-veja-estragos-causados-pela-chuva-no-df-nesta-segunda.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:51:00-03:00"
+  },
+  {
+   "t": "Portal de entrada da cidade desaba em Redenção da Serra, no interior de SP",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/15/portal-de-entrada-da-cidade-desaba-em-redencao-da-serra-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:51:00-03:00"
+  },
+  {
    "t": "Carreta bate em defensa metálica e interdita trecho da Rodovia Raposo Tavares",
    "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/15/carreta-bate-em-defensa-metalica-e-interdita-trecho-da-rodovia-raposo-tavares.ghtml",
    "f": "g1",
@@ -959,6 +983,12 @@
    "dt": "2026-12-15T07:35:00-03:00"
   },
   {
+   "t": "Assista ao Bom Dia Cidade Piracicaba",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/ao-vivo/bom-dia-cidade-piracicaba-ao-vivo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:33:00-03:00"
+  },
+  {
    "t": "Justiça condena homem a 26 anos de prisão por latrocínio de mototaxista no interior do Ceará",
    "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/15/justica-condena-homem-a-26-anos-de-prisao-por-latrocinio-de-mototaxista-no-interior-do-ceara.ghtml",
    "f": "g1",
@@ -1005,36 +1035,6 @@
    "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/15/paraviana-e-o-bairro-mais-branco-de-boa-vista.ghtml",
    "f": "g1",
    "dt": "2026-12-15T07:28:00-03:00"
-  },
-  {
-   "t": "Ator mirim do interior de SP assume papel de Roberto Carlos na adolescência em cinebiografia: 'Aproveitar cada momento', diz Miguel Martines",
-   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/15/ator-mirim-do-interior-de-sp-assume-papel-de-roberto-carlos-na-adolescencia-em-cinebiografia-aproveitar-cada-momento-diz-miguel-martines.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T07:28:00-03:00"
-  },
-  {
-   "t": "Homem é preso após confessar ter matado empresário goiano na Bahia",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/15/homem-e-preso-apos-confessar-ter-matado-empresario-goiano-na-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T07:24:00-03:00"
-  },
-  {
-   "t": "Assista ao Bom Dia Cidade Campinas",
-   "u": "https://g1.globo.com/sp/campinas-regiao/ao-vivo/assista-ao-bom-dia-cidade-campinas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T07:24:00-03:00"
-  },
-  {
-   "t": "Como Lula negocia com vizinhos de Trump para 'driblar' efeitos do tarifaço dos EUA",
-   "u": "https://g1.globo.com/economia/noticia/2026/12/15/como-lula-negocia-com-vizinhos-de-trump-para-driblar-efeitos-do-tarifaco-dos-eua.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T07:24:00-03:00"
-  },
-  {
-   "t": "VÍDEO: dupla joga rojão em homem em situação de rua que dormia na calçada em Vitória",
-   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/15/dupla-joga-rojao-contra-homem-em-situacao-de-rua-que-dormia-na-calcada-em-vitoria.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T07:21:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T07:53",
+ "fontes_vistas_em": "2026-12-15T07:58",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 07:53",
+  "em": "2026-12-15 07:58",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
