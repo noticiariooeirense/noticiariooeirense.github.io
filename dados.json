@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T15:05:00-03:00",
+ "atualizado": "2026-12-15T15:12:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,36 @@
  ],
  "nacional": [
   {
+   "t": "As primeiras imagens de nova espécie de macaco descoberta em Mato Grosso",
+   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/15/as-primeiras-imagens-de-nova-especie-de-macaco-descoberta-em-mato-grosso.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T15:07:00-03:00"
+  },
+  {
+   "t": "Líder indígena de Avaí relembra encontro e legado de cacique Raoni: 'Força espiritual muito forte'",
+   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/15/lider-indigena-de-avai-relembra-encontro-e-legado-de-cacique-raoni-forca-espiritual-muito-forte.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T15:05:00-03:00"
+  },
+  {
+   "t": "Nova Ponte do São Raimundo é inaugurada na BR-116, em Governador Valadares",
+   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/15/nova-ponte-do-sao-raimundo-e-inaugurada-na-br-116-em-governador-valadares.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T15:05:00-03:00"
+  },
+  {
+   "t": "União Europeia quer proibir demissões decididas por inteligência artificial",
+   "u": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/15/uniao-europeia-quer-proibir-demissoes-decididas-por-inteligencia-artificial.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T15:04:00-03:00"
+  },
+  {
+   "t": "Homem é suspeito de envenenar ex-mulher após preparar jantar para ela",
+   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/15/homem-e-suspeito-de-envenenar-ex-mulher-apos-preparar-jantar-para-ela.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T15:01:00-03:00"
+  },
+  {
    "t": "Elymar Santos se apresenta no Natal da Cidadania, em Volta Redonda",
    "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/15/elymar-santos-se-apresenta-no-natal-da-cidadania-em-volta-redonda.ghtml",
    "f": "g1",
@@ -1001,40 +1031,10 @@
    "dt": "2026-12-15T14:35:00-03:00"
   },
   {
-   "t": "Ministério do Trabalho investiga condições de trabalho em barco com 25 tripulantes que naufragou no RS",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/15/ministerio-trabalho-investiga-condicoes-trabalho-barco-naufragou-rs.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T14:33:00-03:00"
-  },
-  {
-   "t": "Pacaembu Construtora celebra trajetória em Botucatu",
-   "u": "https://g1.globo.com/sp/bauru-marilia/especial-publicitario/construtora-pacaembu/noticia/2026/12/15/pacaembu-construtora-celebra-trajetoria-em-botucatu.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T14:33:00-03:00"
-  },
-  {
    "t": "Duas pessoas ficam presas às ferragens após caminhão tombar na PI-141, no Sul do Piauí",
    "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/15/pessoas-ferragens-caminhao-tombar.ghtml",
    "f": "g1",
    "dt": "2026-12-15T14:33:00-03:00"
-  },
-  {
-   "t": "Polícia Civil investiga atropelamento que matou servidor público em Três Pontas, MG",
-   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/15/policia-civil-investiga-atropelamento-que-matou-servidor-publico-em-tres-pontas-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T14:31:00-03:00"
-  },
-  {
-   "t": "Deputado federal eleito Sérgio Zambiasi passa por cirurgia após acidente de carro em Porto Alegre",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/15/deputado-federal-eleito-sergio-zambiasi-cirurgia-acidente-de-carro-em-porto-alegre.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T14:30:00-03:00"
-  },
-  {
-   "t": "PM é baleado por guardas municipais durante abordagem em MG",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/15/pm-e-baleado-por-guardas-municipais-durante-abordagem-em-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T14:29:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T15:05",
+ "fontes_vistas_em": "2026-12-15T15:12",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 15:05",
+  "em": "2026-12-15 15:12",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
