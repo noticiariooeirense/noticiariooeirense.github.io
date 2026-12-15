@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T19:49:00-03:00",
+ "atualizado": "2026-12-15T19:56:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -799,6 +799,13 @@
  "voz_t": "0baf2db1c7",
  "urgente": [
   {
+   "t": "Fazendeiro se aproxima de erosão em rodovia para tirar foto e morre soterrado após novo deslizamento de terra no Paraná",
+   "s": "Homem foi até o local para tirar uma foto de uma erosão na pista Redes sociais Um fazendeiro, identificado como Adilson Lago, morreu soterrado em um...",
+   "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/15/fazendeiro-se-aproxima-de-erosao-em-rodovia-para-tirar-foto-e-morre-soterrado-apos-novo-deslizamento-de-terra-no-parana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:49:00-03:00"
+  },
+  {
    "t": "Foragido do MA é preso no PA suspeito de planejar atentado contra agente de segurança",
    "s": "Polícia Civil do Pará localiza em Belém foragido com mais de 31 anos de pena a cumprir.",
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/15/foragido-do-ma-e-preso-no-pa-suspeito-de-planejar-atentado-contra-agente-de-seguranca.ghtml",
@@ -846,21 +853,56 @@
    "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/15/mpf-cobra-decisao-urgente-da-justica-sobre-queimadas-no-para-e-cita-mortes-por-fumaca-em-santarem.ghtml",
    "f": "g1",
    "dt": "2026-12-15T15:52:00-03:00"
-  },
-  {
-   "t": "Tiroteio na Cidade de Deus deixa 6 ônibus atravessados em ruas da comunidade; Rua Edgar Werneck está fechada",
-   "s": "Um tiroteio atinge a Cidade de Deus, na Zona Sudoeste do Rio, nesta terça-feira (15).",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/tiroteio-na-cidade-de-deus.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:50:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Fazendeiro se aproxima de erosão em rodovia para tirar foto e morre soterrado após novo deslizamento de terra no Paraná",
+   "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/15/fazendeiro-se-aproxima-de-erosao-em-rodovia-para-tirar-foto-e-morre-soterrado-apos-novo-deslizamento-de-terra-no-parana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:49:00-03:00"
+  },
+  {
+   "t": "Senado aprova projeto que amplia formas de retaliação a países que adotarem medidas contra o Brasil",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/15/senado-aprova-projeto-que-amplia-formas-de-retaliacao-a-paises-que-adotarem-medidas-contra-o-brasil.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:47:00-03:00"
+  },
+  {
+   "t": "Moradores esvaziam prateleiras e fazem filas em postos por medo de desabastecimento após chuvas em MS",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/15/moradores-esvaziam-prateleiras-e-fazem-filas-em-postos-por-medo-de-desabastecimento-apos-chuvas-em-ms.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:47:00-03:00"
+  },
+  {
+   "t": "Assista aos telejornais da TV Bahia",
+   "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:46:00-03:00"
+  },
+  {
+   "t": "Festa Senhor do Bonfim de 2027 celebra centenário da Basílica",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/15/festa-senhor-do-bonfim-de-2027-celebra-centenario-da-basilica.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:46:00-03:00"
+  },
+  {
+   "t": "Homem é preso suspeito de agredir mulher e mantê-la inconsciente em quarto por dois dias no interior de SP",
+   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/15/homem-e-preso-suspeito-de-agredir-mulher-e-mante-la-inconsciente-em-quarto-por-dois-dias-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:46:00-03:00"
+  },
   {
    "t": "Justiça derruba bloqueio e libera R$ 273 milhões de dividendos da Saneago para o governo",
    "u": "https://g1.globo.com/go/goias/noticia/2026/12/15/justica-derruba-bloqueio-e-libera-r-273-milhoes-de-dividendos-da-saneago-para-o-governo.ghtml",
    "f": "g1",
    "dt": "2026-12-15T19:43:00-03:00"
+  },
+  {
+   "t": "Siga o EPTV 2 Ribeirão e Franca",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T19:41:00-03:00"
   },
   {
    "t": "‘Território vivo, povo em luta’: Semana Chico Mendes debate sobre o futuro da Amazônia no Acre",
@@ -993,48 +1035,6 @@
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/apos-vazamento-de-amonia-frigorifico-e-notificado-por-falta-de-alvara-em-cozinha-e-ambulatorio-em-mt.ghtml",
    "f": "g1",
    "dt": "2026-12-15T19:15:00-03:00"
-  },
-  {
-   "t": "PM apreende mais de 1900 pinos de cocaína, em Piraí",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/15/pm-apreende-mais-de-1900-pinos-de-cocaina-em-pirai.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T19:14:00-03:00"
-  },
-  {
-   "t": "Incêndio destrói ônibus municipal no Barreiro, em BH",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/15/incendio-onibus-vale-do-jatoba-barreiro-bh.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T19:13:00-03:00"
-  },
-  {
-   "t": "RJ lidera 'mercado' de roubos de carros elétricos no país com quase 60% dos casos; estado tem apenas 7% da frota",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/rj-roubos-de-carros-eletricos-no-pais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T19:13:00-03:00"
-  },
-  {
-   "t": "Casas de praia devem informar aumento de carga elétrica antes do veraneio no RN; veja orientações",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/15/casas-de-praia-devem-informar-aumento-de-carga-eletrica-antes-do-veraneio-no-rn-veja-orientacoes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T19:12:00-03:00"
-  },
-  {
-   "t": "Siga o EPTV 2 Ribeirão e Franca",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T19:11:00-03:00"
-  },
-  {
-   "t": "Assista aos telejornais da TV Liberal",
-   "u": "https://g1.globo.com/pa/para/ao-vivo/assista-aos-telejornais-da-tv-liberal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T19:11:00-03:00"
-  },
-  {
-   "t": "Metrô Rio tem intervalos irregulares na Linha 2 após telhas caírem nos trilhos",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/metro-rio-tem-intervalos-irregulares-na-linha-2-apos-telhas-cairem-nos-trilhos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T19:10:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T19:49",
+ "fontes_vistas_em": "2026-12-15T19:56",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 19:49",
+  "em": "2026-12-15 19:56",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
