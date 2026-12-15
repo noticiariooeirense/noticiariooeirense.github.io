@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T12:28:00-03:00",
+ "atualizado": "2026-12-15T12:35:00-03:00",
  "noticias": [
   {
    "c": "Região",
@@ -857,6 +857,30 @@
  ],
  "nacional": [
   {
+   "t": "Veja quais rodovias estão interditadas em Mato Grosso do Sul",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/15/veja-quais-rodovias-estao-interditadas-em-mato-grosso-do-sul.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:29:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: GR1 de terça-feira, 15 de dezembro de 2026",
+   "u": "https://g1.globo.com/pe/petrolina-regiao/edicao/2026/12/15/videos-gr1-de-terca-feira-15-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:28:00-03:00"
+  },
+  {
+   "t": "Qual é o melhor Queijo Minas Meia Cura? Conheça o vencedor do concurso realizado em Juiz de Fora",
+   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/15/qual-e-o-melhor-queijo-minas-meia-cura-conheca-o-vencedor-do-concurso-realizado-em-juiz-de-fora.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:27:00-03:00"
+  },
+  {
+   "t": "Assista ao EPTV1",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv1.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:26:00-03:00"
+  },
+  {
    "t": "Grupo Vilarejo lança Vilarejo Reforma para transformar ambientes completos",
    "u": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/vilarejo/vilarejo-solucao-em-casa/noticia/2026/12/15/grupo-vilarejo-lanca-vilarejo-reforma-para-transformar-ambientes-completos.ghtml",
    "f": "g1",
@@ -1007,34 +1031,10 @@
    "dt": "2026-12-15T12:00:00-03:00"
   },
   {
-   "t": "Crise do BRB: reunião entre Celina Leão e Durigan termina sem declarações",
-   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/15/crise-do-brb-reuniao-entre-celina-leao-e-durigan-termina-sem-declaracoes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T11:59:00-03:00"
-  },
-  {
    "t": "Homem morre e outro é baleado dentro de casa durante ataque em MT",
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/homem-morre-e-outro-e-baleado-dentro-de-casa-durante-ataque-em-mt.ghtml",
    "f": "g1",
    "dt": "2026-12-15T11:59:00-03:00"
-  },
-  {
-   "t": "Ex-tesoureira é condenada a 14 anos de prisão por desviar R$ 5,8 milhões de prefeitura do interior de SP",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/15/ex-tesoureira-e-condenada-a-14-anos-de-prisao-por-desviar-r-58-milhoes-de-prefeitura-do-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T11:57:00-03:00"
-  },
-  {
-   "t": "“Agora sim, livre”: quem são os presos libertados até agora na Venezuela",
-   "u": "https://www.cnnbrasil.com.br/internacional/agora-sim-livre-quem-sao-os-presos-libertados-ate-agora-na-venezuela/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T11:56:00-03:00"
-  },
-  {
-   "t": "Criança pede socorro para vizinha após ser estuprada pelo padrasto enquanto a mãe trabalhava no interior de SP",
-   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/15/estupro-crianca-ibira.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T11:56:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T12:28",
+ "fontes_vistas_em": "2026-12-15T12:35",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 12:28",
+  "em": "2026-12-15 12:35",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
