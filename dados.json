@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T17:47:00-03:00",
+ "atualizado": "2026-12-15T17:55:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -857,6 +857,72 @@
  ],
  "nacional": [
   {
+   "t": "G20 divulga declaração sem mencionar guerra na Ucrânia; Brasil não assina o documento",
+   "u": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T17:50:00-03:00"
+  },
+  {
+   "t": "Governo federal destina área de 30 mil hectares a povo indígena em MT",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/governo-federal-destina-area-de-30-mil-hectares-a-povo-indigena-em-mt.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T17:49:00-03:00"
+  },
+  {
+   "t": "Memória do samba: projeto da Ufam vai reunir fotos, vídeos e histórias do Carnaval de Manaus em acervo digital gratuito",
+   "u": "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/12/15/memoria-do-samba-projeto-da-ufam-vai-reunir-fotos-videos-e-historias-do-carnaval-de-manaus-em-acervo-digital-gratuito.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T17:48:00-03:00"
+  },
+  {
+   "t": "Chuva de quase 100 mm alaga ruas e causa transtornos em vários bairros de Campo Grande",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/15/chuva-de-quase-100-mm-alaga-ruas-e-causa-transtornos-em-varios-bairros-de-campo-grande.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T17:48:00-03:00"
+  },
+  {
+   "t": "Homem acusado de causar incêndio que matou 4 pessoas em abrigo de São José vai a júri popular",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/15/homem-acusado-de-causar-incendio-que-matou-4-pessoas-em-abrigo-de-sao-jose-vai-a-juri-popular.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T17:48:00-03:00"
+  },
+  {
+   "t": "Três policiais militares são presos acusados de homicídio",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/15/tres-policiais-militares-sao-presos-acusados-de-homicidio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T17:47:00-03:00"
+  },
+  {
+   "t": "Suspeito de matar pai na frente de filhas gêmeas é preso em SC; polícia apreende revólver",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/15/suspeito-matar-pai-frente-filhas-gemeas-preso-sc-policia-apreende-revolver.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T17:46:00-03:00"
+  },
+  {
+   "t": "Suspeita de envolvimento na morte do ex-companheiro e em golpe de R$ 12 mil é presa no PI",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/15/suspeita-envolvimento-morte-ex-presa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T17:46:00-03:00"
+  },
+  {
+   "t": "Justiça manda soltar motorista de carro que capotou e causou morte de tratorista em Pedregulho, SP",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/15/justica-manda-soltar-motorista-de-carro-que-capotou-e-causou-morte-de-tratorista-em-pedregulho-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T17:45:00-03:00"
+  },
+  {
+   "t": "Pai e filho são presos com 8 kg de drogas em caminhão no interior de Roraima",
+   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/15/pai-e-filho-sao-presos-com-8-kg-de-drogas-em-caminhao-no-interior-de-roraima.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T17:44:00-03:00"
+  },
+  {
+   "t": "Polícia Civil apura vídeos de influenciadores que simulam invasão, vandalismo e sequestro em condomínio de MG",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/15/policia-civil-apura-videos-de-influenciadores-que-simulam-invasao-vandalismo-e-sequestro-em-condominio-de-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T17:43:00-03:00"
+  },
+  {
    "t": "Após pedido de Fachin e sem Gilmar Mendes, Segunda Turma do STF adia análise de afastamento de diretor-geral da PF",
    "u": "https://g1.globo.com/politica/noticia/2026/12/15/apos-pedido-de-fachin-e-sem-gilmar-mendes-segunda-turma-do-stf-adia-analise-de-afastamento-de-diretor-geral-da-pf.ghtml",
    "f": "g1",
@@ -969,72 +1035,6 @@
    "u": "https://g1.globo.com/ba/bahia/carnavalnabahia/noticia/2026/12/15/bloco-da-anitta-carnaval-de-salvador.ghtml",
    "f": "g1",
    "dt": "2026-12-15T17:25:00-03:00"
-  },
-  {
-   "t": "Justiça: Scarpa vence ação contra Willian Bigode em caso de R$ 11 milhões",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/atletico-mineiro/justica-scarpa-vence-acao-contra-willian-bigode-em-caso-de-r-11-milhoes/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T17:24:00-03:00"
-  },
-  {
-   "t": "Abih: Implementação da escala 5×2 foi de forma atropelada",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/abih-implementacao-da-escala-5x2-foi-de-forma-atropelada/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T17:22:00-03:00"
-  },
-  {
-   "t": "EPTV 2 Piracicaba ao vivo",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/ao-vivo/eptv-2-piracicaba-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T17:22:00-03:00"
-  },
-  {
-   "t": "Câmara de Sorocaba abre CPI para investigar contas públicas do município após determinação judicial",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/15/camara-de-sorocaba-abre-cpi-para-investigar-contas-publicas-do-municipio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T17:19:00-03:00"
-  },
-  {
-   "t": "Declaração final do G20 não menciona guerra entre Ucrânia e Rússia",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/15/declaracao-final-do-g20-nao-menciona-guerra-entre-ucrania-e-russia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T17:18:00-03:00"
-  },
-  {
-   "t": "Orçamento de Várzea Grande (MT) é aprovado com previsão de R$ 2,3 bilhões para 2027",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/orcamento-de-varzea-grande-mt-e-aprovado-com-previsao-de-r-23-bilhoes-para-2027.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T17:18:00-03:00"
-  },
-  {
-   "t": "Exposição gratuita de Picasso reúne 120 obras no Centro do Rio",
-   "u": "https://g1.globo.com/guia/guia-rj/noticia/2026/12/15/exposicao-gratuita-de-picasso-reune-120-obras-no-centro-do-rio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T17:16:00-03:00"
-  },
-  {
-   "t": "Máquina oferece absorventes gratuitos no Instituto Federal de Santa Catarina",
-   "u": "https://g1.globo.com/sc/santa-catarina/techsc/especial-publicitario/feesc/noticia/2026/12/15/maquina-oferece-absorventes-gratuitos-no-instituto-federal-de-santa-catarina.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T17:15:00-03:00"
-  },
-  {
-   "t": "MP solicita à Cagepa projeto de contingência para fornecimento de água constante em Campina Grande",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/15/mp-solicita-a-cagepa-projeto-de-contingencia-para-fornecimento-de-agua-constante-em-campina-grande.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T17:15:00-03:00"
-  },
-  {
-   "t": "Produto com arsênio e cromo atinge córrego e pode chegar ao Rio Doce após acidente em MG",
-   "u": "https://g1.globo.com/mg/vales-mg/noticia/2026/12/15/produto-com-arsenio-e-cromo-atinge-corrego-e-pode-chegar-ao-rio-doce-apos-acidente-em-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T17:14:00-03:00"
-  },
-  {
-   "t": "MT confirma dois novos casos de mpox e chega a sete registros em 2026",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/mt-confirma-dois-novos-casos-de-mpox-e-chega-a-sete-registros-em-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T17:12:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T17:47",
+ "fontes_vistas_em": "2026-12-15T17:55",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 17:47",
+  "em": "2026-12-15 17:55",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
