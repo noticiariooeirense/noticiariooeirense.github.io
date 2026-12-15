@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T17:26:00-03:00",
+ "atualizado": "2026-12-15T17:33:00-03:00",
  "noticias": [
   {
    "c": "Educação",
@@ -799,6 +799,20 @@
  "voz_t": "e2c45d5cb9",
  "urgente": [
   {
+   "t": "MP investiga presidente de colônia de pescadores de Mazagão e eleitos por suspeita de coação eleitoral",
+   "s": "MP Eleitoral investiga suspeita de coação e abuso de poder no Amapá Reprodução/TV Globo O Ministério Público Eleitoral no Amapá instaurou investigação para...",
+   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/15/mp-investiga-presidente-de-colonia-de-pescadores-de-mazagao-e-eleitos-por-suspeita-de-coacao-eleitoral.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T17:31:00-03:00"
+  },
+  {
+   "t": "Almirante Leonardo Puntel é eleito novo presidente do STM",
+   "s": "Oficial da Marinha foi indicado ao tribunal por Bolsonaro em 2020 e deve estar à frente da Corte quando forem julgadas as ações de perda de posto e de patente...",
+   "u": "https://www.cnnbrasil.com.br/politica/almirante-leonardo-puntel-e-eleito-novo-presidente-do-stm/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T17:30:00-03:00"
+  },
+  {
    "t": "MPF cobra decisão urgente da Justiça sobre queimadas no Pará e cita mortes por fumaça em Santarém",
    "s": "MPF cobra decisão urgente da Justiça sobre queimadas no Pará e cita mortes por fumaça em Santarém MPF/Ascom O Ministério Público Federal (MPF) voltou a cobrar...",
    "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/15/mpf-cobra-decisao-urgente-da-justica-sobre-queimadas-no-para-e-cita-mortes-por-fumaca-em-santarem.ghtml",
@@ -839,23 +853,87 @@
    "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/15/alvo-de-atentado-no-ap-agente-de-seguranca-acaba-preso-por-ligacao-com-faccao-criminosa.ghtml",
    "f": "g1",
    "dt": "2026-12-15T11:48:00-03:00"
-  },
-  {
-   "t": "Operação contra gangues no Haiti deixou quase 300 mortos em nove dias, diz ONU",
-   "s": "Cerca de 300 pessoas morreram e 150 ficaram feridas no Haiti entre 2 e 10 de dezembro em uma ampla ofensiva das autoridades contra as gangues que controlavam...",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/15/operacao-governamental-contra-gangues-no-haiti-deixa-quase-300-mortos-em-nove-dias.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T10:09:00-03:00"
-  },
-  {
-   "t": "Duas pessoas morrem durante fortes chuvas no Paraná; casos envolvem carro que caiu em buraco e desabamento de parede",
-   "s": "Morador que registrou a erosão conversa ao vivo com Bom Dia Paraná Duas pessoas morreram devido às fortes chuvas registradas no Paraná, entre segunda (14) e...",
-   "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/15/carro-cai-buraco-rodovia-parana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T09:44:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Agricultor aposentado é agredido a pauladas e morto dentro de casa, na Serra; neto é principal suspeito",
+   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/15/agricultor-aposentado-e-agredido-a-pauladas-e-morto-dentro-de-casa-na-serra-neto-e-principal-suspeito.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T17:31:00-03:00"
+  },
+  {
+   "t": "MP investiga presidente de colônia de pescadores de Mazagão e eleitos por suspeita de coação eleitoral",
+   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/15/mp-investiga-presidente-de-colonia-de-pescadores-de-mazagao-e-eleitos-por-suspeita-de-coacao-eleitoral.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T17:31:00-03:00"
+  },
+  {
+   "t": "Postes caem e deixam quatro bairros de Uberlândia sem energia; abastecimento de água é afetado em oito",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/15/postes-caem-e-deixam-quatro-bairros-de-uberlandia-sem-energia-abastecimento-de-agua-e-afetado-em-oito.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T17:31:00-03:00"
+  },
+  {
+   "t": "Chico Mozart fica com vaga de Aurelina Medeiros após retotalização de votos em Roraima",
+   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/15/chico-mozart-fica-com-vaga-de-aurelina-medeiros-apos-retotalizacao-de-votos-em-roraima.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T17:30:00-03:00"
+  },
+  {
+   "t": "Almirante Leonardo Puntel é eleito novo presidente do STM",
+   "u": "https://www.cnnbrasil.com.br/politica/almirante-leonardo-puntel-e-eleito-novo-presidente-do-stm/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T17:30:00-03:00"
+  },
+  {
+   "t": "ViaMobilidade diz que solução para problemas nas linhas 8 e 9 passa por reconhecer fragilidades do contrato original",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/viamobilidade-diz-que-solucao-para-problemas-nas-linhas-8-e-9-passa-por-reconhecer-fragilidades-do-contrato-original.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T17:29:00-03:00"
+  },
+  {
+   "t": "Últimos sobreviventes internados no RS após naufrágio são transferidos para SC; 15 seguem desaparecidos",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/15/ultimos-sobreviventes-internados-rs-naufragio-transferidos-sc-15-desaparecidos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T17:29:00-03:00"
+  },
+  {
+   "t": "Petrobras anuncia novo recorde de produção no Campo de Búzios",
+   "u": "https://www.cnnbrasil.com.br/infra/petrobras-anuncia-novo-recorde-de-producao-no-campo-de-buzios/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T17:26:00-03:00"
+  },
+  {
+   "t": "Da Lupo ao Boticário: collabs que levaram a Milky Moo além do milkshake",
+   "u": "https://www.cnnbrasil.com.br/valor-de-marca/da-lupo-ao-boticario-collabs-que-levaram-a-milky-moo-alem-do-milkshake/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T17:25:00-03:00"
+  },
+  {
+   "t": "Bloco da Anitta terá cordas e venda de abadás pela primeira vez no carnaval de Salvador",
+   "u": "https://g1.globo.com/ba/bahia/carnavalnabahia/noticia/2026/12/15/bloco-da-anitta-carnaval-de-salvador.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T17:25:00-03:00"
+  },
+  {
+   "t": "Justiça: Scarpa vence ação contra Willian Bigode em caso de R$ 11 milhões",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/atletico-mineiro/justica-scarpa-vence-acao-contra-willian-bigode-em-caso-de-r-11-milhoes/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T17:24:00-03:00"
+  },
+  {
+   "t": "Abih: Implementação da escala 5×2 foi de forma atropelada",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/abih-implementacao-da-escala-5x2-foi-de-forma-atropelada/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T17:22:00-03:00"
+  },
+  {
+   "t": "EPTV 2 Piracicaba ao vivo",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/ao-vivo/eptv-2-piracicaba-ao-vivo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T17:22:00-03:00"
+  },
   {
    "t": "Câmara de Sorocaba abre CPI para investigar contas públicas do município após determinação judicial",
    "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/15/camara-de-sorocaba-abre-cpi-para-investigar-contas-publicas-do-municipio.ghtml",
@@ -929,112 +1007,34 @@
    "dt": "2026-12-15T17:08:00-03:00"
   },
   {
+   "t": "“Foco não é o criminoso, mas o crime”, diz secretário de Segurança do RJ",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/foco-nao-e-o-criminoso-mas-o-crime-diz-secretario-de-seguranca-do-rj/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T17:07:00-03:00"
+  },
+  {
    "t": "Esquerda e direita apresentam pedidos de impeachment contra o prefeito Álvaro Damião na Câmara de BH; entenda",
    "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/15/esquerda-e-direita-apresentam-pedidos-de-impeachment-contra-o-prefeito-alvaro-damiao-na-camara-de-bh-entenda.ghtml",
    "f": "g1",
    "dt": "2026-12-15T17:07:00-03:00"
   },
   {
-   "t": "Polícia investiga jovem suspeito de compartilhar vídeo íntimo sem autorização em Tupi Paulista",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/15/policia-investiga-jovem-suspeito-de-compartilhar-video-intimo-sem-autorizacao-em-tupi-paulista.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T17:02:00-03:00"
-  },
-  {
-   "t": "Festa de música eletrônica ocupa estação ferroviária no Natal em Maceió",
-   "u": "https://g1.globo.com/al/alagoas/noticia/2026/12/15/festa-de-musica-eletronica-ocupa-estacao-ferroviaria-no-natal-em-maceio.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T17:02:00-03:00"
-  },
-  {
-   "t": "Acervo da Biblioteca Nacional será usado para criar inteligência artificial brasileira",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/acervo-da-biblioteca-nacional-sera-usado-para-criar-inteligencia-artificial-brasileira.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T17:01:00-03:00"
-  },
-  {
-   "t": "Viver Bem realiza mais de 33 mil atendimentos em 2026",
-   "u": "https://g1.globo.com/mt/mato-grosso/especial-publicitario/unimed-cuiaba-unimed-cuiaba-ha-50-anos-cuidando-de-geracoes/noticia/2026/12/15/viver-bem-realiza-mais-de-33-mil-atendimentos-em-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T17:00:00-03:00"
-  },
-  {
-   "t": "Rodoviários de Salvador entram em acordo e escala 5x2 é definida a partir de janeiro de 2027",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/15/rodoviarios-de-salvador-escala-5-x-2.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T16:59:00-03:00"
-  },
-  {
-   "t": "McLaren fecha acordo com Red Bull por engenheiro de Verstappen",
-   "u": "https://www.cnnbrasil.com.br/esportes/automobilismo/mclaren-fecha-acordo-com-red-bull-por-engenheiro-de-verstappen/",
+   "t": "Fux pede vista e trava ação para obrigar instalação da CPI do Master",
+   "u": "https://www.cnnbrasil.com.br/politica/fux-pede-vista-e-trava-acao-para-obrigar-instalacao-da-cpi-do-master/",
    "f": "CNN Brasil",
-   "dt": "2026-12-15T16:58:00-03:00"
+   "dt": "2026-12-15T17:06:00-03:00"
   },
   {
-   "t": "Lula critica G20 por ignorar a questão das mudanças climáticas",
-   "u": "https://www.cnnbrasil.com.br/internacional/lula-critica-g20-por-ignorar-a-questao-das-mudancas-climaticas/",
+   "t": "Multicampeão pelo Atlético-MG, ex-Chelsea é anunciado por clube da Série C",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/multicampeao-pelo-atletico-mg-ex-chelsea-e-anunciado-por-clube-da-serie-c/",
    "f": "CNN Brasil",
-   "dt": "2026-12-15T16:57:00-03:00"
+   "dt": "2026-12-15T17:05:00-03:00"
   },
   {
-   "t": "Deputados aprovam aumento de 37% no salário de Jorginho Mello, do vice-governador e de secretários",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/15/deputados-aprovam-aumento-salario-jorginho-mello-vice-secretarios.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T16:56:00-03:00"
-  },
-  {
-   "t": "Corpo de jovem que desapareceu após barco virar é encontrado no rio São Francisco",
-   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/15/corpo-de-jovem-que-desapareceu-apos-barco-virar-e-encontrado-no-rio-sao-francisco.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T16:54:00-03:00"
-  },
-  {
-   "t": "Câmara de Cuiabá aprova LDO com previsão de R$ 5,37 bilhões para 2027",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/camara-de-cuiaba-aprova-ldo-com-previsao-de-r-537-bilhoes-para-2027.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T16:54:00-03:00"
-  },
-  {
-   "t": "Furto de cabos paralisa captação de água e pode afetar 23 bairros em Várzea Grande (MT)",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/furto-de-cabos-paralisa-captacao-de-agua-e-pode-afetar-23-bairros-em-varzea-grande-mt.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T16:53:00-03:00"
-  },
-  {
-   "t": "VÍDEO: Proliferação de algas pode afetar abastecimento de água em cidade de 325 mil habitantes no RS",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/15/algas-abastecimento-agua-cidade-rs.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T16:53:00-03:00"
-  },
-  {
-   "t": "Ação da Rotam em Macapá termina com um suspeito morto e dois levados à delegacia",
-   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/15/acao-do-bope-em-macapa-termina-com-um-suspeito-morto-e-dois-levados-a-delegacia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T16:53:00-03:00"
-  },
-  {
-   "t": "Bia Haddad contrata Larri Passos, mentor de Guga, como técnico",
-   "u": "https://www.cnnbrasil.com.br/esportes/tenis/bia-haddad-contrata-larri-passos-mentor-de-guga-como-tecnico/",
+   "t": "Dois pesos, duas medidas: Como Trump trata Xi e aliados sobre tarifas",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/dois-pesos-duas-medidas-como-trump-trata-xi-e-aliados-sobre-tarifas/",
    "f": "CNN Brasil",
-   "dt": "2026-12-15T16:52:00-03:00"
-  },
-  {
-   "t": "Câmera flagra jovem sendo atingida por motocicleta e arremessada no interior de SP; VÍDEO",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/15/camera-flagra-jovem-sendo-atingida-por-motocicleta-e-arremessada-no-interior-de-sp-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T16:52:00-03:00"
-  },
-  {
-   "t": "Conselho valida sistema de cotas para mulheres em promoções no Ministério Público de SP",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/conselho-valida-sistema-de-cotas-para-mulheres-em-promocoes-no-ministerio-publico-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T16:51:00-03:00"
-  },
-  {
-   "t": "PF investiga tráfico internacional de animais silvestres e cumpre mandado de busca e apreensão em Tatuí",
-   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/15/pf-investiga-trafico-internacional-de-animais-silvestres-e-cumpre-mandado-de-busca-e-apreensao-em-tatui.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T16:50:00-03:00"
+   "dt": "2026-12-15T17:05:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T17:26",
+ "fontes_vistas_em": "2026-12-15T17:33",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 17:26",
+  "em": "2026-12-15 17:33",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
