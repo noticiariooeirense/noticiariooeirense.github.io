@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T20:15:00-03:00",
+ "atualizado": "2026-12-15T20:22:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -857,6 +857,24 @@
  ],
  "nacional": [
   {
+   "t": "Água passa de um metro dentro de casa, e moradores cobram limpeza de córrego após temporal em Ribeirão Preto",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/15/agua-passa-de-um-metro-dentro-de-casa-e-moradores-cobram-limpeza-de-corrego-apos-temporal-em-ribeirao-preto.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T20:19:00-03:00"
+  },
+  {
+   "t": "Quem é Wesley Batista Filho, sobrinho de Joesley, escolhido da JBS para ser o novo CEO global em 2027",
+   "u": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/15/quem-e-wesley-batista-filho-sobrinho-de-joesley-escolhido-da-jbs-para-ser-o-novo-ceo-global-em-2027.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T20:16:00-03:00"
+  },
+  {
+   "t": "Câmaras de Bauru e Marília elegem novas Mesas Diretoras",
+   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/15/camaras-de-bauru-e-marilia-elegem-novas-mesas-diretoras.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T20:14:00-03:00"
+  },
+  {
    "t": "VÍDEOS: GR2 de terça-feira, 15 de dezembro",
    "u": "https://g1.globo.com/pe/petrolina-regiao/playlist/videos-gr2-de-terca-feira-15-de-dezembro-de-2026.ghtml",
    "f": "g1",
@@ -1017,24 +1035,6 @@
    "u": "https://g1.globo.com/sp/ribeirao-preto-franca/ao-vivo/eptv-2-ribeirao-e-franca-ao-vivo.ghtml",
    "f": "g1",
    "dt": "2026-12-15T19:41:00-03:00"
-  },
-  {
-   "t": "5×2 entra em vigor com dúvidas e insegurança jurídica, diz CNI",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/5x2-entra-em-vigor-com-duvidas-e-inseguranca-juridica-diz-cni/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T19:40:00-03:00"
-  },
-  {
-   "t": "‘Território vivo, povo em luta’: Semana Chico Mendes debate sobre o futuro da Amazônia no Acre",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/15/territorio-vivo-povo-em-luta-semana-chico-mendes-debate-sobre-o-futuro-da-amazonia-no-acre.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T19:40:00-03:00"
-  },
-  {
-   "t": "Polícia prende dois suspeitos de roubo à mão armada e recupera corrente de ouro em São Sebastião do Paraíso, MG",
-   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/15/policia-prende-suspeitos-de-roubo-a-mao-armada-e-recupera-corrente-de-ouro-em-sao-sebastiao-do-paraiso-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T19:40:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T20:15",
+ "fontes_vistas_em": "2026-12-15T20:22",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 20:15",
+  "em": "2026-12-15 20:22",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
