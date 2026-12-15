@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T07:10:00-03:00",
+ "atualizado": "2026-12-15T07:16:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,24 @@
  ],
  "nacional": [
   {
+   "t": "Como seria Teresina com mais árvores? Professor usa IA para simular ruas com mais sombra",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/15/teresina-com-mais-arvores.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:10:00-03:00"
+  },
+  {
+   "t": "Estudante de agronomia foi morto a menos de uma semana de apresentar o TCC, diz mãe",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/15/estudante-de-agronomia-foi-morto-a-menos-de-uma-semana-de-apresentar-o-tcc-diz-mae.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:07:00-03:00"
+  },
+  {
+   "t": "Novo governo de Israel reconhece violência de colonos na Cisjordânia; UE agradece reversão do 'extremismo'",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/15/novo-governo-israel-reconhece-violencia-colonos-cisjordania-ue-agradece.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:06:00-03:00"
+  },
+  {
    "t": "Assista ao Bom Dia Amapá desta terça (15)",
    "u": "https://g1.globo.com/ap/ao-vivo/assista-ao-jap1-deste-sabado-12.ghtml",
    "f": "g1",
@@ -983,42 +1001,6 @@
    "dt": "2026-12-15T06:13:00-03:00"
   },
   {
-   "t": "Mercado livre mira migração em massa, mas pode frustrar economia na conta",
-   "u": "https://www.cnnbrasil.com.br/infra/mercado-livre-mira-migracao-em-massa-mas-pode-frustrar-economia-na-conta/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T06:00:00-03:00"
-  },
-  {
-   "t": "Como consultar a situação de qualquer instituição financeira no BC",
-   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/como-consultar-a-situacao-de-qualquer-instituicao-financeira-no-bc/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T06:00:00-03:00"
-  },
-  {
-   "t": "PGR pede o bloqueio de mais de R$ 15 bilhões de fundos ligados ao Banco Master",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/15/pgr-pede-o-bloqueio-de-mais-de-r-15-bilhoes-de-fundos-ligados-ao-banco-master.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T06:00:00-03:00"
-  },
-  {
-   "t": "Minha Casa, Minha Vida: Estado divulga lista de famílias pré-selecionadas em Palmas",
-   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/15/minha-casa-minha-vida-estado-divulga-lista-de-familias-pre-selecionadas-em-palmas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T06:00:00-03:00"
-  },
-  {
-   "t": "Casa própria e 'bebê milagre': Fiéis citam graças alcançadas na Missa do Impossível com padre Pierre",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/15/casa-propria-e-bebe-milagre-fieis-citam-gracas-alcancadas-na-missa-do-impossivel-com-padre-pierre.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T06:00:00-03:00"
-  },
-  {
-   "t": "Orçamento de Uberlândia 2027: Comunicação e Infraestrutura têm maior aumento de recursos; Gestão Ambiental perde 40%",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/15/orcamento-de-uberlandia-2027-comunicacao-e-infraestrutura-tem-maior-aumento-de-recursos-gestao-ambiental-perde-40percent.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T06:00:00-03:00"
-  },
-  {
    "t": "Esposa de Cleitinho, Amanda Azevedo quer assumir presidência do Servas: 'Sempre fez parte da minha essência'",
    "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/15/esposa-de-cleitinho-amanda-azevedo-quer-assumir-presidencia-do-servas-sempre-fez-parte-da-minha-essencia.ghtml",
    "f": "g1",
@@ -1033,6 +1015,24 @@
   {
    "t": "Pré-matrícula para escolas estaduais de tempo integral inicia nesta terça (15) no Amapá",
    "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/15/pre-matricula-para-escolas-estaduais-de-tempo-integral-inicia-nesta-terca-15-no-amapa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T06:00:00-03:00"
+  },
+  {
+   "t": "Mercado livre mira migração em massa, mas pode frustrar economia na conta",
+   "u": "https://www.cnnbrasil.com.br/infra/mercado-livre-mira-migracao-em-massa-mas-pode-frustrar-economia-na-conta/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T06:00:00-03:00"
+  },
+  {
+   "t": "Como consultar a situação de qualquer instituição financeira no BC",
+   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/como-consultar-a-situacao-de-qualquer-instituicao-financeira-no-bc/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T06:00:00-03:00"
+  },
+  {
+   "t": "PGR pede o bloqueio de mais de R$ 15 bilhões de fundos ligados ao Banco Master",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/15/pgr-pede-o-bloqueio-de-mais-de-r-15-bilhoes-de-fundos-ligados-ao-banco-master.ghtml",
    "f": "g1",
    "dt": "2026-12-15T06:00:00-03:00"
   }
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T07:10",
+ "fontes_vistas_em": "2026-12-15T07:16",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 07:10",
+  "em": "2026-12-15 07:16",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
