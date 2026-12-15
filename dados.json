@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T12:45:00-03:00",
+ "atualizado": "2026-12-15T12:46:00-03:00",
  "noticias": [
   {
    "c": "Região",
@@ -857,6 +857,12 @@
  ],
  "nacional": [
   {
+   "t": "Pai desaparece com filho de 4 anos após ameaçar matar criança em Campinas",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/15/pai-desaparece-com-filho-de-4-anos-apos-ameacar-matar-crianca-em-campinas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T12:41:00-03:00"
+  },
+  {
    "t": "Tarcísio anuncia intervenção na ViaMobilidade após falhas recorrentes nas linhas 8-Diamante e 9-Esmeralda em SP",
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/tarcisio-anuncia-intervencao-na-viamobilidade-apos-falhas-recorrentes-nas-linhas-8-diamante-e-9-esmeralda.ghtml",
    "f": "g1",
@@ -1029,12 +1035,6 @@
    "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/15/corpo-de-homem-e-encontrado-boiando-no-rio-capibaribe-no-recife-video.ghtml",
    "f": "g1",
    "dt": "2026-12-15T12:09:00-03:00"
-  },
-  {
-   "t": "Instituto Raoni amanhece com homenagens ao líder indígena em MT",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/instituto-raoni-amanhece-com-homenagens-ao-lider-indigena-em-mt.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T12:07:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T12:45",
+ "fontes_vistas_em": "2026-12-15T12:46",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 12:45",
+  "em": "2026-12-15 12:46",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
