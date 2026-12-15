@@ -1,6 +1,22 @@
 {
- "atualizado": "2026-12-15T07:32:00-03:00",
+ "atualizado": "2026-12-15T07:39:00-03:00",
  "noticias": [
+  {
+   "c": "Política",
+   "lo": 1,
+   "d": "2026-12-15",
+   "h": "07h36",
+   "t": "Gilmar Fontes volta após quase dois anos e se alinha à oposição de olho na cadeira de presidente da Câmara de Oeiras",
+   "s": "Grupo de oposição que \"bateu\" em obra do próprio Gilmar agora declara voto nele; na tribuna, Letiano Vieira citou suspeitas que circulam sobre o novo aliado",
+   "f": "O Oeirense",
+   "u": "https://ooeirense.com.br/politica/gilmar-fontes-se-alinha-a-oposicao-que-o-criticava-para-disputar-a-presidencia-da-camara-de-oeiras",
+   "k": "court",
+   "id": 149,
+   "p": "n/149-gilmar-fontes-volta-apos-quase-dois-anos-e-se-alinha-a-oposicao-de-olh.html",
+   "pi": "n/149-a2.jpg",
+   "ig": "n/149-ig.jpg",
+   "sv": "n/149.svg"
+  },
   {
    "c": "Saúde",
    "lo": 1,
@@ -628,22 +644,6 @@
    "pi": "n/51-a2.jpg",
    "ig": "n/51-ig.jpg",
    "sv": "n/51.svg"
-  },
-  {
-   "c": "Polícia",
-   "lo": 0,
-   "d": "2026-12-09",
-   "h": "10h42",
-   "t": "Acidente entre Floriano e Jerumenha deixa um homem morto",
-   "s": "Uma viagem de São Paulo ao Piauí terminou em um grave acidente na segunda-feira (7), na BR-343, no trecho que liga os municípios de Floriano e Jerumenha.",
-   "f": "Portal Integração",
-   "u": "https://portalintegracao.com.br/acidente-entre-floriano-e-jerumenha-deixa-um-homem-morto/",
-   "k": "road",
-   "id": 46,
-   "p": "n/46-acidente-entre-floriano-e-jerumenha-deixa-um-homem-morto.html",
-   "pi": "n/46-a2.jpg",
-   "ig": "n/46-ig.jpg",
-   "sv": "n/46.svg"
   }
  ],
  "agenda": [
@@ -795,8 +795,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612150732",
- "voz_t": "9c1fe4dbdf",
+ "voz": "202612150739",
+ "voz_t": "ca570fe72c",
  "urgente": [
   {
    "t": "Aviões colidem em pista de aeroporto de Nova York e deixam três feridos",
@@ -856,6 +856,54 @@
   }
  ],
  "nacional": [
+  {
+   "t": "Justiça condena homem a 26 anos de prisão por latrocínio de mototaxista no interior do Ceará",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/15/justica-condena-homem-a-26-anos-de-prisao-por-latrocinio-de-mototaxista-no-interior-do-ceara.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:33:00-03:00"
+  },
+  {
+   "t": "Homem é resgatado após se perder em trilha do Parque Nacional da Serra dos Órgãos, em Teresópolis",
+   "u": "https://g1.globo.com/rj/regiao-serrana/noticia/2026/12/15/homem-e-resgatado-apos-se-perder-em-trilha-do-parque-nacional-da-serra-dos-orgaos-em-teresopolis.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:33:00-03:00"
+  },
+  {
+   "t": "Pesquisa da UFSCar que identificou obstáculos à arborização urbana inspira projeto de política nacional",
+   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/15/pesquisa-da-ufscar-que-identificou-obstaculos-a-arborizacao-urbana-inspira-projeto-de-politica-nacional.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:32:00-03:00"
+  },
+  {
+   "t": "Universidades e institutos públicos da Paraíba vão abrir mais de 21 mil vagas no Sisu 2027",
+   "u": "https://g1.globo.com/pb/paraiba/la-vem-o-enem/noticia/2026/12/15/universidades-e-institutos-publicos-da-paraiba-vao-abrir-mais-de-21-mil-vagas-no-sisu-2027.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:31:00-03:00"
+  },
+  {
+   "t": "Justiça determina exame psiquiátrico de mulher suspeita de cravar faca no pescoço do marido em MG",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/15/justica-determina-exame-psiquiatrico-de-mulher-suspeita-de-cravar-faca-no-pescoco-do-marido-em-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:31:00-03:00"
+  },
+  {
+   "t": "Motociclista morre após ser atropelado por carreta na Rodovia Dom Pedro I, no interior de SP",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/15/motociclista-morre-apos-ser-atropelado-por-carreta-na-rodovia-dom-pedro-i-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:31:00-03:00"
+  },
+  {
+   "t": "Sergipe lidera volume de laranja previsto em leilão da Conab",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/15/sergipe-lidera-volume-de-laranja-previsto-em-leilao-da-conab.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:28:00-03:00"
+  },
+  {
+   "t": "Paraviana é o bairro mais branco de Boa Vista",
+   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/15/paraviana-e-o-bairro-mais-branco-de-boa-vista.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T07:28:00-03:00"
+  },
   {
    "t": "Ator mirim do interior de SP assume papel de Roberto Carlos na adolescência em cinebiografia: 'Aproveitar cada momento', diz Miguel Martines",
    "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/15/ator-mirim-do-interior-de-sp-assume-papel-de-roberto-carlos-na-adolescencia-em-cinebiografia-aproveitar-cada-momento-diz-miguel-martines.ghtml",
@@ -983,58 +1031,10 @@
    "dt": "2026-12-15T07:05:00-03:00"
   },
   {
-   "t": "Sargento da PM morre após carro bater em van na GO-236",
-   "u": "https://g1.globo.com/go/goias/transito/noticia/2026/12/15/sargento-da-pm-morre-apos-carro-bater-em-van-na-go-236.ghtml",
+   "t": "Vídeos do g1 Bahia e TV Bahia – terça-feira, 15 de dezembro de 2026",
+   "u": "https://g1.globo.com/ba/bahia/edicao/2026/12/15/videos-do-g1-bahia-e-tv-bahia-terca-feira-15-de-dezembro-de-2026.ghtml",
    "f": "g1",
    "dt": "2026-12-15T07:04:00-03:00"
-  },
-  {
-   "t": "São Paulo faz primeiros cortes e mira redução da folha salarial do elenco",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/sao-paulo-faz-primeiros-cortes-e-mira-reducao-da-folha-salarial-do-elenco/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T07:01:00-03:00"
-  },
-  {
-   "t": "Com déficit atual de R$ 747 milhões, Previdência do AC projeta rombo perto de R$ 1 bilhão em 2027",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/15/com-deficit-atual-de-r-747-milhoes-previdencia-do-ac-projeta-rombo-perto-de-r-1-bilhao-em-2027.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T07:00:00-03:00"
-  },
-  {
-   "t": "Homens alegam que cachorro levado em panela e abandonado em rua de Nova Iguaçu não era deles",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/cachorro-abandonado-em-rua-de-nova-iguacu.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T06:57:00-03:00"
-  },
-  {
-   "t": "Quem são os oito denunciados por envolvimento em esquema de agiotagem em Campinas",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/15/quem-sao-denunciados-envolvimento-esquema-agiotagem-campinas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T06:57:00-03:00"
-  },
-  {
-   "t": "Açougue é autuado pela Agefis por mau armazenamento de 152 kg de carne e falta de higiene em Fortaleza",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/15/acougue-e-autuado-pela-agefis-por-mau-armazenamento-de-152-kg-de-carne-e-falta-de-higiene-em-fortaleza.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T06:48:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: Bom dia Goiás, 15 de dezembro de 2026",
-   "u": "https://g1.globo.com/go/goias/edicao/2026/12/15/videos-bom-dia-goias-15-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T06:48:00-03:00"
-  },
-  {
-   "t": "Ex-servidor da Prefeitura de Magé é preso por espancar e matar motorista de aplicativo",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/15/homem-e-preso-por-homicidio-cometido-na-baixada-fluminense.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T06:47:00-03:00"
-  },
-  {
-   "t": "Duas pessoas morrem durante fortes chuvas que atingem São Paulo; mulher foi arrastada por enxurrada, casas ficaram alagadas e desabaram",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/duas-pessoas-morrem-durante-fortes-chuvas-que-atingem-sao-paulo-mulher-foi-arrastada-por-enxurrada-casas-ficaram-alagadas-e-desabaram.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T06:46:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T07:32",
+ "fontes_vistas_em": "2026-12-15T07:39",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 07:32",
+  "em": "2026-12-15 07:39",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
