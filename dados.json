@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T14:28:00-03:00",
+ "atualizado": "2026-12-15T14:35:00-03:00",
  "noticias": [
   {
    "c": "Região",
@@ -857,6 +857,66 @@
  ],
  "nacional": [
   {
+   "t": "Ministério do Trabalho investiga condições de trabalho em barco com 25 tripulantes que naufragou no RS",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/15/ministerio-trabalho-investiga-condicoes-trabalho-barco-naufragou-rs.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T14:33:00-03:00"
+  },
+  {
+   "t": "Pacaembu Construtora celebra trajetória em Botucatu",
+   "u": "https://g1.globo.com/sp/bauru-marilia/especial-publicitario/construtora-pacaembu/noticia/2026/12/15/pacaembu-construtora-celebra-trajetoria-em-botucatu.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T14:33:00-03:00"
+  },
+  {
+   "t": "Duas pessoas ficam presas às ferragens após caminhão tombar na PI-141, no Sul do Piauí",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/15/pessoas-ferragens-caminhao-tombar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T14:33:00-03:00"
+  },
+  {
+   "t": "Polícia Civil investiga atropelamento que matou servidor público em Três Pontas, MG",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/15/policia-civil-investiga-atropelamento-que-matou-servidor-publico-em-tres-pontas-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T14:31:00-03:00"
+  },
+  {
+   "t": "Deputado federal eleito Sérgio Zambiasi passa por cirurgia após acidente de carro em Porto Alegre",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/15/deputado-federal-eleito-sergio-zambiasi-cirurgia-acidente-de-carro-em-porto-alegre.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T14:30:00-03:00"
+  },
+  {
+   "t": "PM é baleado por guardas municipais durante abordagem em MG",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/15/pm-e-baleado-por-guardas-municipais-durante-abordagem-em-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T14:29:00-03:00"
+  },
+  {
+   "t": "Homem é preso suspeito de estuprar duas adolescentes durante atividades religiosas em Caxias",
+   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/15/homem-e-preso-suspeito-de-estuprar-duas-adolescentes-durante-atividades-religiosas-em-caxias.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T14:26:00-03:00"
+  },
+  {
+   "t": "HCFMB moderniza aplicativo HC em Casa com novas funcionalidades",
+   "u": "https://g1.globo.com/sp/bauru-marilia/especial-publicitario/hcfmb/noticia/2026/12/15/hcfmb-moderniza-aplicativo-hc-em-casa-com-novas-funcionalidades.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T14:24:00-03:00"
+  },
+  {
+   "t": "Professor da UFMS é condenado por estupro após investigação que levou ao afastamento da presidência do Coren-MS",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/15/professor-da-ufms-e-condenado-por-estupro-apos-investigacao-que-levou-ao-afastamento-da-presidencia-do-coren-ms.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T14:23:00-03:00"
+  },
+  {
+   "t": "Pista “abre” e carro é engolido após enxurrada em cidade do Paraná",
+   "u": "https://www.cnnbrasil.com.br/nacional/sul/pr/pista-abre-e-carro-e-engolido-apos-enxurrada-em-cidade-do-parana/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T14:23:00-03:00"
+  },
+  {
    "t": "Defesa Civil emite aviso de onda de calor em BH; veja previsão do tempo para os próximos dias",
    "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/15/defesa-civil-emite-aviso-de-onda-de-calor-em-bh-veja-previsao-do-tempo-para-os-proximos-dias.ghtml",
    "f": "g1",
@@ -867,6 +927,24 @@
    "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/15/agente-saude-presa-suspeita-desviar-60-moradores-sc-idosos.ghtml",
    "f": "g1",
    "dt": "2026-12-15T14:22:00-03:00"
+  },
+  {
+   "t": "Lula é o único líder do G20 a não comparecer ao jantar de Trump",
+   "u": "https://www.cnnbrasil.com.br/internacional/lula-e-o-unico-lider-do-g20-a-nao-comparecer-ao-jantar-de-trump/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T14:21:00-03:00"
+  },
+  {
+   "t": "Ministro defende estrutura do GSI e vê troca na chefia como “interessante”",
+   "u": "https://www.cnnbrasil.com.br/politica/ministro-defende-estrutura-do-gsi-e-ve-troca-na-chefia-como-interessante/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T14:19:00-03:00"
+  },
+  {
+   "t": "Dino segue divergência e STF tem 4×2 contra ação por 2º turno no RJ",
+   "u": "https://www.cnnbrasil.com.br/politica/stf-julgamento-acao-segundo-turno-rj/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T14:19:00-03:00"
   },
   {
    "t": "Rede Amazônica firma parceria com Google para ampliar uso de inteligência artificial",
@@ -923,6 +1001,18 @@
    "dt": "2026-12-15T14:05:00-03:00"
   },
   {
+   "t": "Bap detalha planos do Flamengo para 2027: “Brasileiro e Libertadores”",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/flamengo/bap-detalha-planos-do-flamengo-para-2027-brasileiro-e-libertadores/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T14:03:00-03:00"
+  },
+  {
+   "t": "Aliados avaliam que Marcos Pereira rejeitará convite de Lula a ministério",
+   "u": "https://www.cnnbrasil.com.br/politica/aliados-avaliam-que-marcos-pereira-rejeitara-convite-de-lula-a-ministerio/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T14:02:00-03:00"
+  },
+  {
    "t": "Projeto de data center de R$ 3 bilhões em Atibaia vira alvo de investigação do Ministério Público de SP",
    "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/15/projeto-de-datacenter-de-r-3-bilhoes-em-atibaia-vira-alvo-de-investigacao-do-ministerio-publico-de-sp.ghtml",
    "f": "g1",
@@ -935,106 +1025,16 @@
    "dt": "2026-12-15T14:01:00-03:00"
   },
   {
+   "t": "MCMV ganha tração na Faixa 4, mas ainda fica abaixo da estimativa",
+   "u": "https://www.cnnbrasil.com.br/infra/mcmv-ganha-tracao-na-faixa-4-e-atinge-6-mil-contratos-mensais-diz-ministro/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T14:00:00-03:00"
+  },
+  {
    "t": "Professor do Amapá passa a integrar rede da Unesco com especialistas de 110 países",
    "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/15/professor-do-amapa-passa-a-integrar-rede-da-unesco-com-especialistas-de-110-paises.ghtml",
    "f": "g1",
    "dt": "2026-12-15T14:00:00-03:00"
-  },
-  {
-   "t": "Grêmio anuncia renovação de contrato do técnico Renato Gaúcho",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/gremio/gremio-anuncia-renovacao-de-contrato-do-tecnico-renato-gaucho/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T14:00:00-03:00"
-  },
-  {
-   "t": "No G20, Trump diz que EUA rejeitam regulamentação excessiva da IA",
-   "u": "https://www.cnnbrasil.com.br/internacional/no-g20-trump-diz-que-eua-rejeitam-regulamentacao-excessiva-da-ia/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T13:56:00-03:00"
-  },
-  {
-   "t": "Tarcísio diz ser 'absolutamente contra' presidente do Republicanos assumir ministério no governo Lula",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/tarcisio-diz-ser-absolutamente-contra-presidente-do-republicanos-assumir-ministerio-no-governo-lula.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T13:55:00-03:00"
-  },
-  {
-   "t": "Governo do Pará divulga calendário para matrícula escolar de 2027; veja datas e documentos",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/15/governo-do-para-divulga-calendario-para-matricula-escolar-de-2027-veja-datas-e-documentos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T13:54:00-03:00"
-  },
-  {
-   "t": "Exportações do agro crescem 6% em 2026 e batem recorde em novembro",
-   "u": "https://www.cnnbrasil.com.br/agro/exportacoes-do-agro-crescem-6-em-2026-e-batem-recorde-em-novembro/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T13:54:00-03:00"
-  },
-  {
-   "t": "Lula ignora chegada de Trump no G20 e não levanta para cumprimentá-lo",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/15/lula-nao-se-levanta-para-cumprimentar-trump-durante-reuniao-do-g20.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T13:53:00-03:00"
-  },
-  {
-   "t": "MRV&CO realiza edição especial do Conselho de Clientes",
-   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/mrvco-realiza-edicao-especial-do-conselho-de-clientes/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T13:53:00-03:00"
-  },
-  {
-   "t": "VÍDEO: Corpo de peão morto após espancamento tem cortejo com caminhão dos bombeiros no Acre",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/15/video-corpo-de-peao-morto-apos-espancamento-tem-cortejo-com-caminhao-dos-bombeiros-no-acre.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T13:51:00-03:00"
-  },
-  {
-   "t": "VÍDEO: casal se agarra às arvores para não ser levado por correnteza e é salvo pela população, durante chuva no Paraná",
-   "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/15/resgate-casal-parana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T13:50:00-03:00"
-  },
-  {
-   "t": "Canil da PM deixa Parque do Sabiá; entenda a mudança",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/15/canil-da-pm-deixa-parque-do-sabia-entenda-a-mudanca.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T13:49:00-03:00"
-  },
-  {
-   "t": "Após calorão, frente fria muda o tempo e aumenta chance de chuva no Vale do Paraíba; veja a previsão",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/15/apos-calorao-frente-fria-muda-o-tempo-e-aumenta-chance-de-chuva-no-vale-do-paraiba-veja-a-previsao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T13:49:00-03:00"
-  },
-  {
-   "t": "São Paulo fará intervenção em duas linhas de trem da Via Mobilidade",
-   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sao-paulo-fara-intervencao-em-duas-linhas-de-trem-da-mobilidade",
-   "f": "Agência Brasil",
-   "dt": "2026-12-15T13:48:00-03:00"
-  },
-  {
-   "t": "Reaplicação do Enem 2026: 'Adultização precoce como exploração da criança e do adolescente no Brasil' é tema da redação",
-   "u": "https://g1.globo.com/educacao/enem/2026/noticia/2026/12/15/reaplicacao-do-enem-2026-adultizacao-precoce-como-exploracao-da-crianca-e-do-adolescente-no-brasil-e-tema-da-redacao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T13:47:00-03:00"
-  },
-  {
-   "t": "CNI estima redução de 300 mil vagas no Senai após ajuste fiscal",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/cni-estima-reducao-de-300-mil-vagas-no-senai-apos-ajuste-fiscal/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T13:46:00-03:00"
-  },
-  {
-   "t": "'São cinco anos sem a gente ver nada concreto; o estado perde a confiança na prestação de serviço', diz Tarcísio sobre ViaMobilidade",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/sao-cinco-anos-sem-a-gente-ver-nada-concreto-o-estado-perde-a-confianca-na-prestacao-de-servico-diz-tarcisio-sobre-viamobilidade.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T13:46:00-03:00"
-  },
-  {
-   "t": "Cármen Lúcia amplia para 4 a 1 placar no STF contra ação que pede 2º turno no RJ",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/eleicoes/2026/noticia/2026/12/15/votacao-stf-acao-2o-turno-no-rj.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T13:44:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T14:28",
+ "fontes_vistas_em": "2026-12-15T14:35",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 14:28",
+  "em": "2026-12-15 14:35",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
