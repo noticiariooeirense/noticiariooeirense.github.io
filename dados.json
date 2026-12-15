@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T15:27:00-03:00",
+ "atualizado": "2026-12-15T15:29:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -857,6 +857,18 @@
  ],
  "nacional": [
   {
+   "t": "Prefeitura de Presidente Prudente suspende cobrança da Zona Azul à noite até 31 de dezembro",
+   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/15/prefeitura-de-presidente-prudente-suspende-cobranca-da-zona-azul-a-noite-ate-31-de-dezembro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T15:25:00-03:00"
+  },
+  {
+   "t": "Homem e enteado são detidos suspeitos de envolvimento na morte de vizinho em Porteirinha",
+   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/15/homem-e-enteado-sao-detidos-suspeitos-de-envolvimento-na-morte-de-vizinho-em-porteirinha.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T15:24:00-03:00"
+  },
+  {
    "t": "Cinco suspeitos morrem em confronto com a PM após suposto plano de invasão à casa de empresário em MT",
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/cinco-suspeitos-morrem-em-confronto-com-a-pm-apos-suposto-plano-de-invasao-a-casa-de-empresario-em-mt.ghtml",
    "f": "g1",
@@ -1023,18 +1035,6 @@
    "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/15/manchas-de-oleo-sao-identificadas-no-mar-e-na-faixa-de-areia-no-litoral-sul-da-paraiba-video.ghtml",
    "f": "g1",
    "dt": "2026-12-15T14:49:00-03:00"
-  },
-  {
-   "t": "Impressoras 3D Bambu Lab abrem espaço para novos negócios em Goiânia",
-   "u": "https://g1.globo.com/go/goias/especial-publicitario/pietrix/noticia/2026/12/15/impressoras-3d-bambu-lab-abrem-espaco-para-novos-negocios-em-goiania.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T14:43:00-03:00"
-  },
-  {
-   "t": "Polícia desarticula esquema que usava ônibus de turismo para trazer drogas de SP ao Norte de MG",
-   "u": "https://g1.globo.com/mg/grande-minas/noticia/2026/12/15/policia-desarticula-esquema-que-usava-onibus-de-turismo-para-trazer-drogas-de-sp-ao-norte-de-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T14:41:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T15:27",
+ "fontes_vistas_em": "2026-12-15T15:29",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 15:27",
+  "em": "2026-12-15 15:29",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
