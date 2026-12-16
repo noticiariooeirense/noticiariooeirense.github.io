@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T04:27:00-03:00",
+ "atualizado": "2026-12-16T04:34:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -799,6 +799,13 @@
  "voz_t": "0baf2db1c7",
  "urgente": [
   {
+   "t": "Veterinários monitoram ciclo de égua escolhida para ter filhote com Cavalo Caramelo, símbolo da enchente no RS",
+   "s": "Égua \"Hora Extra\" assim que chegou no espaço do Hospital Veterinário da Ulbra, em Canoas, em setembro Bruno Todeschini/ Grupo RBS O encontro que pode resultar...",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/16/veterinarios-monitoram-ciclo-egua-escolhida-filhote-cavalo-caramelo-simbolo-enchente-rs.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T04:30:00-03:00"
+  },
+  {
    "t": "Rodovia destruída na enchente do RS é reaberta após mais de dois anos",
    "s": "Rodovia destruída na enchente do RS é reaberta após mais de dois anos A rodovia ERS-348, no trecho entre os municípios de Agudo e Dona Francisca, foi reaberta...",
    "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/16/rodovia-destruida-na-enchente-do-rs-e-reaberta-apos-mais-de-dois-anos.ghtml",
@@ -846,16 +853,21 @@
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/15/justica-determina-interdicao-total-de-ponte-na-pa-287-por-risco-de-desabamento-no-sul-do-para.ghtml",
    "f": "g1",
    "dt": "2026-12-15T18:14:00-03:00"
-  },
-  {
-   "t": "MP investiga presidente de colônia de pescadores de Mazagão e eleitos por suspeita de coação eleitoral",
-   "s": "MP Eleitoral investiga suspeita de coação e abuso de poder no Amapá Reprodução/TV Globo O Ministério Público Eleitoral no Amapá instaurou investigação para...",
-   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/15/mp-investiga-presidente-de-colonia-de-pescadores-de-mazagao-e-eleitos-por-suspeita-de-coacao-eleitoral.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T17:31:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Veterinários monitoram ciclo de égua escolhida para ter filhote com Cavalo Caramelo, símbolo da enchente no RS",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/16/veterinarios-monitoram-ciclo-egua-escolhida-filhote-cavalo-caramelo-simbolo-enchente-rs.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T04:30:00-03:00"
+  },
+  {
+   "t": "Tendas, música alta e cães: saiba o que é proibido nas praias de Ubatuba durante o verão",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/16/tendas-musica-alta-e-caes-saiba-o-que-e-proibido-nas-praias-de-ubatuba-durante-o-verao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T04:30:00-03:00"
+  },
   {
    "t": "Escala 5×2 começa sob críticas de empresários e temor de alta de preços",
    "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/escala-5x2-comeca-sob-criticas-de-empresarios-e-temor-de-alta-de-precos/",
@@ -1023,18 +1035,6 @@
    "u": "https://www.cnnbrasil.com.br/ciencia/plano-da-spacex-de-lancar-1-milhao-de-satelites-pode-ser-devastador-para-astronomia-e-deixar-21-mil-visiveis-a-olho-nu-diz-especialista/",
    "f": "CNN Brasil",
    "dt": "2026-12-16T03:37:00-03:00"
-  },
-  {
-   "t": "Além do 'cérebro de grávida': gestação transforma o cérebro das mulheres por anos após o parto",
-   "u": "https://g1.globo.com/saude/noticia/2026/12/16/alem-do-cerebro-de-gravida-gestacao-transforma-o-cerebro-das-mulheres-por-anos-apos-o-parto.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T03:30:00-03:00"
-  },
-  {
-   "t": "Fungo de Chernobyl cresce sob radiação e pode ajudar a proteger astronautas no espaço",
-   "u": "https://g1.globo.com/ciencia/noticia/2026/12/16/fungo-de-chernobyl-cresce-sob-radiacao-e-pode-ajudar-a-proteger-astronautas-no-espaco.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T03:30:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-16T04:27",
+ "fontes_vistas_em": "2026-12-16T04:34",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-16 04:27",
+  "em": "2026-12-16 04:34",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
