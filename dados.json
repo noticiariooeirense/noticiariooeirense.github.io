@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T21:49:00-03:00",
+ "atualizado": "2026-12-15T21:50:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -875,6 +875,12 @@
    "dt": "2026-12-15T21:40:00-03:00"
   },
   {
+   "t": "Veja como Senado votou no texto que pune bancos por negar conta a políticos",
+   "u": "https://www.cnnbrasil.com.br/politica/veja-como-senado-votou-no-texto-que-pune-bancos-por-negar-conta-a-politicos/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T21:39:00-03:00"
+  },
+  {
    "t": "Manobra milimétrica: motorista impressiona a web com habilidade ao dirigir ônibus em Goiânia; vídeo",
    "u": "https://g1.globo.com/go/goias/transito/noticia/2026/12/15/manobra-milimetrica-motorista-impressiona-a-web-com-habilidade-ao-dirigir-onibus-em-goiania-video.ghtml",
    "f": "g1",
@@ -1029,12 +1035,6 @@
    "u": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
    "f": "g1",
    "dt": "2026-12-15T20:57:00-03:00"
-  },
-  {
-   "t": "g1 SE e TV Sergipe conquistam Prêmio Agro Sergipe de Comunicação 2026",
-   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/15/g1-se-e-tv-sergipe-conquistam-premio-agro-sergipe-de-comunicacao-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T20:55:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T21:49",
+ "fontes_vistas_em": "2026-12-15T21:50",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 21:49",
+  "em": "2026-12-15 21:50",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
