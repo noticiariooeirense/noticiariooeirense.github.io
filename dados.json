@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T22:26:00-03:00",
+ "atualizado": "2026-12-15T22:33:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -695,14 +695,14 @@
     "2026-12-18",
     27,
     39,
-    "Sol e pancadas de chuva",
+    "Garoa",
     52
    ],
    [
     "2026-12-19",
     27,
     39,
-    "Sol com muitas nuvens",
+    "Garoa",
     35
    ]
   ]
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T22:26",
+ "fontes_vistas_em": "2026-12-15T22:33",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 22:26",
+  "em": "2026-12-15 22:33",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
