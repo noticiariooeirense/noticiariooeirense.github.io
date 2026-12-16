@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T02:18:00-03:00",
+ "atualizado": "2026-12-16T02:23:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -857,6 +857,12 @@
  ],
  "nacional": [
   {
+   "t": "Previsão do tempo hoje para Indaial (SC): Sol com algumas nuvens e chuva passageira; à noite, o céu fica nublado e pode chuviscar",
+   "u": "https://g1.globo.com/sc/santa-catarina/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-indaial-sc-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-o-ceu-fica-nublado-e-pode-chuviscar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T02:15:00-03:00"
+  },
+  {
    "t": "Previsão do tempo hoje para Missal (PR): Tempo nublado com chuva forte durante o dia; à noite, chuva diminui de intensidade, mas não para",
    "u": "https://g1.globo.com/pr/oeste-sudoeste/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-missal-pr-tempo-nublado-com-chuva-forte-durante-o-dia-a-noite-chuva-diminui-de-intensidade-mas-nao-para.ghtml",
    "f": "g1",
@@ -1029,12 +1035,6 @@
    "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/16/ferrari-f80-unico-exemplar-pais-modelo-mais-potente-marca-italiana-emplacado-sc.ghtml",
    "f": "g1",
    "dt": "2026-12-16T00:00:00-03:00"
-  },
-  {
-   "t": "Alerj vota nesta quarta aumento de 64,6% no salário do governador do RJ",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/alerj-vota-nesta-quarta-aumento-no-salario-do-governador-do-rj.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T00:00:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-16T02:18",
+ "fontes_vistas_em": "2026-12-16T02:23",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-16 02:18",
+  "em": "2026-12-16 02:23",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
