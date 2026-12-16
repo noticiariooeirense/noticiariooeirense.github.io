@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T06:08:00-03:00",
+ "atualizado": "2026-12-16T06:15:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -857,6 +857,12 @@
  ],
  "nacional": [
   {
+   "t": "Queijo Mantiqueira de Minas pode ser reconhecido como patrimônio cultural do estado",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/16/queijo-mantiqueira-de-minas-pode-ser-reconhecido-como-patrimonio-cultural-do-estado.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T06:10:00-03:00"
+  },
+  {
    "t": "CAC divulga mais de 800 vagas de emprego em Pouso Alegre; confira",
    "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/16/vagas-de-emprego.ghtml",
    "f": "g1",
@@ -965,48 +971,6 @@
    "dt": "2026-12-16T05:23:00-03:00"
   },
   {
-   "t": "Empresário que só contrata mulheres antecipa em seis meses escala 5x2 em fábrica de Roraima",
-   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/16/empresario-que-so-contrata-mulheres-antecipa-em-seis-meses-escala-5x2-em-fabrica-de-roraima.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T05:00:00-03:00"
-  },
-  {
-   "t": "Etanol vai responder por 93% da expansão de combustíveis leves em 2027",
-   "u": "https://www.cnnbrasil.com.br/agro/etanol-vai-responder-por-93-da-expansao-de-combustiveis-leves-em-2027/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-16T05:00:00-03:00"
-  },
-  {
-   "t": "O corpo não fecha o caixa em dezembro, e isso é ótima notícia",
-   "u": "https://www.cnnbrasil.com.br/saude/o-corpo-nao-fecha-o-caixa-em-dezembro-e-isso-e-otima-noticia/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-16T05:00:00-03:00"
-  },
-  {
-   "t": "Lula isola Brasil no G20 e arrisca retaliação dos EUA, dizem especialistas",
-   "u": "https://www.cnnbrasil.com.br/internacional/lula-isola-brasil-no-g20-e-arrisca-retaliacao-dos-eua-dizem-especialistas/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-16T05:00:00-03:00"
-  },
-  {
-   "t": "Custo com térmicas e importação de energia sobe a R$ 1,6 bilhão em novembro",
-   "u": "https://www.cnnbrasil.com.br/infra/custo-com-termicas-e-importacao-de-energia-sobe-a-r-16-bilhao-em-novembro/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-16T05:00:00-03:00"
-  },
-  {
-   "t": "Atendente humano ou assistente virtual: o que cada canal resolve no Inter",
-   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/atendente-humano-ou-assistente-virtual-o-que-cada-canal-resolve-no-inter/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-16T05:00:00-03:00"
-  },
-  {
-   "t": "Análise: governo propõe critérios para a mineração sustentável",
-   "u": "https://www.cnnbrasil.com.br/infra/analise-governo-propoe-criterios-para-a-mineracao-sustentavel/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-16T05:00:00-03:00"
-  },
-  {
    "t": "Brasileiro que morreu engasgado em confraternização no Chile estava em churrasco, diz família",
    "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/16/brasileiro-que-morreu-engasgado-em-confraternizacao-no-chile-estava-em-churrasco-diz-familia.ghtml",
    "f": "g1",
@@ -1034,6 +998,42 @@
    "t": "Vereador de Cláudio pede licença do cargo para assumir chefia de gabinete na Prefeitura de Divinópolis",
    "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/16/vereador-de-claudio-pede-licenca-do-cargo-para-assumir-chefia-de-gabinete-na-prefeitura-de-divinopolis.ghtml",
    "f": "g1",
+   "dt": "2026-12-16T05:00:00-03:00"
+  },
+  {
+   "t": "Família procura mulher desaparecida após dizer que sairia com amigas do trabalho em Ubá",
+   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/16/familia-procura-mulher-desaparecida-apos-dizer-que-sairia-com-amigas-do-trabalho-em-uba.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T05:00:00-03:00"
+  },
+  {
+   "t": "Chow-chow fica com a cabeça presa em portão eletrônico após dono sair de casa em MG",
+   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/16/chow-chow-fica-com-a-cabeca-presa-em-portao-eletronico-apos-dono-sair-de-casa-em-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T05:00:00-03:00"
+  },
+  {
+   "t": "Empresário que só contrata mulheres antecipa em seis meses escala 5x2 em fábrica de Roraima",
+   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/16/empresario-que-so-contrata-mulheres-antecipa-em-seis-meses-escala-5x2-em-fabrica-de-roraima.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T05:00:00-03:00"
+  },
+  {
+   "t": "Etanol vai responder por 93% da expansão de combustíveis leves em 2027",
+   "u": "https://www.cnnbrasil.com.br/agro/etanol-vai-responder-por-93-da-expansao-de-combustiveis-leves-em-2027/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-16T05:00:00-03:00"
+  },
+  {
+   "t": "O corpo não fecha o caixa em dezembro, e isso é ótima notícia",
+   "u": "https://www.cnnbrasil.com.br/saude/o-corpo-nao-fecha-o-caixa-em-dezembro-e-isso-e-otima-noticia/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-16T05:00:00-03:00"
+  },
+  {
+   "t": "Lula isola Brasil no G20 e arrisca retaliação dos EUA, dizem especialistas",
+   "u": "https://www.cnnbrasil.com.br/internacional/lula-isola-brasil-no-g20-e-arrisca-retaliacao-dos-eua-dizem-especialistas/",
+   "f": "CNN Brasil",
    "dt": "2026-12-16T05:00:00-03:00"
   }
  ],
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-16T06:08",
+ "fontes_vistas_em": "2026-12-16T06:15",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-16 06:08",
+  "em": "2026-12-16 06:15",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
