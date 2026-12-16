@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T23:14:00-03:00",
+ "atualizado": "2026-12-15T23:21:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -857,6 +857,12 @@
  ],
  "nacional": [
   {
+   "t": "Termina julgamento sobre a Lei da Dosimetria no Supremo",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/15/termina-julgamento-sobre-a-lei-da-dosimetria-no-supremo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T23:15:00-03:00"
+  },
+  {
    "t": "Senadores analisam projeto que prevê punição para financeiras que negarem serviços a políticos e pessoas investigadas",
    "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/15/senadores-analisam-projeto-que-preve-punicao-para-financeiras-que-negarem-servicos-a-politicos-e-pessoas-investigadas.ghtml",
    "f": "g1",
@@ -1029,12 +1035,6 @@
    "u": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml",
    "f": "g1",
    "dt": "2026-12-15T21:35:00-03:00"
-  },
-  {
-   "t": "Produtor rural consegue primeira certidão de nascimento após 70 anos sem documentos em MT",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/produtor-rural-consegue-primeira-certidao-de-nascimento-apos-70-anos-sem-documentos-em-mt.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T21:34:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T23:14",
+ "fontes_vistas_em": "2026-12-15T23:21",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 23:14",
+  "em": "2026-12-15 23:21",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
