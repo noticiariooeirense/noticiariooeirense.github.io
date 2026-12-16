@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T21:03:00-03:00",
+ "atualizado": "2026-12-15T21:10:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -33,6 +33,23 @@
    "pi": "n/173-a2.jpg",
    "ig": "n/173-ig.jpg",
    "sv": "n/173.svg"
+  },
+  {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-15",
+   "h": "18h16",
+   "t": "Festival de Xadrez reúne 39 jogadores no Ginásio Municipal “Ayrton Senna da Silva” de Itapetininga",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "Prefeitura Municipal de ITAPETININGA",
+   "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQaERacVU3N1RpdjZ0X2VZYXV1MGlsenBKVElNamlIU1Jrenp6SlJ1RW9OQlp6Q0RQanNWcEJ0cGxHaHlhYXd4UUZtb2dkLUU1MkRJMVNiNzduN2ptaXVieGhkc0ExQk5HUjdLclBfY3dGUFAwSlR0R1h5clFiNnlXNjVYOW9SdEh1MXRuS2xCMTJHQzNHVVpOc3JPM3drd25Tb2hNUHE5dmR1YzFZUWxwcy1qM29Qd1diaVZ5alRpV2VKVGhMcU15UENyQ3NMaEpQQXMzRmtPLWtYVDJJOHQ3TGh5NnJKNXdhTFhpY2ZZeHh0dXYxQko0SDh6TQ?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 174,
+   "p": "n/174-festival-de-xadrez-reune-39-jogadores-no-ginasio-municipal-ayrton-senn.html",
+   "pi": "n/174-a2.jpg",
+   "ig": "n/174-ig.jpg",
+   "sv": "n/174.svg"
   },
   {
    "c": "Educação",
@@ -211,23 +228,6 @@
    "pi": "n/159-a2.jpg",
    "ig": "n/159-ig.jpg",
    "sv": "n/159.svg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-15",
-   "h": "08h57",
-   "t": "Esperantina conquista três pódios no I Torneio Escolar de Xadrez promovido em Batalha",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "CidadeVerde.com",
-   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMzFjY0I4NGM0WHgyWEdrNjBwUThJT1BiY1ZDRGQtQWhlMEx2d2dRZjdVY3JGR0IybHhMb0VPbWJNLW90SmdlRVNoWXlSMENPbkh3M2d4TXU1NnRPeXNuUWpFa01NMWt6cXJLTEJ5N2ZfWUQ0bE1QQURiY05KMmZYdFA5dHFjM2FaeDNQcU43b09hRm1IVkN4aEREZTNBd0l5NzhpWEZjY2R0N0RkdE13Yk9HRUNCd1dYTGwwdFVteDY3Z1ZObl84?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 158,
-   "p": "n/158-esperantina-conquista-tres-podios-no-i-torneio-escolar-de-xadrez-promo.html",
-   "pi": "n/158-a2.jpg",
-   "ig": "n/158-ig.jpg",
-   "sv": "n/158.svg"
   },
   {
    "c": "Esporte",
@@ -857,6 +857,48 @@
  ],
  "nacional": [
   {
+   "t": "Relatório de transição do governo aponta fila de 500 mil pedidos na saúde e déficit de servidores em RO",
+   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/15/relatorio-de-transicao-do-governo-em-ro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T21:07:00-03:00"
+  },
+  {
+   "t": "Ministério da Segurança Pública: Alckmin anuncia a criação de uma secretaria especial para combater feminicídios e crimes de ódio",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/15/ministerio-da-seguranca-publica-alckmin-anuncia-a-criacao-de-uma-secretaria-especial-para-combater-feminicidios-e-crimes-de-odio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T21:05:00-03:00"
+  },
+  {
+   "t": "Lula diz que não viu Trump chegar e explica ausência em jantar; entenda",
+   "u": "https://www.cnnbrasil.com.br/internacional/lula-diz-que-nao-viu-trump-chegar-e-explica-ausencia-em-jantar-entenda/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T21:02:00-03:00"
+  },
+  {
+   "t": "Assista aos telejornais da TV Liberal",
+   "u": "https://g1.globo.com/pa/para/ao-vivo/assista-aos-telejornais-da-tv-liberal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T21:01:00-03:00"
+  },
+  {
+   "t": "Lula diz estar 'inquieto' com a falta de decisões: 'O mundo está sofrendo as consequências da nossa irresponsabilidade'",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/15/lula-diz-estar-inquieto-com-a-falta-de-decisoes-o-mundo-esta-sofrendo-as-consequencias-da-nossa-irresponsabilidade.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T21:00:00-03:00"
+  },
+  {
+   "t": "Câmara aprova projeto sobre catadores com R$ 1,5 bilhão em “jabutis”",
+   "u": "https://www.cnnbrasil.com.br/politica/camara-aprova-projeto-sobre-catadores-com-r-15-bilhao-em-jabutis/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T20:59:00-03:00"
+  },
+  {
+   "t": "Câmara aprova “Desenrola 3.0” para renegociação de dívidas",
+   "u": "https://www.cnnbrasil.com.br/politica/camara-aprova-desenrola-3-0-para-renegociacao-de-dividas/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T20:57:00-03:00"
+  },
+  {
    "t": "Resultados das Loterias Caixa",
    "u": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
    "f": "g1",
@@ -879,6 +921,12 @@
    "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/15/motorista-morre-apos-eucalipto-cair-sobre-caminhao-durante-temporal-na-mgc-267-em-campanha-mg.ghtml",
    "f": "g1",
    "dt": "2026-12-15T20:50:00-03:00"
+  },
+  {
+   "t": "VÍDEOS: Jornal do Acre 2ª Edição desta terça-feira, 15 de dezembro de 2026",
+   "u": "https://g1.globo.com/ac/acre/playlist/videos-jornal-do-acre-2-edicao-desta-terca-feira-15-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T20:49:00-03:00"
   },
   {
    "t": "Morte de PM carbonizado completa 4 meses: viúva fala sobre a dor da perda e pede por justiça",
@@ -987,54 +1035,6 @@
    "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/15/casal-que-arrombou-portao-de-cliente-apos-reclamacao-sobre-entrega-e-ouvido-e-liberado-pela-policia-em-mg.ghtml",
    "f": "g1",
    "dt": "2026-12-15T20:24:00-03:00"
-  },
-  {
-   "t": "ASSISTA: Top of Mind celebra marcas mais lembradas pelos consumidores",
-   "u": "https://g1.globo.com/am/amazonas/ao-vivo/assista-ao-top-of-mind-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T20:20:00-03:00"
-  },
-  {
-   "t": "Água passa de um metro dentro de casa, e moradores cobram limpeza de córrego após temporal em Ribeirão Preto",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/15/agua-passa-de-um-metro-dentro-de-casa-e-moradores-cobram-limpeza-de-corrego-apos-temporal-em-ribeirao-preto.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T20:19:00-03:00"
-  },
-  {
-   "t": "Quem é Wesley Batista Filho, sobrinho de Joesley, escolhido da JBS para ser o novo CEO global em 2027",
-   "u": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/15/quem-e-wesley-batista-filho-sobrinho-de-joesley-escolhido-da-jbs-para-ser-o-novo-ceo-global-em-2027.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T20:16:00-03:00"
-  },
-  {
-   "t": "Câmaras de Bauru e Marília elegem novas Mesas Diretoras",
-   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/15/camaras-de-bauru-e-marilia-elegem-novas-mesas-diretoras.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T20:14:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: GR2 de terça-feira, 15 de dezembro",
-   "u": "https://g1.globo.com/pe/petrolina-regiao/playlist/videos-gr2-de-terca-feira-15-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T20:09:00-03:00"
-  },
-  {
-   "t": "STF suspende demolição de casas após 30 famílias começarem a deixar imóveis no interior de SP",
-   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/15/stf-suspende-demolicao-de-casas-apos-30-familias-comecarem-a-deixar-imoveis-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T20:06:00-03:00"
-  },
-  {
-   "t": "Corpo é encontrado no Parque Kasato Maru em Sorocaba",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/15/corpo-e-encontrado-no-parque-kasato-maru-em-sorocaba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T20:06:00-03:00"
-  },
-  {
-   "t": "Atriz que interpretou Tia Nastácia no Sítio do Picapau Amarelo recebe alta após 21 dias internada com leishmaniose",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/15/atriz-que-interpretou-tia-nastacia-no-sitio-do-picapau-amarelo-recebe-alta-apos-21-dias-internada-com-leishmaniose.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T20:05:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T21:03",
+ "fontes_vistas_em": "2026-12-15T21:10",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 21:03",
+  "em": "2026-12-15 21:10",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
