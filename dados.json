@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T21:10:00-03:00",
+ "atualizado": "2026-12-15T21:18:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -68,6 +68,23 @@
    "sv": "n/171.svg"
   },
   {
+   "c": "Esporte",
+   "lo": 0,
+   "d": "2026-12-15",
+   "h": "16h04",
+   "t": "102 - Torneio de Xadrez ao Vivo",
+   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
+   "f": "Chess.com",
+   "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TRGFsN0E4Tm14MmVFYTRsb1RENWVWNzF1QWI4NC1RVG5weEUxZHdrVmFlVHVNQWt5TDNCbnNiVDNXVklTTkZFSmJOcl84X04wZ2o5dGZfWmVSRU1XWjdZOFBzazh3NFBtSi00MjItZw?oc=5",
+   "k": "sport",
+   "xz": 1,
+   "id": 176,
+   "p": "n/176-102-torneio-de-xadrez-ao-vivo.html",
+   "pi": "n/176-a2.jpg",
+   "ig": "n/176-ig.jpg",
+   "sv": "n/176.svg"
+  },
+  {
    "c": "Região",
    "lo": 0,
    "d": "2026-12-15",
@@ -115,23 +132,6 @@
    "pi": "n/168-a2.jpg",
    "ig": "n/168-ig.jpg",
    "sv": "n/168.svg"
-  },
-  {
-   "c": "Esporte",
-   "lo": 0,
-   "d": "2026-12-15",
-   "h": "15h00",
-   "t": "Professor e Grupo de Xadrez da Escola João Carlos Rech recebem Moção Congratulatória",
-   "s": "Notícia de xadrez. Leia a matéria completa na fonte.",
-   "f": "Portal Arauto",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU2J5Q1pMYnVmOVJ2Sm9GMDdQZ2lxSk1oUTRkS0dZdWpubjZjeENLU3lLWG5IcFRGQ3E5RXdlbmI0ZjQ1YmUtVXBwVjFQVHB2YnJPamo5WVNYa1FCb3BYWE5CeHhUdzM3UEt4Z1UzU1ZrZHQ5WDFUZlJGQ0N6RjFwNGxhRW4zSk0tWlJrQzJJQzNndE0yMTFVNGswbGxuVlB3aFUwMzJpU05vTy03Rk9zSmdMd0ozb0k1allQNVc1TFhBQQ?oc=5",
-   "k": "sport",
-   "xz": 1,
-   "id": 166,
-   "p": "n/166-professor-e-grupo-de-xadrez-da-escola-joao-carlos-rech-recebem-mocao-c.html",
-   "pi": "n/166-a2.jpg",
-   "ig": "n/166-ig.jpg",
-   "sv": "n/166.svg"
   },
   {
    "c": "Educação",
@@ -857,6 +857,30 @@
  ],
  "nacional": [
   {
+   "t": "Lula faz crítica a Trump por não ter reconhecido resultado das eleições no Brasil",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/15/lula-faz-critica-a-trump-por-nao-ter-reconhecido-resultado-das-eleicoes-no-brasil.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T21:14:00-03:00"
+  },
+  {
+   "t": "Sorteio da Mega-Sena 3099: Veja os números sorteados",
+   "u": "https://g1.globo.com/loterias/noticia/2026/12/15/sorteio-da-mega-sena-3099-veja-os-numeros-sorteados.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T21:13:00-03:00"
+  },
+  {
+   "t": "Supremo forma maioria para manter início da escala 5x2 a partir de 16 de dezembro",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/15/supremo-forma-maioria-para-manter-inicio-da-escala-5x2-a-partir-de-16-de-dezembro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T21:10:00-03:00"
+  },
+  {
+   "t": "Esquema investigado na Câmara de Guarujá envolveu mais de R$ 3,5 milhões; presidente é alvo",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/15/esquema-investigado-na-camara-de-guaruja-envolveu-mais-de-r-35-milhoes-presidente-e-alvo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T21:10:00-03:00"
+  },
+  {
    "t": "Relatório de transição do governo aponta fila de 500 mil pedidos na saúde e déficit de servidores em RO",
    "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/15/relatorio-de-transicao-do-governo-em-ro.ghtml",
    "f": "g1",
@@ -965,6 +989,12 @@
    "dt": "2026-12-15T20:43:00-03:00"
   },
   {
+   "t": "Alemão é detido em aeroporto de SP levando quase mil ninhos de formigas",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/alemao-e-detido-em-aeroporto-de-sp-levando-quase-mil-ninhos-de-formigas/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T20:42:00-03:00"
+  },
+  {
    "t": "Lula faz balanço sobre o G20; ASSISTA",
    "u": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml",
    "f": "g1",
@@ -1005,36 +1035,6 @@
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/15/fundador-de-instituto-de-preservacao-do-pantanal-deixa-prisao-apos-apreensao-de-armas-em-operacao-contra-grilagem.ghtml",
    "f": "g1",
    "dt": "2026-12-15T20:33:00-03:00"
-  },
-  {
-   "t": "Itália condiciona apoio ao Brasil na UE à liberação de queijo Grana Padano",
-   "u": "https://www.cnnbrasil.com.br/agro/italia-condiciona-apoio-ao-brasil-na-ue-a-liberacao-de-queijo-grana-padano/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T20:32:00-03:00"
-  },
-  {
-   "t": "Sargento da PM acusado de matar capitã Michele Leão Azevedo em BH vai a júri popular",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/15/sargento-da-pm-acusado-de-matar-capita-michele-leao-azevedo-em-bh-vai-a-juri-popular.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T20:32:00-03:00"
-  },
-  {
-   "t": "Análise: com prazo curto, escala 5×2 exige aporte financeiro das empresas",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/analise-com-prazo-curto-escala-5x2-exige-aporte-financeiro-das-empresas/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T20:27:00-03:00"
-  },
-  {
-   "t": "Cachorro vira 'transporte' para macaco durante passeio turístico em cidade do Amazonas; veja vídeo",
-   "u": "https://g1.globo.com/am/amazonas/noticia/2026/12/15/cachorro-vira-transporte-para-macaco-durante-passeio-turistico-em-cidade-do-amazonas-veja-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T20:27:00-03:00"
-  },
-  {
-   "t": "Casal que arrombou portão de cliente após reclamação sobre entrega é ouvido e liberado pela polícia em MG",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/15/casal-que-arrombou-portao-de-cliente-apos-reclamacao-sobre-entrega-e-ouvido-e-liberado-pela-policia-em-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T20:24:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T21:10",
+ "fontes_vistas_em": "2026-12-15T21:18",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 21:10",
+  "em": "2026-12-15 21:18",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
