@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T07:16:00-03:00",
+ "atualizado": "2026-12-16T07:23:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -857,6 +857,18 @@
  ],
  "nacional": [
   {
+   "t": "Itapetininga e Tatuí elegem novas Mesas Diretoras das Câmaras; veja quem são os vereadores escolhidos",
+   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/16/itapetininga-e-tatui-elegem-novas-mesas-diretoras-das-camaras-veja-quem-sao-os-vereadores-escolhidos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T07:13:00-03:00"
+  },
+  {
+   "t": "Bombeiros extinguem incêndio na região da 25 de Março após 44 horas de trabalho; perícia deve começar nesta quarta",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/bombeiros-extinguem-incendio-na-regiao-da-25-de-marco-apos-44-horas-de-trabalho-pericia-deve-comecar-nesta-quarta.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T07:13:00-03:00"
+  },
+  {
    "t": "Queimaduras após bronzeamento artificial: conheça os riscos e entenda por que procedimento é proibido no Brasil",
    "u": "https://g1.globo.com/saude/noticia/2026/12/16/queimaduras-apos-bronzeamento-artificial-conheca-os-riscos-e-entenda-por-que-procedimento-e-proibido-no-brasil.ghtml",
    "f": "g1",
@@ -1013,28 +1025,16 @@
    "dt": "2026-12-16T06:39:00-03:00"
   },
   {
+   "t": "Escala 5x2: veja o que muda a partir desta quarta-feira",
+   "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-veja-o-que-muda-partir-desta-quarta-feira",
+   "f": "Agência Brasil",
+   "dt": "2026-12-16T06:35:00-03:00"
+  },
+  {
    "t": "Operação contra bicheiro Adilsinho prende 13 suspeitos no RJ",
    "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/operacao-contra-bicheiro-adilsinho-prende-10-suspeitos-no-rj/",
    "f": "CNN Brasil",
    "dt": "2026-12-16T06:35:00-03:00"
-  },
-  {
-   "t": "Resultado Mega-Sena 3099: 12 apostas do PI acertam a quadra; veja cidades",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/16/resultado-mega-sena-3099.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T06:34:00-03:00"
-  },
-  {
-   "t": "Conab reduz projeção de exportação de soja com avanço dos EUA",
-   "u": "https://www.cnnbrasil.com.br/agro/conab-reduz-projecao-de-exportacao-de-soja-com-avanco-dos-eua/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-16T06:28:00-03:00"
-  },
-  {
-   "t": "Então é Natal e Simone revitaliza a canção em animação com Mundo Bita e em evento com filarmônica na Bahia",
-   "u": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/16/entao-e-natal-e-simone-revitaliza-a-cancao-em-animacao-com-mundo-bita-e-em-evento-com-filarmonica-na-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T06:27:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-16T07:16",
+ "fontes_vistas_em": "2026-12-16T07:23",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-16 07:16",
+  "em": "2026-12-16 07:23",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
