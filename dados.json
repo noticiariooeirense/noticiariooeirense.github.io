@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T04:41:00-03:00",
+ "atualizado": "2026-12-16T04:48:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -857,6 +857,12 @@
  ],
  "nacional": [
   {
+   "t": "Seguro rural protege R$ 24 bilhões em produção em São Paulo desde 2023",
+   "u": "https://www.cnnbrasil.com.br/agro/seguro-rural-de-sp-protege-r-241-bilhoes-em-producao-desde-2023/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-16T04:30:00-03:00"
+  },
+  {
    "t": "Veterinários monitoram ciclo de égua escolhida para ter filhote com Cavalo Caramelo, símbolo da enchente no RS",
    "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/16/veterinarios-monitoram-ciclo-egua-escolhida-filhote-cavalo-caramelo-simbolo-enchente-rs.ghtml",
    "f": "g1",
@@ -867,6 +873,12 @@
    "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/16/tendas-musica-alta-e-caes-saiba-o-que-e-proibido-nas-praias-de-ubatuba-durante-o-verao.ghtml",
    "f": "g1",
    "dt": "2026-12-16T04:30:00-03:00"
+  },
+  {
+   "t": "Economista: Congresso não fará ajuste enquanto tiver dinheiro de emendas",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/economista-congresso-nao-fara-ajuste-enquanto-tiver-dinheiro-de-emendas/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-16T04:19:00-03:00"
   },
   {
    "t": "Escala 5×2 começa sob críticas de empresários e temor de alta de preços",
@@ -1023,18 +1035,6 @@
    "u": "https://www.cnnbrasil.com.br/politica/prazo-da-vista-de-dino-termina-hoje-e-caso-master-pode-avancar-no-stf/",
    "f": "CNN Brasil",
    "dt": "2026-12-16T03:40:00-03:00"
-  },
-  {
-   "t": "Rio de Janeiro registra alta de 21% nos homicídios dolosos em novembro",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/rio-de-janeiro-registra-alta-de-214-nos-homicidios-dolosos-em-novembro/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-16T03:37:00-03:00"
-  },
-  {
-   "t": "Plano da SpaceX de lançar 1 milhão de satélites pode ser “devastador” para astronomia e deixar 21 mil visíveis a olho nu, diz especialista",
-   "u": "https://www.cnnbrasil.com.br/ciencia/plano-da-spacex-de-lancar-1-milhao-de-satelites-pode-ser-devastador-para-astronomia-e-deixar-21-mil-visiveis-a-olho-nu-diz-especialista/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-16T03:37:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-16T04:41",
+ "fontes_vistas_em": "2026-12-16T04:48",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-16 04:41",
+  "em": "2026-12-16 04:48",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
