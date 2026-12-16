@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T00:09:00-03:00",
+ "atualizado": "2026-12-16T00:16:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -857,6 +857,18 @@
  ],
  "nacional": [
   {
+   "t": "Rio das Ostras recebe estação meteorológica da UENF",
+   "u": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/prefeitura-municipal-de-rio-das-ostras-rio-das-ostras-trabalho-e-responsabilidade/noticia/2026/12/16/rio-das-ostras-recebe-estacao-meteorologica-da-uenf.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T00:05:00-03:00"
+  },
+  {
+   "t": "Como as soluções rotomoldadas Tecnotri trazem eficiência ao setor farmacêutico",
+   "u": "https://g1.globo.com/go/goias/especial-publicitario/tecnotri/noticia/2026/12/16/como-as-solucoes-rotomoldadas-tecnotri-trazem-eficiencia-ao-setor-farmaceutico.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T00:05:00-03:00"
+  },
+  {
    "t": "Está falando com uma pessoa ou com um robô? Marco da IA prevê identificação obrigatória de interações automatizadas",
    "u": "https://g1.globo.com/politica/noticia/2026/12/16/marco-regulatorio-inteligencia-artificial.ghtml",
    "f": "g1",
@@ -971,10 +983,22 @@
    "dt": "2026-12-15T23:52:00-03:00"
   },
   {
+   "t": "Senado aprova novo marco legal de infraestruturas do mercado financeiro",
+   "u": "https://www.cnnbrasil.com.br/politica/senado-aprova-novo-marco-legal-de-infraestruturas-do-mercado-financeiro/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T23:48:00-03:00"
+  },
+  {
    "t": "Venezuela anuncia perdão a mais de mil pessoas condenadas por questões políticas",
    "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/15/venezuela-anuncia-perdao-a-mais-de-mil-pessoas-condenadas-por-questoes-politicas.ghtml",
    "f": "g1",
    "dt": "2026-12-15T23:45:00-03:00"
+  },
+  {
+   "t": "Vídeo: Lula pede a palavra momentos antes de Trump encerrar sessão do G20",
+   "u": "https://www.cnnbrasil.com.br/internacional/video-lula-pede-a-palavra-momentos-antes-de-trump-encerrar-sessao-do-g20/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T23:43:00-03:00"
   },
   {
    "t": "Polícia Civil do ES investiga série de ataques a moradores em situação de rua em Vitória",
@@ -1011,30 +1035,6 @@
    "u": "https://www.cnnbrasil.com.br/politica/dosimetria-o-que-pode-mudar-nas-penas-de-bolsonaro-e-outros-condenados/",
    "f": "CNN Brasil",
    "dt": "2026-12-15T23:07:00-03:00"
-  },
-  {
-   "t": "Fachin apresenta quadro estável após sentir dor abdominal, diz boletim",
-   "u": "https://www.cnnbrasil.com.br/politica/fachin-apresenta-quadro-estavel-apos-sentir-dor-abdominal-diz-boletim/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T23:03:00-03:00"
-  },
-  {
-   "t": "Senadores analisam projeto que prevê punição para financeiras que negarem serviços a políticos e pessoas investigadas",
-   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/15/senadores-analisam-projeto-que-preve-punicao-para-financeiras-que-negarem-servicos-a-politicos-e-pessoas-investigadas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T23:02:00-03:00"
-  },
-  {
-   "t": "Governador, vice, senadores e deputados eleitos são diplomados em Roraima",
-   "u": "https://g1.globo.com/rr/roraima/eleicoes/2026/noticia/2026/12/15/governador-vice-senadores-e-deputados-eleitos-sao-diplomados-em-roraima.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T23:01:00-03:00"
-  },
-  {
-   "t": "Senado aprova projeto que prioriza produtos nacionais em compras públicas",
-   "u": "https://www.cnnbrasil.com.br/politica/senado-aprova-projeto-que-prioriza-produtos-nacionais-em-compras-publicas/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T22:56:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-16T00:09",
+ "fontes_vistas_em": "2026-12-16T00:16",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-16 00:09",
+  "em": "2026-12-16 00:16",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
