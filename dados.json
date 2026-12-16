@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T07:48:00-03:00",
+ "atualizado": "2026-12-16T07:49:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -857,6 +857,30 @@
  ],
  "nacional": [
   {
+   "t": "TV Integração de Juiz de Fora ao vivo: assista aos telejornais",
+   "u": "https://g1.globo.com/mg/zona-da-mata/ao-vivo/assista-ao-vivo-a-tv-integracao-de-juiz-de-fora.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T07:47:00-03:00"
+  },
+  {
+   "t": "Prefeitura de Petrolina convoca 162 aprovados no concurso da Educação",
+   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/16/prefeitura-de-petrolina-convoca-162-aprovados-no-concurso-da-educacao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T07:46:00-03:00"
+  },
+  {
+   "t": "Manifestação interdita via na zona Leste de SP após falha na Linha 15-Prata",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/manifestacao-interdita-via-na-zona-leste-de-sp-apos-falha-na-linha-15-prata/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-16T07:46:00-03:00"
+  },
+  {
+   "t": "Incêndio em prédio na 25 de Março é extinto após 56 horas de combate",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/incendio-em-predio-na-25-de-marco-e-extinto-apos-56-horas-de-combate/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-16T07:42:00-03:00"
+  },
+  {
    "t": "Governo inaugura Hospital Regional de Crateús; unidade deve atender população de 11 municípios",
    "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/16/governo-do-ceara-inaugura-hospital-regional-de-crateus.ghtml",
    "f": "g1",
@@ -893,6 +917,12 @@
    "dt": "2026-12-16T07:35:00-03:00"
   },
   {
+   "t": "Enviados dos EUA chegam a Belarus para acompanhar troca de prisioneiros",
+   "u": "https://www.cnnbrasil.com.br/internacional/enviados-dos-eua-chegam-a-belarus-para-acompanhar-troca-de-prisioneiros/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-16T07:34:00-03:00"
+  },
+  {
    "t": "Polícia faz operação contra rede suspeita de movimentar dinheiro de golpes eletrônicos em SP",
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/policia-faz-operacao-contra-rede-suspeita-de-movimentar-dinheiro-de-golpes-eletronicos-em-sp.ghtml",
    "f": "g1",
@@ -909,6 +939,12 @@
    "u": "https://g1.globo.com/ap/ao-vivo/assista-ao-jap1-deste-sabado-12.ghtml",
    "f": "g1",
    "dt": "2026-12-16T07:33:00-03:00"
+  },
+  {
+   "t": "Eisenkot promete reprimir atos “racistas e violentos” em Israel",
+   "u": "https://www.cnnbrasil.com.br/internacional/eisenkot-promete-reprimir-atos-racistas-e-violentos-em-israel/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-16T07:32:00-03:00"
   },
   {
    "t": "Pecuarista denuncia que caseiro estava lhe vendendo gado que tinha furtado da fazenda e até cortado o rabo de animais para disfarçar",
@@ -999,42 +1035,6 @@
    "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/16/itapetininga-e-tatui-elegem-novas-mesas-diretoras-das-camaras-veja-quem-sao-os-vereadores-escolhidos.ghtml",
    "f": "g1",
    "dt": "2026-12-16T07:13:00-03:00"
-  },
-  {
-   "t": "Bombeiros extinguem incêndio na região da 25 de Março após 44 horas de trabalho; perícia deve começar nesta quarta",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/bombeiros-extinguem-incendio-na-regiao-da-25-de-marco-apos-44-horas-de-trabalho-pericia-deve-comecar-nesta-quarta.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T07:13:00-03:00"
-  },
-  {
-   "t": "Queimaduras após bronzeamento artificial: conheça os riscos e entenda por que procedimento é proibido no Brasil",
-   "u": "https://g1.globo.com/saude/noticia/2026/12/16/queimaduras-apos-bronzeamento-artificial-conheca-os-riscos-e-entenda-por-que-procedimento-e-proibido-no-brasil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T07:13:00-03:00"
-  },
-  {
-   "t": "Morador fatura até R$ 15 mil com decorações de Natal no interior de SP; conheça profissão",
-   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/16/morador-fatura-ate-r-15-mil-com-decoracoes-de-natal-no-interior-de-sp-conheca-profissao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T07:12:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: Bom Dia Goiás desta quarta-feira, 16 de dezembro de 2026",
-   "u": "https://g1.globo.com/go/goias/edicao/2026/12/16/videos-bom-dia-goias-desta-quarta-feira-16-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T07:11:00-03:00"
-  },
-  {
-   "t": "Loja de embalagens é alvo de operação policial na Bahia e investigação aponta R$ 80 milhões em sonegação fiscal",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/16/loja-investigada-por-sonegar-mais-de-80-milhoes-de-reais-na-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T07:10:00-03:00"
-  },
-  {
-   "t": "Justiça decide que ex-boxeador acusado de matar vendedor em SC irá a julgamento pelo Tribunal do Júri",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/16/ex-boxeador-acusado-matar-vendedor-sc-julgamento-tribunal-juri.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T07:07:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-16T07:48",
+ "fontes_vistas_em": "2026-12-16T07:49",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-16 07:48",
+  "em": "2026-12-16 07:49",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
