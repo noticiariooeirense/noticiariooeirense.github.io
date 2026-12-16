@@ -1,6 +1,22 @@
 {
- "atualizado": "2026-12-16T08:25:00-03:00",
+ "atualizado": "2026-12-16T08:32:00-03:00",
  "noticias": [
+  {
+   "c": "Cidade",
+   "lo": 1,
+   "d": "2026-12-16",
+   "h": "08h28",
+   "t": "Oeiras tem 63 dias com 40°C ou mais em 2026, dobra conta de luz e triplica procura por climatizadores",
+   "s": "Cidade do Centro-Sul do Piauí registrou o maior número de dias com temperaturas iguais ou superiores a 40°C no Brasil neste ano.",
+   "f": "O Oeirense",
+   "u": "https://ooeirense.com.br/cidades/oeiras-tem-63-dias-com-40c-ou-mais-em-2026-dobra-conta-de-luz-e-triplica-procura-por-climatizadores",
+   "k": "build",
+   "id": 180,
+   "p": "n/180-oeiras-tem-63-dias-com-40-c-ou-mais-em-2026-dobra-conta-de-luz-e-tripl.html",
+   "pi": "n/180-a2.jpg",
+   "ig": "n/180-ig.jpg",
+   "sv": "n/180.svg"
+  },
   {
    "c": "Esporte",
    "lo": 0,
@@ -628,22 +644,6 @@
    "pi": "n/98-a2.jpg",
    "ig": "n/98-ig.jpg",
    "sv": "n/98.svg"
-  },
-  {
-   "c": "Cidade",
-   "lo": 1,
-   "d": "2026-12-11",
-   "h": "19h29",
-   "t": "CMDCA de Oeiras abre edital de R$ 25 mil para projetos voltados a crianças e adolescentes",
-   "s": "Entidades registradas no Conselho Municipal dos Direitos da Criança e do Adolescente podem concorrer com projetos de até R$ 5 mil cada;",
-   "f": "O Oeirense",
-   "u": "https://ooeirense.com.br/oeiras/cmdca-de-oeiras-abre-edital-de-r-25-mil-para-projetos-voltados-a-criancas-e-adolescentes",
-   "k": "build",
-   "id": 93,
-   "p": "n/93-cmdca-de-oeiras-abre-edital-de-r-25-mil-para-projetos-voltados-a-crian.html",
-   "pi": "n/93-a2.jpg",
-   "ig": "n/93-ig.jpg",
-   "sv": "n/93.svg"
   }
  ],
  "agenda": [
@@ -795,8 +795,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612160758",
- "voz_t": "0f0502d801",
+ "voz": "202612160832",
+ "voz_t": "23e5c360b8",
  "urgente": [
   {
    "t": "Ataques russos deixam ao menos 12 mortos em várias regiões da Ucrânia",
@@ -856,6 +856,42 @@
   }
  ],
  "nacional": [
+  {
+   "t": "Previsão do tempo hoje para Marcelino Ramos (RS): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-marcelino-ramos-rs-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T08:24:00-03:00"
+  },
+  {
+   "t": "Justiça anula desapropriação de área de 88 hectares para construção de aeroporto no Tocantins",
+   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/16/justica-anula-desapropriacao-de-area-de-88-hectares-para-construcao-de-aeroporto-no-tocantins.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T08:24:00-03:00"
+  },
+  {
+   "t": "Polícia prende suspeito de extorsão contra provedores de internet em Caucaia",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/16/policia-prende-suspeito-de-extorsao-contra-provedores-de-internet-em-caucaia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T08:23:00-03:00"
+  },
+  {
+   "t": "IFPB abre 470 vagas em cursos técnicos; curso de Inteligência Artificial é destaque",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/16/ifpb-abre-470-vagas-em-cursos-tecnicos-curso-de-inteligencia-artificial-e-destaque.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T08:22:00-03:00"
+  },
+  {
+   "t": "Câmara aprova projetos que ampliam cargos e alteram regras para servidores de Palmas",
+   "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/16/camara-aprova-projetos-que-ampliam-cargos-e-alteram-regras-para-servidores-de-palmas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T08:21:00-03:00"
+  },
+  {
+   "t": "'Escobar brasileiro': ex-major que forjou a própria morte é condenado a 13 anos de prisão na Bélgica",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/16/escobar-brasileiro-ex-major-que-forjou-a-propria-morte-e-condenado-a-13-anos-de-prisao-na-belgica.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T08:20:00-03:00"
+  },
   {
    "t": "Câmara de Piracicaba define nova Mesa Diretora; veja quem foi eleito",
    "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/16/camara-de-piracicaba-define-nova-mesa-diretora-veja-quem-foi-eleito.ghtml",
@@ -999,46 +1035,25 @@
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/mais-cansativo-ir-para-o-trabalho-do-que-o-trabalho-em-si-diz-tecnica-de-enfermagem-que-chorou-apos-falha-em-trem-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-16T07:58:00-03:00"
-  },
-  {
-   "t": "Empresário de Endrick deixa recado para Mourinho: “Se deixassem ele jogar”",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-espanhol/empresario-de-endrick-deixa-recado-para-mourinho-se-deixassem-ele-jogar/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-16T07:55:00-03:00"
-  },
-  {
-   "t": "Previsão do tempo hoje para Wenceslau Braz (MG): Sol com algumas nuvens; chove rápido durante o dia e à noite",
-   "u": "https://g1.globo.com/mg/sul-de-minas/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-wenceslau-braz-mg-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T07:53:00-03:00"
-  },
-  {
-   "t": "'Conversamos com tradutor do celular': como trabalhadores chineses organizaram paralisação nas obras da BYD na Bahia",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/16/conversamos-com-tradutor-do-celular-como-trabalhadores-chineses-organizaram-paralisacao-nas-obras-da-byd-na-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T07:52:00-03:00"
-  },
-  {
-   "t": "Com notas de cerveja, motorista tentava esconder 5 mil litros de solvente usado na produção de cocaína",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/16/com-notas-de-cerveja-motorista-tentava-esconder-5-mil-litros-de-solvente-usado-na-producao-de-cocaina.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T07:51:00-03:00"
-  },
-  {
-   "t": "Incêndio em marina atinge dez barcos e deixa ferido em Caraguatatuba",
-   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-marina-atinge-dez-barcos-e-deixa-ferido-em-caraguatatuba",
-   "f": "Agência Brasil",
-   "dt": "2026-12-16T07:49:00-03:00"
-  },
-  {
-   "t": "TV Integração de Juiz de Fora ao vivo: assista aos telejornais",
-   "u": "https://g1.globo.com/mg/zona-da-mata/ao-vivo/assista-ao-vivo-a-tv-integracao-de-juiz-de-fora.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T07:47:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
  "pendentes": [
+  {
+   "c": "Educação",
+   "lo": 0,
+   "d": "2026-12-16",
+   "h": "08h26",
+   "t": "Golpe usa falso bloqueio do Bolsa Família para enganar beneficiários no Piauí",
+   "s": "Criminosos enviam por WhatsApp e e-mail alertas falsos de bloqueio da conta bancária em até quatro dias.",
+   "f": "O Oeirense",
+   "u": "https://ooeirense.com.br/seguranca/golpe-usa-falso-bloqueio-do-bolsa-familia-para-enganar-beneficiarios-no-piaui",
+   "k": "school",
+   "id": 179,
+   "motivo": [
+    "Chama alguém de criminoso antes da condenação. Constituição, art. 5º, LVII (presunção de inocência)"
+   ]
+  },
   {
    "c": "Polícia",
    "lo": 0,
@@ -1065,7 +1080,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-16T08:25",
+ "fontes_vistas_em": "2026-12-16T08:32",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,9 +1094,9 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-16 08:25",
+  "em": "2026-12-16 08:32",
   "no_ar": 40,
-  "esperando": 1,
+  "esperando": 2,
   "removidas": 0,
   "retiradas": 0
  }
