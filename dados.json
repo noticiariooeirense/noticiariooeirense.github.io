@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T06:01:00-03:00",
+ "atualizado": "2026-12-16T06:08:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -857,6 +857,78 @@
  ],
  "nacional": [
   {
+   "t": "CAC divulga mais de 800 vagas de emprego em Pouso Alegre; confira",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/16/vagas-de-emprego.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T06:07:00-03:00"
+  },
+  {
+   "t": "Moradores denunciam más condições de cães mantidos em antigo canil municipal de Passos, MG",
+   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/16/moradores-denunciam-mas-condicoes-de-caes-mantidos-em-antigo-canil-municipal-de-passos-mg.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T06:07:00-03:00"
+  },
+  {
+   "t": "Acusado de encomendar morte da namorada e assassino de aluguel vão a júri popular no litoral de SP",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/16/acusado-de-encomendar-morte-da-namorada-e-assassino-de-aluguel-vao-a-juri-popular-no-litoral-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T06:03:00-03:00"
+  },
+  {
+   "t": "Bradesco é condenado a pagar R$ 1,5 milhão a bancária que desenvolveu quatro transtornos psiquiátricos",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/16/bradesco-e-condenado-a-pagar-r-15-milhao-a-bancaria-que-desenvolveu-quatro-transtornos-psiquiatricos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T06:02:00-03:00"
+  },
+  {
+   "t": "Chuva, obras e escolta policial: o que provocou confronto entre torcidas de Santos e Botafogo em SP",
+   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/16/chuva-obras-e-escolta-policial-o-que-provocou-confronto-entre-torcidas-de-santos-e-botafogo-em-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T06:02:00-03:00"
+  },
+  {
+   "t": "Inscrições para concurso da prefeitura de Baía da Traição, na PB, termina nesta quarta (16)",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/16/inscricoes-para-concurso-da-prefeitura-de-baia-da-traicao-na-pb-termina-nesta-quarta-16.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T06:01:00-03:00"
+  },
+  {
+   "t": "Macapá é a capital com menor índice de segregação racial do Brasil, aponta estudo",
+   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/16/macapa-e-a-capital-com-menor-indice-de-segregacao-racial-do-brasil-aponta-estudo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T06:00:00-03:00"
+  },
+  {
+   "t": "Extremos climáticos podem provocar perda de R$ 5,2 bilhões na economia do RJ e afetar quase 37 mil empregos, diz estudo",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/extremos-climaticos-podem-provocar-perda-de-r-52-bilhoes-na-economia-do-rj-e-afetar-quase-37-mil-empregos-diz-estudo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T06:00:00-03:00"
+  },
+  {
+   "t": "Jovem que ficou cega aos 17 anos supera perda da visão e se torna mestra pela Ufac: 'Reconstrução'",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/16/jovem-que-ficou-cega-aos-17-anos-supera-perda-da-visao-e-se-torna-mestra-pela-ufac-reconstrucao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T06:00:00-03:00"
+  },
+  {
+   "t": "Construtora oferece vagas de emprego em áreas da construção civil em mutirão em Salvador",
+   "u": "https://g1.globo.com/ba/bahia/blogdoemprego/noticia/2026/12/16/construtora-oferece-vagas-de-emprego-em-salvador.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T06:00:00-03:00"
+  },
+  {
+   "t": "Crianças expõem pinturas feitas em projeto de artes na Maré",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/criancas-expoem-pinturas-feitas-em-projeto-de-artes-na-mare.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T06:00:00-03:00"
+  },
+  {
+   "t": "Dos 'lambeijos' ao pós-caça: sequência de imagens revela rotina materna das onças-pintadas e filhotes no Pantanal",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/16/dos-lambeijos-ao-pos-caca-sequencia-de-imagens-revela-rotina-materna-das-oncas-pintadas-e-filhotes-no-pantanal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T06:00:00-03:00"
+  },
+  {
    "t": "Assista ao Jornal da Manhã",
    "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
    "f": "g1",
@@ -963,78 +1035,6 @@
    "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/16/vereador-de-claudio-pede-licenca-do-cargo-para-assumir-chefia-de-gabinete-na-prefeitura-de-divinopolis.ghtml",
    "f": "g1",
    "dt": "2026-12-16T05:00:00-03:00"
-  },
-  {
-   "t": "Família procura mulher desaparecida após dizer que sairia com amigas do trabalho em Ubá",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/16/familia-procura-mulher-desaparecida-apos-dizer-que-sairia-com-amigas-do-trabalho-em-uba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T05:00:00-03:00"
-  },
-  {
-   "t": "Chow-chow fica com a cabeça presa em portão eletrônico após dono sair de casa em MG",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/16/chow-chow-fica-com-a-cabeca-presa-em-portao-eletronico-apos-dono-sair-de-casa-em-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T05:00:00-03:00"
-  },
-  {
-   "t": "Seguro rural protege R$ 24 bilhões em produção em São Paulo desde 2023",
-   "u": "https://www.cnnbrasil.com.br/agro/seguro-rural-de-sp-protege-r-241-bilhoes-em-producao-desde-2023/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-16T04:30:00-03:00"
-  },
-  {
-   "t": "Veterinários monitoram ciclo de égua escolhida para ter filhote com Cavalo Caramelo, símbolo da enchente no RS",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/16/veterinarios-monitoram-ciclo-egua-escolhida-filhote-cavalo-caramelo-simbolo-enchente-rs.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T04:30:00-03:00"
-  },
-  {
-   "t": "Tendas, música alta e cães: saiba o que é proibido nas praias de Ubatuba durante o verão",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/16/tendas-musica-alta-e-caes-saiba-o-que-e-proibido-nas-praias-de-ubatuba-durante-o-verao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T04:30:00-03:00"
-  },
-  {
-   "t": "Economista: Congresso não fará ajuste enquanto tiver dinheiro de emendas",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/economista-congresso-nao-fara-ajuste-enquanto-tiver-dinheiro-de-emendas/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-16T04:19:00-03:00"
-  },
-  {
-   "t": "Escala 5×2 começa sob críticas de empresários e temor de alta de preços",
-   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/escala-5x2-comeca-sob-criticas-de-empresarios-e-temor-de-alta-de-precos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-16T04:10:00-03:00"
-  },
-  {
-   "t": "O ministério que virou ringue entre PT e PSOL no Lula 4",
-   "u": "https://www.cnnbrasil.com.br/politica/o-ministerio-que-virou-ringue-entre-pt-e-psol-no-lula-4/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-16T04:05:00-03:00"
-  },
-  {
-   "t": "Cearense comemora 110 anos com músicas de Chico Buarque, e família canta junto 'Anos Dourados'; vídeo",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/16/cearense-comemora-110-anos-com-musicas-de-chico-buarque.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T04:00:00-03:00"
-  },
-  {
-   "t": "Mulher se emociona ao falar como achou menina sozinha às margens de rodovia em SP: 'Alguma coisa me tocou, que fez eu olhar para o lado'",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/16/mulher-se-emociona-ao-falar-como-achou-menina-sozinha-as-margens-de-rodovia-em-sp-alguma-coisa-me-tocou-que-fez-eu-olhar-para-o-lado.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T04:00:00-03:00"
-  },
-  {
-   "t": "Egoísta, ansiosa e conectada: a São Paulo que os Racionais MCs retratam em 'terradeninguem.com'",
-   "u": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/16/egoista-ansiosa-e-conectada-a-sao-paulo-que-os-racionais-mcs-retratam-em-terradeninguemcom.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T04:00:00-03:00"
-  },
-  {
-   "t": "VÍDEO: presos políticos são libertados na Venezuela após indulto concedido por Delcy Rodríguez",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/16/video-presos-politicos-sao-libertados-na-venezuela-apos-indulto-concedido-por-delcy-rodriguez.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T04:00:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-16T06:01",
+ "fontes_vistas_em": "2026-12-16T06:08",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-16 06:01",
+  "em": "2026-12-16 06:08",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
