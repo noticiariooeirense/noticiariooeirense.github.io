@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T21:18:00-03:00",
+ "atualizado": "2026-12-15T21:27:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -857,6 +857,18 @@
  ],
  "nacional": [
   {
+   "t": "Três homens são presos após apreensão de 200 kg de carne de abate clandestino em MT",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/tres-homens-sao-presos-apos-apreensao-de-200-kg-de-carne-de-abate-clandestino-em-mt.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T21:16:00-03:00"
+  },
+  {
+   "t": "Senado aprova projeto que proíbe bancos de recusar abertura de conta e crédito a políticos",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/15/senado-aprova-projeto-que-proibe-bancos-de-recusar-abertura-de-conta-e-credito-a-politicos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T21:15:00-03:00"
+  },
+  {
    "t": "Lula faz crítica a Trump por não ter reconhecido resultado das eleições no Brasil",
    "u": "https://g1.globo.com/politica/noticia/2026/12/15/lula-faz-critica-a-trump-por-nao-ter-reconhecido-resultado-das-eleicoes-no-brasil.ghtml",
    "f": "g1",
@@ -1023,18 +1035,6 @@
    "u": "https://www.cnnbrasil.com.br/nacional/brasil/cacique-raoni-saiba-o-que-significava-o-adorno-labial-que-lider-utilizava/",
    "f": "CNN Brasil",
    "dt": "2026-12-15T20:35:00-03:00"
-  },
-  {
-   "t": "Fenômenos climáticos extremos afetam nove em cada dez moradores da RMC, aponta Seade",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/15/fenomenos-climaticos-extremos-afetam-moradores-rmc.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T20:34:00-03:00"
-  },
-  {
-   "t": "Fundador de instituto de preservação do Pantanal deixa prisão após apreensão de armas em operação contra grilagem",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/15/fundador-de-instituto-de-preservacao-do-pantanal-deixa-prisao-apos-apreensao-de-armas-em-operacao-contra-grilagem.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T20:33:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T21:18",
+ "fontes_vistas_em": "2026-12-15T21:27",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 21:18",
+  "em": "2026-12-15 21:27",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
