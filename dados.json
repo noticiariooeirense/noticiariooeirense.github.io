@@ -1,6 +1,22 @@
 {
- "atualizado": "2026-12-16T08:50:00-03:00",
+ "atualizado": "2026-12-16T08:56:00-03:00",
  "noticias": [
+  {
+   "c": "Polícia",
+   "lo": 0,
+   "d": "2026-12-16",
+   "h": "08h55",
+   "t": "Operação contra jogos de azar apreende quatro máquinas em Picos",
+   "s": "Quatro máquinas caça-níqueis foram apreendidas na manhã desta terça-feira (15), durante uma operação policial no bairro Pedrinhas, em Picos, no Sul do Piauí.",
+   "f": "Portal Integração",
+   "u": "https://portalintegracao.com.br/operacao-contra-jogos-de-azar-apreende-quatro-maquinas-em-picos/",
+   "k": "police",
+   "id": 182,
+   "p": "n/182-operacao-contra-jogos-de-azar-apreende-quatro-maquinas-em-picos.html",
+   "pi": "n/182-a2.jpg",
+   "ig": "n/182-ig.jpg",
+   "sv": "n/182.svg"
+  },
   {
    "c": "Polícia",
    "lo": 1,
@@ -628,22 +644,6 @@
    "pi": "n/100-a2.jpg",
    "ig": "n/100-ig.jpg",
    "sv": "n/100.svg"
-  },
-  {
-   "c": "Polícia",
-   "lo": 1,
-   "d": "2026-12-12",
-   "h": "07h55",
-   "t": "Homem de 32 anos sofre múltiplas fraturas no rosto após acidente de moto em Oeiras",
-   "s": "Vítima foi socorrida inconsciente, com sangramento no rosto e ferimentos graves na região de um dos olhos",
-   "f": "Mural da Vila",
-   "u": "https://www.muraldavila.com.br/noticias/homem-de-32-anos-sofre-multiplas-fraturas-no-rosto-apos-acidente-de-moto-em-oeiras-89269.html",
-   "k": "road",
-   "id": 99,
-   "p": "n/99-homem-de-32-anos-sofre-multiplas-fraturas-no-rosto-apos-acidente-de-mo.html",
-   "pi": "n/99-a2.jpg",
-   "ig": "n/99-ig.jpg",
-   "sv": "n/99.svg"
   }
  ],
  "agenda": [
@@ -795,8 +795,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612160847",
- "voz_t": "9d4f0743af",
+ "voz": "202612160856",
+ "voz_t": "2a1d33ca85",
  "urgente": [
   {
    "t": "Ataques russos deixam ao menos 12 mortos em várias regiões da Ucrânia",
@@ -856,6 +856,24 @@
   }
  ],
  "nacional": [
+  {
+   "t": "Operação contra incêndios em ônibus e ameaças a políticos e jornalista prende dois na Grande BH",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/16/operacao-contra-incendios-em-onibus-e-ameacas-a-politicos-e-jornalista-prende-dois-na-grande-bh.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T08:54:00-03:00"
+  },
+  {
+   "t": "O que a Rússia alega contra os brasileiros presos envolvidos em disputa diplomática por suposto espião",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/16/o-que-a-russia-alega-contra-os-brasileiros-presos-envolvidos-em-disputa-diplomatica-por-suposto-espiao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T08:52:00-03:00"
+  },
+  {
+   "t": "‘Em carne viva’: influencer diz que queimaduras apareceram três dias após sessão de bronzeamento em clínica no RJ",
+   "u": "https://g1.globo.com/rj/regiao-dos-lagos/noticia/2026/12/16/em-carne-viva-influencer-diz-que-queimaduras-apareceram-tres-dias-apos-sessao-de-bronzeamento-em-clinica-no-rj.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T08:48:00-03:00"
+  },
   {
    "t": "Perícia da PF encontra canetas emagrecedoras falsificadas e frascos manipulados sem nenhum princípio ativo",
    "u": "https://g1.globo.com/saude/noticia/2026/12/16/pericia-da-pf-encontra-canetas-emagrecedoras-falsificadas-e-frascos-manipulados-sem-nenhum-principio-ativo.ghtml",
@@ -1017,24 +1035,6 @@
    "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/16/prefeito-canoas-afastado-cargo-suspeita-corrupcao.ghtml",
    "f": "g1",
    "dt": "2026-12-16T08:13:00-03:00"
-  },
-  {
-   "t": "Chuva provoca alagamentos, queda de árvores e danos em casas no Vale do Paraíba",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/16/chuva-provoca-alagamentos-queda-de-arvores-e-danos-em-casas-no-vale-do-paraiba.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T08:13:00-03:00"
-  },
-  {
-   "t": "Cadastro Escolar 2027: resultados já podem ser consultados na rede municipal de BH e nas escolas estaduais de MG",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/16/cadastro-escolar-2027-resultados-ja-podem-ser-consultados-na-rede-municipal-de-bh-e-nas-escolas-estaduais-de-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T08:11:00-03:00"
-  },
-  {
-   "t": "Cadu Xavier anuncia diretor da Polícia Penal Federal como novo secretário de Administração Penitenciária do RN",
-   "u": "https://g1.globo.com/rn/rio-grande-do-norte/noticia/2026/12/16/cadu-xavier-anuncia-novo-secretario-administracao-penitenciaria.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T08:11:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1080,7 +1080,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-16T08:50",
+ "fontes_vistas_em": "2026-12-16T08:56",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1094,7 +1094,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-16 08:50",
+  "em": "2026-12-16 08:56",
   "no_ar": 40,
   "esperando": 2,
   "removidas": 0,
