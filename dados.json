@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T23:47:00-03:00",
+ "atualizado": "2026-12-15T23:55:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -857,6 +857,12 @@
  ],
  "nacional": [
   {
+   "t": "Venezuela anuncia perdão a mais de mil pessoas condenadas por questões políticas",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/15/venezuela-anuncia-perdao-a-mais-de-mil-pessoas-condenadas-por-questoes-politicas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T23:45:00-03:00"
+  },
+  {
    "t": "Polícia Civil do ES investiga série de ataques a moradores em situação de rua em Vitória",
    "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/15/policia-civil-do-es-investiga-serie-de-ataques-a-moradores-em-situacao-de-rua-em-vitoria.ghtml",
    "f": "g1",
@@ -1029,12 +1035,6 @@
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/incendio-na-regiao-da-25-de-marco-esta-controlado-apos-mais-de-40-horas-mas-ainda-nao-foi-extinto.ghtml",
    "f": "g1",
    "dt": "2026-12-15T21:47:00-03:00"
-  },
-  {
-   "t": "Quina 7187: quatro apostas de MT acertam quatro números e ganham até R$ 12,9 mil",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/quina-7187-quatro-apostas-de-mt-acertam-quatro-numeros-e-ganham-ate-r-129-mil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T21:46:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T23:47",
+ "fontes_vistas_em": "2026-12-15T23:55",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 23:47",
+  "em": "2026-12-15 23:55",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
