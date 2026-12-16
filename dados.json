@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T07:09:00-03:00",
+ "atualizado": "2026-12-16T07:16:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -799,6 +799,13 @@
  "voz_t": "0baf2db1c7",
  "urgente": [
   {
+   "t": "Loja de embalagens é alvo de operação policial na Bahia e investigação aponta R$ 80 milhões em sonegação fiscal",
+   "s": "Quatro mandados de busca e apreensão são cumpridos em Salvador e Feira de Santana, na manhã desta quarta-feira (16), durante uma operação que investiga um...",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/16/loja-investigada-por-sonegar-mais-de-80-milhoes-de-reais-na-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T07:10:00-03:00"
+  },
+  {
    "t": "Acidente entre carro e caminhão deixa três mortos na GO-118, em Goiás",
    "s": "Um acidente entre um carro e um caminhão na GO-118 deixou três mortos, de acordo com o Corpo de Bombeiros.",
    "u": "https://g1.globo.com/go/goias/noticia/2026/12/16/acidente-entre-carro-e-caminhao-deixa-tres-mortos-na-go-118-em-goias.ghtml",
@@ -846,16 +853,39 @@
    "u": "https://g1.globo.com/pa/para/noticia/2026/12/15/foragido-do-ma-e-preso-no-pa-suspeito-de-planejar-atentado-contra-agente-de-seguranca.ghtml",
    "f": "g1",
    "dt": "2026-12-15T18:55:00-03:00"
-  },
-  {
-   "t": "Waldir Teis renuncia à presidência do TCE-MT 47 dias após prisão de Sérgio Ricardo",
-   "s": "Presidente do Tribunal de Contas de Mato Grosso, Waldir Júlio Teis Reprodução O conselheiro Waldir Júlio Teis renunciou à Presidência do Tribunal de Contas de...",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/waldir-teis-renuncia-a-presidencia-do-tce-mt-47-dias-apos-prisao-de-sergio-ricardo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:45:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Queimaduras após bronzeamento artificial: conheça os riscos e entenda por que procedimento é proibido no Brasil",
+   "u": "https://g1.globo.com/saude/noticia/2026/12/16/queimaduras-apos-bronzeamento-artificial-conheca-os-riscos-e-entenda-por-que-procedimento-e-proibido-no-brasil.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T07:13:00-03:00"
+  },
+  {
+   "t": "Morador fatura até R$ 15 mil com decorações de Natal no interior de SP; conheça profissão",
+   "u": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/16/morador-fatura-ate-r-15-mil-com-decoracoes-de-natal-no-interior-de-sp-conheca-profissao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T07:12:00-03:00"
+  },
+  {
+   "t": "Loja de embalagens é alvo de operação policial na Bahia e investigação aponta R$ 80 milhões em sonegação fiscal",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/16/loja-investigada-por-sonegar-mais-de-80-milhoes-de-reais-na-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T07:10:00-03:00"
+  },
+  {
+   "t": "Justiça decide que ex-boxeador acusado de matar vendedor em SC irá a julgamento pelo Tribunal do Júri",
+   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/16/ex-boxeador-acusado-matar-vendedor-sc-julgamento-tribunal-juri.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T07:07:00-03:00"
+  },
+  {
+   "t": "Adolescente é apreendido suspeito de tentativa de homicídio, roubo e de estuprar os próprios irmãos no MA",
+   "u": "https://g1.globo.com/ma/maranhao/noticia/2026/12/16/adolescente-e-apreendido-suspeito-de-tentativa-de-homicidio-roubo-e-de-estuprar-os-proprios-irmaos-no-ma.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T07:07:00-03:00"
+  },
   {
    "t": "Polícia prende dupla suspeita de abastecer tráfico do RJ com produtos químicos para fabricação de loló e lança-perfume",
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/policia-prende-dupla-suspeita-trafico.ghtml",
@@ -1005,36 +1035,6 @@
    "u": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/16/entao-e-natal-e-simone-revitaliza-a-cancao-em-animacao-com-mundo-bita-e-em-evento-com-filarmonica-na-bahia.ghtml",
    "f": "g1",
    "dt": "2026-12-16T06:27:00-03:00"
-  },
-  {
-   "t": "Empresário suspeito de matar a ex-companheira e de atirar contra o ex-sogro segue foragido no Ceará",
-   "u": "https://g1.globo.com/ce/ceara/cariri/noticia/2026/12/16/empresario-suspeito-de-matar-a-ex-companheira-e-de-atirar-contra-o-ex-sogro-segue-foragido-no-ceara.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T06:23:00-03:00"
-  },
-  {
-   "t": "Falha em equipamento de via fecha estações da Linha 15-Prata do Metrô de SP nesta quarta-feira",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/falha-em-equipamento-de-via-fecha-estacoes-da-linha-15-prata-do-metro-de-sp-nesta-quarta-feira.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T06:22:00-03:00"
-  },
-  {
-   "t": "Botijão de gás deve subir R$ 5 no PI; sindicato relaciona aumento à escala 5x2",
-   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/16/botijao-de-gas-mais-caro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T06:21:00-03:00"
-  },
-  {
-   "t": "Mais de 10 bairros de Salvador terão abastecimento de água suspensa na quinta-feira (17)",
-   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/16/bairros-de-salvador-ficarao-sem-agua-na-quinta-feira-17.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T06:20:00-03:00"
-  },
-  {
-   "t": "Polícia Civil e MP deflagram operação contra organização criminosa chefiada por Adilsinho",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/policia-civil-e-mp-deflagram-operacao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T06:20:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-16T07:09",
+ "fontes_vistas_em": "2026-12-16T07:16",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-16 07:09",
+  "em": "2026-12-16 07:16",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
