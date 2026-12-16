@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T21:27:00-03:00",
+ "atualizado": "2026-12-15T21:35:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -857,6 +857,24 @@
  ],
  "nacional": [
   {
+   "t": "Incêndio atinge área do Parque da Aclimação após queda de fio sobre tubulação de gás no Centro de SP",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/incendio-atinge-area-do-parque-da-aclimacao-apos-queda-de-fio-sobre-tubulacao-de-gas-no-centro-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T21:31:00-03:00"
+  },
+  {
+   "t": "Edson Fachin, presidente do STF, pede diálogo prévio entre os Três Poderes na discussão sobre supersalários no serviço público",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/15/edson-fachin-presidente-do-stf-pede-dialogo-previo-entre-os-tres-poderes-na-discussao-sobre-supersalarios-no-servico-publico.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T21:28:00-03:00"
+  },
+  {
+   "t": "Confira as vagas de empregos para Salvador e RMS nesta quarta-feira (16)",
+   "u": "https://g1.globo.com/ba/bahia/blogdoemprego/noticia/2026/12/15/confira-as-vagas-de-empregos-para-salvador-e-rms-segunda-quinzena-dezembro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T21:28:00-03:00"
+  },
+  {
    "t": "Três homens são presos após apreensão de 200 kg de carne de abate clandestino em MT",
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/tres-homens-sao-presos-apos-apreensao-de-200-kg-de-carne-de-abate-clandestino-em-mt.ghtml",
    "f": "g1",
@@ -989,6 +1007,12 @@
    "dt": "2026-12-15T20:45:00-03:00"
   },
   {
+   "t": "Com temperatura de 39ºC, Rio entra em protocolo de calor nível 3",
+   "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/com-temperatura-de-39oc-rio-entra-em-protocolo-de-calor-nivel-3",
+   "f": "Agência Brasil",
+   "dt": "2026-12-15T20:44:00-03:00"
+  },
+  {
    "t": "Com prorrogação do Gás do Povo, Câmara aprova texto-base de MP que cria o Desenrola Brasil 3.0",
    "u": "https://g1.globo.com/politica/noticia/2026/12/15/com-prorrogacao-do-gas-do-povo-camara-aprova-mp-que-cria-o-desenrola-brasil-30.ghtml",
    "f": "g1",
@@ -1011,30 +1035,6 @@
    "u": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml",
    "f": "g1",
    "dt": "2026-12-15T20:38:00-03:00"
-  },
-  {
-   "t": "Justiça do Rio mantém prisão de suspeitos de assalto a mosteiro",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/justica-do-rio-mantem-prisao-de-suspeitos-de-assalto-a-mosteiro/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T20:37:00-03:00"
-  },
-  {
-   "t": "Mendonça pede parecer da PGR sobre R$ 2,2 bi disputados por Master e BRB",
-   "u": "https://www.cnnbrasil.com.br/politica/mendonca-pede-parecer-da-pgr-sobre-r-22-bi-disputados-por-master-e-brb/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T20:36:00-03:00"
-  },
-  {
-   "t": "Filme produzido no Agreste de Pernambuco ganha quatro prêmios internacionais",
-   "u": "https://g1.globo.com/pe/caruaru-regiao/2026/filme-produzido-no-agreste-de-pernambuco-ganha-quatro-premios-internacionais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T20:36:00-03:00"
-  },
-  {
-   "t": "Cacique Raoni: saiba o que significava o adorno labial que líder utilizava",
-   "u": "https://www.cnnbrasil.com.br/nacional/brasil/cacique-raoni-saiba-o-que-significava-o-adorno-labial-que-lider-utilizava/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T20:35:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T21:27",
+ "fontes_vistas_em": "2026-12-15T21:35",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 21:27",
+  "em": "2026-12-15 21:35",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
