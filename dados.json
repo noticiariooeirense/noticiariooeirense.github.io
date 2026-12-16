@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T20:56:00-03:00",
+ "atualizado": "2026-12-15T21:03:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -857,6 +857,18 @@
  ],
  "nacional": [
   {
+   "t": "Resultados das Loterias Caixa",
+   "u": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T20:57:00-03:00"
+  },
+  {
+   "t": "g1 SE e TV Sergipe conquistam Prêmio Agro Sergipe de Comunicação 2026",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/15/g1-se-e-tv-sergipe-conquistam-premio-agro-sergipe-de-comunicacao-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T20:55:00-03:00"
+  },
+  {
    "t": "Votação na Câmara de São José dos Campos é interrompida após vitória da oposição",
    "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/15/votacao-na-camara-de-sao-jose-dos-campos-e-interrompida-apos-vitoria-da-oposicao.ghtml",
    "f": "g1",
@@ -1023,18 +1035,6 @@
    "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/15/atriz-que-interpretou-tia-nastacia-no-sitio-do-picapau-amarelo-recebe-alta-apos-21-dias-internada-com-leishmaniose.ghtml",
    "f": "g1",
    "dt": "2026-12-15T20:05:00-03:00"
-  },
-  {
-   "t": "Médico, pesquisador, presidente do HC Ribeirão: saiba quem é Ricardo Cavalli, novo secretário de Saúde de SP",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/15/medico-pesquisador-presidente-do-hc-ribeirao-saiba-quem-e-ricardo-cavalli-novo-secretario-de-saude-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T20:05:00-03:00"
-  },
-  {
-   "t": "Acionistas da JBS aprovam Wesley Batista Filho como administrador executivo com 99,83% dos votos",
-   "u": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/15/jbs-wesley-aprovacao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T20:04:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T20:56",
+ "fontes_vistas_em": "2026-12-15T21:03",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 20:56",
+  "em": "2026-12-15 21:03",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
