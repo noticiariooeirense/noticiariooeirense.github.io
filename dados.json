@@ -1,6 +1,22 @@
 {
- "atualizado": "2026-12-16T07:56:00-03:00",
+ "atualizado": "2026-12-16T08:04:00-03:00",
  "noticias": [
+  {
+   "c": "Polícia",
+   "lo": 1,
+   "d": "2026-12-16",
+   "h": "07h53",
+   "t": "Oeiras se despede de Amélia Maria Vieira da Silva, a Amélia de Doutor dos Caminhões",
+   "s": "Esposa do Doutor dos Caminhões e mãe dos empresários Fábio Silva, Fabiana Vieira e Kelson, ela faleceu nesta terça-feira (15), em Teresina",
+   "f": "O Oeirense",
+   "u": "https://ooeirense.com.br/oeiras/oeiras-se-despede-de-amelia-maria-vieira-da-silva-a-amelia-de-doutor-dos-caminhoes",
+   "k": "police",
+   "id": 177,
+   "p": "n/177-oeiras-se-despede-de-amelia-maria-vieira-da-silva-a-amelia-de-doutor-d.html",
+   "pi": "n/177-a2.jpg",
+   "ig": "n/177-ig.jpg",
+   "sv": "n/177.svg"
+  },
   {
    "c": "Política",
    "lo": 1,
@@ -628,22 +644,6 @@
    "pi": "n/93-a2.jpg",
    "ig": "n/93-ig.jpg",
    "sv": "n/93.svg"
-  },
-  {
-   "c": "Polícia",
-   "lo": 0,
-   "d": "2026-12-11",
-   "h": "11h49",
-   "t": "Polícia prende suspeito de agredir companheira em Pio IX",
-   "s": "Um homem de 51 anos foi preso em flagrante na tarde desta quinta-feira (10), em Pio IX, no Piauí, após ser denunciado pela própria companheira por suspeita de",
-   "f": "Portal Integração",
-   "u": "https://portalintegracao.com.br/policia-prende-suspeito-de-agredir-companheira-em-pio-ix/",
-   "k": "police",
-   "id": 84,
-   "p": "n/84-policia-prende-suspeito-de-agredir-companheira-em-pio-ix.html",
-   "pi": "n/84-a2.jpg",
-   "ig": "n/84-ig.jpg",
-   "sv": "n/84.svg"
   }
  ],
  "agenda": [
@@ -675,35 +675,35 @@
     27,
     38,
     "Garoa",
-    37
+    32
    ],
    [
     "2026-12-17",
     27,
     40,
     "Garoa",
-    19
+    25
    ],
    [
     "2026-12-18",
     25,
     38,
     "Sol e pancadas de chuva",
-    38
+    52
    ],
    [
     "2026-12-19",
     25,
     38,
     "Garoa",
-    41
+    25
    ],
    [
     "2026-12-20",
     24,
     37,
     "Sol e pancadas de chuva",
-    40
+    41
    ]
   ]
  },
@@ -795,8 +795,8 @@
    "https://festasdonordeste.com.br/cidades/oeiras-pi/"
   ]
  ],
- "voz": "202612151855",
- "voz_t": "0baf2db1c7",
+ "voz": "202612160758",
+ "voz_t": "0f0502d801",
  "urgente": [
   {
    "t": "Loja de embalagens é alvo de operação policial na Bahia e investigação aponta R$ 80 milhões em sonegação fiscal",
@@ -856,6 +856,18 @@
   }
  ],
  "nacional": [
+  {
+   "t": "VÍDEOS: Bom Dia PE de quarta-feira, 16 de dezembro de 2026",
+   "u": "https://g1.globo.com/pe/pernambuco/videos-bom-dia-pe/playlist/videos-bom-dia-pe-de-quarta-feira-16-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T07:59:00-03:00"
+  },
+  {
+   "t": "'Mais cansativo ir para o trabalho do que o trabalho em si', diz técnica de enfermagem que chorou após falha em trem de SP",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/mais-cansativo-ir-para-o-trabalho-do-que-o-trabalho-em-si-diz-tecnica-de-enfermagem-que-chorou-apos-falha-em-trem-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T07:58:00-03:00"
+  },
   {
    "t": "Previsão do tempo hoje para Wenceslau Braz (MG): Sol com algumas nuvens; chove rápido durante o dia e à noite",
    "u": "https://g1.globo.com/mg/sul-de-minas/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-wenceslau-braz-mg-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
@@ -995,6 +1007,12 @@
    "dt": "2026-12-16T07:29:00-03:00"
   },
   {
+   "t": "MP e Polícia Civil combatem tráfico de animais silvestres no Rio",
+   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mp-e-policia-civil-combatem-trafico-de-animais-silvestres-no-rio",
+   "f": "Agência Brasil",
+   "dt": "2026-12-16T07:28:00-03:00"
+  },
+  {
    "t": "Câmara de Bauru vota pedido de cassação de Suéllen Rosim na CP do Lixo; entenda passo a passo",
    "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/16/votacao-pedido-de-cassacao-prefeita-de-bauru-suellen-rosim.ghtml",
    "f": "g1",
@@ -1017,24 +1035,6 @@
    "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/16/sem-nome-na-capa-e-sob-acordo-de-sigilo-conheca-o-trabalho-de-escritora-de-itu-que-atua-como-ghostwriter.ghtml",
    "f": "g1",
    "dt": "2026-12-16T07:24:00-03:00"
-  },
-  {
-   "t": "Lula celebra início da escala 5x2, que começa nesta quarta: 'Espero que empresários compreendam'",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/16/lula-celebra-inicio-da-escala-5x2-que-comeca-nesta-quarta-espero-que-empresarios-compreendam.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T07:22:00-03:00"
-  },
-  {
-   "t": "Controladores aéreos são demitidos por saírem mais cedo antes de acidente fatal em NY",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/16/controladores-aereos-demitidos-sairem-mais-cedo-antes-acidente-fatal-nova-york.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T07:21:00-03:00"
-  },
-  {
-   "t": "Número de mortos em explosão de mina de carvão na índia sobe para 18",
-   "u": "https://www.cnnbrasil.com.br/internacional/numero-de-mortos-em-explosao-de-mina-de-carvao-na-india-sobe-para-18/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-16T07:20:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-16T07:56",
+ "fontes_vistas_em": "2026-12-16T08:04",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-16 07:56",
+  "em": "2026-12-16 08:04",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
