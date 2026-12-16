@@ -1,7 +1,0 @@
-# Regras do robô de segurança (gitleaks).
-[extend]
-useDefault = true
-
-[allowlist]
-description = "Configuração pública do Firebase: é feita para ficar no site e não é senha"
-paths = ['''conta-config\.js''']

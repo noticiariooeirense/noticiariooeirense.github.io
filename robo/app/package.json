@@ -1,7 +1,0 @@
-{
-  "name": "noticiario-app-android",
-  "private": true,
-  "type": "module",
-  "description": "Monta o app Android do Noticiário Oeirense (TWA) no GitHub Actions.",
-  "dependencies": { "@bubblewrap/core": "1.28.1" }
-}
