@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T08:04:00-03:00",
+ "atualizado": "2026-12-16T08:11:00-03:00",
  "noticias": [
   {
    "c": "Polícia",
@@ -857,6 +857,48 @@
  ],
  "nacional": [
   {
+   "t": "Mega-Sena 3099: bolão de Aracaju acerta a quina e fatura mais de R$ 116 mil",
+   "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/16/mega-sena-3099-sergipe.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T08:07:00-03:00"
+  },
+  {
+   "t": "Por que o céu fica verde antes de algumas tempestades? Entenda fenômeno",
+   "u": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2026/12/16/por-que-o-ceu-fica-verde-antes-de-algumas-tempestades-entenda-fenomeno.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T08:07:00-03:00"
+  },
+  {
+   "t": "Mulher é presa por furtos em supermercados em Angra dos Reis",
+   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/16/mulher-e-presa-por-furtos-em-supermercados-em-angra-dos-reis.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T08:06:00-03:00"
+  },
+  {
+   "t": "Mega-Sena 3099: Interior de PE tem 9 apostas que acertaram quadra; veja resultado",
+   "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/16/mega-sena-3099-interior-de-pe-tem-9-apostas-que-acertaram-quadra-veja-resultado.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T08:06:00-03:00"
+  },
+  {
+   "t": "Governo Trump planeja enviar centenas de tropas a Cuba para exercícios militares, diz imprensa dos EUA",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/16/governo-trump-planeja-enviar-tropas-cuba-exercicios-militares-diz-imprensa-eua.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T08:05:00-03:00"
+  },
+  {
+   "t": "Nunes exonera secretário municipal de Educação, Fernando Padula, após quase seis anos no cargo",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/nunes-exonera-secretario-municipal-de-educacao-fernando-padula-apos-quase-seis-anos-no-cargo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T08:03:00-03:00"
+  },
+  {
+   "t": "Operação Cavalo de Troia: Gaeco cumpre mandados de busca e apreensão na Câmara de Bauru e prende duas pessoas",
+   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/16/operacao-camara-de-bauru.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T08:00:00-03:00"
+  },
+  {
    "t": "VÍDEOS: Bom Dia PE de quarta-feira, 16 de dezembro de 2026",
    "u": "https://g1.globo.com/pe/pernambuco/videos-bom-dia-pe/playlist/videos-bom-dia-pe-de-quarta-feira-16-de-dezembro-de-2026.ghtml",
    "f": "g1",
@@ -993,48 +1035,6 @@
    "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/16/paciente-celebra-transplante-de-figado-apos-hospital-atingir-marca-historica-de-1001-cirurgias-presente-de-natal.ghtml",
    "f": "g1",
    "dt": "2026-12-16T07:31:00-03:00"
-  },
-  {
-   "t": "Novo premiê de Israel promete combater a violência 'racista' contra os árabes israelenses",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/16/novo-premie-de-israel-promete-combater-a-violencia-racista-contra-os-arabes-israelenses.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T07:30:00-03:00"
-  },
-  {
-   "t": "Evento gratuito oferece rafting, tirolesa e rapel para crianças no interior de SP",
-   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/16/evento-gratuito-oferece-rafting-tirolesa-e-rapel-para-criancas-no-interior-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T07:29:00-03:00"
-  },
-  {
-   "t": "MP e Polícia Civil combatem tráfico de animais silvestres no Rio",
-   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/mp-e-policia-civil-combatem-trafico-de-animais-silvestres-no-rio",
-   "f": "Agência Brasil",
-   "dt": "2026-12-16T07:28:00-03:00"
-  },
-  {
-   "t": "Câmara de Bauru vota pedido de cassação de Suéllen Rosim na CP do Lixo; entenda passo a passo",
-   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/16/votacao-pedido-de-cassacao-prefeita-de-bauru-suellen-rosim.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T07:28:00-03:00"
-  },
-  {
-   "t": "Novo presidente do TCM proíbe prefeitura de assinar contrato para mudar empresa gestora da bilhetagem do Bilhete Único em SP",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/novo-presidente-do-tcm-proibe-prefeitura-de-assinar-contrato-para-mudar-empresa-gestora-da-bilhetagem-do-bilhete-unico-em-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T07:28:00-03:00"
-  },
-  {
-   "t": "Rio Rotativo Digital chega a Cascadura com 117 vagas de estacionamento; veja como funciona",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/rio-rotativo-digital-chega-a-cascadura-com-117-vagas-de-estacionamento.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T07:26:00-03:00"
-  },
-  {
-   "t": "Sem nome na capa e sob acordo de sigilo: conheça o trabalho de escritora de Itu que atua como 'ghostwriter'",
-   "u": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/12/16/sem-nome-na-capa-e-sob-acordo-de-sigilo-conheca-o-trabalho-de-escritora-de-itu-que-atua-como-ghostwriter.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T07:24:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-16T08:04",
+ "fontes_vistas_em": "2026-12-16T08:11",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-16 08:04",
+  "em": "2026-12-16 08:11",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
