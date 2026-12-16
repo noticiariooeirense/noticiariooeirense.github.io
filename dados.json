@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T06:29:00-03:00",
+ "atualizado": "2026-12-16T06:36:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -857,6 +857,12 @@
  ],
  "nacional": [
   {
+   "t": "Então é Natal e Simone revitaliza a canção em animação com Mundo Bita e em evento com filarmônica na Bahia",
+   "u": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/16/entao-e-natal-e-simone-revitaliza-a-cancao-em-animacao-com-mundo-bita-e-em-evento-com-filarmonica-na-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T06:27:00-03:00"
+  },
+  {
    "t": "Empresário suspeito de matar a ex-companheira e de atirar contra o ex-sogro segue foragido no Ceará",
    "u": "https://g1.globo.com/ce/ceara/cariri/noticia/2026/12/16/empresario-suspeito-de-matar-a-ex-companheira-e-de-atirar-contra-o-ex-sogro-segue-foragido-no-ceara.ghtml",
    "f": "g1",
@@ -1013,20 +1019,14 @@
    "dt": "2026-12-16T05:23:00-03:00"
   },
   {
-   "t": "Empresário que só contrata mulheres antecipa em seis meses escala 5x2 em fábrica de Roraima",
-   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/16/empresario-que-so-contrata-mulheres-antecipa-em-seis-meses-escala-5x2-em-fabrica-de-roraima.ghtml",
+   "t": "Brasileiro que morreu engasgado em confraternização no Chile estava em churrasco, diz família",
+   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/16/brasileiro-que-morreu-engasgado-em-confraternizacao-no-chile-estava-em-churrasco-diz-familia.ghtml",
    "f": "g1",
    "dt": "2026-12-16T05:00:00-03:00"
   },
   {
-   "t": "Mulher drogada pelo marido e estuprada por 13 anos acreditava ter casamento feliz: 'Pode acontecer com qualquer pessoa'",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/16/mulher-drogada-pelo-marido-e-estuprada-por-13-anos-acreditava-ter-casamento-feliz-pode-acontecer-com-qualquer-pessoa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T05:00:00-03:00"
-  },
-  {
-   "t": "Quem é Selma Azevedo, mãe de Cleitinho, governador eleito de MG, e de outros dois filhos políticos",
-   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/16/quem-e-selma-azevedo-mae-de-cleitinho-governador-eleito-de-mg-e-de-outros-dois-filhos-politicos.ghtml",
+   "t": "FDA aprova 1º exame de sangue que busca dezenas de tipos de câncer; no Brasil, teste está disponível na rede privada por R$ 6,9 mil",
+   "u": "https://g1.globo.com/saude/noticia/2026/12/16/fda-aprova-1o-exame-de-sangue-que-busca-dezenas-de-tipos-de-cancer-no-brasil-teste-esta-disponivel-na-rede-privada-por-r-69-mil.ghtml",
    "f": "g1",
    "dt": "2026-12-16T05:00:00-03:00"
   },
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-16T06:29",
+ "fontes_vistas_em": "2026-12-16T06:36",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-16 06:29",
+  "em": "2026-12-16 06:36",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
