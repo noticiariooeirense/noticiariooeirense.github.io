@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T06:55:00-03:00",
+ "atualizado": "2026-12-16T07:02:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -799,6 +799,13 @@
  "voz_t": "0baf2db1c7",
  "urgente": [
   {
+   "t": "Réveillon 2027 em João Pessoa tem festas gratuitas e pagas com shows de Elba Ramalho e Furacão 2000",
+   "s": "Elba Ramalho Divulgação Prefeitura de Bertioga A capital paraibana João Pessoa e a Região Metropolitana contam com diferentes opções de festas para quem deseja...",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/16/reveillon-2027-joao-pessoa-festas-gratuitas-e-pagas-programacao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T06:52:00-03:00"
+  },
+  {
    "t": "Veterinários monitoram ciclo de égua escolhida para ter filhote com Cavalo Caramelo, símbolo da enchente no RS",
    "s": "Égua \"Hora Extra\" assim que chegou no espaço do Hospital Veterinário da Ulbra, em Canoas, em setembro Bruno Todeschini/ Grupo RBS O encontro que pode resultar...",
    "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/16/veterinarios-monitoram-ciclo-egua-escolhida-filhote-cavalo-caramelo-simbolo-enchente-rs.ghtml",
@@ -846,16 +853,75 @@
    "u": "https://www.cnnbrasil.com.br/nacional/brasil/mpox-brasil-se-aproxima-de-3-mil-casos-no-ano-quatro-mortes-confirmadas/",
    "f": "CNN Brasil",
    "dt": "2026-12-15T18:31:00-03:00"
-  },
-  {
-   "t": "Justiça determina interdição total de ponte na PA-287 por risco de desabamento no sul do Pará",
-   "s": "A Justiça determinou, no dia 7 de dezembro, a interdição total da ponte sobre o Rio Arraia, localizada no km 36 da PA-287, entre Redenção e Conceição do...",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/15/justica-determina-interdicao-total-de-ponte-na-pa-287-por-risco-de-desabamento-no-sul-do-para.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:14:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Acidente entre carro e moto deixa um homem morto e mulher ferida na Grande João Pessoa",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/16/acidente-entre-carro-e-moto-deixa-um-homem-morto-e-mulher-ferida-na-grande-joao-pessoa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T07:01:00-03:00"
+  },
+  {
+   "t": "Falha no Metrô provoca caos e protesto de passageiros na Zona Leste de SP; acompanhe",
+   "u": "https://g1.globo.com/sp/sao-paulo/ao-vivo/falha-linha-prata-monotrilho.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T07:00:00-03:00"
+  },
+  {
+   "t": "Justiça torna réus três suspeitos de matar caseiro em haras de Campinas",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/16/justica-reus-suspeitos-matar-caseiro-haras-campinas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T07:00:00-03:00"
+  },
+  {
+   "t": "Isolado e com feridas pelo corpo, empresário de MS fala sobre mpox sem tabu e viraliza com onda de apoio nas redes sociais",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/16/isolado-e-com-feridas-pelo-corpo-empresario-de-ms-fala-sobre-mpox-sem-tabu-e-viraliza-com-onda-de-apoio-nas-redes-sociais.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T07:00:00-03:00"
+  },
+  {
+   "t": "VÍDEO: TCC de indígena Huni Kuin vira documentário sobre pinturas ancestrais de mulheres",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/16/video-tcc-de-indigena-huni-kuin-vira-documentario-sobre-pinturas-ancestrais-de-mulheres.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T07:00:00-03:00"
+  },
+  {
+   "t": "Vídeos do g1 Bahia e TV Bahia – quarta-feira, 16 de dezembro de 2026",
+   "u": "https://g1.globo.com/ba/bahia/edicao/2026/12/16/videos-do-g1-bahia-e-tv-bahia-quarta-feira-16-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T06:59:00-03:00"
+  },
+  {
+   "t": "Chuvas deixam 24 trechos de rodovias interditados em MS; veja quais já foram liberados e onde há risco",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/16/chuvas-deixam-24-trechos-de-rodovias-interditados-em-ms-veja-quais-ja-foram-liberados-e-onde-ha-risco.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T06:59:00-03:00"
+  },
+  {
+   "t": "Câmara de Campinas elege novo presidente e mesa diretora em reunião extraordinária",
+   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/16/camara-de-campinas-elege-novo-presidente-e-mesa-diretora-em-reuniao-extraordinaria.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T06:58:00-03:00"
+  },
+  {
+   "t": "CEO da Nvidia admite outros casos com estrangeiras, diz agência",
+   "u": "https://g1.globo.com/tecnologia/noticia/2026/12/16/ceo-da-nvidia-admite-outros-casos-com-estrangeiras-diz-agencia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T06:53:00-03:00"
+  },
+  {
+   "t": "Réveillon 2027 em João Pessoa tem festas gratuitas e pagas com shows de Elba Ramalho e Furacão 2000",
+   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/16/reveillon-2027-joao-pessoa-festas-gratuitas-e-pagas-programacao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T06:52:00-03:00"
+  },
+  {
+   "t": "Incêndio atinge marina, destrói embarcações e deixa uma pessoa ferida em Caraguatatuba, SP",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/16/incendio-atinge-marina-em-caraguatatuba-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T06:51:00-03:00"
+  },
   {
    "t": "Alto Tietê tem mais de 4,7 mil vagas de emprego nesta quarta-feira; confira lista",
    "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/concursos-e-emprego/noticia/2026/12/16/alto-tiete-tem-mais-de-47-mil-vagas-de-emprego-nesta-quarta-feira-confira-lista.ghtml",
@@ -885,6 +951,24 @@
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/16/irma-de-neymar-abre-album-de-fotos-de-viagem-para-bahia-com-gabigol.ghtml",
    "f": "g1",
    "dt": "2026-12-16T06:39:00-03:00"
+  },
+  {
+   "t": "Operação contra bicheiro Adilsinho prende 13 suspeitos no RJ",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/operacao-contra-bicheiro-adilsinho-prende-10-suspeitos-no-rj/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-16T06:35:00-03:00"
+  },
+  {
+   "t": "Resultado Mega-Sena 3099: 12 apostas do PI acertam a quadra; veja cidades",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/16/resultado-mega-sena-3099.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T06:34:00-03:00"
+  },
+  {
+   "t": "Conab reduz projeção de exportação de soja com avanço dos EUA",
+   "u": "https://www.cnnbrasil.com.br/agro/conab-reduz-projecao-de-exportacao-de-soja-com-avanco-dos-eua/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-16T06:28:00-03:00"
   },
   {
    "t": "Então é Natal e Simone revitaliza a canção em animação com Mundo Bita e em evento com filarmônica na Bahia",
@@ -951,90 +1035,6 @@
    "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/16/moradores-denunciam-mas-condicoes-de-caes-mantidos-em-antigo-canil-municipal-de-passos-mg.ghtml",
    "f": "g1",
    "dt": "2026-12-16T06:07:00-03:00"
-  },
-  {
-   "t": "Acusado de encomendar morte da namorada e assassino de aluguel vão a júri popular no litoral de SP",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/16/acusado-de-encomendar-morte-da-namorada-e-assassino-de-aluguel-vao-a-juri-popular-no-litoral-de-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T06:03:00-03:00"
-  },
-  {
-   "t": "Bradesco é condenado a pagar R$ 1,5 milhão a bancária que desenvolveu quatro transtornos psiquiátricos",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/16/bradesco-e-condenado-a-pagar-r-15-milhao-a-bancaria-que-desenvolveu-quatro-transtornos-psiquiatricos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T06:02:00-03:00"
-  },
-  {
-   "t": "Chuva, obras e escolta policial: o que provocou confronto entre torcidas de Santos e Botafogo em SP",
-   "u": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/16/chuva-obras-e-escolta-policial-o-que-provocou-confronto-entre-torcidas-de-santos-e-botafogo-em-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T06:02:00-03:00"
-  },
-  {
-   "t": "Inscrições para concurso da prefeitura de Baía da Traição, na PB, termina nesta quarta (16)",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/16/inscricoes-para-concurso-da-prefeitura-de-baia-da-traicao-na-pb-termina-nesta-quarta-16.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T06:01:00-03:00"
-  },
-  {
-   "t": "Macapá é a capital com menor índice de segregação racial do Brasil, aponta estudo",
-   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/16/macapa-e-a-capital-com-menor-indice-de-segregacao-racial-do-brasil-aponta-estudo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T06:00:00-03:00"
-  },
-  {
-   "t": "Extremos climáticos podem provocar perda de R$ 5,2 bilhões na economia do RJ e afetar quase 37 mil empregos, diz estudo",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/extremos-climaticos-podem-provocar-perda-de-r-52-bilhoes-na-economia-do-rj-e-afetar-quase-37-mil-empregos-diz-estudo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T06:00:00-03:00"
-  },
-  {
-   "t": "Jovem que ficou cega aos 17 anos supera perda da visão e se torna mestra pela Ufac: 'Reconstrução'",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/16/jovem-que-ficou-cega-aos-17-anos-supera-perda-da-visao-e-se-torna-mestra-pela-ufac-reconstrucao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T06:00:00-03:00"
-  },
-  {
-   "t": "Construtora oferece vagas de emprego em áreas da construção civil em mutirão em Salvador",
-   "u": "https://g1.globo.com/ba/bahia/blogdoemprego/noticia/2026/12/16/construtora-oferece-vagas-de-emprego-em-salvador.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T06:00:00-03:00"
-  },
-  {
-   "t": "Crianças expõem pinturas feitas em projeto de artes na Maré",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/criancas-expoem-pinturas-feitas-em-projeto-de-artes-na-mare.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T06:00:00-03:00"
-  },
-  {
-   "t": "Dos 'lambeijos' ao pós-caça: sequência de imagens revela rotina materna das onças-pintadas e filhotes no Pantanal",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/16/dos-lambeijos-ao-pos-caca-sequencia-de-imagens-revela-rotina-materna-das-oncas-pintadas-e-filhotes-no-pantanal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T06:00:00-03:00"
-  },
-  {
-   "t": "Assista ao Jornal da Manhã",
-   "u": "https://g1.globo.com/ba/bahia/ao-vivo/assista-aos-telejornais-da-tv-bahia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T05:52:00-03:00"
-  },
-  {
-   "t": "Nova gestão do São Paulo quer negociações discretas e concentra trabalhos",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/sao-paulo/nova-gestao-do-sao-paulo-quer-negociacoes-discretas-e-concentra-trabalhos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-16T05:44:00-03:00"
-  },
-  {
-   "t": "Mega-Sena 3099: SC tem 61 apostas que acertaram 4 números",
-   "u": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/16/mega-sena-3099-sc-apostas-que-acertaram-numeros.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T05:44:00-03:00"
-  },
-  {
-   "t": "PSG busca bi no Intercontinental contra a surpresa Mamelodi",
-   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/psg-busca-bi-no-intercontinental-contra-a-surpresa-mamelodi/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-16T05:39:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-16T06:55",
+ "fontes_vistas_em": "2026-12-16T07:02",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-16 06:55",
+  "em": "2026-12-16 07:02",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
