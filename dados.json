@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T06:22:00-03:00",
+ "atualizado": "2026-12-16T06:29:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -857,6 +857,48 @@
  ],
  "nacional": [
   {
+   "t": "Empresário suspeito de matar a ex-companheira e de atirar contra o ex-sogro segue foragido no Ceará",
+   "u": "https://g1.globo.com/ce/ceara/cariri/noticia/2026/12/16/empresario-suspeito-de-matar-a-ex-companheira-e-de-atirar-contra-o-ex-sogro-segue-foragido-no-ceara.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T06:23:00-03:00"
+  },
+  {
+   "t": "Falha em equipamento de via fecha estações da Linha 15-Prata do Metrô de SP nesta quarta-feira",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/falha-em-equipamento-de-via-fecha-estacoes-da-linha-15-prata-do-metro-de-sp-nesta-quarta-feira.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T06:22:00-03:00"
+  },
+  {
+   "t": "Botijão de gás deve subir R$ 5 no PI; sindicato relaciona aumento à escala 5x2",
+   "u": "https://g1.globo.com/pi/piaui/noticia/2026/12/16/botijao-de-gas-mais-caro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T06:21:00-03:00"
+  },
+  {
+   "t": "Mais de 10 bairros de Salvador terão abastecimento de água suspensa na quinta-feira (17)",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/16/bairros-de-salvador-ficarao-sem-agua-na-quinta-feira-17.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T06:20:00-03:00"
+  },
+  {
+   "t": "Polícia Civil e MP deflagram operação contra organização criminosa chefiada por Adilsinho",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/policia-civil-e-mp-deflagram-operacao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T06:20:00-03:00"
+  },
+  {
+   "t": "Prefeito de Canoas, secretários e assessores são alvos de operação por suspeita de corrupção",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/16/operacao-prefeitura-canoas-policia-rs.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T06:17:00-03:00"
+  },
+  {
+   "t": "Coreia do Norte dispara mísseis balísticos pela 3ª vez em uma semana, diz Coreia do Sul",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/16/coreia-do-norte-dispara-misseis-balisticos-3a-vez-em-uma-semana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T06:15:00-03:00"
+  },
+  {
    "t": "Queijo Mantiqueira de Minas pode ser reconhecido como patrimônio cultural do estado",
    "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/16/queijo-mantiqueira-de-minas-pode-ser-reconhecido-como-patrimonio-cultural-do-estado.ghtml",
    "f": "g1",
@@ -977,62 +1019,20 @@
    "dt": "2026-12-16T05:00:00-03:00"
   },
   {
-   "t": "Família procura mulher desaparecida após dizer que sairia com amigas do trabalho em Ubá",
-   "u": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/16/familia-procura-mulher-desaparecida-apos-dizer-que-sairia-com-amigas-do-trabalho-em-uba.ghtml",
+   "t": "Mulher drogada pelo marido e estuprada por 13 anos acreditava ter casamento feliz: 'Pode acontecer com qualquer pessoa'",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/16/mulher-drogada-pelo-marido-e-estuprada-por-13-anos-acreditava-ter-casamento-feliz-pode-acontecer-com-qualquer-pessoa.ghtml",
    "f": "g1",
    "dt": "2026-12-16T05:00:00-03:00"
   },
   {
-   "t": "Chow-chow fica com a cabeça presa em portão eletrônico após dono sair de casa em MG",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/16/chow-chow-fica-com-a-cabeca-presa-em-portao-eletronico-apos-dono-sair-de-casa-em-mg.ghtml",
+   "t": "Quem é Selma Azevedo, mãe de Cleitinho, governador eleito de MG, e de outros dois filhos políticos",
+   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/16/quem-e-selma-azevedo-mae-de-cleitinho-governador-eleito-de-mg-e-de-outros-dois-filhos-politicos.ghtml",
    "f": "g1",
    "dt": "2026-12-16T05:00:00-03:00"
   },
   {
-   "t": "Etanol vai responder por 93% da expansão de combustíveis leves em 2027",
-   "u": "https://www.cnnbrasil.com.br/agro/etanol-vai-responder-por-93-da-expansao-de-combustiveis-leves-em-2027/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-16T05:00:00-03:00"
-  },
-  {
-   "t": "O corpo não fecha o caixa em dezembro, e isso é ótima notícia",
-   "u": "https://www.cnnbrasil.com.br/saude/o-corpo-nao-fecha-o-caixa-em-dezembro-e-isso-e-otima-noticia/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-16T05:00:00-03:00"
-  },
-  {
-   "t": "Lula isola Brasil no G20 e arrisca retaliação dos EUA, dizem especialistas",
-   "u": "https://www.cnnbrasil.com.br/internacional/lula-isola-brasil-no-g20-e-arrisca-retaliacao-dos-eua-dizem-especialistas/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-16T05:00:00-03:00"
-  },
-  {
-   "t": "Custo com térmicas e importação de energia sobe a R$ 1,6 bilhão em novembro",
-   "u": "https://www.cnnbrasil.com.br/infra/custo-com-termicas-e-importacao-de-energia-sobe-a-r-16-bilhao-em-novembro/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-16T05:00:00-03:00"
-  },
-  {
-   "t": "Atendente humano ou assistente virtual: o que cada canal resolve no Inter",
-   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/atendente-humano-ou-assistente-virtual-o-que-cada-canal-resolve-no-inter/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-16T05:00:00-03:00"
-  },
-  {
-   "t": "Análise: governo propõe critérios para a mineração sustentável",
-   "u": "https://www.cnnbrasil.com.br/infra/analise-governo-propoe-criterios-para-a-mineracao-sustentavel/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-16T05:00:00-03:00"
-  },
-  {
-   "t": "Brasileiro que morreu engasgado em confraternização no Chile estava em churrasco, diz família",
-   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/16/brasileiro-que-morreu-engasgado-em-confraternizacao-no-chile-estava-em-churrasco-diz-familia.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T05:00:00-03:00"
-  },
-  {
-   "t": "FDA aprova 1º exame de sangue que busca dezenas de tipos de câncer; no Brasil, teste está disponível na rede privada por R$ 6,9 mil",
-   "u": "https://g1.globo.com/saude/noticia/2026/12/16/fda-aprova-1o-exame-de-sangue-que-busca-dezenas-de-tipos-de-cancer-no-brasil-teste-esta-disponivel-na-rede-privada-por-r-69-mil.ghtml",
+   "t": "Vereador de Cláudio pede licença do cargo para assumir chefia de gabinete na Prefeitura de Divinópolis",
+   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/16/vereador-de-claudio-pede-licenca-do-cargo-para-assumir-chefia-de-gabinete-na-prefeitura-de-divinopolis.ghtml",
    "f": "g1",
    "dt": "2026-12-16T05:00:00-03:00"
   }
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-16T06:22",
+ "fontes_vistas_em": "2026-12-16T06:29",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-16 06:22",
+  "em": "2026-12-16 06:29",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
