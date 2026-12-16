@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T00:48:00-03:00",
+ "atualizado": "2026-12-16T00:55:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -799,6 +799,13 @@
  "voz_t": "0baf2db1c7",
  "urgente": [
   {
+   "t": "Índia confirma 18 mortos após explosão em mina de carvão",
+   "s": "Operação de busca e salvamento de pelo menos 50 mineiros na Índia Sahiba Chawdhary/Reuters O número de mortos após uma explosão em uma mina de carvão no estado...",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/16/india-explosao-em-mina-de-carvao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T00:48:00-03:00"
+  },
+  {
    "t": "Fazendeiro se aproxima de erosão em rodovia para tirar foto e morre soterrado após novo deslizamento de terra no Paraná",
    "s": "Homem foi até o local para tirar uma foto de uma erosão na pista Redes sociais Um fazendeiro, identificado como Adilson Lago, morreu soterrado em um...",
    "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/15/fazendeiro-se-aproxima-de-erosao-em-rodovia-para-tirar-foto-e-morre-soterrado-apos-novo-deslizamento-de-terra-no-parana.ghtml",
@@ -846,16 +853,15 @@
    "u": "https://www.cnnbrasil.com.br/politica/almirante-leonardo-puntel-e-eleito-novo-presidente-do-stm/",
    "f": "CNN Brasil",
    "dt": "2026-12-15T17:30:00-03:00"
-  },
-  {
-   "t": "MPF cobra decisão urgente da Justiça sobre queimadas no Pará e cita mortes por fumaça em Santarém",
-   "s": "MPF cobra decisão urgente da Justiça sobre queimadas no Pará e cita mortes por fumaça em Santarém MPF/Ascom O Ministério Público Federal (MPF) voltou a cobrar...",
-   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/15/mpf-cobra-decisao-urgente-da-justica-sobre-queimadas-no-para-e-cita-mortes-por-fumaca-em-santarem.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T15:52:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Índia confirma 18 mortos após explosão em mina de carvão",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/16/india-explosao-em-mina-de-carvao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T00:48:00-03:00"
+  },
   {
    "t": "O legado do Cacique Raoni e a luta indígena no Brasil - O Assunto #1867",
    "u": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/16/o-legado-do-cacique-raoni-e-a-luta-indigena-no-brasil-o-assunto-1867.ghtml",
@@ -1029,12 +1035,6 @@
    "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/15/ex-governador-do-df-ibaneis-rocha-do-mdb-e-alvo-de-operacao-da-pf-que-apura-fraudes-bilionarias-do-master-envolvendo-o-brb.ghtml",
    "f": "g1",
    "dt": "2026-12-15T23:28:00-03:00"
-  },
-  {
-   "t": "ASSISTA: Top of Mind celebra marcas mais lembradas pelos consumidores",
-   "u": "https://g1.globo.com/am/amazonas/ao-vivo/assista-ao-top-of-mind-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T23:24:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-16T00:48",
+ "fontes_vistas_em": "2026-12-16T00:55",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-16 00:48",
+  "em": "2026-12-16 00:55",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
