@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T07:30:00-03:00",
+ "atualizado": "2026-12-16T07:37:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -857,6 +857,54 @@
  ],
  "nacional": [
   {
+   "t": "Assista ao Bom dia Amapá desta quarta (16)",
+   "u": "https://g1.globo.com/ap/ao-vivo/assista-ao-jap1-deste-sabado-12.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T07:33:00-03:00"
+  },
+  {
+   "t": "Pecuarista denuncia que caseiro estava lhe vendendo gado que tinha furtado da fazenda e até cortado o rabo de animais para disfarçar",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/16/pecuarista-denuncia-que-caseiro-estava-lhe-vendendo-gado-que-tinha-furtado-da-fazenda-e-ate-cortado-o-rabo-de-animais-para-disfarcar.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T07:32:00-03:00"
+  },
+  {
+   "t": "Homem procurado por homicídio na Paraíba é preso em propriedade rural em Linhares, no Norte do ES",
+   "u": "https://g1.globo.com/es/espirito-santo/norte-noroeste-es/noticia/2026/12/16/homem-procurado-por-homicidio-na-paraiba-e-preso-em-propriedade-rural-no-espirito-santo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T07:31:00-03:00"
+  },
+  {
+   "t": "Paciente celebra transplante de fígado após hospital atingir marca histórica de 1.001 cirurgias: 'Presente de Natal'",
+   "u": "https://g1.globo.com/sp/sao-jose-do-rio-preto-aracatuba/noticia/2026/12/16/paciente-celebra-transplante-de-figado-apos-hospital-atingir-marca-historica-de-1001-cirurgias-presente-de-natal.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T07:31:00-03:00"
+  },
+  {
+   "t": "Novo premiê de Israel promete combater a violência 'racista' contra os árabes israelenses",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/16/novo-premie-de-israel-promete-combater-a-violencia-racista-contra-os-arabes-israelenses.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T07:30:00-03:00"
+  },
+  {
+   "t": "Evento gratuito oferece rafting, tirolesa e rapel para crianças no interior de SP",
+   "u": "https://g1.globo.com/sp/sao-carlos-regiao/noticia/2026/12/16/evento-gratuito-oferece-rafting-tirolesa-e-rapel-para-criancas-no-interior-de-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T07:29:00-03:00"
+  },
+  {
+   "t": "Câmara de Bauru vota pedido de cassação de Suéllen Rosim na CP do Lixo; entenda passo a passo",
+   "u": "https://g1.globo.com/sp/bauru-marilia/noticia/2026/12/16/votacao-pedido-de-cassacao-prefeita-de-bauru-suellen-rosim.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T07:28:00-03:00"
+  },
+  {
+   "t": "Novo presidente do TCM proíbe prefeitura de assinar contrato para mudar empresa gestora da bilhetagem do Bilhete Único em SP",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/novo-presidente-do-tcm-proibe-prefeitura-de-assinar-contrato-para-mudar-empresa-gestora-da-bilhetagem-do-bilhete-unico-em-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T07:28:00-03:00"
+  },
+  {
    "t": "Rio Rotativo Digital chega a Cascadura com 117 vagas de estacionamento; veja como funciona",
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/rio-rotativo-digital-chega-a-cascadura-com-117-vagas-de-estacionamento.ghtml",
    "f": "g1",
@@ -923,6 +971,12 @@
    "dt": "2026-12-16T07:12:00-03:00"
   },
   {
+   "t": "VÍDEOS: Bom Dia Goiás desta quarta-feira, 16 de dezembro de 2026",
+   "u": "https://g1.globo.com/go/goias/edicao/2026/12/16/videos-bom-dia-goias-desta-quarta-feira-16-de-dezembro-de-2026.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T07:11:00-03:00"
+  },
+  {
    "t": "Loja de embalagens é alvo de operação policial na Bahia e investigação aponta R$ 80 milhões em sonegação fiscal",
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/16/loja-investigada-por-sonegar-mais-de-80-milhoes-de-reais-na-bahia.ghtml",
    "f": "g1",
@@ -981,60 +1035,6 @@
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/placas-falsas-de-moto-e-ciclomotor-sao-vendidas-pela-internet-e-usadas-por-motociclistas-e-condutores-no-rio.ghtml",
    "f": "g1",
    "dt": "2026-12-16T07:02:00-03:00"
-  },
-  {
-   "t": "Atlas/Bloomberg: Lula tem desaprovação de 50,5%; 46,8% aprovam",
-   "u": "https://www.cnnbrasil.com.br/politica/atlas-bloomberg-lula-tem-desaprovacao-de-505-468-aprovam/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-16T07:01:00-03:00"
-  },
-  {
-   "t": "Acidente entre carro e moto deixa um homem morto e mulher ferida na Grande João Pessoa",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/16/acidente-entre-carro-e-moto-deixa-um-homem-morto-e-mulher-ferida-na-grande-joao-pessoa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T07:01:00-03:00"
-  },
-  {
-   "t": "Ajuste fiscal introduz mais segurança jurídica as concessões e PPPs",
-   "u": "https://www.cnnbrasil.com.br/infra/ajuste-fiscal-introduz-mais-seguranca-juridica-as-concessoes-e-ppps/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-16T07:00:00-03:00"
-  },
-  {
-   "t": "Falha no Metrô provoca caos e protesto de passageiros na Zona Leste de SP; acompanhe",
-   "u": "https://g1.globo.com/sp/sao-paulo/ao-vivo/falha-linha-prata-monotrilho.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T07:00:00-03:00"
-  },
-  {
-   "t": "Justiça torna réus três suspeitos de matar caseiro em haras de Campinas",
-   "u": "https://g1.globo.com/sp/campinas-regiao/noticia/2026/12/16/justica-reus-suspeitos-matar-caseiro-haras-campinas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T07:00:00-03:00"
-  },
-  {
-   "t": "Isolado e com feridas pelo corpo, empresário de MS fala sobre mpox sem tabu e viraliza com onda de apoio nas redes sociais",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/16/isolado-e-com-feridas-pelo-corpo-empresario-de-ms-fala-sobre-mpox-sem-tabu-e-viraliza-com-onda-de-apoio-nas-redes-sociais.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T07:00:00-03:00"
-  },
-  {
-   "t": "VÍDEO: TCC de indígena Huni Kuin vira documentário sobre pinturas ancestrais de mulheres",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/16/video-tcc-de-indigena-huni-kuin-vira-documentario-sobre-pinturas-ancestrais-de-mulheres.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T07:00:00-03:00"
-  },
-  {
-   "t": "Vídeos do g1 Bahia e TV Bahia – quarta-feira, 16 de dezembro de 2026",
-   "u": "https://g1.globo.com/ba/bahia/edicao/2026/12/16/videos-do-g1-bahia-e-tv-bahia-quarta-feira-16-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T06:59:00-03:00"
-  },
-  {
-   "t": "Chuvas deixam 24 trechos de rodovias interditados em MS; veja quais já foram liberados e onde há risco",
-   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/16/chuvas-deixam-24-trechos-de-rodovias-interditados-em-ms-veja-quais-ja-foram-liberados-e-onde-ha-risco.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T06:59:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-16T07:30",
+ "fontes_vistas_em": "2026-12-16T07:37",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-16 07:30",
+  "em": "2026-12-16 07:37",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
