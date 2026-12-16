@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T08:18:00-03:00",
+ "atualizado": "2026-12-16T08:25:00-03:00",
  "noticias": [
   {
    "c": "Esporte",
@@ -799,6 +799,20 @@
  "voz_t": "0f0502d801",
  "urgente": [
   {
+   "t": "Ataques russos deixam ao menos 12 mortos em várias regiões da Ucrânia",
+   "s": "Ofensiva com mísseis e drones atingiu a capital Kiev e outras cidades enquanto líderes globais encerravam reuniões do G20",
+   "u": "https://www.cnnbrasil.com.br/internacional/ataques-russos-deixam-mortos-em-varias-regioes-da-ucrania/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-16T08:05:00-03:00"
+  },
+  {
+   "t": "Fumaça no PA: MPF pede ação urgente após 3 mortes suspeitas por intoxicação",
+   "s": "Órgão quer que Justiça analise medidas imediatas contra queimadas no Pará; boletim aponta três óbitos suspeitos sob investigação epidemiológica e 860...",
+   "u": "https://www.cnnbrasil.com.br/nacional/norte/pa/fumaca-no-pa-mpf-pede-acao-urgente-apos-3-mortes-suspeitas-por-intoxicacao/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-16T08:03:00-03:00"
+  },
+  {
    "t": "Loja de embalagens é alvo de operação policial na Bahia e investigação aponta R$ 80 milhões em sonegação fiscal",
    "s": "Quatro mandados de busca e apreensão são cumpridos em Salvador e Feira de Santana, na manhã desta quarta-feira (16), durante uma operação que investiga um...",
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/16/loja-investigada-por-sonegar-mais-de-80-milhoes-de-reais-na-bahia.ghtml",
@@ -839,23 +853,27 @@
    "u": "https://g1.globo.com/mundo/noticia/2026/12/16/india-explosao-em-mina-de-carvao.ghtml",
    "f": "g1",
    "dt": "2026-12-16T00:48:00-03:00"
-  },
-  {
-   "t": "Fazendeiro se aproxima de erosão em rodovia para tirar foto e morre soterrado após novo deslizamento de terra no Paraná",
-   "s": "Homem foi até o local para tirar uma foto de uma erosão na pista Redes sociais Um fazendeiro, identificado como Adilson Lago, morreu soterrado em um...",
-   "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/15/fazendeiro-se-aproxima-de-erosao-em-rodovia-para-tirar-foto-e-morre-soterrado-apos-novo-deslizamento-de-terra-no-parana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T19:49:00-03:00"
-  },
-  {
-   "t": "Foragido do MA é preso no PA suspeito de planejar atentado contra agente de segurança",
-   "s": "Polícia Civil do Pará localiza em Belém foragido com mais de 31 anos de pena a cumprir.",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/15/foragido-do-ma-e-preso-no-pa-suspeito-de-planejar-atentado-contra-agente-de-seguranca.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T18:55:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Câmara de Piracicaba define nova Mesa Diretora; veja quem foi eleito",
+   "u": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/16/camara-de-piracicaba-define-nova-mesa-diretora-veja-quem-foi-eleito.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T08:18:00-03:00"
+  },
+  {
+   "t": "Chuvas intensas só devem chegar ao Amapá no fim de janeiro, aponta meteorologista",
+   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/16/chuvas-intensas-so-devem-chegar-ao-amapa-no-fim-de-janeiro-aponta-meteorologista.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T08:18:00-03:00"
+  },
+  {
+   "t": "Quem é Airton Souza, prefeito de Canoas afastado por 180 dias por suposto esquema de corrupção e lavagem de dinheiro",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/16/prefeito-canoas-afastado-cargo-suspeita-corrupcao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T08:13:00-03:00"
+  },
   {
    "t": "Chuva provoca alagamentos, queda de árvores e danos em casas no Vale do Paraíba",
    "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/16/chuva-provoca-alagamentos-queda-de-arvores-e-danos-em-casas-no-vale-do-paraiba.ghtml",
@@ -923,16 +941,46 @@
    "dt": "2026-12-16T08:06:00-03:00"
   },
   {
+   "t": "Ataques russos deixam ao menos 12 mortos em várias regiões da Ucrânia",
+   "u": "https://www.cnnbrasil.com.br/internacional/ataques-russos-deixam-mortos-em-varias-regioes-da-ucrania/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-16T08:05:00-03:00"
+  },
+  {
    "t": "Governo Trump planeja enviar centenas de tropas a Cuba para exercícios militares, diz imprensa dos EUA",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/16/governo-trump-planeja-enviar-tropas-cuba-exercicios-militares-diz-imprensa-eua.ghtml",
    "f": "g1",
    "dt": "2026-12-16T08:05:00-03:00"
   },
   {
+   "t": "Fumaça no PA: MPF pede ação urgente após 3 mortes suspeitas por intoxicação",
+   "u": "https://www.cnnbrasil.com.br/nacional/norte/pa/fumaca-no-pa-mpf-pede-acao-urgente-apos-3-mortes-suspeitas-por-intoxicacao/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-16T08:03:00-03:00"
+  },
+  {
    "t": "Nunes exonera secretário municipal de Educação, Fernando Padula, após quase seis anos no cargo",
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/nunes-exonera-secretario-municipal-de-educacao-fernando-padula-apos-quase-seis-anos-no-cargo.ghtml",
    "f": "g1",
    "dt": "2026-12-16T08:03:00-03:00"
+  },
+  {
+   "t": "Equipe econômica projeta superávit efetivo de R$ 86 bilhões em 2027",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/equipe-economica-projeta-superavit-efetivo-de-r-86-bilhoes-em-2027/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-16T08:01:00-03:00"
+  },
+  {
+   "t": "Como limpar a gordura dos armários e puxadores da cozinha sem danificá-los",
+   "u": "https://www.cnnbrasil.com.br/comportamento/casa-e-decoracao/como-limpar-a-gordura-dos-armarios-e-puxadores-da-cozinha/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-16T08:00:00-03:00"
+  },
+  {
+   "t": "O nó do gás natural: do pré-sal à paralisia na indústria",
+   "u": "https://www.cnnbrasil.com.br/infra/o-no-do-gas-natural-do-pre-sal-a-paralisia-na-industria/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-16T08:00:00-03:00"
   },
   {
    "t": "Operação Cavalo de Troia: Gaeco cumpre mandados de busca e apreensão na Câmara de Bauru e prende duas pessoas",
@@ -953,6 +1001,12 @@
    "dt": "2026-12-16T07:58:00-03:00"
   },
   {
+   "t": "Empresário de Endrick deixa recado para Mourinho: “Se deixassem ele jogar”",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-espanhol/empresario-de-endrick-deixa-recado-para-mourinho-se-deixassem-ele-jogar/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-16T07:55:00-03:00"
+  },
+  {
    "t": "Previsão do tempo hoje para Wenceslau Braz (MG): Sol com algumas nuvens; chove rápido durante o dia e à noite",
    "u": "https://g1.globo.com/mg/sul-de-minas/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-wenceslau-braz-mg-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
    "f": "g1",
@@ -971,70 +1025,16 @@
    "dt": "2026-12-16T07:51:00-03:00"
   },
   {
+   "t": "Incêndio em marina atinge dez barcos e deixa ferido em Caraguatatuba",
+   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-marina-atinge-dez-barcos-e-deixa-ferido-em-caraguatatuba",
+   "f": "Agência Brasil",
+   "dt": "2026-12-16T07:49:00-03:00"
+  },
+  {
    "t": "TV Integração de Juiz de Fora ao vivo: assista aos telejornais",
    "u": "https://g1.globo.com/mg/zona-da-mata/ao-vivo/assista-ao-vivo-a-tv-integracao-de-juiz-de-fora.ghtml",
    "f": "g1",
    "dt": "2026-12-16T07:47:00-03:00"
-  },
-  {
-   "t": "Prefeitura de Petrolina convoca 162 aprovados no concurso da Educação",
-   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/16/prefeitura-de-petrolina-convoca-162-aprovados-no-concurso-da-educacao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T07:46:00-03:00"
-  },
-  {
-   "t": "Manifestação interdita via na zona Leste de SP após falha na Linha 15-Prata",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/manifestacao-interdita-via-na-zona-leste-de-sp-apos-falha-na-linha-15-prata/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-16T07:46:00-03:00"
-  },
-  {
-   "t": "Incêndio em prédio na 25 de Março é extinto após 56 horas de combate",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/incendio-em-predio-na-25-de-marco-e-extinto-apos-56-horas-de-combate/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-16T07:42:00-03:00"
-  },
-  {
-   "t": "Governo inaugura Hospital Regional de Crateús; unidade deve atender população de 11 municípios",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/16/governo-do-ceara-inaugura-hospital-regional-de-crateus.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T07:42:00-03:00"
-  },
-  {
-   "t": "Incêndio em prédios no centro de São Paulo durou cerca de 44 horas",
-   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-predios-no-centro-de-sao-paulo-durou-cerca-de-44-horas",
-   "f": "Agência Brasil",
-   "dt": "2026-12-16T07:40:00-03:00"
-  },
-  {
-   "t": "Ataque a tiros deixa um homem morto e duas pessoas ficam feridas em Alagoa Nova, na PB",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/16/ataque-a-tiros-deixa-um-homem-morto-e-duas-pessoas-ficam-feridas-em-alagoa-nova-na-pb.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T07:40:00-03:00"
-  },
-  {
-   "t": "Operação investiga grupo suspeito de fraudar cadastros agropecuários e movimentar mais de R$ 13 milhões em Goiás",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/16/operacao-investiga-grupo-suspeito-de-fraudar-cadastros-agropecuarios-e-movimentar-mais-de-r-13-milhoes-em-goias.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T07:39:00-03:00"
-  },
-  {
-   "t": "Assista ao Bom Dia Cidade Piracicaba",
-   "u": "https://g1.globo.com/sp/piracicaba-regiao/ao-vivo/bom-dia-cidade-piracicaba-ao-vivo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T07:38:00-03:00"
-  },
-  {
-   "t": "Resgates em trilhas, matas e montanhas aumentam 20% no RJ em 2026, dizem bombeiros",
-   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/resgates-em-trilhas-matas-e-montanhas-aumentam-no-rj.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T07:36:00-03:00"
-  },
-  {
-   "t": "PRF apreende ampolas de remédios proibidos na Via Dutra, em Resende",
-   "u": "https://g1.globo.com/rj/sul-do-rio-costa-verde/noticia/2026/12/16/prf-apreende-ampolas-de-remedios-proibidos-na-via-dutra-em-resende.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T07:35:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-16T08:18",
+ "fontes_vistas_em": "2026-12-16T08:25",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-16 08:18",
+  "em": "2026-12-16 08:25",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
