@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T06:43:00-03:00",
+ "atualizado": "2026-12-16T06:50:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -857,6 +857,24 @@
  ],
  "nacional": [
   {
+   "t": "Mogi das Cruzes teve apenas 16 dias sem registro de chuva em pouco mais de dois meses",
+   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/16/mogi-das-cruzes-teve-apenas-16-dias-sem-registro-de-chuva-em-pouco-mais-de-dois-meses.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T06:47:00-03:00"
+  },
+  {
+   "t": "Polícia apreende adolescente suspeito de participar de ataque a tiros contra casa no interior do Ceará",
+   "u": "https://g1.globo.com/ce/ceara/cariri/noticia/2026/12/16/policia-apreende-adolescente-suspeito-de-participar-de-ataque-a-tiros-contra-casa-no-interior-do-ceara.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T06:40:00-03:00"
+  },
+  {
+   "t": "Irmã de Neymar abre álbum de fotos de viagem com Gabigol",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/16/irma-de-neymar-abre-album-de-fotos-de-viagem-para-bahia-com-gabigol.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T06:39:00-03:00"
+  },
+  {
    "t": "Então é Natal e Simone revitaliza a canção em animação com Mundo Bita e em evento com filarmônica na Bahia",
    "u": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/16/entao-e-natal-e-simone-revitaliza-a-cancao-em-animacao-com-mundo-bita-e-em-evento-com-filarmonica-na-bahia.ghtml",
    "f": "g1",
@@ -1017,24 +1035,6 @@
    "u": "https://www.cnnbrasil.com.br/esportes/futebol/internacional-negocia-a-contratacao-de-atacante-do-corinthians/",
    "f": "CNN Brasil",
    "dt": "2026-12-16T05:23:00-03:00"
-  },
-  {
-   "t": "Empresário que só contrata mulheres antecipa em seis meses escala 5x2 em fábrica de Roraima",
-   "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/16/empresario-que-so-contrata-mulheres-antecipa-em-seis-meses-escala-5x2-em-fabrica-de-roraima.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T05:00:00-03:00"
-  },
-  {
-   "t": "Mulher drogada pelo marido e estuprada por 13 anos acreditava ter casamento feliz: 'Pode acontecer com qualquer pessoa'",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/16/mulher-drogada-pelo-marido-e-estuprada-por-13-anos-acreditava-ter-casamento-feliz-pode-acontecer-com-qualquer-pessoa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T05:00:00-03:00"
-  },
-  {
-   "t": "Quem é Selma Azevedo, mãe de Cleitinho, governador eleito de MG, e de outros dois filhos políticos",
-   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/16/quem-e-selma-azevedo-mae-de-cleitinho-governador-eleito-de-mg-e-de-outros-dois-filhos-politicos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T05:00:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-16T06:43",
+ "fontes_vistas_em": "2026-12-16T06:50",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-16 06:43",
+  "em": "2026-12-16 06:50",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
