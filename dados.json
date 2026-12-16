@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T07:02:00-03:00",
+ "atualizado": "2026-12-16T07:09:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -680,7 +680,7 @@
    [
     "2026-12-17",
     27,
-    39,
+    40,
     "Garoa",
     19
    ],
@@ -693,14 +693,14 @@
    ],
    [
     "2026-12-19",
-    24,
+    25,
     38,
     "Garoa",
     41
    ],
    [
     "2026-12-20",
-    23,
+    24,
     37,
     "Sol e pancadas de chuva",
     40
@@ -799,6 +799,13 @@
  "voz_t": "0baf2db1c7",
  "urgente": [
   {
+   "t": "Acidente entre carro e caminhão deixa três mortos na GO-118, em Goiás",
+   "s": "Um acidente entre um carro e um caminhão na GO-118 deixou três mortos, de acordo com o Corpo de Bombeiros.",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/16/acidente-entre-carro-e-caminhao-deixa-tres-mortos-na-go-118-em-goias.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T07:04:00-03:00"
+  },
+  {
    "t": "Réveillon 2027 em João Pessoa tem festas gratuitas e pagas com shows de Elba Ramalho e Furacão 2000",
    "s": "Elba Ramalho Divulgação Prefeitura de Bertioga A capital paraibana João Pessoa e a Região Metropolitana contam com diferentes opções de festas para quem deseja...",
    "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/16/reveillon-2027-joao-pessoa-festas-gratuitas-e-pagas-programacao.ghtml",
@@ -846,16 +853,39 @@
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/waldir-teis-renuncia-a-presidencia-do-tce-mt-47-dias-apos-prisao-de-sergio-ricardo.ghtml",
    "f": "g1",
    "dt": "2026-12-15T18:45:00-03:00"
-  },
-  {
-   "t": "Mpox: Brasil se aproxima de 3 mil casos no ano; quatro mortes confirmadas",
-   "s": "Levantamento do Ministério da Saúde aponta que todas as quatro vítimas fatais registradas em 2026 pertencem ao sexo masculino e foram registradas no Rio de...",
-   "u": "https://www.cnnbrasil.com.br/nacional/brasil/mpox-brasil-se-aproxima-de-3-mil-casos-no-ano-quatro-mortes-confirmadas/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T18:31:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Polícia prende dupla suspeita de abastecer tráfico do RJ com produtos químicos para fabricação de loló e lança-perfume",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/policia-prende-dupla-suspeita-trafico.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T07:04:00-03:00"
+  },
+  {
+   "t": "Acidente entre carro e caminhão deixa três mortos na GO-118, em Goiás",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/16/acidente-entre-carro-e-caminhao-deixa-tres-mortos-na-go-118-em-goias.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T07:04:00-03:00"
+  },
+  {
+   "t": "Assista ao Bom Dia Cidade Campinas",
+   "u": "https://g1.globo.com/sp/campinas-regiao/ao-vivo/assista-ao-bom-dia-cidade-campinas.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T07:04:00-03:00"
+  },
+  {
+   "t": "Três chinesas são presas com 6,5 kg de ouro no Galeão; grupo tentava embarcar para Dubai",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/tres-chinesas-sao-presas-com-65-kg-de-ouro-no-galeao.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T07:02:00-03:00"
+  },
+  {
+   "t": "Placas falsas de moto e ciclomotor são vendidas pela internet e usadas por motociclistas e condutores no Rio",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/placas-falsas-de-moto-e-ciclomotor-sao-vendidas-pela-internet-e-usadas-por-motociclistas-e-condutores-no-rio.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T07:02:00-03:00"
+  },
   {
    "t": "Acidente entre carro e moto deixa um homem morto e mulher ferida na Grande João Pessoa",
    "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/16/acidente-entre-carro-e-moto-deixa-um-homem-morto-e-mulher-ferida-na-grande-joao-pessoa.ghtml",
@@ -1005,36 +1035,6 @@
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/policia-civil-e-mp-deflagram-operacao.ghtml",
    "f": "g1",
    "dt": "2026-12-16T06:20:00-03:00"
-  },
-  {
-   "t": "Prefeito de Canoas, secretários e assessores são alvos de operação por suspeita de corrupção",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/16/operacao-prefeitura-canoas-policia-rs.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T06:17:00-03:00"
-  },
-  {
-   "t": "Coreia do Norte dispara mísseis balísticos pela 3ª vez em uma semana, diz Coreia do Sul",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/16/coreia-do-norte-dispara-misseis-balisticos-3a-vez-em-uma-semana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T06:15:00-03:00"
-  },
-  {
-   "t": "Queijo Mantiqueira de Minas pode ser reconhecido como patrimônio cultural do estado",
-   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/16/queijo-mantiqueira-de-minas-pode-ser-reconhecido-como-patrimonio-cultural-do-estado.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T06:10:00-03:00"
-  },
-  {
-   "t": "CAC divulga mais de 800 vagas de emprego em Pouso Alegre; confira",
-   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/16/vagas-de-emprego.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T06:07:00-03:00"
-  },
-  {
-   "t": "Moradores denunciam más condições de cães mantidos em antigo canil municipal de Passos, MG",
-   "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/16/moradores-denunciam-mas-condicoes-de-caes-mantidos-em-antigo-canil-municipal-de-passos-mg.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T06:07:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-16T07:02",
+ "fontes_vistas_em": "2026-12-16T07:09",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-16 07:02",
+  "em": "2026-12-16 07:09",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
