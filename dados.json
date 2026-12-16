@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T08:42:00-03:00",
+ "atualizado": "2026-12-16T08:43:00-03:00",
  "noticias": [
   {
    "c": "Cidade",
@@ -857,6 +857,12 @@
  ],
  "nacional": [
   {
+   "t": "Técnico da Itália abre as portas para bisneto de Mussolini: “Tem qualidade”",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/futebol-italiano/tecnico-da-italia-abre-as-portas-para-bisneto-de-mussolini-tem-qualidade/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-16T08:31:00-03:00"
+  },
+  {
    "t": "Suspeita de fraude de R$ 2,1 milhões em órgão federal de transportes vira alvo de operação da PF em Roraima",
    "u": "https://g1.globo.com/rr/roraima/noticia/2026/12/16/suspeita-de-fraude-de-r-21-milhoes-em-orgao-federal-de-transportes-vira-alvo-de-operacao-da-pf-em-roraima.ghtml",
    "f": "g1",
@@ -933,6 +939,12 @@
    "u": "https://g1.globo.com/to/tocantins/noticia/2026/12/16/justica-anula-desapropriacao-de-area-de-88-hectares-para-construcao-de-aeroporto-no-tocantins.ghtml",
    "f": "g1",
    "dt": "2026-12-16T08:24:00-03:00"
+  },
+  {
+   "t": "G20: China e EUA devem manter relações e estabilidade, diz Xi Jinping",
+   "u": "https://www.cnnbrasil.com.br/internacional/g20-china-e-eua-devem-manter-relacoes-e-estabilidade-diz-xi-jinping/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-16T08:23:00-03:00"
   },
   {
    "t": "Polícia prende suspeito de extorsão contra provedores de internet em Caucaia",
@@ -1023,18 +1035,6 @@
    "u": "https://g1.globo.com/se/sergipe/noticia/2026/12/16/mega-sena-3099-sergipe.ghtml",
    "f": "g1",
    "dt": "2026-12-16T08:07:00-03:00"
-  },
-  {
-   "t": "Por que o céu fica verde antes de algumas tempestades? Entenda fenômeno",
-   "u": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2026/12/16/por-que-o-ceu-fica-verde-antes-de-algumas-tempestades-entenda-fenomeno.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T08:07:00-03:00"
-  },
-  {
-   "t": "Mega-Sena 3099: Interior de PE tem 9 apostas que acertaram quadra; veja resultado",
-   "u": "https://g1.globo.com/pe/caruaru-regiao/noticia/2026/12/16/mega-sena-3099-interior-de-pe-tem-9-apostas-que-acertaram-quadra-veja-resultado.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T08:06:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1080,7 +1080,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-16T08:42",
+ "fontes_vistas_em": "2026-12-16T08:43",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1094,7 +1094,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-16 08:42",
+  "em": "2026-12-16 08:43",
   "no_ar": 40,
   "esperando": 2,
   "removidas": 0,
