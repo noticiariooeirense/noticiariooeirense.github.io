@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T01:57:00-03:00",
+ "atualizado": "2026-12-16T02:04:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -799,6 +799,13 @@
  "voz_t": "0baf2db1c7",
  "urgente": [
   {
+   "t": "Rodovia destruída na enchente do RS é reaberta após mais de dois anos",
+   "s": "Rodovia destruída na enchente do RS é reaberta após mais de dois anos A rodovia ERS-348, no trecho entre os municípios de Agudo e Dona Francisca, foi reaberta...",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/16/rodovia-destruida-na-enchente-do-rs-e-reaberta-apos-mais-de-dois-anos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T02:00:00-03:00"
+  },
+  {
    "t": "Índia confirma 18 mortos após explosão em mina de carvão",
    "s": "Operação de busca e salvamento de pelo menos 50 mineiros na Índia Sahiba Chawdhary/Reuters O número de mortos após uma explosão em uma mina de carvão no estado...",
    "u": "https://g1.globo.com/mundo/noticia/2026/12/16/india-explosao-em-mina-de-carvao.ghtml",
@@ -846,16 +853,81 @@
    "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/15/mp-investiga-presidente-de-colonia-de-pescadores-de-mazagao-e-eleitos-por-suspeita-de-coacao-eleitoral.ghtml",
    "f": "g1",
    "dt": "2026-12-15T17:31:00-03:00"
-  },
-  {
-   "t": "Almirante Leonardo Puntel é eleito novo presidente do STM",
-   "s": "Oficial da Marinha foi indicado ao tribunal por Bolsonaro em 2020 e deve estar à frente da Corte quando forem julgadas as ações de perda de posto e de patente...",
-   "u": "https://www.cnnbrasil.com.br/politica/almirante-leonardo-puntel-e-eleito-novo-presidente-do-stm/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T17:30:00-03:00"
   }
  ],
  "nacional": [
+  {
+   "t": "Irmão de Bruno, da dupla com Marrone, que morreu em Goiânia, tinha muito orgulho do cantor, diz amigo",
+   "u": "https://g1.globo.com/go/goias/noticia/2026/12/16/irmao-de-bruno-da-dupla-com-marrone-que-morreu-em-goiania-tinha-muito-orgulho-do-cantor-diz-amigo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T02:00:00-03:00"
+  },
+  {
+   "t": "'Inteligente, uma criança super esperta', conta pai de bebê do AC que se engasgou com milho de pipoca",
+   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/16/inteligente-uma-crianca-super-esperta-conta-pai-de-bebe-do-ac-que-se-engasgou-com-milho-de-pipoca.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T02:00:00-03:00"
+  },
+  {
+   "t": "Bolsonaro, generais e outros condenados por atos golpistas podem pedir redução de penas após aval do STF à Lei da Dosimetria",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/16/bolsonaro-generais-e-outros-condenados-por-atos-golpistas-podem-pedir-reducao-de-penas-apos-aval-do-stf-a-lei-da-dosimetria.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T02:00:00-03:00"
+  },
+  {
+   "t": "Celular intermediário novo ou topo de linha da geração passada? Veja o que vale mais a pena e conheça opções",
+   "u": "https://g1.globo.com/guia/guia-de-compras/tecnologia/celulares/celular-intermediario-novo-ou-topo-de-linha-da-geracao-passada-saiba-o-que-vale-mais-a-pena-e-conheca-opcoes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T02:00:00-03:00"
+  },
+  {
+   "t": "Escala 5x2: para se adaptar a mudança, lojas mudam funcionamento para dar folga a funcionários em SP",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/16/escala-5x2-para-se-adaptar-a-mudanca-lojas-mudam-funcionamento-para-dar-folga-a-funcionarios-em-sp.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T02:00:00-03:00"
+  },
+  {
+   "t": "Mensagens de ex-presidente do BRB e Vorcaro apontam envolvimento de Ibaneis em transações com o Master",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/16/mensagens-de-ex-presidente-do-brb-e-vorcaro-apontam-envolvimento-de-ibaneis-em-transacoes-com-o-master.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T02:00:00-03:00"
+  },
+  {
+   "t": "Trens da ViaMobilidade falharam 453 vezes em menos de 5 anos de concessão em SP; veja números",
+   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/trens-da-viamobilidade-falharam-453-vezes-em-menos-de-5-anos-de-concessao-em-sp-veja-numeros.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T02:00:00-03:00"
+  },
+  {
+   "t": "Recife abre inscrições para concursos do carnaval 2027; saiba como fazer e até quando",
+   "u": "https://g1.globo.com/pe/pernambuco/carnaval/2027/noticia/2026/12/16/recife-abre-inscricoes-para-concursos-do-carnaval-2027-saiba-como-fazer-e-ate-quando.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T02:00:00-03:00"
+  },
+  {
+   "t": "Rodovia destruída na enchente do RS é reaberta após mais de dois anos",
+   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/16/rodovia-destruida-na-enchente-do-rs-e-reaberta-apos-mais-de-dois-anos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T02:00:00-03:00"
+  },
+  {
+   "t": "De 'dia de festa' a 'entrei mudo e saí calado': relembre o que Ibaneis já disse sobre BRB e Banco Master",
+   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/16/de-dia-de-festa-a-entrei-mudo-e-sai-calado-relembre-o-que-ibaneis-ja-disse-sobre-brb-e-banco-master.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T02:00:00-03:00"
+  },
+  {
+   "t": "Programação da posse de Lula inclui cerimônia pela manhã e festival de música na Esplanada; veja detalhes",
+   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/16/programacao-da-posse-de-lula-inclui-cerimonia-pela-manha-e-festival-de-musica-na-esplanada-veja-detalhes.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T02:00:00-03:00"
+  },
+  {
+   "t": "Senadores tentam emplacar PEC que acaba com reeleição e prevê mandatos de 5 anos",
+   "u": "https://g1.globo.com/politica/noticia/2026/12/16/senadores-tentam-emplacar-pec-que-acaba-com-reeleicao-e-preve-mandatos-de-5-anos.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T02:00:00-03:00"
+  },
   {
    "t": "Previsão do tempo hoje para Santa Maria da Boa Vista (PE): Sol com algumas nuvens ao longo do dia; noite de céu limpo",
    "u": "https://g1.globo.com/pe/petrolina-regiao/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-santa-maria-da-boa-vista-pe-sol-com-algumas-nuvens-ao-longo-do-dia-noite-de-ceu-limpo.ghtml",
@@ -963,78 +1035,6 @@
    "u": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/fim-da-escala-6x1-trabalha-de-segunda-a-sexta.ghtml",
    "f": "g1",
    "dt": "2026-12-16T00:00:00-03:00"
-  },
-  {
-   "t": "Novas contratações, mais custos e funcionários mais satisfeitos: as experiências de empresas que já adotaram a 5x2",
-   "u": "https://g1.globo.com/empreendedorismo/noticia/2026/12/16/novas-contratacoes-mais-custos-e-funcionarios-mais-satisfeitos-as-experiencias-de-empresas-que-ja-adotaram-a-5x2.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T00:00:00-03:00"
-  },
-  {
-   "t": "Fim da escala 6x1: veja como denunciar empresas que descumprem a nova jornada",
-   "u": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/fim-da-escala-6x1-veja-como-denunciar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T00:00:00-03:00"
-  },
-  {
-   "t": "O que acontece agora que o governo de SP vai assumir a gestão das Linhas 8-Diamante e 9-Esmeralda?",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/o-que-acontece-agora-que-o-governo-de-sp-vai-assumir-a-gestao-das-linhas-8-diamante-e-9-esmeralda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T00:00:00-03:00"
-  },
-  {
-   "t": "Superior Tribunal de Justiça tem 3 vagas abertas; entenda como funcionam indicações de ministros",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/16/vagas-stj-entenda-como-funcionam-indicacoes-de-ministros.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T00:00:00-03:00"
-  },
-  {
-   "t": "Oscar 2027: Animador de Uberaba conquista cinco pré-indicações com 'O Bosque Selvagem' e '18 Meses'",
-   "u": "https://g1.globo.com/mg/triangulo-mineiro/noticia/2026/12/16/oscar-2027-animador-de-uberaba-conquista-cinco-pre-indicacoes-com-o-bosque-selvagem-e-18-meses.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T00:00:00-03:00"
-  },
-  {
-   "t": "Teto reflete sobre amadurecimento em novo álbum que celebra raízes baianas; 'Original' tem parcerias com Anitta, Léo Santana e Brown",
-   "u": "https://g1.globo.com/ba/bahia/musica/noticia/2026/12/16/teto-reflete-sobre-amadurecimento-em-novo-album-que-celebra-raizes-baianas-original-tem-parcerias-com-anitta-leo-santana-e-brown.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T00:00:00-03:00"
-  },
-  {
-   "t": "Prefeitura de SP gasta 40% do orçamento previsto para Habitação no ano; subsídio a ônibus supera previsão em R$ 1,5 bilhão",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/prefeitura-de-sp-gasta-40percent-do-orcamento-previsto-para-habitacao-no-ano-subsidio-a-onibus-supera-previsao-em-r-15-bilhao.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T00:00:00-03:00"
-  },
-  {
-   "t": "Frente fria reforça temporais em SP e no RJ, e chuva pode provocar transbordamento de rios; veja previsão para o Brasil",
-   "u": "https://g1.globo.com/meio-ambiente/noticia/2026/12/16/frente-fria-reforca-temporais-em-sp-e-no-rj-e-chuva-pode-provocar-transbordamento-de-rios-veja-previsao-para-o-brasil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T00:00:00-03:00"
-  },
-  {
-   "t": "'Tinha uma obsessão por ela', diz parente de homem que matou irmã com tiro dentro de padaria em Olinda",
-   "u": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/16/tinha-uma-obsessao-por-ela-diz-parente-de-homem-que-matou-irma-com-tiro-dentro-de-padaria-em-olinda.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T00:00:00-03:00"
-  },
-  {
-   "t": "Escala 5x2 começa a valer nesta quarta; veja 12 perguntas e respostas sobre as novas regras",
-   "u": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/escala-5x2-duvidas.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T00:00:00-03:00"
-  },
-  {
-   "t": "Calor, temporais e risco de ciclones: veja como fica o tempo no RS até o Natal",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/16/calor-temporais-ciclones-veja-como-fica-o-tempo-no-rs-ate-o-natal.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T00:00:00-03:00"
-  },
-  {
-   "t": "Duas pessoas morrem em temporal no Paraná",
-   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/15/duas-pessoas-morrem-em-temporal-no-parana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T23:52:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-16T01:57",
+ "fontes_vistas_em": "2026-12-16T02:04",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-16 01:57",
+  "em": "2026-12-16 02:04",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
