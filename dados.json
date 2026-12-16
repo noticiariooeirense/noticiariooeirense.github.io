@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T22:33:00-03:00",
+ "atualizado": "2026-12-15T22:40:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -857,6 +857,12 @@
  ],
  "nacional": [
   {
+   "t": "Justiça proíbe bloqueio de ruas por ônibus durante paralisação em BH e fixa multa de R$ 100 mil",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/15/justica-proibe-bloqueio-de-ruas-por-onibus-durante-paralisacao-em-bh-e-fixa-multa-de-r-100-mil.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T22:34:00-03:00"
+  },
+  {
    "t": "VÍDEOS: JL2 de terça-feira, 15 de dezembro de 2026",
    "u": "https://g1.globo.com/pa/para/edicao/2026/12/15/videos-jl2-de-terca-feira-15-de-dezembro-de-2026.ghtml",
    "f": "g1",
@@ -879,6 +885,18 @@
    "u": "https://www.cnnbrasil.com.br/politica/waack-classe-politica-usa-mandato-para-proteger-a-si-mesma/",
    "f": "CNN Brasil",
    "dt": "2026-12-15T22:04:00-03:00"
+  },
+  {
+   "t": "Aposta de Campo Grande leva R$ 15 milhões na Mega-Sena, veja números",
+   "u": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aposta-de-campo-grande-leva-r-15-milhoes-na-mega-sena-veja-numeros",
+   "f": "Agência Brasil",
+   "dt": "2026-12-15T21:56:00-03:00"
+  },
+  {
+   "t": "EBC adota medidas para implantar escala 5x2 para todos os empregados",
+   "u": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ebc-adota-medidas-para-implantar-escala-5x2-para-todos-os-empregados",
+   "f": "Agência Brasil",
+   "dt": "2026-12-15T21:55:00-03:00"
   },
   {
    "t": "Resumão diário do JN: STF forma maioria para manter início da escala 5x2 na quarta-feira; Brasil não assina declaração e cúpula do G20 termina sem consenso",
@@ -953,6 +971,12 @@
    "dt": "2026-12-15T21:36:00-03:00"
   },
   {
+   "t": "Após G20, Lula critica Trump por 'dar guarida a milicianos que perderam eleições no Brasil'",
+   "u": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T21:35:00-03:00"
+  },
+  {
    "t": "Produtor rural consegue primeira certidão de nascimento após 70 anos sem documentos em MT",
    "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/produtor-rural-consegue-primeira-certidao-de-nascimento-apos-70-anos-sem-documentos-em-mt.ghtml",
    "f": "g1",
@@ -1011,30 +1035,6 @@
    "u": "https://www.cnnbrasil.com.br/nacional/nordeste/ba/chineses-protestam-novamente-por-salario-na-byd-que-rompe-com-terceirizada/",
    "f": "CNN Brasil",
    "dt": "2026-12-15T21:24:00-03:00"
-  },
-  {
-   "t": "Três homens são presos após apreensão de 200 kg de carne de abate clandestino em MT",
-   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/tres-homens-sao-presos-apos-apreensao-de-200-kg-de-carne-de-abate-clandestino-em-mt.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T21:16:00-03:00"
-  },
-  {
-   "t": "Senado aprova projeto que proíbe bancos de recusar abertura de conta e crédito a políticos",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/15/senado-aprova-projeto-que-proibe-bancos-de-recusar-abertura-de-conta-e-credito-a-politicos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T21:15:00-03:00"
-  },
-  {
-   "t": "Lula faz crítica a Trump por não ter reconhecido resultado das eleições no Brasil",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/15/lula-faz-critica-a-trump-por-nao-ter-reconhecido-resultado-das-eleicoes-no-brasil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T21:14:00-03:00"
-  },
-  {
-   "t": "Sorteio da Mega-Sena 3099: Veja os números sorteados",
-   "u": "https://g1.globo.com/loterias/noticia/2026/12/15/sorteio-da-mega-sena-3099-veja-os-numeros-sorteados.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T21:13:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T22:33",
+ "fontes_vistas_em": "2026-12-15T22:40",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 22:33",
+  "em": "2026-12-15 22:40",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
