@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T03:46:00-03:00",
+ "atualizado": "2026-12-16T03:53:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -857,6 +857,42 @@
  ],
  "nacional": [
   {
+   "t": "'Barricadas de luxo', recarga sem risco e economia: por que o tráfico rouba carros elétricos no RJ",
+   "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/barricadas-de-luxo-recarga-sem-risco-e-economia-por-que-o-trafico-rouba-carros-eletricos-no-rj.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T03:43:00-03:00"
+  },
+  {
+   "t": "Prazo da vista de Dino termina hoje e caso Master pode avançar no STF",
+   "u": "https://www.cnnbrasil.com.br/politica/prazo-da-vista-de-dino-termina-hoje-e-caso-master-pode-avancar-no-stf/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-16T03:40:00-03:00"
+  },
+  {
+   "t": "Rio de Janeiro registra alta de 21% nos homicídios dolosos em novembro",
+   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/rio-de-janeiro-registra-alta-de-214-nos-homicidios-dolosos-em-novembro/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-16T03:37:00-03:00"
+  },
+  {
+   "t": "Plano da SpaceX de lançar 1 milhão de satélites pode ser “devastador” para astronomia e deixar 21 mil visíveis a olho nu, diz especialista",
+   "u": "https://www.cnnbrasil.com.br/ciencia/plano-da-spacex-de-lancar-1-milhao-de-satelites-pode-ser-devastador-para-astronomia-e-deixar-21-mil-visiveis-a-olho-nu-diz-especialista/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-16T03:37:00-03:00"
+  },
+  {
+   "t": "Lula retorna ao Brasil e prepara anúncio de nova Esplanada",
+   "u": "https://www.cnnbrasil.com.br/politica/lula-retorna-ao-brasil-e-prepara-anuncio-de-nova-esplanada/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-16T03:30:00-03:00"
+  },
+  {
+   "t": "Jornada, descanso e remuneração: entenda ponto a ponto da escala 5×2",
+   "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/jornada-descanso-e-remuneracao-entenda-ponto-a-ponto-da-escala-5x2/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-16T03:30:00-03:00"
+  },
+  {
    "t": "'A adoção também tem puerpério': Leandra Leal detalha a espera de 3 anos pela filha e a gravidez por fertilização aos 41 anos",
    "u": "https://g1.globo.com/fantastico/noticia/2026/12/16/a-adocao-tambem-tem-puerperio-leandra-leal-detalha-a-espera-de-3-anos-pela-filha-e-a-gravidez-por-fertilizacao-aos-41-anos.ghtml",
    "f": "g1",
@@ -893,6 +929,12 @@
    "dt": "2026-12-16T03:30:00-03:00"
   },
   {
+   "t": "Ataque russo mata sete em Kiev e Zelensky acusa Moscou de barrar a paz",
+   "u": "https://www.cnnbrasil.com.br/internacional/ataque-russo-com-misseis-deixa-mortos-em-kiev-diz-zelensky/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-16T03:20:00-03:00"
+  },
+  {
    "t": "Após sucessivos adiamentos, Anvisa deve retomar discussão sobre regras para canetas emagrecedoras manipuladas nesta quarta",
    "u": "https://g1.globo.com/saude/noticia/2026/12/16/apos-sucessivos-adiamentos-anvisa-deve-retomar-discussao-sobre-regras-para-canetas-emagrecedoras-manipuladas-nesta-quarta.ghtml",
    "f": "g1",
@@ -915,6 +957,18 @@
    "u": "https://www.cnnbrasil.com.br/internacional/apos-g20-trump-defende-neutralidade-com-putin-e-cobra-eleicoes-de-zelensky/",
    "f": "CNN Brasil",
    "dt": "2026-12-16T02:51:00-03:00"
+  },
+  {
+   "t": "Previsão do tempo hoje para Uirapuru (GO): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
+   "u": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-uirapuru-go-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T02:34:00-03:00"
+  },
+  {
+   "t": "Previsão do tempo hoje para Santa Bárbara de Goiás (GO): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "u": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-santa-barbara-de-goias-go-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T02:34:00-03:00"
   },
   {
    "t": "Pacto entre Brasil, Canadá e México não afetará os EUA, diz negociador",
@@ -981,60 +1035,6 @@
    "u": "https://g1.globo.com/pe/pernambuco/carnaval/2027/noticia/2026/12/16/recife-abre-inscricoes-para-concursos-do-carnaval-2027-saiba-como-fazer-e-ate-quando.ghtml",
    "f": "g1",
    "dt": "2026-12-16T02:00:00-03:00"
-  },
-  {
-   "t": "Rodovia destruída na enchente do RS é reaberta após mais de dois anos",
-   "u": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/16/rodovia-destruida-na-enchente-do-rs-e-reaberta-apos-mais-de-dois-anos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T02:00:00-03:00"
-  },
-  {
-   "t": "De 'dia de festa' a 'entrei mudo e saí calado': relembre o que Ibaneis já disse sobre BRB e Banco Master",
-   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/16/de-dia-de-festa-a-entrei-mudo-e-sai-calado-relembre-o-que-ibaneis-ja-disse-sobre-brb-e-banco-master.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T02:00:00-03:00"
-  },
-  {
-   "t": "Programação da posse de Lula inclui cerimônia pela manhã e festival de música na Esplanada; veja detalhes",
-   "u": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/16/programacao-da-posse-de-lula-inclui-cerimonia-pela-manha-e-festival-de-musica-na-esplanada-veja-detalhes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T02:00:00-03:00"
-  },
-  {
-   "t": "Senadores tentam emplacar PEC que acaba com reeleição e prevê mandatos de 5 anos",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/16/senadores-tentam-emplacar-pec-que-acaba-com-reeleicao-e-preve-mandatos-de-5-anos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T02:00:00-03:00"
-  },
-  {
-   "t": "Previsão do tempo hoje para Santa Maria da Boa Vista (PE): Sol com algumas nuvens ao longo do dia; noite de céu limpo",
-   "u": "https://g1.globo.com/pe/petrolina-regiao/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-santa-maria-da-boa-vista-pe-sol-com-algumas-nuvens-ao-longo-do-dia-noite-de-ceu-limpo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T01:27:00-03:00"
-  },
-  {
-   "t": "Controladores são demitidos por deixarem turno antes de colisão fatal em NY",
-   "u": "https://www.cnnbrasil.com.br/internacional/controladores-sao-demitidos-por-deixarem-turno-antes-de-acidente-nos-eua/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-16T01:25:00-03:00"
-  },
-  {
-   "t": "Previsão do tempo hoje para Avelino Lopes (PI): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
-   "u": "https://g1.globo.com/pi/piaui/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-avelino-lopes-pi-dia-de-sol-com-algumas-nuvens-e-nevoa-ao-amanhecer-noite-com-poucas-nuvens.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T01:12:00-03:00"
-  },
-  {
-   "t": "Previsão do tempo hoje para Abaetetuba (PA): Sol e aumento de nuvens de manhã; pancadas de chuva à tarde e à noite",
-   "u": "https://g1.globo.com/pa/para/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-abaetetuba-pa-sol-e-aumento-de-nuvens-de-manha-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T01:04:00-03:00"
-  },
-  {
-   "t": "Previsão do tempo hoje para Novo Aripuanã (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
-   "u": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-novo-aripuana-am-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T01:03:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-16T03:46",
+ "fontes_vistas_em": "2026-12-16T03:53",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-16 03:46",
+  "em": "2026-12-16 03:53",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
