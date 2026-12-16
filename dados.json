@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T21:35:00-03:00",
+ "atualizado": "2026-12-15T21:42:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -857,10 +857,64 @@
  ],
  "nacional": [
   {
+   "t": "Décimo terceiro salário injeta quase R$ 400 bilhões na economia",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/15/decimo-terceiro-salario-injeta-quase-r-400-bilhoes-na-economia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T21:40:00-03:00"
+  },
+  {
+   "t": "Manobra milimétrica: motorista impressiona a web com habilidade ao dirigir ônibus em Goiânia; vídeo",
+   "u": "https://g1.globo.com/go/goias/transito/noticia/2026/12/15/manobra-milimetrica-motorista-impressiona-a-web-com-habilidade-ao-dirigir-onibus-em-goiania-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T21:39:00-03:00"
+  },
+  {
+   "t": "Timemania hoje: resultado do concurso 2481 e números sorteados",
+   "u": "https://g1.globo.com/loterias/timemania/noticia/2026/12/15/timemania-hoje-resultado-do-concurso-2481-e-numeros-sorteados.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T21:36:00-03:00"
+  },
+  {
+   "t": "Produtor rural consegue primeira certidão de nascimento após 70 anos sem documentos em MT",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/produtor-rural-consegue-primeira-certidao-de-nascimento-apos-70-anos-sem-documentos-em-mt.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T21:34:00-03:00"
+  },
+  {
+   "t": "Brasileiro do Mamelodi é cauteloso sobre PSG: “Equipe totalmente diferente”",
+   "u": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/brasileiro-do-mamelodi-e-cauteloso-sobre-psg-equipe-totalmente-diferente/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T21:33:00-03:00"
+  },
+  {
+   "t": "Buscas pelo festival The Town sobem 450% no dia do início das vendas",
+   "u": "https://www.cnnbrasil.com.br/pop/musica/buscas-pelo-festival-the-town-sobem-450-no-dia-do-inicio-das-vendas/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T21:33:00-03:00"
+  },
+  {
+   "t": "Terceira maior cidade da Bahia registra 521 casos de Covid-19 em apenas uma semana",
+   "u": "https://g1.globo.com/ba/bahia/saudenabahia/noticia/2026/12/15/casos-covid-terceira-maior-cidade-da-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T21:33:00-03:00"
+  },
+  {
+   "t": "Cuba anuncia perdão a mais de 700 presos após conversas com o papa Leão XIV",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/15/cuba-anuncia-perdao-a-mais-de-700-presos-apos-conversas-com-o-papa-leao-xiv.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T21:33:00-03:00"
+  },
+  {
    "t": "Incêndio atinge área do Parque da Aclimação após queda de fio sobre tubulação de gás no Centro de SP",
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/incendio-atinge-area-do-parque-da-aclimacao-apos-queda-de-fio-sobre-tubulacao-de-gas-no-centro-de-sp.ghtml",
    "f": "g1",
    "dt": "2026-12-15T21:31:00-03:00"
+  },
+  {
+   "t": "Mpox pode ser transmitida por aparelhos de academia, confirma especialista",
+   "u": "https://www.cnnbrasil.com.br/saude/mpox-pode-ser-transmitida-por-aparelhos-de-academia-confirma-especialista/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T21:28:00-03:00"
   },
   {
    "t": "Edson Fachin, presidente do STF, pede diálogo prévio entre os Três Poderes na discussão sobre supersalários no serviço público",
@@ -873,6 +927,12 @@
    "u": "https://g1.globo.com/ba/bahia/blogdoemprego/noticia/2026/12/15/confira-as-vagas-de-empregos-para-salvador-e-rms-segunda-quinzena-dezembro.ghtml",
    "f": "g1",
    "dt": "2026-12-15T21:28:00-03:00"
+  },
+  {
+   "t": "Chineses protestam novamente por salário na BYD, que rompe com terceirizada",
+   "u": "https://www.cnnbrasil.com.br/nacional/nordeste/ba/chineses-protestam-novamente-por-salario-na-byd-que-rompe-com-terceirizada/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-15T21:24:00-03:00"
   },
   {
    "t": "Três homens são presos após apreensão de 200 kg de carne de abate clandestino em MT",
@@ -975,66 +1035,6 @@
    "u": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/15/motorista-morre-apos-eucalipto-cair-sobre-caminhao-durante-temporal-na-mgc-267-em-campanha-mg.ghtml",
    "f": "g1",
    "dt": "2026-12-15T20:50:00-03:00"
-  },
-  {
-   "t": "VÍDEOS: Jornal do Acre 2ª Edição desta terça-feira, 15 de dezembro de 2026",
-   "u": "https://g1.globo.com/ac/acre/playlist/videos-jornal-do-acre-2-edicao-desta-terca-feira-15-de-dezembro-de-2026.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T20:49:00-03:00"
-  },
-  {
-   "t": "Morte de PM carbonizado completa 4 meses: viúva fala sobre a dor da perda e pede por justiça",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/15/morte-de-pm-carbonizado-completa-4-meses-viuva-fala-sobre-a-dor-da-perda-e-pede-por-justica.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T20:49:00-03:00"
-  },
-  {
-   "t": "Suspeito de incêndio em vegetação no Marajó é preso após denúncia anônima",
-   "u": "https://g1.globo.com/pa/para/noticia/2026/12/15/suspeito-de-incendio-em-vegetacao-no-marajo-e-preso-apos-denuncia-anonima.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T20:48:00-03:00"
-  },
-  {
-   "t": "Corpo é encontrado queimado dentro de mata com sinais de facadas e tiros, na Grande João Pessoa",
-   "u": "https://g1.globo.com/pb/paraiba/noticia/2026/12/15/corpo-e-encontrado-queimado-dentro-de-mata-com-sinais-de-facadas-e-tiros-na-grande-joao-pessoa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T20:46:00-03:00"
-  },
-  {
-   "t": "Mulher é carregada em canoa por rua alagada de Mogi das Cruzes",
-   "u": "https://g1.globo.com/sp/mogi-das-cruzes-suzano/noticia/2026/12/15/mulher-e-carregada-em-canoa-por-rua-alagada-de-mogi-das-cruzes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T20:45:00-03:00"
-  },
-  {
-   "t": "Com temperatura de 39ºC, Rio entra em protocolo de calor nível 3",
-   "u": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/com-temperatura-de-39oc-rio-entra-em-protocolo-de-calor-nivel-3",
-   "f": "Agência Brasil",
-   "dt": "2026-12-15T20:44:00-03:00"
-  },
-  {
-   "t": "Com prorrogação do Gás do Povo, Câmara aprova texto-base de MP que cria o Desenrola Brasil 3.0",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/15/com-prorrogacao-do-gas-do-povo-camara-aprova-mp-que-cria-o-desenrola-brasil-30.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T20:44:00-03:00"
-  },
-  {
-   "t": "Lula faz balanço após cúpula do G20 nos EUA",
-   "u": "https://www.cnnbrasil.com.br/internacional/lula-faz-balanco-apos-cupula-do-g20-nos-eua/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T20:43:00-03:00"
-  },
-  {
-   "t": "Alemão é detido em aeroporto de SP levando quase mil ninhos de formigas",
-   "u": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/alemao-e-detido-em-aeroporto-de-sp-levando-quase-mil-ninhos-de-formigas/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T20:42:00-03:00"
-  },
-  {
-   "t": "Lula faz balanço sobre o G20; ASSISTA",
-   "u": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T20:38:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T21:35",
+ "fontes_vistas_em": "2026-12-15T21:42",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 21:35",
+  "em": "2026-12-15 21:42",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
