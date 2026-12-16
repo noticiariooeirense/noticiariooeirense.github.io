@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T23:28:00-03:00",
+ "atualizado": "2026-12-15T23:35:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -857,6 +857,18 @@
  ],
  "nacional": [
   {
+   "t": "Ex-governador do DF Ibaneis Rocha, do MDB, é alvo de operação da PF que apura fraudes bilionárias do Master envolvendo o BRB",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/15/ex-governador-do-df-ibaneis-rocha-do-mdb-e-alvo-de-operacao-da-pf-que-apura-fraudes-bilionarias-do-master-envolvendo-o-brb.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T23:28:00-03:00"
+  },
+  {
+   "t": "ASSISTA: Top of Mind celebra marcas mais lembradas pelos consumidores",
+   "u": "https://g1.globo.com/am/amazonas/ao-vivo/assista-ao-top-of-mind-ao-vivo.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T23:24:00-03:00"
+  },
+  {
    "t": "Termina julgamento sobre a Lei da Dosimetria no Supremo",
    "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/15/termina-julgamento-sobre-a-lei-da-dosimetria-no-supremo.ghtml",
    "f": "g1",
@@ -1023,18 +1035,6 @@
    "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/15/decimo-terceiro-salario-injeta-quase-r-400-bilhoes-na-economia.ghtml",
    "f": "g1",
    "dt": "2026-12-15T21:40:00-03:00"
-  },
-  {
-   "t": "Veja como Senado votou no texto que pune bancos por negar conta a políticos",
-   "u": "https://www.cnnbrasil.com.br/politica/veja-como-senado-votou-no-texto-que-pune-bancos-por-negar-conta-a-politicos/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T21:39:00-03:00"
-  },
-  {
-   "t": "Manobra milimétrica: motorista impressiona a web com habilidade ao dirigir ônibus em Goiânia; vídeo",
-   "u": "https://g1.globo.com/go/goias/transito/noticia/2026/12/15/manobra-milimetrica-motorista-impressiona-a-web-com-habilidade-ao-dirigir-onibus-em-goiania-video.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T21:39:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T23:28",
+ "fontes_vistas_em": "2026-12-15T23:35",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 23:28",
+  "em": "2026-12-15 23:35",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
