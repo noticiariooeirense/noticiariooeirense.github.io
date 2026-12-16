@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T07:49:00-03:00",
+ "atualizado": "2026-12-16T07:56:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -857,6 +857,24 @@
  ],
  "nacional": [
   {
+   "t": "Previsão do tempo hoje para Wenceslau Braz (MG): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "u": "https://g1.globo.com/mg/sul-de-minas/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-wenceslau-braz-mg-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T07:53:00-03:00"
+  },
+  {
+   "t": "'Conversamos com tradutor do celular': como trabalhadores chineses organizaram paralisação nas obras da BYD na Bahia",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/16/conversamos-com-tradutor-do-celular-como-trabalhadores-chineses-organizaram-paralisacao-nas-obras-da-byd-na-bahia.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T07:52:00-03:00"
+  },
+  {
+   "t": "Com notas de cerveja, motorista tentava esconder 5 mil litros de solvente usado na produção de cocaína",
+   "u": "https://g1.globo.com/ms/mato-grosso-do-sul/noticia/2026/12/16/com-notas-de-cerveja-motorista-tentava-esconder-5-mil-litros-de-solvente-usado-na-producao-de-cocaina.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T07:51:00-03:00"
+  },
+  {
    "t": "TV Integração de Juiz de Fora ao vivo: assista aos telejornais",
    "u": "https://g1.globo.com/mg/zona-da-mata/ao-vivo/assista-ao-vivo-a-tv-integracao-de-juiz-de-fora.ghtml",
    "f": "g1",
@@ -1017,24 +1035,6 @@
    "u": "https://www.cnnbrasil.com.br/internacional/numero-de-mortos-em-explosao-de-mina-de-carvao-na-india-sobe-para-18/",
    "f": "CNN Brasil",
    "dt": "2026-12-16T07:20:00-03:00"
-  },
-  {
-   "t": "Mega-Sena 3099: 4 apostas do oeste do PA acertam a quadra; prêmio vai a R$ 1.000 milhões",
-   "u": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/16/mega-sena-3098-12-apostas-do-oeste-do-pa-acertam-a-quadra-premio-vai-a-r-16-milhoes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T07:15:00-03:00"
-  },
-  {
-   "t": "Justiça decreta prisão de motociclista que atropelou e matou PRF no Paraná",
-   "u": "https://www.cnnbrasil.com.br/nacional/sul/pr/justica-decreta-prisao-de-motociclista-que-atropelou-e-matou-prf-no-parana/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-16T07:14:00-03:00"
-  },
-  {
-   "t": "Itapetininga e Tatuí elegem novas Mesas Diretoras das Câmaras; veja quem são os vereadores escolhidos",
-   "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/16/itapetininga-e-tatui-elegem-novas-mesas-diretoras-das-camaras-veja-quem-sao-os-vereadores-escolhidos.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T07:13:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-16T07:49",
+ "fontes_vistas_em": "2026-12-16T07:56",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-16 07:49",
+  "em": "2026-12-16 07:56",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
