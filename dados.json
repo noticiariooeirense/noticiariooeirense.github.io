@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T21:50:00-03:00",
+ "atualizado": "2026-12-15T21:58:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -857,6 +857,24 @@
  ],
  "nacional": [
   {
+   "t": "Cinco estados brasileiros estão sob alerta vermelho para onda de calor, diz Inmet",
+   "u": "https://g1.globo.com/jornal-nacional/noticia/2026/12/15/cinco-estados-brasileiros-estao-sob-alerta-vermelho-para-onda-de-calor-diz-inmet.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T21:53:00-03:00"
+  },
+  {
+   "t": "Lotáfacil 3855: sete apostas de MT acertam 14 números e ganham até R$ 2,2 mil",
+   "u": "https://g1.globo.com/mt/mato-grosso/noticia/2026/12/15/lotafacil-3855-sete-apostas-de-mt-acertam-14-numeros-e-ganham-ate-r-22-mil.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T21:52:00-03:00"
+  },
+  {
+   "t": "Motociclista perde controle da moto, derruba mureta e cai em rio no Ceará; vídeo",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/15/motociclista-perde-controle-da-moto-derruba-mureta-e-cai-em-rio-video.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T21:51:00-03:00"
+  },
+  {
    "t": "Incêndio na região da 25 de Março está controlado após mais de 40 horas, mas ainda não foi extinto",
    "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/incendio-na-regiao-da-25-de-marco-esta-controlado-apos-mais-de-40-horas-mas-ainda-nao-foi-extinto.ghtml",
    "f": "g1",
@@ -885,6 +903,12 @@
    "u": "https://g1.globo.com/go/goias/transito/noticia/2026/12/15/manobra-milimetrica-motorista-impressiona-a-web-com-habilidade-ao-dirigir-onibus-em-goiania-video.ghtml",
    "f": "g1",
    "dt": "2026-12-15T21:39:00-03:00"
+  },
+  {
+   "t": "Resultados das Loterias Caixa",
+   "u": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
+   "f": "g1",
+   "dt": "2026-12-15T21:38:00-03:00"
   },
   {
    "t": "Timemania hoje: resultado do concurso 2481 e números sorteados",
@@ -1011,30 +1035,6 @@
    "u": "https://g1.globo.com/pa/para/ao-vivo/assista-aos-telejornais-da-tv-liberal.ghtml",
    "f": "g1",
    "dt": "2026-12-15T21:01:00-03:00"
-  },
-  {
-   "t": "Lula diz estar 'inquieto' com a falta de decisões: 'O mundo está sofrendo as consequências da nossa irresponsabilidade'",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/15/lula-diz-estar-inquieto-com-a-falta-de-decisoes-o-mundo-esta-sofrendo-as-consequencias-da-nossa-irresponsabilidade.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T21:00:00-03:00"
-  },
-  {
-   "t": "Câmara aprova projeto sobre catadores com R$ 1,5 bilhão em “jabutis”",
-   "u": "https://www.cnnbrasil.com.br/politica/camara-aprova-projeto-sobre-catadores-com-r-15-bilhao-em-jabutis/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T20:59:00-03:00"
-  },
-  {
-   "t": "Câmara aprova “Desenrola 3.0” para renegociação de dívidas",
-   "u": "https://www.cnnbrasil.com.br/politica/camara-aprova-desenrola-3-0-para-renegociacao-de-dividas/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-15T20:57:00-03:00"
-  },
-  {
-   "t": "Resultados das Loterias Caixa",
-   "u": "https://g1.globo.com/loterias/sorteios-caixa/ao-vivo/resultado-loterias-caixa.ghtml",
-   "f": "g1",
-   "dt": "2026-12-15T20:57:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-15T21:50",
+ "fontes_vistas_em": "2026-12-15T21:58",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-15 21:50",
+  "em": "2026-12-15 21:58",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
