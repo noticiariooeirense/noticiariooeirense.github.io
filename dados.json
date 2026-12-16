@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T05:05:00-03:00",
+ "atualizado": "2026-12-16T05:06:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -857,6 +857,42 @@
  ],
  "nacional": [
   {
+   "t": "Etanol vai responder por 93% da expansão de combustíveis leves em 2027",
+   "u": "https://www.cnnbrasil.com.br/agro/etanol-vai-responder-por-93-da-expansao-de-combustiveis-leves-em-2027/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-16T05:00:00-03:00"
+  },
+  {
+   "t": "O corpo não fecha o caixa em dezembro, e isso é ótima notícia",
+   "u": "https://www.cnnbrasil.com.br/saude/o-corpo-nao-fecha-o-caixa-em-dezembro-e-isso-e-otima-noticia/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-16T05:00:00-03:00"
+  },
+  {
+   "t": "Lula isola Brasil no G20 e arrisca retaliação dos EUA, dizem especialistas",
+   "u": "https://www.cnnbrasil.com.br/internacional/lula-isola-brasil-no-g20-e-arrisca-retaliacao-dos-eua-dizem-especialistas/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-16T05:00:00-03:00"
+  },
+  {
+   "t": "Custo com térmicas e importação de energia sobe a R$ 1,6 bilhão em novembro",
+   "u": "https://www.cnnbrasil.com.br/infra/custo-com-termicas-e-importacao-de-energia-sobe-a-r-16-bilhao-em-novembro/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-16T05:00:00-03:00"
+  },
+  {
+   "t": "Atendente humano ou assistente virtual: o que cada canal resolve no Inter",
+   "u": "https://www.cnnbrasil.com.br/economia/money/negocios/atendente-humano-ou-assistente-virtual-o-que-cada-canal-resolve-no-inter/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-16T05:00:00-03:00"
+  },
+  {
+   "t": "Análise: governo propõe critérios para a mineração sustentável",
+   "u": "https://www.cnnbrasil.com.br/infra/analise-governo-propoe-criterios-para-a-mineracao-sustentavel/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-16T05:00:00-03:00"
+  },
+  {
    "t": "Brasileiro que morreu engasgado em confraternização no Chile estava em churrasco, diz família",
    "u": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/12/16/brasileiro-que-morreu-engasgado-em-confraternizacao-no-chile-estava-em-churrasco-diz-familia.ghtml",
    "f": "g1",
@@ -935,6 +971,30 @@
    "dt": "2026-12-16T04:05:00-03:00"
   },
   {
+   "t": "Paraná tem 150 cidades sob alertas de tempestade com risco de granizo e ventos fortes; veja quais e previsão do tempo",
+   "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/16/parana-tem-cidades-sob-alertas-de-tempestade.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T04:00:00-03:00"
+  },
+  {
+   "t": "'E se o herói também for o vilão?': Timothée Chalamet e Zendaya revelam detalhes de 'Duna: Parte 3' em entrevista ao Fantástico",
+   "u": "https://g1.globo.com/fantastico/noticia/2026/12/16/e-se-o-heroi-tambem-for-o-vilao-timothee-chalamet-e-zendaya-revelam-detalhes-de-duna-parte-3-em-entrevista-ao-fantastico.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T04:00:00-03:00"
+  },
+  {
+   "t": "VÍDEO: Passageiros são surpreendidos com forró dentro da rodoviária em Divinópolis",
+   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/16/video-passageiros-sao-surpreendidos-com-forro-dentro-da-rodoviaria-em-divinopolis.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T04:00:00-03:00"
+  },
+  {
+   "t": "VÍDEO: Moradores acordam com barulho na madrugada e encontram tamanduá dentro de casa no AP",
+   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/16/video-moradores-acordam-com-barulho-na-madrugada-e-encontram-tamandua-dentro-de-casa-no-ap.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T04:00:00-03:00"
+  },
+  {
    "t": "Funcionários chineses da BYD relatam ameaças, acidentes de trabalho e mais: 'O chefe nos coage frequentemente'",
    "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/16/funcionarios-chineses-da-byd-relatam-ameacas-acidentes-de-trabalho-e-mais-o-chefe-nos-coage-frequentemente.ghtml",
    "f": "g1",
@@ -975,66 +1035,6 @@
    "u": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/5x2-comeca-hoje-com-empresas-sem-tempo-para-adaptacao-e-custos-em-alta/",
    "f": "CNN Brasil",
    "dt": "2026-12-16T04:00:00-03:00"
-  },
-  {
-   "t": "Câmara tenta avançar hoje com aumento do Simples e regulamentação da IA",
-   "u": "https://www.cnnbrasil.com.br/politica/camara-tenta-avancar-hoje-com-aumento-do-simples-e-regulamentacao-da-ia/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-16T04:00:00-03:00"
-  },
-  {
-   "t": "Cearense comemora 110 anos com músicas de Chico Buarque, e família canta junto 'Anos Dourados'; vídeo",
-   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/16/cearense-comemora-110-anos-com-musicas-de-chico-buarque.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T04:00:00-03:00"
-  },
-  {
-   "t": "Mulher se emociona ao falar como achou menina sozinha às margens de rodovia em SP: 'Alguma coisa me tocou, que fez eu olhar para o lado'",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/16/mulher-se-emociona-ao-falar-como-achou-menina-sozinha-as-margens-de-rodovia-em-sp-alguma-coisa-me-tocou-que-fez-eu-olhar-para-o-lado.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T04:00:00-03:00"
-  },
-  {
-   "t": "Egoísta, ansiosa e conectada: a São Paulo que os Racionais MCs retratam em 'terradeninguem.com'",
-   "u": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/16/egoista-ansiosa-e-conectada-a-sao-paulo-que-os-racionais-mcs-retratam-em-terradeninguemcom.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T04:00:00-03:00"
-  },
-  {
-   "t": "VÍDEO: presos políticos são libertados na Venezuela após indulto concedido por Delcy Rodríguez",
-   "u": "https://g1.globo.com/mundo/noticia/2026/12/16/video-presos-politicos-sao-libertados-na-venezuela-apos-indulto-concedido-por-delcy-rodriguez.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T04:00:00-03:00"
-  },
-  {
-   "t": "Caixa de som, animais e churrasco: veja o que é proibido nas praias de Caraguatatuba; multas chegam a R$ 3,6 mil",
-   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/16/caixa-de-som-animais-e-churrasco-veja-o-que-e-proibido-nas-praias-de-caraguatatuba-multas-chegam-a-r-36-mil.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T04:00:00-03:00"
-  },
-  {
-   "t": "Fábio Jr. e Roupa Nova se apresentam juntos pela primeira vez em especial de Natal da Globo: 'Responsabilidade muito grande'",
-   "u": "https://g1.globo.com/fantastico/noticia/2026/12/16/fabio-jr-e-roupa-nova-se-apresentam-juntos-pela-primeira-vez-em-especial-de-natal-da-globo-responsabilidade-muito-grande.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T04:00:00-03:00"
-  },
-  {
-   "t": "Emprego: confira as 81 vagas em Petrolina e Salgueiro",
-   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/16/emprego-confira-as-81-vagas-em-petrolina-e-salgueiro.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T04:00:00-03:00"
-  },
-  {
-   "t": "Motoristas e empresas de ônibus de BH têm nova audiência de conciliação nesta quarta-feira",
-   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/16/motoristas-e-empresas-de-onibus-de-bh-tem-nova-audiencia-de-conciliacao-nesta-quarta-feira.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T04:00:00-03:00"
-  },
-  {
-   "t": "Supermercados voltam a abrir aos domingos durante o verão no ES; veja datas e horários de funcionamento",
-   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/16/supermercados-voltam-a-abrir-aos-domingos-durante-o-verao-no-es-veja-datas-e-horarios-de-funcionamento.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T04:00:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-16T05:05",
+ "fontes_vistas_em": "2026-12-16T05:06",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-16 05:05",
+  "em": "2026-12-16 05:06",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
