@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T03:18:00-03:00",
+ "atualizado": "2026-12-16T03:19:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -875,6 +875,12 @@
    "dt": "2026-12-16T03:00:00-03:00"
   },
   {
+   "t": "Após G20, Trump defende neutralidade com Putin e cobra eleições de Zelensky",
+   "u": "https://www.cnnbrasil.com.br/internacional/apos-g20-trump-defende-neutralidade-com-putin-e-cobra-eleicoes-de-zelensky/",
+   "f": "CNN Brasil",
+   "dt": "2026-12-16T02:51:00-03:00"
+  },
+  {
    "t": "Pacto entre Brasil, Canadá e México não afetará os EUA, diz negociador",
    "u": "https://www.cnnbrasil.com.br/internacional/pacto-entre-brasil-canada-e-mexico-nao-afetara-os-eua-diz-negociador/",
    "f": "CNN Brasil",
@@ -1029,12 +1035,6 @@
    "u": "https://g1.globo.com/go/goias/especial-publicitario/tecnotri/noticia/2026/12/16/como-as-solucoes-rotomoldadas-tecnotri-trazem-eficiencia-ao-setor-farmaceutico.ghtml",
    "f": "g1",
    "dt": "2026-12-16T00:05:00-03:00"
-  },
-  {
-   "t": "Está falando com uma pessoa ou com um robô? Marco da IA prevê identificação obrigatória de interações automatizadas",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/16/marco-regulatorio-inteligencia-artificial.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T00:00:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-16T03:18",
+ "fontes_vistas_em": "2026-12-16T03:19",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-16 03:18",
+  "em": "2026-12-16 03:19",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
