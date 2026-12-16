@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T04:00:00-03:00",
+ "atualizado": "2026-12-16T04:07:00-03:00",
  "noticias": [
   {
    "c": "Política",
@@ -687,22 +687,22 @@
    [
     "2026-12-18",
     27,
-    39,
-    "Garoa",
+    38,
+    "Sol e pancadas de chuva",
     38
    ],
    [
     "2026-12-19",
     27,
-    39,
+    38,
     "Garoa",
     41
    ],
    [
     "2026-12-20",
     26,
-    39,
-    "Garoa",
+    37,
+    "Sol e pancadas de chuva",
     40
    ]
   ]
@@ -857,6 +857,108 @@
  ],
  "nacional": [
   {
+   "t": "Cearense comemora 110 anos com músicas de Chico Buarque, e família canta junto 'Anos Dourados'; vídeo",
+   "u": "https://g1.globo.com/ce/ceara/noticia/2026/12/16/cearense-comemora-110-anos-com-musicas-de-chico-buarque.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T04:00:00-03:00"
+  },
+  {
+   "t": "Mulher se emociona ao falar como achou menina sozinha às margens de rodovia em SP: 'Alguma coisa me tocou, que fez eu olhar para o lado'",
+   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/16/mulher-se-emociona-ao-falar-como-achou-menina-sozinha-as-margens-de-rodovia-em-sp-alguma-coisa-me-tocou-que-fez-eu-olhar-para-o-lado.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T04:00:00-03:00"
+  },
+  {
+   "t": "Egoísta, ansiosa e conectada: a São Paulo que os Racionais MCs retratam em 'terradeninguem.com'",
+   "u": "https://g1.globo.com/pop-arte/musica/noticia/2026/12/16/egoista-ansiosa-e-conectada-a-sao-paulo-que-os-racionais-mcs-retratam-em-terradeninguemcom.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T04:00:00-03:00"
+  },
+  {
+   "t": "VÍDEO: presos políticos são libertados na Venezuela após indulto concedido por Delcy Rodríguez",
+   "u": "https://g1.globo.com/mundo/noticia/2026/12/16/video-presos-politicos-sao-libertados-na-venezuela-apos-indulto-concedido-por-delcy-rodriguez.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T04:00:00-03:00"
+  },
+  {
+   "t": "Caixa de som, animais e churrasco: veja o que é proibido nas praias de Caraguatatuba; multas chegam a R$ 3,6 mil",
+   "u": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/16/caixa-de-som-animais-e-churrasco-veja-o-que-e-proibido-nas-praias-de-caraguatatuba-multas-chegam-a-r-36-mil.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T04:00:00-03:00"
+  },
+  {
+   "t": "Fábio Jr. e Roupa Nova se apresentam juntos pela primeira vez em especial de Natal da Globo: 'Responsabilidade muito grande'",
+   "u": "https://g1.globo.com/fantastico/noticia/2026/12/16/fabio-jr-e-roupa-nova-se-apresentam-juntos-pela-primeira-vez-em-especial-de-natal-da-globo-responsabilidade-muito-grande.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T04:00:00-03:00"
+  },
+  {
+   "t": "Emprego: confira as 81 vagas em Petrolina e Salgueiro",
+   "u": "https://g1.globo.com/pe/petrolina-regiao/noticia/2026/12/16/emprego-confira-as-81-vagas-em-petrolina-e-salgueiro.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T04:00:00-03:00"
+  },
+  {
+   "t": "Motoristas e empresas de ônibus de BH têm nova audiência de conciliação nesta quarta-feira",
+   "u": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/16/motoristas-e-empresas-de-onibus-de-bh-tem-nova-audiencia-de-conciliacao-nesta-quarta-feira.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T04:00:00-03:00"
+  },
+  {
+   "t": "Supermercados voltam a abrir aos domingos durante o verão no ES; veja datas e horários de funcionamento",
+   "u": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/16/supermercados-voltam-a-abrir-aos-domingos-durante-o-verao-no-es-veja-datas-e-horarios-de-funcionamento.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T04:00:00-03:00"
+  },
+  {
+   "t": "Paraná tem 150 cidades sob alertas de tempestade com risco de granizo e ventos fortes; veja quais e previsão do tempo",
+   "u": "https://g1.globo.com/pr/oeste-sudoeste/noticia/2026/12/16/parana-tem-cidades-sob-alertas-de-tempestade.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T04:00:00-03:00"
+  },
+  {
+   "t": "'E se o herói também for o vilão?': Timothée Chalamet e Zendaya revelam detalhes de 'Duna: Parte 3' em entrevista ao Fantástico",
+   "u": "https://g1.globo.com/fantastico/noticia/2026/12/16/e-se-o-heroi-tambem-for-o-vilao-timothee-chalamet-e-zendaya-revelam-detalhes-de-duna-parte-3-em-entrevista-ao-fantastico.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T04:00:00-03:00"
+  },
+  {
+   "t": "VÍDEO: Passageiros são surpreendidos com forró dentro da rodoviária em Divinópolis",
+   "u": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/16/video-passageiros-sao-surpreendidos-com-forro-dentro-da-rodoviaria-em-divinopolis.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T04:00:00-03:00"
+  },
+  {
+   "t": "VÍDEO: Moradores acordam com barulho na madrugada e encontram tamanduá dentro de casa no AP",
+   "u": "https://g1.globo.com/ap/amapa/noticia/2026/12/16/video-moradores-acordam-com-barulho-na-madrugada-e-encontram-tamandua-dentro-de-casa-no-ap.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T04:00:00-03:00"
+  },
+  {
+   "t": "Funcionários chineses da BYD relatam ameaças, acidentes de trabalho e mais: 'O chefe nos coage frequentemente'",
+   "u": "https://g1.globo.com/ba/bahia/noticia/2026/12/16/funcionarios-chineses-da-byd-relatam-ameacas-acidentes-de-trabalho-e-mais-o-chefe-nos-coage-frequentemente.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T04:00:00-03:00"
+  },
+  {
+   "t": "'Vingadores: Doutor Destino' foca em fãs apaixonados e afasta quem está cansado do gênero; g1 já viu",
+   "u": "https://g1.globo.com/pop-arte/g1-ja-viu/noticia/2026/12/16/vingadores-doutor-destino-foca-em-fas-apaixonados-e-afasta-quem-esta-cansado-do-genero-g1-ja-viu.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T04:00:00-03:00"
+  },
+  {
+   "t": "Com elenco e diretor ideais, 'Rauls' acerta ao expor o impacto real por trás dos golpes virtuais",
+   "u": "https://g1.globo.com/pop-arte/noticia/2026/12/16/com-elenco-e-diretor-ideais-rauls-acerta-ao-expor-o-impacto-real-por-tras-dos-golpes-virtuais.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T04:00:00-03:00"
+  },
+  {
+   "t": "Yago Oproprio, Pagode Restaura, musical natalino, teatro: veja agenda da semana",
+   "u": "https://g1.globo.com/guia/guia-bh/noticia/2026/12/16/yago-oproprio-pagode-restaura-musical-natalino-teatro-veja-agenda-da-semana.ghtml",
+   "f": "g1",
+   "dt": "2026-12-16T04:00:00-03:00"
+  },
+  {
    "t": "'Barricadas de luxo', recarga sem risco e economia: por que o tráfico rouba carros elétricos no RJ",
    "u": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/16/barricadas-de-luxo-recarga-sem-risco-e-economia-por-que-o-trafico-rouba-carros-eletricos-no-rj.ghtml",
    "f": "g1",
@@ -933,108 +1035,6 @@
    "u": "https://www.cnnbrasil.com.br/internacional/ataque-russo-com-misseis-deixa-mortos-em-kiev-diz-zelensky/",
    "f": "CNN Brasil",
    "dt": "2026-12-16T03:20:00-03:00"
-  },
-  {
-   "t": "Após sucessivos adiamentos, Anvisa deve retomar discussão sobre regras para canetas emagrecedoras manipuladas nesta quarta",
-   "u": "https://g1.globo.com/saude/noticia/2026/12/16/apos-sucessivos-adiamentos-anvisa-deve-retomar-discussao-sobre-regras-para-canetas-emagrecedoras-manipuladas-nesta-quarta.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T03:00:00-03:00"
-  },
-  {
-   "t": "Peixe faz 'xixi' após ser capturado por pescador na Amazônia: 'Nem sabia que peixe mijava'",
-   "u": "https://g1.globo.com/ro/rondonia/noticia/2026/12/16/peixe-faz-xixi-apos-ser-capturado-por-pescador-na-amazonia-nem-sabia-que-peixe-mijava.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T03:00:00-03:00"
-  },
-  {
-   "t": "Homem é preso após fazer 19 transferências via Pix para ex-companheira com mensagens de ameaças no Paraná",
-   "u": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/16/homem-e-preso-apos-fazer-19-transferencias-via-pix-para-ex-companheira-com-mensagens-de-ameacas-no-parana.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T03:00:00-03:00"
-  },
-  {
-   "t": "Após G20, Trump defende neutralidade com Putin e cobra eleições de Zelensky",
-   "u": "https://www.cnnbrasil.com.br/internacional/apos-g20-trump-defende-neutralidade-com-putin-e-cobra-eleicoes-de-zelensky/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-16T02:51:00-03:00"
-  },
-  {
-   "t": "Previsão do tempo hoje para Uirapuru (GO): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
-   "u": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-uirapuru-go-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T02:34:00-03:00"
-  },
-  {
-   "t": "Previsão do tempo hoje para Santa Bárbara de Goiás (GO): Sol com algumas nuvens; chove rápido durante o dia e à noite",
-   "u": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-santa-barbara-de-goias-go-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T02:34:00-03:00"
-  },
-  {
-   "t": "Pacto entre Brasil, Canadá e México não afetará os EUA, diz negociador",
-   "u": "https://www.cnnbrasil.com.br/internacional/pacto-entre-brasil-canada-e-mexico-nao-afetara-os-eua-diz-negociador/",
-   "f": "CNN Brasil",
-   "dt": "2026-12-16T02:17:00-03:00"
-  },
-  {
-   "t": "Previsão do tempo hoje para Indaial (SC): Sol com algumas nuvens e chuva passageira; à noite, o céu fica nublado e pode chuviscar",
-   "u": "https://g1.globo.com/sc/santa-catarina/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-indaial-sc-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-o-ceu-fica-nublado-e-pode-chuviscar.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T02:15:00-03:00"
-  },
-  {
-   "t": "Previsão do tempo hoje para Missal (PR): Tempo nublado com chuva forte durante o dia; à noite, chuva diminui de intensidade, mas não para",
-   "u": "https://g1.globo.com/pr/oeste-sudoeste/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-missal-pr-tempo-nublado-com-chuva-forte-durante-o-dia-a-noite-chuva-diminui-de-intensidade-mas-nao-para.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T02:10:00-03:00"
-  },
-  {
-   "t": "Irmão de Bruno, da dupla com Marrone, que morreu em Goiânia, tinha muito orgulho do cantor, diz amigo",
-   "u": "https://g1.globo.com/go/goias/noticia/2026/12/16/irmao-de-bruno-da-dupla-com-marrone-que-morreu-em-goiania-tinha-muito-orgulho-do-cantor-diz-amigo.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T02:00:00-03:00"
-  },
-  {
-   "t": "'Inteligente, uma criança super esperta', conta pai de bebê do AC que se engasgou com milho de pipoca",
-   "u": "https://g1.globo.com/ac/acre/noticia/2026/12/16/inteligente-uma-crianca-super-esperta-conta-pai-de-bebe-do-ac-que-se-engasgou-com-milho-de-pipoca.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T02:00:00-03:00"
-  },
-  {
-   "t": "Bolsonaro, generais e outros condenados por atos golpistas podem pedir redução de penas após aval do STF à Lei da Dosimetria",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/16/bolsonaro-generais-e-outros-condenados-por-atos-golpistas-podem-pedir-reducao-de-penas-apos-aval-do-stf-a-lei-da-dosimetria.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T02:00:00-03:00"
-  },
-  {
-   "t": "Celular intermediário novo ou topo de linha da geração passada? Veja o que vale mais a pena e conheça opções",
-   "u": "https://g1.globo.com/guia/guia-de-compras/tecnologia/celulares/celular-intermediario-novo-ou-topo-de-linha-da-geracao-passada-saiba-o-que-vale-mais-a-pena-e-conheca-opcoes.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T02:00:00-03:00"
-  },
-  {
-   "t": "Escala 5x2: para se adaptar a mudança, lojas mudam funcionamento para dar folga a funcionários em SP",
-   "u": "https://g1.globo.com/sp/ribeirao-preto-franca/noticia/2026/12/16/escala-5x2-para-se-adaptar-a-mudanca-lojas-mudam-funcionamento-para-dar-folga-a-funcionarios-em-sp.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T02:00:00-03:00"
-  },
-  {
-   "t": "Mensagens de ex-presidente do BRB e Vorcaro apontam envolvimento de Ibaneis em transações com o Master",
-   "u": "https://g1.globo.com/politica/noticia/2026/12/16/mensagens-de-ex-presidente-do-brb-e-vorcaro-apontam-envolvimento-de-ibaneis-em-transacoes-com-o-master.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T02:00:00-03:00"
-  },
-  {
-   "t": "Trens da ViaMobilidade falharam 453 vezes em menos de 5 anos de concessão em SP; veja números",
-   "u": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/16/trens-da-viamobilidade-falharam-453-vezes-em-menos-de-5-anos-de-concessao-em-sp-veja-numeros.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T02:00:00-03:00"
-  },
-  {
-   "t": "Recife abre inscrições para concursos do carnaval 2027; saiba como fazer e até quando",
-   "u": "https://g1.globo.com/pe/pernambuco/carnaval/2027/noticia/2026/12/16/recife-abre-inscricoes-para-concursos-do-carnaval-2027-saiba-como-fazer-e-ate-quando.ghtml",
-   "f": "g1",
-   "dt": "2026-12-16T02:00:00-03:00"
   }
  ],
  "controle": "fb880ca885af",
@@ -1065,7 +1065,7 @@
   "programada": 0,
   "desde": "2026-12-13T20:11:00-03:00"
  },
- "fontes_vistas_em": "2026-12-16T04:00",
+ "fontes_vistas_em": "2026-12-16T04:07",
  "fontes_falhas": {},
  "retiradas": [],
  "resumo": {
@@ -1079,7 +1079,7 @@
   ]
  },
  "juridico": {
-  "em": "2026-12-16 04:00",
+  "em": "2026-12-16 04:07",
   "no_ar": 40,
   "esperando": 1,
   "removidas": 0,
